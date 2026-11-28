@@ -1147,7 +1147,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      80
+      112
     ]
   },
   {
@@ -1536,9 +1536,7 @@ window.STATIONS = [
       "https://9881.brasilstream.com.br/stream"
     ],
     "added": "2026-11-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-jovem-pan-94-3-fm",
@@ -1766,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

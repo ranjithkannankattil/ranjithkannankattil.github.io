@@ -227,8 +227,7 @@ window.STATIONS = [
     ],
     "br": [
       80
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "station-15",
@@ -345,8 +344,7 @@ window.STATIONS = [
     ],
     "br": [
       220
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "chkt-am1430-fairchild",
@@ -653,9 +651,7 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/1283/64k.mp3"
     ],
     "added": "2026-10-25",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-33",
@@ -702,7 +698,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -839,9 +835,7 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/1282/64k.mp3"
     ],
     "added": "2026-11-15",
-    "br": [
-      64
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

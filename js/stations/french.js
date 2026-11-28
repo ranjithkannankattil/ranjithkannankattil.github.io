@@ -1120,7 +1120,9 @@ window.STATIONS = [
       "https://medinafm.ice.infomaniak.ch/medinafm-64.mp3"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "tamanrasset",
@@ -1251,7 +1253,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -1768,4 +1770,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

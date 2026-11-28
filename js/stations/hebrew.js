@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      80
+      112
     ]
   },
   {
@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      146
+      145
     ]
   },
   {
@@ -622,6 +622,15 @@ window.STATIONS = [
     "br": [
       96
     ]
+  },
+  {
+    "id": "israkidradio",
+    "name": "IsraKidRadio",
+    "category": "music",
+    "streams": [
+      "https://israkidradio.com/radio.mp3"
+    ],
+    "added": "2026-11-28"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

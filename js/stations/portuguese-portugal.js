@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -97,7 +97,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -130,9 +130,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      178
-    ],
-    "offline": true
+      165
+    ]
   },
   {
     "id": "m80-radio-ballads",
@@ -142,7 +141,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80ballads.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -164,7 +163,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -214,9 +213,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://proic1.evspt.com/oxigenio_aac"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -279,14 +275,13 @@ window.STATIONS = [
     "name": "Antena 3",
     "category": "music",
     "streams": [
-      "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8",
-      "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
+      "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8",
+      "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      173,
-      173
-    ],
-    "offline": true
+      167,
+      167
+    ]
   },
   {
     "id": "golofm",
@@ -318,7 +313,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      178
+      166
     ]
   },
   {
@@ -385,7 +380,7 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR"
     ],
     "br": [
-      259,
+      260,
       262
     ]
   },
@@ -476,7 +471,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      190
+      173
     ],
     "offline": true
   },
@@ -489,7 +484,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      184
+      181
     ]
   },
   {
@@ -787,7 +782,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1365,7 +1360,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1461,7 +1456,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      170
+      169
     ]
   },
   {
@@ -1609,7 +1604,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      169
+      165
     ]
   },
   {
@@ -1656,9 +1651,7 @@ window.STATIONS = [
       "https://centova.radio.com.pt/proxy/037?mp=/stream"
     ],
     "added": "2026-11-08",
-    "br": [
-      112
-    ]
+    "offline": true
   },
   {
     "id": "radiofutura-pt",
@@ -1781,4 +1774,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

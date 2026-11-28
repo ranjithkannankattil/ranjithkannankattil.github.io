@@ -97,9 +97,7 @@ window.STATIONS = [
     "streams": [
       "https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "universal-health-radio",
@@ -412,4 +410,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

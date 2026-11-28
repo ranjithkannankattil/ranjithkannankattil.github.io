@@ -85,6 +85,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.nestnews.al/listen/nest-radio/radio.mp3"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -191,7 +194,7 @@ window.STATIONS = [
       "https://a8.asurahosting.com:8570/radio.mp3"
     ],
     "br": [
-      192
+      320
     ]
   },
   {
@@ -259,7 +262,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -291,9 +294,7 @@ window.STATIONS = [
     "streams": [
       "https://radios.albaniadigitalradio.al/albanialoveradio"
     ],
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "radio-lushnja",
@@ -494,9 +495,7 @@ window.STATIONS = [
       "https://radios.albaniadigitalradio.al/albaniaradiodj"
     ],
     "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-popullore",
@@ -745,4 +744,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

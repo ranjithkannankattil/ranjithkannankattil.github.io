@@ -129,6 +129,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.mediaonline.net.ua/nrj320"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -325,7 +328,9 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/newshanson_main_public_mp3_hq"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radivo",
@@ -378,7 +383,9 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/djfmdance_main_public_mp3_hq"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "loungefm-chill-out",
@@ -386,6 +393,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.mediaonline.net.ua/chillout320"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -462,7 +472,10 @@ window.STATIONS = [
     "streams": [
       "https://globalic.stream:1810/stream"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      320
+    ]
   },
   {
     "id": "lounge-fm",
@@ -891,7 +904,10 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/wau320"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      320
+    ]
   },
   {
     "id": "the-west-pole-radio",
@@ -1489,4 +1505,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

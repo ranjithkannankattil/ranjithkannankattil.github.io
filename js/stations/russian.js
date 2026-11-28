@@ -22,9 +22,7 @@ window.STATIONS = [
     "streams": [
       "https://pub0201.101.ru/stream/trust/mp3/128/24?"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rock-fm",
@@ -470,9 +468,7 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/pro/aac/64/144"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "trance-is-star-radio",
@@ -599,7 +595,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/52"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "95-6-fm",
@@ -679,7 +677,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -747,9 +745,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-ultra",
@@ -843,9 +839,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "russian-chinese-music-radio",
@@ -966,9 +960,7 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/trust/mp3/128/31?"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "station-30",
@@ -1200,9 +1192,7 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/pro/aac/64/28?"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "record-chill-house",
@@ -1387,9 +1377,7 @@ window.STATIONS = [
       "https://stream.deep1.ru/deep1mp3"
     ],
     "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "fm-retro-fm",
@@ -1546,9 +1534,7 @@ window.STATIONS = [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
     "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "89-1fm",
@@ -1679,8 +1665,8 @@ window.STATIONS = [
     ],
     "added": "2026-11-09",
     "br": [
-      128
+      64
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

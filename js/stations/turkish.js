@@ -159,9 +159,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://trt.radyotvonline.net/trthaber"
-    ],
-    "br": [
-      122
     ]
   },
   {
@@ -205,7 +202,7 @@ window.STATIONS = [
       "https://trt.radyotvonline.net/trt1"
     ],
     "br": [
-      116
+      129
     ]
   },
   {
@@ -304,7 +301,7 @@ window.STATIONS = [
       "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -403,6 +400,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://my.radiolize.com/radio/8000/radio.mp3"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -493,8 +493,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "power-dance",
@@ -637,8 +636,7 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radyo-mezopotamya",
@@ -1242,8 +1240,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "bestefm",
@@ -1743,4 +1740,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

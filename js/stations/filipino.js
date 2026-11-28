@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      67
+      70
     ]
   },
   {
@@ -556,9 +556,7 @@ window.STATIONS = [
       "https://us1.amfmph.com/ssl/tapsradioilagan?mp=/stream"
     ],
     "added": "2026-10-24",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "newsline-central-luzon-105-5-fm",
@@ -807,7 +805,10 @@ window.STATIONS = [
     "streams": [
       "https://3-144-96-209.sslip.io/radio143.mp3"
     ],
-    "added": "2026-11-28"
+    "added": "2026-11-28",
+    "br": [
+      128
+    ]
   },
   {
     "id": "budots-box",
@@ -816,7 +817,10 @@ window.STATIONS = [
     "streams": [
       "https://az11.yesstreaming.net/listen/budots_box/stream.mp3"
     ],
-    "added": "2026-11-28"
+    "added": "2026-11-28",
+    "br": [
+      192
+    ]
   },
   {
     "id": "budots-box-data-saver",
@@ -828,4 +832,4 @@ window.STATIONS = [
     "added": "2026-11-28"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

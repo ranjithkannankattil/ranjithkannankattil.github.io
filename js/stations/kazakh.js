@@ -75,7 +75,9 @@ window.STATIONS = [
     "streams": [
       "https://live.zhanafm.kz:8443/zhanafm_onair"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "ns-rock",
@@ -208,4 +210,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

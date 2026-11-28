@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      138
+      92
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      145
+      138
     ]
   },
   {
@@ -205,7 +205,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://092007.xyz/radio/soshisubs"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "nhk-world-radio",
@@ -355,7 +356,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1149
+      1159
     ]
   },
   {
@@ -368,7 +369,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1293
+      1291
     ]
   },
   {
@@ -381,7 +382,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1153
+      1152
     ]
   },
   {
@@ -393,7 +394,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      97
+      98
     ]
   },
   {
@@ -418,7 +419,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1139
+      1150
     ]
   },
   {
@@ -431,7 +432,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4452
+      4562
     ]
   },
   {
@@ -503,7 +504,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      627
+      628
     ]
   },
   {
@@ -562,7 +563,8 @@ window.STATIONS = [
     "added": "2026-10-27",
     "br": [
       195
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "kbs-1r",
@@ -631,7 +633,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1145
+      1147
     ]
   },
   {
@@ -644,7 +646,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1143
+      1110
     ]
   },
   {
@@ -761,4 +763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";

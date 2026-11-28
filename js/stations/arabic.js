@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5"
     ],
     "br": [
-      64
+      80
     ]
   },
   {
@@ -768,10 +768,7 @@ window.STATIONS = [
     "streams": [
       "https://n01.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABjrUiYUAAxwNU2wDdcOap9w"
     ],
-    "added": "2026-10-26",
-    "br": [
-      96
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "turkmen-fm",
@@ -795,7 +792,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -818,9 +815,7 @@ window.STATIONS = [
       "https://l3.itworkscdn.net/itwaudio/9044/stream"
     ],
     "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "al-bilad-radio-yaqoubi",
@@ -1298,7 +1293,9 @@ window.STATIONS = [
       "https://medinafm.ice.infomaniak.ch/medinafm-64.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "mbc-mood",
@@ -1763,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T08:59Z";
+window.STATIONS_CHECKED = "2026-11-28T21:46Z";
