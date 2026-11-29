@@ -282,7 +282,7 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -481,7 +481,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "where": "US",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "comedy-104-radiostorm",
@@ -718,7 +720,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "where": "UK",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1851,10 +1853,7 @@ window.STATIONS = [
       "https://live.leanstream.co/CHQRAM-MP3"
     ],
     "added": "2026-11-10",
-    "where": "Canada",
-    "br": [
-      128
-    ]
+    "where": "Canada"
   },
   {
     "id": "crtv-poste-national",
@@ -1880,4 +1879,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

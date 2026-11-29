@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -130,7 +130,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      165
+      167
     ]
   },
   {
@@ -192,7 +192,9 @@ window.STATIONS = [
     "streams": [
       "https://27793.live.streamtheworld.com/RFM_PORTUGALAAC.aac"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "antena-1-main",
@@ -235,7 +237,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -257,7 +259,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -280,10 +282,9 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      170,
-      170
-    ],
-    "offline": true
+      169,
+      169
+    ]
   },
   {
     "id": "golofm",
@@ -315,8 +316,9 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      183
-    ]
+      173
+    ],
+    "offline": true
   },
   {
     "id": "cidade-fm-2",
@@ -378,12 +380,12 @@ window.STATIONS = [
     "name": "Antena 2",
     "category": "music",
     "streams": [
-      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8",
-      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR"
+      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR",
+      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8"
     ],
     "br": [
-      260,
-      262
+      262,
+      259
     ]
   },
   {
@@ -461,7 +463,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -473,7 +475,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      166
+      179
     ],
     "offline": true
   },
@@ -486,8 +488,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      171
-    ]
+      177
+    ],
+    "offline": true
   },
   {
     "id": "radio-festival-madeira-98-4-fm",
@@ -533,7 +536,9 @@ window.STATIONS = [
       "https://25693.live.streamtheworld.com/RFM_LATINASAAC.aac"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-nova-era",
@@ -616,7 +621,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -724,7 +729,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -770,7 +775,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -782,7 +787,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -854,7 +859,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -878,7 +883,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -998,7 +1003,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      80
+      128
     ]
   },
   {
@@ -1166,7 +1171,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1395,7 +1400,9 @@ window.STATIONS = [
       "https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-alto-minho",
@@ -1454,8 +1461,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      165
-    ]
+      177
+    ],
+    "offline": true
   },
   {
     "id": "radio-viseu",
@@ -1772,4 +1780,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

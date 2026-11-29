@@ -129,9 +129,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.mediaonline.net.ua/nrj320"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -405,7 +402,8 @@ window.STATIONS = [
     "streams": [
       "https://noasrv.caster.fm:10001/live"
     ],
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "fm-3",
@@ -940,7 +938,10 @@ window.STATIONS = [
     "streams": [
       "https://service.ptrk.tv:8443/PTRK"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-jazz-fm",
@@ -1505,4 +1506,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

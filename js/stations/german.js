@@ -27,7 +27,7 @@ window.STATIONS = [
       128,
       256,
       24,
-      128
+      96
     ]
   },
   {
@@ -534,7 +534,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      256
+      192
     ]
   },
   {
@@ -884,7 +884,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      112
+      88
     ]
   },
   {
@@ -1381,9 +1381,14 @@ window.STATIONS = [
     "name": "0 N - Christmas on Radio",
     "category": "music",
     "streams": [
+      "https://0n-christmas.radionetz.de/0n-christmas.aac",
       "https://0n-christmas.radionetz.de/0n-christmas.mp3"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "br": [
+      64,
+      0
+    ]
   },
   {
     "id": "jazz-radio-swiss",
@@ -1560,7 +1565,10 @@ window.STATIONS = [
     "streams": [
       "https://radiobzlive.rai.it/RAIBZ_Livestream"
     ],
-    "added": "2026-11-06"
+    "added": "2026-11-06",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-paloma",
@@ -1779,4 +1787,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

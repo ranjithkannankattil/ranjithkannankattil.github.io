@@ -701,6 +701,15 @@ window.STATIONS = [
     "br": [
       106
     ]
+  },
+  {
+    "id": "ucb",
+    "name": "UCB",
+    "category": "devotional",
+    "streams": [
+      "https://s2.radio.co/s6f04f551c/listen"
+    ],
+    "added": "2026-11-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5"
     ],
     "br": [
-      96
+      64
     ]
   },
   {
@@ -20,7 +20,9 @@ window.STATIONS = [
     "streams": [
       "https://9090streaming.mobtada.com/9090FMEGYPT"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-2",
@@ -281,7 +283,7 @@ window.STATIONS = [
       "https://n0e.radiojar.com/8s5u5tpdtwzuv?rj=&rj-tok=AAABg5BDP0EA2ElNLJYUJTsVcg&rj-ttl=5"
     ],
     "br": [
-      64
+      56
     ]
   },
   {
@@ -292,7 +294,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/0tpy1h0kxtzuv"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -414,7 +416,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/u1wbm3k7gxquv"
     ],
     "br": [
-      96
+      192
     ]
   },
   {
@@ -555,7 +557,9 @@ window.STATIONS = [
       "https://replaynewsar.ice.infomaniak.ch/replaynewsar-128.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "monte-carlo-doualiya",
@@ -768,7 +772,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -1761,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

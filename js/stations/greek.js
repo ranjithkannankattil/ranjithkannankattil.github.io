@@ -608,9 +608,7 @@ window.STATIONS = [
       "https://netradio.live24.gr/athensdeejay"
     ],
     "added": "2026-10-23",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "trito-live",
@@ -1761,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

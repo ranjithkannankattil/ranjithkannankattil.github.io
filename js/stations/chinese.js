@@ -237,9 +237,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/20500215/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-17",
@@ -330,7 +328,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/20500182/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "fm-96-1",
@@ -755,7 +755,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      51
+      52
     ]
   },
   {
@@ -1599,4 +1599,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

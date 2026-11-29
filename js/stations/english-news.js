@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -253,7 +253,9 @@ window.STATIONS = [
       "https://wamu.cdnstream1.com/wamu.mp3"
     ],
     "where": "US",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "bbc-radio-4",
@@ -939,7 +941,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -991,7 +993,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1583,7 +1585,7 @@ window.STATIONS = [
     "added": "2026-11-09",
     "where": "Uganda",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1659,10 +1661,7 @@ window.STATIONS = [
       "https://live.leanstream.co/CHQRAM-MP3"
     ],
     "added": "2026-11-10",
-    "where": "Canada",
-    "br": [
-      128
-    ]
+    "where": "Canada"
   },
   {
     "id": "96-6-sky-abc-radio",
@@ -1739,7 +1738,7 @@ window.STATIONS = [
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1898,4 +1897,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

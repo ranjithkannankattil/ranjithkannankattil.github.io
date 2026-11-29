@@ -114,8 +114,7 @@ window.STATIONS = [
     ],
     "br": [
       122
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-m2o",
@@ -124,7 +123,9 @@ window.STATIONS = [
     "streams": [
       "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/master_ma.m3u8"
     ],
-    "offline": true
+    "br": [
+      122
+    ]
   },
   {
     "id": "radio-popolare",
@@ -219,7 +220,7 @@ window.STATIONS = [
       "https://classichitsradio.streamingmedia.it/play"
     ],
     "br": [
-      192
+      194
     ]
   },
   {
@@ -342,7 +343,7 @@ window.STATIONS = [
       "https://icy.unitedradio.it/101Legend.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -416,7 +417,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -824,7 +825,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      96
+      101
     ]
   },
   {
@@ -905,7 +906,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      133
+      132
     ]
   },
   {
@@ -917,7 +918,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      130
+      131
     ]
   },
   {
@@ -1030,7 +1031,11 @@ window.STATIONS = [
       "https://streamcdnr5-4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejaytime/live.m3u8",
       "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejaytime/playlist.m3u8"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      0,
+      128
+    ]
   },
   {
     "id": "radio-kiss-kiss-history-hits",
@@ -1172,7 +1177,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      128
+      88
     ]
   },
   {
@@ -1231,7 +1236,9 @@ window.STATIONS = [
       "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalclassicrock/playlist.m3u8"
     ],
     "added": "2026-11-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "classic-radio-swiss",
@@ -1584,7 +1591,9 @@ window.STATIONS = [
       "https://streamcdnr16-4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalmusic/playlist.m3u8"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-number-one",
@@ -1631,7 +1640,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-09",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1727,7 +1736,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      67
+      66
     ]
   },
   {
@@ -1755,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

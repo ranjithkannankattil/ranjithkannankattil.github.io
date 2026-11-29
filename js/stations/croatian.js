@@ -1067,6 +1067,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-sjeverni-fm",
+    "name": "Radio Sjeverni FM",
+    "category": "music",
+    "streams": [
+      "https://live.sjeverni.fm/radio/8000/radio.mp3?utm_source=chatgpt.com"
+    ],
+    "added": "2026-11-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

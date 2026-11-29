@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      148
+      137
     ]
   },
   {
@@ -75,7 +75,9 @@ window.STATIONS = [
     "streams": [
       "https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "24",
@@ -203,8 +205,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://092007.xyz/radio/soshisubs"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "nhk-world-radio",
@@ -280,10 +281,7 @@ window.STATIONS = [
     "streams": [
       "https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8"
     ],
-    "added": "2026-10-23",
-    "br": [
-      37
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "mbc-fm",
@@ -340,10 +338,7 @@ window.STATIONS = [
     "streams": [
       "https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8"
     ],
-    "added": "2026-10-23",
-    "br": [
-      37
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "ebs-tv-kids",
@@ -355,7 +350,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1156
+      1158
     ]
   },
   {
@@ -368,7 +363,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1302
+      1303
     ]
   },
   {
@@ -381,7 +376,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1141
+      1154
     ]
   },
   {
@@ -393,7 +388,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      98
+      96
     ]
   },
   {
@@ -418,7 +413,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1144
+      1137
     ]
   },
   {
@@ -431,7 +426,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4449
+      4422
     ]
   },
   {
@@ -503,7 +498,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      628
+      627
     ]
   },
   {
@@ -631,7 +626,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1149
+      1144
     ]
   },
   {
@@ -644,7 +639,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1134
+      1112
     ]
   },
   {
@@ -666,7 +661,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1137
+      1142
     ]
   },
   {
@@ -761,4 +756,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

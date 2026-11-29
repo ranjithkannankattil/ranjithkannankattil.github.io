@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      67
+      66
     ]
   },
   {
@@ -450,9 +450,7 @@ window.STATIONS = [
       "https://27403.live.streamtheworld.com/BLURADIO_SC"
     ],
     "added": "2026-10-22",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "caracol-radio-colombia",
@@ -795,7 +793,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -806,9 +804,7 @@ window.STATIONS = [
       "https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-la-romantica",
@@ -994,11 +990,13 @@ window.STATIONS = [
     "name": "Rock and Pop",
     "category": "music",
     "streams": [
+      "https://26453.live.streamtheworld.com/ROCK_AND_POPAAC_SC",
       "https://27323.live.streamtheworld.com/ROCK_AND_POPAAC_SC"
     ],
     "added": "2026-10-29",
     "br": [
-      56
+      56,
+      0
     ]
   },
   {
@@ -1412,7 +1410,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -1760,4 +1758,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

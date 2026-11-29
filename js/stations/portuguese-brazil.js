@@ -760,10 +760,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10948/stream"
     ],
-    "added": "2026-10-26",
-    "br": [
-      48
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "89fm-radio-rock",
@@ -1147,7 +1144,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      112
+      160
     ]
   },
   {
@@ -1701,9 +1698,7 @@ window.STATIONS = [
       "https://27393.live.streamtheworld.com:443/ATL_FLO.mp3"
     ],
     "added": "2026-11-08",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "lightness-of-rock",
@@ -1766,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

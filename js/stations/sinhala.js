@@ -240,7 +240,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.raafm.com/listen/raafm_sinhala_pilot/radio.mp3"
     ],
-    "added": "2026-11-29"
+    "added": "2026-11-29",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

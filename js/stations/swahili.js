@@ -65,7 +65,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/5w8y7wcf9x8uv"
     ],
     "br": [
-      96
+      192
     ]
   },
   {
@@ -86,7 +86,9 @@ window.STATIONS = [
     "streams": [
       "https://replaynewssw.ice.infomaniak.ch/replaynewssw-128.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "kenya1-fm",
@@ -237,7 +239,9 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -455,4 +459,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

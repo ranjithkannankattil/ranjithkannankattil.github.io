@@ -603,7 +603,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -626,7 +626,8 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_73.mp3"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "european-hit-radio-superhits-chillout-hi",
@@ -677,4 +678,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

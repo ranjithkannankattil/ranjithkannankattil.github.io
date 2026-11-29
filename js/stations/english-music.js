@@ -675,7 +675,10 @@ window.STATIONS = [
       "https://kathy.torontocast.com:3590/;?type=http&nocache=1739707069"
     ],
     "added": "2026-10-25",
-    "where": "Canada"
+    "where": "Canada",
+    "br": [
+      320
+    ]
   },
   {
     "id": "bbc-radio-1xtra",
@@ -1720,7 +1723,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1845,9 +1848,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "where": "UK",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "progressive-rock-azusa",
@@ -1889,4 +1890,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      70
+      71
     ]
   },
   {
@@ -831,7 +831,10 @@ window.STATIONS = [
     "streams": [
       "https://az11.yesstreaming.net/listen/budots_box/stream.aac"
     ],
-    "added": "2026-11-28"
+    "added": "2026-11-28",
+    "br": [
+      64
+    ]
   },
   {
     "id": "ofw-live",
@@ -840,7 +843,10 @@ window.STATIONS = [
     "streams": [
       "https://3-144-96-209.sslip.io/ofw.mp3"
     ],
-    "added": "2026-11-29"
+    "added": "2026-11-29",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

@@ -20,7 +20,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.funradio.sk:8000/fun128.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-expres",
@@ -51,7 +53,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.funradio.sk:8000/dance128.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "sro2-radio-regina-vychod",
@@ -258,7 +262,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.funradio.sk:8000/chill128.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "fun-radio-cz",
@@ -267,7 +273,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.funradio.sk:8000/cs128.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "detske-radio",
@@ -353,7 +361,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.funradio.sk:8000/milenialky128.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "tiche-radio",
@@ -427,9 +437,7 @@ window.STATIONS = [
     "streams": [
       "https://solid1.streamupsolutions.com/proxy/vhhggmih/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "subfm",
@@ -451,7 +459,9 @@ window.STATIONS = [
       "https://stream.funradio.sk:8000/80-90-128.mp3"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "bb-fm-radio",
@@ -728,8 +738,8 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

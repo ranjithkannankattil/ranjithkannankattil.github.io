@@ -268,9 +268,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.24dubstep.pl/radio/8000/mp3_normal"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "zote-przeboje-poznan",
@@ -784,7 +782,9 @@ window.STATIONS = [
       "https://zt.cdn.eurozet.pl/ZETPL1.mp3"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "zet-dance",
@@ -898,7 +898,9 @@ window.STATIONS = [
       "https://zt.cdn.eurozet.pl/ZETHIT.mp3"
     ],
     "added": "2026-10-30",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "wasze-radio-fm",
@@ -1201,7 +1203,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1326,7 +1328,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1455,7 +1457,9 @@ window.STATIONS = [
       "https://zt.cdn.eurozet.pl/ZETPAR.mp3"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "beat-city-warszawa",
@@ -1537,7 +1541,9 @@ window.STATIONS = [
       "https://pl.cdn.eurozet.pl/plu-gdn.mp3"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "mdk-space-radio",
@@ -1631,7 +1637,9 @@ window.STATIONS = [
       "https://zt.cdn.eurozet.pl/ZETPRK.mp3"
     ],
     "added": "2026-11-10",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-safira",
@@ -1730,4 +1738,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

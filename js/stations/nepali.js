@@ -21,7 +21,7 @@ window.STATIONS = [
       "https://usa15.fastcast4u.com/proxy/hitsfm912?mp=/1"
     ],
     "br": [
-      64
+      48
     ]
   },
   {
@@ -166,4 +166,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";

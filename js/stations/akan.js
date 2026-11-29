@@ -396,7 +396,8 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/qpq7hygy77zuv"
     ],
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "yfm-97-9-takoradi",
@@ -536,7 +537,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      56
+      112
     ]
   },
   {
@@ -559,7 +560,8 @@ window.STATIONS = [
       "https://stream.zeno.fm/evaq9ab4k0hvv"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "neat-fm",
@@ -569,7 +571,8 @@ window.STATIONS = [
       "https://atunwadigital.streamguys1.com/neatfm"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "kobbyros-radio",
@@ -644,4 +647,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T08:28Z";
+window.STATIONS_CHECKED = "2026-11-29T21:56Z";
