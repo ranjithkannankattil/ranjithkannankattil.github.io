@@ -22,7 +22,9 @@ window.STATIONS = [
     "streams": [
       "https://pub0201.101.ru/stream/trust/mp3/128/24?"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rock-fm",
@@ -468,7 +470,9 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/pro/aac/64/144"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "trance-is-star-radio",
@@ -960,7 +964,9 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/trust/mp3/128/31?"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-30",
@@ -1192,7 +1198,9 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/pro/aac/64/28?"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "record-chill-house",
@@ -1377,7 +1385,9 @@ window.STATIONS = [
       "https://stream.deep1.ru/deep1mp3"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "fm-retro-fm",
@@ -1534,7 +1544,9 @@ window.STATIONS = [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "89-1fm",
@@ -1669,4 +1681,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1403
+      1023
     ]
   },
   {
@@ -888,10 +888,7 @@ window.STATIONS = [
     "streams": [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
-    "added": "2026-10-29",
-    "br": [
-      320
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "radio-gambaru",
@@ -1037,4 +1034,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

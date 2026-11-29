@@ -253,9 +253,7 @@ window.STATIONS = [
       "https://wamu.cdnstream1.com/wamu.mp3"
     ],
     "where": "US",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "bbc-radio-4",
@@ -941,7 +939,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -993,7 +991,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1741,7 +1739,7 @@ window.STATIONS = [
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1900,4 +1898,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

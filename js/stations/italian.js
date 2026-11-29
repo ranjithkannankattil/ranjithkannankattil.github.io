@@ -51,9 +51,11 @@ window.STATIONS = [
     "name": "RTL 102.5",
     "category": "music",
     "streams": [
+      "https://stream.rcast.net/210096",
       "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8"
     ],
     "br": [
+      256,
       192
     ]
   },
@@ -112,7 +114,8 @@ window.STATIONS = [
     ],
     "br": [
       122
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-m2o",
@@ -121,9 +124,7 @@ window.STATIONS = [
     "streams": [
       "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/master_ma.m3u8"
     ],
-    "br": [
-      122
-    ]
+    "offline": true
   },
   {
     "id": "radio-popolare",
@@ -248,9 +249,11 @@ window.STATIONS = [
     "name": "Deejay 80",
     "category": "music",
     "streams": [
+      "https://streamcdnr3-4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejay80/live.m3u8",
       "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejay80/playlist.m3u8"
     ],
     "br": [
+      0,
       128
     ]
   },
@@ -413,7 +416,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1024,12 +1027,10 @@ window.STATIONS = [
     "name": "Deejay Time",
     "category": "music",
     "streams": [
+      "https://streamcdnr5-4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejaytime/live.m3u8",
       "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejaytime/playlist.m3u8"
     ],
-    "added": "2026-11-01",
-    "br": [
-      128
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "radio-kiss-kiss-history-hits",
@@ -1075,7 +1076,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      104
+      128
     ]
   },
   {
@@ -1171,7 +1172,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -1230,9 +1231,7 @@ window.STATIONS = [
       "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalclassicrock/playlist.m3u8"
     ],
     "added": "2026-11-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "classic-radio-swiss",
@@ -1585,9 +1584,7 @@ window.STATIONS = [
       "https://streamcdnr16-4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalmusic/playlist.m3u8"
     ],
     "added": "2026-11-09",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-number-one",
@@ -1730,7 +1727,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      66
+      67
     ]
   },
   {
@@ -1758,4 +1755,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

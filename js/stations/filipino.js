@@ -556,7 +556,9 @@ window.STATIONS = [
       "https://us1.amfmph.com/ssl/tapsradioilagan?mp=/stream"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "newsline-central-luzon-105-5-fm",
@@ -830,6 +832,15 @@ window.STATIONS = [
       "https://az11.yesstreaming.net/listen/budots_box/stream.aac"
     ],
     "added": "2026-11-28"
+  },
+  {
+    "id": "ofw-live",
+    "name": "OFW Live",
+    "category": "news",
+    "streams": [
+      "https://3-144-96-209.sslip.io/ofw.mp3"
+    ],
+    "added": "2026-11-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

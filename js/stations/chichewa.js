@@ -63,7 +63,9 @@ window.STATIONS = [
     "streams": [
       "https://strw3.openstream.co/495"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "jojo-fm",
@@ -407,4 +409,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

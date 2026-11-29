@@ -242,10 +242,12 @@ window.STATIONS = [
     "name": "Radio Plus",
     "category": "music",
     "streams": [
+      "https://waw.ic.smcdn.pl/4990-1.aac",
       "https://pl02.cdn.eurozet.pl/plu-waw.mp3?redirected=02"
     ],
     "br": [
-      128
+      64,
+      0
     ]
   },
   {
@@ -321,9 +323,7 @@ window.STATIONS = [
     "streams": [
       "https://an01.cdn.eurozet.pl/ANTCLA.mp3?redirected=01"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "4music",
@@ -387,9 +387,7 @@ window.STATIONS = [
     "streams": [
       "https://ml01.cdn.eurozet.pl/mel-ktw.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-rmf24-pl",
@@ -752,9 +750,7 @@ window.STATIONS = [
       "https://zt02.cdn.eurozet.pl/ZET090.mp3"
     ],
     "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rmf-classic-rock",
@@ -788,9 +784,7 @@ window.STATIONS = [
       "https://zt.cdn.eurozet.pl/ZETPL1.mp3"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "zet-dance",
@@ -800,9 +794,7 @@ window.STATIONS = [
       "https://pl01.cdn.eurozet.pl/ZETDAN.mp3"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rmf-maxx-poznan",
@@ -884,9 +876,7 @@ window.STATIONS = [
       "https://ml02.cdn.eurozet.pl/MELHDN.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "bounce",
@@ -908,9 +898,7 @@ window.STATIONS = [
       "https://zt.cdn.eurozet.pl/ZETHIT.mp3"
     ],
     "added": "2026-10-30",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "wasze-radio-fm",
@@ -956,9 +944,7 @@ window.STATIONS = [
       "https://an01.cdn.eurozet.pl/ant-kat.mp3"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-disco-party-disco-impreza",
@@ -992,9 +978,7 @@ window.STATIONS = [
       "https://pl01.cdn.eurozet.pl/pla-net.mp3"
     ],
     "added": "2026-11-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-7-poland",
@@ -1052,9 +1036,7 @@ window.STATIONS = [
       "https://an02.cdn.eurozet.pl/ANTGRE.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "meloradio-poznan",
@@ -1064,9 +1046,7 @@ window.STATIONS = [
       "https://ml03.cdn.eurozet.pl/mel-poz.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "polskie-radio-1030-chicago-wnvr",
@@ -1221,7 +1201,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1244,9 +1224,7 @@ window.STATIONS = [
       "https://ml02.cdn.eurozet.pl/mel-opl.mp3"
     ],
     "added": "2026-11-04",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-eska-starachowice",
@@ -1313,9 +1291,7 @@ window.STATIONS = [
       "https://ml02.cdn.eurozet.pl/mel-wro.mp3"
     ],
     "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-elka-leszno",
@@ -1433,9 +1409,7 @@ window.STATIONS = [
       "https://ch01.cdn.eurozet.pl/CHILAD.mp3?t=1709721264195?redirected=01"
     ],
     "added": "2026-11-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radioff",
@@ -1481,9 +1455,7 @@ window.STATIONS = [
       "https://zt.cdn.eurozet.pl/ZETPAR.mp3"
     ],
     "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "beat-city-warszawa",
@@ -1565,9 +1537,7 @@ window.STATIONS = [
       "https://pl.cdn.eurozet.pl/plu-gdn.mp3"
     ],
     "added": "2026-11-09",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "mdk-space-radio",
@@ -1661,9 +1631,7 @@ window.STATIONS = [
       "https://zt.cdn.eurozet.pl/ZETPRK.mp3"
     ],
     "added": "2026-11-10",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-safira",
@@ -1762,4 +1730,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

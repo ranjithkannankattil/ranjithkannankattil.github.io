@@ -208,9 +208,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://mp3.rtvslo.si/ra1"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -399,7 +396,8 @@ window.STATIONS = [
     "streams": [
       "https://streamcdnr7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/friuliaudio1/hls/friuliaudio_320/chunklist.m3u8"
     ],
-    "added": "2026-11-18"
+    "added": "2026-11-18",
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

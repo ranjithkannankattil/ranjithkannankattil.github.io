@@ -63,9 +63,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://c32.radioboss.fm:18320/stream"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -294,7 +291,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/v73tc5gwaphvv"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "busoga-royal-radio",
@@ -393,4 +392,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

@@ -54,6 +54,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qtfm.cn/live/20500172/64k.mp3"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -234,7 +237,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/20500215/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-17",
@@ -325,9 +330,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/20500182/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "fm-96-1",
@@ -1177,7 +1180,9 @@ window.STATIONS = [
       "https://lhttp.qtfm.cn/live/4847/64k.mp3"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-49",
@@ -1594,4 +1599,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

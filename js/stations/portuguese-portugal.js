@@ -192,9 +192,7 @@ window.STATIONS = [
     "streams": [
       "https://27793.live.streamtheworld.com/RFM_PORTUGALAAC.aac"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "antena-1-main",
@@ -213,6 +211,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://proic1.evspt.com/oxigenio_aac"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -234,7 +235,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -256,7 +257,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -279,9 +280,10 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      167,
-      167
-    ]
+      170,
+      170
+    ],
+    "offline": true
   },
   {
     "id": "golofm",
@@ -313,7 +315,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      166
+      183
     ]
   },
   {
@@ -436,7 +438,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -459,7 +461,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -471,7 +473,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      173
+      166
     ],
     "offline": true
   },
@@ -484,7 +486,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      181
+      171
     ]
   },
   {
@@ -531,9 +533,7 @@ window.STATIONS = [
       "https://25693.live.streamtheworld.com/RFM_LATINASAAC.aac"
     ],
     "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-nova-era",
@@ -568,7 +568,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      167
+      165
     ]
   },
   {
@@ -748,7 +748,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -770,7 +770,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -782,7 +782,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -794,7 +794,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -878,7 +878,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -962,7 +962,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1360,7 +1360,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      128
+      224
     ]
   },
   {
@@ -1395,9 +1395,7 @@ window.STATIONS = [
       "https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac"
     ],
     "added": "2026-11-04",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-alto-minho",
@@ -1456,7 +1454,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      169
+      165
     ]
   },
   {
@@ -1604,7 +1602,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      165
+      167
     ]
   },
   {
@@ -1774,4 +1772,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

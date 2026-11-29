@@ -232,6 +232,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "raa-fm-sinhala-radio",
+    "name": "Raa FM Sinhala Radio",
+    "category": "news",
+    "streams": [
+      "https://stream.raafm.com/listen/raafm_sinhala_pilot/radio.mp3"
+    ],
+    "added": "2026-11-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

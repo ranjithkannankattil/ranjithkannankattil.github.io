@@ -511,7 +511,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -675,10 +675,7 @@ window.STATIONS = [
       "https://kathy.torontocast.com:3590/;?type=http&nocache=1739707069"
     ],
     "added": "2026-10-25",
-    "where": "Canada",
-    "br": [
-      320
-    ]
+    "where": "Canada"
   },
   {
     "id": "bbc-radio-1xtra",
@@ -1875,7 +1872,7 @@ window.STATIONS = [
     "added": "2026-11-07",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1892,4 +1889,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";

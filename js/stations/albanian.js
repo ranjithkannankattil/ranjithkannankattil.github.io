@@ -85,9 +85,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.nestnews.al/listen/nest-radio/radio.mp3"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -194,7 +191,7 @@ window.STATIONS = [
       "https://a8.asurahosting.com:8570/radio.mp3"
     ],
     "br": [
-      320
+      192
     ]
   },
   {
@@ -744,4 +741,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-28T21:46Z";
+window.STATIONS_CHECKED = "2026-11-29T08:28Z";
