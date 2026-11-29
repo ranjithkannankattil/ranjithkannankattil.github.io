@@ -548,6 +548,13 @@
        }
       },
       {
+       "id": "malayalam:recastfm",
+       "name": {
+        "value": "Recast FM",
+        "synonyms": []
+       }
+      },
+      {
        "id": "malayalam:premamfm",
        "name": {
         "value": "Premam FM",
@@ -935,6 +942,13 @@
        "id": "malayalam:kalabhavan-mani-radio",
        "name": {
         "value": "Kalabhavan Mani Radio",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "malayalam:hallos-radio",
+       "name": {
+        "value": "Hallos Radio",
         "synonyms": []
        }
       },
@@ -2587,6 +2601,16 @@
        "name": {
         "value": "ABC Radio National NT",
         "synonyms": []
+       }
+      },
+      {
+       "id": "english-talk:tbc-radio-88-5-fm",
+       "name": {
+        "value": "TBC Radio 88.5 FM",
+        "synonyms": [
+         "tbc radio eighty eight point five fm",
+         "tbc radio fm"
+        ]
        }
       },
       {
@@ -5227,13 +5251,6 @@
        }
       },
       {
-       "id": "tamil:ilayaraja-radio",
-       "name": {
-        "value": "Ilayaraja Radio",
-        "synonyms": []
-       }
-      },
-      {
        "id": "tamil:kannadasan-radio",
        "name": {
         "value": "Kannadasan Radio",
@@ -6014,6 +6031,15 @@
        }
       },
       {
+       "id": "punjabi:radio-punjab-today",
+       "name": {
+        "value": "Radio Punjab Today",
+        "synonyms": [
+         "punjab today"
+        ]
+       }
+      },
+      {
        "id": "punjabi:desi-world-radio",
        "name": {
         "value": "Desi World Radio",
@@ -6136,6 +6162,13 @@
        "id": "urdu:lyca-radio",
        "name": {
         "value": "Lyca Radio",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "urdu:friendchatzone-radio",
+       "name": {
+        "value": "FriendChatZone Radio",
         "synonyms": []
        }
       },
@@ -6372,13 +6405,6 @@
        "id": "swahili:juja-fm",
        "name": {
         "value": "Juja FM",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "swahili:replay-news-kiswahili",
-       "name": {
-        "value": "Replay News Kiswahili",
         "synonyms": []
        }
       },
@@ -6729,6 +6755,15 @@
        }
       },
       {
+       "id": "luganda:radio-yoo",
+       "name": {
+        "value": "Radio Yoo",
+        "synonyms": [
+         "yoo"
+        ]
+       }
+      },
+      {
        "id": "luganda:busoga-royal-radio",
        "name": {
         "value": "Busoga Royal Radio",
@@ -6779,13 +6814,6 @@
        "id": "akan:asempa-fm",
        "name": {
         "value": "Asempa FM",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "akan:angel-fm",
-       "name": {
-        "value": "Angel FM",
         "synonyms": []
        }
       },
@@ -7140,6 +7168,13 @@
        }
       },
       {
+       "id": "chichewa:timveni-online",
+       "name": {
+        "value": "Timveni Online",
+        "synonyms": []
+       }
+      },
+      {
        "id": "chichewa:jojo-fm",
        "name": {
         "value": "JoJo FM",
@@ -7192,6 +7227,13 @@
        "id": "chichewa:yetu-community-radio",
        "name": {
         "value": "Yetu Community Radio",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "chichewa:we-can-media-online-radio",
+       "name": {
+        "value": "We Can Media Online Radio",
         "synonyms": []
        }
       },
@@ -7299,6 +7341,13 @@
        "id": "chichewa:nthanda-times",
        "name": {
         "value": "Nthanda Times",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "chichewa:lbs-radio",
+       "name": {
+        "value": "LBS Radio",
         "synonyms": []
        }
       },
@@ -7925,24 +7974,6 @@
        "name": {
         "value": "R101",
         "synonyms": []
-       }
-      },
-      {
-       "id": "italian:radio-capital",
-       "name": {
-        "value": "Radio Capital",
-        "synonyms": [
-         "capital"
-        ]
-       }
-      },
-      {
-       "id": "italian:radio-m2o",
-       "name": {
-        "value": "Radio m2o",
-        "synonyms": [
-         "m2o"
-        ]
        }
       },
       {
@@ -8619,15 +8650,6 @@
        }
       },
       {
-       "id": "italian:radio-capital-classic-rock",
-       "name": {
-        "value": "Radio Capital Classic Rock",
-        "synonyms": [
-         "capital classic rock"
-        ]
-       }
-      },
-      {
        "id": "italian:antenna-1-fm-107-1-roma",
        "name": {
         "value": "Antenna 1 FM 107.1 Roma",
@@ -8813,13 +8835,6 @@
        "id": "italian:mc2",
        "name": {
         "value": "MC2",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "italian:gedi-radio-capital-music",
-       "name": {
-        "value": "GEDI - Radio Capital Music",
         "synonyms": []
        }
       },
@@ -9484,6 +9499,13 @@
        }
       },
       {
+       "id": "french:medina-fm",
+       "name": {
+        "value": "Medina FM",
+        "synonyms": []
+       }
+      },
+      {
        "id": "french:radio-contact",
        "name": {
         "value": "Radio Contact",
@@ -9769,30 +9791,9 @@
        }
       },
       {
-       "id": "korean:soshi-subs",
-       "name": {
-        "value": "Soshi-Subs",
-        "synonyms": []
-       }
-      },
-      {
        "id": "korean:nhk-world-radio",
        "name": {
         "value": "NHK World Radio",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "korean:kbs-classic-fm",
-       "name": {
-        "value": "KBS Classic FM",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "korean:sbs-power-fm",
-       "name": {
-        "value": "SBS Power FM",
         "synonyms": []
        }
       },
@@ -9955,20 +9956,6 @@
        "id": "korean:hit-fm-k-pop-hits",
        "name": {
         "value": "HIT FM K-Pop Hits",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "korean:sbs-love-fm",
-       "name": {
-        "value": "SBS Love FM",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "korean:cpbc",
-       "name": {
-        "value": "CPBC",
         "synonyms": []
        }
       },
@@ -10770,6 +10757,16 @@
         "value": "Radio Veronica",
         "synonyms": [
          "veronica"
+        ]
+       }
+      },
+      {
+       "id": "spanish-latam:fm-soldados-87-5",
+       "name": {
+        "value": "FM Soldados 87.5",
+        "synonyms": [
+         "fm soldados",
+         "fm soldados eighty seven point five"
         ]
        }
       },
@@ -11808,13 +11805,6 @@
        }
       },
       {
-       "id": "portuguese-portugal:rfm-toca-portugal",
-       "name": {
-        "value": "RFM Toca Portugal",
-        "synonyms": []
-       }
-      },
-      {
        "id": "portuguese-portugal:antena-1-main",
        "name": {
         "value": "Antena 1 - Main",
@@ -11854,15 +11844,6 @@
        }
       },
       {
-       "id": "portuguese-portugal:antena-3",
-       "name": {
-        "value": "Antena 3",
-        "synonyms": [
-         "antena three"
-        ]
-       }
-      },
-      {
        "id": "portuguese-portugal:golofm",
        "name": {
         "value": "Golo FM",
@@ -11896,6 +11877,15 @@
        }
       },
       {
+       "id": "portuguese-portugal:antena-2",
+       "name": {
+        "value": "Antena 2",
+        "synonyms": [
+         "antena two"
+        ]
+       }
+      },
+      {
        "id": "portuguese-portugal:smoothfm-soul",
        "name": {
         "value": "Smooth FM Soul",
@@ -11916,13 +11906,6 @@
         "synonyms": [
          "orbital"
         ]
-       }
-      },
-      {
-       "id": "portuguese-portugal:rfm-latinas",
-       "name": {
-        "value": "RFM Latinas",
-        "synonyms": []
        }
       },
       {
@@ -12135,13 +12118,6 @@
        }
       },
       {
-       "id": "portuguese-portugal:rfm-jazzy",
-       "name": {
-        "value": "RFM Jazzy",
-        "synonyms": []
-       }
-      },
-      {
        "id": "portuguese-portugal:jovembsk-mix",
        "name": {
         "value": "Jovembsk Mix",
@@ -12234,16 +12210,19 @@
        }
       },
       {
-       "id": "portuguese-portugal:radialistas-de-viseu",
+       "id": "portuguese-portugal:antena-3-madeira-portugal",
        "name": {
-        "value": "Radialistas de Viseu",
-        "synonyms": []
+        "value": "Antena 3 Madeira (Portugal)",
+        "synonyms": [
+         "antena 3 madeira portugal",
+         "antena three madeira portugal"
+        ]
        }
       },
       {
-       "id": "portuguese-portugal:rua-fm",
+       "id": "portuguese-portugal:radialistas-de-viseu",
        "name": {
-        "value": "RUA FM",
+        "value": "Radialistas de Viseu",
         "synonyms": []
        }
       },
@@ -14377,13 +14356,6 @@
        }
       },
       {
-       "id": "polish:antyradio-classic-rock",
-       "name": {
-        "value": "Antyradio Classic Rock",
-        "synonyms": []
-       }
-      },
-      {
        "id": "polish:4music",
        "name": {
         "value": "4Music",
@@ -14528,13 +14500,6 @@
        }
       },
       {
-       "id": "polish:zet-90s",
-       "name": {
-        "value": "Zet 90s",
-        "synonyms": []
-       }
-      },
-      {
        "id": "polish:rmf-classic-rock",
        "name": {
         "value": "RMF Classic Rock",
@@ -14549,20 +14514,6 @@
          "rmf fm kbps",
          "rmf fm one hundred twenty eight kbps"
         ]
-       }
-      },
-      {
-       "id": "polish:zet-po-polsku",
-       "name": {
-        "value": "ZET Po Polsku",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "polish:zet-dance",
-       "name": {
-        "value": "ZET Dance",
-        "synonyms": []
        }
       },
       {
@@ -14585,33 +14536,10 @@
        }
       },
       {
-       "id": "polish:meloradio-hot-dance",
-       "name": {
-        "value": "Meloradio HOT Dance",
-        "synonyms": []
-       }
-      },
-      {
        "id": "polish:bounce",
        "name": {
         "value": "Bounce",
         "synonyms": []
-       }
-      },
-      {
-       "id": "polish:zet-same-hity",
-       "name": {
-        "value": "ZET Same Hity",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "polish:antyradio-katowice",
-       "name": {
-        "value": "Antyradio (Katowice)",
-        "synonyms": [
-         "antyradio katowice"
-        ]
        }
       },
       {
@@ -14624,13 +14552,6 @@
        }
       },
       {
-       "id": "polish:planeta-fm",
-       "name": {
-        "value": "Planeta FM",
-        "synonyms": []
-       }
-      },
-      {
        "id": "polish:radio-7-poland",
        "name": {
         "value": "Radio 7 Poland",
@@ -14639,13 +14560,6 @@
          "radio seven poland",
          "seven poland"
         ]
-       }
-      },
-      {
-       "id": "polish:antyradio-greatest",
-       "name": {
-        "value": "Antyradio Greatest",
-        "synonyms": []
        }
       },
       {
@@ -14712,13 +14626,6 @@
         "synonyms": [
          "tango uno"
         ]
-       }
-      },
-      {
-       "id": "polish:meloradio-opole",
-       "name": {
-        "value": "Meloradio Opole",
-        "synonyms": []
        }
       },
       {
@@ -14803,13 +14710,6 @@
        }
       },
       {
-       "id": "polish:chillizet-ladies-om",
-       "name": {
-        "value": "Chillizet Ladies -om",
-        "synonyms": []
-       }
-      },
-      {
        "id": "polish:radioff",
        "name": {
         "value": "radiOFF",
@@ -14820,13 +14720,6 @@
        "id": "polish:happy-station",
        "name": {
         "value": "Happy Station",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "polish:zet-impreza",
-       "name": {
-        "value": "ZET Impreza",
         "synonyms": []
        }
       },
@@ -14872,13 +14765,6 @@
        "id": "polish:vox-fm-disco-party",
        "name": {
         "value": "VOX FM Disco Party",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "polish:zet-pop-rock",
-       "name": {
-        "value": "ZET Pop Rock",
         "synonyms": []
        }
       },
@@ -15909,29 +15795,11 @@
        }
       },
       {
-       "id": "russian:101-ru-abba",
-       "name": {
-        "value": "101.ru ABBA",
-        "synonyms": [
-         ".ru abba"
-        ]
-       }
-      },
-      {
        "id": "russian:radio-ultra",
        "name": {
         "value": "Radio Ultra",
         "synonyms": [
          "ultra"
-        ]
-       }
-      },
-      {
-       "id": "russian:101-ru-modern-talking",
-       "name": {
-        "value": "101.ru Modern Talking",
-        "synonyms": [
-         ".ru modern talking"
         ]
        }
       },
@@ -16026,15 +15894,6 @@
        }
       },
       {
-       "id": "russian:101-ru-italo-disco",
-       "name": {
-        "value": "101.ru Italo Disco",
-        "synonyms": [
-         ".ru italo disco"
-        ]
-       }
-      },
-      {
        "id": "russian:russian-lounge",
        "name": {
         "value": "Russian Lounge",
@@ -16118,6 +15977,13 @@
        "id": "russian:made-in-russia-dance-radio",
        "name": {
         "value": "Made In Russia Dance Radio",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "russian:soloviev-fm",
+       "name": {
+        "value": "Soloviev FM",
         "synonyms": []
        }
       },
@@ -17840,6 +17706,13 @@
        }
       },
       {
+       "id": "czech:radiob",
+       "name": {
+        "value": "RadioB",
+        "synonyms": []
+       }
+      },
+      {
        "id": "slovak:europa-2",
        "name": {
         "value": "Europa 2",
@@ -18956,15 +18829,6 @@
        }
       },
       {
-       "id": "bosnian:radio-usora",
-       "name": {
-        "value": "Radio Usora",
-        "synonyms": [
-         "usora"
-        ]
-       }
-      },
-      {
        "id": "bosnian:radio-slobodna-evropa",
        "name": {
         "value": "Radio Slobodna Evropa",
@@ -19317,15 +19181,6 @@
        }
       },
       {
-       "id": "slovenian:radio-trst-a",
-       "name": {
-        "value": "Radio Trst A",
-        "synonyms": [
-         "trst a"
-        ]
-       }
-      },
-      {
        "id": "bulgarian:energy-nrj-bulgaria",
        "name": {
         "value": "Energy NRJ Bulgaria",
@@ -19362,6 +19217,13 @@
         "synonyms": [
          "city hiphop r and b"
         ]
+       }
+      },
+      {
+       "id": "bulgarian:veselina-retro",
+       "name": {
+        "value": "Veselina Retro",
+        "synonyms": []
        }
       },
       {
@@ -19591,6 +19453,15 @@
        "name": {
         "value": "Briefley Radio",
         "synonyms": []
+       }
+      },
+      {
+       "id": "bulgarian:radio-retro-samokov",
+       "name": {
+        "value": "Radio Retro Samokov",
+        "synonyms": [
+         "retro samokov"
+        ]
        }
       },
       {
@@ -19832,13 +19703,6 @@
        }
       },
       {
-       "id": "albanian:love-radio-digital",
-       "name": {
-        "value": "Love Radio Digital",
-        "synonyms": []
-       }
-      },
-      {
        "id": "albanian:radio-lushnja",
        "name": {
         "value": "Radio Lushnja",
@@ -19927,18 +19791,6 @@
        "name": {
         "value": "Prime Gold",
         "synonyms": []
-       }
-      },
-      {
-       "id": "albanian:radio-dj-98-2",
-       "name": {
-        "value": "Radio DJ 98.2",
-        "synonyms": [
-         "dj 98.2",
-         "dj ninety eight point two",
-         "radio dj",
-         "radio dj ninety eight point two"
-        ]
        }
       },
       {
@@ -20196,6 +20048,15 @@
         "value": "Star Radio (Boemi) Skopje, Macedonia",
         "synonyms": [
          "star radio boemi skopje macedonia"
+        ]
+       }
+      },
+      {
+       "id": "macedonian:sky-radio-hits-skopje-macedonia",
+       "name": {
+        "value": "Sky Radio Hits Skopje, Macedonia",
+        "synonyms": [
+         "sky radio hits skopje macedonia"
         ]
        }
       },
@@ -20562,6 +20423,13 @@
          "viking 101.4",
          "viking one hundred one point four"
         ]
+       }
+      },
+      {
+       "id": "swedish:relay-seven",
+       "name": {
+        "value": "Relay Seven",
+        "synonyms": []
        }
       },
       {
@@ -21261,15 +21129,6 @@
         "value": "Yle Radio Suomi, Helsinki",
         "synonyms": [
          "yle radio suomi helsinki"
-        ]
-       }
-      },
-      {
-       "id": "finnish:radio-kaleva",
-       "name": {
-        "value": "Radio Kaleva",
-        "synonyms": [
-         "kaleva"
         ]
        }
       },
@@ -22290,19 +22149,6 @@
        }
       },
       {
-       "id": "arabic:radio-9090-90-9",
-       "name": {
-        "value": "Radio 9090 90.9",
-        "synonyms": [
-         "9090",
-         "9090 90.9",
-         "nine zero nine zero ninety point nine",
-         "radio 9090",
-         "radio nine zero nine zero ninety point nine"
-        ]
-       }
-      },
-      {
        "id": "arabic:nogoum-fm",
        "name": {
         "value": "Nogoum FM",
@@ -22508,13 +22354,6 @@
        }
       },
       {
-       "id": "arabic:sawt-al-farah",
-       "name": {
-        "value": "Sawt Al Farah",
-        "synonyms": []
-       }
-      },
-      {
        "id": "arabic:saudi-quran1",
        "name": {
         "value": "Saudi Quran1",
@@ -22525,13 +22364,6 @@
        "id": "arabic:syria-tv",
        "name": {
         "value": "Syria TV",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "arabic:fame-fm-lebanon",
-       "name": {
-        "value": "Fame FM Lebanon",
         "synonyms": []
        }
       },
@@ -22652,6 +22484,13 @@
        }
       },
       {
+       "id": "arabic:medina-fm-nostalgie",
+       "name": {
+        "value": "Medina FM Nostalgie",
+        "synonyms": []
+       }
+      },
+      {
        "id": "arabic:emaar-fm-radio",
        "name": {
         "value": "Emaar FM Radio",
@@ -22673,6 +22512,13 @@
          "sba jeddah radio fm",
          "sba jeddah radio ninety eight point zero fm"
         ]
+       }
+      },
+      {
+       "id": "arabic:medina-fm-tarab",
+       "name": {
+        "value": "Medina FM Tarab",
+        "synonyms": []
        }
       },
       {
@@ -23020,6 +22866,13 @@
          "radyo",
          "twenty four radyo"
         ]
+       }
+      },
+      {
+       "id": "turkish:trt-tsr",
+       "name": {
+        "value": "TRT TSR",
+        "synonyms": []
        }
       },
       {
@@ -23706,6 +23559,20 @@
        }
       },
       {
+       "id": "hebrew:israkidradio",
+       "name": {
+        "value": "IsraKidRadio",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "kurdish:kurd1-fm",
+       "name": {
+        "value": "Kurd1 FM",
+        "synonyms": []
+       }
+      },
+      {
        "id": "kurdish:govend-radyo",
        "name": {
         "value": "Govend radyo",
@@ -24283,6 +24150,13 @@
        }
       },
       {
+       "id": "japanese:galau-jikan-fm-indonesia",
+       "name": {
+        "value": "Galau Jikan FM - Indonesia",
+        "synonyms": []
+       }
+      },
+      {
        "id": "japanese:ia-music-news-japanese",
        "name": {
         "value": "IA Music and News - Japanese",
@@ -24394,6 +24268,15 @@
         "value": "Radio Spider",
         "synonyms": [
          "spider"
+        ]
+       }
+      },
+      {
+       "id": "japanese:soundlink",
+       "name": {
+        "value": "SoundLink+",
+        "synonyms": [
+         "soundlink plus"
         ]
        }
       },
@@ -24775,13 +24658,6 @@
        }
       },
       {
-       "id": "indonesian:synchronize-radio",
-       "name": {
-        "value": "Synchronize Radio",
-        "synonyms": []
-       }
-      },
-      {
        "id": "indonesian:radio-suara-al-iman-846-am-surabaya",
        "name": {
         "value": "Radio Suara Al-Iman 846 AM Surabaya",
@@ -24801,13 +24677,6 @@
         "synonyms": [
          "rri pro two bandung"
         ]
-       }
-      },
-      {
-       "id": "indonesian:trangkil-fm",
-       "name": {
-        "value": "Trangkil FM",
-        "synonyms": []
        }
       },
       {
@@ -25353,16 +25222,6 @@
         "synonyms": [
          "bellasalam eighty seven point six fm tasikmalaya",
          "bellasalam fm tasikmalaya"
-        ]
-       }
-      },
-      {
-       "id": "indonesian:delta-99-2-fm-makassar",
-       "name": {
-        "value": "Delta 99.2 FM Makassar",
-        "synonyms": [
-         "delta fm makassar",
-         "delta ninety nine point two fm makassar"
         ]
        }
       },
@@ -25915,6 +25774,41 @@
        }
       },
       {
+       "id": "filipino:radio-143",
+       "name": {
+        "value": "Radio 143",
+        "synonyms": [
+         "143",
+         "one hundred forty three",
+         "radio",
+         "radio one hundred forty three"
+        ]
+       }
+      },
+      {
+       "id": "filipino:budots-box",
+       "name": {
+        "value": "Budots BOX",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "filipino:budots-box-data-saver",
+       "name": {
+        "value": "BUDOTS BOX (data saver)",
+        "synonyms": [
+         "budots box data saver"
+        ]
+       }
+      },
+      {
+       "id": "filipino:ofw-live",
+       "name": {
+        "value": "OFW Live",
+        "synonyms": []
+       }
+      },
+      {
        "id": "thai:cool-fahrenheit",
        "name": {
         "value": "Cool fahrenheit",
@@ -26316,6 +26210,13 @@
         "synonyms": [
          "plus hitz"
         ]
+       }
+      },
+      {
+       "id": "sinhala:raa-fm-sinhala-radio",
+       "name": {
+        "value": "Raa FM Sinhala Radio",
+        "synonyms": []
        }
       }
      ]
