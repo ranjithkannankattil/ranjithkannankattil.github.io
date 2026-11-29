@@ -285,8 +285,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "airkannur",
@@ -643,8 +642,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://usa8.fastcast4u.com/proxy/auralradio?mp=/1/;stream.mp3"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "premamfm",
@@ -1462,8 +1460,7 @@ window.STATIONS = [
     "streams": [
       "https://usa8.fastcast4u.com/proxy/auralradio?mp=/1"
     ],
-    "added": "2026-10-24",
-    "offline": true
+    "added": "2026-10-24"
   },
   {
     "id": "jesus-radio-malayalam",
@@ -1549,4 +1546,4 @@ window.STATIONS = [
     "hidden": true
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T00:40Z";
+window.STATIONS_CHECKED = "2026-11-29T01:40Z";

@@ -81,11 +81,9 @@
     "malayalam:air-akashvani-malayalam": 23,
     "malayalam:airdevikulam": 1,
     "malayalam:greenradio": 82,
-    "malayalam:hallos-radio": 15,
     "malayalam:keralafm": 82,
     "malayalam:mazhavilfm": 82,
     "malayalam:menorahradio": 82,
-    "malayalam:myradio90fm": 1,
     "malayalam:njanmalayalibhakthi": 82,
     "malayalam:omrradio": 82,
     "malayalam:quranradiomalayalam": 82,
@@ -101,7 +99,6 @@
     "malayalam:radioutsav": 70,
     "malayalam:radiovatakara": 82,
     "malayalam:ragamradio": 82,
-    "malayalam:recastfm": 15,
     "malayalam:tcrliveradio": 80,
     "malayalam:thaalamradio": 82,
     "malayalam:tharangamradio": 82,
@@ -1474,11 +1471,6 @@
     "last_reason": "HTTP 404, 16 bytes",
     "since": "2026-10-29"
   },
-  "https://cast1.my-control-panel.com/proxy/myradio90fm/stream": {
-    "fails": 1,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-11-28"
-  },
   "https://cast3.asurahosting.com/proxy/myfriend/stream": {
     "fails": 40,
     "last_reason": "HTTP 404, 16 bytes",
@@ -2218,16 +2210,6 @@
     "fails": 96,
     "last_reason": "HTTP 502 error page",
     "since": "2026-10-20"
-  },
-  "https://usa8.fastcast4u.com/proxy/auralradio?mp=/1": {
-    "fails": 15,
-    "last_reason": "HTTP 502 error page",
-    "since": "2026-11-22"
-  },
-  "https://usa8.fastcast4u.com/proxy/auralradio?mp=/1/;stream.mp3": {
-    "fails": 15,
-    "last_reason": "HTTP 502 error page",
-    "since": "2026-11-22"
   },
   "https://vojvodjanski.com/radiosubotica": {
     "fails": 51,
