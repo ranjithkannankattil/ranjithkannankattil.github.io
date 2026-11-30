@@ -456,6 +456,16 @@ window.SCHOLARSHIPS = [
     state: 'varies', when: 'The official page gives no single deadline. Check it for this year’s dates.',
     found: '2026-11-08',
     url: 'https://www.studyinflanders.be/scholarships/master-mind-scholarships', checked: '2026-11-08'
+  },
+  {
+    id: 'leiden-university-excellence-scholarship', name: 'Leiden University Excellence Scholarship (LExS)', by: 'Leiden University', place: 'Leiden University, Netherlands',
+    regions: ['asia'], countries: ['Netherlands'], levels: ['masters'], funding: 'part',
+    amount: 'There are five available levels of awards ranging from € 10,000 to € 19,000 of the tuition fee. It is not a full scholarship and does not cover the full cost of your studies.',
+    who: 'Applicants must have a non-EEA/non-EFTA passport, achieve excellent academic results in their previous relevant study programme, and be joining a full-time Master’s degree programme at Leiden University.',
+    how: 'Apply online for admission to a Master’s programme, return to the Apply screen in your online application, click on Scholarships, indicate that you want to apply for the LExS, upload your LExS motivation letter as a PDF of max. 500 words, and submit before the deadline.',
+    closes: '2026-12-01', when: 'The deadline is 1 December 2026. Confirm it on the official page.',
+    found: '2026-11-30',
+    url: 'https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs', checked: '2026-11-30'
   }
 ];
 
