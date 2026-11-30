@@ -1,14 +1,27 @@
-# Scholarship page check, 2026-11-29
+# Scholarship page check, 2026-11-30
 
 These pages changed. Update `js/scholarships-data.js` if the facts changed.
 
-## MEXT Undergraduate Scholarship
-https://www.in.emb-japan.go.jp/education/undergraduate_student.html
+## Global Korea Scholarship: Graduate, Global Korea Scholarship: Undergraduate
+https://www.studyinkorea.go.kr/
 
-- New: Age Applicants, in principle, must have been born on or after April 2, 2002.
-- New: Qualifications and conditions In addition to the qualifications and conditions listed in the Guidelines, the following conditions must be fulfilled:
-- New: 1. If you have completed your Grade 12 in or before 2026, then minimum 80% marks are required.
-- New: 2. For students who do not have their Grade 12 result at the time of the application, 80% marks are required in their Grade 10, along with a provisional document from the current school certifying that the applicant is expected to score more than 80% in their 2027 Grade 12 board examinations.
+- New: 2026.11.18.~2026.12.6.
+- New: 2026-11-18 ~ 2026-12-06
+- Gone: 2026.11.18.~2026.11.29.
+- Gone: 2026-11-18 ~ 2026-11-29
+
+## University of Cape Town funding noticeboard
+https://uct.ac.za/students/fees-funding-postgraduate-degree-funding/postgraduate-degree-funding-noticeboard
+
+- Gone: Nigel & Judith Weiss Educational Trust (NJWET) Support Honours Science related fields 10 Nov 2026
+- Gone: Applications were done via the UCT Online funding application on Peoplesoft and email motivational letter separate to pgfunding@uct.ac.za
+- Gone: RAPCAN Legacy Doctoral Scholarship Doctoral Child abuse and neglect 10 Nov 2026
+- Gone: Applications were done via the UCT Online funding application on Peoplesoft and email concept of topic & Letter of support from Supervisor to pgfunding@uct.ac.za
+- Gone: Julian Baring Scholarship For Full-Time Master’s Studies In 2027 Master's Engineering disciplines relevant to the mining industry and with an intention to pursue a career in the mining field 20 Nov 2026 Download the application form here . Questions to be sent to fellowships@uct.ac.za
+- Gone: Babette Taute Scholarship Honours English language & literature; applied languages 20 Nov 2026 Send completed application form and supporting documents to lauren.smidt@sanlamtrust.co.za
+- Gone: Dutkiewicz Family Scholarship in Energy Research Master's Energy Research 26 Nov 2026 Queries and Application submissions to be sent to fellowships@uct.ac.za
+- Gone: Xylem SA Trust 2027 Bursary Application Postgraduate Water Science and management, Engineering, Applied Sciences 27 Nov 2026 Queries to bursaries@growza.co.za
+- More changes on the page.
 
 ## Could not read from GitHub today
 
