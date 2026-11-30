@@ -17,10 +17,10 @@ All checked: 176 of 183.
 | AIR Devikulam | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
 | AIR FM Rainbow Kochi | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
 | AIR Kannur | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
-| AIR Kochi FM | malayalam | ✅ 200 application/vnd.apple.mpegurl 369B |
+| AIR Kochi FM | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
 | AIR Kozhikode (Calicut) | malayalam | ✅ 200 application/vnd.apple.mpegurl 371B |
 | AIR Kozhikode FM | malayalam | ✅ 200 application/vnd.apple.mpegurl 371B |
-| AIR Malayalam | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
+| AIR Malayalam | malayalam | ✅ 200 application/vnd.apple.mpegurl 371B |
 | AIR Manjeri FM | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
 | AIR Thrissur | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
 | AR Radio | malayalam | ✅ 200 audio/mpeg 16384B |
@@ -30,7 +30,7 @@ All checked: 176 of 183.
 | Amen Radio | malayalam | ✅ 200 audio/aacp 16384B |
 | Anbu FM Malayalam | malayalam | ✅ 200 audio/mpeg 16384B |
 | Ashraya FM | malayalam | ✅ 200 audio/mpeg 16384B |
-| Asianet | malayalam | ✅ 200 application/vnd.apple.mpegurl 485B |
+| Asianet | malayalam | ✅ 200 application/vnd.apple.mpegurl 476B |
 | Aural Melodies | malayalam | ✅ 200 audio/mpeg 16384B |
 | Aural Oldies | malayalam | ✅ 200 audio/mpeg 16384B |
 | Aural Radio | malayalam | ✅ 200 audio/mpeg 16384B |
@@ -56,7 +56,7 @@ All checked: 176 of 183.
 | Kairali News | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
 | Kairaly TV | malayalam | ✅ 200 application/vnd.apple.mpegurl 182B |
 | Kalabhavan Mani Radio | malayalam | ✅ 200 audio/mpeg 16384B |
-| Karunasai Radio | malayalam | ✅ 200 application/x-mpegurl 214B |
+| Karunasai Radio | malayalam | ✅ 200 application/x-mpegurl 217B |
 | Live FM 1072 | malayalam | ✅ 200 audio/aac 16384B |
 | Luminous FM | malayalam | ✅ 200 audio/mpeg 16384B |
 | Mala90 | malayalam | ✅ 200 audio/mpeg 16384B |
@@ -84,7 +84,7 @@ All checked: 176 of 183.
 | Radio Delhi | malayalam | ✅ 200 audio/mpeg 16384B |
 | Radio Islam | malayalam | ✅ 200 audio/mpeg 16384B |
 | Radio Keralam | malayalam | ✅ 200 audio/aac 16384B |
-| Radio Kochi | malayalam | ✅ 200 application/x-mpegurl 202B |
+| Radio Kochi | malayalam | ✅ 200 application/x-mpegurl 205B |
 | Radio Lemon New Zealand | malayalam | ✅ 200 audio/aac 16384B |
 | Radio Lime | malayalam | ✅ 200 audio/mpeg 16384B |
 | Radio Macfast 90.4 | malayalam | ✅ 200 audio/mpeg 16384B |
@@ -110,7 +110,7 @@ All checked: 176 of 183.
 | Shaiva Lahari | malayalam | ✅ 200 audio/mpeg 16384B |
 | Suno Bahrain | malayalam | ✅ 200 audio/mpeg 16384B |
 | Tirur Radio | malayalam | ✅ 200 audio/mpeg 16384B |
-| Vividh Bharati Malayalam | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
+| Vividh Bharati Malayalam | malayalam | ✅ 200 application/vnd.apple.mpegurl 371B |
 | Vividh Bharati Thiruvananthapuram | malayalam | ✅ 200 application/vnd.apple.mpegurl 93B |
 | World to World | malayalam | ✅ 200 audio/aac 16384B |
 | Tamil Sun FM | tamil | ❌ BadStatusLine: ICY 200 OK
