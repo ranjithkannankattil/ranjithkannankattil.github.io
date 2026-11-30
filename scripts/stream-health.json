@@ -76,7 +76,6 @@
     "luganda:foundation-of-truth-radio": 84,
     "malay:myfriends-station": 42,
     "malayalam:air-akashvani-malayalam": 25,
-    "malayalam:airdevikulam": 1,
     "malayalam:greenradio": 84,
     "malayalam:keralafm": 84,
     "malayalam:mazhavilfm": 84,
@@ -1825,11 +1824,6 @@
     "since": "2026-11-29"
   },
   "https://radio.wavespb.com/live/deae7120a205bfff/deae7120a205bfff.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-11-29"
-  },
-  "https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
     "since": "2026-11-29"
