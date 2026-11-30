@@ -81,7 +81,6 @@
     "malayalam:keralafm": 84,
     "malayalam:mazhavilfm": 84,
     "malayalam:menorahradio": 84,
-    "malayalam:myradio90fm": 1,
     "malayalam:njanmalayalibhakthi": 84,
     "malayalam:omrradio": 84,
     "malayalam:quranradiomalayalam": 84,
@@ -1469,11 +1468,6 @@
     "fails": 69,
     "last_reason": "HTTP 404, 16 bytes",
     "since": "2026-10-29"
-  },
-  "https://cast1.my-control-panel.com/proxy/myradio90fm/stream": {
-    "fails": 1,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-11-29"
   },
   "https://cast3.asurahosting.com/proxy/myfriend/stream": {
     "fails": 42,
