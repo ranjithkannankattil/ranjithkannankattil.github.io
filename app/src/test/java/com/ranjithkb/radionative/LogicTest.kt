@@ -698,5 +698,22 @@ class LogicTest {
         assertFalse(MainActivity.shouldAutoPlay(true, false, true, android.content.Intent.ACTION_VIEW))   // opened by a link
         assertFalse(MainActivity.shouldAutoPlay(true, false, false, "velvet.alarm")) // an alarm opened it
     }
+
+    /** 2.9.0 crashed when casting stopped (Play crash report, 28 Nov 2026): the speaker's copy of a station had no
+     *  stream address. Back on the phone every station must have one again, and none may be left without. */
+    @Test fun stations_come_back_from_the_speaker_playable() {
+        val phone = androidx.media3.common.MediaItem.Builder().setMediaId("st|malayalam:radiomango")
+            .setRequestMetadata(androidx.media3.common.MediaItem.RequestMetadata.Builder()
+                .setMediaUri(android.net.Uri.parse("https://example.com/mango.mp3")).build()).build()
+        val fromSpeaker = androidx.media3.common.MediaItem.Builder().setMediaId("st|malayalam:radiomango").build()   // no address
+        val back = Cast.forPhone(fromSpeaker) { if (it == "st|malayalam:radiomango") phone else null }
+        assertNotNull(back); assertEquals("https://example.com/mango.mp3", back!!.localConfiguration?.uri.toString())
+        assertNull("the phone's player isn't told it's a cast stream", back.localConfiguration?.mimeType)
+        assertNull("a station the phone can't rebuild is left out", Cast.forPhone(
+            androidx.media3.common.MediaItem.Builder().setMediaId("st|x:unknown").build()) { null })
+        // going to the speaker every station is told its stream type
+        val toSpeaker = Cast.forCast(back)
+        assertEquals(androidx.media3.common.MimeTypes.AUDIO_MPEG, toSpeaker.localConfiguration?.mimeType)
+    }
 }
 

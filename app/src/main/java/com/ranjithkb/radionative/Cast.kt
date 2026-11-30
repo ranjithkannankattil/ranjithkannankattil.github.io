@@ -49,6 +49,17 @@ object Cast {
         }
     }
 
+    /** Back from a TV / speaker: rebuild a station for the phone's player from what the phone knows ([lookup] by id),
+     *  because the speaker's copy has lost its stream address (the 2.9.0 crash, 28 Nov 2026). null if it can't. */
+    fun forPhone(item: MediaItem, lookup: (String) -> MediaItem?): MediaItem? {
+        val k = lookup(item.mediaId)
+        val uri = item.localConfiguration?.uri ?: item.requestMetadata.mediaUri ?: k?.requestMetadata?.mediaUri
+            ?: k?.localConfiguration?.uri
+            ?: item.mediaMetadata.extras?.getStringArrayList("streams")?.firstOrNull()?.let(android.net.Uri::parse)
+            ?: return null
+        return (k ?: item).buildUpon().setUri(uri).setMimeType(null).build()
+    }
+
     /** The cast receiver needs to be told what kind of stream it is. */
     fun forCast(item: MediaItem): MediaItem {
         val uri = item.localConfiguration?.uri ?: item.requestMetadata.mediaUri ?: return item

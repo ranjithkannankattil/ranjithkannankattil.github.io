@@ -311,13 +311,33 @@ class PlaybackService : MediaLibraryService() {
             val at = from.currentMediaItemIndex.coerceAtLeast(0)
             val lo = if (toCast) (at - 50).coerceAtLeast(0) else 0
             val hi = if (toCast) (at + 50).coerceAtMost(n) else n
+            // Coming back from a TV / speaker, the speaker's copies have lost their stream address, and the phone's
+            // player crashed on them (Play crash report, 2.9.0: "switchTo … NullPointerException", 28 Nov 2026).
+            // Each one is rebuilt from what the phone knows about that station; any it can't rebuild is left out.
             val items = (lo until hi).map { from.getMediaItemAt(it) }
-                .map { if (toCast) Cast.forCast(it) else it.buildUpon().setMimeType(null).build() }
+                .mapNotNull { if (toCast) Cast.forCast(it) else forPhone(it) }
             val play = toCast && from.playWhenReady
+            val cur = from.getMediaItemAt(at).mediaId
             from.stop()
-            target.setMediaItems(items, at - lo, C.TIME_UNSET); target.prepare(); target.playWhenReady = play
+            if (items.isNotEmpty()) {
+                val start = items.indexOfFirst { it.mediaId == cur }.takeIf { it >= 0 } ?: (at - lo).coerceIn(0, items.size - 1)
+                target.setMediaItems(items, start, C.TIME_UNSET); target.prepare(); target.playWhenReady = play
+            }
         }
         session.player = target
+    }
+
+    /** A station as the phone's player needs it: its stream address and details, from what the phone already knows
+     *  (the speaker's copy of an item has lost them). null if the station can't be rebuilt. */
+    private fun forPhone(it: MediaItem): MediaItem? = Cast.forPhone(it) { id -> known[plainId(id)] ?: known[id] }
+
+    /** While casting, stations picked on the phone must be told their stream type for the speaker (and a long list
+     *  is cut to the 100 around the station, as when casting starts); otherwise the speaker ignored them (28 Nov 2026). */
+    private fun casting() = session.player !== local
+    private fun forSpeaker(r: MediaSession.MediaItemsWithStartPosition): MediaSession.MediaItemsWithStartPosition {
+        if (!casting()) return r
+        val at = r.startIndex.coerceAtLeast(0); val lo = (at - 50).coerceAtLeast(0); val hi = (at + 50).coerceAtMost(r.mediaItems.size)
+        return MediaSession.MediaItemsWithStartPosition(r.mediaItems.subList(lo, hi).map(Cast::forCast), at - lo, r.startPositionMs)
     }
 
     /** Close (✕ while paused): stop, clear the list and remove the notification. The last station is kept for resuming. */
@@ -679,9 +699,10 @@ class PlaybackService : MediaLibraryService() {
                 val list = ids?.mapNotNull { id -> known[id]?.let { k -> k.buildUpon().setUri(k.requestMetadata.mediaUri).build() } }
                 val at = list?.indexOfFirst { it.mediaId == plain } ?: -1
                 if (list != null && list.size > 1 && at >= 0)
-                    return Futures.immediateFuture(MediaSession.MediaItemsWithStartPosition(list, at, C.TIME_UNSET))
+                    return Futures.immediateFuture(forSpeaker(MediaSession.MediaItemsWithStartPosition(list, at, C.TIME_UNSET)))
             }
-            return super.onSetMediaItems(s, c, items, startIndex, startPositionMs)
+            return com.google.common.util.concurrent.Futures.transform(super.onSetMediaItems(s, c, items, startIndex, startPositionMs),
+                { forSpeaker(it!!) }, com.google.common.util.concurrent.MoreExecutors.directExecutor())
         }
 
         // Items from the phone app / Android Auto arrive without their stream address: restore it.
