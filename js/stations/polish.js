@@ -247,7 +247,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      0
+      128
     ]
   },
   {
@@ -268,7 +268,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.24dubstep.pl/radio/8000/mp3_normal"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "zote-przeboje-poznan",
@@ -321,7 +323,9 @@ window.STATIONS = [
     "streams": [
       "https://an01.cdn.eurozet.pl/ANTCLA.mp3?redirected=01"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "4music",
@@ -385,7 +389,9 @@ window.STATIONS = [
     "streams": [
       "https://ml01.cdn.eurozet.pl/mel-ktw.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-rmf24-pl",
@@ -748,7 +754,9 @@ window.STATIONS = [
       "https://zt02.cdn.eurozet.pl/ZET090.mp3"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rmf-classic-rock",
@@ -794,7 +802,9 @@ window.STATIONS = [
       "https://pl01.cdn.eurozet.pl/ZETDAN.mp3"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rmf-maxx-poznan",
@@ -876,7 +886,9 @@ window.STATIONS = [
       "https://ml02.cdn.eurozet.pl/MELHDN.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "bounce",
@@ -946,7 +958,9 @@ window.STATIONS = [
       "https://an01.cdn.eurozet.pl/ant-kat.mp3"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-disco-party-disco-impreza",
@@ -980,7 +994,9 @@ window.STATIONS = [
       "https://pl01.cdn.eurozet.pl/pla-net.mp3"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-7-poland",
@@ -1038,7 +1054,9 @@ window.STATIONS = [
       "https://an02.cdn.eurozet.pl/ANTGRE.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "meloradio-poznan",
@@ -1048,7 +1066,9 @@ window.STATIONS = [
       "https://ml03.cdn.eurozet.pl/mel-poz.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "polskie-radio-1030-chicago-wnvr",
@@ -1203,7 +1223,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1226,7 +1246,9 @@ window.STATIONS = [
       "https://ml02.cdn.eurozet.pl/mel-opl.mp3"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-eska-starachowice",
@@ -1293,7 +1315,9 @@ window.STATIONS = [
       "https://ml02.cdn.eurozet.pl/mel-wro.mp3"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-elka-leszno",
@@ -1411,7 +1435,9 @@ window.STATIONS = [
       "https://ch01.cdn.eurozet.pl/CHILAD.mp3?t=1709721264195?redirected=01"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radioff",
@@ -1738,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

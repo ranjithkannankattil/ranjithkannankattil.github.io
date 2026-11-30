@@ -239,9 +239,7 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -335,8 +333,9 @@ window.STATIONS = [
       "https://eu4.fastcast4u.com/proxy/makiemaxradio?mp=/1"
     ],
     "added": "2026-10-23",
-    "offline": true,
-    "hidden": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-ssese-101-9-fm",
@@ -459,4 +458,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

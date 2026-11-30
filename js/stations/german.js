@@ -463,7 +463,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.bigfm.de/deutschland/mp3-128/radio-browser"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "orf-hitradio-o3",
@@ -1288,9 +1291,7 @@ window.STATIONS = [
       "https://s35.derstream.net/100austria.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "wdr-4-rhein-und-ruhr",
@@ -1387,7 +1388,7 @@ window.STATIONS = [
     "added": "2026-11-03",
     "br": [
       64,
-      0
+      128
     ]
   },
   {
@@ -1787,4 +1788,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

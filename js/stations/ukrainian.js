@@ -129,6 +129,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.mediaonline.net.ua/nrj320"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -204,9 +207,7 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "24-breaking-live",
@@ -390,9 +391,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.mediaonline.net.ua/chillout320"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -411,9 +409,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://cast.mediaonline.net.ua/prmfm320"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -867,9 +862,7 @@ window.STATIONS = [
       "https://sv5.golosmira.com/radio/8020/rgm.mp3"
     ],
     "added": "2026-10-28",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-social-net-ua",
@@ -1369,9 +1362,7 @@ window.STATIONS = [
       "https://stream.blits-fm.ua/stream64"
     ],
     "added": "2026-11-04",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "happy-radio",
@@ -1429,9 +1420,7 @@ window.STATIONS = [
       "https://ipradio.net:8443/radiosmak"
     ],
     "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-druzi",
@@ -1506,4 +1495,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

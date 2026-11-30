@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -709,7 +709,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s6f04f551c/listen"
     ],
-    "added": "2026-11-29"
+    "added": "2026-11-29",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

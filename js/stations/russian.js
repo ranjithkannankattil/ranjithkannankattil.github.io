@@ -599,9 +599,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/52"
     ],
     "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "95-6-fm",
@@ -624,7 +622,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -845,9 +843,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "russian-chinese-music-radio",
@@ -1235,9 +1231,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/161"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-36",
@@ -1329,7 +1323,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      96
+      64
     ]
   },
   {
@@ -1687,4 +1681,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

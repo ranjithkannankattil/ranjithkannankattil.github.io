@@ -51,12 +51,12 @@ window.STATIONS = [
     "name": "RTL 102.5",
     "category": "music",
     "streams": [
-      "https://stream.rcast.net/210096",
-      "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8"
+      "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8",
+      "https://stream.rcast.net/210096"
     ],
     "br": [
-      256,
-      192
+      192,
+      0
     ]
   },
   {
@@ -417,7 +417,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1081,7 +1081,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      128
+      88
     ]
   },
   {
@@ -1177,7 +1177,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1736,7 +1736,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      66
+      67
     ]
   },
   {
@@ -1764,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

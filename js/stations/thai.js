@@ -249,7 +249,7 @@ window.STATIONS = [
       "https://radio10.plathong.net/7590/;stream.mp3"
     ],
     "br": [
-      160
+      192
     ]
   },
   {
@@ -351,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2445
+      2437
     ]
   },
   {
@@ -397,7 +397,9 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -420,7 +422,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      174
+      160
     ]
   },
   {
@@ -484,4 +486,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

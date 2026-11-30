@@ -118,9 +118,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -412,4 +409,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

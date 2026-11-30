@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      71
+      67
     ]
   },
   {
@@ -847,6 +847,24 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "paskong-pinoy-radio",
+    "name": "Paskong Pinoy Radio",
+    "category": "music",
+    "streams": [
+      "https://77-216-152-19.sslip.io/listen/paskong_pinoy/radio.mp3"
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "id": "paskong-pinoy-tv",
+    "name": "Paskong Pinoy TV",
+    "category": "music",
+    "streams": [
+      "https://tv.77-216-152-19.sslip.io/public/1/live/stream.m3u8"
+    ],
+    "added": "2026-11-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

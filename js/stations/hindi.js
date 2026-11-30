@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://carol.epichosts.co.uk:8570/;"
     ],
     "br": [
-      48
+      64
     ]
   },
   {
@@ -699,7 +699,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -963,7 +963,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1322,7 +1322,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      130
+      129
     ]
   },
   {
@@ -1439,7 +1439,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -1688,9 +1688,7 @@ window.STATIONS = [
       "https://usa1.fastcast4u.com/proxy/qrekthei?mp=/1"
     ],
     "added": "2026-11-09",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "bollywood-neha-kakkar",
@@ -1774,4 +1772,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

@@ -282,7 +282,7 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1204,7 +1204,8 @@ window.STATIONS = [
     "where": "New Zealand",
     "br": [
       64
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "101-fm-logan-101-1-fm",
@@ -1879,4 +1880,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

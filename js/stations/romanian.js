@@ -1502,10 +1502,7 @@ window.STATIONS = [
     "streams": [
       "https://s3.radio.co/s1492c0564/listen"
     ],
-    "added": "2026-11-06",
-    "br": [
-      320
-    ]
+    "added": "2026-11-06"
   },
   {
     "id": "radio-rfi-moldova",
@@ -1760,4 +1757,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

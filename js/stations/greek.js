@@ -608,7 +608,9 @@ window.STATIONS = [
       "https://netradio.live24.gr/athensdeejay"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "trito-live",
@@ -1350,9 +1352,7 @@ window.STATIONS = [
       "https://stream.crete.ovh:8443/1"
     ],
     "added": "2026-11-03",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "d-code-96-2",
@@ -1759,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

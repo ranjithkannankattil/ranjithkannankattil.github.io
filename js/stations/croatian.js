@@ -993,7 +993,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      128
+      170
     ]
   },
   {
@@ -1075,7 +1075,10 @@ window.STATIONS = [
     "streams": [
       "https://live.sjeverni.fm/radio/8000/radio.mp3?utm_source=chatgpt.com"
     ],
-    "added": "2026-11-29"
+    "added": "2026-11-29",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";

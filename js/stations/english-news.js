@@ -1397,7 +1397,8 @@ window.STATIONS = [
     "where": "New Zealand",
     "br": [
       64
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "2gb-sydney-873-am",
@@ -1585,7 +1586,7 @@ window.STATIONS = [
     "added": "2026-11-09",
     "where": "Uganda",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1897,4 +1898,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-29T21:56Z";
+window.STATIONS_CHECKED = "2026-11-30T09:33Z";
