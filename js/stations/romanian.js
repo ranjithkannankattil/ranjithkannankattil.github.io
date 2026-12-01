@@ -136,7 +136,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -408,9 +408,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://live.radioclasic.com/listen/radio_clasic_relax/live.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -538,10 +535,7 @@ window.STATIONS = [
     "streams": [
       "https://asculta.muzicaok.de:8002/stream"
     ],
-    "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "radio-liberty-muzica-romaneasca-bucurest",
@@ -619,10 +613,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radioclasic.com/listen/radio_clasic_rnb/live.mp3"
     ],
-    "added": "2026-10-25",
-    "br": [
-      256
-    ]
+    "added": "2026-10-25"
   },
   {
     "id": "romania-antena-satelor",
@@ -727,10 +718,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radioclasic.com/listen/radio_clasic_popular/live.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "kiss-fm-chisinau",
@@ -1502,7 +1490,10 @@ window.STATIONS = [
     "streams": [
       "https://s3.radio.co/s1492c0564/listen"
     ],
-    "added": "2026-11-06"
+    "added": "2026-11-06",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-rfi-moldova",
@@ -1757,4 +1748,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

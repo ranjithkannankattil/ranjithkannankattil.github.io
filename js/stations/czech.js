@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3066
+      3167
     ]
   },
   {
@@ -1067,7 +1067,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3370
+      3467
     ]
   },
   {
@@ -1512,9 +1512,7 @@ window.STATIONS = [
       "https://s49.myradiostream.com/8142/listen.mp3"
     ],
     "added": "2026-11-06",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "hitradio-contact",
@@ -1673,4 +1671,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

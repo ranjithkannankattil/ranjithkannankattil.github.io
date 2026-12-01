@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -665,12 +665,14 @@ window.STATIONS = [
     "name": "CBC Radio One - Toronto, ON",
     "category": "canada",
     "streams": [
+      "https://26183.live.streamtheworld.com/CBLAFM_CBC_SC",
       "https://17813.live.streamtheworld.com/CBLAFM_CBC_SC"
     ],
     "added": "2026-10-28",
     "where": "Canada",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -941,7 +943,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1213,7 +1215,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "Qatar",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -1397,8 +1399,7 @@ window.STATIONS = [
     "where": "New Zealand",
     "br": [
       64
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "2gb-sydney-873-am",
@@ -1686,9 +1687,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "where": "Canada",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "105fm",
@@ -1739,7 +1738,7 @@ window.STATIONS = [
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1898,4 +1897,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

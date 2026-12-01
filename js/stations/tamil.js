@@ -346,9 +346,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://psrlive4.listenon.in/mohan?station=mohanradio"
-    ],
-    "br": [
-      48
     ]
   },
   {
@@ -480,9 +477,7 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_SUNO_TAMIL_S01.mp3"
     ],
     "added": "2026-10-22",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "tamil-amuthu-bakthi-radio",
@@ -1743,4 +1738,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

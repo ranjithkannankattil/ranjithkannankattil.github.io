@@ -122,7 +122,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/6gv76f1xruquv"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -382,9 +382,7 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "adoro-flashback",
@@ -734,12 +732,10 @@ window.STATIONS = [
     "name": "Rádio Bandeirantes 90.9 FM",
     "category": "news",
     "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC",
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8?dist=radios.com.br"
     ],
-    "added": "2026-10-25",
-    "br": [
-      64
-    ]
+    "added": "2026-10-25"
   },
   {
     "id": "radio-tmc-100-1-fm",
@@ -992,7 +988,8 @@ window.STATIONS = [
       "https://www.appradio.app:8010//live"
     ],
     "added": "2026-10-29",
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "radio-grenal",
@@ -1698,7 +1695,9 @@ window.STATIONS = [
       "https://27393.live.streamtheworld.com:443/ATL_FLO.mp3"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "lightness-of-rock",
@@ -1761,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

@@ -755,7 +755,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      51
+      52
     ]
   },
   {
@@ -1362,10 +1362,7 @@ window.STATIONS = [
     "streams": [
       "https://a.tunzilla.com/http://onairnow.ddns.net:8000/chinese.mp3"
     ],
-    "added": "2026-11-06",
-    "br": [
-      320
-    ]
+    "added": "2026-11-06"
   },
   {
     "id": "fm-24",
@@ -1570,7 +1567,9 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/4581/64k.mp3"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "971-fm97-1",
@@ -1597,4 +1596,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

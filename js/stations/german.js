@@ -537,7 +537,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      192
+      256
     ]
   },
   {
@@ -1103,7 +1103,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      320
+      192
     ]
   },
   {
@@ -1291,7 +1291,9 @@ window.STATIONS = [
       "https://s35.derstream.net/100austria.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "wdr-4-rhein-und-ruhr",
@@ -1788,4 +1790,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

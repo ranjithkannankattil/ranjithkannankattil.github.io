@@ -211,7 +211,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/dghp9excl67vv"
     ],
     "br": [
-      112
+      128
     ]
   },
   {
@@ -385,9 +385,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.spacefm.ee/live"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -507,9 +504,7 @@ window.STATIONS = [
       "https://sc2.flamebox.org/bigfm-hd"
     ],
     "added": "2026-10-22",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "nrj-estonia",
@@ -695,4 +690,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

@@ -99,9 +99,7 @@ window.STATIONS = [
     "streams": [
       "https://102.livecdn.biz/102fm_aac"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radios-100fm",
@@ -636,4 +634,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

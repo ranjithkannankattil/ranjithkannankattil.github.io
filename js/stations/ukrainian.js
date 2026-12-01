@@ -207,7 +207,9 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "24-breaking-live",
@@ -391,6 +393,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.mediaonline.net.ua/chillout320"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -409,6 +414,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://cast.mediaonline.net.ua/prmfm320"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -1088,7 +1096,9 @@ window.STATIONS = [
       "https://cast.brg.ua/businessradio_main_public_mp3_hq"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "west-pole",
@@ -1362,7 +1372,9 @@ window.STATIONS = [
       "https://stream.blits-fm.ua/stream64"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "happy-radio",
@@ -1384,9 +1396,7 @@ window.STATIONS = [
       "https://online-novodnistrovsk.pp.ua:8443/playHD"
     ],
     "added": "2026-11-05",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "station-30",
@@ -1420,7 +1430,9 @@ window.STATIONS = [
       "https://ipradio.net:8443/radiosmak"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-druzi",
@@ -1493,6 +1505,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "fm-11",
+    "name": "Балта FM",
+    "category": "news",
+    "streams": [
+      "https://podilske.com:8013/online"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

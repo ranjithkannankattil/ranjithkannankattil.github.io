@@ -64,7 +64,9 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "badrock-hard-heavy",
@@ -872,7 +874,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      71
+      70
     ]
   },
   {
@@ -1026,7 +1028,10 @@ window.STATIONS = [
     "streams": [
       "https://streamer2.atlantis.bg:8443/zrocknew"
     ],
-    "added": "2026-11-30"
+    "added": "2026-11-30",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

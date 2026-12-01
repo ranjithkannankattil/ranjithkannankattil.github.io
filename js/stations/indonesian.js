@@ -41,9 +41,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.denger.in/"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -303,7 +300,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/wvq442iwm6ztv"
     ],
     "br": [
-      112
+      96
     ]
   },
   {
@@ -1135,10 +1132,7 @@ window.STATIONS = [
     "streams": [
       "https://stream-node0.rri.co.id/streaming/17/9017/rrijogjapro4.mp3"
     ],
-    "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "elpas-radio",
@@ -1302,10 +1296,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radiostream.id/listen/radiontalagewang/live"
     ],
-    "added": "2026-11-04",
-    "br": [
-      128
-    ]
+    "added": "2026-11-04"
   },
   {
     "id": "rri-pro-1-jakarta",
@@ -1508,7 +1499,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      44
+      43
     ]
   },
   {
@@ -1635,10 +1626,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.itmi.or.id:8190/radio"
     ],
-    "added": "2026-11-08",
-    "br": [
-      48
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "harley-radio-show",
@@ -1717,10 +1705,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiokita.my.id/listen/radiokita/radiokita"
     ],
-    "added": "2026-11-24",
-    "br": [
-      96
-    ]
+    "added": "2026-11-24"
   },
   {
     "id": "bellasalam-87-6-fm-tasikmalaya",
@@ -1729,10 +1714,7 @@ window.STATIONS = [
     "streams": [
       "https://listen.bellasalamfm.com/listen/radiobellasalam/live"
     ],
-    "added": "2026-11-25",
-    "br": [
-      128
-    ]
+    "added": "2026-11-25"
   },
   {
     "id": "delta-99-2-fm-makassar",
@@ -1742,7 +1724,9 @@ window.STATIONS = [
       "https://stream.radioalikhwan.com/listen/delta_fm_makassar/hd"
     ],
     "added": "2026-11-25",
-    "offline": true
+    "br": [
+      32
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

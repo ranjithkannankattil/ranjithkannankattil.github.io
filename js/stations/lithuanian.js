@@ -226,7 +226,7 @@ window.STATIONS = [
       "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8"
     ],
     "br": [
-      90
+      89
     ]
   },
   {
@@ -335,10 +335,7 @@ window.STATIONS = [
     "streams": [
       "https://live.leproradio.com/rocks.ogg"
     ],
-    "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "added": "2026-10-31"
   },
   {
     "id": "criminal-tribe",
@@ -347,10 +344,7 @@ window.STATIONS = [
     "streams": [
       "https://live.leproradio.com/criminal.ogg"
     ],
-    "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "added": "2026-10-31"
   },
   {
     "id": "mrpl-classics",
@@ -377,4 +371,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

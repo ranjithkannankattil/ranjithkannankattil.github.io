@@ -294,7 +294,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/0tpy1h0kxtzuv"
     ],
     "br": [
-      96
+      80
     ]
   },
   {
@@ -580,10 +580,7 @@ window.STATIONS = [
     "streams": [
       "https://alifalifjobs.com/radio/8000/AlifAlifLive.mp3"
     ],
-    "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "skyrock-casablanca",
@@ -774,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      96
+      64
     ]
   },
   {
@@ -1098,9 +1095,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/r6eprdta6nhvv"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "hala-fm",
@@ -1277,10 +1272,7 @@ window.STATIONS = [
     "streams": [
       "https://webradio3.tda.dz:8001/Setif_64K.mp3"
     ],
-    "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "constantine",
@@ -1769,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

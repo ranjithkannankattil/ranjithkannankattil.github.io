@@ -53,10 +53,7 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SUNO917_SC",
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SUNO917.mp3"
     ],
-    "br": [
-      128,
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radiosunobahrain",
@@ -207,7 +204,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
     ],
     "br": [
-      95
+      94
     ]
   },
   {
@@ -1560,4 +1557,4 @@ window.STATIONS = [
     "hidden": true
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

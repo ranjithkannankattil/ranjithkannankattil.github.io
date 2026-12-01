@@ -326,9 +326,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -351,7 +348,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2437
+      2557
     ]
   },
   {
@@ -482,8 +479,35 @@ window.STATIONS = [
     ],
     "added": "2026-11-13",
     "br": [
-      48
+      52
     ]
+  },
+  {
+    "id": "green-wave-106-5",
+    "name": "Green Wave 106.5",
+    "category": "music",
+    "streams": [
+      "https://atimehd2.smartclick.co.th/greenwave/hls/greenwave.m3u8"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "met-107",
+    "name": "MET 107",
+    "category": "music",
+    "streams": [
+      "https://play-fm107.mcot.net/fm107/fm107.m3u8"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "fm-95",
+    "name": "FM 95 ลูกทุ่งมหานคร",
+    "category": "music",
+    "streams": [
+      "https://play-fm95.mcot.net/fm95/fm95.m3u8"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

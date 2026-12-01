@@ -633,7 +633,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      80
+      96
     ]
   },
   {
@@ -860,9 +860,7 @@ window.STATIONS = [
       "https://mcp1.mydataknox.com:8010/stream"
     ],
     "added": "2026-11-01",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "hrt-radio-rijeka",
@@ -1081,4 +1079,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

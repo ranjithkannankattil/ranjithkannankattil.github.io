@@ -274,9 +274,7 @@ window.STATIONS = [
     "streams": [
       "https://directe.eixamplebarcelonaradio.com:8443/radioOnline"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "comboi-la-radio-de-la-terreta",
@@ -395,7 +393,9 @@ window.STATIONS = [
     "streams": [
       "https://enacast.com/radioarenysdemunt/streams/HD"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-murta",
@@ -890,4 +890,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

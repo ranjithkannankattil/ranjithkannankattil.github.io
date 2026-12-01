@@ -272,9 +272,7 @@ window.STATIONS = [
     "streams": [
       "https://play.primeradio.al/primeshqip"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radio-pendimi-live-kanali-1",
@@ -316,9 +314,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.iradio.pro/proxy/radiojehona?mp=/1"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "muze-radio",
@@ -746,6 +742,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radiobesa-doberdoll-gostivar-zurich",
+    "name": "RadioBesa - Doberdoll Gostivar Zurich",
+    "category": "music",
+    "streams": [
+      "https://stream.radiobesa.eu/listen/radiobesa/radio.mp3"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

@@ -77,7 +77,9 @@ window.STATIONS = [
     "streams": [
       "https://shoutcast.glwiz.com/RadioYAR.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "go",
@@ -302,6 +304,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "navahang-tv",
+    "name": "Navahang TV",
+    "category": "music",
+    "streams": [
+      "https://hls.navahang.live/hls/stream.m3u8"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

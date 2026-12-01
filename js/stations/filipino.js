@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      67
+      71
     ]
   },
   {
@@ -855,7 +855,10 @@ window.STATIONS = [
     "streams": [
       "https://77-216-152-19.sslip.io/listen/paskong_pinoy/radio.mp3"
     ],
-    "added": "2026-11-30"
+    "added": "2026-11-30",
+    "br": [
+      192
+    ]
   },
   {
     "id": "paskong-pinoy-tv",
@@ -867,4 +870,4 @@ window.STATIONS = [
     "added": "2026-11-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

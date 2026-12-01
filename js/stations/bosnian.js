@@ -41,6 +41,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.leftor.com/proxy/studiom2/stream"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -422,7 +425,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiogbg.se:8050/relay4"
     ],
-    "added": "2026-10-25"
+    "added": "2026-10-25",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-postaja-odzak",
@@ -545,4 +551,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

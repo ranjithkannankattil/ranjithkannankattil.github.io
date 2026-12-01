@@ -53,9 +53,7 @@ window.STATIONS = [
     "streams": [
       "https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8"
     ],
-    "br": [
-      138
-    ]
+    "offline": true
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -219,6 +217,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://rollfm.online/"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -676,6 +677,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "radio-suomirock",
+    "name": "Radio SuomiRock",
+    "category": "music",
+    "streams": [
+      "https://live-bauerfi.sharp-stream.com/fi_suomirock_128.mp3?direct=true"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

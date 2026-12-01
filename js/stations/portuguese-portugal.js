@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -95,7 +95,10 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80.mp3",
       "https://stream-icy.bauermedia.pt/m80.aac"
     ],
-    "offline": true
+    "br": [
+      128,
+      128
+    ]
   },
   {
     "id": "wonder-80-s",
@@ -127,9 +130,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      166
-    ],
-    "offline": true
+      175
+    ]
   },
   {
     "id": "m80-radio-ballads",
@@ -139,7 +141,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80ballads.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -211,6 +213,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://proic1.evspt.com/oxigenio_aac"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -232,7 +237,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -254,7 +259,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -273,14 +278,13 @@ window.STATIONS = [
     "name": "Antena 3",
     "category": "music",
     "streams": [
-      "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8",
-      "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8"
+      "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8",
+      "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      171,
-      171
-    ],
-    "offline": true
+      170,
+      170
+    ]
   },
   {
     "id": "golofm",
@@ -311,7 +315,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
-    "offline": true
+    "offline": true,
+    "br": [
+      175
+    ]
   },
   {
     "id": "cidade-fm-2",
@@ -321,7 +328,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -378,9 +385,8 @@ window.STATIONS = [
     ],
     "br": [
       262,
-      260
-    ],
-    "offline": true
+      259
+    ]
   },
   {
     "id": "rca-radio-clube-de-armamar",
@@ -469,7 +475,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      198
+      184
     ],
     "offline": true
   },
@@ -482,7 +488,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      186
+      185
     ]
   },
   {
@@ -566,7 +572,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      165
+      169
     ]
   },
   {
@@ -638,7 +644,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -746,7 +752,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -768,7 +774,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -792,7 +798,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -996,7 +1002,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      112
+      32
     ]
   },
   {
@@ -1164,7 +1170,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1248,7 +1254,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1358,7 +1364,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      256
+      320
     ]
   },
   {
@@ -1454,7 +1460,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      172
+      175
     ]
   },
   {
@@ -1567,7 +1573,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/9prct7k8h0hvv"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-metal-on-the-thrasher",
@@ -1602,9 +1610,8 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      175
-    ],
-    "offline": true
+      166
+    ]
   },
   {
     "id": "radio-quantica",
@@ -1651,7 +1658,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -1769,7 +1776,10 @@ window.STATIONS = [
     "streams": [
       "https://proic1.evspt.com/radar_mp3"
     ],
-    "added": "2026-11-09"
+    "added": "2026-11-09",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

@@ -150,6 +150,15 @@ window.STATIONS = [
       "https://audio-lss.vov.vn/live/vov4.m3u8"
     ],
     "added": "2026-11-26"
+  },
+  {
+    "id": "vov-giao-thong-me-kong-fm-90",
+    "name": "VOV Giao thông Mê Kông FM 90",
+    "category": "news",
+    "streams": [
+      "https://str.vov.gov.vn/vovlive/vovgtMeKong.sdp_aac/playlist.m3u8"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

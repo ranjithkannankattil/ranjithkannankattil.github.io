@@ -197,6 +197,33 @@ window.STATIONS = [
     "br": [
       24
     ]
+  },
+  {
+    "id": "era-fm",
+    "name": "ERA FM",
+    "category": "music",
+    "streams": [
+      "https://stream.rcs.revma.com/gs7xxfmbv4uvv"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "thr-gegar",
+    "name": "THR Gegar",
+    "category": "music",
+    "streams": [
+      "https://stream.rcs.revma.com/5k0z5ssbv4uvv"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "suria-fm",
+    "name": "Suria FM",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FM.mp3"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

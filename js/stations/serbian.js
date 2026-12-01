@@ -378,9 +378,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.iradio.pro/proxy/densomaniak?mp=/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "naxi-dance-radio",
@@ -686,9 +684,7 @@ window.STATIONS = [
       "https://stream.iradio.pro/proxy/radiobanja2?mp=/stream"
     ],
     "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "super-fm",
@@ -734,9 +730,7 @@ window.STATIONS = [
       "https://stream.iradio.pro/proxy/radioforca?mp=/stream"
     ],
     "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "jat-radio",
@@ -758,9 +752,7 @@ window.STATIONS = [
       "https://stream.iradio.pro/proxy/radiofruskagora?mp=/stream"
     ],
     "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "naxi-evergreen-radio",
@@ -1725,4 +1717,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

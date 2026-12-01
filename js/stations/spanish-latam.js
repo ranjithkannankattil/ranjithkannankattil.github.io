@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      66
+      67
     ]
   },
   {
@@ -450,7 +450,9 @@ window.STATIONS = [
       "https://27403.live.streamtheworld.com/BLURADIO_SC"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "caracol-radio-colombia",
@@ -535,7 +537,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       125,
-      192
+      0
     ]
   },
   {
@@ -736,7 +738,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -804,7 +806,9 @@ window.STATIONS = [
       "https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-la-romantica",
@@ -933,7 +937,9 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/BLUE_FM_100_7AAC.aac"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "pura-gracia-radio-wrpg-db",
@@ -994,7 +1000,7 @@ window.STATIONS = [
     "added": "2026-10-29",
     "br": [
       56,
-      0
+      56
     ]
   },
   {
@@ -1408,7 +1414,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      112
+      104
     ]
   },
   {
@@ -1491,7 +1497,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      32
+      48
     ]
   },
   {
@@ -1756,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

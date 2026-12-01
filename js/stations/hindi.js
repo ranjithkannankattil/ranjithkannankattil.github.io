@@ -903,7 +903,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      48
+      64
     ]
   },
   {
@@ -1118,9 +1118,7 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/OLIVE1063.mp3"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "bollywood-workout",
@@ -1556,9 +1554,7 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_OLIVE_RETRO_S03_SC"
     ],
     "added": "2026-11-07",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-terna-90-4-fm",
@@ -1628,9 +1624,7 @@ window.STATIONS = [
       "https://s6.citrus3.com:8396/stream"
     ],
     "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-hindi",
@@ -1688,7 +1682,9 @@ window.STATIONS = [
       "https://usa1.fastcast4u.com/proxy/qrekthei?mp=/1"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "bollywood-neha-kakkar",
@@ -1772,4 +1768,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";

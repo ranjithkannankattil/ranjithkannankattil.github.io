@@ -31,7 +31,9 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/angelfm"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "nhyira-104-5-fm",
@@ -196,9 +198,7 @@ window.STATIONS = [
     "streams": [
       "https://atlfm1005.radioca.st/stream?type=http&nocache=231"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "pentradio-100-1-fm",
@@ -539,7 +539,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      112
+      64
     ]
   },
   {
@@ -649,4 +649,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-11-30T09:33Z";
+window.STATIONS_CHECKED = "2026-12-01T04:40Z";
