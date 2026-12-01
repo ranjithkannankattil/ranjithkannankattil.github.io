@@ -660,6 +660,33 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "omh-our-music-history-since-1980",
+    "name": "OMH - Our Music History Since 1980",
+    "category": "music",
+    "streams": [
+      "https://stream.rcast.net/63684"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "fred-film-radio",
+    "name": "Fred Film Radio",
+    "category": "music",
+    "streams": [
+      "https://s10.webradio-hosting.com/proxy/fredradiolv/stream/"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "hmr-deluxe",
+    "name": "HMR Deluxe",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/rw1qqkuoxidvv"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

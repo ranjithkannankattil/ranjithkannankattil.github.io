@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      108
+      116
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      140
+      155
     ]
   },
   {
@@ -281,7 +281,10 @@ window.STATIONS = [
     "streams": [
       "https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      37
+    ]
   },
   {
     "id": "mbc-fm",
@@ -338,7 +341,10 @@ window.STATIONS = [
     "streams": [
       "https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      37
+    ]
   },
   {
     "id": "ebs-tv-kids",
@@ -350,7 +356,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1156
+      1155
     ]
   },
   {
@@ -363,7 +369,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1261
+      1264
     ]
   },
   {
@@ -376,7 +382,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1147
+      1112
     ]
   },
   {
@@ -388,7 +394,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      97
+      96
     ]
   },
   {
@@ -413,7 +419,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1142
+      1141
     ]
   },
   {
@@ -426,7 +432,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4435
+      4432
     ]
   },
   {
@@ -498,7 +504,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      637
+      627
     ]
   },
   {
@@ -626,7 +632,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1158
+      1111
     ]
   },
   {
@@ -639,7 +645,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1151
+      1110
     ]
   },
   {
@@ -661,7 +667,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1150
+      1110
     ]
   },
   {
@@ -762,7 +768,10 @@ window.STATIONS = [
     "streams": [
       "https://live.4uradios.com/4ukpop.mp3?provider=radiobrowser"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

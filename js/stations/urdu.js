@@ -360,9 +360,7 @@ window.STATIONS = [
       "https://mediaserv68.live-streams.nl:8067/stream"
     ],
     "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "power-radio-fm-99-islamabad",
@@ -412,4 +410,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

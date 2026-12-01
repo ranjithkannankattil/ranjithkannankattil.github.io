@@ -504,7 +504,9 @@ window.STATIONS = [
       "https://sc2.flamebox.org/bigfm-hd"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "nrj-estonia",
@@ -688,6 +690,24 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "raadio-4-er4",
+    "name": "Raadio 4 - ER4",
+    "category": "music",
+    "streams": [
+      "https://icecast.err.ee/raadio4madal.mp3"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "ring-fm",
+    "name": "Ring FM",
+    "category": "music",
+    "streams": [
+      "https://sc2.treraadio.ee/ringfm"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

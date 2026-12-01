@@ -645,7 +645,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      88
+      128
     ]
   },
   {
@@ -918,7 +918,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      130
+      129
     ]
   },
   {
@@ -1081,7 +1081,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      88
+      104
     ]
   },
   {
@@ -1177,7 +1177,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -1736,7 +1736,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      66
+      65
     ]
   },
   {
@@ -1764,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

@@ -382,7 +382,9 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "adoro-flashback",
@@ -735,7 +737,11 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC",
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8?dist=radios.com.br"
     ],
-    "added": "2026-10-25"
+    "added": "2026-10-25",
+    "br": [
+      0,
+      64
+    ]
   },
   {
     "id": "radio-tmc-100-1-fm",
@@ -882,7 +888,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10913/stream"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      128
+    ]
   },
   {
     "id": "lovetimes-romantic-music-hits",
@@ -988,8 +997,7 @@ window.STATIONS = [
       "https://www.appradio.app:8010//live"
     ],
     "added": "2026-10-29",
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "radio-grenal",
@@ -1589,10 +1597,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br/8300/stream/"
     ],
-    "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "added": "2026-11-07"
   },
   {
     "id": "gold-classic",
@@ -1760,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

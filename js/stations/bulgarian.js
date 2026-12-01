@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "badrock-hard-heavy",
@@ -179,7 +177,7 @@ window.STATIONS = [
       "https://lb-hls.cdn.bg/2032/fls/Kardzhali.stream/playlist.m3u8"
     ],
     "br": [
-      41
+      70
     ]
   },
   {
@@ -253,7 +251,7 @@ window.STATIONS = [
       "https://lb-hls.cdn.bg/2032/fls/Sofia.stream/playlist.m3u8"
     ],
     "br": [
-      41
+      141
     ]
   },
   {
@@ -318,7 +316,7 @@ window.STATIONS = [
       "https://lb-hls.cdn.bg/2032/fls/Plovdiv.stream/playlist.m3u8"
     ],
     "br": [
-      41
+      141
     ]
   },
   {
@@ -394,9 +392,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.sweetradio.online:8001/tvr"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "rila-folk",
@@ -619,7 +615,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      41
+      141
     ]
   },
   {
@@ -958,7 +954,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -1032,6 +1028,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "antenna-web-sofia",
+    "name": "Antenna Web Sofia",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/Antenna-Web-Sofia"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "berezka",
+    "name": "Berezka",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/568073/stream/627956"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "bg-metal-radio",
+    "name": "BG Metal Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/f9hky6qs6s8uv"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

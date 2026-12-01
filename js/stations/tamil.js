@@ -939,7 +939,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1165,7 +1165,10 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      48
+    ]
   },
   {
     "id": "kannadasan-radio",
@@ -1553,9 +1556,7 @@ window.STATIONS = [
       "https://stream.rcast.net/68750"
     ],
     "added": "2026-11-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "thiruneriya-thamizhosai",
@@ -1734,8 +1735,8 @@ window.STATIONS = [
     ],
     "added": "2026-11-09",
     "br": [
-      128
+      64
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

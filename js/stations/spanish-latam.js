@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://live.convoynetwork.com/stream"
     ],
     "br": [
-      64
+      72
     ]
   },
   {
@@ -203,9 +203,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s2.radio.co:80/s9ecef4f68/listen"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -216,7 +213,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      67
+      66
     ]
   },
   {
@@ -338,9 +335,7 @@ window.STATIONS = [
     "streams": [
       "https://chino.republicahosting.com:2316/live"
     ],
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "radio-veronica",
@@ -537,7 +532,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       125,
-      0
+      192
     ]
   },
   {
@@ -1762,4 +1757,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

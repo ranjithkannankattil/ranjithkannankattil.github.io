@@ -711,10 +711,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -736,9 +733,7 @@ window.STATIONS = [
       "https://gvamaudio.tail160f79.ts.net/stream"
     ],
     "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "99-5-dzyw-koolfm",
@@ -868,6 +863,15 @@ window.STATIONS = [
       "https://tv.77-216-152-19.sslip.io/public/1/live/stream.m3u8"
     ],
     "added": "2026-11-30"
+  },
+  {
+    "id": "hebigat-radio",
+    "name": "Hebigat Radio",
+    "category": "music",
+    "streams": [
+      "https://radio.didaskitchen.com/stream.flac"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

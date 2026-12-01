@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -713,6 +713,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "classic-80s-rock",
+    "name": "Classic 80s Rock",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/RP32_premium_96.aac"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "00-s-hits",
+    "name": "00's Hits",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "10-s-hits",
+    "name": "10's Hits",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/DK_HQ_RP13.aac"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      202
+      73
     ]
   },
   {
@@ -158,7 +158,10 @@ window.STATIONS = [
     "streams": [
       "https://str.vov.gov.vn/vovlive/vovgtMeKong.sdp_aac/playlist.m3u8"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      256
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

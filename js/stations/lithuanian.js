@@ -226,7 +226,7 @@ window.STATIONS = [
       "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8"
     ],
     "br": [
-      89
+      90
     ]
   },
   {
@@ -369,6 +369,24 @@ window.STATIONS = [
     "br": [
       256
     ]
+  },
+  {
+    "id": "positive-impact-radio",
+    "name": "Positive Impact Radio",
+    "category": "music",
+    "streams": [
+      "https://ec6.yesstreaming.net:1215/stream"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "power-hit",
+    "name": "Power Hit",
+    "category": "music",
+    "streams": [
+      "https://ice2.powerhitradio.lt/PHR_AAC"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

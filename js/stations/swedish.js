@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      172
+      112
     ]
   },
   {
@@ -279,9 +279,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.radio943.se/stream"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "p4-kalmar",
@@ -291,7 +289,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      98
+      88
     ]
   },
   {
@@ -321,7 +319,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      144
+      164
     ]
   },
   {
@@ -398,7 +396,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      128
+      32
     ]
   },
   {
@@ -523,7 +521,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      102
+      114
     ]
   },
   {
@@ -616,7 +614,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -685,7 +683,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      248
+      312
     ]
   },
   {
@@ -719,7 +717,37 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_mp3"
     ],
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "best-music-ever",
+    "name": "Best Music Ever",
+    "category": "music",
+    "streams": [
+      "https://s47.myradiostream.com:12196/listen.m4a"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "clubalicious",
+    "name": "Clubalicious",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/319832/stream/524243"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "reggaenord",
+    "name": "ReggaeNord",
+    "category": "music",
+    "streams": [
+      "https://a10.asurahosting.com:7700/radio.mp3"
+    ],
     "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

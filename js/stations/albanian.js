@@ -272,7 +272,9 @@ window.STATIONS = [
     "streams": [
       "https://play.primeradio.al/primeshqip"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-pendimi-live-kanali-1",
@@ -314,7 +316,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.iradio.pro/proxy/radiojehona?mp=/1"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "muze-radio",
@@ -481,9 +485,7 @@ window.STATIONS = [
       "https://radiocast.ch:8000/stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-dj-98-2",
@@ -750,7 +752,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiobesa.eu/listen/radiobesa/radio.mp3"
     ],
+    "added": "2026-12-01",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "albtimes-radio",
+    "name": "Albtimes Radio",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_SC"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "antenna-web-tirana",
+    "name": "Antenna Web Tirana",
+    "category": "music",
+    "streams": [
+      "https://albania.radioantennaweb.com/Tirana"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "arnisa-radio-hd",
+    "name": "Arnisa Radio HD",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/7vdpuvp57zhvv"
+    ],
     "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

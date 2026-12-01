@@ -163,7 +163,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/1908/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-bulbul",
@@ -206,4 +208,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

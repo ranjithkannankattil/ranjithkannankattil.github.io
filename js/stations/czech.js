@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3167
+      3208
     ]
   },
   {
@@ -1067,7 +1067,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3467
+      3350
     ]
   },
   {
@@ -1512,7 +1512,9 @@ window.STATIONS = [
       "https://s49.myradiostream.com/8142/listen.mp3"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "hitradio-contact",
@@ -1669,6 +1671,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "abradio-depeche-mode",
+    "name": "ABradio Depeche Mode",
+    "category": "music",
+    "streams": [
+      "https://ice4.abradio.cz/depeche128.mp3"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "ceske-radio-pasov",
+    "name": "České rádio pasov",
+    "category": "music",
+    "streams": [
+      "https://stream.laut.fm/ceske-radio-pasov"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "ab-radio-humor",
+    "name": "AB Radio Humor",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_HUMOR_128.mp3"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

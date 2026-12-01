@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      192,
+      191,
       128
     ]
   },
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      64
+      63
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -248,10 +248,6 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk7",
       "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
-    ],
-    "br": [
-      159,
-      192
     ]
   },
   {
@@ -361,7 +357,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -403,9 +399,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/folkemusikk"
-    ],
-    "br": [
-      159
     ]
   },
   {
@@ -504,10 +497,7 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk12"
     ],
-    "added": "2026-10-22",
-    "br": [
-      159
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "norsk-pop",
@@ -592,6 +582,33 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "1fm",
+    "name": "1FM",
+    "category": "music",
+    "streams": [
+      "https://lyd.1fm.no/1fm_hq"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "norea-pluss-radio",
+    "name": "Norea Pluss Radio",
+    "category": "devotional",
+    "streams": [
+      "https://audio.cloudrad.io/b4c9bc7a/live"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "icprm-radio-norway",
+    "name": "ICPRM RADIO Norway",
+    "category": "music",
+    "streams": [
+      "https://stream.zenolive.com/71be2x2429duv"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

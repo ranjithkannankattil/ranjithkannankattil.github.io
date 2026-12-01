@@ -75,9 +75,7 @@ window.STATIONS = [
     "streams": [
       "https://mirm.live/mir.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "pumpaj-radio",
@@ -633,7 +631,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -860,7 +858,9 @@ window.STATIONS = [
       "https://mcp1.mydataknox.com:8010/stream"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "hrt-radio-rijeka",
@@ -1077,6 +1077,33 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "alfa-bbr",
+    "name": "Alfa BBR",
+    "category": "music",
+    "streams": [
+      "https://ec2s.crolive.com.hr:2535/stream"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "balkanbeatz",
+    "name": "Balkanbeatz",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/719480/stream/785282"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "btb-radio",
+    "name": "BTB Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/u3zka7gtyhhvv"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

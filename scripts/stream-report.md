@@ -1,20 +1,20 @@
 # Radio stream check — 2026-12-01
 
-**5571 of 5778 stations playing.** 155 offline, 50 couldn't be checked, 82 hidden after 20+ failed checks in a row, 13 new stations added.
+**5579 of 5791 stations playing.** 160 offline, 50 couldn't be checked, 81 hidden after 20+ failed checks in a row, 50 new stations added.
 
 | Collection | Stations | Playing | Offline |
 |---|---|---|---|
 | English News | 152 | 150 | 2 |
 | English Talk | 151 | 150 | 1 |
 | English Music | 151 | 151 | 0 |
-| Malayalam | 141 | 118 | 23 |
-| Hindi | 151 | 144 | 7 |
-| Tamil | 151 | 143 | 8 |
-| Telugu | 24 | 24 | 0 |
-| Kannada | 20 | 19 | 1 |
+| Malayalam | 141 | 119 | 22 |
+| Hindi | 151 | 143 | 8 |
+| Tamil | 151 | 142 | 9 |
+| Telugu | 24 | 23 | 1 |
+| Kannada | 20 | 18 | 2 |
 | Bengali | 26 | 26 | 0 |
 | Punjabi | 39 | 38 | 1 |
-| Urdu | 36 | 35 | 1 |
+| Urdu | 36 | 34 | 2 |
 | Bhojpuri | 5 | 5 | 0 |
 | Odia | 6 | 6 | 0 |
 | Nepali | 15 | 14 | 1 |
@@ -22,7 +22,7 @@
 | Swahili | 40 | 39 | 1 |
 | Luganda | 35 | 34 | 1 |
 | Akan / Twi | 57 | 53 | 4 |
-| Chichewa | 37 | 35 | 2 |
+| Chichewa | 37 | 34 | 3 |
 | Yoruba, Hausa & Igbo | 20 | 19 | 1 |
 | Amharic & Tigrinya | 15 | 15 | 0 |
 | Bambara & Wolof | 12 | 12 | 0 |
@@ -33,48 +33,48 @@
 | French | 151 | 151 | 0 |
 | Korean | 67 | 58 | 9 |
 | Spanish (Spain) | 151 | 149 | 2 |
-| Spanish (Latin America) | 151 | 149 | 2 |
-| Portuguese (Brazil) | 152 | 150 | 2 |
-| Portuguese (Portugal) | 151 | 148 | 3 |
+| Spanish (Latin America) | 151 | 148 | 3 |
+| Portuguese (Brazil) | 152 | 152 | 0 |
+| Portuguese (Portugal) | 151 | 147 | 4 |
 | German | 151 | 151 | 0 |
 | Dutch | 151 | 151 | 0 |
 | Polish | 150 | 149 | 1 |
-| Greek | 151 | 147 | 4 |
-| Russian | 151 | 146 | 5 |
-| Ukrainian | 130 | 127 | 3 |
-| Romanian | 151 | 148 | 3 |
-| Hungarian | 135 | 133 | 2 |
-| Czech | 144 | 143 | 1 |
-| Slovak | 65 | 62 | 3 |
-| Serbian | 150 | 145 | 5 |
-| Croatian | 92 | 91 | 1 |
-| Bosnian | 48 | 48 | 0 |
-| Slovenian | 36 | 36 | 0 |
-| Bulgarian | 91 | 91 | 0 |
-| Albanian | 67 | 65 | 2 |
+| Greek | 151 | 148 | 3 |
+| Russian | 151 | 148 | 3 |
+| Ukrainian | 133 | 131 | 2 |
+| Romanian | 151 | 149 | 2 |
+| Hungarian | 138 | 136 | 2 |
+| Czech | 147 | 147 | 0 |
+| Slovak | 68 | 66 | 2 |
+| Serbian | 150 | 149 | 1 |
+| Croatian | 95 | 94 | 1 |
+| Bosnian | 50 | 50 | 0 |
+| Slovenian | 39 | 39 | 0 |
+| Bulgarian | 94 | 92 | 2 |
+| Albanian | 70 | 69 | 1 |
 | Macedonian | 27 | 27 | 0 |
-| Swedish | 64 | 61 | 3 |
-| Norwegian | 52 | 52 | 0 |
-| Danish | 62 | 62 | 0 |
-| Finnish | 61 | 59 | 2 |
-| Estonian | 63 | 58 | 5 |
-| Latvian | 60 | 50 | 10 |
-| Lithuanian | 34 | 34 | 0 |
-| Catalan | 78 | 76 | 2 |
+| Swedish | 67 | 63 | 4 |
+| Norwegian | 55 | 55 | 0 |
+| Danish | 65 | 65 | 0 |
+| Finnish | 64 | 63 | 1 |
+| Estonian | 65 | 61 | 4 |
+| Latvian | 63 | 53 | 10 |
+| Lithuanian | 36 | 36 | 0 |
+| Catalan | 81 | 80 | 1 |
 | Arabic | 151 | 148 | 3 |
 | Turkish | 151 | 146 | 5 |
 | Persian | 28 | 28 | 0 |
-| Hebrew | 56 | 55 | 1 |
+| Hebrew | 56 | 56 | 0 |
 | Kurdish | 26 | 25 | 1 |
-| Azerbaijani | 28 | 27 | 1 |
-| Kazakh | 19 | 17 | 2 |
-| Chinese (Mandarin) | 150 | 149 | 1 |
-| Cantonese | 77 | 74 | 3 |
+| Azerbaijani | 28 | 26 | 2 |
+| Kazakh | 19 | 18 | 1 |
+| Chinese (Mandarin) | 150 | 148 | 2 |
+| Cantonese | 77 | 72 | 5 |
 | Japanese | 90 | 88 | 2 |
-| Indonesian | 150 | 145 | 5 |
+| Indonesian | 150 | 139 | 11 |
 | Malay | 21 | 20 | 1 |
-| Filipino | 75 | 73 | 2 |
-| Thai | 46 | 46 | 0 |
+| Filipino | 76 | 72 | 4 |
+| Thai | 47 | 45 | 2 |
 | Vietnamese | 16 | 16 | 0 |
 | Sinhala | 22 | 22 | 0 |
 
@@ -83,7 +83,7 @@
 | Station | Why |
 |---|---|
 | English News · Bloomberg AM New York, NY | https://29314.live.streamtheworld.com/WBBRNYAAC_SC — HTTP 503 error page |
-| English News · CBC Radio One - Thunder Bay, ON | https://17813.live.streamtheworld.com/CBQTFM_CBC_SC — HTTP 503 error page |
+| English News · Star FM 95.5 Cebu | https://stream-146.zeno.fm/60cb36c29heuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MGNiMzZjMjloZXV2IiwiaG9zdCI6InN0cmVhbS0xNDYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6ImJMWEdONUVnUWFpUG1ETU1EeUhYX2ciLCJpYXQiOjE3NDE0MzA4NjIsImV4cCI6MTc0MTQzMDkyMn0.4qElo5I_0GF5A3aE5mUfF6T44wqKi0drur2zii2Q0KA — HTTP 503, 40 bytes; https://stream.zeno.fm/60cb36c29heuv — HTTP 503, 40 bytes |
 | English Talk · Glow 99.1 FM Akure | https://stream.zeno.fm/mwam2yirv1pvv — HTTP 401, 0 bytes |
 | Malayalam · Radio Suno | https://playerservices.streamtheworld.com/api/livestream-redirect/SUNO917_SC — HTTP 404 error page; https://playerservices.streamtheworld.com/api/livestream-redirect/SUNO917.mp3 — HTTP 404 error page |
 | Malayalam · Radio Lemon Bengaluru | https://live.sarrit.com:8070/radio.mp3 — HTTP 0, 0 bytes |
@@ -107,7 +107,7 @@
 | Malayalam · Quran Radio | https://server03.quran-uni.com:7029/stream — HTTP 0, 0 bytes |
 | Malayalam · Radio Ayyappa | https://stream.zeno.fm/rdcci38kky4vv — HTTP 401, 0 bytes |
 | Malayalam · Njan Malayali Bhakthi | https://stream.zeno.fm/w9kku8utuy8uv — HTTP 401, 0 bytes |
-| Malayalam · AIR Akashvani Malayalam | https://d3hrxqn1tritdh.cloudfront.net/6ff13de7ea9b53d7/6ff13de7ea9b53d7.m3u8 — playlist HTTP 404 |
+| Hindi · Aaj Tak News Radio | https://feeds.intoday.in/aajtak/api/master.m3u8 — playlist HTTP 403 |
 | Hindi · FM Gold Mumbai | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio007/hlspbaudio007_Auto.m3u8 — segment HTTP 404, 196 bytes |
 | Hindi · Vividh Bharti Mumbai | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8 — segment HTTP 404, 196 bytes |
 | Hindi · Radioolive | https://playerservices.streamtheworld.com/api/livestream-redirect/OLIVE1063.mp3 — HTTP 404 error page |
@@ -123,8 +123,12 @@
 | Tamil · Vaigai FM | https://cast1.my-control-panel.com/proxy/geethan3/stream — HTTP 404, 16 bytes |
 | Tamil · Thaalam Radio | https://thaalam.out.airtime.pro/thaalam_b — HTTP 404 error page |
 | Tamil · FM Gold Chennai | https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/chunklist.m3u8 — playlist HTTP 404 |
+| Tamil · Sstamilradio | https://stream.rcast.net/68750 — HTTP 302 error page |
+| Telugu · Akashvani Kothagudem | https://radio.wavespb.com/live/8416764ec0889597/8416764ec0889597.m3u8 — segment HTTP 206, 192 bytes |
 | Kannada · Radio Mirchi Bengaluru | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_SUNO_MELODY_S06.mp3 — HTTP 404 error page |
+| Kannada · Janadhwani Kannada | https://d3n2o48cmfppr2.cloudfront.net/svymradio.m3u8 — playlist HTTP 404 |
 | Punjabi · AIR Punjabi | https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8 — playlist HTTP 404; https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8 — playlist HTTP 404 |
+| Urdu · Radio Sangam | https://mediaserv68.live-streams.nl:8067/stream — HTTP 401, 0 bytes |
 | Urdu · Power Radio FM 99 Islamabad | https://isb.power99.live/stream — HTTP 401, 0 bytes |
 | Nepali · CIN Khabar | https://streaming.softnep.net:10996/;stream.nsv&type=mp3&volume=60 — HTTP 503 error page |
 | More Indian · FM Rainbow Mumbai (Marathi) | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio008/hlspbaudio008_Auto.m3u8 — segment HTTP 404, 196 bytes |
@@ -135,6 +139,7 @@
 | Akan / Twi · Kastle FM | https://stream.zeno.fm/evaq9ab4k0hvv — HTTP 404, 0 bytes |
 | Akan / Twi · Neat FM | https://atunwadigital.streamguys1.com/neatfm — HTTP 502, 0 bytes |
 | Chichewa · Angoni Radio | https://live.netradio.pro/listen/angoni/radio.mp3 — HTTP 502 error page |
+| Chichewa · Timveni Online | https://strw3.openstream.co/495 — HTTP 502, 0 bytes |
 | Chichewa · Tuntufye FM | https://stream.zeno.fm/ekhjwjjj0a0vv — HTTP 401, 0 bytes |
 | Yoruba, Hausa & Igbo · Glow 99.1 FM Akure | https://stream-176.zeno.fm/mwam2yirv1pvv — HTTP 401, 0 bytes; https://stream.zeno.fm/mwam2yirv1pvv — HTTP 401, 0 bytes |
 | Italian · Rai News 24 | https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8 — segment HTTP 404, 153 bytes |
@@ -151,53 +156,42 @@
 | Korean · CPBC | https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTU3OTc3NTEsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJhODE3ZWIyZi04YjgzLTRmYjgtYTRmMi02ZjAwOWU4MGIyNmQiLCJpYXQiOjE3OTU3NTQ1NTF9.A7Apo9rfFPTqj9XDGGhwK-EG_7tvIxVIJQT5rDsWeOo — playlist HTTP 403; https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTUzNjU3NDMsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJjYzE2MzQ0OS0wOGE4LTQ2NmYtOThmZi04NDQ3NjdhODk0NjgiLCJpYXQiOjE3OTUzMjI1NDN9._E6IAHLgDucVbQOKQ-SGlPlOcIqjAn8Z40mMwsYPzaM — playlist HTTP 403 |
 | Spanish (Spain) · 100 % SALSA | https://stm01.streammaximum.com:8194/; — HTTP 0, 0 bytes |
 | Spanish (Spain) · Rock FM Espana 128 | https://rockfm-cope.flumotion.com/chunks.m3u8 — playlist HTTP 404 |
+| Spanish (Latin America) · FM 90 Saladillo FM 90.7 | https://chino.republicahosting.com:2316/live — HTTP 404 error page |
 | Spanish (Latin America) · LOVE FM: All You Need Is... Love | https://mdstrm.com/audio/66a01759c5aa2b85d66b5933/live.m3u8 — playlist HTTP 400 |
 | Spanish (Latin America) · RADIO ACTIVA 89.7 FM ⚡ Hermosillo, Sonora | https://mdstrm.com/audio/66ad14f0917845e9b7570bf2/live.m3u8 — playlist HTTP 400 |
-| Portuguese (Brazil) · Rádio Bandeirantes - São Paulo | https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8 — playlist HTTP 302 |
-| Portuguese (Brazil) · 105 FM - SP | https://www.appradio.app:8010//live — HTTP 0, 0 bytes |
-| Portuguese (Portugal) · Antena 1 Madeira (Portugal) | https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8 — playlist HTTP 206 |
-| Portuguese (Portugal) · RDP Africa (Portugal) | https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8 — playlist HTTP 206 |
+| Portuguese (Portugal) · Antena 2 Jazzin (Portugal) | https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8 — playlist HTTP 206 |
+| Portuguese (Portugal) · Antena 3 | https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8 — playlist HTTP 206; https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8 — playlist HTTP 206 |
 | Portuguese (Portugal) · Rádio Clube Paços de Ferreira 101.8 FM | https://servidor15-3.brlogic.com:7088/live?source=15118 — HTTP 404 error page |
+| Portuguese (Portugal) · Antena 3 Madeira (Portugal) | https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8 — playlist HTTP 206 |
 | Polish · CoSTa's Ambient Radio | https://pc.costa-server.info.pl:11020/listen/costas_ambient_radio/radio.mp3 — HTTP 0, 0 bytes |
 | Greek · Laikos FM | https://netradio.live24.gr/laikos876 — HTTP 502, 0 bytes |
-| Greek · Yellow | https://ice.greekstream.net/yellow — HTTP 404 error page |
 | Greek · Studio 19 | https://stream.crete.ovh:8443/1 — HTTP 404 error page |
 | Greek · Λαϊκός 87,6 | https://derti.live24.gr/laikos876 — HTTP 502, 0 bytes |
-| Russian · 101.ru Michael Jackson | https://srv01.gpmradio.ru/stream/pro/aac/64/52 — HTTP 502 error page |
-| Russian · 101.ru ABBA | https://srv01.gpmradio.ru/stream/pro/aac/64/104 — HTTP 502 error page |
-| Russian · 101.ru Modern Talking | https://srv01.gpmradio.ru/stream/pro/aac/64/115 — HTTP 502 error page |
-| Russian · 101.ru Italo Disco | https://srv01.gpmradio.ru/stream/pro/aac/64/161 — HTTP 502 error page |
+| Russian · РадиоКанск | https://azura-cast.radiokansk.ru/listen/radiokansk/live — HTTP 404 error page |
+| Russian · Relax FM Smooth Jazz | https://pub0201.101.ru/stream/trust/mp3/128/31? — HTTP 502 error page |
 | Russian · ВИА СССР | https://pub0101.101.ru/stream/pro/aac/64/36 — HTTP 502 error page |
 | Ukrainian · Канал Благодаті | https://noasrv.caster.fm:10001/live — HTTP 404 error page |
-| Ukrainian · Голос Мира | https://sv5.golosmira.com/radio/8020/rgm.mp3 — HTTP 404 error page |
 | Ukrainian · На своїй хвилі Новодністровськ | https://online-novodnistrovsk.pp.ua:8443/playHD — HTTP 404 error page |
 | Romanian · Radio Zu | https://live7digi.antenaplay.ro/radiozu/radiozu-48000.m3u8 — playlist HTTP 0 |
-| Romanian · Anișoara Radio | https://live.radioanisoara.ro:8080/stream — HTTP 0, 0 bytes |
 | Romanian · Radio Romantic | https://stream.zeno.fm/72k4a597rs8uv — HTTP 401, 0 bytes |
 | Hungarian · Nemzeti Sport Radio | https://icast.connectmedia.hu/4656/mr11.aac — HTTP 404 error page |
 | Hungarian · Oxygen Music Győr | https://oxygenmusic.hu:8443/oxygenmusic_gyor_hd — HTTP 404 error page |
-| Czech · Shinto | https://s49.myradiostream.com/8142/listen.mp3 — HTTP 401 error page |
 | Slovak · Tiché Rádio | https://stream.ticheradio.sk/tiche.mp3 — HTTP 502 error page |
-| Slovak · Top Rádio | https://solid1.streamupsolutions.com/proxy/vhhggmih/stream — HTTP 404 error page |
 | Slovak · Rádio Rebeca | https://mpc2.mediacp.eu:8200/rebecaweb — HTTP 404 error page |
-| Serbian · DENSOMANIAK Radio | https://stream.iradio.pro/proxy/densomaniak?mp=/stream — HTTP 502 error page |
-| Serbian · Radio Banja 2 | https://stream.iradio.pro/proxy/radiobanja2?mp=/stream — HTTP 502 error page |
-| Serbian · Dah provincije | https://stream.iradio.pro/proxy/radioforca?mp=/stream — HTTP 502 error page |
-| Serbian · Radio Fruska Gora | https://stream.iradio.pro/proxy/radiofruskagora?mp=/stream — HTTP 502 error page |
 | Serbian · Radio Subotica 104.4 | https://vojvodjanski.com/radiosubotica — HTTP 410 error page |
-| Croatian · Super Radio | https://mcp1.mydataknox.com:8010/stream — HTTP 404 error page |
-| Albanian · Prime Shqip | https://play.primeradio.al/primeshqip — HTTP 404 error page |
-| Albanian · Radio Jehona | https://stream.iradio.pro/proxy/radiojehona?mp=/1 — HTTP 502 error page |
+| Croatian · Radiopostaja Mir - Međugorje | https://mirm.live/mir.mp3 — HTTP 500 error page |
+| Bulgarian · Veselina Retro | https://nova-radio.neterra.tv/veselinaretro — HTTP 0, 0 bytes |
+| Bulgarian · Tvoeto Radio | https://stream.sweetradio.online:8001/tvr — HTTP 404 error page |
+| Albanian · Radio Rainca | https://radiocast.ch:8000/stream — HTTP 0, 0 bytes |
 | Swedish · NRJ Sweden | https://tx-bauerse.sharp-stream.com/http_live.php?i=nrj_instreamtest_se_mp3 — HTTP 0, 0 bytes |
 | Swedish · 106,7 Rockklassiker | https://tx-bauerse.sharp-stream.com/http_live.php?ua=WEB&i=rockklassiker_instream_se_mp3 — HTTP 0, 0 bytes |
 | Swedish · Svensk Folkmusik - AkkA radio | https://mediaserv38.live-streams.nl:8107/stream — HTTP 0, 0 bytes |
-| Finnish · Radio Kaleva | https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8 — playlist HTTP 206 |
+| Swedish · Radio 94,3 | https://stream.radio943.se/stream — HTTP 0, 0 bytes |
 | Finnish · Radio Soho | https://sohostream.djonline.fi:8008/radio — HTTP 404 error page |
 | Estonian · Sky Plus DnB | https://edge03.cdn.bitflip.ee:8888/NRJdnb — HTTP 404 error page |
 | Estonian · Raadio REMIX | https://stream.hostbee.nl:5740/stream — HTTP 0, 0 bytes |
 | Estonian · Elmari Kuld | https://le11.euddn.net/d15d071d4f73afad16807c29a8cfe7447ef9fb6dc8928de64be3300e8ca0f3ca5c5b547137da3e2640917468e13ac1d7701b052f6ec9a2a3e207246d31ad7e936db6e1331b35e581cf1c988b303c617e81caf69b44a4afdcaceb809a218d0a9dd4aec230d75e57587a911bdb0faaaaa126ba9f040b7014729c340e2ab241ccfc0af5a1112d14756b8f322bf7a153eace53f699eeebaffdff8ab7ca1c91e4b2505f8f7dee05e2d8150305addddea91bd3/elmarikuld.aac — HTTP 0, 0 bytes |
 | Estonian · Rock-FM Metal | https://edge04.cdn.bitflip.ee:8888/rckmetal — HTTP 404 error page |
-| Estonian · BIG FM | https://sc2.flamebox.org/bigfm-hd — HTTP 404 error page |
 | Latvian · EHR Ice Ice Party | https://stream.ehrhiti.lv:8000/Stream_67.mp3 — HTTP 0, 0 bytes |
 | Latvian · EHR Remixes | https://stream.ehrhiti.lv:8000/Stream_32.mp3 — HTTP 0, 0 bytes |
 | Latvian · EHR Fresh | https://stream.ehrhiti.lv:8000/Stream_25.mp3 — HTTP 0, 0 bytes |
@@ -208,35 +202,46 @@
 | Latvian · EHR Gold | https://stream.ehrhiti.lv:8000/Stream_64.mp3 — HTTP 0, 0 bytes |
 | Latvian · EHR Rise & Shine | https://stream.ehrhiti.lv:8000/Stream_36.mp3 — HTTP 0, 0 bytes |
 | Latvian · EHR Festivālu Hiti | https://stream.ehrhiti.lv:8000/Stream_73.mp3 — HTTP 0, 0 bytes |
-| Catalan · Eixample Barcelona Radio | https://directe.eixamplebarcelonaradio.com:8443/radioOnline — HTTP 404 error page |
 | Catalan · Cugat Ràdio | https://directe.cugat.cat/directeHQ.mp3 — HTTP 0, 0 bytes |
 | Arabic · إذاعة محمود خليل الحصري | https://qurango.net/radio/mahmoud_khalil_alhussary_warsh — HTTP 502 error page |
 | Arabic · Abdel Halim Hafez عبدالحليم حافظ | https://stream.zeno.fm/8a4eqkd0pnhvv — HTTP 401, 0 bytes |
-| Arabic · إذاعة نور الإيمان المسموعة 105.7 FM | https://stream.zeno.fm/r6eprdta6nhvv — HTTP 503, 40 bytes |
+| Arabic · AlifAlif FM | https://alifalifjobs.com/radio/8000/AlifAlifLive.mp3 — HTTP 404 error page |
 | Turkish · Slow Turk | https://radyo.duhnet.tv/ak_dtvh_slowturk — HTTP 404 error page |
 | Turkish · Ankara Üniversitesi Radyosu Radyo İlef | https://radyo.ilef.net/stream — HTTP 404 error page |
 | Turkish · Miraç FM | https://anadolu.liderhost.com.tr:9416/stream — HTTP 0, 0 bytes |
 | Turkish · Irvess | https://irvess.com/stream/irvess — HTTP 404 error page |
 | Turkish · Ada FM 98.5 | https://radyo.yayin.com.tr:6040/stream — HTTP 401, 0 bytes |
-| Hebrew · Tel Aviv 102FM רדיו תל אביב | https://102.livecdn.biz/102fm_aac — HTTP 404 error page |
 | Kurdish · Radio Duhok FM | https://stream.zeno.fm/unwq3jdyhmbuv — HTTP 401, 0 bytes |
 | Azerbaijani · Azerbaycan Radiosu 105.0 FM | https://str.yodacdn.net/radio_respublica/video.m3u8 — playlist HTTP 403 |
-| Kazakh · 新疆哈语广播 | https://lhttp.qtfm.cn/live/1908/64k.mp3 — HTTP 404 error page |
+| Azerbaijani · 106.3 fm.az | https://audiostr.atv.az/106.3fm — HTTP 404 error page |
 | Kazakh · 伊犁哈语广播 | https://lhttp.qingting.fm/live/5022692/64k.mp3 — HTTP 404 error page |
-| Chinese (Mandarin) · 故事广播-阿基米德故事会 | https://lhttp.qtfm.cn/live/20500182/64k.mp3 — HTTP 404 error page |
+| Chinese (Mandarin) · Fm891线上音乐台 | https://lhttp.qtfm.cn/live/20500215/64k.mp3 — HTTP 404 error page |
+| Chinese (Mandarin) · 891线上音乐台 高清 | https://live.fm891.net/192k.aac — HTTP 401, 0 bytes |
 | Cantonese · 商業電台叱咤903 | https://881903.fishtv.dpdns.org/proxy/903 — HTTP 530 error page |
+| Cantonese · 香港新城电台财经台 | https://1716664847.rsc.cdn77.org/1716664847/tracks-a1/mono.ts.m3u8 — playlist HTTP 206 |
 | Cantonese · 商業電台雷霆881 | https://881903.fishtv.dpdns.org/proxy/881 — HTTP 530 error page |
-| Cantonese · 熱血時報 | https://ptmirror3.passiontimes.hk/hls3/stream.m3u8 — segment HTTP 404, 3652 bytes |
+| Cantonese · 江门旅游之声 | https://lhttp-hw.qtfm.cn/live/1283/64k.mp3 — HTTP 404 error page |
+| Cantonese · 江门综合广播 | https://lhttp-hw.qtfm.cn/live/1282/64k.mp3 — HTTP 404 error page |
 | Japanese · SoundLink+ | https://howlingf-gecko.radioca.st/autodj — HTTP 404 error page |
 | Japanese · Lucky FM | https://luckyfm.duckdns.org:5000/stream — HTTP 0, 0 bytes |
+| Indonesian · Voks Radio Jogja 105.3 FM | https://svara-stream.radioddns.net/yogyakarta_voksradio — HTTP 404 error page |
 | Indonesian · Cosmopolitan 90.4 FM Jakarta | https://stream.radiojar.com/u7d8heq3bnzuv — HTTP 404, 0 bytes |
-| Indonesian · Synchronize Radio | https://streaming.shoutcast.com/synchronizeradio — HTTP 504 error page |
+| Indonesian · Sananta FM Tegal | https://i.klikhost.com:8500/;super.mp3 — HTTP 401, 0 bytes |
+| Indonesian · Bimasakti FM Kebumen | https://i.klikhost.com:9622/stream — HTTP 401, 0 bytes |
+| Indonesian · Synchronize Radio | https://streaming.shoutcast.com/synchronizeradio — HTTP 404 error page |
+| Indonesian · Trangkil FM | https://i.klikhost.com/8228/;radio — HTTP 0, 173 bytes |
 | Indonesian · Radio Swara Semarang | https://server.radioimeldafm.co.id/radio/8010/swarasemarang — HTTP 404 error page |
 | Indonesian · Istara FM Surabaya | https://live.radioistara.com/listen/radioistara/radioistara — HTTP 0, 0 bytes |
 | Indonesian · Singosari FM Brebes (Official Station) | https://s2.free-shoutcast.com/stream/18096 — HTTP 502 error page |
+| Indonesian · Onix Radio | https://pu.klikhost.com/proxy/onixradio/stream — HTTP 401, 0 bytes |
+| Indonesian · Zenith FM Salatiga | https://i.klikhost.com:9616/stream — HTTP 401, 0 bytes |
 | Malay · MyFriends Station | https://cast3.asurahosting.com/proxy/myfriend/stream — HTTP 404, 16 bytes |
 | Filipino · DXBH Hope Radio 103.7Mhz | https://stream.dxbh.net/main_mp3 — HTTP 0, 0 bytes |
 | Filipino · SayHi FM | https://play.radioking.io/sayhifm — HTTP 404, 0 bytes |
+| Filipino · Star FM 95.5 Cebu | https://stream-146.zeno.fm/60cb36c29heuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MGNiMzZjMjloZXV2IiwiaG9zdCI6InN0cmVhbS0xNDYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6ImJMWEdONUVnUWFpUG1ETU1EeUhYX2ciLCJpYXQiOjE3NDE0MzA4NjIsImV4cCI6MTc0MTQzMDkyMn0.4qElo5I_0GF5A3aE5mUfF6T44wqKi0drur2zii2Q0KA — HTTP 503, 40 bytes; https://stream.zeno.fm/60cb36c29heuv — HTTP 503, 40 bytes |
+| Filipino · Newsline Central Luzon 103.1 FM | https://gvamaudio.tail160f79.ts.net/stream — HTTP 0, 0 bytes |
+| Thai · CWK Radio | https://radio11.plathong.net/7050/;stream.mp3 — HTTP 401, 0 bytes |
+| Thai · Best Radio FM. 89.0 MHz. | https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/; — HTTP 401, 0 bytes |
 
 ## Couldn't be checked from GitHub (left unchanged)
 
@@ -251,21 +256,20 @@
 | Malayalam · Shalom Radio | https://stream.radio.co/s1383afdc9/listen?ver=828256 — server refuses GitHub's servers (403) |
 | Malayalam · Radio Wind | https://stream.radio.co/s9015a8e16/listen — server refuses GitHub's servers (403) |
 | Malayalam · Puthiyerushalem | https://streams.radio.co/s4e89ff5bd/listen — server refuses GitHub's servers (403) |
+| Tamil · AIR Kodai FM | https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8 — segment: no answer to GitHub's servers |
 | Tamil · Mohan Radio | https://psrlive4.listenon.in/mohan?station=mohanradio — no answer to GitHub's servers |
-| Tamil · Ilayaraja Radio | https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f — no answer to GitHub's servers |
 | Tamil · Kannadasan Radio | https://psrlive2.listenon.in/kavi?station=kaviyarasarradio — no answer to GitHub's servers |
 | Punjabi · Radio Singh Naad | https://s8.voscast.com/cdn/?k=67baed255b875&m=;stream1740303687963/1 — server answered GitHub with a web page |
 | Luganda · EJazz Xtra | https://c32.radioboss.fm:18320/stream — no answer to GitHub's servers |
-| French · Setif سطيف | https://webradio3.tda.dz:8001/Setif_64K.mp3 — no answer to GitHub's servers |
-| Korean · MBC FM4U | https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8 — no answer to GitHub's servers |
-| Korean · 안동MBC FM4U | https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8 — no answer to GitHub's servers |
-| Portuguese (Brazil) · Clube FM 99.1 | https://radio.saopaulo01.com.br:10913/stream — no answer to GitHub's servers |
+| French · Culture | https://webradio3.tda.dz:8001/Culture_64K.mp3 — no answer to GitHub's servers |
+| Spanish (Spain) · MegaStar FM | https://flucast14-h-cloud.flumotion.com/cope/megastar.mp3 — no answer to GitHub's servers |
+| Spanish (Latin America) · La Retro 80s Chile | https://s2.radio.co:80/s9ecef4f68/listen — server refuses GitHub's servers (403) |
+| Portuguese (Brazil) · 105 FM - SP | https://www.appradio.app:8010//live — no answer to GitHub's servers |
+| Portuguese (Brazil) · Rádio Roquette Pinto | https://radio.saopaulo01.com.br/8300/stream/ — server answered GitHub with a web page |
+| Ukrainian · Lounge FM Chill Out | https://cast.mediaonline.net.ua/chillout320 — no answer to GitHub's servers |
 | Romanian · Play 90's | https://live.playradio.org:9090/90HD — no answer to GitHub's servers |
-| Romanian · Clasic Radio_Relax -București | https://live.radioclasic.com/listen/radio_clasic_relax/live.mp3 — no answer to GitHub's servers |
-| Romanian · Radio Blue Romania | https://asculta.muzicaok.de:8002/stream — no answer to GitHub's servers |
+| Romanian · Anișoara Radio | https://live.radioanisoara.ro:8080/stream — no answer to GitHub's servers |
 | Romanian · Play Radio 91.6 | https://live.playradio.org:9090/FMHD — no answer to GitHub's servers |
-| Romanian · Clasic Radio_R’n’B/Soul -București | https://live.radioclasic.com/listen/radio_clasic_rnb/live.mp3 — no answer to GitHub's servers |
-| Romanian · Clasic Radio_Popular -București | https://live.radioclasic.com/listen/radio_clasic_popular/live.mp3 — no answer to GitHub's servers |
 | Romanian · Play Radio Cafe | https://live.playradio.org:9090/CafeHD — no answer to GitHub's servers |
 | Serbian · Skc Slobodni | https://skc.fm/hls/skc_radio/aac_hifi.m3u8 — no answer to GitHub's servers |
 | Bulgarian · Radio Balkanika | https://ssl120.radyotelekom.com.tr/8122/stream — server answered GitHub with a web page |
@@ -273,49 +277,83 @@
 | Swedish · Retro FM Skåne | https://live-bauerse-fm.sharp-stream.com/retrofm_aacp?ua=WEB&aw_0_1st.playerid=SBS_RP_WEB&aw_0_1st.skey=1575715192&companionAds=true&listenerId=@@GUID@@ — no answer to GitHub's servers |
 | Swedish · Sveriges Radio - P4 Sjuhärad | https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3 — server refuses GitHub's servers (403) |
 | Swedish · Vinyl FM (SE) | https://live-bauerse-fm.sharp-stream.com/vinylfm_instream_se_aacp?direct=true&listenerid=undefined&aw_0_1st.bauer_listenerid=undefined&amsparams=playerid:SBS_RP_WEB;skey:1602162911;&aw_0_1st.playerid=SBS_RP_WEB&aw_0_1st.skey=1602162911&aw_0_1st.bauer_loggedin=false&awparams=loggedin:false;&aw_0_req.userConsent=false — no answer to GitHub's servers |
+| Norwegian · NRK P1 Sogn og Fjordane | https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk7 — server refuses GitHub's servers (403); https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7 — server refuses GitHub's servers (403) |
+| Norwegian · NRK Folkemusikk | https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/folkemusikk — server refuses GitHub's servers (403) |
 | Norwegian · radiOrakel | https://stream.radiorakel.no/radiorakel_hq — no answer to GitHub's servers |
+| Norwegian · NRK P1 Vestfold | https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk12 — server refuses GitHub's servers (403) |
 | Estonian · Space FM | https://stream.spacefm.ee/live — no answer to GitHub's servers |
 | Lithuanian · Haze Pub Radio | https://live.leproradio.com/rocks.ogg — server refuses GitHub's servers (403) |
 | Lithuanian · Criminal Tribe | https://live.leproradio.com/criminal.ogg — server refuses GitHub's servers (403) |
-| Arabic · AlifAlif FM | https://alifalifjobs.com/radio/8000/AlifAlifLive.mp3 — no answer to GitHub's servers |
-| Arabic · Setif سطيف | https://webradio3.tda.dz:8001/Setif_64K.mp3 — no answer to GitHub's servers |
+| Catalan · Radio Sitges | https://s2.radio.co/s8e5dffe5e/listen — server refuses GitHub's servers (403) |
+| Arabic · Culture | https://webradio3.tda.dz:8001/Culture_64K.mp3 — no answer to GitHub's servers |
 | Turkish · Self FM | https://ssl22.radyotelekom.com/8084/stream — server answered GitHub with a web page |
+| Turkish · Fenomen 2010'lar 256 | https://live.radyofenomen.com/fenomen2010/256/chunks.m3u8 — no answer to GitHub's servers |
 | Turkish · Ediz FM | https://edizfm.ozelip.com/8030/stream — no answer to GitHub's servers |
 | Azerbaijani · Naxçıvan Radiosu | https://s33.myradiostream.com:12782/listen.mp3 — no answer to GitHub's servers |
 | Chinese (Mandarin) · 新闻联播 | https://rfienchinois64k.ice.infomaniak.ch//rfienchinois-64.mp3 — no answer to GitHub's servers |
 | Chinese (Mandarin) · BIGCOWFM大牛网络电台 · 马来西亚中文网络电台 | https://a.tunzilla.com/http://onairnow.ddns.net:8000/chinese.mp3 — no answer to GitHub's servers |
 | Chinese (Mandarin) · Singapore Chinese POP YES FM 933 | https://22893.live.streamtheworld.com/YES933_SC?dist=radiosingapore — finished downloading: a file, or blocked in GitHub's region |
 | Japanese · Hitsujikai Radio | https://streaming.radio.co/se4a8e6a93/listen — server refuses GitHub's servers (403) |
-| Indonesian · Dengerin Musik Indonesia | https://stream.denger.in/ — no answer to GitHub's servers |
-| Indonesian · RRI Pro 4 Yogyakarta | https://stream-node0.rri.co.id/streaming/17/9017/rrijogjapro4.mp3 — no answer to GitHub's servers |
 | Indonesian · Radio Ntala Gewang | https://live.radiostream.id/listen/radiontalagewang/live — no answer to GitHub's servers |
 | Indonesian · Radio Kita Tasikmalaya | https://stream.radiokita.my.id/listen/radiokita/radiokita — no answer to GitHub's servers |
 | Indonesian · Bellasalam 87.6 FM Tasikmalaya | https://listen.bellasalamfm.com/listen/radiobellasalam/live — no answer to GitHub's servers |
-| Thai · MCOT Loei FM 100.00 | https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8 — no answer to GitHub's servers |
 
 ## New stations added
 
-- Korean · 4U Kpop (music)
-- Ukrainian · Балта FM (news)
-- Albanian · RadioBesa - Doberdoll Gostivar Zurich (music)
-- Swedish · Rockklassiker 106,7 (music)
-- Finnish · Radio SuomiRock (music)
-- Persian · Navahang TV (music)
-- Malay · ERA FM (music)
-- Malay · THR Gegar (music)
-- Malay · Suria FM (music)
-- Thai · Green Wave 106.5 (music)
-- Thai · MET 107 (music)
-- Thai · FM 95 ลูกทุ่งมหานคร (music)
-- Vietnamese · VOV Giao thông Mê Kông FM 90 (news)
+- Ukrainian · 1.FM - Amsterdam Trance (music)
+- Ukrainian · 1000 HITS 80s (music)
+- Ukrainian · AW Kiev (music)
+- Hungarian · AnikoFmClub (music)
+- Hungarian · Bajai (music)
+- Hungarian · BORSEC 80s (music)
+- Czech · ABradio Depeche Mode (music)
+- Czech · České rádio pasov (music)
+- Czech · AB Radio Humor (music)
+- Slovak · Classic Rock Radio (music)
+- Slovak · 80s 90s Dance Radio (music)
+- Slovak · 80s 90s Party Mix Radio (music)
+- Croatian · Alfa BBR (music)
+- Croatian · Balkanbeatz (music)
+- Croatian · BTB Radio (music)
+- Bosnian · Jajce (music)
+- Bosnian · Krajiški Radio Dubica (music)
+- Slovenian · Bumradio.live (music)
+- Slovenian · Radio Brežice Eu (music)
+- Slovenian · Radio Capris (music)
+- Bulgarian · Antenna Web Sofia (music)
+- Bulgarian · Berezka (music)
+- Bulgarian · BG Metal Radio (music)
+- Albanian · Albtimes Radio (music)
+- Albanian · Antenna Web Tirana (music)
+- Albanian · Arnisa Radio HD (music)
+- Swedish · Best Music Ever (music)
+- Swedish · Clubalicious (music)
+- Swedish · ReggaeNord (music)
+- Norwegian · 1FM (music)
+- Norwegian · Norea Pluss Radio (devotional)
+- Norwegian · ICPRM RADIO Norway (music)
+- Danish · Classic 80s Rock (music)
+- Danish · 00's Hits (music)
+- Danish · 10's Hits (music)
+- Finnish · ReggaeNord (music)
+- Finnish · Utajärven seurakunnan Kirkkoradio (music)
+- Finnish · MOI Web Radio (music)
+- Estonian · Raadio 4 - ER4 (music)
+- Estonian · Ring FM (music)
+- Latvian · OMH - Our Music History Since 1980 (music)
+- Latvian · Fred Film Radio (music)
+- Latvian · HMR Deluxe (music)
+- Lithuanian · Positive Impact Radio (music)
+- Lithuanian · Power Hit (music)
+- Catalan · Formentera Ràdio (music)
+- Catalan · GUM FM (music)
+- Catalan · Onda Cero Barcelona (music)
+- Filipino · Hebigat Radio (music)
+- Thai · EFM 94 (news)
 
 ## Changes and warnings
 
 | Station | Note |
 |---|---|
-| English News · CBC Radio One - Toronto, ON | new stream found: https://26183.live.streamtheworld.com/CBLAFM_CBC_SC · 1 backup source(s) failing |
-| English Music · CBC Music Atlantic (Halifax) MP3 Stream | 1 backup source(s) failing |
 | Malayalam · Radio Media Village | 1 backup source(s) failing |
-| Spanish (Latin America) · Radio Panamericana | 1 backup source(s) failing |
-| Portuguese (Brazil) · Rádio Bandeirantes 90.9 FM | new stream found: https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC · 1 backup source(s) failing |
-| Portuguese (Portugal) · Antena 3 | 1 backup source(s) failing |
+| Portuguese (Portugal) · Antena 2 | 1 backup source(s) failing |

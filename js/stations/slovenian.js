@@ -400,6 +400,33 @@ window.STATIONS = [
       "https://streamcdnr7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/friuliaudio1/hls/friuliaudio_320/chunklist.m3u8"
     ],
     "added": "2026-11-18"
+  },
+  {
+    "id": "bumradio-live",
+    "name": "Bumradio.live",
+    "category": "music",
+    "streams": [
+      "https://cast4.my-control-panel.com/proxy/ekogeado/stream"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "radio-brezice-eu",
+    "name": "Radio Brežice Eu",
+    "category": "music",
+    "streams": [
+      "https://stream.radiojar.com/a62vxp5uvueuv"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "radio-capris",
+    "name": "Radio Capris",
+    "category": "music",
+    "streams": [
+      "https://stream.exit.si/live"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

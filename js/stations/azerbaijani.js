@@ -128,7 +128,7 @@ window.STATIONS = [
       "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8"
     ],
     "br": [
-      2883
+      2433
     ]
   },
   {
@@ -218,7 +218,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4430
+      4350
     ]
   },
   {
@@ -231,7 +231,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2574
+      2605
     ]
   },
   {
@@ -242,9 +242,7 @@ window.STATIONS = [
       "https://audiostr.atv.az/106.3fm"
     ],
     "added": "2026-10-29",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-azerbaijani",
@@ -316,4 +314,4 @@ window.STATIONS = [
     "added": "2026-11-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

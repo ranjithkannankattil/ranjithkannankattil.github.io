@@ -437,7 +437,9 @@ window.STATIONS = [
     "streams": [
       "https://solid1.streamupsolutions.com/proxy/vhhggmih/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "subfm",
@@ -736,8 +738,35 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
+  },
+  {
+    "id": "classic-rock-radio",
+    "name": "Classic Rock Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/gvz5q869n98uv"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "80s-90s-dance-radio",
+    "name": "80s 90s Dance Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/9vqrmoduiistv"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "80s-90s-party-mix-radio",
+    "name": "80s 90s Party Mix Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/b4wkbpdn6s8uv"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

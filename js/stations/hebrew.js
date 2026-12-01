@@ -99,7 +99,9 @@ window.STATIONS = [
     "streams": [
       "https://102.livecdn.biz/102fm_aac"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radios-100fm",
@@ -408,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      145
+      147
     ]
   },
   {
@@ -634,4 +636,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

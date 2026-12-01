@@ -740,7 +740,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      96
+      104
     ]
   },
   {
@@ -1203,7 +1203,10 @@ window.STATIONS = [
     "streams": [
       "https://webradio3.tda.dz:8001/Setif_64K.mp3"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      64
+    ]
   },
   {
     "id": "tlemcen",
@@ -1250,7 +1253,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -1533,10 +1536,7 @@ window.STATIONS = [
     "streams": [
       "https://webradio3.tda.dz:8001/Culture_64K.mp3"
     ],
-    "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "added": "2026-11-07"
   },
   {
     "id": "france-musique-classique-easy",
@@ -1767,4 +1767,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

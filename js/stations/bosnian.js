@@ -549,6 +549,24 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "jajce",
+    "name": "Jajce",
+    "category": "music",
+    "streams": [
+      "https://s8.iqstreaming.com:8034/stream"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "krajiski-radio-dubica",
+    "name": "Krajiški Radio Dubica",
+    "category": "music",
+    "streams": [
+      "https://stream1.srvnetplus.com:18039/radio/8020/radio.mp3?type=.mp3/*.mp3"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

@@ -326,6 +326,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -348,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2557
+      2436
     ]
   },
   {
@@ -394,9 +397,7 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -478,9 +479,7 @@ window.STATIONS = [
       "https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;"
     ],
     "added": "2026-11-13",
-    "br": [
-      52
-    ]
+    "offline": true
   },
   {
     "id": "green-wave-106-5",
@@ -508,6 +507,15 @@ window.STATIONS = [
       "https://play-fm95.mcot.net/fm95/fm95.m3u8"
     ],
     "added": "2026-12-01"
+  },
+  {
+    "id": "efm-94",
+    "name": "EFM 94",
+    "category": "news",
+    "streams": [
+      "https://atimehd2.smartclick.co.th/efm/hls/efm.m3u8"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

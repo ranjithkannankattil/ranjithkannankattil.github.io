@@ -1572,6 +1572,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "anikofmclub",
+    "name": "AnikoFmClub",
+    "category": "music",
+    "streams": [
+      "https://radio.bekescomputer.hu/anikoradioja"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "bajai",
+    "name": "Bajai",
+    "category": "music",
+    "streams": [
+      "https://s03.diazol.hu:7002/live.mp3"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "borsec-80s",
+    "name": "BORSEC 80s",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/rka4usqnv4zuv"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

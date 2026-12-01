@@ -393,9 +393,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.mediaonline.net.ua/chillout320"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -870,7 +867,9 @@ window.STATIONS = [
       "https://sv5.golosmira.com/radio/8020/rgm.mp3"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-social-net-ua",
@@ -1513,7 +1512,37 @@ window.STATIONS = [
     "streams": [
       "https://podilske.com:8013/online"
     ],
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "1-fm-amsterdam-trance",
+    "name": "1.FM - Amsterdam Trance",
+    "category": "music",
+    "streams": [
+      "https://strm112.1.fm/atr_mobile_mp3"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "1000-hits-80s",
+    "name": "1000 HITS 80s",
+    "category": "music",
+    "streams": [
+      "https://c2.auracast.net:8048/stream"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "aw-kiev",
+    "name": "AW Kiev",
+    "category": "music",
+    "streams": [
+      "https://ukraine.radioantennaweb.com/Kyiv"
+    ],
     "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

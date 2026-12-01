@@ -1046,7 +1046,9 @@ window.STATIONS = [
       "https://ice.greekstream.net/yellow"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      160
+    ]
   },
   {
     "id": "paranoise",
@@ -1681,7 +1683,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -1757,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

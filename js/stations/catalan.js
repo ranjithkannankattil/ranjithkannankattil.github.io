@@ -274,7 +274,9 @@ window.STATIONS = [
     "streams": [
       "https://directe.eixamplebarcelonaradio.com:8443/radioOnline"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "comboi-la-radio-de-la-terreta",
@@ -658,10 +660,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s8e5dffe5e/listen"
     ],
-    "added": "2026-10-24",
-    "br": [
-      320
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "altafulla-radio",
@@ -888,6 +887,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "formentera-radio",
+    "name": "Formentera Ràdio",
+    "category": "music",
+    "streams": [
+      "https://relay.stream.enacast-cloud.com:30400/formenteraradioHD.mp3"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "gum-fm",
+    "name": "GUM FM",
+    "category": "music",
+    "streams": [
+      "https://hello.citrus3.com:8706/stream"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "onda-cero-barcelona",
+    "name": "Onda Cero Barcelona",
+    "category": "music",
+    "streams": [
+      "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_BARCELONAAAC.m3u8"
+    ],
+    "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";

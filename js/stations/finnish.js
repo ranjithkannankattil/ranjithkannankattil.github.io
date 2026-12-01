@@ -53,7 +53,9 @@ window.STATIONS = [
     "streams": [
       "https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8"
     ],
-    "offline": true
+    "br": [
+      138
+    ]
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -685,7 +687,37 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerfi.sharp-stream.com/fi_suomirock_128.mp3?direct=true"
     ],
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "reggaenord",
+    "name": "ReggaeNord",
+    "category": "music",
+    "streams": [
+      "https://a10.asurahosting.com:7700/radio.mp3"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "utajarven-seurakunnan-kirkkoradio",
+    "name": "Utajärven seurakunnan Kirkkoradio",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/486611/stream/543311"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "moi-web-radio",
+    "name": "MOI Web Radio",
+    "category": "music",
+    "streams": [
+      "https://everestcast.streams.ovh/MOIWebRadio"
+    ],
     "added": "2026-12-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T04:40Z";
+window.STATIONS_CHECKED = "2026-12-01T17:11Z";
