@@ -142,6 +142,13 @@ His reason: the app looks like one long list; in Settings you can't tell what is
   sits beside the station name, within thumb reach, in every player look (not tucked in a corner or menu).
   **Row size** in Settings → Look: Compact · **Comfortable (default)** · Expanded. Compact = one-line rows, tighter
   gaps (good for car stereos and small screens); Expanded = larger text and touch targets with the song now playing.
+- **Next version (Play Console notes on 2.9.0, 2 Dec 2026; not built yet):**
+  - *DEX code optimisation below threshold, obfuscation 0%, fix by Feb 2027* (may affect visibility on Play). Turn on R8
+    (`isMinifyEnabled = true` + resource shrinking) for the release build, with keep rules for Media3 / Cast / Car / Firebase
+    REST JSON, upload the mapping file with each release (this also clears the "no deobfuscation file" warning), and run all
+    device checks on the minified build before sending.
+  - *Edge-to-edge may not display for all users*: the app already calls `enableEdgeToEdge()`; check every screen (player,
+    Settings, dialogs, TV) on Android 15+ for content under the status / navigation bars and fix insets where needed.
 - **Next version (Chandu, 1 Dec 2026; not built yet): empty station list on a slow network** (happens in the car when the signal is very weak). At startup on a slow
   connection the Stations list stays empty, though next / previous still change station. Show the last saved list at
   once and refresh in the background, show "Loading…" / "Couldn't load, try again" instead of a blank page, and retry.
