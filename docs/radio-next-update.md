@@ -142,6 +142,9 @@ His reason: the app looks like one long list; in Settings you can't tell what is
   sits beside the station name, within thumb reach, in every player look (not tucked in a corner or menu).
   **Row size** in Settings → Look: Compact · **Comfortable (default)** · Expanded. Compact = one-line rows, tighter
   gaps (good for car stereos and small screens); Expanded = larger text and touch targets with the song now playing.
+- **Next version (Chandu, 1 Dec 2026; not built yet): empty station list on a slow network.** At startup on a slow
+  connection the Stations list stays empty, though next / previous still change station. Show the last saved list at
+  once and refresh in the background, show "Loading…" / "Couldn't load, try again" instead of a blank page, and retry.
 - **Next version (tester, 1 Dec 2026; not built yet): big player in landscape** (car head units, phones on their side):
   too much empty space left and right, and the controls need scrolling. Put the cover / player look on the left and the
   station, song, rating and controls on the right, so everything fits on one screen without scrolling.
