@@ -82,7 +82,6 @@
     "latvian:european-hit-radio-fitness": 31,
     "luganda:foundation-of-truth-radio": 86,
     "malay:myfriends-station": 44,
-    "malayalam:air-akashvani-malayalam": 27,
     "malayalam:greenradio": 86,
     "malayalam:keralafm": 86,
     "malayalam:mazhavilfm": 86,
@@ -1345,11 +1344,6 @@
     "fails": 8,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-10-20"
-  },
-  "https://d3hrxqn1tritdh.cloudfront.net/6ff13de7ea9b53d7/6ff13de7ea9b53d7.m3u8": {
-    "fails": 27,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-11-18"
   },
   "https://derti.live24.gr/laikos876": {
     "fails": 26,
