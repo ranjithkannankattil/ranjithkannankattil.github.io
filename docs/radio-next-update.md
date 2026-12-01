@@ -142,6 +142,9 @@ His reason: the app looks like one long list; in Settings you can't tell what is
   sits beside the station name, within thumb reach, in every player look (not tucked in a corner or menu).
   **Row size** in Settings → Look: Compact · **Comfortable (default)** · Expanded. Compact = one-line rows, tighter
   gaps (good for car stereos and small screens); Expanded = larger text and touch targets with the song now playing.
+- **Next version (tester, 1 Dec 2026; not built yet): big player in landscape** (car head units, phones on their side):
+  too much empty space left and right, and the controls need scrolling. Put the cover / player look on the left and the
+  station, song, rating and controls on the right, so everything fits on one screen without scrolling.
 - **Changed 27 Nov 2026 (his decisions, replacing earlier ones):** station rows show the station's own **logo when it has
   one**, else two letters on a soft tile (earlier: no logos or badges at all) and **only the ♡** (the round play button from the canvas is dropped; tapping the card
   plays). The **player bar is about half height** (picture, station, song, play/pause; like JioSaavn), with every other
