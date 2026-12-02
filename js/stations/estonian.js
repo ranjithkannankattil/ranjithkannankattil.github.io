@@ -698,7 +698,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast.err.ee/raadio4madal.mp3"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "ring-fm",
@@ -707,7 +710,10 @@ window.STATIONS = [
     "streams": [
       "https://sc2.treraadio.ee/ringfm"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      256
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

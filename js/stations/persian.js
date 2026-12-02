@@ -313,6 +313,15 @@ window.STATIONS = [
       "https://hls.navahang.live/hls/stream.m3u8"
     ],
     "added": "2026-12-01"
+  },
+  {
+    "id": "radio-mokashefeh",
+    "name": "Radio Mokashefeh",
+    "category": "music",
+    "streams": [
+      "https://s2.radio.co/sbe3f44c5d/listen"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

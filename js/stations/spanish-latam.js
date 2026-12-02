@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://live.convoynetwork.com/stream"
     ],
     "br": [
-      72
+      64
     ]
   },
   {
@@ -203,6 +203,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s2.radio.co:80/s9ecef4f68/listen"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -213,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      66
+      67
     ]
   },
   {
@@ -335,7 +338,9 @@ window.STATIONS = [
     "streams": [
       "https://chino.republicahosting.com:2316/live"
     ],
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "radio-veronica",
@@ -457,9 +462,7 @@ window.STATIONS = [
       "https://24253.live.streamtheworld.com/CARACOL_RADIOAAC_SC"
     ],
     "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "jesus-is-lord-radio",
@@ -768,9 +771,7 @@ window.STATIONS = [
       "https://24503.live.streamtheworld.com/ASPENAAC.aac"
     ],
     "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "urbana-play-104-3-10-2026",
@@ -989,13 +990,13 @@ window.STATIONS = [
     "name": "Rock and Pop",
     "category": "music",
     "streams": [
-      "https://26453.live.streamtheworld.com/ROCK_AND_POPAAC_SC",
-      "https://27323.live.streamtheworld.com/ROCK_AND_POPAAC_SC"
+      "https://27323.live.streamtheworld.com/ROCK_AND_POPAAC_SC",
+      "https://26453.live.streamtheworld.com/ROCK_AND_POPAAC_SC"
     ],
     "added": "2026-10-29",
     "br": [
       56,
-      56
+      0
     ]
   },
   {
@@ -1240,11 +1241,13 @@ window.STATIONS = [
     "name": "La Kalle",
     "category": "music",
     "streams": [
+      "https://26663.live.streamtheworld.com/LA_KALLE_SC",
       "https://24273.live.streamtheworld.com/LA_KALLE_SC"
     ],
     "added": "2026-11-02",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1757,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

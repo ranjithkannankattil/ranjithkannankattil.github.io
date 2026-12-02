@@ -780,7 +780,10 @@ window.STATIONS = [
     "streams": [
       "https://flucast14-h-cloud.flumotion.com/cope/megastar.mp3"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      128
+    ]
   },
   {
     "id": "onda-cero-sevilla",
@@ -1415,7 +1418,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1761,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

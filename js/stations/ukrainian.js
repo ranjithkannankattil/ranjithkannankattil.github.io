@@ -119,9 +119,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.mfm.ua/online128"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "nrj-ukraine",
@@ -207,9 +205,7 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "24-breaking-live",
@@ -393,6 +389,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.mediaonline.net.ua/chillout320"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -1250,10 +1249,7 @@ window.STATIONS = [
     "streams": [
       "https://s4.radio.co/s052c88338/low"
     ],
-    "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "fm-7",
@@ -1395,7 +1391,9 @@ window.STATIONS = [
       "https://online-novodnistrovsk.pp.ua:8443/playHD"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-30",
@@ -1524,7 +1522,10 @@ window.STATIONS = [
     "streams": [
       "https://strm112.1.fm/atr_mobile_mp3"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      256
+    ]
   },
   {
     "id": "1000-hits-80s",
@@ -1533,7 +1534,10 @@ window.STATIONS = [
     "streams": [
       "https://c2.auracast.net:8048/stream"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "aw-kiev",
@@ -1542,7 +1546,37 @@ window.STATIONS = [
     "streams": [
       "https://ukraine.radioantennaweb.com/Kyiv"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "dj-fm",
+    "name": "DJ FM",
+    "category": "music",
+    "streams": [
+      "https://cast.brg.ua/djfm_main_public_mp3_hq"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "dog-fm",
+    "name": "Dog FM",
+    "category": "music",
+    "streams": [
+      "https://azurahosting.xtvmedia.pp.ua/listen/dogfm/DogFM.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "1000-hits-spain",
+    "name": "1000 HITS Spain",
+    "category": "music",
+    "streams": [
+      "https://c2.auracast.net:8022/stream"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

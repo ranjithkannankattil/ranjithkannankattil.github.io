@@ -164,6 +164,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "dhadkan-fm-91-8-mhz",
+    "name": "Dhadkan FM 91.8 MHz",
+    "category": "music",
+    "streams": [
+      "https://stream.hamropatro.com/8112"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-harpal-90-9-mhz",
+    "name": "Radio Harpal 90.9 MHz",
+    "category": "music",
+    "streams": [
+      "https://online.net.np/8040/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "capital-fm",
+    "name": "Capital FM",
+    "category": "music",
+    "streams": [
+      "https://streaming.softnep.net:10982/stream.nsv&type=mp3&volume=10"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

@@ -112,7 +112,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      93
+      94
     ]
   },
   {
@@ -152,4 +152,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

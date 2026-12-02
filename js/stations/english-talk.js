@@ -282,7 +282,7 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -894,10 +894,7 @@ window.STATIONS = [
       "https://agidigbostream.com.ng/radio/8000/radio.mp3"
     ],
     "added": "2026-10-29",
-    "where": "Nigeria",
-    "br": [
-      128
-    ]
+    "where": "Nigeria"
   },
   {
     "id": "vob-92-9-fm",
@@ -1436,7 +1433,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "Qatar",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -1853,7 +1850,10 @@ window.STATIONS = [
       "https://live.leanstream.co/CHQRAM-MP3"
     ],
     "added": "2026-11-10",
-    "where": "Canada"
+    "where": "Canada",
+    "br": [
+      128
+    ]
   },
   {
     "id": "crtv-poste-national",
@@ -1879,4 +1879,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

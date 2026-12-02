@@ -721,7 +721,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/RP32_premium_96.aac"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      96
+    ]
   },
   {
     "id": "00-s-hits",
@@ -730,7 +733,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      96
+    ]
   },
   {
     "id": "10-s-hits",
@@ -739,7 +745,37 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP13.aac"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      95
+    ]
+  },
+  {
+    "id": "90-s-hits",
+    "name": "90's Hits",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/DK_HQ_RP06.aac"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "danske-80-er-hits",
+    "name": "Danske 80'er Hits",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/DK_HQ_RP05.aac"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "folkets-radio",
+    "name": "Folkets Radio",
+    "category": "music",
+    "streams": [
+      "https://folketsradio.out.airtime.pro/folketsradio_a"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

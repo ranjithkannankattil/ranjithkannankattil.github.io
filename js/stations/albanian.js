@@ -485,7 +485,9 @@ window.STATIONS = [
       "https://radiocast.ch:8000/stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-dj-98-2",
@@ -764,7 +766,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_SC"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "antenna-web-tirana",
@@ -773,7 +778,10 @@ window.STATIONS = [
     "streams": [
       "https://albania.radioantennaweb.com/Tirana"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      320
+    ]
   },
   {
     "id": "arnisa-radio-hd",
@@ -782,7 +790,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/7vdpuvp57zhvv"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "aw-elbasan",
+    "name": "AW Elbasan",
+    "category": "music",
+    "streams": [
+      "https://albania.radioantennaweb.com/Elbasan"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "casino",
+    "name": "Casino",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/261226/stream/306193"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "mango-hd-radio-albania",
+    "name": "Mango HD Radio Albania",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/5mhd9qdksg8uv"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

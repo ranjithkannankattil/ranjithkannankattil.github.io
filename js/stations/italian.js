@@ -56,7 +56,7 @@ window.STATIONS = [
     ],
     "br": [
       192,
-      256
+      0
     ]
   },
   {
@@ -343,7 +343,7 @@ window.STATIONS = [
       "https://icy.unitedradio.it/101Legend.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -417,7 +417,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -645,7 +645,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      88
     ]
   },
   {
@@ -918,7 +918,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      129
+      130
     ]
   },
   {
@@ -1081,7 +1081,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      104
+      88
     ]
   },
   {
@@ -1177,7 +1177,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -1365,9 +1365,7 @@ window.STATIONS = [
       "https://stream9.xdevel.com/audio2s975936-745/stream/icecast.audio"
     ],
     "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-centrale-montorio-al-vomano",
@@ -1764,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

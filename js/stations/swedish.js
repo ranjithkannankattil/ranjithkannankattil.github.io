@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -246,7 +246,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      304,
+      328,
       128
     ]
   },
@@ -289,7 +289,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      88
+      98
     ]
   },
   {
@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      312
+      288
     ]
   },
   {
@@ -521,7 +521,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      114
+      102
     ]
   },
   {
@@ -614,7 +614,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      192
     ]
   },
   {
@@ -683,7 +683,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      312
+      248
     ]
   },
   {
@@ -729,7 +729,10 @@ window.STATIONS = [
     "streams": [
       "https://s47.myradiostream.com:12196/listen.m4a"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "clubalicious",
@@ -738,7 +741,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/319832/stream/524243"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      320
+    ]
   },
   {
     "id": "reggaenord",
@@ -747,7 +753,37 @@ window.STATIONS = [
     "streams": [
       "https://a10.asurahosting.com:7700/radio.mp3"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "dist-fm",
+    "name": "Dist FM",
+    "category": "music",
+    "streams": [
+      "https://ams1.reliastream.com/proxy/distfmsam192?mp=%2Fstream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "utajarven-seurakunnan-kirkkoradio",
+    "name": "Utajärven seurakunnan Kirkkoradio",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/486611/stream/543311"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "dagnys-musikcafe",
+    "name": "Dagnys Musikcafe",
+    "category": "music",
+    "streams": [
+      "https://ssl-streaming.nordblommedia.se/dagny.mp3"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

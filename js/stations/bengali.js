@@ -276,6 +276,33 @@ window.STATIONS = [
     "br": [
       20
     ]
+  },
+  {
+    "id": "bangladesh-betar",
+    "name": "Bangladesh Betar",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/8sn7cac604zuv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "hemel-music",
+    "name": "Hemel Music",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/s4f64yu82c9uv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-purbakantho",
+    "name": "Radio Purbakantho",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/r8sntxcw81zuv"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

@@ -64,8 +64,8 @@ window.STATIONS = [
       "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
     ],
     "br": [
-      63,
-      63
+      64,
+      64
     ]
   },
   {
@@ -161,7 +161,7 @@ window.STATIONS = [
       "https://trt.radyotvonline.net/trthaber"
     ],
     "br": [
-      133
+      129
     ]
   },
   {
@@ -555,7 +555,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      151
+      149
     ]
   },
   {
@@ -1017,7 +1017,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1572,7 +1572,8 @@ window.STATIONS = [
     "streams": [
       "https://yayin1.canlitv.fun/radyo/gencfm/chunklist_w1257533803.m3u8"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "offline": true
   },
   {
     "id": "bitlis-fm-98-8",
@@ -1743,4 +1744,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

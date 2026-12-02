@@ -223,7 +223,9 @@ window.STATIONS = [
     "streams": [
       "https://svara-stream.radioddns.net/yogyakarta_voksradio"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "klcbs-new-age",
@@ -344,9 +346,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://sundaradio.com/live/sundaradio"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -356,7 +355,9 @@ window.STATIONS = [
     "streams": [
       "https://i.klikhost.com:8500/;super.mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "bahtera-yudha-fm-surabaya",
@@ -611,7 +612,9 @@ window.STATIONS = [
       "https://i.klikhost.com:9622/stream"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "rri-pro1-banjarmasin",
@@ -693,7 +696,9 @@ window.STATIONS = [
       "https://streaming.shoutcast.com/synchronizeradio"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-suara-al-iman-846-am-surabaya",
@@ -727,7 +732,9 @@ window.STATIONS = [
       "https://i.klikhost.com/8228/;radio"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "bandung-death-metal-syndicate",
@@ -832,9 +839,7 @@ window.STATIONS = [
       "https://stream-node2.rri.co.id/streaming/13/9213/rrikupangpro1.mp3"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "trax-fm-semarang",
@@ -1437,7 +1442,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      80
+      64
     ]
   },
   {
@@ -1659,7 +1664,9 @@ window.STATIONS = [
       "https://pu.klikhost.com/proxy/onixradio/stream"
     ],
     "added": "2026-11-12",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "homebrew-radio",
@@ -1681,7 +1688,9 @@ window.STATIONS = [
       "https://i.klikhost.com:9616/stream"
     ],
     "added": "2026-11-14",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "cybernet-fm-banjarmasin",
@@ -1726,4 +1735,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

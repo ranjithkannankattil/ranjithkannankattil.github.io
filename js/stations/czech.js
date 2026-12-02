@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3208
+      3260
     ]
   },
   {
@@ -1067,7 +1067,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3350
+      3299
     ]
   },
   {
@@ -1679,7 +1679,10 @@ window.STATIONS = [
     "streams": [
       "https://ice4.abradio.cz/depeche128.mp3"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ceske-radio-pasov",
@@ -1688,7 +1691,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.laut.fm/ceske-radio-pasov"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ab-radio-humor",
@@ -1697,7 +1703,37 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_HUMOR_128.mp3"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "spin",
+    "name": "Spin",
+    "category": "music",
+    "streams": [
+      "https://icecast4.play.cz/spin128.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "fred-film-radio",
+    "name": "Fred Film Radio",
+    "category": "music",
+    "streams": [
+      "https://s10.webradio-hosting.com/proxy/fredradiocz/stream/"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "free",
+    "name": "Free",
+    "category": "music",
+    "streams": [
+      "https://icecast6.play.cz/freeradio64.mp3"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

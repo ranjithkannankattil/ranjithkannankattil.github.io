@@ -8,9 +8,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://agidigbostream.com.ng/radio/8000/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -232,4 +229,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

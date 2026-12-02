@@ -168,6 +168,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "agelgl-radio",
+    "name": "Agelgl Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/bcvugxneddmtv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "antenna-web-addis-abeba",
+    "name": "Antenna Web Addis Abeba",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/AntennaWebEtiopia"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "antenna-web-gondar",
+    "name": "Antenna Web Gondar",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/AntennaWebGondar"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

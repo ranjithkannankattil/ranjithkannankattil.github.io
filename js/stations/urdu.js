@@ -408,6 +408,33 @@ window.STATIONS = [
     "br": [
       96
     ]
+  },
+  {
+    "id": "external-services",
+    "name": "External Services",
+    "category": "music",
+    "streams": [
+      "https://whmsonic.radio.gov.pk:7006/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "awam-fm-94-khushab",
+    "name": "Awam FM 94 Khushab",
+    "category": "music",
+    "streams": [
+      "https://server.mediacast4u.stream/8010/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "dhanak",
+    "name": "Dhanak",
+    "category": "music",
+    "streams": [
+      "https://whmsonic.radio.gov.pk:7007/stream?type=http&nocache=12"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

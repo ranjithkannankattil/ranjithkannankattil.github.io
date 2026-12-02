@@ -660,7 +660,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s8e5dffe5e/listen"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      320
+    ]
   },
   {
     "id": "altafulla-radio",
@@ -742,7 +745,9 @@ window.STATIONS = [
       "https://directe.cugat.cat/directeHQ.mp3"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-gallinera",
@@ -895,7 +900,10 @@ window.STATIONS = [
     "streams": [
       "https://relay.stream.enacast-cloud.com:30400/formenteraradioHD.mp3"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "gum-fm",
@@ -904,7 +912,10 @@ window.STATIONS = [
     "streams": [
       "https://hello.citrus3.com:8706/stream"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      256
+    ]
   },
   {
     "id": "onda-cero-barcelona",
@@ -913,7 +924,37 @@ window.STATIONS = [
     "streams": [
       "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_BARCELONAAAC.m3u8"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "catalunya-radio-exclusiu",
+    "name": "Catalunya Ràdio Exclusiu",
+    "category": "music",
+    "streams": [
+      "https://directes-radio-int.3catdirectes.cat/live-content/radio-oca-hls/master.m3u8"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "loca-fm-electronic-radio",
+    "name": "Loca FM, Electronic Radio",
+    "category": "music",
+    "streams": [
+      "https://radio.thebest.fm:8443/locafm-mal-web"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "ser-catalunya",
+    "name": "SER Catalunya",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_CAT.mp3"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

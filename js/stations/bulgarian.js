@@ -954,7 +954,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -1036,7 +1036,10 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/Antenna-Web-Sofia"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      320
+    ]
   },
   {
     "id": "berezka",
@@ -1045,7 +1048,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/568073/stream/627956"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "bg-metal-radio",
@@ -1054,7 +1060,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/f9hky6qs6s8uv"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "equestria-radio",
+    "name": "Equestria Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/u49px795kuhvv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "feelings-radio",
+    "name": "Feelings Radio",
+    "category": "music",
+    "streams": [
+      "https://cast2.radiohost.ovh:2200/proxy/feelingsradio?mp=%2Fstream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "station-14",
+    "name": "Онлайн радио „Червеният Папагал“",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/80qzq207rm0uv"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

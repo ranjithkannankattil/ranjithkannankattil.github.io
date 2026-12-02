@@ -64,7 +64,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      71
+      78
     ]
   },
   {
@@ -417,7 +417,10 @@ window.STATIONS = [
     "streams": [
       "https://s8.voscast.com/cdn/?k=67baed255b875&m=;stream1740303687963/1"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      32
+    ]
   },
   {
     "id": "translation-of-the-quran-in-punjabi",
@@ -444,4 +447,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

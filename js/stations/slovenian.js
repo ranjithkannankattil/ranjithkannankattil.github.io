@@ -408,7 +408,10 @@ window.STATIONS = [
     "streams": [
       "https://cast4.my-control-panel.com/proxy/ekogeado/stream"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-brezice-eu",
@@ -417,7 +420,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiojar.com/a62vxp5uvueuv"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-capris",
@@ -426,7 +432,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.exit.si/live"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "radio-jugoslavija",
+    "name": "Radio Jugoslavija",
+    "category": "music",
+    "streams": [
+      "https://s5.radio.co/s5f6124412/listen"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-fantasy",
+    "name": "Radio Fantasy",
+    "category": "music",
+    "streams": [
+      "https://live.radio.si/Fantasy"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-klopotec",
+    "name": "Radio Klopotec",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/284119/stream/330022"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

@@ -290,6 +290,33 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "babylon-fm",
+    "name": "Babylon FM",
+    "category": "music",
+    "streams": [
+      "https://eu7.fastcast4u.com/proxy/babylonarabia?mp=%2F1"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "hawa-dijlah-radio",
+    "name": "Hawa Dijlah Radio",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/96766/stream/136030"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "kurdistan24",
+    "name": "Kurdistan24",
+    "category": "music",
+    "streams": [
+      "https://streams.radiomast.io/04b1ce4c-24f2-4172-b756-065832ef78bf?referer=onlinetingfm"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

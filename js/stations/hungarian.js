@@ -745,7 +745,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      256
+      320
     ]
   },
   {
@@ -1580,7 +1580,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.bekescomputer.hu/anikoradioja"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      160
+    ]
   },
   {
     "id": "bajai",
@@ -1589,7 +1592,10 @@ window.STATIONS = [
     "streams": [
       "https://s03.diazol.hu:7002/live.mp3"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "borsec-80s",
@@ -1598,7 +1604,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/rka4usqnv4zuv"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "dunakanyar-radio",
+    "name": "Dunakanyar Rádió",
+    "category": "music",
+    "streams": [
+      "https://streaming4u.synology.me:8443/DunakanyarFM"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "ed",
+    "name": "ED",
+    "category": "music",
+    "streams": [
+      "https://a4.asurahosting.com:6680/radioed-hq.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "efm-station",
+    "name": "EFM Station",
+    "category": "music",
+    "streams": [
+      "https://radioe.net:8443/efm_high"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

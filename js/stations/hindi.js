@@ -263,7 +263,9 @@ window.STATIONS = [
     "streams": [
       "https://feeds.intoday.in/aajtak/api/master.m3u8"
     ],
-    "offline": true
+    "br": [
+      255
+    ]
   },
   {
     "id": "radio-gaana",
@@ -1317,9 +1319,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio083/playlist.m3u8"
     ],
     "added": "2026-11-03",
-    "br": [
-      129
-    ]
+    "offline": true
   },
   {
     "id": "aural-radio",
@@ -1766,4 +1766,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

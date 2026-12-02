@@ -50,9 +50,7 @@ window.STATIONS = [
     "streams": [
       "https://stream2.rockfm.lt/crf128.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "ziniu-radijas",
@@ -226,7 +224,7 @@ window.STATIONS = [
       "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8"
     ],
     "br": [
-      90
+      89
     ]
   },
   {
@@ -335,7 +333,10 @@ window.STATIONS = [
     "streams": [
       "https://live.leproradio.com/rocks.ogg"
     ],
-    "added": "2026-10-31"
+    "added": "2026-10-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "criminal-tribe",
@@ -344,7 +345,10 @@ window.STATIONS = [
     "streams": [
       "https://live.leproradio.com/criminal.ogg"
     ],
-    "added": "2026-10-31"
+    "added": "2026-10-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "mrpl-classics",
@@ -377,7 +381,10 @@ window.STATIONS = [
     "streams": [
       "https://ec6.yesstreaming.net:1215/stream"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "power-hit",
@@ -387,6 +394,15 @@ window.STATIONS = [
       "https://ice2.powerhitradio.lt/PHR_AAC"
     ],
     "added": "2026-12-01"
+  },
+  {
+    "id": "liuteronu-radijas",
+    "name": "Liuteronų radijas",
+    "category": "devotional",
+    "streams": [
+      "https://radijas.liuteronai.lt/listen/liuteronu_radijas/radio.mp3"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

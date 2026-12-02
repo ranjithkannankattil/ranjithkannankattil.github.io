@@ -128,7 +128,7 @@ window.STATIONS = [
       "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8"
     ],
     "br": [
-      2433
+      1944
     ]
   },
   {
@@ -218,7 +218,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4350
+      4440
     ]
   },
   {
@@ -231,7 +231,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2605
+      2712
     ]
   },
   {
@@ -242,7 +242,9 @@ window.STATIONS = [
       "https://audiostr.atv.az/106.3fm"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "translation-of-the-quran-in-azerbaijani",
@@ -312,6 +314,33 @@ window.STATIONS = [
       "https://radio.day.az:9443/aac192"
     ],
     "added": "2026-11-25"
+  },
+  {
+    "id": "azadliq-radiosu-radio-liberty",
+    "name": "Azadliq Radiosu - Radio Liberty",
+    "category": "music",
+    "streams": [
+      "https://stream.radiojar.com/s90a46bpn3quv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "agdam-radio",
+    "name": "Ağdam radio",
+    "category": "music",
+    "streams": [
+      "https://a2.asurahosting.com:6650/radio.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "sn-gunssn",
+    "name": "Sən Günəşsən",
+    "category": "music",
+    "streams": [
+      "https://a5.asurahosting.com:6560/radio.mp3"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

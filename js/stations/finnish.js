@@ -55,7 +55,8 @@ window.STATIONS = [
     ],
     "br": [
       138
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -219,9 +220,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://rollfm.online/"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -699,7 +697,10 @@ window.STATIONS = [
     "streams": [
       "https://a10.asurahosting.com:7700/radio.mp3"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "utajarven-seurakunnan-kirkkoradio",
@@ -708,7 +709,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/486611/stream/543311"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "moi-web-radio",
@@ -717,7 +721,28 @@ window.STATIONS = [
     "streams": [
       "https://everestcast.streams.ovh/MOIWebRadio"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "radio-kempele",
+    "name": "Radio Kempele",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/283663/stream/329548"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "rql",
+    "name": "RQL",
+    "category": "music",
+    "streams": [
+      "https://a8.asurahosting.com:8140/radio.mp3"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

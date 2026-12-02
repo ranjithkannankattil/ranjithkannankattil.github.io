@@ -107,7 +107,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/r2gn1pgm4qruv"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -223,7 +223,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "harris-jayaraj-fm",
@@ -346,6 +347,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://psrlive4.listenon.in/mohan?station=mohanradio"
+    ],
+    "br": [
+      48
     ]
   },
   {
@@ -383,9 +387,7 @@ window.STATIONS = [
     "streams": [
       "https://cast4.asurahosting.com/proxy/neville/stream"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "minnal-fm",
@@ -795,7 +797,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      79
+      80
     ]
   },
   {
@@ -939,7 +941,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1177,7 +1179,10 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/kavi?station=kaviyarasarradio"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      48
+    ]
   },
   {
     "id": "isaiyaruvi-fm",
@@ -1739,4 +1744,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

@@ -405,6 +405,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "dzimwe-community-radio",
+    "name": "Dzimwe Community Radio",
+    "category": "music",
+    "streams": [
+      "https://live.netradio.pro/listen/dzimw/radio.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "adventist-north-malawi-radio-anmr",
+    "name": "Adventist North Malawi Radio (ANMR)",
+    "category": "music",
+    "streams": [
+      "https://play.streamafrica.net/anmr"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "antenna-web-lilongwe",
+    "name": "Antenna Web Lilongwe",
+    "category": "music",
+    "streams": [
+      "https://malawi.radioantennaweb.com/Lilongwe"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

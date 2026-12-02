@@ -204,7 +204,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
     ],
     "br": [
-      94
+      95
     ]
   },
   {
@@ -227,11 +227,7 @@ window.STATIONS = [
       "https://radio.wavespb.com/live/b69c296065db7627/b69c296065db7627.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio083/playlist.m3u8"
     ],
-    "akv": "Akashvani Kozhikode Real FM",
-    "br": [
-      0,
-      129
-    ]
+    "akv": "Akashvani Kozhikode Real FM"
   },
   {
     "id": "radio90fm",
@@ -515,7 +511,7 @@ window.STATIONS = [
       "https://a5.asurahosting.com:7450/radio.mp3"
     ],
     "br": [
-      192
+      320
     ]
   },
   {
@@ -1062,9 +1058,7 @@ window.STATIONS = [
       "https://cast1.my-control-panel.com/proxy/avefm/stream"
     ],
     "added": "2026-11-23",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "shalomradio",
@@ -1532,7 +1526,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-14",
     "br": [
-      1350
+      1850
     ]
   },
   {
@@ -1552,7 +1546,8 @@ window.STATIONS = [
     "streams": [
       "https://d3hrxqn1tritdh.cloudfront.net/6ff13de7ea9b53d7/6ff13de7ea9b53d7.m3u8"
     ],
-    "added": "2026-11-17"
+    "added": "2026-11-17",
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

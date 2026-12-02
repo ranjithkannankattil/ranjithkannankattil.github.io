@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1257
+      1335
     ]
   },
   {
@@ -452,7 +452,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1429
+      1430
     ]
   },
   {
@@ -668,7 +668,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      256
+      96
     ]
   },
   {
@@ -1033,6 +1033,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-leblon",
+    "name": "Radio leblon",
+    "category": "music",
+    "streams": [
+      "https://sonicpanel.oficialserver.com/8254/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "true-life-in-god-radio-japanese",
+    "name": "True Life in God Radio Japanese",
+    "category": "music",
+    "streams": [
+      "https://stream.tligradio.org/listen/japanese/radio.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "afn-360-tokyo",
+    "name": "AFN 360 Tokyo",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_TKO_SC"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

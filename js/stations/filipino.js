@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      71
+      78
     ]
   },
   {
@@ -711,7 +711,10 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      96,
+      96
+    ]
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -872,6 +875,33 @@ window.STATIONS = [
       "https://radio.didaskitchen.com/stream.flac"
     ],
     "added": "2026-12-01"
+  },
+  {
+    "id": "101-1-2day-fm",
+    "name": "101.1 2DAY FM",
+    "category": "music",
+    "streams": [
+      "https://stream3.hornhost.com/8040/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "102-4-bhestfriend-fm",
+    "name": "102.4 Bhestfriend FM",
+    "category": "music",
+    "streams": [
+      "https://eu8.fastcast4u.com/proxy/bhestfriendfm?mp=%2F1"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "104-7-ofw-heart-fm",
+    "name": "104.7 Ofw Heart FM",
+    "category": "music",
+    "streams": [
+      "https://stream.hornhost.com/8036/stream"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

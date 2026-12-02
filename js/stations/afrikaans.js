@@ -279,6 +279,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "cape-winelands-fm",
+    "name": "Cape Winelands FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/x265y658k0quv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "channel-islam",
+    "name": "Channel Islam",
+    "category": "devotional",
+    "streams": [
+      "https://edge.iono.fm/xice/109_medium.aac"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "classic-fm",
+    "name": "Classic FM",
+    "category": "music",
+    "streams": [
+      "https://edge.iono.fm/xice/49_medium.mp3?p=embed"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

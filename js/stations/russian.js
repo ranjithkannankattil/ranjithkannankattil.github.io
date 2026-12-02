@@ -65,9 +65,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://retroserver.streamr.ru:8043/retro256.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -291,7 +288,9 @@ window.STATIONS = [
     "streams": [
       "https://azura-cast.radiokansk.ru/listen/radiokansk/live"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "instrumental-jazz",
@@ -679,7 +678,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -747,9 +746,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-ultra",
@@ -843,9 +840,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "russian-chinese-music-radio",
@@ -966,7 +961,9 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/trust/mp3/128/31?"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-30",
@@ -975,10 +972,7 @@ window.STATIONS = [
     "streams": [
       "https://retroserver.streamr.ru:8043/retro128"
     ],
-    "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "eurodance",
@@ -1231,9 +1225,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/161"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-36",
@@ -1546,7 +1538,9 @@ window.STATIONS = [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "89-1fm",
@@ -1681,4 +1675,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

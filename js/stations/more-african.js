@@ -149,6 +149,33 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "antenna-web-harare",
+    "name": "Antenna Web Harare",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/AntennaWebHarare"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "antenna-web-mogadiscio",
+    "name": "Antenna Web Mogadiscio",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/AntennaWebSomalia"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "cevam-radio",
+    "name": "Cevam Radio",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/331132/stream/379453"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

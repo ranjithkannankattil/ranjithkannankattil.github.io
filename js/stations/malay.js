@@ -227,6 +227,33 @@ window.STATIONS = [
     "br": [
       96
     ]
+  },
+  {
+    "id": "bapakku-fm",
+    "name": "Bapakku FM",
+    "category": "music",
+    "streams": [
+      "https://servidor30-2.brlogic.com:7048/live"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "barakath-radio",
+    "name": "Barakath Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.rcs.revma.com/cy0s94xf268uv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "bisme-islamic-radio",
+    "name": "Bisme Islamic Radio",
+    "category": "devotional",
+    "streams": [
+      "https://stream.rcs.revma.com/pcr8x50uty8uv"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

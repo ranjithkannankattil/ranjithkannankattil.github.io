@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      191,
+      192,
       128
     ]
   },
@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      191
+      192
     ]
   },
   {
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      63
+      64
     ]
   },
   {
@@ -248,6 +248,10 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk7",
       "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
+    ],
+    "br": [
+      159,
+      192
     ]
   },
   {
@@ -399,6 +403,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/folkemusikk"
+    ],
+    "br": [
+      159
     ]
   },
   {
@@ -497,7 +504,10 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk12"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      158
+    ]
   },
   {
     "id": "norsk-pop",
@@ -544,7 +554,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-15",
     "br": [
-      159
+      158
     ]
   },
   {
@@ -590,7 +600,10 @@ window.STATIONS = [
     "streams": [
       "https://lyd.1fm.no/1fm_hq"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      160
+    ]
   },
   {
     "id": "norea-pluss-radio",
@@ -599,7 +612,10 @@ window.STATIONS = [
     "streams": [
       "https://audio.cloudrad.io/b4c9bc7a/live"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "icprm-radio-norway",
@@ -608,7 +624,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zenolive.com/71be2x2429duv"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "nrk-p2",
+    "name": "NRK P2",
+    "category": "music",
+    "streams": [
+      "https://lyd.nrk.no/nrk_radio_p2_mp3_h"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "nrk-jazz",
+    "name": "NRK Jazz",
+    "category": "music",
+    "streams": [
+      "https://lyd.nrk.no/nrk_radio_jazz_mp3_h"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "nrk-p1-oslo-og-akershus",
+    "name": "NRK P1 Oslo og Akershus",
+    "category": "music",
+    "streams": [
+      "https://lyd.nrk.no/nrk_radio_p1_ostlandssendingen_mp3_m"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

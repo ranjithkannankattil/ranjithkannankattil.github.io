@@ -198,7 +198,9 @@ window.STATIONS = [
     "streams": [
       "https://atlfm1005.radioca.st/stream?type=http&nocache=231"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "pentradio-100-1-fm",
@@ -364,7 +366,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/249ba9e1q0quv"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -649,4 +651,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

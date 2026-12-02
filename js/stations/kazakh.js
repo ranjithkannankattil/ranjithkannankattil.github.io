@@ -185,7 +185,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022692/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "cnr-17",
@@ -206,6 +208,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-lux-fm",
+    "name": "Radio Lux FM",
+    "category": "music",
+    "streams": [
+      "https://icecast.luxfm.kz/luxfm"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "synthwave-club",
+    "name": "Synthwave Club",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/hutw7c7q9c0uv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "gfm",
+    "name": "GFM",
+    "category": "music",
+    "streams": [
+      "https://listen.geometry.fm/320.mp3"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

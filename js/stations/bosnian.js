@@ -31,9 +31,7 @@ window.STATIONS = [
     "streams": [
       "https://team-data.ba:10000/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-studio-m",
@@ -557,7 +555,10 @@ window.STATIONS = [
     "streams": [
       "https://s8.iqstreaming.com:8034/stream"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "krajiski-radio-dubica",
@@ -566,7 +567,37 @@ window.STATIONS = [
     "streams": [
       "https://stream1.srvnetplus.com:18039/radio/8020/radio.mp3?type=.mp3/*.mp3"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "free",
+    "name": "Free",
+    "category": "music",
+    "streams": [
+      "https://eliot.vestreams.com/8008/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-dee",
+    "name": "Radio Dee",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/7wbvyq20qg0uv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-san",
+    "name": "Radio San",
+    "category": "music",
+    "streams": [
+      "https://stream.master-dizajn.com/8020/stream"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

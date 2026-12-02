@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      147
+      145
     ]
   },
   {
@@ -620,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -634,6 +634,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "5-radio",
+    "name": "5 Radio",
+    "category": "music",
+    "streams": [
+      "https://rgelive.akamaized.net/hls/live/2043150/radio5/playlist.m3u8"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "antenna-web-tel-aviv",
+    "name": "Antenna Web Tel Aviv",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/Antenna-Web-Tel-Aviv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "better-radio",
+    "name": "Better Radio",
+    "category": "music",
+    "streams": [
+      "https://radio.betteradio.live/listen/better_radio/live"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

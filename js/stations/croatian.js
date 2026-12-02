@@ -75,7 +75,9 @@ window.STATIONS = [
     "streams": [
       "https://mirm.live/mir.mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "pumpaj-radio",
@@ -631,7 +633,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      80
+      96
     ]
   },
   {
@@ -1085,7 +1087,10 @@ window.STATIONS = [
     "streams": [
       "https://ec2s.crolive.com.hr:2535/stream"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "balkanbeatz",
@@ -1094,7 +1099,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/719480/stream/785282"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "btb-radio",
@@ -1103,7 +1111,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/u3zka7gtyhhvv"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "drama-radio",
+    "name": "Drama Radio",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/626884/stream/689212"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "kristov-radio",
+    "name": "Kristov Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/1e9hdff8yy7uv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "live-radio",
+    "name": "Live Radio",
+    "category": "music",
+    "streams": [
+      "https://cast3.asurahosting.com/proxy/igor/stream"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

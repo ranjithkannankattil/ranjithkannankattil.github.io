@@ -456,6 +456,33 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "102-3-heart-fm",
+    "name": "102.3 Heart FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/c7wmzug90rhvv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "biblia-husema",
+    "name": "Biblia Husema",
+    "category": "music",
+    "streams": [
+      "https://bhbradio-atunwadigital.streamguys1.com/bhbradio"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "bidibidi-fm-95-3",
+    "name": "Bidibidi FM 95.3",
+    "category": "music",
+    "streams": [
+      "https://bidibidi_fm.streampartner.nl/live?type=.mp3"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

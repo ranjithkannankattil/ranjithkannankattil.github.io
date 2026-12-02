@@ -726,7 +726,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -748,7 +748,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/gvz5q869n98uv"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "80s-90s-dance-radio",
@@ -757,7 +760,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/9vqrmoduiistv"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "80s-90s-party-mix-radio",
@@ -766,7 +772,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/b4wkbpdn6s8uv"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "80s-90s-party-radio",
+    "name": "80s 90s Party Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/bdh16ndn6s8uv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "897-dance",
+    "name": "897 DANCE",
+    "category": "music",
+    "streams": [
+      "https://c34.radioboss.fm:8106/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "airadio-wolrd",
+    "name": "Airadio.wolrd",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/709946/stream/775490"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";

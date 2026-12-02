@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      73
+      209
     ]
   },
   {
@@ -162,6 +162,33 @@ window.STATIONS = [
     "br": [
       256
     ]
+  },
+  {
+    "id": "m-radio-giai-tri-viet-nam",
+    "name": "M Radio Giải Trí Việt Nam",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/4q7y9hvkp2zuv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "quran-in-vietnamese",
+    "name": "Quran in Vietnamese",
+    "category": "devotional",
+    "streams": [
+      "https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/stream.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "vovgt-tp-ho-chi-minh",
+    "name": "VOVGT TP Hồ Chí Minh",
+    "category": "music",
+    "streams": [
+      "https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/chunklist_w1213978008.m3u8"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-01T17:11Z";
+window.STATIONS_CHECKED = "2026-12-02T12:29Z";
