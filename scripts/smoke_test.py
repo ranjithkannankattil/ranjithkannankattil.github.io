@@ -39,11 +39,12 @@ def tap(b):
 
 def state():
     """Our session's playback state from Android (3 = playing, 2 = paused), or None."""
+    # Android 14 writes "state=PlaybackState {state=PLAYING(3), …"; older ones "state=PlaybackState {state=3, …"
     d = sh("adb shell dumpsys media_session")
-    i = d.find(f"package={PKG}")
+    i = d.find(PKG)
     if i < 0:
         return None
-    m = re.search(r"state=PlaybackState \{state=(\d+)", d[i:i + 4000])
+    m = re.search(r"state=PlaybackState \{state=(?:[A-Z_]+\()?(\d+)", d[i:i + 6000])
     return int(m.group(1)) if m else None
 
 
