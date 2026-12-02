@@ -68,7 +68,6 @@
     "luganda:foundation-of-truth-radio": 88,
     "malay:myfriends-station": 46,
     "malayalam:air-akashvani-malayalam": 1,
-    "malayalam:avefm": 1,
     "malayalam:greenradio": 88,
     "malayalam:keralafm": 88,
     "malayalam:mazhavilfm": 88,
@@ -1349,11 +1348,6 @@
     "fails": 1,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-10-20"
-  },
-  "https://cast1.my-control-panel.com/proxy/avefm/stream": {
-    "fails": 1,
-    "last_reason": "HTTP 500 error page",
-    "since": "2026-12-02"
   },
   "https://cast1.my-control-panel.com/proxy/geethan3/stream": {
     "fails": 73,

@@ -1057,8 +1057,7 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/avefm/stream"
     ],
-    "added": "2026-11-23",
-    "offline": true
+    "added": "2026-11-23"
   },
   {
     "id": "shalomradio",
@@ -1550,4 +1549,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T12:55Z";
