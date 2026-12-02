@@ -41,8 +41,8 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -camera-back none
           script: |
             adb logcat -c || true
-            gradle --no-daemon -PtestRelease :app:connectedPlayReleaseAndroidTest || echo "SOME TESTS FAILED" > /tmp/failed.txt
-            adb logcat -d -s VELVET-TEST:I AndroidRuntime:E ExoPlayerImpl:E MediaSessionService:W > /tmp/velvet-log.txt || true
+            timeout 1800 gradle --no-daemon -PtestRelease :app:connectedPlayReleaseAndroidTest || echo "SOME TESTS FAILED (or over 30 minutes)" > /tmp/failed.txt
+            adb logcat -d -s VELVET-TEST:I AndroidRuntime:E ExoPlayerImpl:E MediaSessionService:W TestRunner:I > /tmp/velvet-log.txt || true
             adb logcat -d > /tmp/full-log.txt || true
       - name: Save results to the velvet-device-results branch
         if: always()
