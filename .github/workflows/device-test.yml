@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [radio-native-dev]
-    paths: ["app/src/**", "app/build.gradle.kts", ".github/workflows/device-test.yml"]
+    paths: ["app/src/**", "app/build.gradle.kts", "app/*.pro", ".github/workflows/device-test.yml"]
 concurrency:
   group: velvet-device
   cancel-in-progress: true
