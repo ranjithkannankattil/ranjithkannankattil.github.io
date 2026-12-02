@@ -133,6 +133,10 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   scroll place, alarm Save in the top bar, and the alarm fix from his silent 7:50 alarm (21 Nov 2026): another app taking the
   sound no longer ends a ringing alarm (only Stop / Snooze / his own pause do), and a guard 40 s after firing
   (`AlarmReceiver.GUARD`) rings the alarm sound from an insistent notification if nothing played. Device test t22.
+- **Code shrinking (from 2.10, Google's request of 2 Dec 2026)**: release builds use R8 (`app/proguard-rules.pro`; keep
+  `VelvetCastOptions`); `play_upload.py` uploads `mapping.txt` with each release and the build keeps it as an Actions artifact.
+  Emulator checks: the full suite runs on the normal build (tests call Media3 by name, which shrinking renames) and
+  `scripts/smoke_test.py` plays a station on the shrunk release APK (open, play, rotate, media button, no crash).
 - Old Capacitor wrapper: branch `radio-app` (don't push there — it would publish a 1.x release).
   iPhone: still that wrapper, installed from his Mac with Xcode (free Apple ID, re-run every 7 days);
   no iPhone app for other people — the site says so.
