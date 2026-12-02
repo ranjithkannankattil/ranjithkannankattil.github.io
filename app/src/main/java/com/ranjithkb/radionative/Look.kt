@@ -54,6 +54,7 @@ import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextStyle
@@ -466,117 +467,151 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
     val hasSong = song.isNotBlank() && song != station
     val artist = (now.md.artist?.toString() ?: "").split(" · ").filter { it != station }.joinToString(" · ")
     BoxWithConstraints(Modifier.fillMaxSize().background(PlayerBg).pointerInput(Unit) { detectTapGestures { } }
-        .statusBarsPadding().navigationBarsPadding()) {
+        .statusBarsPadding().navigationBarsPadding().displayCutoutPadding()) {
         val h = maxHeight; val fullW = maxWidth
-        val art = minOf(260f, maxWidth.value - 80f, h.value * 0.32f).coerceAtLeast(110f)
-        Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).heightIn(min = h)
+        // Wide (a phone on its side, a car screen): cover or radio on the left, everything else on the right, so nothing
+        // needs scrolling (his car screen, Nov 2026: controls were below the fold with empty space at both sides)
+        val wide = PlayerLayout.wide(fullW.value, h.value)
+        val leftW = if (wide) PlayerLayout.leftWidth(fullW.value, h.value) else fullW.value
+        val art = if (wide) minOf(leftW - 24f, h.value - 100f).coerceAtLeast(110f)   // room for the visualiser switch
+                  else minOf(260f, maxWidth.value - 80f, h.value * 0.32f).coerceAtLeast(110f)
+        // every look gets the same room, so the station, song and buttons stay in exactly the same place
+        // whichever look you swipe to, and nothing is pushed off the bottom (he saw both, 26 Nov 2026)
+        val slot = if (wide) h.value - 12f else maxOf(h.value * 0.42f, art + 66f)
+        val visW = if (wide) leftW - 16f else fullW.value - 48f
+        val headerPart: @Composable () -> Unit = {
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    IconButton(collapse, Modifier.size(48.dp).offset(x = (-12).dp)) { LineIcon(R.drawable.ln_down, "Back to the stations", 24) }
+                    Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
+                        Label(if (language.isNotBlank()) "Now playing · $language" else "Now playing", Soft, 10) }
+                    if (!now.playing && !now.buffering) IconButton(onCloseAll, Modifier.size(48.dp).offset(x = 12.dp)) {
+                        LineIcon(R.drawable.ln_close, "Stop and close the player", 20, Soft) }
+                    else Spacer(Modifier.size(48.dp))
+                }
+        }
+        val visualPart: @Composable () -> Unit = {
+                val era = Eras.byId(Theme.look)
+                // swiping the cover (or the radio, away from its knobs) flips through the player looks: Standard and the six radios
+                val ctx = androidx.compose.ui.platform.LocalContext.current
+                var shown by remember { mutableStateOf<String?>(null) }
+                LaunchedEffect(shown) { if (shown != null) { kotlinx.coroutines.delay(1400); shown = null } }
+                val flip: (Int) -> Unit = { dir -> Theme.look = Eras.step(Theme.look, dir); Theme.save(ctx); shown = Eras.name(Theme.look) }
+                val slide = rememberLookSlide()
+                Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+                // every look gets the same room, so the station, song and buttons below stay in exactly the same place
+                // whichever look you swipe to, and nothing is pushed off the bottom (he saw both, 26 Nov 2026)
+                Column(Modifier.fillMaxWidth().height(slot.dp).lookSlide(slide), horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.Center) {
+                if (era != null) {
+                    // a radio from one era: it takes the cover's place (its own needles and meters replace the visualiser)
+                    val rw = visW
+                    val tone = if (Eras.hasTone(era.id)) 44f else 0f            // room for "Reset knobs" under the radio
+                    val rh = minOf(slot - 10f - tone, rw * era.h / era.w).coerceAtLeast(120f) + tone
+                    Box(Modifier.padding(top = 10.dp).fillMaxWidth().height(rh.dp), contentAlignment = Alignment.Center) {
+                        EraRadio(era, now, c, Modifier.fillMaxSize(), onSwipe = flip, slide = slide)
+                    }
+                } else {
+                    Box(Modifier.padding(top = 10.dp).size(art.dp).background(ArtBg).themeSwipe(flip, slide), contentAlignment = Alignment.Center) {
+                        val bmp = artBitmap(now.md.artworkUri?.toString()?.takeUnless(CarArt::isStationArt))
+                        if (bmp != null) Image(bmp.asImageBitmap(), null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop,
+                            alpha = if (Theme.viz == "circle") 0.35f else 1f)
+                        // the visualiser gets its own space on the cover, so it never runs over the logo or the station's name
+                        val band = Theme.viz == "bars" || Theme.viz == "waves"
+                        val nameColor = if (Palettes.luma(ArtBg) < 0.5f) Color(0xFFE6DCE2) else Title
+                        if (bmp == null) Box(Modifier.fillMaxSize().padding(12.dp).border(1.dp, GoldC.copy(alpha = 0.5f))) {
+                            Column(Modifier.fillMaxSize().padding(horizontal = 10.dp, vertical = 10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                                Spacer(Modifier.weight(1f))
+                                Icon(painterResource(R.drawable.ic_logo_mark), null, Modifier.size((art * (if (band) 0.2f else 0.26f)).dp), tint = GoldC)
+                                // the station name on the cover (not with the circle, which draws round the logo; it's shown below anyway)
+                                if (Theme.viz != "circle") Label(station, nameColor, 9, Modifier.padding(top = 10.dp, start = 4.dp, end = 4.dp))
+                                Spacer(Modifier.weight(1f))
+                                if (band) VizView(Theme.viz, now.playing, Modifier.fillMaxWidth().height((art * 0.30f).dp).padding(horizontal = 4.dp))
+                            }
+                            if (Theme.viz == "circle") VizView("circle", now.playing, Modifier.fillMaxSize().padding(4.dp))
+                        } else {
+                            if (Theme.viz == "circle") VizView("circle", now.playing, Modifier.fillMaxSize().padding(8.dp))
+                            else if (band) Box(Modifier.align(Alignment.BottomCenter).fillMaxWidth().height((art * 0.34f).dp)
+                                .background(ArtBg.copy(alpha = 0.72f))) {   // a soft band over the song's cover picture
+                                VizView(Theme.viz, now.playing, Modifier.fillMaxSize().padding(horizontal = 14.dp, vertical = 8.dp))
+                            }
+                        }
+                    }
+                    VizSwitcher()   // off: a quiet "Visualiser" switch; on: Bars · Waves · Circle · Off
+                }
+                }
+                ThemeToast(slide.peek ?: shown)   // one name pop-up over both: the coming look while sliding, then the new one
+                }
+        }
+        val infoPart: @Composable () -> Unit = {
+                Column(Modifier.fillMaxWidth().padding(top = if (wide) 0.dp else 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                    // the ♡ sits right by the station's name, within thumb reach (agreed 26 Nov)
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Label(if (hasSong) "On $station" else station, AccentText, 10, Modifier.weight(1f, fill = false))
+                        if (onFav != null) IconButton(onFav, Modifier.size(44.dp)) {
+                            LineIcon(if (isFav) R.drawable.ln_heart_fill else R.drawable.ln_heart,
+                                if (isFav) "Remove $station from favourites" else "Add $station to favourites", 22, if (isFav) AccentText else Soft) }
+                    }
+                    val big = if (hasSong) song else station
+                    Text(big, fontSize = if (big.length > 24) 22.sp else 26.sp, lineHeight = if (big.length > 24) 27.sp else 31.sp,
+                        fontWeight = FontWeight.Light, letterSpacing = 0.5.sp, color = Title, textAlign = TextAlign.Center, maxLines = if (wide) 1 else 2,
+                        overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = if (wide) 2.dp else 8.dp))
+                    val second = now.error ?: if (now.buffering) "Connecting…" else if (hasSong) artist else if (cast.connected) "Playing on your TV / speaker" else "Live radio"
+                    if (second.isNotBlank()) Text(second, fontSize = 15.sp, fontWeight = FontWeight.Light, color = Soft, textAlign = TextAlign.Center,
+                        maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 3.dp))
+                    // side by side: the stars and Comments share one line when the player is laid out wide
+                    if (wide) Row(verticalAlignment = Alignment.CenterVertically) { rating() } else rating()
+                }
+        }
+        val controlsPart: @Composable () -> Unit = {
+                Row(Modifier.padding(top = if (wide) 2.dp else 6.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(if (wide) 32.dp else 40.dp)) {
+                    IconButton({ c?.prevStation() }, Modifier.size(56.dp)) { LineIcon(R.drawable.ln_prev, "Previous station", 26) }
+                    val ring = if (Theme.dark) GoldC else Title
+                    Box(Modifier.size(if (wide) 64.dp else 80.dp).clip(CircleShape).border(1.dp, ring, CircleShape)
+                        .clickable(onClickLabel = if (now.playing) "Pause" else "Play") { c?.let { if (it.isPlaying) it.pause() else { it.prepare(); it.play() } } },
+                        contentAlignment = Alignment.Center) {
+                        LineIcon(if (now.playing) R.drawable.ln_pause else R.drawable.ln_play, if (now.playing) "Pause" else "Play", 26, ring)
+                    }
+                    IconButton({ c?.nextStation() }, Modifier.size(56.dp)) { LineIcon(R.drawable.ln_next, "Next station", 26) }
+                }
+        }
+        val cellsPart: @Composable () -> Unit = {
+                Row(Modifier.fillMaxWidth().padding(top = if (wide) 8.dp else 14.dp).drawBehind {
+                    drawLine(Line, Offset(0f, 0f), Offset(size.width, 0f), 1.dp.toPx())
+                    drawLine(Line, Offset(0f, size.height), Offset(size.width, size.height), 1.dp.toPx()) }.height(if (wide) 54.dp else 66.dp)) {
+                    @Composable fun Cell(label: String, enabled: Boolean, first: Boolean, onClick: () -> Unit, icon: Int, tint: Color = Title) =
+                        Column(Modifier.weight(1f).fillMaxHeight().drawBehind { if (!first) drawLine(Line, Offset(0f, 0f), Offset(0f, size.height), 1.dp.toPx()) }
+                            .clickable(enabled = enabled, onClickLabel = label, onClick = onClick).alpha(if (enabled) 1f else 0.35f),
+                            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+                            LineIcon(icon, null, 20, tint)
+                            Label(label, Title, 9, Modifier.padding(top = 7.dp))
+                        }
+                    Cell("Share", true, true, onShare, R.drawable.ln_share)
+                    Cell("Spotify", onSpotify != null, false, { onSpotify?.invoke() }, R.drawable.ln_spotify)
+                    val sleepOn = SleepTimer.at > 0
+                    Cell(if (sleepOn) sleepLeft() else "Sleep", true, false, onSleep, R.drawable.ln_sleep, if (sleepOn) GoldC else Title)
+                    if (cast.available) Cell(if (cast.connected) "Casting" else "Cast", true, false, onCast, R.drawable.ln_cast, if (cast.connected) GoldC else Title)
+                }
+        }
+        if (wide) Row(Modifier.fillMaxSize().padding(start = Pad, end = Pad).testTag("player-wide"), verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.width(leftW.dp).fillMaxHeight(), contentAlignment = Alignment.Center) { visualPart() }
+            Spacer(Modifier.width(16.dp))
+            // still scrolls on a very short screen rather than cut anything off, but is laid out to fit without it
+            Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(top = 2.dp, bottom = 6.dp),
+                verticalArrangement = Arrangement.SpaceEvenly, horizontalAlignment = Alignment.CenterHorizontally) {
+                headerPart(); infoPart(); controlsPart(); cellsPart()
+            }
+        } else Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).heightIn(min = h)
             .padding(start = Pad, end = Pad, top = 6.dp, bottom = 18.dp),
             verticalArrangement = Arrangement.SpaceBetween, horizontalAlignment = Alignment.CenterHorizontally) {
-            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                IconButton(collapse, Modifier.size(48.dp).offset(x = (-12).dp)) { LineIcon(R.drawable.ln_down, "Back to the stations", 24) }
-                Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
-                    Label(if (language.isNotBlank()) "Now playing · $language" else "Now playing", Soft, 10) }
-                if (!now.playing && !now.buffering) IconButton(onCloseAll, Modifier.size(48.dp).offset(x = 12.dp)) {
-                    LineIcon(R.drawable.ln_close, "Stop and close the player", 20, Soft) }
-                else Spacer(Modifier.size(48.dp))
-            }
-            val era = Eras.byId(Theme.look)
-            // swiping the cover (or the radio, away from its knobs) flips through the player looks: Standard and the six radios
-            val ctx = androidx.compose.ui.platform.LocalContext.current
-            var shown by remember { mutableStateOf<String?>(null) }
-            LaunchedEffect(shown) { if (shown != null) { kotlinx.coroutines.delay(1400); shown = null } }
-            val flip: (Int) -> Unit = { dir -> Theme.look = Eras.step(Theme.look, dir); Theme.save(ctx); shown = Eras.name(Theme.look) }
-            val slide = rememberLookSlide()
-            Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-            // every look gets the same room, so the station, song and buttons below stay in exactly the same place
-            // whichever look you swipe to, and nothing is pushed off the bottom (he saw both, 26 Nov 2026)
-            val slot = maxOf(h.value * 0.42f, art + 66f)
-            Column(Modifier.fillMaxWidth().height(slot.dp).lookSlide(slide), horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.Center) {
-            if (era != null) {
-                // a radio from one era: it takes the cover's place (its own needles and meters replace the visualiser)
-                val rw = fullW.value - 48f
-                val tone = if (Eras.hasTone(era.id)) 44f else 0f            // room for "Reset knobs" under the radio
-                val rh = minOf(slot - 10f - tone, rw * era.h / era.w).coerceAtLeast(120f) + tone
-                Box(Modifier.padding(top = 10.dp).fillMaxWidth().height(rh.dp), contentAlignment = Alignment.Center) {
-                    EraRadio(era, now, c, Modifier.fillMaxSize(), onSwipe = flip, slide = slide)
-                }
-            } else {
-                Box(Modifier.padding(top = 10.dp).size(art.dp).background(ArtBg).themeSwipe(flip, slide), contentAlignment = Alignment.Center) {
-                    val bmp = artBitmap(now.md.artworkUri?.toString()?.takeUnless(CarArt::isStationArt))
-                    if (bmp != null) Image(bmp.asImageBitmap(), null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop,
-                        alpha = if (Theme.viz == "circle") 0.35f else 1f)
-                    // the visualiser gets its own space on the cover, so it never runs over the logo or the station's name
-                    val band = Theme.viz == "bars" || Theme.viz == "waves"
-                    val nameColor = if (Palettes.luma(ArtBg) < 0.5f) Color(0xFFE6DCE2) else Title
-                    if (bmp == null) Box(Modifier.fillMaxSize().padding(12.dp).border(1.dp, GoldC.copy(alpha = 0.5f))) {
-                        Column(Modifier.fillMaxSize().padding(horizontal = 10.dp, vertical = 10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                            Spacer(Modifier.weight(1f))
-                            Icon(painterResource(R.drawable.ic_logo_mark), null, Modifier.size((art * (if (band) 0.2f else 0.26f)).dp), tint = GoldC)
-                            // the station name on the cover (not with the circle, which draws round the logo; it's shown below anyway)
-                            if (Theme.viz != "circle") Label(station, nameColor, 9, Modifier.padding(top = 10.dp, start = 4.dp, end = 4.dp))
-                            Spacer(Modifier.weight(1f))
-                            if (band) VizView(Theme.viz, now.playing, Modifier.fillMaxWidth().height((art * 0.30f).dp).padding(horizontal = 4.dp))
-                        }
-                        if (Theme.viz == "circle") VizView("circle", now.playing, Modifier.fillMaxSize().padding(4.dp))
-                    } else {
-                        if (Theme.viz == "circle") VizView("circle", now.playing, Modifier.fillMaxSize().padding(8.dp))
-                        else if (band) Box(Modifier.align(Alignment.BottomCenter).fillMaxWidth().height((art * 0.34f).dp)
-                            .background(ArtBg.copy(alpha = 0.72f))) {   // a soft band over the song's cover picture
-                            VizView(Theme.viz, now.playing, Modifier.fillMaxSize().padding(horizontal = 14.dp, vertical = 8.dp))
-                        }
-                    }
-                }
-                VizSwitcher()   // off: a quiet "Visualiser" switch; on: Bars · Waves · Circle · Off
-            }
-            }
-            ThemeToast(slide.peek ?: shown)   // one name pop-up over both: the coming look while sliding, then the new one
-            }
-            Column(Modifier.fillMaxWidth().padding(top = 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                // the ♡ sits right by the station's name, within thumb reach (agreed 26 Nov)
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Label(if (hasSong) "On $station" else station, AccentText, 10, Modifier.weight(1f, fill = false))
-                    if (onFav != null) IconButton(onFav, Modifier.size(44.dp)) {
-                        LineIcon(if (isFav) R.drawable.ln_heart_fill else R.drawable.ln_heart,
-                            if (isFav) "Remove $station from favourites" else "Add $station to favourites", 22, if (isFav) AccentText else Soft) }
-                }
-                val big = if (hasSong) song else station
-                Text(big, fontSize = if (big.length > 24) 22.sp else 26.sp, lineHeight = if (big.length > 24) 27.sp else 31.sp,
-                    fontWeight = FontWeight.Light, letterSpacing = 0.5.sp, color = Title, textAlign = TextAlign.Center, maxLines = 2,
-                    overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 8.dp))
-                val second = now.error ?: if (now.buffering) "Connecting…" else if (hasSong) artist else if (cast.connected) "Playing on your TV / speaker" else "Live radio"
-                if (second.isNotBlank()) Text(second, fontSize = 15.sp, fontWeight = FontWeight.Light, color = Soft, textAlign = TextAlign.Center,
-                    maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 3.dp))
-                rating()
-            }
-            Row(Modifier.padding(top = 6.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(40.dp)) {
-                IconButton({ c?.prevStation() }, Modifier.size(56.dp)) { LineIcon(R.drawable.ln_prev, "Previous station", 26) }
-                val ring = if (Theme.dark) GoldC else Title
-                Box(Modifier.size(80.dp).clip(CircleShape).border(1.dp, ring, CircleShape)
-                    .clickable(onClickLabel = if (now.playing) "Pause" else "Play") { c?.let { if (it.isPlaying) it.pause() else { it.prepare(); it.play() } } },
-                    contentAlignment = Alignment.Center) {
-                    LineIcon(if (now.playing) R.drawable.ln_pause else R.drawable.ln_play, if (now.playing) "Pause" else "Play", 26, ring)
-                }
-                IconButton({ c?.nextStation() }, Modifier.size(56.dp)) { LineIcon(R.drawable.ln_next, "Next station", 26) }
-            }
-            Row(Modifier.fillMaxWidth().padding(top = 14.dp).drawBehind {
-                drawLine(Line, Offset(0f, 0f), Offset(size.width, 0f), 1.dp.toPx())
-                drawLine(Line, Offset(0f, size.height), Offset(size.width, size.height), 1.dp.toPx()) }.height(66.dp)) {
-                @Composable fun Cell(label: String, enabled: Boolean, first: Boolean, onClick: () -> Unit, icon: Int, tint: Color = Title) =
-                    Column(Modifier.weight(1f).fillMaxHeight().drawBehind { if (!first) drawLine(Line, Offset(0f, 0f), Offset(0f, size.height), 1.dp.toPx()) }
-                        .clickable(enabled = enabled, onClickLabel = label, onClick = onClick).alpha(if (enabled) 1f else 0.35f),
-                        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
-                        LineIcon(icon, null, 20, tint)
-                        Label(label, Title, 9, Modifier.padding(top = 7.dp))
-                    }
-                Cell("Share", true, true, onShare, R.drawable.ln_share)
-                Cell("Spotify", onSpotify != null, false, { onSpotify?.invoke() }, R.drawable.ln_spotify)
-                val sleepOn = SleepTimer.at > 0
-                Cell(if (sleepOn) sleepLeft() else "Sleep", true, false, onSleep, R.drawable.ln_sleep, if (sleepOn) GoldC else Title)
-                if (cast.available) Cell(if (cast.connected) "Casting" else "Cast", true, false, onCast, R.drawable.ln_cast, if (cast.connected) GoldC else Title)
-            }
+            headerPart(); visualPart(); infoPart(); controlsPart(); cellsPart()
         }
     }
+}
+
+/** When the big player goes side by side (landscape phones, car screens), and how wide its picture side is. */
+object PlayerLayout {
+    fun wide(w: Float, h: Float) = w > h * 1.2f
+    fun leftWidth(w: Float, h: Float) = minOf(w * 0.46f, h + 40f).coerceAtLeast(160f)
 }
 
 /** Search every station in every language. Recent searches and quick ideas before you type. */
@@ -601,7 +636,7 @@ fun SearchContent(all: List<Station>?, currentLang: String, langOf: (Station) ->
         }.take(150)
     }
     Column(Modifier.fillMaxSize().background(Paper).pointerInput(Unit) { detectTapGestures { } }
-        .statusBarsPadding().navigationBarsPadding().imePadding()) {
+        .statusBarsPadding().navigationBarsPadding().displayCutoutPadding().imePadding()) {
         Row(Modifier.padding(start = 10.dp, end = 20.dp, top = 12.dp), verticalAlignment = Alignment.CenterVertically) {
             IconButton(close, Modifier.size(52.dp)) { LineIcon(R.drawable.ln_back, "Back", 24) }
             Label(t("Search"), Title, 13, weight = FontWeight.Medium)

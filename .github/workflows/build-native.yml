@@ -32,6 +32,12 @@ jobs:
           gradle --no-daemon :app:assembleWebRelease :app:bundlePlayRelease
           cp app/build/outputs/apk/web/release/app-web-release.apk Radio.apk
           cp app/build/outputs/bundle/playRelease/app-play-release.aab Radio-Velvet-Play.aab
+      - name: Keep the crash-decoding files (code shrinking renames the code; these turn crash reports back into names)
+        uses: actions/upload-artifact@v4
+        with:
+          name: crash-decoding-${{ github.run_number }}
+          path: app/build/outputs/mapping/
+          retention-days: 90
       - name: Publish as the Radio app release (website download + update banners read it)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -120,4 +126,4 @@ jobs:
           if [ -z "$PLAY_SERVICE_ACCOUNT" ]; then echo "No Play key yet: skipping"; exit 0; fi
           pip install -q google-api-python-client google-auth
           NOTES=$(sed -n '/^What.s new:/,/^$/p' notes.md | sed '1d;/^$/d' | head -6)
-          python3 scripts/play_upload.py Radio-Velvet-Play.aab "$APP_VERSION" "$NOTES"
+          python3 scripts/play_upload.py Radio-Velvet-Play.aab "$APP_VERSION" "$NOTES" app/build/outputs/mapping/playRelease/mapping.txt

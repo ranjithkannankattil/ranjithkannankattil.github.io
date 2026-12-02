@@ -41,9 +41,22 @@ android {
             buildConfigField("String", "WA_NUMBER", "\"" + (System.getenv("RADIO_WA_NUMBER") ?: "").filter { it.isDigit() } + "\"") }
     }
     buildTypes {
-        release { isMinifyEnabled = false; signingConfig = signingConfigs.getByName("shared") }
+        release {
+            // Google Play asks for shrunk and obfuscated code (Play Console, 2 Dec 2026: "DEX code optimisation below
+            // threshold, obfuscation 0%", fix by Feb 2027). R8 shrinks and renames the code; the mapping file goes to
+            // Play with each release (scripts/play_upload.py) so crash reports stay readable.
+            isMinifyEnabled = true; isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            // emulator checks on the release build keep our own classes whole, so the tests can reach them;
+            // the libraries (Media3, Cast, Car, Compose) are still shrunk exactly as shipped
+            if (project.hasProperty("testRelease")) proguardFiles("proguard-test.pro")
+            ndk { debugSymbolLevel = "SYMBOL_TABLE" }   // native symbols in the bundle (Play's second warning)
+            signingConfig = signingConfigs.getByName("shared")
+        }
         debug { signingConfig = signingConfigs.getByName("shared") }
     }
+    // emulator checks run on the shrunk release build when asked (-PtestRelease), i.e. what people install
+    testBuildType = if (project.hasProperty("testRelease")) "release" else "debug"
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = "17" }
     buildFeatures { compose = true; buildConfig = true }

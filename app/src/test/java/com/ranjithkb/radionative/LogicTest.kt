@@ -715,5 +715,19 @@ class LogicTest {
         val toSpeaker = Cast.forCast(back)
         assertEquals(androidx.media3.common.MimeTypes.AUDIO_MPEG, toSpeaker.localConfiguration?.mimeType)
     }
-}
 
+    // Chandu, Dec 2026: a weak network's error page must never replace a good saved station list
+    @Test fun downloads_are_checked_before_saving() {
+        assertTrue(Repo.looksRight("st-malayalam.js", "window.STATIONS = [{\"id\":\"a\"}];"))
+        assertFalse(Repo.looksRight("st-malayalam.js", "<html><body>Connect to hotel Wi-Fi</body></html>"))
+        assertFalse(Repo.looksRight("st-malayalam.js", ""))
+        assertTrue(Repo.looksRight("radio-faq.json", " {\"q\": []}"))
+        assertFalse(Repo.looksRight("radio-faq.json", "<!doctype html>"))
+    }
+
+    @Test fun player_goes_side_by_side_only_when_wide() {
+        assertTrue(PlayerLayout.wide(915f, 412f)); assertTrue(PlayerLayout.wide(800f, 480f)); assertTrue(PlayerLayout.wide(1280f, 480f))
+        assertFalse(PlayerLayout.wide(390f, 844f)); assertFalse(PlayerLayout.wide(600f, 560f))
+        assertTrue(PlayerLayout.leftWidth(915f, 412f) <= 452f)
+    }
+}

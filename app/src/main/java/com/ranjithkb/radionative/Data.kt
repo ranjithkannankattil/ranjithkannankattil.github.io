@@ -4,6 +4,7 @@ import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
@@ -45,12 +46,42 @@ data class Station(val id: String, val name: String, val category: String, val s
 object Repo {
     private const val SITE = "https://ranjithkb.com"
 
+    /** Longest a whole download may take: on a very weak signal (in the car) a list can trickle in for minutes. */
+    const val FETCH_LIMIT_MS = 30_000L
+
     private fun fetch(url: String): String {
         val c = URL(url).openConnection() as HttpURLConnection
         c.connectTimeout = 10000; c.readTimeout = 15000
         c.setRequestProperty("User-Agent", "RanjithkbRadio-Android"); c.setRequestProperty("Referer", "https://ranjithkb.com/")
-        return c.inputStream.bufferedReader().use { it.readText() }
+        val start = System.currentTimeMillis()
+        try {
+            if (c.responseCode !in 200..299) throw java.io.IOException("HTTP ${c.responseCode}")
+            val out = StringBuilder(); val buf = CharArray(16 * 1024)
+            c.inputStream.bufferedReader().use { r ->
+                while (true) {
+                    val n = r.read(buf); if (n < 0) break
+                    out.append(buf, 0, n)
+                    if (System.currentTimeMillis() - start > FETCH_LIMIT_MS) throw java.io.IOException("too slow")
+                }
+            }
+            return out.toString()
+        } finally { c.disconnect() }
     }
+
+    /** Background refreshes of old saved lists (the saved copy is shown meanwhile). */
+    private val refresher = kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.SupervisorJob() + Dispatchers.IO)
+    private val refreshing = java.util.Collections.synchronizedSet(HashSet<String>())
+
+    /** A download is kept only if it looks like the real file: a weak network or hotel Wi-Fi page must never
+     *  replace a good saved list with an empty one (Chandu, Dec 2026). */
+    internal fun looksRight(name: String, text: String): Boolean = when {
+        name.endsWith(".js") -> "window." in text && '[' in text
+        name.endsWith(".json") -> text.trimStart().startsWith("{") || text.trimStart().startsWith("[")
+        else -> text.isNotBlank()
+    }
+
+    private fun download(f: File, url: String): String? =
+        try { fetch(url).takeIf { looksRight(f.name, it) }?.also { f.writeText(it) } } catch (e: Exception) { null }
 
     /** Messages for app users, from ranjithkb.com/radio-notes.json (edited without an app update). */
     suspend fun notes(): String? = withContext(Dispatchers.IO) {
@@ -70,11 +101,23 @@ object Repo {
         return JSONArray()
     }
 
+    /**
+     * The saved copy comes back at once, however old (Chandu, Dec 2026: on a very slow network in the car the list
+     * stayed empty while the app waited for the download); an old copy is refreshed in the background for next time.
+     * Only with no saved copy at all, or when asked for [fresh], does it wait for the network.
+     */
     private suspend fun cached(ctx: Context, name: String, url: String, fresh: Boolean): String? = withContext(Dispatchers.IO) {
         val f = File(ctx.cacheDir, name)
-        if (!fresh && f.exists() && System.currentTimeMillis() - f.lastModified() < 6 * 3600_000) return@withContext f.readText()
-        try { fetch(url).also { f.writeText(it) } } catch (e: Exception) { if (f.exists()) f.readText() else null }
+        if (!fresh && f.exists()) {
+            if (System.currentTimeMillis() - f.lastModified() > 6 * 3600_000 && refreshing.add(name))
+                refresher.launch { try { download(f, url) } finally { refreshing.remove(name) } }
+            return@withContext f.readText()
+        }
+        download(f, url) ?: if (f.exists()) f.readText() else null
     }
+
+    /** True when a station list is saved on the phone (so it can open without the network). */
+    fun hasSaved(ctx: Context, col: String) = File(ctx.cacheDir, "st-$col.js").exists()
 
     suspend fun collections(ctx: Context, fresh: Boolean = false): List<Collection> {
         val js = cached(ctx, "collections.js", "$SITE/js/collections.js?d=${System.currentTimeMillis() / 3600_000}", fresh) ?: return emptyList()
@@ -112,8 +155,8 @@ object Repo {
     suspend fun picks(ctx: Context, fresh: Boolean = false): List<Station> {
         val keys = withContext(Dispatchers.IO) {
             val f = File(ctx.cacheDir, "picks.json")
-            val text = if (!fresh && f.exists() && System.currentTimeMillis() - f.lastModified() < 3600_000) f.readText()
-                else try { fetch("https://firestore.googleapis.com/v1/projects/ranjithkb-radio/databases/(default)/documents/picks/ranjith?key=AIzaSyDGsaqqamWbS6RCtyU9v54o-oqZqYzdDEo").also { f.writeText(it) } }
+            val text = if (!fresh && f.exists()) f.readText()      // saved copy at once; the screen asks for a fresh one after
+                else try { fetch("https://firestore.googleapis.com/v1/projects/ranjithkb-radio/databases/(default)/documents/picks/ranjith?key=AIzaSyDGsaqqamWbS6RCtyU9v54o-oqZqYzdDEo").also { if ("\"fields\"" in it) f.writeText(it) } }
                      catch (e: Exception) { if (f.exists()) f.readText() else "{}" }
             val vals = JSONObject(text).optJSONObject("fields")?.optJSONObject("favs")?.optJSONObject("arrayValue")?.optJSONArray("values") ?: JSONArray()
             List(vals.length()) { vals.getJSONObject(it).optString("stringValue") }.filter { ':' in it }

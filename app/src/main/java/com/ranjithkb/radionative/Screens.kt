@@ -65,7 +65,7 @@ fun SubPage(title: String, close: () -> Unit, scroll: Boolean = true, scrollStat
             action: (@Composable () -> Unit)? = null, body: @Composable ColumnScope.() -> Unit) {
     BackHandler(onBack = close)
     Column(Modifier.fillMaxSize().background(Paper).pointerInput(Unit) { detectTapGestures { } }
-        .statusBarsPadding().navigationBarsPadding().imePadding()) {
+        .statusBarsPadding().navigationBarsPadding().displayCutoutPadding().imePadding()) {
         Row(Modifier.padding(start = 10.dp, end = 20.dp, top = 12.dp), verticalAlignment = Alignment.CenterVertically) {
             IconButton(close, Modifier.size(52.dp)) { LineIcon(R.drawable.ln_back, "Back", 24) }
             Label(title, Title, 13, weight = FontWeight.Medium)

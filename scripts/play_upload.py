@@ -24,6 +24,14 @@ up = edits.bundles().upload(packageName=PKG, editId=edit,
 code = str(up["versionCode"])
 print(f"Uploaded {aab}: version code {code}")
 
+# The crash-decoding file from code shrinking (R8, from 2.10): lets Play show readable crash reports.
+mapping = sys.argv[4] if len(sys.argv) > 4 else ""
+if mapping and os.path.exists(mapping):
+    edits.deobfuscationfiles().upload(packageName=PKG, editId=edit, apkVersionCode=int(code),
+        deobfuscationFileType="proguard",
+        media_body=MediaFileUpload(mapping, mimetype="application/octet-stream", resumable=True)).execute()
+    print(f"Uploaded the crash-decoding file {mapping}")
+
 tracks = [t["track"] for t in edits.tracks().list(packageName=PKG, editId=edit).execute().get("tracks", [])]
 # closed tests: "alpha" plus any custom closed tracks; never production, open (beta) or internal
 closed = [t for t in tracks if t not in ("production", "beta", "internal") and not t.startswith("wear:") and ":" not in t]

@@ -644,5 +644,34 @@ class ScreensTest {
         rule.onNodeWithContentDescription("Next station").assertDoesNotExist()
         rule.onNodeWithContentDescription("Sleep timer").assertDoesNotExist()
         assertTrue(bar.right.value > bar.left.value) }
-}
 
+    // Dec 2026: on its side (phone, car screen) the big player is two columns and everything fits without scrolling
+    private fun fitsWide(name: String, look: String = "std") {
+        shot(name, false, look = look, animated = look != "std") { Player(true) }
+        rule.onNodeWithTag("player-wide").assertExists()
+        val root = rule.onRoot().getBoundsInRoot()
+        listOf(rule.onNodeWithContentDescription("Next station").getBoundsInRoot(),
+               rule.onNodeWithContentDescription("Previous station").getBoundsInRoot(),
+               rule.onAllNodes(hasClickLabel("Pause")).onFirst().getBoundsInRoot(),
+               rule.onAllNodes(hasClickLabel("Share")).onFirst().getBoundsInRoot(),
+               rule.onAllNodes(hasClickLabel("Sleep")).onFirst().getBoundsInRoot()).forEach { b ->
+            assertTrue("$name: control ends at ${b.bottom} below the screen ${root.bottom}", b.bottom.value <= root.bottom.value + 0.5f)
+            assertTrue("$name: control starts above the screen", b.top.value >= root.top.value - 0.5f)
+        }
+    }
+    @Test @Config(qualifiers = "w915dp-h412dp-land-xxhdpi") fun r13_player_landscape_phone() = fitsWide("r13-player-landscape-phone")
+    @Test @Config(qualifiers = "w800dp-h400dp-land-mdpi") fun r13b_player_car_800x480() = fitsWide("r13b-player-car-800")
+    @Test @Config(qualifiers = "w1280dp-h480dp-land-mdpi") fun r13c_player_car_wide() = fitsWide("r13c-player-car-wide")
+    @Test @Config(qualifiers = "w915dp-h412dp-land-xxhdpi") fun r13d_valve_landscape() = fitsWide("r13d-valve-landscape", "valve")
+    @Test @Config(qualifiers = "w915dp-h412dp-land-xxhdpi") fun r13e_receiver_landscape() = fitsWide("r13e-receiver-landscape", "receiver")
+    @Test fun r13f_player_portrait_stays_one_column() { shot("r13f-player-portrait", false) { Player(true) }
+        rule.onNodeWithTag("player-wide").assertDoesNotExist() }
+
+    // Dec 2026 (Chandu, slow network in the car): never a blank list; it says it's loading, or offers Try again
+    @Test fun r14_list_loading_text() { shot("r14-list-loading", false) { ListEmpty(true) {} }
+        rule.onNodeWithText("Loading stations…").assertExists() }
+    @Test fun r14b_list_failed_try_again() { var n = 0
+        shot("r14b-list-failed", false) { ListEmpty(false) { n++ } }
+        rule.onNodeWithText("Couldn't load the stations").assertExists()
+        rule.onNodeWithText("Try again").performClick(); assertTrue("Try again reloads", n == 1) }
+}

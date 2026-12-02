@@ -274,14 +274,22 @@ fun App(c: MediaController?) {
     var full by remember { mutableStateOf(false) }
     val now = rememberNow(c)
 
-    LaunchedEffect(Unit) { cols = Repo.collections(ctx) }
-    LaunchedEffect(colId) {
-        loading = true; cat = "all"; prefs.edit().putString("col", colId).apply()
+    // "Try again" and the automatic retry below bump this to load the list again
+    var reload by remember { mutableIntStateOf(0) }
+    LaunchedEffect(reload) { if (cols.isEmpty()) cols = Repo.collections(ctx) }
+    LaunchedEffect(colId, reload) {
+        loading = true; if (reload == 0) cat = "all"; prefs.edit().putString("col", colId).apply()
         stations = when (colId) { PICKS -> Repo.picks(ctx); ALL -> Repo.allStations(ctx, cols.ifEmpty { Repo.collections(ctx) }); else -> Repo.stations(ctx, colId) }; loading = false
         // show the saved copy at once, then fetch today's list (stations are added, fixed and removed every day)
         if (colId != PICKS && colId != ALL) { val id = colId; val fresh = Repo.stations(ctx, id, fresh = true)
             if (id == colId && fresh.isNotEmpty() && fresh != stations) stations = fresh }
         else if (colId == PICKS) { val fresh = Repo.picks(ctx, fresh = true); if (colId == PICKS && fresh.isNotEmpty()) stations = fresh }
+    }
+    // Nothing came (very weak signal and nothing saved yet): try again by itself, sooner at first (Chandu, Dec 2026)
+    LaunchedEffect(colId, loading, stations.isEmpty(), cols.isEmpty()) {
+        if (!loading && ((stations.isEmpty() && colId != PICKS) || cols.isEmpty())) {
+            kotlinx.coroutines.delay(if (reload < 3) 8_000L else 30_000L); reload++
+        }
     }
     val col = when (colId) { PICKS -> PICKS_COL; ALL -> ALL_COL; else -> cols.find { it.id == colId } }
     fun langOf(s: Station) = if (s.col == MINE) t("Yours") else cols.find { it.id == s.col }?.name ?: ""
@@ -350,7 +358,9 @@ fun App(c: MediaController?) {
     // wide, short screens (phone on its side, car stereos): tabs move to a rail on the left so the lists keep their height
     val conf = androidx.compose.ui.platform.LocalConfiguration.current
     val rail = conf.screenWidthDp > conf.screenHeightDp && conf.screenHeightDp < 500
-    Row(Modifier.fillMaxSize()) {
+    // edge to edge (Android 15+ always draws under the bars): on its side, the navigation buttons and the camera notch
+    // sit at the left or right, so the whole screen keeps clear of them there (Play Console note, Dec 2026)
+    Row(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))) {
     if (rail) Box(Modifier.tourTarget("nav")) { SideRail(tab, favList.size, ::go) }
     Column(Modifier.weight(1f).fillMaxHeight().statusBarsPadding()) {
         Box(Modifier.tourTarget("header")) { Header(onSearch = { search = true }, onSettings = { page = "settings" },
@@ -417,6 +427,8 @@ fun App(c: MediaController?) {
                     }
                     }
                     if (loading) LinearProgressIndicator(Modifier.fillMaxWidth().padding(top = 8.dp), color = Accent)
+                    if (shown.isEmpty() && colId != PICKS && cat == "all" && q.isBlank())
+                        ListEmpty(loading) { reload++ }
                     LaunchedEffect(colId, cat, sort) { stState.scrollToItem(0) }
                     val saving = remember(DataSaver.mode) { DataSaver.refresh(ctx) }
                     val curSort = if (colId == PICKS) picksSort else sort
@@ -1258,3 +1270,20 @@ object BackStep { @Volatile var last = "" }
 
 /** What "Play the last station on opening" last did ("play" / "resume"), for the device check t32. */
 object AutoPlayLog { @Volatile var last = "" }
+
+/** What the Stations list shows instead of a blank page while it loads or when the network failed (Chandu, Dec 2026). */
+@Composable
+fun ListEmpty(loading: Boolean, retry: () -> Unit) {
+    Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 32.dp).semantics(mergeDescendants = true) { },
+        horizontalAlignment = Alignment.CenterHorizontally) {
+        if (loading) {
+            Text(t("Loading stations…"), fontSize = 16.sp, color = Title)
+            Text(t("This can take a moment on a weak signal."), fontSize = 14.sp, color = Soft, modifier = Modifier.padding(top = 6.dp))
+        } else {
+            Text(t("Couldn't load the stations"), fontSize = 16.sp, color = Title)
+            Text(t("The signal may be weak. The app keeps trying by itself."), fontSize = 14.sp, color = Soft,
+                modifier = Modifier.padding(top = 6.dp))
+            OutlinedButton(retry, Modifier.padding(top = 14.dp).heightIn(min = 48.dp)) { Text(t("Try again")) }
+        }
+    }
+}

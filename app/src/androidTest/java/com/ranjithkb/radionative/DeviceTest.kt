@@ -591,5 +591,21 @@ class DeviceTest {
             sc.close()
         } finally { Theme.prefs(ctx).edit().putBoolean("autoPlay", false).commit() }
     }
-}
 
+    /** Chandu, Dec 2026: on a very slow network in the car the station list stayed empty while the app waited for the
+     *  download. An old saved list must come back at once (and a junk download must never replace it). */
+    @Test fun t33_old_saved_list_opens_at_once() {
+        val f = java.io.File(ctx.cacheDir, "st-zz-test.js")
+        f.writeText("window.STATIONS = [{\"id\":\"one\",\"name\":\"Saved One\",\"streams\":[\"https://example.com/a.mp3\"]}];")
+        f.setLastModified(System.currentTimeMillis() - 7L * 24 * 3600_000)        // a week old
+        try {
+            val t0 = System.currentTimeMillis()
+            val l = kotlinx.coroutines.runBlocking { Repo.stations(ctx, "zz-test") }
+            val ms = System.currentTimeMillis() - t0
+            assertEquals("the saved list comes back", listOf("Saved One"), l.map { it.name })
+            assertTrue("without waiting for the network ($ms ms)", ms < 1_500)
+            Thread.sleep(3_000)     // the background refresh (this list doesn't exist on the site) must leave it alone
+            assertTrue("a failed refresh keeps the saved list", f.readText().contains("Saved One"))
+        } finally { f.delete() }
+    }
+}
