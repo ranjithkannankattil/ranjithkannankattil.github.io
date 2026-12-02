@@ -723,7 +723,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -747,7 +747,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -757,7 +757,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP06.aac"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      95
+    ]
   },
   {
     "id": "danske-80-er-hits",
@@ -766,7 +769,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP05.aac"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      95
+    ]
   },
   {
     "id": "folkets-radio",
@@ -775,7 +781,37 @@ window.STATIONS = [
     "streams": [
       "https://folketsradio.out.airtime.pro/folketsradio_a"
     ],
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "antenna-web-kulusuk",
+    "name": "Antenna Web Kulusuk",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/Antenna-Web-Kulusuk"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "free-fm-world-denmark",
+    "name": "Free FM World - Denmark",
+    "category": "music",
+    "streams": [
+      "https://rocafmadrid.radioca.st/dk"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "fri-born",
+    "name": "Fri-born",
+    "category": "music",
+    "streams": [
+      "https://s2.radio.co/s8367afdd8/listen"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

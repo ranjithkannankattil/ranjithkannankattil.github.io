@@ -127,9 +127,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10994/;stream.nsv"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-thaha-sanchar",
@@ -172,7 +170,8 @@ window.STATIONS = [
     "streams": [
       "https://stream.hamropatro.com/8112"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "offline": true
   },
   {
     "id": "radio-harpal-90-9-mhz",
@@ -181,7 +180,10 @@ window.STATIONS = [
     "streams": [
       "https://online.net.np/8040/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "capital-fm",
@@ -190,7 +192,19 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10982/stream.nsv&type=mp3&volume=10"
     ],
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "radio-rodhi",
+    "name": "Radio Rodhi",
+    "category": "music",
+    "streams": [
+      "https://stream.hamropatro.com/8661"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

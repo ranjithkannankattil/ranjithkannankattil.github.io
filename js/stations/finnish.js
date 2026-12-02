@@ -55,8 +55,7 @@ window.STATIONS = [
     ],
     "br": [
       138
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -220,6 +219,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://rollfm.online/"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -733,7 +735,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/283663/stream/329548"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "rql",
@@ -742,7 +747,10 @@ window.STATIONS = [
     "streams": [
       "https://a8.asurahosting.com:8140/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

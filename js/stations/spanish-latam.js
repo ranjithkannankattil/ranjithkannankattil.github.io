@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://live.convoynetwork.com/stream"
     ],
     "br": [
-      64
+      56
     ]
   },
   {
@@ -462,7 +462,9 @@ window.STATIONS = [
       "https://24253.live.streamtheworld.com/CARACOL_RADIOAAC_SC"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "jesus-is-lord-radio",
@@ -771,7 +773,9 @@ window.STATIONS = [
       "https://24503.live.streamtheworld.com/ASPENAAC.aac"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "urbana-play-104-3-10-2026",
@@ -945,9 +949,7 @@ window.STATIONS = [
       "https://26343.live.streamtheworld.com:443/SAM05AAC459_SC"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "exa-fm-101-7-guatemala",
@@ -996,7 +998,7 @@ window.STATIONS = [
     "added": "2026-10-29",
     "br": [
       56,
-      0
+      56
     ]
   },
   {
@@ -1247,7 +1249,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1412,7 +1414,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      104
+      96
     ]
   },
   {
@@ -1755,9 +1757,7 @@ window.STATIONS = [
       "https://usa3.lhdserver.es:8197/stream"
     ],
     "added": "2026-11-09",
-    "br": [
-      128
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

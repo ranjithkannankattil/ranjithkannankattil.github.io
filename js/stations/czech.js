@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3260
+      3209
     ]
   },
   {
@@ -1067,7 +1067,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3299
+      3324
     ]
   },
   {
@@ -1715,7 +1715,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast4.play.cz/spin128.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "fred-film-radio",
@@ -1724,7 +1727,10 @@ window.STATIONS = [
     "streams": [
       "https://s10.webradio-hosting.com/proxy/fredradiocz/stream/"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "free",
@@ -1733,7 +1739,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast6.play.cz/freeradio64.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

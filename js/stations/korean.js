@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      132
+      151
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      144
+      156
     ]
   },
   {
@@ -355,7 +355,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1158
+      1151
     ]
   },
   {
@@ -368,7 +368,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1295
+      1294
     ]
   },
   {
@@ -381,7 +381,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1153
+      1152
     ]
   },
   {
@@ -393,7 +393,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      96
+      97
     ]
   },
   {
@@ -418,7 +418,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1152
+      1146
     ]
   },
   {
@@ -431,7 +431,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4423
+      4449
     ]
   },
   {
@@ -503,7 +503,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      628
+      627
     ]
   },
   {
@@ -538,7 +538,8 @@ window.STATIONS = [
       "https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/chunklist_w253831608.m3u8",
       "https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/chunklist_w1653570079.m3u8"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "offline": true
   },
   {
     "id": "station-3",
@@ -644,7 +645,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1156
+      1146
     ]
   },
   {
@@ -666,7 +667,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1152
+      1144
     ]
   },
   {
@@ -734,10 +735,7 @@ window.STATIONS = [
       "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTU3OTc3NTEsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJhODE3ZWIyZi04YjgzLTRmYjgtYTRmMi02ZjAwOWU4MGIyNmQiLCJpYXQiOjE3OTU3NTQ1NTF9.A7Apo9rfFPTqj9XDGGhwK-EG_7tvIxVIJQT5rDsWeOo"
     ],
     "added": "2026-11-01",
-    "br": [
-      192,
-      0
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-korean",
@@ -782,7 +780,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_DGU_SC"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "afn-humphreys",
@@ -791,7 +792,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_OSN_SC"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "afn-kunsan",
@@ -800,7 +804,37 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_KSN_SC"
     ],
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "freefm-lk-korea-south-sinhala-radio",
+    "name": "freefm.lk - Korea South Sinhala Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/tghzpiblktzvv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "bbs-fm",
+    "name": "BBS FM",
+    "category": "music",
+    "streams": [
+      "https://bbstv.clouducs.com/bbstv-live/livestream/playlist.m3u8"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "tbs-efm",
+    "name": "TBS eFM",
+    "category": "music",
+    "streams": [
+      "https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/playlist.m3u8"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

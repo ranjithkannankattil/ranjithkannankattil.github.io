@@ -157,7 +157,10 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/AntennaWebHarare"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
   },
   {
     "id": "antenna-web-mogadiscio",
@@ -166,7 +169,10 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/AntennaWebSomalia"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
   },
   {
     "id": "cevam-radio",
@@ -175,7 +181,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/331132/stream/379453"
     ],
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "hopefy-radio",
+    "name": "Hopefy Radio",
+    "category": "music",
+    "streams": [
+      "https://hopefy.fanantenanahoanao.org/hls/hopefy_radio_mg/live.m3u8"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "antenna-web-antananarivo",
+    "name": "Antenna Web Antananarivo",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/AntennaWebMadagascar"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "mre-webradio",
+    "name": "MRE webradio",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/62953/stream/100504"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

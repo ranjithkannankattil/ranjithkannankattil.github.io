@@ -176,7 +176,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/bcvugxneddmtv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "antenna-web-addis-abeba",
@@ -185,7 +188,10 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/AntennaWebEtiopia"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
   },
   {
     "id": "antenna-web-gondar",
@@ -194,7 +200,37 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/AntennaWebGondar"
     ],
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "gn-radio-ethiopia",
+    "name": "Gn Radio - Ethiopia",
+    "category": "music",
+    "streams": [
+      "https://a11.asurahosting.com:7360/ethiopia.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "hero-radio-ethiopia",
+    "name": "Hero Radio (Ethiopia)",
+    "category": "music",
+    "streams": [
+      "https://a2.asurahosting.com:6790/Ethiopia.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "ethio-fm",
+    "name": "Ethio FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/b8skbyqeqeruv"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

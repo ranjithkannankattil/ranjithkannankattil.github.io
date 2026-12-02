@@ -7,12 +7,12 @@ window.STATIONS = [
     "name": "Kan Bet",
     "category": "news",
     "streams": [
-      "https://28563.live.streamtheworld.com/KAN_BET.mp3",
-      "https://25583.live.streamtheworld.com/KAN_BET.mp3?dist=bynetredirect&1737047133"
+      "https://25583.live.streamtheworld.com/KAN_BET.mp3?dist=bynetredirect&1737047133",
+      "https://28563.live.streamtheworld.com/KAN_BET.mp3"
     ],
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      145
+      144
     ]
   },
   {
@@ -642,7 +642,10 @@ window.STATIONS = [
     "streams": [
       "https://rgelive.akamaized.net/hls/live/2043150/radio5/playlist.m3u8"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      106
+    ]
   },
   {
     "id": "antenna-web-tel-aviv",
@@ -651,7 +654,10 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/Antenna-Web-Tel-Aviv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
   },
   {
     "id": "better-radio",
@@ -660,7 +666,37 @@ window.STATIONS = [
     "streams": [
       "https://radio.betteradio.live/listen/better_radio/live"
     ],
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "blue-greece",
+    "name": "Blue Greece",
+    "category": "music",
+    "streams": [
+      "https://icecast.live/proxy/livegreece/livegreece_aac"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "freefm-lk-israel-sinhala-radio",
+    "name": "freefm.lk - Israel Sinhala Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/safpyxcy2ebtv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-azori",
+    "name": "Radio Azori",
+    "category": "music",
+    "streams": [
+      "https://live.ecast.co.il/stream/69fm/azori"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

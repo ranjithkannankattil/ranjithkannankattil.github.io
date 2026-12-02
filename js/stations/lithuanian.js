@@ -59,9 +59,7 @@ window.STATIONS = [
     "streams": [
       "https://netradio.ziniur.lt/ziniur_64.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-3",
@@ -333,10 +331,7 @@ window.STATIONS = [
     "streams": [
       "https://live.leproradio.com/rocks.ogg"
     ],
-    "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "added": "2026-10-31"
   },
   {
     "id": "criminal-tribe",
@@ -345,10 +340,7 @@ window.STATIONS = [
     "streams": [
       "https://live.leproradio.com/criminal.ogg"
     ],
-    "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "added": "2026-10-31"
   },
   {
     "id": "mrpl-classics",
@@ -402,7 +394,10 @@ window.STATIONS = [
     "streams": [
       "https://radijas.liuteronai.lt/listen/liuteronu_radijas/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

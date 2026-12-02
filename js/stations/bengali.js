@@ -205,7 +205,8 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.spicefmbd.com/stream.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "hot-now-bangla",
@@ -284,7 +285,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/8sn7cac604zuv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      64
+    ]
   },
   {
     "id": "hemel-music",
@@ -293,7 +297,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/s4f64yu82c9uv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-purbakantho",
@@ -302,7 +309,28 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/r8sntxcw81zuv"
     ],
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-sondhi",
+    "name": "Radio Sondhi",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/4k1vwiexedzvv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-bushra",
+    "name": "Radio Bushra",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/mzuka1fdxzzuv"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

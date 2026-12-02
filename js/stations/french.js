@@ -552,10 +552,7 @@ window.STATIONS = [
     "streams": [
       "https://webradio3.tda.dz:8001/ElBahdja_64K.mp3"
     ],
-    "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "generations-rap-fr-gold",
@@ -740,7 +737,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      104
+      96
     ]
   },
   {
@@ -1253,7 +1250,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -1385,7 +1382,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1770,4 +1767,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

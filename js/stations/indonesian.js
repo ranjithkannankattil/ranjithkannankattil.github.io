@@ -290,10 +290,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9620/;",
       "https://i.klikhost.com:9620/stream"
     ],
-    "br": [
-      64,
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-music-indonesia",
@@ -303,7 +300,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/wvq442iwm6ztv"
     ],
     "br": [
-      96
+      112
     ]
   },
   {
@@ -346,6 +343,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://sundaradio.com/live/sundaradio"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -422,7 +422,7 @@ window.STATIONS = [
       "https://server.radioimeldafm.co.id/radio/8040/gajahmadafm"
     ],
     "br": [
-      64
+      112
     ]
   },
   {
@@ -553,7 +553,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      64
+      112
     ]
   },
   {
@@ -839,7 +839,9 @@ window.STATIONS = [
       "https://stream-node2.rri.co.id/streaming/13/9213/rrikupangpro1.mp3"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "trax-fm-semarang",
@@ -870,9 +872,7 @@ window.STATIONS = [
       "https://svara-stream.radioddns.net/bali_voksradio_993fm"
     ],
     "added": "2026-10-28",
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "imelda-fm",
@@ -1228,9 +1228,7 @@ window.STATIONS = [
       "https://ssg.streamingmurah.com:8078/;"
     ],
     "added": "2026-11-03",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "wawa-radio-101-2-fm",
@@ -1265,7 +1263,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -1442,7 +1440,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      64
+      80
     ]
   },
   {
@@ -1729,10 +1727,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.radioalikhwan.com/listen/delta_fm_makassar/hd"
     ],
-    "added": "2026-11-25",
-    "br": [
-      32
-    ]
+    "added": "2026-11-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

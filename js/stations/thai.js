@@ -351,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2432
+      2458
     ]
   },
   {
@@ -397,9 +397,7 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -481,9 +479,7 @@ window.STATIONS = [
       "https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;"
     ],
     "added": "2026-11-13",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "green-wave-106-5",
@@ -528,7 +524,10 @@ window.STATIONS = [
     "streams": [
       "https://radio14.plathong.net/7072/stream.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "8090-music",
@@ -537,7 +536,37 @@ window.STATIONS = [
     "streams": [
       "https://8090music.duckdns.org/listen/8090_music/radio.mp3"
     ],
+    "added": "2026-12-02",
+    "br": [
+      256
+    ]
+  },
+  {
+    "id": "good-fm-thailand",
+    "name": "Good FM Thailand",
+    "category": "music",
+    "streams": [
+      "https://a.hostpleng.cloud/8062/live.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "huahin-radio",
+    "name": "Huahin Radio",
+    "category": "music",
+    "streams": [
+      "https://radio10.plathong.net/7008/stream.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "dontreeseason-modern-9875-fm",
+    "name": "DontreeSeason Modern 9875 FM",
+    "category": "music",
+    "streams": [
+      "https://80.hostpleng.com/api.php?url=http://112.121.150.133:8203/live"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

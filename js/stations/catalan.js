@@ -936,7 +936,10 @@ window.STATIONS = [
     "streams": [
       "https://directes-radio-int.3catdirectes.cat/live-content/radio-oca-hls/master.m3u8"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "loca-fm-electronic-radio",
@@ -954,7 +957,37 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_CAT.mp3"
     ],
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "cope-barcelona-miramar",
+    "name": "COPE Barcelona Miramar",
+    "category": "music",
+    "streams": [
+      "https://wecast-bl01.flumotion.com/copesedes/barcelona.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "3catinfo-radio-en-directe",
+    "name": "3CatInfo (ràdio) en directe",
+    "category": "music",
+    "streams": [
+      "https://directes-radio-int.3catdirectes.cat/live-content/catalunya-informacio-hls/master.m3u8"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "antenna-web-ransol",
+    "name": "Antenna Web Ransol",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/AntennaWebRansol"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

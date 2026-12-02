@@ -738,7 +738,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -784,7 +784,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/bdh16ndn6s8uv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "897-dance",
@@ -793,7 +796,10 @@ window.STATIONS = [
     "streams": [
       "https://c34.radioboss.fm:8106/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "airadio-wolrd",
@@ -802,7 +808,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/709946/stream/775490"
     ],
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "jemne-melodie",
+    "name": "Jemné Melódie",
+    "category": "music",
+    "streams": [
+      "https://stream.bauermedia.sk/melody-hi.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "rtvs-r-junior",
+    "name": "RTVS R Junior",
+    "category": "music",
+    "streams": [
+      "https://icecast.stv.livebox.sk/junior_128.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "maria-radio",
+    "name": "Mária Rádió",
+    "category": "music",
+    "streams": [
+      "https://dreamsiteradiocp5.com/proxy/rmslo?mp=%2Fstream"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

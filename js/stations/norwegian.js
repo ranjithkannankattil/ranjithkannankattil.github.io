@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      192
+      191
     ]
   },
   {
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      64
+      63
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      192
+      191
     ]
   },
   {
@@ -636,7 +636,10 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/nrk_radio_p2_mp3_h"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "nrk-jazz",
@@ -645,7 +648,10 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/nrk_radio_jazz_mp3_h"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "nrk-p1-oslo-og-akershus",
@@ -654,7 +660,37 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/nrk_radio_p1_ostlandssendingen_mp3_m"
     ],
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "fnf-fm",
+    "name": "FnF.Fm",
+    "category": "music",
+    "streams": [
+      "https://eu6.fastcast4u.com/proxy/arrahm00?mp=%2F1"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "headcleaner",
+    "name": "Headcleaner",
+    "category": "music",
+    "streams": [
+      "https://headcleaner.stream.laut.fm/headcleaner"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-atlantic",
+    "name": "Radio Atlantic",
+    "category": "music",
+    "streams": [
+      "https://audio.jaerradiogruppen.no/atlantic_hq"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

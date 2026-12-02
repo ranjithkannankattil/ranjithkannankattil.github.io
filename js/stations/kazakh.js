@@ -216,7 +216,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast.luxfm.kz/luxfm"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "synthwave-club",
@@ -225,7 +228,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/hutw7c7q9c0uv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "gfm",
@@ -234,7 +240,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.geometry.fm/320.mp3"
     ],
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "station-5",
+    "name": "Русское Радио Азия",
+    "category": "music",
+    "streams": [
+      "https://rusradioreg.hostingradio.ru/asia.rusradio128.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "fm-2",
+    "name": "Айсын FM",
+    "category": "music",
+    "streams": [
+      "https://listen.myrh.ru/balalarfm"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "station-6",
+    "name": "Радио Агла‌ша",
+    "category": "music",
+    "streams": [
+      "https://listen9.myradio24.com/91712"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

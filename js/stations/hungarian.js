@@ -415,9 +415,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://slagerfm.netregator.hu:7813/slagerfm320.mp3"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -745,7 +742,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -1616,7 +1613,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming4u.synology.me:8443/DunakanyarFM"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ed",
@@ -1625,7 +1625,10 @@ window.STATIONS = [
     "streams": [
       "https://a4.asurahosting.com:6680/radioed-hq.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "efm-station",
@@ -1634,7 +1637,37 @@ window.STATIONS = [
     "streams": [
       "https://radioe.net:8443/efm_high"
     ],
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "egerszeg-radio",
+    "name": "Egerszeg Rádió",
+    "category": "music",
+    "streams": [
+      "https://egerszeg.str.42net.hu/stream?type=http&nocache=40"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "halas",
+    "name": "Halas",
+    "category": "music",
+    "streams": [
+      "https://halas.str.42net.hu/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "hbc-news",
+    "name": "HBC News",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/m94d336hh5zuv"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

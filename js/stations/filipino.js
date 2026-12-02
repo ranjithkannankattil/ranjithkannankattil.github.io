@@ -883,7 +883,10 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8040/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "102-4-bhestfriend-fm",
@@ -892,7 +895,10 @@ window.STATIONS = [
     "streams": [
       "https://eu8.fastcast4u.com/proxy/bhestfriendfm?mp=%2F1"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "104-7-ofw-heart-fm",
@@ -901,7 +907,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.hornhost.com/8036/stream"
     ],
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "filswiss-fm",
+    "name": "Filswiss FM",
+    "category": "music",
+    "streams": [
+      "https://usa2.bntworxtv.com/listen/filswissfm/radio.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "105-7-marlex-fm",
+    "name": "105.7 Marlex FM",
+    "category": "music",
+    "streams": [
+      "https://cast.marlexfm.com/listen/1057marlexfm/radio.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "14-3-global-online-radio",
+    "name": "14.3 Global Online Radio",
+    "category": "music",
+    "streams": [
+      "https://cast.143globalonlineradio.com/proxy/globalonlineradio/stream"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

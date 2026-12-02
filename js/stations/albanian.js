@@ -484,10 +484,7 @@ window.STATIONS = [
     "streams": [
       "https://radiocast.ch:8000/stream"
     ],
-    "added": "2026-10-22",
-    "br": [
-      96
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "radio-dj-98-2",
@@ -802,7 +799,10 @@ window.STATIONS = [
     "streams": [
       "https://albania.radioantennaweb.com/Elbasan"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
   },
   {
     "id": "casino",
@@ -811,7 +811,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/261226/stream/306193"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "mango-hd-radio-albania",
@@ -820,7 +823,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/5mhd9qdksg8uv"
     ],
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-qyteza-cerme-sektor",
+    "name": "Radio Qyteza Cerme Sektor",
+    "category": "music",
+    "streams": [
+      "https://stream.radiocast.cc/listen/radio_cerma/radio.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radiodeqani",
+    "name": "RadioDeqani",
+    "category": "music",
+    "streams": [
+      "https://mars.streamerr.co/8052/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-maria",
+    "name": "Radio Maria",
+    "category": "music",
+    "streams": [
+      "https://dreamsiteradiocp2.com/proxy/rmalbania2?mp=%2Fstream.mp3%3Fver%3D118223"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

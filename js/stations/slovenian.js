@@ -444,7 +444,10 @@ window.STATIONS = [
     "streams": [
       "https://s5.radio.co/s5f6124412/listen"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-fantasy",
@@ -453,7 +456,10 @@ window.STATIONS = [
     "streams": [
       "https://live.radio.si/Fantasy"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-klopotec",
@@ -462,7 +468,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/284119/stream/330022"
     ],
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-put-srece",
+    "name": "Radio Put Srece",
+    "category": "music",
+    "streams": [
+      "https://solid55.streamupsolutions.com/proxy/jtnpkssu/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-mir-slovenija",
+    "name": "Radio MIR Slovenija",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/84823/stream/123070"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-murski-val",
+    "name": "Radio Murski Val",
+    "category": "music",
+    "streams": [
+      "https://stream.murskival.si/"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

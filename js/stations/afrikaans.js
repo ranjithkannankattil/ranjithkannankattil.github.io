@@ -287,7 +287,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/x265y658k0quv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "channel-islam",
@@ -305,7 +308,37 @@ window.STATIONS = [
     "streams": [
       "https://edge.iono.fm/xice/49_medium.mp3?p=embed"
     ],
+    "added": "2026-12-02",
+    "br": [
+      80
+    ]
+  },
+  {
+    "id": "90-6-fm",
+    "name": "90.6 FM",
+    "category": "music",
+    "streams": [
+      "https://albert.antfarm.co.za/vcr/vcr.stream/playlist.m3u8"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "all-jazz-radio-za",
+    "name": "All Jazz Radio ZA",
+    "category": "music",
+    "streams": [
+      "https://zas3.ndx.co.za:8056/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "good-news-community",
+    "name": "Good News Community",
+    "category": "music",
+    "streams": [
+      "https://edge.iono.fm/xice/155_medium.aac"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

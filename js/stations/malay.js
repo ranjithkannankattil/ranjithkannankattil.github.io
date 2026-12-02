@@ -235,7 +235,10 @@ window.STATIONS = [
     "streams": [
       "https://servidor30-2.brlogic.com:7048/live"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "barakath-radio",
@@ -254,6 +257,33 @@ window.STATIONS = [
       "https://stream.rcs.revma.com/pcr8x50uty8uv"
     ],
     "added": "2026-12-02"
+  },
+  {
+    "id": "radio-masti-24x7",
+    "name": "Radio Masti 24x7",
+    "category": "music",
+    "streams": [
+      "https://d1xx1qndjrmnw2.cloudfront.net/radiosgmasti.m3u8"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-mpsepang",
+    "name": "Radio MPSepang",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/668203/stream/732199"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "syok-classic-rock",
+    "name": "Syok Classic Rock",
+    "category": "music",
+    "streams": [
+      "https://stream.rcs.revma.com/fk3507vbv4uvv/hls.m3u8"
+    ],
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

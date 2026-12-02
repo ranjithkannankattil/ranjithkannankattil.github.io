@@ -64,7 +64,9 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "badrock-hard-heavy",
@@ -270,12 +272,12 @@ window.STATIONS = [
     "name": "Balkan Radio",
     "category": "music",
     "streams": [
-      "https://home.radionrg.com/listen/balkanradio/radio.mp3",
-      "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl"
+      "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl",
+      "https://home.radionrg.com/listen/balkanradio/radio.mp3"
     ],
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -392,7 +394,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.sweetradio.online:8001/tvr"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "rila-folk",
@@ -1072,7 +1076,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/u49px795kuhvv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "feelings-radio",
@@ -1081,7 +1088,10 @@ window.STATIONS = [
     "streams": [
       "https://cast2.radiohost.ovh:2200/proxy/feelingsradio?mp=%2Fstream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-14",
@@ -1090,7 +1100,28 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/80qzq207rm0uv"
     ],
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "r1-melodic-dubstep",
+    "name": "R1 Melodic Dubstep",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/xcaubmtj5dquv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-ox-fm",
+    "name": "Radio Ox FM",
+    "category": "music",
+    "streams": [
+      "https://mpc.my-control-panel.eu:8002/stream;"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

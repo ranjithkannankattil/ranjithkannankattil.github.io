@@ -54,9 +54,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://dfm-disc90.hostingradio.ru/disc9096.aacp"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -65,6 +62,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://retroserver.streamr.ru:8043/retro256.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -746,7 +746,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-ultra",
@@ -840,7 +842,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "russian-chinese-music-radio",
@@ -972,7 +976,10 @@ window.STATIONS = [
     "streams": [
       "https://retroserver.streamr.ru:8043/retro128"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      128
+    ]
   },
   {
     "id": "eurodance",
@@ -1225,7 +1232,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/161"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-36",
@@ -1675,4 +1684,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

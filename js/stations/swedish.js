@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -160,7 +160,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -279,7 +279,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.radio943.se/stream"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "p4-kalmar",
@@ -319,7 +321,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      164
+      144
     ]
   },
   {
@@ -429,7 +431,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      288
+      312
     ]
   },
   {
@@ -614,7 +616,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -683,7 +685,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      248
+      312
     ]
   },
   {
@@ -765,7 +767,10 @@ window.STATIONS = [
     "streams": [
       "https://ams1.reliastream.com/proxy/distfmsam192?mp=%2Fstream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "utajarven-seurakunnan-kirkkoradio",
@@ -774,7 +779,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/486611/stream/543311"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "dagnys-musikcafe",
@@ -783,7 +791,37 @@ window.STATIONS = [
     "streams": [
       "https://ssl-streaming.nordblommedia.se/dagny.mp3"
     ],
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-p5",
+    "name": "Radio P5",
+    "category": "music",
+    "streams": [
+      "https://stream.nsp.se/P5"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "guldkanalen",
+    "name": "Guldkanalen",
+    "category": "music",
+    "streams": [
+      "https://stream.dbmedia.se/gkMP3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "hamsafar-radio",
+    "name": "Hamsafar Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.radiojar.com/pyea7q9h5ehvv.m4a"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

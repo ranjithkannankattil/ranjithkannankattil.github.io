@@ -446,7 +446,9 @@ window.STATIONS = [
       "https://24503.live.streamtheworld.com/JBFMAAC_SC"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "radio-jb-fm-99-9",
@@ -612,7 +614,9 @@ window.STATIONS = [
       "https://26583.live.streamtheworld.com:443/RADIO_GLOBO_RJAAC.aac?dist=radioscombr"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-pampa",
@@ -683,7 +687,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -744,7 +748,9 @@ window.STATIONS = [
       "https://24373.live.streamtheworld.com/RT_SP.mp3?dist=RadiosComBr-TMC&1771879327541"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "102-fm-itaperuna",
@@ -1577,7 +1583,9 @@ window.STATIONS = [
       "https://24253.live.streamtheworld.com/RADIO_ELDORADOAAC/HLS/playlist.m3u8"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-roquette-pinto",
@@ -1586,7 +1594,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br/8300/stream/"
     ],
-    "added": "2026-11-07"
+    "added": "2026-11-07",
+    "br": [
+      128
+    ]
   },
   {
     "id": "gold-classic",
@@ -1668,7 +1679,9 @@ window.STATIONS = [
       "https://stream.animu.moe/192"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "hunter-fm-lo-fi",
@@ -1752,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

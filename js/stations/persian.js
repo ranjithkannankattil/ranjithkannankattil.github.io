@@ -321,7 +321,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sbe3f44c5d/listen"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

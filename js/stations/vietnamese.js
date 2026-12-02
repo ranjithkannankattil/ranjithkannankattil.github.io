@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      209
+      73
     ]
   },
   {
@@ -170,7 +170,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/4q7y9hvkp2zuv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      64
+    ]
   },
   {
     "id": "quran-in-vietnamese",
@@ -179,7 +182,10 @@ window.STATIONS = [
     "streams": [
       "https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/stream.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "vovgt-tp-ho-chi-minh",
@@ -191,4 +197,4 @@ window.STATIONS = [
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

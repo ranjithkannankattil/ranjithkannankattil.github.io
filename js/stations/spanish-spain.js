@@ -406,9 +406,7 @@ window.STATIONS = [
     "streams": [
       "https://27833.live.streamtheworld.com/RADIOLEAAC_SC"
     ],
-    "br": [
-      56
-    ]
+    "offline": true
   },
   {
     "id": "rne-radio-clasica",
@@ -553,9 +551,7 @@ window.STATIONS = [
       "https://20043.live.streamtheworld.com/RADIOLE.mp3"
     ],
     "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "los-40-catalunya",
@@ -877,9 +873,7 @@ window.STATIONS = [
       "https://20043.live.streamtheworld.com/SER_VALENCIA_SC"
     ],
     "added": "2026-10-28",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "dark-city-signal",
@@ -1600,11 +1594,13 @@ window.STATIONS = [
     "name": "LOS40",
     "category": "music",
     "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_MEXICO_SC",
       "https://20103.live.streamtheworld.com/LOS40_SC"
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1764,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

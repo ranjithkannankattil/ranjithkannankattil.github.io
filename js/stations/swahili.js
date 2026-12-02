@@ -464,7 +464,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/c7wmzug90rhvv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "biblia-husema",
@@ -473,7 +476,10 @@ window.STATIONS = [
     "streams": [
       "https://bhbradio-atunwadigital.streamguys1.com/bhbradio"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "bidibidi-fm-95-3",
@@ -482,7 +488,37 @@ window.STATIONS = [
     "streams": [
       "https://bidibidi_fm.streampartner.nl/live?type=.mp3"
     ],
+    "added": "2026-12-02",
+    "br": [
+      32
+    ]
+  },
+  {
+    "id": "ebony-fm",
+    "name": "ebony FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/zedt9fv1w0hvv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "baba-fm-87-7",
+    "name": "Baba FM 87.7",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/ns28rp24dkhvv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "truth-freedom-radio",
+    "name": "Truth & Freedom Radio",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/267544/stream/312847"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

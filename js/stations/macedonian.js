@@ -18,12 +18,12 @@ window.STATIONS = [
     "name": "Balkan Radio",
     "category": "music",
     "streams": [
-      "https://home.radionrg.com/listen/balkanradio/radio.mp3",
-      "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl"
+      "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl",
+      "https://home.radionrg.com/listen/balkanradio/radio.mp3"
     ],
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -299,4 +299,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

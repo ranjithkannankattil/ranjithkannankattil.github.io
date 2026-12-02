@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1335
+      956
     ]
   },
   {
@@ -668,7 +668,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      96
+      256
     ]
   },
   {
@@ -888,8 +888,7 @@ window.STATIONS = [
     "streams": [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
-    "added": "2026-10-29",
-    "offline": true
+    "added": "2026-10-29"
   },
   {
     "id": "radio-gambaru",
@@ -1041,7 +1040,10 @@ window.STATIONS = [
     "streams": [
       "https://sonicpanel.oficialserver.com/8254/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "true-life-in-god-radio-japanese",
@@ -1050,7 +1052,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.tligradio.org/listen/japanese/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "afn-360-tokyo",
@@ -1059,7 +1064,37 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_TKO_SC"
     ],
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "moon-mission",
+    "name": "Moon Mission",
+    "category": "music",
+    "streams": [
+      "https://uk5.internet-radio.com/proxy/mmr?mp=/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "station",
+    "name": "てんしのはしご発信局",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/552224/stream/611507"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-eigekai-indies",
+    "name": "Radio Eigekai Indies",
+    "category": "music",
+    "streams": [
+      "https://stream.radiojar.com/66zgtscuc1duv"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

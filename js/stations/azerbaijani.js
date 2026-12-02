@@ -128,7 +128,7 @@ window.STATIONS = [
       "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8"
     ],
     "br": [
-      1944
+      2165
     ]
   },
   {
@@ -218,7 +218,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4440
+      4530
     ]
   },
   {
@@ -231,7 +231,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2712
+      2358
     ]
   },
   {
@@ -322,7 +322,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiojar.com/s90a46bpn3quv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "agdam-radio",
@@ -331,7 +334,10 @@ window.STATIONS = [
     "streams": [
       "https://a2.asurahosting.com:6650/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "sn-gunssn",
@@ -340,7 +346,37 @@ window.STATIONS = [
     "streams": [
       "https://a5.asurahosting.com:6560/radio.mp3"
     ],
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "qebele-radio",
+    "name": "Qebele Radio",
+    "category": "music",
+    "streams": [
+      "https://a5.asurahosting.com:8040/radio.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-ysf",
+    "name": "Radio YSF",
+    "category": "music",
+    "streams": [
+      "https://icecast.livetv.az/yusif"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "usaqlar-radio",
+    "name": "Uşaqlar radio",
+    "category": "music",
+    "streams": [
+      "https://a2.asurahosting.com:7660/radio.mp3"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

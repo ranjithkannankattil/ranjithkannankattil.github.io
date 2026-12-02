@@ -416,7 +416,10 @@ window.STATIONS = [
     "streams": [
       "https://whmsonic.radio.gov.pk:7006/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "awam-fm-94-khushab",
@@ -425,7 +428,10 @@ window.STATIONS = [
     "streams": [
       "https://server.mediacast4u.stream/8010/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "dhanak",
@@ -434,7 +440,37 @@ window.STATIONS = [
     "streams": [
       "https://whmsonic.radio.gov.pk:7007/stream?type=http&nocache=12"
     ],
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "djlive",
+    "name": "Djlive",
+    "category": "music",
+    "streams": [
+      "https://stream.rcast.net/71089"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "dunya-news",
+    "name": "Dunya News",
+    "category": "music",
+    "streams": [
+      "https://imob.dunyanews.tv/live/rddaudrgn.sdp/playlist.m3u8"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-bakwas",
+    "name": "Radio Bakwas",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/9htu0k0vsuquv"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

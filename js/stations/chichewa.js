@@ -413,7 +413,10 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/dzimw/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "adventist-north-malawi-radio-anmr",
@@ -422,7 +425,10 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/anmr"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "antenna-web-lilongwe",
@@ -431,7 +437,37 @@ window.STATIONS = [
     "streams": [
       "https://malawi.radioantennaweb.com/Lilongwe"
     ],
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "balaka-community-radio",
+    "name": "Balaka Community Radio",
+    "category": "music",
+    "streams": [
+      "https://play.streamafrica.net/balaka"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-bembeke-fm",
+    "name": "Radio Bembeke FM",
+    "category": "music",
+    "streams": [
+      "https://play.streamafrica.net/bembeke"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "radio-alinafe",
+    "name": "Radio Alinafe",
+    "category": "music",
+    "streams": [
+      "https://radioalinafe.live/stream"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

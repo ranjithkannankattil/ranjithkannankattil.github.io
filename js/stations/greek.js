@@ -483,13 +483,13 @@ window.STATIONS = [
     "name": "Balkan Radio",
     "category": "music",
     "streams": [
-      "https://home.radionrg.com/listen/balkanradio/radio.mp3",
-      "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl"
+      "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl",
+      "https://home.radionrg.com/listen/balkanradio/radio.mp3"
     ],
     "added": "2026-10-22",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1059,7 +1059,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-30",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -1685,7 +1685,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -1761,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

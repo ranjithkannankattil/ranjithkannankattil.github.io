@@ -31,7 +31,9 @@ window.STATIONS = [
     "streams": [
       "https://team-data.ba:10000/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-studio-m",
@@ -556,9 +558,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -579,7 +579,10 @@ window.STATIONS = [
     "streams": [
       "https://eliot.vestreams.com/8008/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-dee",
@@ -588,7 +591,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/7wbvyq20qg0uv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-san",
@@ -597,7 +603,28 @@ window.STATIONS = [
     "streams": [
       "https://stream.master-dizajn.com/8020/stream"
     ],
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-zepa",
+    "name": "Radio Žepa",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/f39fzp6gc18uv"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "rama",
+    "name": "Rama",
+    "category": "music",
+    "streams": [
+      "https://stream1.srvnetplus.com:18157/stream"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

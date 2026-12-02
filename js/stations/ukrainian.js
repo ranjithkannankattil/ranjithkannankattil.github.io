@@ -119,7 +119,9 @@ window.STATIONS = [
     "streams": [
       "https://radio.mfm.ua/online128"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "nrj-ukraine",
@@ -205,7 +207,9 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "24-breaking-live",
@@ -324,9 +328,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/newshanson_main_public_mp3_hq"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radivo",
@@ -379,9 +381,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/djfmdance_main_public_mp3_hq"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "loungefm-chill-out",
@@ -1094,9 +1094,7 @@ window.STATIONS = [
       "https://cast.brg.ua/businessradio_main_public_mp3_hq"
     ],
     "added": "2026-10-31",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "west-pole",
@@ -1249,7 +1247,10 @@ window.STATIONS = [
     "streams": [
       "https://s4.radio.co/s052c88338/low"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      64
+    ]
   },
   {
     "id": "fm-7",
@@ -1558,7 +1559,10 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/djfm_main_public_mp3_hq"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      256
+    ]
   },
   {
     "id": "dog-fm",
@@ -1567,7 +1571,10 @@ window.STATIONS = [
     "streams": [
       "https://azurahosting.xtvmedia.pp.ua/listen/dogfm/DogFM.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "1000-hits-spain",
@@ -1576,7 +1583,37 @@ window.STATIONS = [
     "streams": [
       "https://c2.auracast.net:8022/stream"
     ],
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "dreams",
+    "name": "Dreams Одесса",
+    "category": "music",
+    "streams": [
+      "https://listen2.myradio24.com/dreams"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "hits-70s",
+    "name": "HITS 70s",
+    "category": "music",
+    "streams": [
+      "https://c4.auracast.net:8040/stream"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "hits-80s",
+    "name": "HITS 80s",
+    "category": "music",
+    "streams": [
+      "https://stream.laut.fm/hits_80s"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

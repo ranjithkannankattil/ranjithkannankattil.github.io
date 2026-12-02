@@ -130,8 +130,9 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      167
-    ]
+      168
+    ],
+    "offline": true
   },
   {
     "id": "m80-radio-ballads",
@@ -141,7 +142,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80ballads.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -174,7 +175,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8060.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -192,9 +193,7 @@ window.STATIONS = [
     "streams": [
       "https://27793.live.streamtheworld.com/RFM_PORTUGALAAC.aac"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "antena-1-main",
@@ -237,7 +236,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -259,7 +258,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -282,8 +281,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      176,
-      176
+      165,
+      165
     ]
   },
   {
@@ -316,9 +315,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      189
-    ],
-    "offline": true
+      164
+    ]
   },
   {
     "id": "cidade-fm-2",
@@ -440,7 +438,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -475,7 +473,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      183
+      189
     ],
     "offline": true
   },
@@ -488,9 +486,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      174
-    ],
-    "offline": true
+      166
+    ]
   },
   {
     "id": "radio-festival-madeira-98-4-fm",
@@ -573,7 +570,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      168
+      165
     ]
   },
   {
@@ -621,7 +618,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -645,7 +642,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -775,7 +772,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -799,7 +796,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -810,9 +807,7 @@ window.STATIONS = [
       "https://27793.live.streamtheworld.com/LIVESTREAMAAC.aac"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "76-8-oceano-pacifico",
@@ -859,7 +854,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -919,7 +914,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -967,7 +962,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1171,7 +1166,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1365,7 +1360,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      224
+      320
     ]
   },
   {
@@ -1400,9 +1395,7 @@ window.STATIONS = [
       "https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac"
     ],
     "added": "2026-11-04",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-alto-minho",
@@ -1461,9 +1454,8 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      186
-    ],
-    "offline": true
+      167
+    ]
   },
   {
     "id": "radio-viseu",
@@ -1612,8 +1604,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      177
-    ]
+      163
+    ],
+    "offline": true
   },
   {
     "id": "radio-quantica",
@@ -1784,4 +1777,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";

@@ -29,10 +29,12 @@ window.STATIONS = [
     "name": "HRT HR 2 - Drugi program",
     "category": "music",
     "streams": [
+      "https://29344.live.streamtheworld.com/PROGRAM2AAC_SC",
       "https://27743.live.streamtheworld.com/PROGRAM2AAC_SC"
     ],
     "br": [
-      64
+      64,
+      0
     ]
   },
   {
@@ -476,9 +478,7 @@ window.STATIONS = [
       "https://28513.live.streamtheworld.com/HR_POP_SC"
     ],
     "added": "2026-10-25",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-rojc",
@@ -512,9 +512,7 @@ window.STATIONS = [
       "https://28503.live.streamtheworld.com/DUBROVNIKAAC_SC"
     ],
     "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "hrt-radio-pula",
@@ -560,9 +558,7 @@ window.STATIONS = [
       "https://22193.live.streamtheworld.com/OSIJEKAAC_SC"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-maestral",
@@ -617,11 +613,13 @@ window.STATIONS = [
     "name": "HRT Radio Knin",
     "category": "music",
     "streams": [
+      "https://29334.live.streamtheworld.com/KNINAAC_SC",
       "https://28033.live.streamtheworld.com/KNINAAC_SC"
     ],
     "added": "2026-10-28",
     "br": [
-      64
+      64,
+      0
     ]
   },
   {
@@ -836,9 +834,7 @@ window.STATIONS = [
       "https://28513.live.streamtheworld.com/HR_CLASSICS_SC"
     ],
     "added": "2026-11-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "hrt-radio-zadar",
@@ -848,9 +844,7 @@ window.STATIONS = [
       "https://28563.live.streamtheworld.com/ZADARAAC_SC"
     ],
     "added": "2026-11-01",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "super-radio",
@@ -1123,7 +1117,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/626884/stream/689212"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kristov-radio",
@@ -1132,7 +1129,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/1e9hdff8yy7uv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "live-radio",
@@ -1141,7 +1141,37 @@ window.STATIONS = [
     "streams": [
       "https://cast3.asurahosting.com/proxy/igor/stream"
     ],
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "hrt-hr1",
+    "name": "HRT - HR1",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM1.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "hrt-hr3",
+    "name": "HRT - HR3",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM3.mp3"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "hrvatski-radio-vukovar",
+    "name": "Hrvatski Radio Vukovar",
+    "category": "music",
+    "streams": [
+      "https://live.hrv.hr:8000/hrv"
+    ],
     "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T12:29Z";
+window.STATIONS_CHECKED = "2026-12-02T22:39Z";
