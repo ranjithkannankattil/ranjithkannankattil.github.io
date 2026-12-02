@@ -149,10 +149,10 @@ His reason: the app looks like one long list; in Settings you can't tell what is
     device checks on the minified build before sending.
   - *Edge-to-edge may not display for all users*: the app already calls `enableEdgeToEdge()`; check every screen (player,
     Settings, dialogs, TV) on Android 15+ for content under the status / navigation bars and fix insets where needed.
-- **Next version (Chandu, 1 Dec 2026; not built yet): empty station list on a slow network** (happens in the car when the signal is very weak). At startup on a slow
+- **Next version (Chandu, 1 Dec 2026; built on Dev 2 Dec 2026, all checks passed): empty station list on a slow network** (happens in the car when the signal is very weak). At startup on a slow
   connection the Stations list stays empty, though next / previous still change station. Show the last saved list at
   once and refresh in the background, show "Loading…" / "Couldn't load, try again" instead of a blank page, and retry.
-- **Next version (tester, 1 Dec 2026; not built yet): big player in landscape** (car head units, phones on their side):
+- **Next version (tester, 1 Dec 2026; built on Dev 2 Dec 2026, all checks passed): big player in landscape** (car head units, phones on their side):
   too much empty space left and right, and the controls need scrolling. Put the cover / player look on the left and the
   station, song, rating and controls on the right, so everything fits on one screen without scrolling.
 - **Changed 27 Nov 2026 (his decisions, replacing earlier ones):** station rows show the station's own **logo when it has
@@ -161,6 +161,12 @@ His reason: the app looks like one long list; in Settings you can't tell what is
   control in the big player. **Tags by name** in the kind picker ("By name": Retro, 60s–2000s, Melody, Hits, Instrumental,
   Kids). "Play the last station on opening" also fires when he comes back to the app after 20 s away (Back only sends the
   app to the background now). Favourites as tiles also apply in Android Auto (26 Nov).
+- **Next version (his report, 2 Dec 2026; not built yet): the whole screen flashes black for a moment when the app
+  language is changed** (Settings → App language). Likely cause: switching language restarts the screen (the activity is
+  recreated) and the bare window shows for a frame before the app draws. Fix so the change is smooth: give the window the
+  app's own paper colour (light or dark to match the theme) so there is no black frame, keep him on the same page and
+  scroll place, and if possible switch the words in place without restarting the screen. Check light and dark themes,
+  English → മലയാളം → हिन्दी and back, on the phone and in landscape. Build when he says.
 - **Tester suggestions (26 Nov 2026), for more room in landscape / the car:** "Add your own station" is a small + next
   to Settings at the top (used by few, so not in the Favourites list); the sign-in note above Favourites has a ✕ that
   hides it for the rest of the day. Built 26 Nov on `radio-native-dev`.
