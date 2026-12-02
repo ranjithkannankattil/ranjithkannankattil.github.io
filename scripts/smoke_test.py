@@ -1,0 +1,110 @@
+"""Smoke test of the exact app people install (shrunk release build) on the emulator.
+
+The full device suite drives the player library by its class names, which code shrinking renames, so it runs on the
+normal build. This script instead treats the shrunk app like a person would: open it, tap a station, check Android
+says it is playing, turn the phone on its side, pause with the media button, and check nothing crashed.
+Usage: python3 scripts/smoke_test.py <apk>
+"""
+import re, subprocess, sys, time
+
+PKG = "com.ranjithkb.radio"
+apk = sys.argv[1]
+
+
+def sh(cmd, check=False):
+    r = subprocess.run(cmd, shell=True, capture_output=True, text=True)
+    if check and r.returncode:
+        sys.exit(f"FAILED: {cmd}\n{r.stdout}\n{r.stderr}")
+    return r.stdout
+
+
+def nodes():
+    sh("adb shell uiautomator dump /sdcard/ui.xml")
+    xml = sh("adb shell cat /sdcard/ui.xml")
+    out = []
+    for m in re.finditer(r'<node [^>]*>', xml):
+        n = m.group(0)
+        b = re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', n)
+        if not b:
+            continue
+        text = (re.search(r' text="([^"]*)"', n) or [None, ""])[1]
+        desc = (re.search(r'content-desc="([^"]*)"', n) or [None, ""])[1]
+        out.append((text, desc, tuple(int(x) for x in b.groups())))
+    return out
+
+
+def tap(b):
+    sh(f"adb shell input tap {(b[0] + b[2]) // 2} {(b[1] + b[3]) // 2}")
+
+
+def state():
+    """Our session's playback state from Android (3 = playing, 2 = paused), or None."""
+    d = sh("adb shell dumpsys media_session")
+    i = d.find(f"package={PKG}")
+    if i < 0:
+        return None
+    m = re.search(r"state=PlaybackState \{state=(\d+)", d[i:i + 4000])
+    return int(m.group(1)) if m else None
+
+
+def wait(what, cond, secs):
+    end = time.time() + secs
+    while time.time() < end:
+        if cond():
+            print("ok:", what); return
+        time.sleep(2)
+    crash_check()
+    sys.exit(f"FAILED: {what} (waited {secs} s)")
+
+
+def crash_check():
+    log = sh("adb logcat -d -b crash")
+    if f"Process: {PKG}" in log:
+        print(log[-6000:])
+        sys.exit("FAILED: the shrunk app crashed")
+
+
+sh(f"adb uninstall {PKG}")
+sh(f"adb install -r -g '{apk}'", check=True)
+sh("adb logcat -b crash -c")
+sh("adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 0")
+sh(f"adb shell am start -W -n {PKG}/com.ranjithkb.radionative.MainActivity", check=True)
+time.sleep(8)
+
+# the first-launch tour: "No thanks"
+for _ in range(5):
+    ns = nodes()
+    skip = [b for t, d, b in ns if t.lower() in ("no thanks", "skip")]
+    if not skip:
+        break
+    tap(skip[0]); time.sleep(2)
+
+# the station list (Malayalam by default) must fill in: a row has a heart "Add … to favourites"
+heart = []
+def has_rows():
+    global heart
+    heart = [b for t, d, b in nodes() if re.match(r"(Add|Remove) .+ (to|from) favourites", d)]
+    return bool(heart)
+wait("the station list shows stations", has_rows, 60)
+
+# tap the row (left of its heart) to play
+b = heart[0]
+sh(f"adb shell input tap {max(40, b[0] - 300)} {(b[1] + b[3]) // 2}")
+wait("Android reports the station playing", lambda: state() == 3, 45)
+time.sleep(5)
+crash_check()
+
+# phone on its side (the two-column player and the rail layout), then back
+sh("adb shell settings put system user_rotation 1"); time.sleep(5)
+crash_check()
+wait("still playing on its side", lambda: state() == 3, 20)
+sh("adb shell settings put system user_rotation 0"); time.sleep(3)
+
+# the media button (car / headphones): pause only pauses, play only plays
+sh("adb shell cmd media_session dispatch pause")
+wait("media button pauses", lambda: state() == 2, 20)
+sh("adb shell cmd media_session dispatch play")
+wait("media button plays again", lambda: state() == 3, 45)
+
+crash_check()
+print("SMOKE TEST PASSED on the shrunk app")

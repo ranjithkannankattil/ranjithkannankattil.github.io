@@ -1,12 +1,13 @@
 name: Radio Velvet on a real Android system (emulator)
 # The Dev app's player tested end to end on Android 14: real streams, the car's browse list and pictures,
 # next / previous, losing the signal, another app's sound, equaliser, visualiser, alarm, widget, crash reports.
+# Then a smoke test of the shrunk release app itself (scripts/smoke_test.py): open, play, turn, media button, no crash.
 # Results (and the log) go to the velvet-device-results branch.
 on:
   workflow_dispatch:
   push:
     branches: [radio-native-dev]
-    paths: ["app/src/**", "app/build.gradle.kts", "app/*.pro", ".github/workflows/device-test.yml"]
+    paths: ["app/src/**", "app/build.gradle.kts", "app/*.pro", "scripts/smoke_test.py", ".github/workflows/device-test.yml"]
 concurrency:
   group: velvet-device
   cancel-in-progress: true
@@ -29,7 +30,7 @@ jobs:
       - name: Test key (the throwaway Dev key, never the real one)
         run: mkdir -p ~/.android; cp .github/dev-key/dev-test.keystore ~/.android/debug.keystore
       - name: Build the app and the tests first
-        run: gradle --no-daemon -PtestRelease :app:assemblePlayRelease :app:assemblePlayReleaseAndroidTest
+        run: gradle --no-daemon :app:assemblePlayDebug :app:assemblePlayDebugAndroidTest :app:assemblePlayRelease
       - name: Run on Android 14
         uses: reactivecircus/android-emulator-runner@v2
         with:
@@ -41,13 +42,14 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -camera-back none
           script: |
             adb logcat -c || true
-            timeout 1800 gradle --no-daemon -PtestRelease :app:connectedPlayReleaseAndroidTest || echo "SOME TESTS FAILED (or over 30 minutes)" > /tmp/failed.txt
+            timeout 1800 gradle --no-daemon :app:connectedPlayDebugAndroidTest || echo "SOME TESTS FAILED (or over 30 minutes)" > /tmp/failed.txt
+            python3 scripts/smoke_test.py app/build/outputs/apk/play/release/app-play-release.apk > /tmp/smoke.txt 2>&1 || echo "SMOKE TEST OF THE SHRUNK APP FAILED" >> /tmp/failed.txt
             adb logcat -d -s VELVET-TEST:I AndroidRuntime:E ExoPlayerImpl:E MediaSessionService:W TestRunner:I > /tmp/velvet-log.txt || true
             adb logcat -d > /tmp/full-log.txt || true
       - name: Save results to the velvet-device-results branch
         if: always()
         run: |
-          mkdir -p /tmp/out && cp /tmp/velvet-log.txt /tmp/full-log.txt /tmp/failed.txt /tmp/out/ 2>/dev/null || true
+          mkdir -p /tmp/out && cp /tmp/velvet-log.txt /tmp/full-log.txt /tmp/failed.txt /tmp/smoke.txt /tmp/out/ 2>/dev/null || true
           cp -r app/build/outputs/androidTest-results/connected/. /tmp/out/results/ 2>/dev/null || true
           find app/build/outputs/androidTest-results -name "*.xml" -exec cp {} /tmp/out/ \; 2>/dev/null || true
           cd /tmp/out && git init -q -b velvet-device-results && git add -A && git -c user.name=ci -c user.email=ci@ranjithkb.com commit -qm "device test $GITHUB_SHA" || exit 0
