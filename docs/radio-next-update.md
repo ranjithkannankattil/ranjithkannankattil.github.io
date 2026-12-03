@@ -183,6 +183,9 @@ His reason: the app looks like one long list; in Settings you can't tell what is
     suggest tags in the app (2000s, 90s, retro, devotional, …); suggestions go to the owner page for his approval, like
     station requests, then show for everyone. Tags work together with language (e.g. Malayalam + Devotional), so the
     thousands of stations are easier to find and less-known ones get heard.
+  - *Home page as rows of lists* (his, 3 Dec 2026): Top stations this week, New stations, All-time favourites, and the
+    tag groups (find a friendlier name than "Tags", e.g. "Moods & eras" / "Browse by style"), each a short sideways row
+    with "See all ›", in the chosen language. Builds on the three ideas above (counts, popularity, tags). Mock-up first.
 - **Tester suggestions (26 Nov 2026), for more room in landscape / the car:** "Add your own station" is a small + next
   to Settings at the top (used by few, so not in the Favourites list); the sign-in note above Favourites has a ✕ that
   hides it for the rest of the day. Built 26 Nov on `radio-native-dev`.
