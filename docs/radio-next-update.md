@@ -167,6 +167,22 @@ His reason: the app looks like one long list; in Settings you can't tell what is
   app's own paper colour (light or dark to match the theme) so there is no black frame, keep him on the same page and
   scroll place, and if possible switch the words in place without restarting the screen. Check light and dark themes,
   English → മലയാളം → हिन्दी and back, on the phone and in landscape. Build when he says.
+- **Bug (his report, 3 Dec 2026; not fixed yet): no album art while casting.** Likely cause: the picture the app hands
+  over is a link inside the phone (`content://…carart/…`, the Android Auto picture), which a Chromecast / Nest speaker can't
+  open; and while casting the speaker plays the stream itself, so the phone may not get the song name to look up a cover.
+  Fix: when casting, give the speaker a public https picture (the station's logo link, else the Velvet logo on R2), and
+  the song's iTunes cover when the song is known (check whether song info reaches the phone while casting; if not, read
+  it from the stream on the phone at low cost). Test on the Cast emulator check and on his Google speaker.
+- **Ideas for later (his, 3 Dec 2026; not planned in detail, not built):**
+  - *Favourite counts instead of star ratings*: he isn't sure stars help (he gives his own stations 5). Show how many
+    people have a station in their favourites ("♥ 120"), counted anonymously each night from signed-in users' favourites
+    (station-stats, no names), maybe alongside or instead of stars.
+  - *Popularity lists*: Most heard in the last 7 days (data exists: `listens/<day>`), last 24 hours, and "listening now"
+    on a station (needs a light live count, e.g. a heartbeat every few minutes while playing). For engagement.
+  - *Tags with listeners' help*: today's tags come from station names (Retro, 60s–2000s, Melody, Hits…). Let listeners
+    suggest tags in the app (2000s, 90s, retro, devotional, …); suggestions go to the owner page for his approval, like
+    station requests, then show for everyone. Tags work together with language (e.g. Malayalam + Devotional), so the
+    thousands of stations are easier to find and less-known ones get heard.
 - **Tester suggestions (26 Nov 2026), for more room in landscape / the car:** "Add your own station" is a small + next
   to Settings at the top (used by few, so not in the Favourites list); the sign-in note above Favourites has a ✕ that
   hides it for the rest of the day. Built 26 Nov on `radio-native-dev`.
