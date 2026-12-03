@@ -68,7 +68,23 @@ object Cast {
             uri.toString().contains("aac", true) -> MimeTypes.AUDIO_AAC
             else -> MimeTypes.AUDIO_MPEG
         }
-        return item.buildUpon().setUri(uri).setMimeType(type).build()
+        return item.buildUpon().setUri(uri).setMimeType(type).setMediaMetadata(speakerArt(item.mediaId, item.mediaMetadata)).build()
+    }
+
+    /** The Velvet logo on the website: what a speaker shows for a station without its own logo. */
+    const val VELVET_ART = "https://ranjithkb.com/assets/icons/radio-velvet-512.png"
+
+    /**
+     * A Chromecast / Nest speaker fetches the picture itself from the internet, so a picture inside the phone
+     * (content://…carart/…, the Android Auto picture) never showed there (his report, 3 Dec 2026: no album art while
+     * casting). It gets a public link instead: the song's cover if it already has one, else the station's logo, else
+     * the Velvet logo.
+     */
+    internal fun speakerArt(mediaId: String, md: androidx.media3.common.MediaMetadata): androidx.media3.common.MediaMetadata {
+        val art = md.artworkUri?.toString()
+        if (art != null && art.startsWith("https://")) return md
+        val logo = CarArt.cachedLogoUrl(mediaId.removePrefix("st|"))?.takeIf { it.startsWith("https://") }
+        return md.buildUpon().setArtworkUri(android.net.Uri.parse(logo ?: VELVET_ART)).setArtworkData(null, null).build()
     }
 }
 

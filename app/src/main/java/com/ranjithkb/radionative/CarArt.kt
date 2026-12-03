@@ -50,6 +50,9 @@ object CarArt {
     // ---- logos list (cached for a day)
     @Volatile private var logos: Map<String, String>? = null
     @Volatile private var loadedAt = 0L
+    /** The station's logo link if the list is already loaded (never waits for the network; safe anywhere). */
+    fun cachedLogoUrl(key: String): String? = logos?.get(key)
+
     fun logoUrl(ctx: Context, key: String): String? {
         val now = System.currentTimeMillis()
         if (logos == null || now - loadedAt > 86_400_000L) {

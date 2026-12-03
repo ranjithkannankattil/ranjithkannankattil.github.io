@@ -608,4 +608,23 @@ class DeviceTest {
             assertTrue("a failed refresh keeps the saved list", f.readText().contains("Saved One"))
         } finally { f.delete() }
     }
+
+    /** His report, 2 Dec 2026: changing the app language flashed the whole screen black. The screen must now stay the
+     *  same one (no restart), keep its place, and just show the new words. */
+    @Test fun t34_language_change_keeps_the_screen() {
+        Tour.done(ctx)
+        val sc = androidx.test.core.app.ActivityScenario.launch(MainActivity::class.java)
+        try {
+            Thread.sleep(2_500)
+            var first = 0; sc.onActivity { first = System.identityHashCode(it) }
+            for (lang in listOf("ml", "hi", "en")) {
+                sc.onActivity { Lang.set(it, lang) }
+                Thread.sleep(2_000)
+                var now = 0; sc.onActivity { now = System.identityHashCode(it) }
+                assertEquals("$lang: the language is set", lang, Lang.code)
+                assertEquals("$lang: the screen was not restarted (that is what flashed)", first, now)
+                assertEquals(androidx.lifecycle.Lifecycle.State.RESUMED, sc.state)
+            }
+        } finally { Lang.set(ctx, "en"); sc.close() }
+    }
 }

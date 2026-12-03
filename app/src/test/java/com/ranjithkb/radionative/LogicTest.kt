@@ -730,4 +730,19 @@ class LogicTest {
         assertFalse(PlayerLayout.wide(390f, 844f)); assertFalse(PlayerLayout.wide(600f, 560f))
         assertTrue(PlayerLayout.leftWidth(915f, 412f) <= 452f)
     }
+
+    // His report, 3 Dec 2026: no album art while casting. A speaker can't open a picture inside the phone.
+    @Test fun speaker_always_gets_a_public_picture() {
+        val inPhone = androidx.media3.common.MediaMetadata.Builder()
+            .setArtworkUri(android.net.Uri.parse("content://com.ranjithkb.radio.carart/st/malayalam:x?n=X")).build()
+        assertEquals(Cast.VELVET_ART, Cast.speakerArt("st|malayalam:x", inPhone).artworkUri.toString())
+        val cover = androidx.media3.common.MediaMetadata.Builder()
+            .setArtworkUri(android.net.Uri.parse("https://is1-ssl.mzstatic.com/a/600x600bb.jpg")).build()
+        assertEquals("a song's cover is kept", "https://is1-ssl.mzstatic.com/a/600x600bb.jpg",
+            Cast.speakerArt("st|malayalam:x", cover).artworkUri.toString())
+        assertEquals(Cast.VELVET_ART, Cast.speakerArt("st|malayalam:x", androidx.media3.common.MediaMetadata.EMPTY).artworkUri.toString())
+        val item = androidx.media3.common.MediaItem.Builder().setMediaId("st|malayalam:x").setUri("https://example.com/a.mp3")
+            .setMediaMetadata(inPhone).build()
+        assertTrue(Cast.forCast(item).mediaMetadata.artworkUri.toString().startsWith("https://"))
+    }
 }
