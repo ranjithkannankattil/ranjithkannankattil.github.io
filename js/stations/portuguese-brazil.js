@@ -142,6 +142,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://servidor28.brlogic.com:8032/live"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -1076,9 +1079,7 @@ window.STATIONS = [
       "https://casthttps.suaradionanet.net/13805/stream"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-bandnews-sp-96-9-fm",
@@ -1765,4 +1766,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

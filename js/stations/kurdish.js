@@ -77,7 +77,8 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "axa-rojava",
@@ -343,7 +344,10 @@ window.STATIONS = [
     "streams": [
       "https://a1.asurahosting.com/listen/parzink/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "m-radio-105-5-fm",
@@ -352,7 +356,10 @@ window.STATIONS = [
     "streams": [
       "https://usa13.fastcast4u.com/proxy/mradio02?mp=%2F1"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

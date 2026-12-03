@@ -500,7 +500,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/zedt9fv1w0hvv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "baba-fm-87-7",
@@ -509,7 +512,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/ns28rp24dkhvv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "truth-freedom-radio",
@@ -518,7 +524,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/267544/stream/312847"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "kiss-fm-tanzania",
+    "name": "Kiss FM Tanzania",
+    "category": "music",
+    "streams": [
+      "https://s3.radio.co/sbe50ddddb/listen"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "kiss-100-kenya",
+    "name": "Kiss 100 Kenya",
+    "category": "music",
+    "streams": [
+      "https://kiss100fm-atunwadigital.streamguys1.com/kiss100fm"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "gukena-fm",
+    "name": "Gukena FM",
+    "category": "music",
+    "streams": [
+      "https://gukenafm-atunwadigital.streamguys1.com/gukenafm"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      78
+      74
     ]
   },
   {
@@ -491,11 +491,13 @@ window.STATIONS = [
     "name": "Galactic Hearts Radio",
     "category": "devotional",
     "streams": [
+      "https://cloud.stream.tmghls.com/n778sd.mp3",
       "https://ca.azura.linkodev.ch/listen/galactic_hearts_radio/jttcgalactichearts"
     ],
     "added": "2026-10-23",
     "br": [
-      320
+      128,
+      0
     ]
   },
   {
@@ -711,10 +713,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -919,7 +918,10 @@ window.STATIONS = [
     "streams": [
       "https://usa2.bntworxtv.com/listen/filswissfm/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "105-7-marlex-fm",
@@ -928,7 +930,10 @@ window.STATIONS = [
     "streams": [
       "https://cast.marlexfm.com/listen/1057marlexfm/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "14-3-global-online-radio",
@@ -937,7 +942,37 @@ window.STATIONS = [
     "streams": [
       "https://cast.143globalonlineradio.com/proxy/globalonlineradio/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "heart-of-angels-fm",
+    "name": "Heart of Angels FM",
+    "category": "music",
+    "streams": [
+      "https://dharkgfx.com/radio/8050/radio.mp3"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "guimaraskiss-fm",
+    "name": "Guimaraskiss FM",
+    "category": "music",
+    "streams": [
+      "https://dharkgfx.com/radio/8010/radio.mp3"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "radio-lvdl",
+    "name": "Radio LVDL",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/3318/stream/10148"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

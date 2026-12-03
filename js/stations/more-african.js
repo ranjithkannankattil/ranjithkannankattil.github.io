@@ -193,7 +193,10 @@ window.STATIONS = [
     "streams": [
       "https://hopefy.fanantenanahoanao.org/hls/hopefy_radio_mg/live.m3u8"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      70
+    ]
   },
   {
     "id": "antenna-web-antananarivo",
@@ -202,7 +205,10 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/AntennaWebMadagascar"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
   },
   {
     "id": "mre-webradio",
@@ -211,7 +217,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/62953/stream/100504"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "joy-radio-africa",
+    "name": "Joy Radio Africa",
+    "category": "music",
+    "streams": [
+      "https://audio-joyradioafricacom.bisericilive.com/joyradioafricacom.mp3"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "tiako-be-la-radio",
+    "name": "Tiako be... La radio",
+    "category": "music",
+    "streams": [
+      "https://tiakobe.ice.infomaniak.ch/tiakobe-64.aac"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "radio-fahazavana",
+    "name": "Radio Fahazavana",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/3657/stream/11144"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

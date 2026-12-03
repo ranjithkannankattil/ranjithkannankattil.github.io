@@ -537,7 +537,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      256
+      192
     ]
   },
   {
@@ -887,7 +887,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      112
+      88
     ]
   },
   {
@@ -1101,10 +1101,7 @@ window.STATIONS = [
     "streams": [
       "https://webstream.schlagerparadies.de/schlager30842"
     ],
-    "added": "2026-10-31",
-    "br": [
-      320
-    ]
+    "added": "2026-10-31"
   },
   {
     "id": "absolut-relax",
@@ -1790,4 +1787,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

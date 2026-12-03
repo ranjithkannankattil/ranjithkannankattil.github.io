@@ -489,7 +489,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -523,10 +523,7 @@ window.STATIONS = [
     "streams": [
       "https://az10.yesstreaming.net:8060/radio.mp3"
     ],
-    "added": "2026-10-22",
-    "br": [
-      320
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "89-5",
@@ -632,9 +629,7 @@ window.STATIONS = [
       "https://cast.streams.ovh:8008/;"
     ],
     "added": "2026-10-24",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "rainbow-89-2",
@@ -844,10 +839,7 @@ window.STATIONS = [
     "streams": [
       "https://az10.yesstreaming.net/radio/8060/radio.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      320
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "ert3-102-fm",
@@ -1059,7 +1051,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-30",
     "br": [
-      256
+      320
     ]
   },
   {
@@ -1685,7 +1677,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -1761,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

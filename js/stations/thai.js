@@ -351,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2458
+      2427
     ]
   },
   {
@@ -455,9 +455,7 @@ window.STATIONS = [
       "https://radio.vpsthai.net/proxy/chydhnxz/stream/1/"
     ],
     "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "komodo",
@@ -548,7 +546,10 @@ window.STATIONS = [
     "streams": [
       "https://a.hostpleng.cloud/8062/live.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
   },
   {
     "id": "huahin-radio",
@@ -557,7 +558,10 @@ window.STATIONS = [
     "streams": [
       "https://radio10.plathong.net/7008/stream.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "dontreeseason-modern-9875-fm",
@@ -566,7 +570,37 @@ window.STATIONS = [
     "streams": [
       "https://80.hostpleng.com/api.php?url=http://112.121.150.133:8203/live"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "top-viewpoint-radio-93-75-fm",
+    "name": "Top Viewpoint Radio 93.75 FM.",
+    "category": "music",
+    "streams": [
+      "https://radio9.plathong.net/7146/stream.mp3"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "station-5",
+    "name": "รักษ์ปักษ์ใต้เรดิโอ",
+    "category": "music",
+    "streams": [
+      "https://radio10.plathong.net/7100/stream.mp3"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "station-6",
+    "name": "เพลงลูกทุ่งหมอลำ กันตรึม",
+    "category": "music",
+    "streams": [
+      "https://inter.lannaradio.com/radio/8040/radio.mp3"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

@@ -449,7 +449,10 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/balaka"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-bembeke-fm",
@@ -458,7 +461,10 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/bembeke"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-alinafe",
@@ -467,7 +473,37 @@ window.STATIONS = [
     "streams": [
       "https://radioalinafe.live/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "love-fm",
+    "name": "Love FM",
+    "category": "music",
+    "streams": [
+      "https://play.streamafrica.net/love"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "magic-radio-station",
+    "name": "Magic Radio Station",
+    "category": "music",
+    "streams": [
+      "https://play.streamafrica.net/magic"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "kwathu-online-radio",
+    "name": "Kwathu Online Radio",
+    "category": "music",
+    "streams": [
+      "https://play.streamafrica.net/kwathu"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

@@ -47,7 +47,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -220,7 +220,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      96
+      95
     ]
   },
   {
@@ -276,7 +276,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/willy.mp3"
     ],
     "br": [
-      95,
+      96,
       128
     ]
   },
@@ -534,8 +534,7 @@ window.STATIONS = [
     "streams": [
       "https://21223.live.streamtheworld.com/VERONICAAAC.aac"
     ],
-    "added": "2026-10-22",
-    "offline": true
+    "added": "2026-10-22"
   },
   {
     "id": "slam-housuh-in-de-pauzuh",
@@ -606,7 +605,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -687,7 +686,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1219,8 +1218,7 @@ window.STATIONS = [
     "streams": [
       "https://21633.live.streamtheworld.com/DAB02_AAC.aac"
     ],
-    "added": "2026-11-02",
-    "offline": true
+    "added": "2026-11-02"
   },
   {
     "id": "q-foute-radio",
@@ -1455,7 +1453,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1515,7 +1513,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1702,8 +1700,7 @@ window.STATIONS = [
     "streams": [
       "https://21633.live.streamtheworld.com/DAB01_AAC.aac"
     ],
-    "added": "2026-11-08",
-    "offline": true
+    "added": "2026-11-08"
   },
   {
     "id": "sinterklaas-radio",
@@ -1725,7 +1722,9 @@ window.STATIONS = [
       "https://samcloud.spacial.com/api/listen?sid=98569&m=sc&rid=174384"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "rtv-oost-radio",
@@ -1776,4 +1775,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

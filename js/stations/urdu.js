@@ -452,7 +452,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.rcast.net/71089"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "dunya-news",
@@ -461,7 +464,10 @@ window.STATIONS = [
     "streams": [
       "https://imob.dunyanews.tv/live/rddaudrgn.sdp/playlist.m3u8"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      131
+    ]
   },
   {
     "id": "radio-bakwas",
@@ -470,7 +476,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/9htu0k0vsuquv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "life-style-radio",
+    "name": "Life Style Radio",
+    "category": "music",
+    "streams": [
+      "https://cast6.asurahosting.com/proxy/lifestyleradio/stream"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "funcafe",
+    "name": "FunCafe",
+    "category": "music",
+    "streams": [
+      "https://radio.fun.cafe/radio/8800/radio.mp3?FunCafe="
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "jeay-fm-larkana",
+    "name": "Jeay FM Larkana",
+    "category": "music",
+    "streams": [
+      "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

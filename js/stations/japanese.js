@@ -21,7 +21,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/japancitypop"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      956
+      1229
     ]
   },
   {
@@ -452,7 +452,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1430
+      1431
     ]
   },
   {
@@ -462,10 +462,7 @@ window.STATIONS = [
     "streams": [
       "https://channel_2.waveani.fun/stream"
     ],
-    "added": "2026-10-22",
-    "br": [
-      192
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "animenfo-radio",
@@ -888,7 +885,10 @@ window.STATIONS = [
     "streams": [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-gambaru",
@@ -1076,7 +1076,10 @@ window.STATIONS = [
     "streams": [
       "https://uk5.internet-radio.com/proxy/mmr?mp=/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "station",
@@ -1085,7 +1088,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/552224/stream/611507"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-eigekai-indies",
@@ -1094,7 +1100,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiojar.com/66zgtscuc1duv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "j-pop-tunner",
+    "name": "J Pop Tunner",
+    "category": "music",
+    "streams": [
+      "https://stream3.svrdedicado.org/8064/stream"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "future-groove-fm",
+    "name": "Future Groove FM",
+    "category": "music",
+    "streams": [
+      "https://streamer.radio.co/s4b3dafa6d/listen"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "afn-the-eagle",
+    "name": "AFN The Eagle",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_TKOAAC_SC"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

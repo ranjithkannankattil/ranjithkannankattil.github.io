@@ -622,9 +622,7 @@ window.STATIONS = [
       "https://houseoffunk.eu:8443/live"
     ],
     "added": "2026-10-25",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radio-sar-studencka-agencja-radiowa",
@@ -1114,9 +1112,7 @@ window.STATIONS = [
       "https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-misiek",
@@ -1764,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

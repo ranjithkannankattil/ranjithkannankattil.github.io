@@ -620,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      112
+      96
     ]
   },
   {
@@ -678,7 +678,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast.live/proxy/livegreece/livegreece_aac"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "freefm-lk-israel-sinhala-radio",
@@ -687,7 +690,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/safpyxcy2ebtv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-azori",
@@ -696,7 +702,37 @@ window.STATIONS = [
     "streams": [
       "https://live.ecast.co.il/stream/69fm/azori"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "lovely-greek-radio",
+    "name": "Lovely Greek Radio",
+    "category": "music",
+    "streams": [
+      "https://liveradio.co.il/lovely_greek"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "radio-breslev",
+    "name": "Radio Breslev",
+    "category": "music",
+    "streams": [
+      "https://stream.radiobreslev.co.il/live"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "radio-metsiot-hebrew-station",
+    "name": "Radio Metsiot - Hebrew Station",
+    "category": "music",
+    "streams": [
+      "https://carina.streamerr.co/stream/metsiot2"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

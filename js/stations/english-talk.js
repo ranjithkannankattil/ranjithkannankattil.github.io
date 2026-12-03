@@ -580,7 +580,7 @@ window.STATIONS = [
     "added": "2026-10-25",
     "where": "US",
     "br": [
-      320
+      170
     ]
   },
   {
@@ -861,10 +861,7 @@ window.STATIONS = [
       "https://s2.radio.co/sf25229e16/listen"
     ],
     "added": "2026-10-28",
-    "where": "UK",
-    "br": [
-      320
-    ]
+    "where": "UK"
   },
   {
     "id": "mbc-radio-mauritius",
@@ -1008,10 +1005,7 @@ window.STATIONS = [
       "https://s2.radio.co/s572ad25f7/listen"
     ],
     "added": "2026-10-31",
-    "where": "US",
-    "br": [
-      128
-    ]
+    "where": "US"
   },
   {
     "id": "sexfm",
@@ -1187,7 +1181,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "US",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1703,7 +1697,7 @@ window.STATIONS = [
     "added": "2026-11-08",
     "where": "UK",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1750,10 +1744,7 @@ window.STATIONS = [
       "https://s2.radio.co/sf03a6a4b2/listen"
     ],
     "added": "2026-11-09",
-    "where": "US",
-    "br": [
-      128
-    ]
+    "where": "US"
   },
   {
     "id": "talk-radio-europe",
@@ -1879,4 +1870,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

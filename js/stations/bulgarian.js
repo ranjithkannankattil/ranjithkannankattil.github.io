@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "badrock-hard-heavy",
@@ -277,7 +275,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1112,7 +1110,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/xcaubmtj5dquv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-ox-fm",
@@ -1121,7 +1122,37 @@ window.STATIONS = [
     "streams": [
       "https://mpc.my-control-panel.eu:8002/stream;"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "metro-dance-xtra-radio",
+    "name": "Metro Dance Xtra Radio",
+    "category": "music",
+    "streams": [
+      "https://radio.jump.bg/proxy/servicech1?mp=%2FMDRXTRA"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "metro-love-2k-radio",
+    "name": "Metro Love 2K Radio",
+    "category": "music",
+    "streams": [
+      "https://radio.jump.bg/proxy/feed81?mp=%2FMLR2K"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "radio-milena-bg",
+    "name": "Radio Milena BG",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/a3xmp50makhvv"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

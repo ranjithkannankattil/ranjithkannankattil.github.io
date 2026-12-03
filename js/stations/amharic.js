@@ -121,7 +121,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/5mz3qqftsnhvv"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -212,7 +212,10 @@ window.STATIONS = [
     "streams": [
       "https://a11.asurahosting.com:7360/ethiopia.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "hero-radio-ethiopia",
@@ -221,7 +224,10 @@ window.STATIONS = [
     "streams": [
       "https://a2.asurahosting.com:6790/Ethiopia.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "ethio-fm",
@@ -230,7 +236,28 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/b8skbyqeqeruv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "hero-radio-eritrea",
+    "name": "Hero Radio (Eritrea)",
+    "category": "music",
+    "streams": [
+      "https://a2.asurahosting.com:6790/eritrea.mp3"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "antenna-web-massaua",
+    "name": "Antenna Web Massaua",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/AntennaWebEritrea"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

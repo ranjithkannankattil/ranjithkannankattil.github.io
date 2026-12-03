@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      192,
+      191,
       128
     ]
   },
@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      191
+      192
     ]
   },
   {
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      63
+      64
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -250,7 +250,7 @@ window.STATIONS = [
       "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
     ],
     "br": [
-      159,
+      158,
       192
     ]
   },
@@ -506,7 +506,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      158
+      159
     ]
   },
   {
@@ -672,7 +672,10 @@ window.STATIONS = [
     "streams": [
       "https://eu6.fastcast4u.com/proxy/arrahm00?mp=%2F1"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      64
+    ]
   },
   {
     "id": "headcleaner",
@@ -681,7 +684,10 @@ window.STATIONS = [
     "streams": [
       "https://headcleaner.stream.laut.fm/headcleaner"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-atlantic",
@@ -690,7 +696,37 @@ window.STATIONS = [
     "streams": [
       "https://audio.jaerradiogruppen.no/atlantic_hq"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "inter-fm",
+    "name": "Inter FM",
+    "category": "music",
+    "streams": [
+      "https://stream.interfm.no/interfm_mq"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "jrradioen",
+    "name": "JærRadioen",
+    "category": "music",
+    "streams": [
+      "https://audio.jaerradioen.no/jaerradioen_hq"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "mc",
+    "name": "MC",
+    "category": "music",
+    "streams": [
+      "https://server4p.com/8012/stream"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

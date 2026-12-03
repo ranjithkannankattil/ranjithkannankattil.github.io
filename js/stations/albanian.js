@@ -338,9 +338,7 @@ window.STATIONS = [
     "streams": [
       "https://a1.asurahosting.com:8780/radio.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "energy-radio",
@@ -484,7 +482,10 @@ window.STATIONS = [
     "streams": [
       "https://radiocast.ch:8000/stream"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-dj-98-2",
@@ -835,7 +836,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiocast.cc/listen/radio_cerma/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radiodeqani",
@@ -844,7 +848,10 @@ window.STATIONS = [
     "streams": [
       "https://mars.streamerr.co/8052/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-maria",
@@ -853,7 +860,10 @@ window.STATIONS = [
     "streams": [
       "https://dreamsiteradiocp2.com/proxy/rmalbania2?mp=%2Fstream.mp3%3Fver%3D118223"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

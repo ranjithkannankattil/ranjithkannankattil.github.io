@@ -100,7 +100,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/yetzdv442k8uv"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -477,8 +477,7 @@ window.STATIONS = [
     "streams": [
       "https://28513.live.streamtheworld.com/HR_POP_SC"
     ],
-    "added": "2026-10-25",
-    "offline": true
+    "added": "2026-10-25"
   },
   {
     "id": "radio-rojc",
@@ -511,8 +510,7 @@ window.STATIONS = [
     "streams": [
       "https://28503.live.streamtheworld.com/DUBROVNIKAAC_SC"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "hrt-radio-pula",
@@ -557,8 +555,7 @@ window.STATIONS = [
     "streams": [
       "https://22193.live.streamtheworld.com/OSIJEKAAC_SC"
     ],
-    "added": "2026-10-27",
-    "offline": true
+    "added": "2026-10-27"
   },
   {
     "id": "radio-maestral",
@@ -631,7 +628,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -833,8 +830,7 @@ window.STATIONS = [
     "streams": [
       "https://28513.live.streamtheworld.com/HR_CLASSICS_SC"
     ],
-    "added": "2026-11-01",
-    "offline": true
+    "added": "2026-11-01"
   },
   {
     "id": "hrt-radio-zadar",
@@ -843,8 +839,7 @@ window.STATIONS = [
     "streams": [
       "https://28563.live.streamtheworld.com/ZADARAAC_SC"
     ],
-    "added": "2026-11-01",
-    "offline": true
+    "added": "2026-11-01"
   },
   {
     "id": "super-radio",
@@ -987,7 +982,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      170
+      160
     ]
   },
   {
@@ -1153,7 +1148,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM1.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      64
+    ]
   },
   {
     "id": "hrt-hr3",
@@ -1162,7 +1160,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM3.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "hrvatski-radio-vukovar",
@@ -1171,7 +1172,37 @@ window.STATIONS = [
     "streams": [
       "https://live.hrv.hr:8000/hrv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      256
+    ]
+  },
+  {
+    "id": "krajiski-radio-dubica",
+    "name": "Krajiški Radio Dubica",
+    "category": "music",
+    "streams": [
+      "https://stream1.srvnetplus.com:18039/radio/8020/radio.mp3?type=.mp3/*.mp3"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "radio-borovo",
+    "name": "Radio Borovo",
+    "category": "music",
+    "streams": [
+      "https://audio.radio-banovina.hr/9018/stream"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "jajce",
+    "name": "Jajce",
+    "category": "music",
+    "streams": [
+      "https://s8.iqstreaming.com:8034/stream"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

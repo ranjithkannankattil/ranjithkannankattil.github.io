@@ -226,7 +226,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -246,7 +246,8 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.blokradio.com/hls/blok_radio/live.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "2",
@@ -1728,4 +1729,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

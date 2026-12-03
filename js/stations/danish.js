@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -457,10 +457,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.vinylhits.dk/vinylmp3"
     ],
-    "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "dansbandsradio-se",
@@ -709,10 +706,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s6f04f551c/listen"
     ],
-    "added": "2026-11-29",
-    "br": [
-      128
-    ]
+    "added": "2026-11-29"
   },
   {
     "id": "classic-80s-rock",
@@ -735,7 +729,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -747,7 +741,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -759,7 +753,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -771,7 +765,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -793,7 +787,10 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/Antenna-Web-Kulusuk"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
   },
   {
     "id": "free-fm-world-denmark",
@@ -802,7 +799,10 @@ window.STATIONS = [
     "streams": [
       "https://rocafmadrid.radioca.st/dk"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
   },
   {
     "id": "fri-born",
@@ -812,6 +812,33 @@ window.STATIONS = [
       "https://s2.radio.co/s8367afdd8/listen"
     ],
     "added": "2026-12-02"
+  },
+  {
+    "id": "go-nova-i-dgndrift",
+    "name": "GO'NOVA i døgndrift",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/RP21_premium_96.aac"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "funky-vibes-fm",
+    "name": "Funky Vibes FM",
+    "category": "music",
+    "streams": [
+      "https://s4.radio.co/s4902de73b/listen"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "hits-1-danmark",
+    "name": "Hits 1 Danmark",
+    "category": "music",
+    "streams": [
+      "https://hits1-audiomediaradio.radioca.st/hits1?dk="
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

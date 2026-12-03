@@ -205,8 +205,7 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.spicefmbd.com/stream.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "hot-now-bangla",
@@ -286,9 +285,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/8sn7cac604zuv"
     ],
     "added": "2026-12-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "hemel-music",
@@ -321,7 +318,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/4k1vwiexedzvv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-bushra",
@@ -330,7 +330,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/mzuka1fdxzzuv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

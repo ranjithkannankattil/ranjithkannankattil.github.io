@@ -132,7 +132,10 @@ window.STATIONS = [
     "streams": [
       "https://albert.antfarm.co.za/vcr/vcr.stream/playlist.m3u8"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "classic-fm",
@@ -141,7 +144,10 @@ window.STATIONS = [
     "streams": [
       "https://edge.iono.fm/xice/49_medium.mp3?p=embed"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      80
+    ]
   },
   {
     "id": "mapholi-fm",
@@ -150,7 +156,37 @@ window.STATIONS = [
     "streams": [
       "https://a12.asurahosting.com/listen/mapholi_fm/radio.mp3?1756077409753="
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "good-news-community",
+    "name": "Good News Community",
+    "category": "music",
+    "streams": [
+      "https://edge.iono.fm/xice/155_medium.aac"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "hope-fm",
+    "name": "Hope FM",
+    "category": "music",
+    "streams": [
+      "https://zas7.ndx.co.za:8020/stream"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "joe-fm",
+    "name": "Joe FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/anyrmew32mzuv"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

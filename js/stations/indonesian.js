@@ -290,7 +290,10 @@ window.STATIONS = [
       "https://i.klikhost.com:9620/;",
       "https://i.klikhost.com:9620/stream"
     ],
-    "offline": true
+    "br": [
+      64,
+      64
+    ]
   },
   {
     "id": "radio-music-indonesia",
@@ -422,7 +425,7 @@ window.STATIONS = [
       "https://server.radioimeldafm.co.id/radio/8040/gajahmadafm"
     ],
     "br": [
-      112
+      64
     ]
   },
   {
@@ -553,7 +556,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      112
+      64
     ]
   },
   {
@@ -1228,7 +1231,9 @@ window.STATIONS = [
       "https://ssg.streamingmurah.com:8078/;"
     ],
     "added": "2026-11-03",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "wawa-radio-101-2-fm",
@@ -1297,7 +1302,10 @@ window.STATIONS = [
     "streams": [
       "https://live.radiostream.id/listen/radiontalagewang/live"
     ],
-    "added": "2026-11-04"
+    "added": "2026-11-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "rri-pro-1-jakarta",
@@ -1463,9 +1471,7 @@ window.STATIONS = [
       "https://radio.safasindo.com/listen/radio_safasindo/radio.mp3"
     ],
     "added": "2026-11-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro-3-palembang",
@@ -1662,9 +1668,7 @@ window.STATIONS = [
       "https://pu.klikhost.com/proxy/onixradio/stream"
     ],
     "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "homebrew-radio",
@@ -1709,7 +1713,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiokita.my.id/listen/radiokita/radiokita"
     ],
-    "added": "2026-11-24"
+    "added": "2026-11-24",
+    "br": [
+      96
+    ]
   },
   {
     "id": "bellasalam-87-6-fm-tasikmalaya",
@@ -1718,7 +1725,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.bellasalamfm.com/listen/radiobellasalam/live"
     ],
-    "added": "2026-11-25"
+    "added": "2026-11-25",
+    "br": [
+      128
+    ]
   },
   {
     "id": "delta-99-2-fm-makassar",
@@ -1727,7 +1737,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radioalikhwan.com/listen/delta_fm_makassar/hd"
     ],
-    "added": "2026-11-25"
+    "added": "2026-11-25",
+    "br": [
+      32
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

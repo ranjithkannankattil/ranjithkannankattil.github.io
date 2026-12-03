@@ -38,7 +38,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -97,7 +97,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -130,9 +130,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      168
-    ],
-    "offline": true
+      172
+    ]
   },
   {
     "id": "m80-radio-ballads",
@@ -164,7 +163,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -192,8 +191,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://27793.live.streamtheworld.com/RFM_PORTUGALAAC.aac"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "antena-1-main",
@@ -258,7 +256,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -281,9 +279,10 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      165,
-      165
-    ]
+      183,
+      183
+    ],
+    "offline": true
   },
   {
     "id": "golofm",
@@ -315,7 +314,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      164
+      169
     ]
   },
   {
@@ -473,7 +472,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      189
+      169
     ],
     "offline": true
   },
@@ -486,7 +485,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      166
+      167
     ]
   },
   {
@@ -570,7 +569,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      165
+      166
     ]
   },
   {
@@ -618,7 +617,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -642,7 +641,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -726,7 +725,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -750,7 +749,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -806,8 +805,7 @@ window.STATIONS = [
     "streams": [
       "https://27793.live.streamtheworld.com/LIVESTREAMAAC.aac"
     ],
-    "added": "2026-10-27",
-    "offline": true
+    "added": "2026-10-27"
   },
   {
     "id": "76-8-oceano-pacifico",
@@ -854,7 +852,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -878,7 +876,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -914,7 +912,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -962,7 +960,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -998,7 +996,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      32
+      128
     ]
   },
   {
@@ -1166,7 +1164,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1212,10 +1210,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s0ddea4a53/listen"
     ],
-    "added": "2026-11-02",
-    "br": [
-      192
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "gongas-radio",
@@ -1250,7 +1245,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1360,7 +1355,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      320
+      224
     ]
   },
   {
@@ -1394,8 +1389,7 @@ window.STATIONS = [
     "streams": [
       "https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac"
     ],
-    "added": "2026-11-04",
-    "offline": true
+    "added": "2026-11-04"
   },
   {
     "id": "radio-alto-minho",
@@ -1454,7 +1448,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      167
+      169
     ]
   },
   {
@@ -1464,10 +1458,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sf5c3ab01d/listen"
     ],
-    "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "added": "2026-11-05"
   },
   {
     "id": "jovembsk-dance",
@@ -1604,7 +1595,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      163
+      167
     ],
     "offline": true
   },
@@ -1653,7 +1644,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -1777,4 +1768,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

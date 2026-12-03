@@ -185,9 +185,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022692/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "cnr-17",
@@ -252,7 +250,10 @@ window.STATIONS = [
     "streams": [
       "https://rusradioreg.hostingradio.ru/asia.rusradio128.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "fm-2",
@@ -261,7 +262,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.myrh.ru/balalarfm"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-6",
@@ -270,7 +274,37 @@ window.STATIONS = [
     "streams": [
       "https://listen9.myradio24.com/91712"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "fm-3",
+    "name": "Ретро FM Казахстан",
+    "category": "music",
+    "streams": [
+      "https://hls-01-retro.emgsound.ru/12/128/playlist.m3u8"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "station-7",
+    "name": "Радио КН",
+    "category": "music",
+    "streams": [
+      "https://player.radiokn.kz/56"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "station-8",
+    "name": "Радио АВЕРС",
+    "category": "music",
+    "streams": [
+      "https://listen9.myradio24.com/8134"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

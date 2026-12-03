@@ -940,7 +940,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1764,8 +1764,7 @@ window.STATIONS = [
       "https://28573.live.streamtheworld.com/FM702_SC"
     ],
     "added": "2026-11-12",
-    "where": "South Africa",
-    "offline": true
+    "where": "South Africa"
   },
   {
     "id": "radio-stella-toscana",
@@ -1790,10 +1789,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "where": "The Philippines",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "info-radio-ghana",
@@ -1897,4 +1893,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

@@ -726,7 +726,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -738,7 +738,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -820,7 +820,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.bauermedia.sk/melody-hi.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "rtvs-r-junior",
@@ -829,7 +832,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast.stv.livebox.sk/junior_128.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "maria-radio",
@@ -838,7 +844,37 @@ window.STATIONS = [
     "streams": [
       "https://dreamsiteradiocp5.com/proxy/rmslo?mp=%2Fstream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "mixing-of-particulate-solids-radio-1",
+    "name": "Mixing of Particulate Solids Radio 1",
+    "category": "music",
+    "streams": [
+      "https://streaming.live365.com/a39774"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "slobodny-vysielac-2",
+    "name": "Slobodny Vysielac",
+    "category": "music",
+    "streams": [
+      "https://vysielanie.online/radio/8010/aac"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "radio-dychovka",
+    "name": "Rádio Dychovka",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/0rfe16umv98uv"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

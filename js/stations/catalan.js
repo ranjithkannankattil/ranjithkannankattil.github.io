@@ -186,9 +186,7 @@ window.STATIONS = [
     "streams": [
       "https://relay.stream.enacast-cloud.com:40323/radiollancaHD.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-vila-real",
@@ -660,10 +658,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s8e5dffe5e/listen"
     ],
-    "added": "2026-10-24",
-    "br": [
-      320
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "altafulla-radio",
@@ -969,7 +964,10 @@ window.STATIONS = [
     "streams": [
       "https://wecast-bl01.flumotion.com/copesedes/barcelona.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "3catinfo-radio-en-directe",
@@ -978,7 +976,10 @@ window.STATIONS = [
     "streams": [
       "https://directes-radio-int.3catdirectes.cat/live-content/catalunya-informacio-hls/master.m3u8"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "antenna-web-ransol",
@@ -987,7 +988,37 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/AntennaWebRansol"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "antenna-web-la-vella",
+    "name": "Antenna Web la Vella",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/Antenna-Web-la-Vella"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "rock-fm-barcelona",
+    "name": "Rock FM Barcelona",
+    "category": "music",
+    "streams": [
+      "https://rockfm-barcelona.flumotion.com/playlist.m3u8"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "ser-girona",
+    "name": "SER Girona",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_GIRONA.mp3"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

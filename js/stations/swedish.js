@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      0
+      312
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -160,7 +160,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -194,7 +194,7 @@ window.STATIONS = [
       "https://sverigesradio.se/topsy/direkt/213-lo-mp3.m3u"
     ],
     "br": [
-      86,
+      188,
       0
     ]
   },
@@ -246,7 +246,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      328,
+      304,
       128
     ]
   },
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      112
+      172
     ]
   },
   {
@@ -311,6 +311,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
+    ],
+    "br": [
+      164
     ]
   },
   {
@@ -398,7 +401,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      32
+      128
     ]
   },
   {
@@ -431,7 +434,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      312
+      288
     ]
   },
   {
@@ -464,10 +467,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sfbf5f5b85/listen"
     ],
-    "added": "2026-10-22",
-    "br": [
-      192
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "bananradion",
@@ -616,7 +616,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      80
     ]
   },
   {
@@ -803,7 +803,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.nsp.se/P5"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      320
+    ]
   },
   {
     "id": "guldkanalen",
@@ -812,7 +815,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.dbmedia.se/gkMP3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "hamsafar-radio",
@@ -821,7 +827,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiojar.com/pyea7q9h5ehvv.m4a"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "moi-web-radio",
+    "name": "MOI Web Radio",
+    "category": "music",
+    "streams": [
+      "https://everestcast.streams.ovh/MOIWebRadio"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "k103",
+    "name": "K103",
+    "category": "music",
+    "streams": [
+      "https://stream.k103.se/webradio.mp3"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "leon-fm",
+    "name": "Leon FM",
+    "category": "music",
+    "streams": [
+      "https://leonfmlive.stream.laut.fm/leonfmlive"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

@@ -480,7 +480,10 @@ window.STATIONS = [
     "streams": [
       "https://solid55.streamupsolutions.com/proxy/jtnpkssu/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-mir-slovenija",
@@ -489,7 +492,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/84823/stream/123070"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-murski-val",
@@ -498,7 +504,19 @@ window.STATIONS = [
     "streams": [
       "https://stream.murskival.si/"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-si",
+    "name": "Radio Si",
+    "category": "music",
+    "streams": [
+      "https://mp3.rtvslo.si/rsi"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

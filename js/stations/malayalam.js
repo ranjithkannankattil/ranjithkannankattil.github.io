@@ -277,6 +277,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -316,9 +319,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://s2.radio.co/s3801784f1/listen"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -405,6 +405,9 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -450,6 +453,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://onair.junefm.in/live"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -502,7 +508,7 @@ window.STATIONS = [
       "https://a5.asurahosting.com:7450/radio.mp3"
     ],
     "br": [
-      192
+      320
     ]
   },
   {
@@ -527,7 +533,7 @@ window.STATIONS = [
       "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
     ],
     "br": [
-      148,
+      151,
       135
     ]
   },
@@ -1543,4 +1549,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T13:27Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

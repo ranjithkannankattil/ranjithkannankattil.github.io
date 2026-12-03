@@ -171,7 +171,9 @@ window.STATIONS = [
       "https://stream.hamropatro.com/8112"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-harpal-90-9-mhz",
@@ -194,7 +196,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      320
+      96
     ]
   },
   {
@@ -204,7 +206,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.hamropatro.com/8661"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      112
+    ]
+  },
+  {
+    "id": "true-life-in-god-radio-nepali",
+    "name": "True Life in God Radio Nepali",
+    "category": "music",
+    "streams": [
+      "https://stream.tligradio.org/listen/nepali/radio.mp3"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "sky-fm-106-6",
+    "name": "Sky FM 106.6",
+    "category": "music",
+    "streams": [
+      "https://onlineradio.websoftitnepal.com/8002/stream"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "times-fm",
+    "name": "Times FM",
+    "category": "music",
+    "streams": [
+      "https://astream.nepalipatro.com.np:8119/index.html"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

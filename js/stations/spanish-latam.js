@@ -203,9 +203,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s2.radio.co:80/s9ecef4f68/listen"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -216,7 +213,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      67
+      66
     ]
   },
   {
@@ -738,7 +735,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1757,7 +1754,9 @@ window.STATIONS = [
       "https://usa3.lhdserver.es:8197/stream"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

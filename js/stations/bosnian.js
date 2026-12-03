@@ -558,7 +558,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "krajiski-radio-dubica",
@@ -615,7 +617,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/f39fzp6gc18uv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "rama",
@@ -624,7 +629,37 @@ window.STATIONS = [
     "streams": [
       "https://stream1.srvnetplus.com:18157/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "onyx",
+    "name": "Onyx",
+    "category": "music",
+    "streams": [
+      "https://stream.master-dizajn.com/8030/stream"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "rujnica",
+    "name": "Rujnica",
+    "category": "music",
+    "streams": [
+      "https://r.name.ba:7115/stream.mp3"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "radio-bobovac",
+    "name": "Radio Bobovac",
+    "category": "music",
+    "streams": [
+      "https://sonicpanel.vmakerhost.com/8027/stream"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

@@ -724,10 +724,7 @@ window.STATIONS = [
       "https://s2.radio.co/s22ae5a8a6/listen"
     ],
     "added": "2026-10-26",
-    "where": "UK",
-    "br": [
-      320
-    ]
+    "where": "UK"
   },
   {
     "id": "hd-radio-classic-rock-usa",
@@ -1015,7 +1012,7 @@ window.STATIONS = [
     "added": "2026-10-30",
     "where": "US",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -1721,7 +1718,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1873,7 +1870,7 @@ window.STATIONS = [
     "added": "2026-11-07",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1890,4 +1887,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

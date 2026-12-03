@@ -207,9 +207,7 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "24-breaking-live",
@@ -328,7 +326,9 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/newshanson_main_public_mp3_hq"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radivo",
@@ -381,7 +381,9 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/djfmdance_main_public_mp3_hq"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "loungefm-chill-out",
@@ -1094,7 +1096,9 @@ window.STATIONS = [
       "https://cast.brg.ua/businessradio_main_public_mp3_hq"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "west-pole",
@@ -1595,7 +1599,10 @@ window.STATIONS = [
     "streams": [
       "https://listen2.myradio24.com/dreams"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "hits-70s",
@@ -1604,7 +1611,10 @@ window.STATIONS = [
     "streams": [
       "https://c4.auracast.net:8040/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "hits-80s",
@@ -1613,7 +1623,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.laut.fm/hits_80s"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "1000-hits-sweet",
+    "name": "1000 HITS Sweet",
+    "category": "music",
+    "streams": [
+      "https://c3.auracast.net:8010/stream"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "station-33",
+    "name": "Ретро ФМ (Россия)",
+    "category": "music",
+    "streams": [
+      "https://retro256.streamr.ru/"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "music-radio",
+    "name": "Music Radio",
+    "category": "music",
+    "streams": [
+      "https://tavr.tvstitch.com/MusicRadio"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

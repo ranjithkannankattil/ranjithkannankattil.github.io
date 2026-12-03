@@ -128,7 +128,7 @@ window.STATIONS = [
       "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8"
     ],
     "br": [
-      2165
+      1971
     ]
   },
   {
@@ -218,7 +218,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4530
+      4590
     ]
   },
   {
@@ -231,7 +231,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2358
+      2169
     ]
   },
   {
@@ -358,7 +358,10 @@ window.STATIONS = [
     "streams": [
       "https://a5.asurahosting.com:8040/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-ysf",
@@ -367,7 +370,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast.livetv.az/yusif"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "usaqlar-radio",
@@ -376,7 +382,28 @@ window.STATIONS = [
     "streams": [
       "https://a2.asurahosting.com:7660/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "xezer-103-fm",
+    "name": "Xezer 103 FM",
+    "category": "music",
+    "streams": [
+      "https://s40.myradiostream.com/22546/listen.mp3"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "yalniz-fm-com",
+    "name": "Yalniz FM Com",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/103396/stream/142219"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

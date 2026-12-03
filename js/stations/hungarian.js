@@ -415,6 +415,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://slagerfm.netregator.hu:7813/slagerfm320.mp3"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -1649,7 +1652,10 @@ window.STATIONS = [
     "streams": [
       "https://egerszeg.str.42net.hu/stream?type=http&nocache=40"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "halas",
@@ -1658,7 +1664,10 @@ window.STATIONS = [
     "streams": [
       "https://halas.str.42net.hu/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "hbc-news",
@@ -1667,7 +1676,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/m94d336hh5zuv"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "kaloz-radio",
+    "name": "Kalóz Rádió",
+    "category": "music",
+    "streams": [
+      "https://stream-177.surfernetwork.com/s9gg29m2g18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzOWdnMjltMmcxOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im1TYUFCdFhWU2tPQVB6alduVGgxLUEiLCJpYXQiOjE3OTYxMjcyMDEsImV4cCI6MTc5NjEyNzI2MX0.HdIvQHAuCJ5ZhUlPBTs0v70iJOGWqMNq5kgmzdyb-V4"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "laza-radio-live",
+    "name": "Laza Rádió - Live",
+    "category": "music",
+    "streams": [
+      "https://stream.lazaradio.com/live.mp3"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "magyar-vandor-radio",
+    "name": "Magyar Vándor Rádió",
+    "category": "music",
+    "streams": [
+      "https://c16.radioboss.fm:8461/stream"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";

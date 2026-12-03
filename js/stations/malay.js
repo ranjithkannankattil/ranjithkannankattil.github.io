@@ -274,7 +274,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/668203/stream/732199"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "syok-classic-rock",
@@ -283,7 +286,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.rcs.revma.com/fk3507vbv4uvv/hls.m3u8"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      22
+    ]
+  },
+  {
+    "id": "manis-fm",
+    "name": "Manis FM",
+    "category": "music",
+    "streams": [
+      "https://stream.rcs.revma.com/nzgauqq1v7zuv"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "sandakan-fm",
+    "name": "Sandakan FM",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "maccfm-my",
+    "name": "MACCFM.my",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/560261/stream/619850"
+    ],
+    "added": "2026-12-03"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-02T22:39Z";
+window.STATIONS_CHECKED = "2026-12-03T16:34Z";
