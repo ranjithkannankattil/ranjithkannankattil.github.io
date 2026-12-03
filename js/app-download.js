@@ -82,7 +82,7 @@
   wire();
 
   function wire() {
-    const btn = card.querySelector(".ra-btn");
+    const btn = card.querySelector(".ra-apk-link");
     if (btn) btn.addEventListener("click", () => { showCount(total + 1); try { sessionStorage.removeItem(CK); } catch { /* ignore */ } }, { once: true });
   }
 })();
