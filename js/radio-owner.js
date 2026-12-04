@@ -67,6 +67,7 @@
       .map(function (e) { return "<li>" + esc(colName(e[0])) + " <span>" + Math.round(e[1] * 100 / Math.max(all, 1)) + "% · " + hrs(e[1]) + "</span></li>"; }).join("");
     $("#owRated").innerHTML = rated.map(function (e) { return "<li>" + esc(stName(e[0])) + " <span>♥ " + e[1].toLocaleString("en-GB") + "</span></li>"; }).join("") || "<li><span>No hearts counted yet (they start with app 2.10).</span></li>";
     tagsSection().catch(function (e) { console.warn(e); $("#owTags").innerHTML = "<li>Couldn't read the suggestions.</li>"; });
+    bulkSection().catch(function (e) { console.warn(e); $("#bkMsg").textContent = "Couldn't load the bulk tagging."; });
     $("#owUpd").textContent = "Worked out every night from anonymous minutes per station. Last update " + (S.updated || "").replace("T", " ") + " (UTC). It can't count people or countries.";
     draw();
     document.querySelectorAll(".ow-pill button").forEach(function (b) { b.onclick = function () { period = b.dataset.p; draw(); }; });
@@ -132,6 +133,76 @@
       };
       ul.append(li);
     });
+  }
+
+  // ---- Tag stations in bulk (Dec 2026): approved tags live in tags/<collection~station>; Gemini's suggestions in
+  // js/tag-suggestions/<collection>.json (scripts/suggest_station_tags.py) until accepted here.
+  var bk = { approved: {}, stations: [], gem: {}, lang: "malayalam" };
+  async function bulkSection() {
+    var R = window.RadioRatings;
+    if (!moodList) moodList = await fetch("js/station-moods.json?d=" + Date.now()).then(function (r) { return r.json(); });
+    var sel = $("#bkLang");
+    sel.innerHTML = (window.RADIO_COLLECTIONS || []).map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.name) + "</option>"; }).join("");
+    sel.value = "malayalam";
+    bk.approved = await R.allTags();
+    sel.onchange = function () { loadLang(sel.value); };
+    $("#bkShow").onchange = draw; $("#bkFind").oninput = draw;
+    $("#bkAll").onchange = function () { [].forEach.call(document.querySelectorAll("#bkList input"), function (i) { i.checked = $("#bkAll").checked; }); };
+    $("#bkAdd").onclick = function () { apply("add"); };
+    $("#bkDel").onclick = function () { apply("del"); };
+    $("#bkGem").onclick = function () { apply("gem"); };
+    await loadLang("malayalam");
+  }
+  async function loadLang(lang) {
+    bk.lang = lang; $("#bkMsg").textContent = "Loading…";
+    var t = await fetch("js/stations/" + lang + ".js").then(function (r) { return r.text(); });
+    bk.stations = JSON.parse(t.slice(t.indexOf("["), t.lastIndexOf("]") + 1)).filter(function (s) { return !s.hidden; });
+    bk.gem = await fetch("js/tag-suggestions/" + lang + ".json?d=" + Date.now()).then(function (r) { return r.ok ? r.json() : {}; })
+      .then(function (j) { return j.stations || {}; }).catch(function () { return {}; });
+    var list = [].concat(moodList.eras, moodList.moods, moodList.styles[lang] || moodList.styles["default"] || [], ((S && S.moodsExtra) || {})[lang] || []);
+    $("#bkTags").innerHTML = list.filter(function (x, i) { return list.indexOf(x) === i; }).map(function (x) {
+      return '<label><input type="radio" name="bkTag" value="' + esc(x) + '"> ' + esc(x) + "</label>"; }).join("");
+    [].forEach.call(document.querySelectorAll('#bkTags input'), function (i) { i.onchange = function () { $("#bkAdd").disabled = $("#bkDel").disabled = false; }; });
+    $("#bkMsg").textContent = ""; draw();
+  }
+  function keyOf(s) { return bk.lang + "~" + s.id; }
+  function draw() {
+    var q = $("#bkFind").value.trim().toLowerCase(), show = $("#bkShow").value;
+    var rows = bk.stations.filter(function (s) {
+      var a = bk.approved[keyOf(s)] || [], g = (bk.gem[s.id] || []).filter(function (x) { return a.indexOf(x) < 0; });
+      if (q && s.name.toLowerCase().indexOf(q) < 0) return false;
+      if (show === "sug" && !g.length) return false;
+      if (show === "none" && a.length) return false;
+      return true;
+    });
+    $("#bkH").textContent = "Tag stations in bulk (" + rows.length + " of " + bk.stations.length + ")";
+    $("#bkAll").checked = false;
+    $("#bkList").innerHTML = rows.map(function (s) {
+      var a = bk.approved[keyOf(s)] || [], g = (bk.gem[s.id] || []).filter(function (x) { return a.indexOf(x) < 0; });
+      return '<li><input type="checkbox" data-id="' + esc(s.id) + '" aria-label="' + esc(s.name) + '"><div><b>' + esc(s.name) + "</b>" +
+        (s.offline ? ' <span class="ow-note">(not working)</span>' : "") + "<br>" +
+        a.map(function (x) { return '<span class="bk-t">' + esc(x) + "</span>"; }).join("") +
+        g.map(function (x) { return '<span class="bk-t bk-g" title="Gemini suggests">' + esc(x) + "</span>"; }).join("") + "</div></li>";
+    }).join("") || "<li>No stations match.</li>";
+  }
+  async function apply(how) {
+    var R = window.RadioRatings, tag = (document.querySelector('#bkTags input:checked') || {}).value;
+    var ids = [].map.call(document.querySelectorAll("#bkList input:checked"), function (i) { return i.dataset.id; });
+    if (!ids.length) { $("#bkMsg").textContent = "Tick at least one station."; return; }
+    if (how !== "gem" && !tag) { $("#bkMsg").textContent = "Choose a mood or era first."; return; }
+    $("#bkMsg").textContent = "Saving " + ids.length + "…";
+    var done = 0, failed = 0;
+    for (var i = 0; i < ids.length; i++) {
+      var k = bk.lang + "~" + ids[i], cur = bk.approved[k] || [], next;
+      if (how === "add") next = cur.concat([tag]);
+      else if (how === "del") next = cur.filter(function (x) { return x !== tag; });
+      else next = cur.concat(bk.gem[ids[i]] || []);
+      next = next.filter(function (x, j) { return next.indexOf(x) === j; }).slice(0, 12);
+      if (next.join("|") === cur.join("|")) { done++; continue; }
+      try { await R.setTags(k, next); bk.approved[k] = next; done++; } catch (e) { console.warn(e); failed++; }
+    }
+    $("#bkMsg").textContent = "Saved " + done + (failed ? ", " + failed + " failed (try again)" : "") + ". The app shows them after tonight's update.";
+    draw();
   }
 
   window.addEventListener("radio:owner", function () { run().catch(function (e) { console.warn(e); $("#owUpd").textContent = "Couldn't load the numbers."; }); });

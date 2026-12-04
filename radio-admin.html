@@ -14,7 +14,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Manjari:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Manjari:wght@400;700&display=swap"></noscript>
 <link rel="stylesheet" href="css/style.css?v=18">
-<link rel="stylesheet" href="css/radio.css?v=48">
+<link rel="stylesheet" href="css/radio.css?v=49">
 </head>
 <body data-section="radio" class="wide">
 
@@ -71,6 +71,24 @@
     <p class="ow-note">Listeners ticked these for a station in the app (and sometimes wrote their own). Untick any you don't want,
       then Approve: they show for everyone after tonight's update. A new one can also join that language's list.</p>
     <ul class="ad-list" id="owTags"></ul>
+    <h2 class="ad-h" id="bkH">Tag stations in bulk</h2>
+    <p class="ow-note">Pick a language, tick stations, choose a mood or era and Add (or Remove). Gemini's suggestions show in
+      italics; "Accept Gemini" saves them for the ticked stations. Everything shows in the app after tonight's update.</p>
+    <div class="bk-bar">
+      <label>Language <select id="bkLang"></select></label>
+      <label>Show <select id="bkShow"><option value="all">All stations</option><option value="sug">With Gemini suggestions</option>
+        <option value="none">Without any tags</option></select></label>
+      <input id="bkFind" type="search" placeholder="Find a station" aria-label="Find a station">
+    </div>
+    <div class="bk-tags" id="bkTags" role="radiogroup" aria-label="Mood or era to add or remove"></div>
+    <div class="bk-bar">
+      <label class="bk-all"><input type="checkbox" id="bkAll"> Tick all shown</label>
+      <button class="ad-btn small" id="bkAdd" disabled>Add to ticked</button>
+      <button class="ad-btn small quiet" id="bkDel" disabled>Remove from ticked</button>
+      <button class="ad-btn small quiet" id="bkGem">Accept Gemini for ticked</button>
+      <span class="ow-note" id="bkMsg" aria-live="polite"></span>
+    </div>
+    <ul class="ad-list bk-list" id="bkList"></ul>
     <h2 class="ad-h" id="owReqH">Requests, ideas and thanks</h2>
     <ul class="ad-list" id="owReq"></ul>
     <h2 class="ad-h" id="adWaitH">Waiting (0)</h2>
@@ -90,9 +108,9 @@
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 <script src="js/collections.js?v=2"></script>
 <script src="js/firebase-config.js?v=3"></script>
-<script type="module" src="js/radio-ratings.js?v=6"></script>
+<script type="module" src="js/radio-ratings.js?v=7"></script>
 <script src="js/radio-admin.js?v=2" defer></script>
-<script src="js/radio-owner.js?v=2" defer></script>
+<script src="js/radio-owner.js?v=3" defer></script>
 <script src="js/nav.js?v=24" defer></script>
 </body>
 </html>

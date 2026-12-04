@@ -1,0 +1,35 @@
+name: Suggest moods & eras for stations (Gemini)
+# Gemini (free key, no Claude) suggests Moods & eras for each station; the owner accepts them in bulk on the owner page.
+# Run by hand (choose languages, or "all"); every Sunday it also looks at stations added since the last run.
+on:
+  workflow_dispatch:
+    inputs:
+      languages:
+        description: 'Collection ids separated by spaces, or "all"'
+        default: "malayalam"
+      redo:
+        description: "Look at every station again (not only new ones)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 3 * * 0"
+permissions:
+  contents: write
+concurrency:
+  group: suggest-station-tags
+jobs:
+  suggest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ask Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/suggest_station_tags.py ${{ github.event.inputs.languages || 'all' }} ${{ github.event.inputs.redo == 'true' && '--redo' || '' }}
+      - name: Save the suggestions
+        run: |
+          git add js/tag-suggestions
+          git diff --cached --quiet && exit 0
+          git -c user.name="station-tags bot" -c user.email=hello@ranjithkb.com commit -qm "Gemini suggested moods & eras for more stations (owner page: Tag stations in bulk)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1

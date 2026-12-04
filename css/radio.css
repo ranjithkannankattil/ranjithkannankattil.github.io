@@ -764,3 +764,17 @@ body[data-rv-space="2"] .radio-card .hit{ min-height:78px; padding-top:1.2rem; p
 .ow-kind{ font-family:var(--f-mono); font-size:.66rem; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); }
 .ow-chart svg{ height:140px; }
 .ow-labs{ display:flex; margin-top:4px; } .ow-labs span{ flex:1; text-align:center; font-family:var(--f-mono); font-size:.62rem; color:var(--ink-soft); white-space:nowrap; }
+
+/* Owner page: tag stations in bulk (Dec 2026) */
+.bk-bar{ display:flex; flex-wrap:wrap; gap:.6rem 1rem; align-items:center; margin:.8rem 0; }
+.bk-bar select, .bk-bar input[type=search]{ min-height:44px; padding:0 .7rem; border:1px solid var(--line); border-radius:10px; background:var(--paper); color:var(--ink); font:inherit; }
+.bk-bar input[type=search]{ flex:1 1 12rem; }
+.bk-all{ display:flex; align-items:center; gap:.4rem; min-height:44px; }
+.bk-tags{ display:flex; flex-wrap:wrap; gap:.4rem; }
+.bk-tags label{ display:inline-flex; align-items:center; gap:.35rem; min-height:40px; padding:0 .8rem; border:1px solid var(--line); border-radius:999px; cursor:pointer; }
+.bk-tags input{ accent-color:var(--accent); }
+.bk-tags label:has(input:checked){ border-color:var(--accent); background:color-mix(in srgb, var(--accent) 12%, transparent); }
+.bk-list li{ display:flex; gap:.7rem; align-items:flex-start; }
+.bk-list li > input{ width:22px; height:22px; margin-top:.15rem; flex:none; }
+.bk-list .bk-t{ display:inline-block; font-size:.8rem; border:1px solid var(--line); border-radius:999px; padding:.05rem .55rem; margin:.15rem .2rem 0 0; }
+.bk-list .bk-g{ font-style:italic; color:var(--ink-soft); border-style:dashed; }

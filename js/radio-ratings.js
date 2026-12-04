@@ -55,6 +55,16 @@ try {
     const all = [...new Set([...(old.exists() ? old.data().tags || [] : []), tag])].slice(0, 40);
     await F.setDoc(ref, { tags: all, updated: F.serverTimestamp() });
   };
+  // every station's approved moods & eras (tags/<collection~station>), for the bulk screen
+  R.allTags = async () => {
+    const db = F.getFirestore(app), snap = await F.getDocs(F.collection(db, "tags")), out = {};
+    snap.docs.forEach((d) => { out[d.id] = d.data().tags || []; });
+    return out;
+  };
+  R.setTags = async (key, tags) => {
+    const db = F.getFirestore(app);
+    await F.setDoc(F.doc(db, "tags", key), { tags: [...new Set(tags)].slice(0, 12), updated: F.serverTimestamp() });
+  };
   R.dropSuggestions = async (ids) => {
     const db = F.getFirestore(app), b = F.writeBatch(db);
     ids.forEach((id) => b.delete(F.doc(db, "tagSuggest", id)));

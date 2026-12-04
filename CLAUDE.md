@@ -67,6 +67,12 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   `scripts/discover_stations.py` adds new ones. **The check runs from US servers**: US broadcasters
   that stream only to US listeners (iHeart, StreamTheWorld, StreamOn, cdnstream1, SecureNet) pass the
   check but are silent in Europe/India. Prefer stations that stream worldwide.
+- **Moods & eras (2.10)**: fixed lists per language in `js/station-moods.json` (eras + moods for all, styles per language,
+  name patterns that tag automatically). Approved tags per station in Firestore `tags/<collection~station>`, copied nightly
+  into station-stats.json; listeners' suggestions in `tagSuggest`, approved on the owner page. **Bulk tagging** on the owner
+  page (radio-admin.html → Tag stations in bulk); **Gemini suggestions** (free key, no Claude) from
+  `scripts/suggest_station_tags.py` (suggest-station-tags.yml: by hand per language, Sundays for new stations) in
+  `js/tag-suggestions/<collection>.json`, shown in italics there until he accepts them.
 - Phone behaviour that took real-device debugging to get right — don't regress it:
   media-session "pause" must only pause and "play" only play (never a toggle — iOS sends "pause"
   when a call starts); pauses the page didn't make are held, never auto-reconnected over a call;
