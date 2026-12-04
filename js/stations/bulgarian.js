@@ -64,7 +64,9 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "badrock-hard-heavy",
@@ -1134,7 +1136,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.jump.bg/proxy/servicech1?mp=%2FMDRXTRA"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      64
+    ]
   },
   {
     "id": "metro-love-2k-radio",
@@ -1143,7 +1148,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.jump.bg/proxy/feed81?mp=%2FMLR2K"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-milena-bg",
@@ -1152,7 +1160,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/a3xmp50makhvv"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "offbeat",
+    "name": "Offbeat",
+    "category": "music",
+    "streams": [
+      "https://offbeat.out.airtime.pro/offbeat_a"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-el-shadai",
+    "name": "Radio El Shadai",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/hku46gxdexquv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-n-joy",
+    "name": "Radio N-JOY",
+    "category": "music",
+    "streams": [
+      "https://web.static.btv.bg/radio/njoy-radio-proxy/index.php"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

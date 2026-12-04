@@ -21,7 +21,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/japancitypop"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1229
+      991
     ]
   },
   {
@@ -1112,7 +1112,10 @@ window.STATIONS = [
     "streams": [
       "https://stream3.svrdedicado.org/8064/stream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "future-groove-fm",
@@ -1121,7 +1124,10 @@ window.STATIONS = [
     "streams": [
       "https://streamer.radio.co/s4b3dafa6d/listen"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "afn-the-eagle",
@@ -1130,7 +1136,37 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_TKOAAC_SC"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      32
+    ]
+  },
+  {
+    "id": "antenna-web-tokyo",
+    "name": "Antenna Web Tokyo",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/Antenna-Web-Tokyo"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "icprm-radio-japan",
+    "name": "ICPRM RADIO Japan",
+    "category": "music",
+    "streams": [
+      "https://stream.zenolive.com/ens1rg7dk1duv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "j1",
+    "name": "J1",
+    "category": "music",
+    "streams": [
+      "https://jenny.torontocast.com:8056/stream.nsv"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

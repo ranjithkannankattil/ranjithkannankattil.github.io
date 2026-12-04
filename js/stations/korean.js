@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      145
+      138
     ]
   },
   {
@@ -355,7 +355,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1151
+      1147
     ]
   },
   {
@@ -368,7 +368,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1237
+      1287
     ]
   },
   {
@@ -381,7 +381,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1152
+      1145
     ]
   },
   {
@@ -393,7 +393,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      96
+      97
     ]
   },
   {
@@ -431,7 +431,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4443
+      4424
     ]
   },
   {
@@ -562,8 +562,7 @@ window.STATIONS = [
     "added": "2026-10-27",
     "br": [
       195
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "kbs-1r",
@@ -632,7 +631,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1110
+      1152
     ]
   },
   {
@@ -645,7 +644,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1110
+      1149
     ]
   },
   {
@@ -667,7 +666,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1110
+      1149
     ]
   },
   {
@@ -830,7 +829,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2222
+      2248
     ]
   },
   {
@@ -846,4 +845,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

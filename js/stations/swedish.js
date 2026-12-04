@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      280
+      128
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -160,7 +160,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -246,7 +246,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      304,
+      328,
       128
     ]
   },
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      172
+      112
     ]
   },
   {
@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      98
+      88
     ]
   },
   {
@@ -324,7 +324,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      144
+      164
     ]
   },
   {
@@ -401,7 +401,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      128
+      32
     ]
   },
   {
@@ -434,7 +434,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      288
+      312
     ]
   },
   {
@@ -467,7 +467,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sfbf5f5b85/listen"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      192
+    ]
   },
   {
     "id": "bananradion",
@@ -616,7 +619,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      160
     ]
   },
   {
@@ -685,7 +688,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      312
+      248
     ]
   },
   {
@@ -839,7 +842,10 @@ window.STATIONS = [
     "streams": [
       "https://everestcast.streams.ovh/MOIWebRadio"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      320
+    ]
   },
   {
     "id": "k103",
@@ -848,7 +854,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.k103.se/webradio.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      320
+    ]
   },
   {
     "id": "leon-fm",
@@ -857,7 +866,37 @@ window.STATIONS = [
     "streams": [
       "https://leonfmlive.stream.laut.fm/leonfmlive"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "polarlicht",
+    "name": "Polarlicht",
+    "category": "music",
+    "streams": [
+      "https://polarlicht.stream.laut.fm/polarlicht"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "popradio-stockholm",
+    "name": "Popradio Stockholm",
+    "category": "music",
+    "streams": [
+      "https://popradiostream.se/streamIn"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "lite-fm",
+    "name": "Lite FM",
+    "category": "music",
+    "streams": [
+      "https://streaming.943.se/litefm"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

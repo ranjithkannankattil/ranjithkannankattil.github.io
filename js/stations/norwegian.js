@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      191,
+      192,
       128
     ]
   },
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      64
+      63
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      191
+      192
     ]
   },
   {
@@ -708,7 +708,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.interfm.no/interfm_mq"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "jrradioen",
@@ -717,7 +720,10 @@ window.STATIONS = [
     "streams": [
       "https://audio.jaerradioen.no/jaerradioen_hq"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "mc",
@@ -726,7 +732,37 @@ window.STATIONS = [
     "streams": [
       "https://server4p.com/8012/stream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "nrk-p1-buskerud",
+    "name": "NRK P1 Buskerud",
+    "category": "music",
+    "streams": [
+      "https://lyd.nrk.no/nrk_radio_p1_buskerud_mp3_h"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "piratradioen",
+    "name": "Piratradioen",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/139750/stream/179842"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "nrk-alltid-nyheter",
+    "name": "NRK Alltid Nyheter",
+    "category": "music",
+    "streams": [
+      "https://lyd.nrk.no/nrk_radio_alltid_nyheter_mp3_h"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

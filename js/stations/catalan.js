@@ -658,7 +658,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s8e5dffe5e/listen"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      320
+    ]
   },
   {
     "id": "altafulla-radio",
@@ -1000,7 +1003,10 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/Antenna-Web-la-Vella"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      320
+    ]
   },
   {
     "id": "rock-fm-barcelona",
@@ -1009,7 +1015,10 @@ window.STATIONS = [
     "streams": [
       "https://rockfm-barcelona.flumotion.com/playlist.m3u8"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      131
+    ]
   },
   {
     "id": "ser-girona",
@@ -1018,7 +1027,37 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_GIRONA.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "cope-valencia",
+    "name": "Cope + Valencia",
+    "category": "news",
+    "streams": [
+      "https://wecast04-o-cloud.flumotion.com/copesedes/valencia-mas.mp3"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "onda-cero-ibiza-y-formentera",
+    "name": "Onda Cero Ibiza y Formentera",
+    "category": "music",
+    "streams": [
+      "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_IBIZAAAC.m3u8"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "onda-cero-mallorca",
+    "name": "Onda Cero Mallorca",
+    "category": "music",
+    "streams": [
+      "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MALLORCAAAC.m3u8"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

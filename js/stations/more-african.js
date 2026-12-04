@@ -229,7 +229,10 @@ window.STATIONS = [
     "streams": [
       "https://audio-joyradioafricacom.bisericilive.com/joyradioafricacom.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "tiako-be-la-radio",
@@ -238,7 +241,10 @@ window.STATIONS = [
     "streams": [
       "https://tiakobe.ice.infomaniak.ch/tiakobe-64.aac"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-fahazavana",
@@ -247,7 +253,19 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/3657/stream/11144"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "zi-fm",
+    "name": "Zi FM",
+    "category": "music",
+    "streams": [
+      "https://edge.iono.fm/xice/134_medium.aac"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

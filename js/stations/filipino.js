@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      74
+      76
     ]
   },
   {
@@ -713,7 +713,10 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      96,
+      96
+    ]
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -954,7 +957,10 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8050/radio.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "guimaraskiss-fm",
@@ -963,7 +969,10 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8010/radio.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-lvdl",
@@ -972,7 +981,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/3318/stream/10148"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "peace-fm-radio",
+    "name": "Peace FM Radio",
+    "category": "music",
+    "streams": [
+      "https://usa1.bntworxtv.com/listen/peacefmradio/radio.mp3"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "ltm",
+    "name": "LTM",
+    "category": "music",
+    "streams": [
+      "https://cast4.my-control-panel.com/proxy/ltmradio/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "mux-sportsnet",
+    "name": "MUX SportsNet",
+    "category": "music",
+    "streams": [
+      "https://eu8.fastcast4u.com/proxy/jefyoduspo?mp=%2Fstream&type=.aac"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

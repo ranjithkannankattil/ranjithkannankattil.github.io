@@ -177,7 +177,10 @@ window.STATIONS = [
     "streams": [
       "https://zas7.ndx.co.za:8020/stream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      56
+    ]
   },
   {
     "id": "joe-fm",
@@ -186,7 +189,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/anyrmew32mzuv"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-disa",
+    "name": "Radio Disa",
+    "category": "music",
+    "streams": [
+      "https://zas7.ndx.co.za:8022/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-cape-pulpit",
+    "name": "Radio Cape Pulpit",
+    "category": "music",
+    "streams": [
+      "https://edge.iono.fm/xice/110_medium.aac"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "twr-africa",
+    "name": "TWR Africa",
+    "category": "music",
+    "streams": [
+      "https://iceant.antfarm.co.za/TWR"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

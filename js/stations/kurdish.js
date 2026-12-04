@@ -77,8 +77,7 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "axa-rojava",
@@ -335,7 +334,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sd3c7f8539/listen"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "parzink",
@@ -362,4 +364,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

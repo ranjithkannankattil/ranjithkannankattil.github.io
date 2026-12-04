@@ -456,7 +456,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -504,7 +504,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -576,7 +576,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -609,7 +609,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -621,7 +621,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -681,7 +681,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -765,7 +765,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -1035,7 +1035,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1083,7 +1083,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1120,7 +1120,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1696,7 +1696,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-09",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1760,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

@@ -553,7 +553,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/se5e166e2f/listen#.mp3"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      96
+    ]
   },
   {
     "id": "mixify-hindi-hits",
@@ -1349,7 +1352,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s44bb88930/listen#.mp3?ver=997168"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-bula-masti",
@@ -1557,7 +1563,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1760,4 +1766,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

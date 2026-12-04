@@ -239,7 +239,9 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -536,7 +538,10 @@ window.STATIONS = [
     "streams": [
       "https://s3.radio.co/sbe50ddddb/listen"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kiss-100-kenya",
@@ -545,7 +550,10 @@ window.STATIONS = [
     "streams": [
       "https://kiss100fm-atunwadigital.streamguys1.com/kiss100fm"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      64
+    ]
   },
   {
     "id": "gukena-fm",
@@ -554,7 +562,37 @@ window.STATIONS = [
     "streams": [
       "https://gukenafm-atunwadigital.streamguys1.com/gukenafm"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "homeboyz-radio",
+    "name": "Homeboyz Radio",
+    "category": "music",
+    "streams": [
+      "https://homeboyzradio-atunwadigital.streamguys1.com/homeboyzradio"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "main-fm",
+    "name": "Main FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/qqrh9ehcxr4vv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "nrg-radio",
+    "name": "NRG Radio",
+    "category": "music",
+    "streams": [
+      "https://uksouth.streaming.broadcast.radio/nrg"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

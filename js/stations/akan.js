@@ -366,7 +366,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/249ba9e1q0quv"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -387,9 +387,7 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/happyfm989accra"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "cape-fm",
@@ -541,7 +539,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      56
+      64
     ]
   },
   {
@@ -651,4 +649,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

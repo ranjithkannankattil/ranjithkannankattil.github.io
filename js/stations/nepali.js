@@ -127,7 +127,9 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10994/;stream.nsv"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-thaha-sanchar",
@@ -136,9 +138,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10988/;stream.nsv&type=mp3"
     ],
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "napho-radio-fm-88-25",
@@ -218,7 +218,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.tligradio.org/listen/nepali/radio.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "sky-fm-106-6",
@@ -227,7 +230,10 @@ window.STATIONS = [
     "streams": [
       "https://onlineradio.websoftitnepal.com/8002/stream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "times-fm",
@@ -236,7 +242,19 @@ window.STATIONS = [
     "streams": [
       "https://astream.nepalipatro.com.np:8119/index.html"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "unique-fm",
+    "name": "Unique FM",
+    "category": "music",
+    "streams": [
+      "https://onlineradio.websoftitnepal.com/8054/stream"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

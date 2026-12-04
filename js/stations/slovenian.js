@@ -505,9 +505,7 @@ window.STATIONS = [
       "https://stream.murskival.si/"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-si",
@@ -516,7 +514,10 @@ window.STATIONS = [
     "streams": [
       "https://mp3.rtvslo.si/rsi"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

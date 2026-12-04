@@ -351,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2427
+      2420
     ]
   },
   {
@@ -397,7 +397,9 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -455,7 +457,9 @@ window.STATIONS = [
       "https://radio.vpsthai.net/proxy/chydhnxz/stream/1/"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "komodo",
@@ -477,7 +481,9 @@ window.STATIONS = [
       "https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;"
     ],
     "added": "2026-11-13",
-    "offline": true
+    "br": [
+      52
+    ]
   },
   {
     "id": "green-wave-106-5",
@@ -582,7 +588,10 @@ window.STATIONS = [
     "streams": [
       "https://radio9.plathong.net/7146/stream.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      96
+    ]
   },
   {
     "id": "station-5",
@@ -591,7 +600,10 @@ window.STATIONS = [
     "streams": [
       "https://radio10.plathong.net/7100/stream.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      96
+    ]
   },
   {
     "id": "station-6",
@@ -600,7 +612,37 @@ window.STATIONS = [
     "streams": [
       "https://inter.lannaradio.com/radio/8040/radio.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "yesterday",
+    "name": "Yesterday",
+    "category": "music",
+    "streams": [
+      "https://4122.radio4.thzhost.com/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "khonrrakradio",
+    "name": "Khonrrakradio",
+    "category": "music",
+    "streams": [
+      "https://radio14.plathong.net/7338"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "konsurin-radio",
+    "name": "Konsurin radio",
+    "category": "music",
+    "streams": [
+      "https://radio10.plathong.net/7230/stream.mp3"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

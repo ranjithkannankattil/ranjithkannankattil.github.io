@@ -32,7 +32,8 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8"
     ],
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "all4masti",
@@ -64,7 +65,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      74
+      76
     ]
   },
   {
@@ -297,10 +298,7 @@ window.STATIONS = [
     "streams": [
       "https://live.sgpc.net:8443/;nocache=889869"
     ],
-    "added": "2026-10-22",
-    "br": [
-      96
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "desi-world-radio",
@@ -345,10 +343,7 @@ window.STATIONS = [
     "streams": [
       "https://live.sgpc.net:8443/;stream.mp3"
     ],
-    "added": "2026-10-22",
-    "br": [
-      96
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "jap-radio",
@@ -444,4 +439,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

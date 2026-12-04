@@ -55,9 +55,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/20500172/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-5",
@@ -237,7 +235,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/20500215/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-17",
@@ -256,9 +256,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qingting.fm/live/276/64k.mp3"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -350,9 +347,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/5022107/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-23",
@@ -627,8 +622,7 @@ window.STATIONS = [
     "streams": [
       "https://live.fm891.net/192k.aac"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "station-31",
@@ -756,7 +750,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      51
+      52
     ]
   },
   {
@@ -1121,9 +1115,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/267/64k.mp3"
     ],
     "added": "2026-11-03",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "hi-fi-radio",
@@ -1295,9 +1287,7 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/276/64k.mp3"
     ],
     "added": "2026-11-05",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "happyradio",
@@ -1571,9 +1561,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/4581/64k.mp3"
     ],
     "added": "2026-11-09",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "971-fm97-1",
@@ -1600,4 +1588,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

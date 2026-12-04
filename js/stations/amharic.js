@@ -248,7 +248,10 @@ window.STATIONS = [
     "streams": [
       "https://a2.asurahosting.com:6790/eritrea.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "antenna-web-massaua",
@@ -257,7 +260,10 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/AntennaWebEritrea"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      320
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

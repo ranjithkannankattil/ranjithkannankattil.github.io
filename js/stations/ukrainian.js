@@ -207,7 +207,9 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "24-breaking-live",
@@ -832,9 +834,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/wm9sntcpn3quv"
     ],
     "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "megapolis-fm-105-2-kryvyi-rih",
@@ -1539,10 +1539,7 @@ window.STATIONS = [
     "streams": [
       "https://c2.auracast.net:8048/stream"
     ],
-    "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "added": "2026-12-01"
   },
   {
     "id": "aw-kiev",
@@ -1635,7 +1632,10 @@ window.STATIONS = [
     "streams": [
       "https://c3.auracast.net:8010/stream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-33",
@@ -1644,7 +1644,10 @@ window.STATIONS = [
     "streams": [
       "https://retro256.streamr.ru/"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "music-radio",
@@ -1653,7 +1656,37 @@ window.STATIONS = [
     "streams": [
       "https://tavr.tvstitch.com/MusicRadio"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "kexxx-fm",
+    "name": "Kexxx FM",
+    "category": "music",
+    "streams": [
+      "https://listen6.myradio24.com/82192"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "station-34",
+    "name": "Атмосфера лаундж",
+    "category": "music",
+    "streams": [
+      "https://listen10.myradio24.com/atmo"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "station-35",
+    "name": "Стильне радіо \"Перець ФМ\"",
+    "category": "music",
+    "streams": [
+      "https://radio.urg.ua/radio-stilnoe"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

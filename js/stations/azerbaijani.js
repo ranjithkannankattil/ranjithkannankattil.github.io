@@ -128,7 +128,7 @@ window.STATIONS = [
       "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8"
     ],
     "br": [
-      1971
+      2385
     ]
   },
   {
@@ -218,7 +218,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4590
+      4620
     ]
   },
   {
@@ -231,7 +231,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2169
+      2180
     ]
   },
   {
@@ -394,7 +394,10 @@ window.STATIONS = [
     "streams": [
       "https://s40.myradiostream.com/22546/listen.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      160
+    ]
   },
   {
     "id": "yalniz-fm-com",
@@ -403,7 +406,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/103396/stream/142219"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

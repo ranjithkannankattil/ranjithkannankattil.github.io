@@ -282,7 +282,7 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -494,9 +494,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "where": "US",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "al-jazeera-english",
@@ -720,7 +718,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "where": "UK",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -810,9 +808,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "where": "US",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-vaticana-english",
@@ -861,7 +857,10 @@ window.STATIONS = [
       "https://s2.radio.co/sf25229e16/listen"
     ],
     "added": "2026-10-28",
-    "where": "UK"
+    "where": "UK",
+    "br": [
+      320
+    ]
   },
   {
     "id": "mbc-radio-mauritius",
@@ -1005,7 +1004,10 @@ window.STATIONS = [
       "https://s2.radio.co/s572ad25f7/listen"
     ],
     "added": "2026-10-31",
-    "where": "US"
+    "where": "US",
+    "br": [
+      128
+    ]
   },
   {
     "id": "sexfm",
@@ -1427,7 +1429,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "Qatar",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -1744,7 +1746,10 @@ window.STATIONS = [
       "https://s2.radio.co/sf03a6a4b2/listen"
     ],
     "added": "2026-11-09",
-    "where": "US"
+    "where": "US",
+    "br": [
+      128
+    ]
   },
   {
     "id": "talk-radio-europe",
@@ -1870,4 +1875,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

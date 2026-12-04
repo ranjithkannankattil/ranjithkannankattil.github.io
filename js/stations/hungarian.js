@@ -163,9 +163,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "cool-fm-xbeat",
@@ -1688,7 +1686,10 @@ window.STATIONS = [
     "streams": [
       "https://stream-177.surfernetwork.com/s9gg29m2g18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzOWdnMjltMmcxOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im1TYUFCdFhWU2tPQVB6alduVGgxLUEiLCJpYXQiOjE3OTYxMjcyMDEsImV4cCI6MTc5NjEyNzI2MX0.HdIvQHAuCJ5ZhUlPBTs0v70iJOGWqMNq5kgmzdyb-V4"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "laza-radio-live",
@@ -1697,7 +1698,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/live.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "magyar-vandor-radio",
@@ -1706,7 +1710,37 @@ window.STATIONS = [
     "streams": [
       "https://c16.radioboss.fm:8461/stream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "magyar-mulatos-radio",
+    "name": "Magyar Mulatós Rádió",
+    "category": "music",
+    "streams": [
+      "https://cast3.asurahosting.com/proxy/nagy1/live?1693936839475"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "nota-radio",
+    "name": "Nóta Rádió",
+    "category": "music",
+    "streams": [
+      "https://stream-176.surfernetwork.com/vnn3ytjntvpvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bm4zeXRqbnR2cHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhZdGNNREVmUTlTTjJnTnUwUmdHMEEiLCJpYXQiOjE3OTYxMjcyMTYsImV4cCI6MTc5NjEyNzI3Nn0.amVrt78YVbWexztRhB_Wr1df4GCXdGlLv4YlBkbnHzw"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "neon-fm",
+    "name": "Neon FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/q52f6x75038uv"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

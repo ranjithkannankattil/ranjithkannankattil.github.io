@@ -726,7 +726,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -738,7 +738,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -856,7 +856,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.live365.com/a39774"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "slobodny-vysielac-2",
@@ -865,7 +868,10 @@ window.STATIONS = [
     "streams": [
       "https://vysielanie.online/radio/8010/aac"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-dychovka",
@@ -874,7 +880,19 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/0rfe16umv98uv"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radiolokal",
+    "name": "RádioLOKÁL",
+    "category": "music",
+    "streams": [
+      "https://mpc1.mediacp.eu/stream/radiolokal/stream.mp3"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

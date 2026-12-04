@@ -307,7 +307,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      64
+    ]
   },
   {
     "id": "maccfm-my",
@@ -316,7 +319,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/560261/stream/619850"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "mix2maxfm",
+    "name": "Mix2MaxFm",
+    "category": "music",
+    "streams": [
+      "https://cast3.my-control-panel.com/proxy/mix2maxfm/live"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "my-kampus-radio",
+    "name": "My Kampus Radio",
+    "category": "music",
+    "streams": [
+      "https://usa10.fastcast4u.com/voicespl"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "xradio",
+    "name": "XRadio",
+    "category": "music",
+    "streams": [
+      "https://azura.xradio.zone/listen/xradio/radio.mp3"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

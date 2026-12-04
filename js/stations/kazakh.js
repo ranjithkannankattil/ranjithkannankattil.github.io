@@ -286,7 +286,10 @@ window.STATIONS = [
     "streams": [
       "https://hls-01-retro.emgsound.ru/12/128/playlist.m3u8"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      132
+    ]
   },
   {
     "id": "station-7",
@@ -295,7 +298,10 @@ window.STATIONS = [
     "streams": [
       "https://player.radiokn.kz/56"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      96
+    ]
   },
   {
     "id": "station-8",
@@ -304,7 +310,19 @@ window.STATIONS = [
     "streams": [
       "https://listen9.myradio24.com/8134"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "station-9",
+    "name": "Радио Азамат",
+    "category": "music",
+    "streams": [
+      "https://listen2.myradio24.com/8162"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

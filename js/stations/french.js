@@ -669,7 +669,8 @@ window.STATIONS = [
     "streams": [
       "https://stream10.xdevel.com/audio17s976748-2218/stream/icecast.audio"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "offline": true
   },
   {
     "id": "jazz-radio-swiss",
@@ -740,7 +741,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      96
+      104
     ]
   },
   {
@@ -1770,4 +1771,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

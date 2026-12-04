@@ -380,7 +380,8 @@ window.STATIONS = [
     "added": "2026-10-24",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-ljubuski",
@@ -558,9 +559,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -641,7 +640,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.master-dizajn.com/8030/stream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "rujnica",
@@ -650,7 +652,10 @@ window.STATIONS = [
     "streams": [
       "https://r.name.ba:7115/stream.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-bobovac",
@@ -659,7 +664,19 @@ window.STATIONS = [
     "streams": [
       "https://sonicpanel.vmakerhost.com/8027/stream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      56
+    ]
+  },
+  {
+    "id": "radio-busovaca-101-9-fm",
+    "name": "Radio Busovača 101.9 FM",
+    "category": "music",
+    "streams": [
+      "https://ec2s.crolive.com.hr:1515/stream"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

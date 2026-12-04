@@ -294,9 +294,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://c2.auracast.net:8048/stream"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -1409,7 +1406,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1757,4 +1754,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

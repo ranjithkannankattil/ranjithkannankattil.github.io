@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      80
+      160
     ]
   },
   {
@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      144
+      147
     ]
   },
   {
@@ -714,7 +714,10 @@ window.STATIONS = [
     "streams": [
       "https://liveradio.co.il/lovely_greek"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      24
+    ]
   },
   {
     "id": "radio-breslev",
@@ -723,7 +726,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiobreslev.co.il/live"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-metsiot-hebrew-station",
@@ -732,7 +738,37 @@ window.STATIONS = [
     "streams": [
       "https://carina.streamerr.co/stream/metsiot2"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "maxximixx-underground",
+    "name": "Maxximixx Underground",
+    "category": "music",
+    "streams": [
+      "https://maxximixx-server.com:5019/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "station-7",
+    "name": "רדיו כחול לבן",
+    "category": "music",
+    "streams": [
+      "https://radiokahollavan.com/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "kol-galim",
+    "name": "Kol Galim",
+    "category": "music",
+    "streams": [
+      "https://live.ecast.co.il/stream/galimlive"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

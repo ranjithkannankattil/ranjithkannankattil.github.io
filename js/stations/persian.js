@@ -120,6 +120,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s2.radio.co/s830691c74/listen"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -318,7 +321,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sbe3f44c5d/listen"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

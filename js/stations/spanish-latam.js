@@ -203,6 +203,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s2.radio.co:80/s9ecef4f68/listen"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -213,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      66
+      67
     ]
   },
   {
@@ -700,7 +703,8 @@ window.STATIONS = [
     "streams": [
       "https://stream10.xdevel.com/audio17s976748-2218/stream/icecast.audio"
     ],
-    "added": "2026-10-25"
+    "added": "2026-10-25",
+    "offline": true
   },
   {
     "id": "colombia-salsa-dura",
@@ -1759,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

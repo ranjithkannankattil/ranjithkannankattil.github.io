@@ -9,9 +9,7 @@ window.STATIONS = [
     "streams": [
       "https://stream1.relaxfm.lt/relaxfm128.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "power-gold-lt",
@@ -59,9 +57,7 @@ window.STATIONS = [
     "streams": [
       "https://netradio.ziniur.lt/ziniur_64.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-3",
@@ -81,9 +77,7 @@ window.STATIONS = [
     "streams": [
       "https://stream1.zipfm.lt/zipfm128.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-r",
@@ -92,9 +86,7 @@ window.STATIONS = [
     "streams": [
       "https://stream1.relaxfm.lt/rrb128.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "easy-fm",
@@ -224,7 +216,7 @@ window.STATIONS = [
       "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8"
     ],
     "br": [
-      89
+      90
     ]
   },
   {
@@ -334,9 +326,7 @@ window.STATIONS = [
       "https://live.leproradio.com/rocks.ogg"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "criminal-tribe",
@@ -346,9 +336,7 @@ window.STATIONS = [
       "https://live.leproradio.com/criminal.ogg"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "mrpl-classics",
@@ -408,4 +396,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

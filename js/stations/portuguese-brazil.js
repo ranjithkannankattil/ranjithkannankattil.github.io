@@ -762,10 +762,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10948/stream"
     ],
-    "added": "2026-10-26",
-    "br": [
-      48
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "89fm-radio-rock",
@@ -1079,7 +1076,9 @@ window.STATIONS = [
       "https://casthttps.suaradionanet.net/13805/stream"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-bandnews-sp-96-9-fm",
@@ -1766,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

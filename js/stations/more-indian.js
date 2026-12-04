@@ -111,7 +111,9 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      93
+    ]
   },
   {
     "id": "translation-of-the-quran-in-kashmiri",
@@ -145,9 +147,7 @@ window.STATIONS = [
       "https://radio.garden/api/ara/content/listen/wnpDPXNr/channel.mp3"
     ],
     "added": "2026-11-19",
-    "br": [
-      64
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

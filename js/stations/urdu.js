@@ -488,7 +488,10 @@ window.STATIONS = [
     "streams": [
       "https://cast6.asurahosting.com/proxy/lifestyleradio/stream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "funcafe",
@@ -497,7 +500,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.fun.cafe/radio/8800/radio.mp3?FunCafe="
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "jeay-fm-larkana",
@@ -506,7 +512,35 @@ window.STATIONS = [
     "streams": [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "offline": true
+  },
+  {
+    "id": "dostii4ever-fm",
+    "name": "Dostii4ever FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/srioe7d4q8uuv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "mychatcafe",
+    "name": "Mychatcafe",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/8na18w2mcq8uv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "kompis-fm",
+    "name": "Kompis FM",
+    "category": "music",
+    "streams": [
+      "https://eu2.fastcast4u.com/proxy/kompisfm?mp=%2F1"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

@@ -233,9 +233,7 @@ window.STATIONS = [
     "streams": [
       "https://s8.iqstreaming.com:8048/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-drnis-89-0-mhz",
@@ -1184,7 +1182,10 @@ window.STATIONS = [
     "streams": [
       "https://stream1.srvnetplus.com:18039/radio/8020/radio.mp3?type=.mp3/*.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-borovo",
@@ -1193,7 +1194,10 @@ window.STATIONS = [
     "streams": [
       "https://audio.radio-banovina.hr/9018/stream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      320
+    ]
   },
   {
     "id": "jajce",
@@ -1202,7 +1206,35 @@ window.STATIONS = [
     "streams": [
       "https://s8.iqstreaming.com:8034/stream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "offline": true
+  },
+  {
+    "id": "radio-deejay",
+    "name": "Radio Deejay",
+    "category": "music",
+    "streams": [
+      "https://c2.hostingcentar.com/streams/radiodj/"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "onyx",
+    "name": "Onyx",
+    "category": "music",
+    "streams": [
+      "https://stream.master-dizajn.com/8030/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "trend",
+    "name": "Trend",
+    "category": "music",
+    "streams": [
+      "https://stream1.dns69it.com/stream.mp3"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

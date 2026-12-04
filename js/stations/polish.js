@@ -622,7 +622,9 @@ window.STATIONS = [
       "https://houseoffunk.eu:8443/live"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-sar-studencka-agencja-radiowa",
@@ -1760,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

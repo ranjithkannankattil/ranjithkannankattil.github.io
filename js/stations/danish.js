@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -457,7 +457,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.vinylhits.dk/vinylmp3"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "dansbandsradio-se",
@@ -706,7 +709,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s6f04f551c/listen"
     ],
-    "added": "2026-11-29"
+    "added": "2026-11-29",
+    "br": [
+      128
+    ]
   },
   {
     "id": "classic-80s-rock",
@@ -717,7 +723,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -811,7 +817,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s8367afdd8/listen"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "go-nova-i-dgndrift",
@@ -820,7 +829,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/RP21_premium_96.aac"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      96
+    ]
   },
   {
     "id": "funky-vibes-fm",
@@ -829,7 +841,10 @@ window.STATIONS = [
     "streams": [
       "https://s4.radio.co/s4902de73b/listen"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "hits-1-danmark",
@@ -838,7 +853,37 @@ window.STATIONS = [
     "streams": [
       "https://hits1-audiomediaradio.radioca.st/hits1?dk="
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "pop-fm",
+    "name": "Pop FM",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/popfm_dk_mp3"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "naestved-lokalradio",
+    "name": "Naestved Lokalradio",
+    "category": "music",
+    "streams": [
+      "https://solid67.streamupsolutions.com/proxy/wcwmpntf?mp=%2Fstream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-fusion-alternativa",
+    "name": "Radio Fusión Alternativa",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/t1ry4xkmzk8uv"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";

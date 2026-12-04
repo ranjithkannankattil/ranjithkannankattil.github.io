@@ -474,9 +474,7 @@ window.STATIONS = [
       "https://radioalinafe.live/stream"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "love-fm",
@@ -485,7 +483,10 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/love"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "magic-radio-station",
@@ -494,7 +495,10 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/magic"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      64
+    ]
   },
   {
     "id": "kwathu-online-radio",
@@ -503,7 +507,37 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/kwathu"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "mobischool",
+    "name": "MobiSchool",
+    "category": "music",
+    "streams": [
+      "https://play.streamafrica.net/mobi"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "rukuru-live",
+    "name": "Rukuru Live",
+    "category": "music",
+    "streams": [
+      "https://play.streamafrica.net/beyond"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "z-radio",
+    "name": "Z-Radio",
+    "category": "music",
+    "streams": [
+      "https://play.streamafrica.net/zradio"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-03T16:34Z";
+window.STATIONS_CHECKED = "2026-12-04T02:02Z";
