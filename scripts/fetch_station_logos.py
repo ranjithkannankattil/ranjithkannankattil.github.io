@@ -152,6 +152,8 @@ def main() -> None:
         by_name.setdefault((r.get("name") or "").strip().lower(), set()).add(fav)
 
     def find(col, s):
+        if (s.get("logo") or "").startswith("https://"):   # a logo the station sent us itself comes first
+            return s["logo"]
         for u in s.get("streams", []):
             f = by_url.get(norm(u))
             if f:

@@ -1685,6 +1685,19 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "disco-magic",
+    "name": "Disco Magic",
+    "category": "music",
+    "streams": [
+      "https://radio.discomagic.ru/all"
+    ],
+    "br": [
+      192
+    ],
+    "added": "2026-12-04",
+    "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-04T02:02Z";
