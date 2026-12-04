@@ -173,6 +173,13 @@ His reason: the app looks like one long list; in Settings you can't tell what is
   Fix: when casting, give the speaker a public https picture (the station's logo link, else the Velvet logo on R2), and
   the song's iTunes cover when the song is known (check whether song info reaches the phone while casting; if not, read
   it from the stream on the phone at low cost). Test on the Cast emulator check and on his Google speaker.
+- **2.10 decisions (his, 4 Dec 2026; being built):** a new **Home** tab, separate from Stations, and the app opens
+  on Home (bottom bar HOME · STATIONS · FAVOURITES · YOU). Home rows in this order: Top this week, Most loved, Listening
+  now, Moods & eras, New stations, then "Browse all <language> stations". **Star ratings removed completely** (and the
+  comments that went with them); hearts ("♥ N people love it") and "N listening now" take their place on the player.
+  **Moods & eras is a fixed list** (Retro, 70s, 80s, 90s, 2000s, Melody, Hits, Devotional, Instrumental, Kids, Film
+  songs); listeners can only tick which ones fit a station (from the player, "+ Tag mood or era"), no free text, and
+  he approves each before it shows. Mock-up: the "Radio Velvet 2.10 — Home rows" design canvas.
 - **Ideas for later (his, 3 Dec 2026; not planned in detail, not built):**
   - *Favourite counts instead of star ratings*: he isn't sure stars help (he gives his own stations 5). Show how many
     people have a station in their favourites ("♥ 120"), counted anonymously each night from signed-in users' favourites

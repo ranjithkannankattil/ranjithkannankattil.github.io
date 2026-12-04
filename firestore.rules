@@ -162,15 +162,15 @@ service cloud.firestore {
         && request.resource.data.ts == request.time && resource.data.ts < request.time - duration.value(230, 's');
       allow delete: if signedAs(uid) || isOwner();
     }
-    // Moods & eras suggested by listeners: only the owner reads them and approves; at most one every 30 s.
+    // Moods & eras suggested by listeners, from the fixed list only (no free text, his choice 4 Dec 2026):
+    // only the owner reads them and approves; at most one every 30 s.
     match /tagSuggest/{id} {
       allow read, delete: if isOwner();
       allow create: if request.auth != null && id.matches('^' + request.auth.uid + '__[0-9]{1,15}$')
-        && request.resource.data.keys().hasOnly(['uid', 'key', 'tags', 'other', 'from', 'ts'])
+        && request.resource.data.keys().hasOnly(['uid', 'key', 'tags', 'from', 'ts'])
         && request.resource.data.keys().hasAll(['uid', 'key', 'tags', 'from', 'ts'])
         && request.resource.data.uid == request.auth.uid && stationKey(request.resource.data.key)
         && request.resource.data.tags is list && request.resource.data.tags.size() <= 12
-        && (!('other' in request.resource.data) || text(request.resource.data.other, 0, 40))
         && request.resource.data.from in ['web', 'app']
         && request.resource.data.ts == request.time && gap('lastTag', 30);
     }
