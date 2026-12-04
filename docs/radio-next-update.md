@@ -178,8 +178,10 @@ His reason: the app looks like one long list; in Settings you can't tell what is
   now, Moods & eras, New stations, then "Browse all <language> stations". **Star ratings removed completely** (and the
   comments that went with them); hearts ("♥ N people love it") and "N listening now" take their place on the player.
   **Moods & eras is a fixed list** (Retro, 70s, 80s, 90s, 2000s, Melody, Hits, Devotional, Instrumental, Kids, Film
-  songs); listeners can only tick which ones fit a station (from the player, "+ Tag mood or era"), no free text, and
-  he approves each before it shows. Mock-up: the "Radio Velvet 2.10 — Home rows" design canvas.
+  songs); listeners tick which ones fit a station (from the player, "+ Tag mood or era") and may suggest one new
+  one in their own words ("Not in the list? Suggest one", up to 30 letters); everything goes to him for approval
+  (owner page) and the app never says so. Lists per language: eras and moods for all, styles per language (see the
+  next point when agreed). Mock-up: the "Radio Velvet 2.10 — Home rows" design canvas.
 - **Ideas for later (his, 3 Dec 2026; not planned in detail, not built):**
   - *Favourite counts instead of star ratings*: he isn't sure stars help (he gives his own stations 5). Show how many
     people have a station in their favourites ("♥ 120"), counted anonymously each night from signed-in users' favourites
