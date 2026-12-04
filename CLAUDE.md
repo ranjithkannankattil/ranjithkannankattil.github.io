@@ -129,7 +129,13 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
 - **Going public**: production access granted 26 Nov 2026 (applied 25 Nov). 2.9.0 (code 2033) sent to Google for production
   review the same evening: full rollout, all 177 countries + rest of world. **Live on Google Play 4 Dec 2026** (after a support
   ticket on day 8); the Radio page's app card leads with "Get it on Google Play". The big redesign follows as 2.10.
-- **2.10 (next)**: the agreed design is written up in `docs/radio-next-update.md` ("2.10 design, agreed 22 Nov 2026"); build it on `radio-native-dev` when he says go.
+- **2.10.0** (sent to Google 4 Dec 2026, code 2034, production full rollout + both test tracks): Home tab (the app opens on it),
+  hearts and "listening now" instead of star ratings, Moods & eras tagging, two-column player on its side / car screens,
+  station list never blank on a weak signal, no flash on language change, album art when casting, R8 shrinking. Google Play
+  only: no APK any more (releases now tagged `radio-velvet-v…` so old APK apps don't offer a broken download; they get an
+  in-app note pointing to Play). The uploader (play-uploader) may release to **production** since 4 Dec 2026, so every push to
+  `radio-native` now goes to production too (`PLAY_PRODUCTION=1`). **When 2.10 is approved**: merge branch `radio-web-2.10`
+  into main (Radio page without ratings, Most loved, FAQ updated).
 - **Android TV** (on `radio-native-dev`, not released yet): `TvActivity.kt` (rows of stations for the remote, big player, always dark),
   its own LEANBACK launcher entry and banner. `tv-test.yml` drives it on an Android TV emulator (screenshots + video to branch
   `velvet-tv-results`). Play Console: Android TV form factor added by him 20 Nov 2026; TV screenshots + 1280×720 banner are on R2 at
