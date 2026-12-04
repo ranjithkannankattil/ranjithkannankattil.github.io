@@ -331,7 +331,10 @@ window.STATIONS = [
     "streams": [
       "https://cast3.my-control-panel.com/proxy/mix2maxfm/live"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "my-kampus-radio",
@@ -340,7 +343,10 @@ window.STATIONS = [
     "streams": [
       "https://usa10.fastcast4u.com/voicespl"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      320
+    ]
   },
   {
     "id": "xradio",
@@ -349,7 +355,37 @@ window.STATIONS = [
     "streams": [
       "https://azura.xradio.zone/listen/xradio/radio.mp3"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-annur",
+    "name": "Radio Annur",
+    "category": "music",
+    "streams": [
+      "https://listen.radioannurmainj.my/proxy/radioannur/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "raaga-fm-90-s-hits",
+    "name": "Raaga FM 90's Hits",
+    "category": "music",
+    "streams": [
+      "https://stream.rcs.revma.com/1ut6qwtbv4uvv/hls.m3u8"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "india-beat",
+    "name": "India Beat",
+    "category": "music",
+    "streams": [
+      "https://stream.rcs.revma.com/hrcdg9ubv4uvv/hls.m3u8"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

@@ -351,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2420
+      2432
     ]
   },
   {
@@ -422,7 +422,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      160
+      174
     ]
   },
   {
@@ -624,7 +624,10 @@ window.STATIONS = [
     "streams": [
       "https://4122.radio4.thzhost.com/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "khonrrakradio",
@@ -633,7 +636,10 @@ window.STATIONS = [
     "streams": [
       "https://radio14.plathong.net/7338"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "konsurin-radio",
@@ -642,7 +648,37 @@ window.STATIONS = [
     "streams": [
       "https://radio10.plathong.net/7230/stream.mp3"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-btr",
+    "name": "Radio BTR",
+    "category": "music",
+    "streams": [
+      "https://cp11.serverse.com/proxy/radiohappyplus?mp=%2Fstream&1697437438930="
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "mjuradio-fm-95-50-mhz",
+    "name": "MjuRadio FM 95.50 MHz",
+    "category": "music",
+    "streams": [
+      "https://hp2.hostpleng.cloud/9000/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "northeastenjoymusic",
+    "name": "Northeastenjoymusic",
+    "category": "music",
+    "streams": [
+      "https://radio10.plathong.net/7084/stream.mp3"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

@@ -36,7 +36,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/5022379/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "903",
@@ -55,7 +57,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/5022107/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-5",
@@ -63,7 +67,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://1716664847.rsc.cdn77.org/1716664847/tracks-a1/mono.ts.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "station-6",
@@ -127,7 +132,7 @@ window.STATIONS = [
       "https://5b2959fe11444.streamlock.net/radio/fm947.stream/playlist.m3u8"
     ],
     "br": [
-      52
+      51
     ]
   },
   {
@@ -296,6 +301,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qtfm.cn/live/1254/64k.mp3"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -510,7 +518,9 @@ window.STATIONS = [
       "https://lhttp.qtfm.cn/live/468/64k.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-27",
@@ -528,10 +538,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/20500163/64k.mp3"
     ],
-    "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "cnr-7",
@@ -666,10 +673,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/5022392/64k.mp3"
     ],
-    "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "station-35",
@@ -750,10 +754,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/15318429/64k.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "station-39",
@@ -834,4 +835,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

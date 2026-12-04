@@ -513,7 +513,9 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "dostii4ever-fm",
@@ -522,7 +524,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/srioe7d4q8uuv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "mychatcafe",
@@ -531,7 +536,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/8na18w2mcq8uv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kompis-fm",
@@ -540,7 +548,37 @@ window.STATIONS = [
     "streams": [
       "https://eu2.fastcast4u.com/proxy/kompisfm?mp=%2F1"
     ],
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "ncac",
+    "name": "NCAC",
+    "category": "music",
+    "streams": [
+      "https://whmsonic.radio.gov.pk:7004/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "fm-101",
+    "name": "FM 101",
+    "category": "music",
+    "streams": [
+      "https://whmsonic.radio.gov.pk:7008/stream?type=http&nocache=12"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "liberty-beats-radio",
+    "name": "Liberty Beats Radio",
+    "category": "music",
+    "streams": [
+      "https://cast5.my-control-panel.com/proxy/libertybeats/stream"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

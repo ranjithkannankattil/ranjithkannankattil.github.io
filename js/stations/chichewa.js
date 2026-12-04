@@ -390,9 +390,7 @@ window.STATIONS = [
     "streams": [
       "https://lbsradio-dexterity.radioca.st/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "marweltan-radio59",
@@ -474,7 +472,9 @@ window.STATIONS = [
       "https://radioalinafe.live/stream"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "love-fm",
@@ -519,7 +519,10 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/mobi"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
   },
   {
     "id": "rukuru-live",
@@ -528,7 +531,10 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/beyond"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
   },
   {
     "id": "z-radio",
@@ -537,7 +543,10 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/zradio"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

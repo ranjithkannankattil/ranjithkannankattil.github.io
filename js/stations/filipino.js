@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      76
+      74
     ]
   },
   {
@@ -738,7 +738,9 @@ window.STATIONS = [
       "https://gvamaudio.tail160f79.ts.net/stream"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "99-5-dzyw-koolfm",
@@ -993,7 +995,10 @@ window.STATIONS = [
     "streams": [
       "https://usa1.bntworxtv.com/listen/peacefmradio/radio.mp3"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ltm",
@@ -1002,7 +1007,10 @@ window.STATIONS = [
     "streams": [
       "https://cast4.my-control-panel.com/proxy/ltmradio/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "mux-sportsnet",
@@ -1011,7 +1019,37 @@ window.STATIONS = [
     "streams": [
       "https://eu8.fastcast4u.com/proxy/jefyoduspo?mp=%2Fstream&type=.aac"
     ],
+    "added": "2026-12-04",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "143-7-dream-love-fm",
+    "name": "143.7 Dream Love FM",
+    "category": "music",
+    "streams": [
+      "https://stream.hornhost.com/8084/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "88-9-ofw-cool-radio",
+    "name": "88.9 OFW Cool Radio",
+    "category": "music",
+    "streams": [
+      "https://radio.hornhost.com/8066/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "88-9-nc-fm",
+    "name": "88.9 NC FM",
+    "category": "music",
+    "streams": [
+      "https://stream.hornhost.com/8098/stream"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

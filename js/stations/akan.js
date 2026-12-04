@@ -406,9 +406,7 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/yfm979takoradi"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "yfm-107-9-accra",
@@ -539,7 +537,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      64
+      56
     ]
   },
   {
@@ -649,4 +647,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

@@ -221,7 +221,9 @@ window.STATIONS = [
       "https://radio.garden/api/ara/content/listen/wnpDPXNr/channel.mp3"
     ],
     "added": "2026-11-19",
-    "offline": true
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

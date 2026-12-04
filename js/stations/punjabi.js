@@ -65,7 +65,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      76
+      74
     ]
   },
   {
@@ -298,7 +298,10 @@ window.STATIONS = [
     "streams": [
       "https://live.sgpc.net:8443/;nocache=889869"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      96
+    ]
   },
   {
     "id": "desi-world-radio",
@@ -343,7 +346,10 @@ window.STATIONS = [
     "streams": [
       "https://live.sgpc.net:8443/;stream.mp3"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      96
+    ]
   },
   {
     "id": "jap-radio",
@@ -412,7 +418,10 @@ window.STATIONS = [
     "streams": [
       "https://s8.voscast.com/cdn/?k=67baed255b875&m=;stream1740303687963/1"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      32
+    ]
   },
   {
     "id": "translation-of-the-quran-in-punjabi",
@@ -439,4 +448,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

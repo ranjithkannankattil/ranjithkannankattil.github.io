@@ -346,6 +346,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://psrlive4.listenon.in/mohan?station=mohanradio"
+    ],
+    "br": [
+      48
     ]
   },
   {
@@ -795,7 +798,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      79
     ]
   },
   {
@@ -1163,10 +1166,7 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f"
     ],
-    "added": "2026-11-01",
-    "br": [
-      48
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "kannadasan-radio",
@@ -1175,10 +1175,7 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/kavi?station=kaviyarasarradio"
     ],
-    "added": "2026-11-01",
-    "br": [
-      48
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "isaiyaruvi-fm",
@@ -1740,4 +1737,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

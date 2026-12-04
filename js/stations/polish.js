@@ -719,7 +719,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      192
+      320
     ]
   },
   {
@@ -1114,7 +1114,9 @@ window.STATIONS = [
       "https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-misiek",
@@ -1762,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

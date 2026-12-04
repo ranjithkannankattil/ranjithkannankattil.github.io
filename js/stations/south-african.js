@@ -201,7 +201,10 @@ window.STATIONS = [
     "streams": [
       "https://zas7.ndx.co.za:8022/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      48
+    ]
   },
   {
     "id": "radio-cape-pulpit",
@@ -220,6 +223,33 @@ window.STATIONS = [
       "https://iceant.antfarm.co.za/TWR"
     ],
     "added": "2026-12-04"
+  },
+  {
+    "id": "ukhozi-fm",
+    "name": "Ukhozi FM",
+    "category": "music",
+    "streams": [
+      "https://23613.live.streamtheworld.com/UKHOZIFMAAC.aac"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "mbhashe-fm",
+    "name": "Mbhashe FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zenolive.com/u5hrk66sxxquv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "moutse-community",
+    "name": "Moutse Community",
+    "category": "music",
+    "streams": [
+      "https://zas7.ndx.co.za:8042/stream"
+    ],
+    "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

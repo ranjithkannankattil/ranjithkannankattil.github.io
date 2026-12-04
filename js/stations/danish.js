@@ -709,10 +709,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s6f04f551c/listen"
     ],
-    "added": "2026-11-29",
-    "br": [
-      128
-    ]
+    "added": "2026-11-29"
   },
   {
     "id": "classic-80s-rock",
@@ -735,7 +732,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -747,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -759,7 +756,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -817,10 +814,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s8367afdd8/listen"
     ],
-    "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "go-nova-i-dgndrift",
@@ -865,7 +859,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/popfm_dk_mp3"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "naestved-lokalradio",
@@ -874,7 +871,10 @@ window.STATIONS = [
     "streams": [
       "https://solid67.streamupsolutions.com/proxy/wcwmpntf?mp=%2Fstream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-fusion-alternativa",
@@ -883,7 +883,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/t1ry4xkmzk8uv"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "pop-fm-90er",
+    "name": "Pop FM 90er",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/popfm90_prem_aac"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-dexter",
+    "name": "Radio Dexter",
+    "category": "music",
+    "streams": [
+      "https://stream-14.aiir.com/2wk6lwqi4aevv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-faaborg-classic-24-7",
+    "name": "Radio Faaborg Classic 24/7",
+    "category": "music",
+    "streams": [
+      "https://solid41.streamupsolutions.com/proxy/wrchdupm?mp=%2F%3Btype%3Dmp3"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "badrock-hard-heavy",
@@ -678,9 +676,7 @@ window.STATIONS = [
       "https://radio.jump.bg/proxy/stanimi1/radioRETRO"
     ],
     "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "station-9",
@@ -1172,7 +1168,10 @@ window.STATIONS = [
     "streams": [
       "https://offbeat.out.airtime.pro/offbeat_a"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-el-shadai",
@@ -1181,7 +1180,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/hku46gxdexquv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-n-joy",
@@ -1190,7 +1192,37 @@ window.STATIONS = [
     "streams": [
       "https://web.static.btv.bg/radio/njoy-radio-proxy/index.php"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-energy",
+    "name": "Radio Energy",
+    "category": "music",
+    "streams": [
+      "https://play.global.audio/nrj.aac"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-energy-nrj-bulgaria",
+    "name": "Radio Energy NRJ Bulgaria",
+    "category": "music",
+    "streams": [
+      "https://29003.live.streamtheworld.com/RADIO_ENERGYAAC_L.aac?dist=WEBSITEBG&dist=DESKTOP"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "avto-radio",
+    "name": "Авторадио (Avto Radio)",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

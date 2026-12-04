@@ -165,7 +165,7 @@ window.STATIONS = [
       "https://www.dn-radio.co.za/listen/world_gospel_radio/radio.mp3"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -334,7 +334,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -407,7 +407,37 @@ window.STATIONS = [
     "streams": [
       "https://23613.live.streamtheworld.com/UKHOZIFMAAC.aac"
     ],
+    "added": "2026-12-04",
+    "br": [
+      48
+    ]
+  },
+  {
+    "id": "mbhashe-fm",
+    "name": "Mbhashe FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zenolive.com/u5hrk66sxxquv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "moutse-community",
+    "name": "Moutse Community",
+    "category": "music",
+    "streams": [
+      "https://zas7.ndx.co.za:8042/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "ofm",
+    "name": "OFM",
+    "category": "music",
+    "streams": [
+      "https://edge.iono.fm/xice/ofm_live_high.aac"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

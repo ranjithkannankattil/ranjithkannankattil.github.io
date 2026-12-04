@@ -141,9 +141,7 @@ window.STATIONS = [
     "streams": [
       "https://cast1.asurahosting.com/proxy/betradio/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-bosanski-brod",
@@ -153,7 +151,7 @@ window.STATIONS = [
       "https://zpilipov-geckohost.radioca.st/stream"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -380,8 +378,7 @@ window.STATIONS = [
     "added": "2026-10-24",
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-ljubuski",
@@ -559,7 +556,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "krajiski-radio-dubica",
@@ -666,7 +665,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      56
+      52
     ]
   },
   {
@@ -676,7 +675,10 @@ window.STATIONS = [
     "streams": [
       "https://ec2s.crolive.com.hr:1515/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

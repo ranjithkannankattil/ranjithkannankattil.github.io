@@ -574,7 +574,10 @@ window.STATIONS = [
     "streams": [
       "https://homeboyzradio-atunwadigital.streamguys1.com/homeboyzradio"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      64
+    ]
   },
   {
     "id": "main-fm",
@@ -583,7 +586,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/qqrh9ehcxr4vv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "nrg-radio",
@@ -592,7 +598,37 @@ window.STATIONS = [
     "streams": [
       "https://uksouth.streaming.broadcast.radio/nrg"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "pine-radio-uganda",
+    "name": "Pine Radio - Uganda",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/bbecse7al2ruv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "family-radio-316",
+    "name": "Family Radio 316",
+    "category": "music",
+    "streams": [
+      "https://uksoutha.streaming.broadcast.radio/familyradio"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "capital-fm-kenya",
+    "name": "Capital FM Kenya",
+    "category": "music",
+    "streams": [
+      "https://capitalfm-atunwadigital.streamguys1.com/capitalfm"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

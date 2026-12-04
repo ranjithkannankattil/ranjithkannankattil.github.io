@@ -186,7 +186,9 @@ window.STATIONS = [
     "streams": [
       "https://relay.stream.enacast-cloud.com:40323/radiollancaHD.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-vila-real",
@@ -658,10 +660,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s8e5dffe5e/listen"
     ],
-    "added": "2026-10-24",
-    "br": [
-      320
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "altafulla-radio",
@@ -1039,7 +1038,10 @@ window.STATIONS = [
     "streams": [
       "https://wecast04-o-cloud.flumotion.com/copesedes/valencia-mas.mp3"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
   },
   {
     "id": "onda-cero-ibiza-y-formentera",
@@ -1048,7 +1050,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_IBIZAAAC.m3u8"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "onda-cero-mallorca",
@@ -1057,7 +1062,37 @@ window.STATIONS = [
     "streams": [
       "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MALLORCAAAC.m3u8"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-24-andorra",
+    "name": "Ràdio 24 Andorra",
+    "category": "music",
+    "streams": [
+      "https://stream.radio24andorra.com/8020/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-4-rne",
+    "name": "Ràdio 4 RNE",
+    "category": "music",
+    "streams": [
+      "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r4_main.m3u8"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "onda-cero-menorca",
+    "name": "Onda Cero Menorca",
+    "category": "music",
+    "streams": [
+      "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MENORCAAAC.m3u8"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

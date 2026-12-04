@@ -230,9 +230,7 @@ window.STATIONS = [
       "https://audio-joyradioafricacom.bisericilive.com/joyradioafricacom.mp3"
     ],
     "added": "2026-12-03",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "tiako-be-la-radio",
@@ -268,4 +266,4 @@ window.STATIONS = [
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

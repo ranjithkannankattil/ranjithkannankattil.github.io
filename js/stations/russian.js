@@ -89,7 +89,7 @@ window.STATIONS = [
       "https://icecast-rian.cdnvideo.ru/voicerus"
     ],
     "br": [
-      128
+      256
     ]
   },
   {
@@ -749,9 +749,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-ultra",
@@ -1700,4 +1698,4 @@ window.STATIONS = [
     "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

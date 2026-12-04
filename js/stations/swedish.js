@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -160,7 +160,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -194,7 +194,7 @@ window.STATIONS = [
       "https://sverigesradio.se/topsy/direkt/213-lo-mp3.m3u"
     ],
     "br": [
-      188,
+      86,
       0
     ]
   },
@@ -246,7 +246,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      328,
+      304,
       128
     ]
   },
@@ -313,7 +313,7 @@ window.STATIONS = [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
     ],
     "br": [
-      164
+      208
     ]
   },
   {
@@ -324,7 +324,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      164
+      144
     ]
   },
   {
@@ -467,10 +467,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sfbf5f5b85/listen"
     ],
-    "added": "2026-10-22",
-    "br": [
-      192
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "bananradion",
@@ -526,7 +523,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      102
+      114
     ]
   },
   {
@@ -619,7 +616,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      160
+      112
     ]
   },
   {
@@ -878,7 +875,10 @@ window.STATIONS = [
     "streams": [
       "https://polarlicht.stream.laut.fm/polarlicht"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "popradio-stockholm",
@@ -887,7 +887,10 @@ window.STATIONS = [
     "streams": [
       "https://popradiostream.se/streamIn"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "lite-fm",
@@ -896,7 +899,37 @@ window.STATIONS = [
     "streams": [
       "https://streaming.943.se/litefm"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "oldies-fm-gavle",
+    "name": "Oldies FM Gävle",
+    "category": "music",
+    "streams": [
+      "https://stream3.themediasite.co.uk:8030/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-bohuslan",
+    "name": "Radio Bohuslan",
+    "category": "music",
+    "streams": [
+      "https://rb.enson.se/rb1"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "pirate-rock",
+    "name": "Pirate Rock",
+    "category": "music",
+    "streams": [
+      "https://stream.piraterock.se:8100/webradio"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

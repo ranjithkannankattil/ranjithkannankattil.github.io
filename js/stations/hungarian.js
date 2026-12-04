@@ -163,7 +163,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "cool-fm-xbeat",
@@ -743,7 +745,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      256
+      320
     ]
   },
   {
@@ -1722,7 +1724,10 @@ window.STATIONS = [
     "streams": [
       "https://cast3.asurahosting.com/proxy/nagy1/live?1693936839475"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      160
+    ]
   },
   {
     "id": "nota-radio",
@@ -1731,7 +1736,10 @@ window.STATIONS = [
     "streams": [
       "https://stream-176.surfernetwork.com/vnn3ytjntvpvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bm4zeXRqbnR2cHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhZdGNNREVmUTlTTjJnTnUwUmdHMEEiLCJpYXQiOjE3OTYxMjcyMTYsImV4cCI6MTc5NjEyNzI3Nn0.amVrt78YVbWexztRhB_Wr1df4GCXdGlLv4YlBkbnHzw"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "neon-fm",
@@ -1740,7 +1748,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/q52f6x75038uv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

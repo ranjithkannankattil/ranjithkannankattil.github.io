@@ -377,7 +377,7 @@ window.STATIONS = [
       "https://stream.zenolive.com/rq40edfn3reuv"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -669,8 +669,7 @@ window.STATIONS = [
     "streams": [
       "https://stream10.xdevel.com/audio17s976748-2218/stream/icecast.audio"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "jazz-radio-swiss",
@@ -1254,7 +1253,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1771,4 +1770,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

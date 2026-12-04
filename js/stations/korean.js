@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      138
+      158
     ]
   },
   {
@@ -109,7 +109,7 @@ window.STATIONS = [
       "https://antares.dribbcast.com/proxy/kpop?mp=/s"
     ],
     "br": [
-      64
+      192
     ]
   },
   {
@@ -224,7 +224,8 @@ window.STATIONS = [
       "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYzNTc5Njl9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=iX3RDzdoX1xN6iFbWxvc-ueX-cVolenmRenax33rkKhN1cLdUzxTnvE5QnykiWMZk321l8fNrgTrkTlvZvvmc4Y~P2UlWRN7oxvATsNVq4ZeieQIhsAjMpwIPA-SKX1hMF4e0jJGxCl3J2c4L778rq6bbxqg-A0Gk49svc50SH~0ju8pr2WMdz9HbXhsMGlz83LrcCpZBjvsPQ4C-oHLQuTABrxVyGMkLSb8wt0h1tZmIL5DkhJcLcXeFmxfckBPbEzrACr0LIOlIFqFi-0zBodBa0~VkYUCbip5TiW6uapuR5DpnCh8a0htS7ExSLX0dnAahRIHfkM~ULiEzo9exA__",
       "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTU5MTUxOTJ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=FsQzS5zcMEWzYf~~Rym3xOKOJQ0pyriGNHyRHAJf2ilVwBIulzVGDznqXRGyNRO2hO32-sVXlIxDva0zOrageZVYRAU8LcYC4~4LPnwxT7Ec2zglRpHHIDB4XBYkv9QFfTGVnlUj0Mjz2HMM96lUaDLM7wlGac61betY3R7YlB1AzxhZO9pI3n7M1kLtFmh2asUvVUW5eFdU34CuxACJYvKPu720Uq1dBf2y2yRvbMFVAs3RTjJLrrTTgWnVMccdcn7vNOdDEZiFxFmJyCfU06doGeL2Tp~lKsEjSCoCD5nmYfmSM-2xtvveY762SvOWCBueH58ZgUiVUCHHkYTMlQ__"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "sbs-power-fm",
@@ -355,7 +356,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1147
+      1149
     ]
   },
   {
@@ -368,7 +369,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1287
+      1346
     ]
   },
   {
@@ -381,7 +382,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1145
+      1157
     ]
   },
   {
@@ -393,7 +394,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      97
+      96
     ]
   },
   {
@@ -418,7 +419,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1148
+      1149
     ]
   },
   {
@@ -431,7 +432,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4424
+      4438
     ]
   },
   {
@@ -503,7 +504,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      628
+      627
     ]
   },
   {
@@ -548,9 +549,7 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/20324/64k.mp3"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "gukak",
@@ -631,7 +630,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1152
+      1140
     ]
   },
   {
@@ -644,7 +643,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1149
+      1153
     ]
   },
   {
@@ -666,7 +665,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1149
+      1154
     ]
   },
   {
@@ -829,7 +828,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2248
+      2219
     ]
   },
   {
@@ -845,4 +844,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

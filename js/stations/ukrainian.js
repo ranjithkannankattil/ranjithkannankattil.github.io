@@ -207,9 +207,7 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "24-breaking-live",
@@ -834,7 +832,9 @@ window.STATIONS = [
       "https://stream.radiojar.com/wm9sntcpn3quv"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "megapolis-fm-105-2-kryvyi-rih",
@@ -868,9 +868,7 @@ window.STATIONS = [
       "https://sv5.golosmira.com/radio/8020/rgm.mp3"
     ],
     "added": "2026-10-28",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-social-net-ua",
@@ -1372,9 +1370,7 @@ window.STATIONS = [
       "https://stream.blits-fm.ua/stream64"
     ],
     "added": "2026-11-04",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "happy-radio",
@@ -1420,9 +1416,7 @@ window.STATIONS = [
       "https://stream.blits-fm.ua/aac32"
     ],
     "added": "2026-11-06",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "station-31",
@@ -1539,7 +1533,10 @@ window.STATIONS = [
     "streams": [
       "https://c2.auracast.net:8048/stream"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "aw-kiev",
@@ -1668,7 +1665,10 @@ window.STATIONS = [
     "streams": [
       "https://listen6.myradio24.com/82192"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      93
+    ]
   },
   {
     "id": "station-34",
@@ -1677,7 +1677,10 @@ window.STATIONS = [
     "streams": [
       "https://listen10.myradio24.com/atmo"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
   },
   {
     "id": "station-35",
@@ -1686,7 +1689,37 @@ window.STATIONS = [
     "streams": [
       "https://radio.urg.ua/radio-stilnoe"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-dance",
+    "name": "Radio Dance",
+    "category": "music",
+    "streams": [
+      "https://c3.auracast.net:8020/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "93-radio",
+    "name": "93 Radio — Новини (Українська)",
+    "category": "news",
+    "streams": [
+      "https://93problems.com/api/radio/news-uk/stream.aac"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "prodj",
+    "name": "PRODj",
+    "category": "music",
+    "streams": [
+      "https://live.prodjradio.net:8000/?type=http&nocache=1489587513"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

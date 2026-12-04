@@ -127,9 +127,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10994/;stream.nsv"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-thaha-sanchar",
@@ -138,7 +136,9 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10988/;stream.nsv&type=mp3"
     ],
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "napho-radio-fm-88-25",
@@ -254,7 +254,10 @@ window.STATIONS = [
     "streams": [
       "https://onlineradio.websoftitnepal.com/8054/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

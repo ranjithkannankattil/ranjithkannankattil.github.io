@@ -85,6 +85,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.nestnews.al/listen/nest-radio/radio.mp3"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -537,7 +540,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/vkqjn43uuptuv"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-iliria",
@@ -664,7 +669,9 @@ window.STATIONS = [
       "https://play.primeradio.al/prime"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "truth-fm-albania",
@@ -859,4 +866,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      991
+      1263
     ]
   },
   {
@@ -452,7 +452,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1431
+      1416
     ]
   },
   {
@@ -462,7 +462,10 @@ window.STATIONS = [
     "streams": [
       "https://channel_2.waveani.fun/stream"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      192
+    ]
   },
   {
     "id": "animenfo-radio",
@@ -665,7 +668,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      256
+      64
     ]
   },
   {
@@ -886,9 +889,7 @@ window.STATIONS = [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
     "added": "2026-10-29",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radio-gambaru",
@@ -1148,7 +1149,10 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/Antenna-Web-Tokyo"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      320
+    ]
   },
   {
     "id": "icprm-radio-japan",
@@ -1157,7 +1161,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zenolive.com/ens1rg7dk1duv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "j1",
@@ -1166,7 +1173,37 @@ window.STATIONS = [
     "streams": [
       "https://jenny.torontocast.com:8056/stream.nsv"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "shonan-beach-fm",
+    "name": "Shonan Beach FM",
+    "category": "music",
+    "streams": [
+      "https://shonanbeachfm.out.airtime.pro/shonanbeachfm_a"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "rcv-fm",
+    "name": "RCV FM",
+    "category": "music",
+    "streams": [
+      "https://stream.rcvfm.fr:8000/rcv32k.aac"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tactac",
+    "name": "Tactacめ",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/692dbdr067zuv"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

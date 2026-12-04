@@ -127,9 +127,7 @@ window.STATIONS = [
     "streams": [
       "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8"
     ],
-    "br": [
-      2385
-    ]
+    "offline": true
   },
   {
     "id": "radio-enerji-101-1-fm",
@@ -218,7 +216,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4620
+      3500
     ]
   },
   {
@@ -231,7 +229,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2180
+      2400
     ]
   },
   {
@@ -412,4 +410,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

@@ -233,7 +233,9 @@ window.STATIONS = [
     "streams": [
       "https://s8.iqstreaming.com:8048/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-drnis-89-0-mhz",
@@ -980,7 +982,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1207,7 +1209,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-deejay",
@@ -1216,7 +1220,10 @@ window.STATIONS = [
     "streams": [
       "https://c2.hostingcentar.com/streams/radiodj/"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
   },
   {
     "id": "onyx",
@@ -1225,7 +1232,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.master-dizajn.com/8030/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "trend",
@@ -1234,7 +1244,37 @@ window.STATIONS = [
     "streams": [
       "https://stream1.dns69it.com/stream.mp3"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-1",
+    "name": "Radio 1",
+    "category": "music",
+    "streams": [
+      "https://azuracast.novi-net.net/radio/8020/radio1.aac"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-cvoksi",
+    "name": "Radio Cvoksi",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/k5a6yoyw6eltv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-donji-miholjac",
+    "name": "Radio Donji Miholjac",
+    "category": "music",
+    "streams": [
+      "https://s8.iqstreaming.com:8032/stream"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

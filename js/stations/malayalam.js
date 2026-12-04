@@ -278,9 +278,7 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "airkannur",
@@ -319,9 +317,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://s2.radio.co/s3801784f1/listen"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -376,9 +371,7 @@ window.STATIONS = [
       "https://cast1.my-control-panel.com/proxy/radioculive/stream"
     ],
     "added": "2026-11-22",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "enteradio",
@@ -445,9 +438,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/ahaliafm/stream"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -1551,4 +1541,4 @@ window.STATIONS = [
     "added": "2026-11-17"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T08:38Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

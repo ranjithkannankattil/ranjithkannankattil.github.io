@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      160
+      80
     ]
   },
   {
@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      147
+      146
     ]
   },
   {
@@ -620,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -716,7 +716,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      24
+      96
     ]
   },
   {
@@ -750,7 +750,10 @@ window.STATIONS = [
     "streams": [
       "https://maxximixx-server.com:5019/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-7",
@@ -759,7 +762,10 @@ window.STATIONS = [
     "streams": [
       "https://radiokahollavan.com/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kol-galim",
@@ -768,7 +774,37 @@ window.STATIONS = [
     "streams": [
       "https://live.ecast.co.il/stream/galimlive"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "niceman-radio",
+    "name": "Niceman Radio",
+    "category": "music",
+    "streams": [
+      "https://myradio24.org/25715"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "paristelavivmusicwebradiostation",
+    "name": "ParisTelAvivMusicWebRadioStation",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/37085/stream/73406"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-2000",
+    "name": "Radio 2000",
+    "category": "music",
+    "streams": [
+      "https://cdn.cybercdn.live/Radio2000/MP3/icecast.audio"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

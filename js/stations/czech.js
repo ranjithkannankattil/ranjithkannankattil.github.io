@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3242
+      3133
     ]
   },
   {
@@ -995,7 +995,9 @@ window.STATIONS = [
       "https://icecast9.play.cz/netro-life-radio.mp3"
     ],
     "added": "2026-10-30",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-folk",
@@ -1065,7 +1067,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3501
+      3476
     ]
   },
   {
@@ -1743,4 +1745,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

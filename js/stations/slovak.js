@@ -547,7 +547,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      96
+      97
     ]
   },
   {
@@ -726,7 +726,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -738,7 +738,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -892,7 +892,19 @@ window.STATIONS = [
     "streams": [
       "https://mpc1.mediacp.eu/stream/radiolokal/stream.mp3"
     ],
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "fun-radio-vianoce",
+    "name": "Fun Rádio Vianoce",
+    "category": "music",
+    "streams": [
+      "https://stream.funradio.sk:8000/xmas128.mp3"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

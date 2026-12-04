@@ -45,7 +45,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h"
     ],
     "br": [
-      158
+      159
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -250,7 +250,7 @@ window.STATIONS = [
       "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
     ],
     "br": [
-      158,
+      159,
       192
     ]
   },
@@ -361,7 +361,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -383,7 +383,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h"
     ],
     "br": [
-      159
+      158
     ]
   },
   {
@@ -506,7 +506,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      159
+      158
     ]
   },
   {
@@ -554,7 +554,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-15",
     "br": [
-      158
+      159
     ]
   },
   {
@@ -744,7 +744,10 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/nrk_radio_p1_buskerud_mp3_h"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
   },
   {
     "id": "piratradioen",
@@ -753,7 +756,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/139750/stream/179842"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "nrk-alltid-nyheter",
@@ -762,7 +768,37 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/nrk_radio_alltid_nyheter_mp3_h"
     ],
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "nrk-p1-hedmark-og-oppland",
+    "name": "NRK P1 Hedmark og Oppland",
+    "category": "music",
+    "streams": [
+      "https://lyd.nrk.no/nrk_radio_p1_hedmark_og_oppland_mp3_h"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "nrk-p1-trndelag",
+    "name": "NRK P1 Trøndelag",
+    "category": "music",
+    "streams": [
+      "https://lyd.nrk.no/nrk_radio_p1_trondelag_mp3_h"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "sterdalsradioen",
+    "name": "ØsterdalsRadioen",
+    "category": "music",
+    "streams": [
+      "https://lyd.radioene.no/osterdal.mp3"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";

@@ -406,7 +406,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiojar.com/kokkino-ath.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "kosmos-jazz",
@@ -825,10 +827,7 @@ window.STATIONS = [
     "streams": [
       "https://105fm.espiv.net/listen/105fm/stream.mp3"
     ],
-    "added": "2026-10-26",
-    "br": [
-      320
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "athens-rock-96-9",
@@ -1675,7 +1674,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -1751,4 +1750,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T02:02Z";
+window.STATIONS_CHECKED = "2026-12-04T13:16Z";
