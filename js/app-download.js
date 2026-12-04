@@ -1,7 +1,6 @@
-// Android app download card on the Radio page. Shown to everyone (with a note that there's no
-// iPhone app yet), except inside the apps themselves, with the latest version, its release date and time, what's new, and the download
-// total. All of it comes from the app's GitHub releases (radio-app-v<version>); GitHub does the
-// counting, this page only reads the public numbers. Nothing about visitors is stored here.
+// Android app card on the Radio page: Google Play only (the downloadable APK was removed on 4 Dec 2026, once the app
+// was public on Play). Shown to everyone except inside the apps, with the latest version, its date and what's new, from
+// the app's GitHub release notes (radio-app-v<version>). Nothing about visitors is stored here.
 (function () {
   const card = document.getElementById("radioApp");
   if (!card) return;

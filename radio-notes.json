@@ -2,13 +2,13 @@
   "_help": "Messages shown inside the Radio Velvet app (version 2.3.5 and later), one per app start. Fields: id (unique; change it to show a note again), to (web = website app, play = Google Play app, all), times (how many times each person sees it), until (last day, yyyy-mm-dd, optional), title, text (blank line = new paragraph), button + link (optional; a link 'whatsapp:<message>' opens a WhatsApp chat with Ranjith with that message typed in), sayTimes (true adds 'This note is shown only N times').",
   "notes": [
     {
-      "id": "play-live-2026-12",
+      "id": "play-only-2026-12-04",
       "to": "web",
-      "times": 3,
+      "times": 5,
       "sayTimes": true,
-      "until": "2027-02-28",
-      "title": "Radio Velvet is on Google Play",
-      "text": "Radio Velvet is now on Google Play for everyone. Open it there and tap Install or Update: it's the same app, so your favourites and settings stay, and from then on it updates by itself like any other app.",
+      "until": "2027-06-30",
+      "title": "Get Radio Velvet from Google Play",
+      "text": "Radio Velvet is now on Google Play, and this downloaded version won't get any more updates.\n\nOpen Google Play and tap Install or Update. It's the same app, so your favourites and settings stay, and from then on it updates by itself.\n\nIf Play says it can't install, uninstall this app first, then install it from Play (sign in again to get your favourites back).",
       "button": "Open Google Play",
       "link": "https://play.google.com/store/apps/details?id=com.ranjithkb.radio"
     }

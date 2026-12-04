@@ -7,7 +7,8 @@
   if (!C || !C.isNativePlatform || !C.isNativePlatform() || !C.getPlatform || C.getPlatform() !== "android") return;
 
   const API = "https://api.github.com/repos/ranjithkannankattil/ranjithkannankattil.github.io/releases?per_page=30";
-  const APK = "https://github.com/ranjithkannankattil/ranjithkannankattil.github.io/releases/latest/download/Radio.apk";
+  // since 4 Dec 2026 the app comes from Google Play (same app, it replaces this one and keeps updating itself)
+  const APK = "https://play.google.com/store/apps/details?id=com.ranjithkb.radio";
   const store = {
     get(k) { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch { return null; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* ignore */ } },
@@ -49,9 +50,9 @@
       box.append(ul);
     }
     const tip = document.createElement("p"); tip.className = "au-tip";
-    tip.textContent = "Tap Update, open the downloaded file and install — it replaces this app and keeps working the same way. If Android says the app isn't installed, uninstall this Radio app first, then install the new one.";
+    tip.textContent = "Radio Velvet is now on Google Play. Tap Get it on Google Play and install it there; from then on it updates by itself. If Play says it can't install, uninstall this Radio app first, then install it from Play.";
     const row = document.createElement("div"); row.className = "au-row";
-    const go = document.createElement("a"); go.className = "au-go"; go.href = APK; go.textContent = "Update"; go.rel = "noopener";
+    const go = document.createElement("a"); go.className = "au-go"; go.href = APK; go.textContent = "Get it on Google Play"; go.rel = "noopener";
     const later = document.createElement("button"); later.className = "au-later"; later.type = "button"; later.textContent = "Later";
     later.onclick = () => { store.set("kb-app-skip", info.version); box.remove(); };
     row.append(go, later);
