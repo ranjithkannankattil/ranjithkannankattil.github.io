@@ -62,11 +62,15 @@
       <div class="ow-cols">
         <div><h3 class="ow-h">Top stations, all time</h3><ol class="ow-list" id="owTop"></ol></div>
         <div><h3 class="ow-h">Languages, all time</h3><ol class="ow-list" id="owLang"></ol></div>
-        <div><h3 class="ow-h">Best rated (3+ ratings)</h3><ol class="ow-list" id="owRated"></ol></div>
+        <div><h3 class="ow-h">Most loved (in favourites)</h3><ol class="ow-list" id="owRated"></ol></div>
       </div>
       <p class="ow-note" id="owUpd"></p>
       <button class="ad-btn small" id="owShare" type="button">Share these numbers</button>
     </section>
+    <h2 class="ad-h" id="owTagH">Moods &amp; eras suggestions</h2>
+    <p class="ow-note">Listeners ticked these for a station in the app (and sometimes wrote their own). Untick any you don't want,
+      then Approve: they show for everyone after tonight's update. A new one can also join that language's list.</p>
+    <ul class="ad-list" id="owTags"></ul>
     <h2 class="ad-h" id="owReqH">Requests, ideas and thanks</h2>
     <ul class="ad-list" id="owReq"></ul>
     <h2 class="ad-h" id="adWaitH">Waiting (0)</h2>
@@ -86,9 +90,9 @@
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 <script src="js/collections.js?v=2"></script>
 <script src="js/firebase-config.js?v=3"></script>
-<script type="module" src="js/radio-ratings.js?v=5"></script>
+<script type="module" src="js/radio-ratings.js?v=6"></script>
 <script src="js/radio-admin.js?v=2" defer></script>
-<script src="js/radio-owner.js?v=1" defer></script>
+<script src="js/radio-owner.js?v=2" defer></script>
 <script src="js/nav.js?v=24" defer></script>
 </body>
 </html>

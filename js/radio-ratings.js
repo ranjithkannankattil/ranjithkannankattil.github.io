@@ -35,6 +35,31 @@ try {
     const snap = await F.getDocs(F.query(F.collection(db, "requests"), F.orderBy("ts", "desc"), F.limit(n)));
     return snap.docs.map((d) => ({ id: d.id, ...d.data() }));
   };
+  // owner page (2.10): moods & eras listeners suggested, his approvals, and styles he adds to a language's list
+  R.tagSuggestions = async (n = 300) => {
+    const db = F.getFirestore(app);
+    const snap = await F.getDocs(F.query(F.collection(db, "tagSuggest"), F.orderBy("ts", "desc"), F.limit(n)));
+    return snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+  };
+  // adds tags to a station's approved list (keeps the ones it has); key like "malayalam~radiomango"
+  R.approveTags = async (key, tags) => {
+    const db = F.getFirestore(app), ref = F.doc(db, "tags", key);
+    const old = await F.getDoc(ref);
+    const all = [...new Set([...(old.exists() ? old.data().tags || [] : []), ...tags])].slice(0, 12);
+    await F.setDoc(ref, { tags: all, updated: F.serverTimestamp() });
+    return all;
+  };
+  R.addToMoodList = async (lang, tag) => {
+    const db = F.getFirestore(app), ref = F.doc(db, "moodlist", lang);
+    const old = await F.getDoc(ref);
+    const all = [...new Set([...(old.exists() ? old.data().tags || [] : []), tag])].slice(0, 40);
+    await F.setDoc(ref, { tags: all, updated: F.serverTimestamp() });
+  };
+  R.dropSuggestions = async (ids) => {
+    const db = F.getFirestore(app), b = F.writeBatch(db);
+    ids.forEach((id) => b.delete(F.doc(db, "tagSuggest", id)));
+    await b.commit();
+  };
   window.RadioRatings = R;
   // an open station panel reloads when someone signs in or out
   let firstAuth = true;

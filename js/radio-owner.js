@@ -59,13 +59,14 @@
   async function run() {
     S = await fetch("js/station-stats.json?d=" + Date.now()).then(function (r) { return r.json(); });
     var top = Object.entries(S.total || {}).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 10);
-    var rated = Object.entries(S.ratings || {}).filter(function (e) { return e[1][1] >= 3; }).sort(function (a, b) { return b[1][0] - a[1][0] || b[1][1] - a[1][1]; }).slice(0, 10);
+    var rated = Object.entries(S.hearts || {}).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 10);   // Most loved (hearts)
     await loadNames(top.map(function (e) { return e[0]; }).concat(rated.map(function (e) { return e[0]; })));
     $("#owTop").innerHTML = top.map(function (e) { return "<li>" + esc(stName(e[0])) + " <span>" + hrs(e[1]) + " · " + esc(colName(e[0].split(":")[0])) + "</span></li>"; }).join("");
     var langs = {}, all = 0; Object.entries(S.total || {}).forEach(function (e) { var c = e[0].split(":")[0]; langs[c] = (langs[c] || 0) + e[1]; all += e[1]; });
     $("#owLang").innerHTML = Object.entries(langs).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 8)
       .map(function (e) { return "<li>" + esc(colName(e[0])) + " <span>" + Math.round(e[1] * 100 / Math.max(all, 1)) + "% · " + hrs(e[1]) + "</span></li>"; }).join("");
-    $("#owRated").innerHTML = rated.map(function (e) { return "<li>" + esc(stName(e[0])) + " <span>★ " + e[1][0].toFixed(1) + " from " + e[1][1] + "</span></li>"; }).join("") || "<li><span>Not enough ratings yet.</span></li>";
+    $("#owRated").innerHTML = rated.map(function (e) { return "<li>" + esc(stName(e[0])) + " <span>♥ " + e[1].toLocaleString("en-GB") + "</span></li>"; }).join("") || "<li><span>No hearts counted yet (they start with app 2.10).</span></li>";
+    tagsSection().catch(function (e) { console.warn(e); $("#owTags").innerHTML = "<li>Couldn't read the suggestions.</li>"; });
     $("#owUpd").textContent = "Worked out every night from anonymous minutes per station. Last update " + (S.updated || "").replace("T", " ") + " (UTC). It can't count people or countries.";
     draw();
     document.querySelectorAll(".ow-pill button").forEach(function (b) { b.onclick = function () { period = b.dataset.p; draw(); }; });
@@ -87,5 +88,51 @@
       }).join("") || "<li>Nothing waiting.</li>";
     } catch (e) { console.warn(e); $("#owReq").innerHTML = "<li>Couldn't read the requests.</li>"; }
   }
+  // ---- Moods & eras: one card per station with every tag listeners suggested (and how many times), ticked;
+  // new ones (not in that language's list) can also be added to the list.
+  var moodList = null;
+  async function tagsSection() {
+    var R = window.RadioRatings;
+    if (!moodList) moodList = await fetch("js/station-moods.json?d=" + Date.now()).then(function (r) { return r.json(); });
+    var rows = await R.tagSuggestions(300), by = {};
+    rows.forEach(function (r) {
+      var g = by[r.key] || (by[r.key] = { ids: [], tags: {}, own: {} });
+      g.ids.push(r.id);
+      (r.tags || []).forEach(function (t) { g.tags[t] = (g.tags[t] || 0) + 1; });
+      if (r.other) g.own[r.other] = (g.own[r.other] || 0) + 1;
+    });
+    var keys = Object.keys(by);
+    $("#owTagH").textContent = "Moods & eras suggestions (" + keys.length + ")";
+    await loadNames(keys.map(function (k) { return k.replace("~", ":"); }));
+    var ul = $("#owTags"); ul.innerHTML = keys.length ? "" : "<li>Nothing waiting.</li>";
+    keys.forEach(function (k) {
+      var g = by[k], lang = k.split("~")[0], li = document.createElement("li");
+      var known = [].concat(moodList.eras, moodList.moods, (moodList.styles[lang] || moodList.styles["default"] || []), ((S && S.moodsExtra) || {})[lang] || []);
+      var box = function (t, n, isNew) {
+        return '<label class="ow-tag"><input type="checkbox" data-t="' + esc(t) + '" checked> ' + esc(t) + (n > 1 ? " ×" + n : "") +
+          (isNew ? ' <em>new</em> <label class="ow-add"><input type="checkbox" data-add="' + esc(t) + '"> also add to the ' + esc(colName(lang)) + " list</label>" : "") + "</label>";
+      };
+      li.innerHTML = "<p><b>" + esc(stName(k.replace("~", ":"))) + "</b> · " + esc(colName(lang)) + "</p><p>" +
+        Object.keys(g.tags).map(function (t) { return box(t, g.tags[t], known.indexOf(t) < 0); }).join(" ") + " " +
+        Object.keys(g.own).map(function (t) { return box(t, g.own[t], known.indexOf(t) < 0); }).join(" ") + "</p>" +
+        '<p><button class="ad-btn small" data-do="ok">Approve ticked</button> <button class="ad-link" data-do="no">Reject all</button> <span class="ow-note" data-msg></span></p>';
+      li.querySelector('[data-do="ok"]').onclick = async function () {
+        var tags = [].slice.call(li.querySelectorAll("input[data-t]:checked")).map(function (i) { return i.dataset.t; });
+        var adds = [].slice.call(li.querySelectorAll("input[data-add]:checked")).map(function (i) { return i.dataset.add; });
+        li.querySelector("[data-msg]").textContent = "Saving…";
+        try {
+          if (tags.length) await R.approveTags(k, tags);
+          for (var i = 0; i < adds.length; i++) await R.addToMoodList(lang, adds[i]);
+          await R.dropSuggestions(g.ids);
+          li.innerHTML = "<p><b>" + esc(stName(k.replace("~", ":"))) + "</b>: approved " + esc(tags.join(", ") || "nothing") + (adds.length ? "; added to the list: " + esc(adds.join(", ")) : "") + ".</p>";
+        } catch (e) { console.warn(e); li.querySelector("[data-msg]").textContent = "Couldn't save. Try again."; }
+      };
+      li.querySelector('[data-do="no"]').onclick = async function () {
+        try { await R.dropSuggestions(g.ids); li.remove(); } catch (e) { li.querySelector("[data-msg]").textContent = "Couldn't remove. Try again."; }
+      };
+      ul.append(li);
+    });
+  }
+
   window.addEventListener("radio:owner", function () { run().catch(function (e) { console.warn(e); $("#owUpd").textContent = "Couldn't load the numbers."; }); });
 })();
