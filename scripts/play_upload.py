@@ -35,6 +35,10 @@ if mapping and os.path.exists(mapping):
 tracks = [t["track"] for t in edits.tracks().list(packageName=PKG, editId=edit).execute().get("tracks", [])]
 # closed tests: "alpha" plus any custom closed tracks; never production, open (beta) or internal
 closed = [t for t in tracks if t not in ("production", "beta", "internal") and not t.startswith("wear:") and ":" not in t]
+# since the app went public (4 Dec 2026) a release also goes to everyone: production, full rollout (Google reviews it first;
+# the countries chosen in Play Console stay as they are)
+if os.environ.get("PLAY_PRODUCTION") == "1":
+    closed.append("production")
 print("Tracks:", tracks, "-> releasing to", closed)
 for t in closed:
     edits.tracks().update(packageName=PKG, editId=edit, track=t, body={"track": t, "releases": [{

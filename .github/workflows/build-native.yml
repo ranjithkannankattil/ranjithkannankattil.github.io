@@ -49,6 +49,12 @@ jobs:
             echo "Version ${APP_VERSION} · released $(TZ=Europe/Rome date '+%-d %b %Y, %H:%M %Z')"
             echo
             echo "What's new:"
+            echo "- New Home tab: Top this week, Most loved, Listening now, Moods & eras, New stations"
+            echo "- Hearts replace star ratings: see how many love a station and who's listening now"
+            echo "- Tag a station's mood or era (Retro, 90s, Devotional…) to help others find it"
+            echo "- On its side or on a car screen, the player fits without scrolling"
+            echo "- Stations show at once on a weak signal; no flash when changing language"
+            echo "- Album art when casting; a smaller, faster app"
             echo "- Alarms ring reliably on a locked phone; if the radio can't play, the alarm sound rings instead"
             echo "- Radio Velvet on Android TV and Google TV: browse with the remote, big-screen player"
             echo "- Favourites as tiles: Settings → Favourites → Tiles"
@@ -120,9 +126,11 @@ jobs:
             gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
               --title "Radio Velvet ${APP_VERSION}" --notes-file notes.md
           fi
-      - name: Send to Google Play test tracks (skipped until the PLAY_SERVICE_ACCOUNT secret exists)
+      - name: Send to Google Play (test tracks and, since the app is public, production)
         env:
           PLAY_SERVICE_ACCOUNT: ${{ secrets.PLAY_SERVICE_ACCOUNT }}
+          # public since 4 Dec 2026: each release also goes to production (full rollout), after Google's review
+          PLAY_PRODUCTION: "1"
         run: |
           if [ -z "$PLAY_SERVICE_ACCOUNT" ]; then echo "No Play key yet: skipping"; exit 0; fi
           pip install -q google-api-python-client google-auth

@@ -153,6 +153,9 @@ class ScreensTest {
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun p11() = shot("play-p11-visualiser", false, viz = "circle", animated = true) { VisualiserScreen {} }
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun p12() = shot("play-p12-stations-kaavu-dark", true, theme = "kaavu") { Stations(true) }
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun p13() = shot("play-p13-player-sandhya", false, theme = "sandhya", viz = "bars", animated = true) { Player(true) }
+    // 2.10 store screenshots: the new Home tab, light and dark
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun p14() = shot("play-p14-home", false) { Home() }
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun p15() = shot("play-p15-home-dark", true) { Home() }
 
     @Test fun v40_data_saver() { DataSaver.save(rule.activity, DataSaver.MOBILE)
         rule.activity.getSharedPreferences("datause", 0).edit().clear().commit()
