@@ -259,7 +259,8 @@ class DeviceTest {
         Alarm.save(ctx, Alarm.Setup(true, 6, 0, Alarm.EVERY_DAY, deadStation(), 0, 60, id = 7, name = "Test", backup = "tone"))
         val t0 = System.currentTimeMillis()
         ctx.sendBroadcast(Intent(ctx, AlarmReceiver::class.java).setAction(AlarmReceiver.RING).putExtra("id", 7))
-        assertTrue("the alarm sound rings", waitFor(22_000, "tone") { lastLog().contains("tone") })
+        // the safety net rings within 20 s of the alarm firing; Android can take a few seconds to deliver the alarm itself
+        assertTrue("the alarm sound rings", waitFor(32_000, "tone") { lastLog().contains("tone") })
         log("tone after ${System.currentTimeMillis() - t0} ms; log: ${AlarmLog.all(ctx).take(4)}")
         assertTrue("Stop / Snooze notification is up", waitFor(5_000, "notification") { ringing() })
         assertFalse("no radio playing", main { b.isPlaying })
@@ -302,9 +303,11 @@ class DeviceTest {
         assertEquals("Soon", want.first.name)
         assertEquals(want.second.timeInMillis, got!!.triggerTime)
         Alarm.save(ctx, a.copy(on = false))
-        assertEquals("the other one is next once the first is off", Alarm.upcoming(java.util.Calendar.getInstance(), Alarm.all(ctx))!!.second.timeInMillis,
-            am.nextAlarmClock!!.triggerTime)
+        val next = Alarm.upcoming(java.util.Calendar.getInstance(), Alarm.all(ctx))!!.second.timeInMillis
+        waitFor(5_000, "Android's next alarm updates") { am.nextAlarmClock?.triggerTime == next }   // Android updates it a moment later
+        assertEquals("the other one is next once the first is off", next, am.nextAlarmClock!!.triggerTime)
         Alarm.remove(ctx, 1); Alarm.remove(ctx, 2)
+        waitFor(5_000, "no alarm left") { am.nextAlarmClock == null }
         assertNull("none left", am.nextAlarmClock)
     }
 
