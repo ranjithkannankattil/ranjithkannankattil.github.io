@@ -669,7 +669,7 @@ class DeviceTest {
             log("still in call mode: volume " + main { b.volume })
             assertTrue("silent while the phone is still in call mode", main { b.volume } < 0.01f)
             am.mode = AudioManager.MODE_NORMAL
-            assertTrue("fades back to full", waitFor(5_000, "fade in") { main { b.volume } > 0.99f })
+            assertTrue("fades back to full", waitFor(5_000, "fade in") { b.volume > 0.99f })
             assertTrue("still playing", main { b.isPlaying })
         } finally { am.mode = AudioManager.MODE_NORMAL; am.abandonAudioFocusRequest(call) }
     }
