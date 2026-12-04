@@ -703,7 +703,7 @@ class ScreensTest {
             homeSts, false, stats, emptyList(), false, {}, { _, _ -> }, {}, {}) } } }
     @Test fun r15d_home_in_malayalam() { Lang.code = "ml"; try { shot("r15d-home-ml", false) { Home() } } finally { Lang.code = "en" } }
     // 2.10.1 (his report, 4 Dec 2026): "Continue listening" stayed after he pressed play; the mini player had no logo
-    private fun homeWith(playing: Boolean) = Column(Modifier.fillMaxSize()) {
+    @Composable private fun homeWith(playing: Boolean) = Column(Modifier.fillMaxSize()) {
         Box(Modifier.weight(1f)) {
             HomeTab(listOf(Collection("malayalam", "Malayalam", "", "", emptyList())), "malayalam", homeSts, false, stats,
                 listOf(Recent.Item(homeSts[1], "Malayalam", 1L)), playing, {}, { _, _ -> }, {}, {}) }
