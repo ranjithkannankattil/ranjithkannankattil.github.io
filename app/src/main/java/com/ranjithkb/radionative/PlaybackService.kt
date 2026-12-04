@@ -147,6 +147,29 @@ class PlaybackService : MediaLibraryService() {
         super.onUpdateNotification(session, startInForegroundRequired || ringing)
     private var focusJob: kotlinx.coroutines.Job? = null
 
+    // His report (4 Dec 2026): "when audio comes back after a call it's scratchy for a couple of secs". Android hands the
+    // sound back the moment the call ends, while the phone (and a Bluetooth headset or car, which used the call's
+    // low-quality link) is still switching back to music. So the radio stays silent until the phone is out of call
+    // mode, waits a moment more, then fades in over about a second. Not during an alarm (it has its own fade).
+    private var wasSuppressed = false
+    private var returnJob: kotlinx.coroutines.Job? = null
+    private fun softReturn() {
+        if (ringing || System.currentTimeMillis() < alarmUntil) return
+        val am = getSystemService(android.media.AudioManager::class.java)
+        returnJob?.cancel()
+        player.volume = 0f
+        returnJob = scope.launch {
+            try {
+                val t0 = System.currentTimeMillis()
+                while (am != null && am.mode != android.media.AudioManager.MODE_NORMAL && System.currentTimeMillis() - t0 < 6_000)
+                    kotlinx.coroutines.delay(100)
+                kotlinx.coroutines.delay(SoftReturn.SETTLE_MS)
+                PlayLog.note(this@PlaybackService, "sound back after a call or another app: fading in")
+                for (i in 1..SoftReturn.STEPS) { player.volume = SoftReturn.level(i); kotlinx.coroutines.delay(SoftReturn.STEP_MS) }
+            } finally { if (!ringing && System.currentTimeMillis() >= alarmUntil) player.volume = 1f }
+        }
+    }
+
     override fun onCreate() {
         super.onCreate()
         Crash.install(this); CarArt.init(this); DataUse.init(this); DataSaver.refresh(this); EvenVolume.load(this)
@@ -208,7 +231,7 @@ class PlaybackService : MediaLibraryService() {
                     }
                     return
                 }
-                stopTone(); giveUpReconnect()
+                stopTone(); giveUpReconnect(); returnJob?.cancel()
                 if (ringing) stopRing(pause = false)
                 if (System.currentTimeMillis() > alarmUntil) player.volume = 1f
                 // another app (a video, a game) took the sound for good: start again once it's quiet, if allowed
@@ -218,6 +241,8 @@ class PlaybackService : MediaLibraryService() {
             // briefly takes the sound, and every volume change, so the play log shows what happened
             override fun onPlaybackSuppressionReasonChanged(reason: Int) {
                 EvenVolume.hold(if (reason == Player.PLAYBACK_SUPPRESSION_REASON_NONE) 3_000 else 60_000)
+                if (reason != Player.PLAYBACK_SUPPRESSION_REASON_NONE) wasSuppressed = true
+                else if (wasSuppressed) { wasSuppressed = false; softReturn() }
                 PlayLog.note(this@PlaybackService, if (reason == Player.PLAYBACK_SUPPRESSION_REASON_NONE) "sound back from another app"
                     else "another app took the sound for a moment (reason $reason)")
             }
@@ -806,4 +831,12 @@ class PlaybackService : MediaLibraryService() {
         session.release(); player.release()
         super.onDestroy()
     }
+}
+
+/** The fade after a call (pure, for the logic tests): quiet at first, full volume after STEPS steps. */
+object SoftReturn {
+    const val SETTLE_MS = 700L
+    const val STEPS = 10
+    const val STEP_MS = 100L
+    fun level(step: Int): Float { val x = (step.toFloat() / STEPS).coerceIn(0f, 1f); return x * x }
 }

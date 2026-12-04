@@ -650,4 +650,27 @@ class DeviceTest {
             assertTrue("and taken back", Hearts.setChecked(ctx, key, false))
         }
     }
+
+    // His report (4 Dec 2026): after a call the sound was scratchy for a couple of seconds. Now the radio stays silent
+    // while the phone is still in call mode, then fades in.
+    @Test fun t36_after_a_call_it_waits_for_the_phone_then_fades_in() {
+        playSomething()
+        val am = ctx.getSystemService(AudioManager::class.java)
+        val call = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT)
+            .setAudioAttributes(AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_VOICE_COMMUNICATION)
+                .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build())
+            .setOnAudioFocusChangeListener { }.build()
+        try {
+            am.mode = AudioManager.MODE_IN_COMMUNICATION
+            assertEquals(AudioManager.AUDIOFOCUS_REQUEST_GRANTED, am.requestAudioFocus(call))
+            Thread.sleep(4_000)
+            am.abandonAudioFocusRequest(call)              // the call app lets go while the phone is still in call mode
+            Thread.sleep(2_000)
+            log("still in call mode: volume " + main { b.volume })
+            assertTrue("silent while the phone is still in call mode", main { b.volume } < 0.01f)
+            am.mode = AudioManager.MODE_NORMAL
+            assertTrue("fades back to full", waitFor(5_000, "fade in") { main { b.volume } > 0.99f })
+            assertTrue("still playing", main { b.isPlaying })
+        } finally { am.mode = AudioManager.MODE_NORMAL; am.abandonAudioFocusRequest(call) }
+    }
 }

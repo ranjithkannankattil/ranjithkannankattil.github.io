@@ -810,4 +810,10 @@ class LogicTest {
         assertTrue("…and again after 4", Live.due("a", Live.EVERY_MS, "a", 0))
         assertEquals("", Hearts.label(0)); assertEquals("♥ 12", Hearts.label(12))
     }
+
+    @Test fun fade_after_a_call_starts_quiet_and_ends_full() {
+        assertTrue(SoftReturn.level(1) < 0.05f)
+        assertEquals(1f, SoftReturn.level(SoftReturn.STEPS), 0.0001f)
+        for (i in 1 until SoftReturn.STEPS) assertTrue(SoftReturn.level(i) < SoftReturn.level(i + 1))
+    }
 }
