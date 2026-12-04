@@ -277,8 +277,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "airkannur",
@@ -370,8 +369,7 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/radioculive/stream"
     ],
-    "added": "2026-11-22",
-    "offline": true
+    "added": "2026-11-22"
   },
   {
     "id": "enteradio",
@@ -1541,4 +1539,4 @@ window.STATIONS = [
     "added": "2026-11-17"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T17:59Z";

@@ -94,14 +94,12 @@
     "malayalam:keralafm": 92,
     "malayalam:mazhavilfm": 92,
     "malayalam:menorahradio": 92,
-    "malayalam:myradio90fm": 1,
     "malayalam:njanmalayalibhakthi": 92,
     "malayalam:omrradio": 92,
     "malayalam:quranradiomalayalam": 92,
     "malayalam:radioangelos": 92,
     "malayalam:radioayyappa": 92,
     "malayalam:radiocafe": 92,
-    "malayalam:radiocu": 1,
     "malayalam:radiokerala": 37,
     "malayalam:radiolalsalam": 92,
     "malayalam:radiolemonbengaluru": 47,
@@ -1555,16 +1553,6 @@
     "fails": 77,
     "last_reason": "HTTP 404, 16 bytes",
     "since": "2026-10-29"
-  },
-  "https://cast1.my-control-panel.com/proxy/myradio90fm/stream": {
-    "fails": 1,
-    "last_reason": "HTTP 200, 12288 bytes",
-    "since": "2026-12-04"
-  },
-  "https://cast1.my-control-panel.com/proxy/radioculive/stream": {
-    "fails": 1,
-    "last_reason": "HTTP 200, 8360 bytes",
-    "since": "2026-12-04"
   },
   "https://cast3.asurahosting.com/proxy/myfriend/stream": {
     "fails": 50,
