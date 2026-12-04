@@ -207,7 +207,9 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "24-breaking-live",
@@ -1701,7 +1703,10 @@ window.STATIONS = [
     "streams": [
       "https://c3.auracast.net:8020/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "93-radio",
@@ -1710,7 +1715,10 @@ window.STATIONS = [
     "streams": [
       "https://93problems.com/api/radio/news-uk/stream.aac"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "prodj",
@@ -1719,7 +1727,37 @@ window.STATIONS = [
     "streams": [
       "https://live.prodjradio.net:8000/?type=http&nocache=1489587513"
     ],
+    "added": "2026-12-04",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "radio-metal",
+    "name": "Radio Metal",
+    "category": "music",
+    "streams": [
+      "https://listen7.myradio24.com/radiometal"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-felichita",
+    "name": "Radio Felichita Рай на двоих",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/sb0v1ne2w7zuv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-kmusic-megahit",
+    "name": "Radio KMusic MEGAHIT",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/znxobui4izduv"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

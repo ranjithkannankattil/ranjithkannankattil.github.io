@@ -547,7 +547,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      97
+      96
     ]
   },
   {
@@ -726,7 +726,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -904,7 +904,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.funradio.sk:8000/xmas128.mp3"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

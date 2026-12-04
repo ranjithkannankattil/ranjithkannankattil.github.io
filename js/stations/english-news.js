@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -890,10 +890,7 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net:80/VOB929"
     ],
     "added": "2026-10-31",
-    "where": "Barbados",
-    "br": [
-      48
-    ]
+    "where": "Barbados"
   },
   {
     "id": "arirang-radio",
@@ -1894,4 +1891,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

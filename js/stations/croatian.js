@@ -100,7 +100,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/yetzdv442k8uv"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -1209,9 +1209,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1256,7 +1254,10 @@ window.STATIONS = [
     "streams": [
       "https://azuracast.novi-net.net/radio/8020/radio1.aac"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-cvoksi",
@@ -1265,7 +1266,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/k5a6yoyw6eltv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-donji-miholjac",
@@ -1274,7 +1278,37 @@ window.STATIONS = [
     "streams": [
       "https://s8.iqstreaming.com:8032/stream"
     ],
+    "added": "2026-12-04",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "radio-bobovac",
+    "name": "Radio Bobovac",
+    "category": "music",
+    "streams": [
+      "https://sonicpanel.vmakerhost.com/8027/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-dee",
+    "name": "Radio Dee",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/7wbvyq20qg0uv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-gospic",
+    "name": "Radio Gospić",
+    "category": "music",
+    "streams": [
+      "https://sonic.brzioblak.eu/8002/stream"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

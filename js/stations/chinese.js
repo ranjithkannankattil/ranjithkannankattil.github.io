@@ -66,7 +66,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/4915/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-6",
@@ -139,8 +141,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://play-radio-stream3.hndt.com/now/WUBA5hW2/chunklist.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "station-10",
@@ -187,7 +188,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/4938/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-14",
@@ -234,9 +237,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/20500215/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-17",
@@ -435,7 +436,9 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/5022308/64k.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "101-fm101-7",
@@ -445,7 +448,9 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/274/64k.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "ufm-100-3-radio",
@@ -622,7 +627,8 @@ window.STATIONS = [
     "streams": [
       "https://live.fm891.net/192k.aac"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "offline": true
   },
   {
     "id": "station-31",
@@ -673,7 +679,10 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/273/64k.mp3"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      64
+    ]
   },
   {
     "id": "voa-macau",
@@ -781,7 +790,10 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/1672/64k.mp3"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      64
+    ]
   },
   {
     "id": "anison",
@@ -851,7 +863,9 @@ window.STATIONS = [
       "https://lhttp.qtfm.cn/live/333/64k.mp3"
     ],
     "added": "2026-10-30",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "asiafm-hdhttps",
@@ -1248,7 +1262,9 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/1270/64k.mp3"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "neuro-21-station",
@@ -1584,4 +1600,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

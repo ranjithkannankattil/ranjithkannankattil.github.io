@@ -523,7 +523,10 @@ window.STATIONS = [
     "streams": [
       "https://az10.yesstreaming.net:8060/radio.mp3"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      320
+    ]
   },
   {
     "id": "89-5",
@@ -836,7 +839,10 @@ window.STATIONS = [
     "streams": [
       "https://az10.yesstreaming.net/radio/8060/radio.mp3"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      320
+    ]
   },
   {
     "id": "ert3-102-fm",
@@ -1674,7 +1680,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -1750,4 +1756,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

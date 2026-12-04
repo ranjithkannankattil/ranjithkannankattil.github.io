@@ -141,7 +141,9 @@ window.STATIONS = [
     "streams": [
       "https://cast1.asurahosting.com/proxy/betradio/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-bosanski-brod",
@@ -556,9 +558,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -681,4 +681,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

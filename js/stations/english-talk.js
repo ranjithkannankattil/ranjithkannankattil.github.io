@@ -330,10 +330,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/otr"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      64
-    ]
+    "where": "US"
   },
   {
     "id": "walm-2-hd",
@@ -657,9 +654,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "where": "The Philippines",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "kogo-am-600",
@@ -861,7 +856,10 @@ window.STATIONS = [
       "https://s2.radio.co/sf25229e16/listen"
     ],
     "added": "2026-10-28",
-    "where": "UK"
+    "where": "UK",
+    "br": [
+      320
+    ]
   },
   {
     "id": "mbc-radio-mauritius",
@@ -901,10 +899,7 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net:80/VOB929"
     ],
     "added": "2026-10-29",
-    "where": "Barbados",
-    "br": [
-      48
-    ]
+    "where": "Barbados"
   },
   {
     "id": "dublin-s-98fm",
@@ -1005,7 +1000,10 @@ window.STATIONS = [
       "https://s2.radio.co/s572ad25f7/listen"
     ],
     "added": "2026-10-31",
-    "where": "US"
+    "where": "US",
+    "br": [
+      128
+    ]
   },
   {
     "id": "sexfm",
@@ -1039,7 +1037,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "where": "Nigeria",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "bfm-89-9-malaysia",
@@ -1601,10 +1600,7 @@ window.STATIONS = [
       "https://ice42.securenetsystems.net/TAMBRIN"
     ],
     "added": "2026-11-07",
-    "where": "Trinidad And Tobago",
-    "br": [
-      32
-    ]
+    "where": "Trinidad And Tobago"
   },
   {
     "id": "ghana-waves-radio",
@@ -1741,7 +1737,10 @@ window.STATIONS = [
       "https://s2.radio.co/sf03a6a4b2/listen"
     ],
     "added": "2026-11-09",
-    "where": "US"
+    "where": "US",
+    "br": [
+      128
+    ]
   },
   {
     "id": "talk-radio-europe",
@@ -1867,4 +1866,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

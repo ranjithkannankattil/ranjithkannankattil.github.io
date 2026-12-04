@@ -201,6 +201,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s2.radio.co:80/s9ecef4f68/listen"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -211,7 +214,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      66
+      68
     ]
   },
   {
@@ -743,10 +746,7 @@ window.STATIONS = [
     "streams": [
       "https://ice42.securenetsystems.net/HRN"
     ],
-    "added": "2026-10-26",
-    "br": [
-      32
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "metro-95-1",
@@ -1180,7 +1180,10 @@ window.STATIONS = [
     "streams": [
       "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "tropical-100-mix",
@@ -1754,4 +1757,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

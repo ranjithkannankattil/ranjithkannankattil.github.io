@@ -123,9 +123,7 @@ window.STATIONS = [
     "streams": [
       "https://stream-288.surfernetwork.com/g1pmt17nz9duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnMXBtdDE3bno5ZHV2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJMaXZRVVVnMVJBNllJVm1CMzZweXlRIiwiaWF0IjoxNzgxNjc4NzM0LCJleHAiOjE3ODE2Nzg3OTR9.5G1wZmONFqXySurSj1Oj6_UtSmcJMwlc6JJy2oL7fX8"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "rage-music-philippines",
@@ -291,7 +289,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      74
+      78
     ]
   },
   {
@@ -509,10 +507,7 @@ window.STATIONS = [
       "https://stream-13.zeno.fm/g1pmt17nz9duv"
     ],
     "added": "2026-10-23",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "89-7-manila-zounds",
@@ -1031,7 +1026,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.hornhost.com/8084/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
   },
   {
     "id": "88-9-ofw-cool-radio",
@@ -1040,7 +1038,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.hornhost.com/8066/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "88-9-nc-fm",
@@ -1049,7 +1050,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.hornhost.com/8098/stream"
     ],
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "93-2-wrpp-fm",
+    "name": "93.2 WRPP FM",
+    "category": "music",
+    "streams": [
+      "https://stream3.hornhost.com/8024/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "raudio-bai-fm",
+    "name": "Raudio Bai FM",
+    "category": "music",
+    "streams": [
+      "https://usa8.fastcast4u.com/proxy/kokici5956?mp=%2Fstream&type=.aac"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "cmp-indie-radio",
+    "name": "CMP Indie Radio",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/119053/stream/158503"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

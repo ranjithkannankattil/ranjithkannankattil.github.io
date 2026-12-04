@@ -64,7 +64,9 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "badrock-hard-heavy",
@@ -676,7 +678,9 @@ window.STATIONS = [
       "https://radio.jump.bg/proxy/stanimi1/radioRETRO"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-9",
@@ -687,7 +691,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      70
+      71
     ]
   },
   {
@@ -1204,7 +1208,10 @@ window.STATIONS = [
     "streams": [
       "https://play.global.audio/nrj.aac"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      48
+    ]
   },
   {
     "id": "radio-energy-nrj-bulgaria",
@@ -1213,7 +1220,10 @@ window.STATIONS = [
     "streams": [
       "https://29003.live.streamtheworld.com/RADIO_ENERGYAAC_L.aac?dist=WEBSITEBG&dist=DESKTOP"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      48
+    ]
   },
   {
     "id": "avto-radio",
@@ -1222,7 +1232,37 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-fresh",
+    "name": "Radio Fresh!",
+    "category": "music",
+    "streams": [
+      "https://streamer.atlantis.bg:8443/fresh"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-maxx-fm-bulgaria",
+    "name": "Radio Maxx FM Bulgaria",
+    "category": "music",
+    "streams": [
+      "https://play.radiomaxxfm.com/maxx-lo"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-nova-101-7",
+    "name": "Radio Nova 101.7",
+    "category": "music",
+    "streams": [
+      "https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

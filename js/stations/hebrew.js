@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      146
+      147
     ]
   },
   {
@@ -570,10 +570,7 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23",
-    "br": [
-      32
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "kol-radio",
@@ -620,7 +617,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      112
+      96
     ]
   },
   {
@@ -716,7 +713,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      96
+      24
     ]
   },
   {
@@ -786,7 +783,10 @@ window.STATIONS = [
     "streams": [
       "https://myradio24.org/25715"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "paristelavivmusicwebradiostation",
@@ -795,7 +795,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/37085/stream/73406"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-2000",
@@ -804,7 +807,37 @@ window.STATIONS = [
     "streams": [
       "https://cdn.cybercdn.live/Radio2000/MP3/icecast.audio"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-kol-hashfela-1036fm",
+    "name": "Radio kol Hashfela 1036FM",
+    "category": "music",
+    "streams": [
+      "https://radio.streamgates.net/stream/1036kh"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-mahut-hahaim",
+    "name": "Radio Mahut HaHaim",
+    "category": "music",
+    "streams": [
+      "https://eol-live.cdnwiz.com/eol/eolsite/icecast.audio"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-mania",
+    "name": "Radio Mania",
+    "category": "music",
+    "streams": [
+      "https://cast.ereznet.co.il/radio/8030/radio.mp3"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

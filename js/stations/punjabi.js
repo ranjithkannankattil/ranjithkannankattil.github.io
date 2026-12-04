@@ -65,7 +65,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      74
+      78
     ]
   },
   {
@@ -96,9 +96,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice9.securenetsystems.net/CIRVFM"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -129,9 +126,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice24.securenetsystems.net/CKYE"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -140,9 +134,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -217,9 +208,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice66.securenetsystems.net/CIRF"
-    ],
-    "br": [
-      48
     ]
   },
   {
@@ -334,10 +322,7 @@ window.STATIONS = [
     "streams": [
       "https://ice24.securenetsystems.net/CKYE?playSessionID=FEC6C3A5-AAAF-839F-F4F9CC684849AEA6"
     ],
-    "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "live-gurbani-sri-darbar-sahib-sgpc",
@@ -418,10 +403,7 @@ window.STATIONS = [
     "streams": [
       "https://s8.voscast.com/cdn/?k=67baed255b875&m=;stream1740303687963/1"
     ],
-    "added": "2026-10-24",
-    "br": [
-      32
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "translation-of-the-quran-in-punjabi",
@@ -448,4 +430,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

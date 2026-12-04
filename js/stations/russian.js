@@ -517,7 +517,8 @@ window.STATIONS = [
     "streams": [
       "https://solovievfm.hostingradio.ru/solovievfm128.aacp"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "offline": true
   },
   {
     "id": "caspian-business-radio-boss",
@@ -528,7 +529,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -681,7 +682,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      256
     ]
   },
   {
@@ -749,7 +750,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-ultra",
@@ -843,9 +846,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "russian-chinese-music-radio",
@@ -1233,9 +1234,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/161"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-36",
@@ -1571,7 +1570,8 @@ window.STATIONS = [
     "streams": [
       "https://solovievfm.hostingradio.ru/solovievfm32.aacp"
     ],
-    "added": "2026-11-07"
+    "added": "2026-11-07",
+    "offline": true
   },
   {
     "id": "russian-rock-amg-radio",
@@ -1698,4 +1698,4 @@ window.STATIONS = [
     "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

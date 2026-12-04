@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -130,9 +130,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      165
-    ],
-    "offline": true
+      170
+    ]
   },
   {
     "id": "m80-radio-ballads",
@@ -164,7 +163,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -257,7 +256,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -280,8 +279,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      172,
-      172
+      174,
+      174
     ]
   },
   {
@@ -313,9 +312,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
-    "br": [
-      183
-    ]
+    "offline": true
   },
   {
     "id": "cidade-fm-2",
@@ -325,7 +322,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -381,7 +378,7 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR"
     ],
     "br": [
-      259,
+      260,
       262
     ]
   },
@@ -460,7 +457,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -472,9 +469,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      189
-    ],
-    "offline": true
+      179
+    ]
   },
   {
     "id": "antena-1-acores-portugal",
@@ -485,7 +481,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      192
+      177
     ]
   },
   {
@@ -569,7 +565,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      166
+      165
     ]
   },
   {
@@ -641,7 +637,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -749,7 +745,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -771,7 +767,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -783,7 +779,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -852,7 +848,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -912,7 +908,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -960,7 +956,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -996,7 +992,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      40
+      112
     ]
   },
   {
@@ -1164,7 +1160,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1210,7 +1206,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s0ddea4a53/listen"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "gongas-radio",
@@ -1245,7 +1244,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1355,7 +1354,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      160
+      256
     ]
   },
   {
@@ -1448,7 +1447,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      168
+      170
     ]
   },
   {
@@ -1458,7 +1457,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sf5c3ab01d/listen"
     ],
-    "added": "2026-11-05"
+    "added": "2026-11-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "jovembsk-dance",
@@ -1595,9 +1597,8 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      169
-    ],
-    "offline": true
+      173
+    ]
   },
   {
     "id": "radio-quantica",
@@ -1644,7 +1645,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1768,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

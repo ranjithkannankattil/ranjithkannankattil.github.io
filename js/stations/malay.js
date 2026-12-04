@@ -367,7 +367,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioannurmainj.my/proxy/radioannur/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
   },
   {
     "id": "raaga-fm-90-s-hits",
@@ -376,7 +379,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.rcs.revma.com/1ut6qwtbv4uvv/hls.m3u8"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      22
+    ]
   },
   {
     "id": "india-beat",
@@ -385,7 +391,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.rcs.revma.com/hrcdg9ubv4uvv/hls.m3u8"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      22
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

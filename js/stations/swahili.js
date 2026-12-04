@@ -610,7 +610,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/bbecse7al2ruv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "family-radio-316",
@@ -619,7 +622,10 @@ window.STATIONS = [
     "streams": [
       "https://uksoutha.streaming.broadcast.radio/familyradio"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "capital-fm-kenya",
@@ -628,7 +634,37 @@ window.STATIONS = [
     "streams": [
       "https://capitalfm-atunwadigital.streamguys1.com/capitalfm"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-kicheko-live",
+    "name": "Radio Kicheko Live",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/hg18dkfn1v8uv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-maria",
+    "name": "Radio Maria",
+    "category": "music",
+    "streams": [
+      "https://dreamsiteradiocp2.com/proxy/rmtanzania2?mp=%2Fstream%3Fver%3D679444"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-daima",
+    "name": "Radio Daima",
+    "category": "music",
+    "streams": [
+      "https://stream.radiojar.com/gdd5qhmrg48uv"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

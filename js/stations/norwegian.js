@@ -45,7 +45,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h"
     ],
     "br": [
-      159
+      158
     ]
   },
   {
@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      192
+      191
     ]
   },
   {
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      63
+      64
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -250,7 +250,7 @@ window.STATIONS = [
       "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
     ],
     "br": [
-      159,
+      158,
       192
     ]
   },
@@ -383,7 +383,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h"
     ],
     "br": [
-      158
+      159
     ]
   },
   {
@@ -506,7 +506,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      158
+      159
     ]
   },
   {
@@ -554,7 +554,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-15",
     "br": [
-      159
+      158
     ]
   },
   {
@@ -780,7 +780,10 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/nrk_radio_p1_hedmark_og_oppland_mp3_h"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
   },
   {
     "id": "nrk-p1-trndelag",
@@ -789,7 +792,10 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/nrk_radio_p1_trondelag_mp3_h"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
   },
   {
     "id": "sterdalsradioen",
@@ -798,7 +804,37 @@ window.STATIONS = [
     "streams": [
       "https://lyd.radioene.no/osterdal.mp3"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-kongsvinger",
+    "name": "Radio Kongsvinger",
+    "category": "music",
+    "streams": [
+      "https://lyd.radioene.no/kongsvinger.mp3"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-3",
+    "name": "Radio 3",
+    "category": "music",
+    "streams": [
+      "https://stream.radio3.no/Radio3Bodo128"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-3-16",
+    "name": "Radio 3,16",
+    "category": "music",
+    "streams": [
+      "https://streaming.radio.co/se326fb378/listen"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

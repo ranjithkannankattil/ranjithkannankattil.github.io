@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1263
+      1248
     ]
   },
   {
@@ -668,7 +668,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      64
+      256
     ]
   },
   {
@@ -889,7 +889,9 @@ window.STATIONS = [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-gambaru",
@@ -1185,7 +1187,10 @@ window.STATIONS = [
     "streams": [
       "https://shonanbeachfm.out.airtime.pro/shonanbeachfm_a"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "rcv-fm",
@@ -1194,7 +1199,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.rcvfm.fr:8000/rcv32k.aac"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      32
+    ]
   },
   {
     "id": "tactac",
@@ -1203,7 +1211,19 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/692dbdr067zuv"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "j-side-radio-chill",
+    "name": "J-side Radio Chill",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/gh0tatii7kitv"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

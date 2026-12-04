@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      128
+      280
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      112
+      172
     ]
   },
   {
@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      88
+      98
     ]
   },
   {
@@ -313,7 +313,7 @@ window.STATIONS = [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
     ],
     "br": [
-      208
+      164
     ]
   },
   {
@@ -434,7 +434,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      312
+      288
     ]
   },
   {
@@ -467,7 +467,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sfbf5f5b85/listen"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      192
+    ]
   },
   {
     "id": "bananradion",
@@ -523,7 +526,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      114
+      102
     ]
   },
   {
@@ -616,7 +619,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      112
+      96
     ]
   },
   {
@@ -911,7 +914,10 @@ window.STATIONS = [
     "streams": [
       "https://stream3.themediasite.co.uk:8030/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-bohuslan",
@@ -920,7 +926,10 @@ window.STATIONS = [
     "streams": [
       "https://rb.enson.se/rb1"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
   },
   {
     "id": "pirate-rock",
@@ -929,7 +938,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.piraterock.se:8100/webradio"
     ],
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "radio-gbg-laganini",
+    "name": "Radio Gbg LAGANINI",
+    "category": "music",
+    "streams": [
+      "https://stream.radiogbg.se:8050/relay3"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-gbg-narodna",
+    "name": "Radio Gbg NARODNA",
+    "category": "music",
+    "streams": [
+      "https://stream.radiogbg.se:8050/relay2"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-gbg-zabavna",
+    "name": "Radio Gbg ZABAVNA",
+    "category": "music",
+    "streams": [
+      "https://stream.radiogbg.se:8050/relay"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

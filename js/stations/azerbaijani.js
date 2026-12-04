@@ -43,7 +43,7 @@ window.STATIONS = [
       "https://myradio24.org/bosscomaz"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      3500
+      4380
     ]
   },
   {
@@ -229,7 +229,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2400
+      2011
     ]
   },
   {
@@ -300,9 +300,7 @@ window.STATIONS = [
       "https://stream.surfernetwork.com/rxzd8t0l1ivvv"
     ],
     "added": "2026-11-24",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "day-az-radio",
@@ -410,4 +408,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

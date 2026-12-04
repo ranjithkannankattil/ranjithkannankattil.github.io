@@ -151,9 +151,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice8.securenetsystems.net/SGTRADIO"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -335,10 +332,7 @@ window.STATIONS = [
     "streams": [
       "https://ice24.securenetsystems.net/CKYE"
     ],
-    "added": "2026-10-23",
-    "br": [
-      32
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "radio-mirpur",
@@ -392,10 +386,7 @@ window.STATIONS = [
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
     ],
-    "added": "2026-11-13",
-    "br": [
-      32
-    ]
+    "added": "2026-11-13"
   },
   {
     "id": "friendchatzone-radio",
@@ -513,9 +504,7 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "dostii4ever-fm",
@@ -560,7 +549,10 @@ window.STATIONS = [
     "streams": [
       "https://whmsonic.radio.gov.pk:7004/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
   },
   {
     "id": "fm-101",
@@ -569,7 +561,10 @@ window.STATIONS = [
     "streams": [
       "https://whmsonic.radio.gov.pk:7008/stream?type=http&nocache=12"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "liberty-beats-radio",
@@ -578,7 +573,10 @@ window.STATIONS = [
     "streams": [
       "https://cast5.my-control-panel.com/proxy/libertybeats/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

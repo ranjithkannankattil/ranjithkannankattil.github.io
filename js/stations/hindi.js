@@ -553,7 +553,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/se5e166e2f/listen#.mp3"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      96
+    ]
   },
   {
     "id": "mixify-hindi-hits",
@@ -696,7 +699,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -886,10 +889,7 @@ window.STATIONS = [
     "streams": [
       "https://ice6.securenetsystems.net/INTRADIO?type=.mp3"
     ],
-    "added": "2026-10-28",
-    "br": [
-      32
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "hits-fm-91-2",
@@ -960,7 +960,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1349,7 +1349,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s44bb88930/listen#.mp3?ver=997168"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-bula-masti",
@@ -1721,10 +1724,7 @@ window.STATIONS = [
     "streams": [
       "https://ice66.securenetsystems.net/TAJ"
     ],
-    "added": "2026-11-09",
-    "br": [
-      32
-    ]
+    "added": "2026-11-09"
   },
   {
     "id": "hindvani-fm",
@@ -1760,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

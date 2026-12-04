@@ -231,7 +231,10 @@ window.STATIONS = [
     "streams": [
       "https://23613.live.streamtheworld.com/UKHOZIFMAAC.aac"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      48
+    ]
   },
   {
     "id": "mbhashe-fm",
@@ -240,7 +243,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zenolive.com/u5hrk66sxxquv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      112
+    ]
   },
   {
     "id": "moutse-community",
@@ -249,7 +255,37 @@ window.STATIONS = [
     "streams": [
       "https://zas7.ndx.co.za:8042/stream"
     ],
+    "added": "2026-12-04",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "umsinga-fm",
+    "name": "Umsinga FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/sact73uquzzuv"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "vibe-fm",
+    "name": "Vibe FM",
+    "category": "music",
+    "streams": [
+      "https://zas3.ndx.co.za:8016/stream"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "bay-fm",
+    "name": "Bay FM",
+    "category": "music",
+    "streams": [
+      "https://zas7.ndx.co.za:8032/stream"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

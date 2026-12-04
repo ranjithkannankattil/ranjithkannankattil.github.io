@@ -660,7 +660,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s8e5dffe5e/listen"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      320
+    ]
   },
   {
     "id": "altafulla-radio",
@@ -1074,7 +1077,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radio24andorra.com/8020/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-4-rne",
@@ -1092,7 +1098,37 @@ window.STATIONS = [
     "streams": [
       "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MENORCAAAC.m3u8"
     ],
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-granollers",
+    "name": "Ràdio Granollers",
+    "category": "music",
+    "streams": [
+      "https://relay.stream.enacast-cloud.com:30324/radiogranollersHD.mp3"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-montblanc",
+    "name": "Ràdio Montblanc",
+    "category": "music",
+    "streams": [
+      "https://relay.stream.enacast-cloud.com:40045/radiomontblanc128.mp3"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-caldes",
+    "name": "Ràdio Caldes",
+    "category": "music",
+    "streams": [
+      "https://relay.stream.enacast-cloud.com:40062/radiocaldes128.mp3"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";

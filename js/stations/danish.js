@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -543,7 +543,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -709,7 +709,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s6f04f551c/listen"
     ],
-    "added": "2026-11-29"
+    "added": "2026-11-29",
+    "br": [
+      128
+    ]
   },
   {
     "id": "classic-80s-rock",
@@ -814,7 +817,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s8367afdd8/listen"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "go-nova-i-dgndrift",
@@ -825,7 +831,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -895,7 +901,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/popfm90_prem_aac"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-dexter",
@@ -904,7 +913,10 @@ window.STATIONS = [
     "streams": [
       "https://stream-14.aiir.com/2wk6lwqi4aevv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-faaborg-classic-24-7",
@@ -913,7 +925,37 @@ window.STATIONS = [
     "streams": [
       "https://solid41.streamupsolutions.com/proxy/wrchdupm?mp=%2F%3Btype%3Dmp3"
     ],
+    "added": "2026-12-04",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "radio-100-premium",
+    "name": "Radio 100 - Premium",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/radio100-premium_96.aac"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-soft",
+    "name": "Radio Soft",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/radiosoft_dk_mp3"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "radio-10fm",
+    "name": "Radio 10FM",
+    "category": "music",
+    "streams": [
+      "https://stream.radio10fm.dk/stream"
+    ],
     "added": "2026-12-04"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T13:16Z";
+window.STATIONS_CHECKED = "2026-12-04T22:10Z";
