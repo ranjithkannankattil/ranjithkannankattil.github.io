@@ -624,7 +624,7 @@ fun SortSheet(current: String, onPick: (String) -> Unit, close: () -> Unit, pick
         Column(Modifier.padding(start = Pad, end = Pad, bottom = 24.dp)) {
             Label(t("Sort stations"), Soft, 10, Modifier.padding(bottom = 6.dp))
             listOf((if (picks) "Velvet's order" else "Usual order") to (if (picks) "The hand-picked order" else "As the stations are listed"), "A–Z" to "By name",
-                "Most heard" to "Hours listened by everyone, since the start", "Top rated" to "Average stars, from 3 ratings up",
+                "Most heard" to "Hours listened by everyone, since the start", "Most loved" to "In the most listeners' favourites",
                 "Lightest first" to "Least data an hour first (good for Data saver)").forEachIndexed { i, (en, de) ->
                 val t = Lang.tr(en); val d = Lang.tr(de)
                 val id = SORTS[i].first; val on = id == current
