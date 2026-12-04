@@ -631,4 +631,23 @@ class DeviceTest {
                 ctx.getSystemService(android.app.LocaleManager::class.java).applicationLocales.get(0)?.language)
         } finally { Lang.set(ctx, "en"); Lang.applyToPhone(ctx); sc.close() }
     }
+
+    /** 2.10: "listening now" and hearts really reach the shared database and come back (the live service, not a
+     *  copy). The test station's records are removed again at the end. */
+    @Test fun t35_listening_now_and_hearts_reach_the_database() {
+        val key = "malayalam:zz-ci-test"
+        kotlinx.coroutines.runBlocking {
+            Live.beat(ctx, key)
+            var n = 0
+            for (i in 0 until 10) { n = Live.countsFresh()[key] ?: 0; if (n > 0) break; Thread.sleep(1500) }
+            log("listening now for the test station: $n")
+            assertTrue("this phone counts as listening", n >= 1)
+            Live.stop(ctx)
+            var gone = false
+            for (i in 0 until 10) { gone = (Live.countsFresh()[key] ?: 0) == 0; if (gone) break; Thread.sleep(1500) }
+            assertTrue("stopping takes it away", gone)
+            assertTrue("a heart is saved", Hearts.setChecked(ctx, key, true))
+            assertTrue("and taken back", Hearts.setChecked(ctx, key, false))
+        }
+    }
 }

@@ -122,7 +122,10 @@ internal object Shared {
 object Hearts {
     private fun p(ctx: Context) = ctx.getSharedPreferences("hearts", Context.MODE_PRIVATE)
 
-    suspend fun set(ctx: Context, stationKey: String, on: Boolean) = withContext(Dispatchers.IO) {
+    suspend fun set(ctx: Context, stationKey: String, on: Boolean) { setChecked(ctx, stationKey, on) }
+
+    /** true when the database took it. */
+    internal suspend fun setChecked(ctx: Context, stationKey: String, on: Boolean): Boolean = withContext(Dispatchers.IO) {
         try {
             val (uid, tok) = Ratings.anon(ctx)
             val name = "${Shared.BASE}/hearts/${Shared.docKey(stationKey)}/fans/$uid"
@@ -130,7 +133,8 @@ object Hearts {
                     .put("updateTransforms", Shared.stamp("ts"))
                 else JSONObject().put("delete", name)
             Shared.commit(tok, JSONArray().put(w))
-        } catch (e: Exception) { }
+            true
+        } catch (e: Exception) { android.util.Log.w("VELVET-HEARTS", "heart not saved: ${e.message}"); false }
     }
 
     /** Once per phone: the favourites you already had count too. */
@@ -175,7 +179,7 @@ object Live {
                 .put("fields", JSONObject().put("key", JSONObject().put("stringValue", Shared.docKey(stationKey)))))
                 .put("updateTransforms", Shared.stamp("ts"))))
             lastKey = stationKey; lastAt = now
-        } catch (e: Exception) { }
+        } catch (e: Exception) { android.util.Log.w("VELVET-LIVE", "not sent: ${e.message}") }
     }
 
     suspend fun stop(ctx: Context) = withContext(Dispatchers.IO) {
@@ -188,6 +192,9 @@ object Live {
     }
 
     @Volatile private var cache: Pair<Long, Map<String, Int>>? = null
+
+    /** The same without the one-minute memory (checks). */
+    internal suspend fun countsFresh(): Map<String, Int> { cache = null; return counts() }
 
     /** How many are listening to each station right now (read at most once a minute). */
     suspend fun counts(): Map<String, Int> = withContext(Dispatchers.IO) {
