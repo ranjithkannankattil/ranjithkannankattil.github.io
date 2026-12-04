@@ -44,7 +44,7 @@
 
   // latest app release: version from the tag, bullet lines after "What's new:" as the notes
   function latest(rels) {
-    const apps = (rels || []).filter((r) => /^radio-app-v/.test(r.tag_name || "") && !r.draft);
+    const apps = (rels || []).filter((r) => /^radio-(app|velvet)-v/.test(r.tag_name || "") && !r.draft);
     apps.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
     const r = apps[0];
     if (!r) return null;
@@ -52,7 +52,7 @@
     const notes = body.split(/\r?\n/).filter((l) => /^\s*-\s+/.test(l)).map((l) => l.replace(/^\s*-\s+/, "").trim());
     const asset = (r.assets || []).find((a) => /\.apk$/i.test(a.name));
     return {
-      version: r.tag_name.replace(/^radio-app-v/, ""),
+      version: r.tag_name.replace(/^radio-(app|velvet)-v/, ""),
       date: (asset && asset.updated_at) || r.published_at,
       notes,
     };
@@ -70,7 +70,7 @@
     .then((rels) => {
       let n = 0;
       for (const rel of rels || []) {
-        if (!String(rel.tag_name || "").startsWith("radio-app-")) continue;
+        if (!String(rel.tag_name || "").match(/^radio-(app|velvet)-/)) continue;
         for (const a of rel.assets || []) if (/\.apk$/i.test(a.name)) n += a.download_count || 0;
       }
       const d = { n, info: latest(rels), t: Date.now() };
