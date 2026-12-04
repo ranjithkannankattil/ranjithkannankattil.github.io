@@ -136,12 +136,16 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   in-app note pointing to Play). The uploader (play-uploader) may release to **production** since 4 Dec 2026, so every push to
   `radio-native` now goes to production too (`PLAY_PRODUCTION=1`). **When 2.10 is approved**: merge branch `radio-web-2.10`
   into main (Radio page without ratings, Most loved, FAQ updated).
+- **2.10.1** (sent to Google 4 Dec 2026, code 2035, replacing 2.10.0 in review, with the TV opt-in and the "Android TV" line in
+  the description): station logo in the mini player and on the big player's cover (Velvet mark only without a logo), Home's
+  Continue listening hidden while playing, and after a call the radio stays silent until the phone leaves call mode, then
+  fades in (`softReturn` in PlaybackService; device test t36). **When approved**: still merge `radio-web-2.10` into main.
 - **Android TV** (on `radio-native-dev`, not released yet): `TvActivity.kt` (rows of stations for the remote, big player, always dark),
   its own LEANBACK launcher entry and banner. `tv-test.yml` drives it on an Android TV emulator (screenshots + video to branch
   `velvet-tv-results`). Play Console: Android TV form factor added by him 20 Nov 2026; TV screenshots + 1280×720 banner are on R2 at
   `radio/play/tv/` and went on the listing (run "Play store screenshots" with `tv`). He opted in to Android TV under Form factors on
-  4 Dec 2026 (Google restarted the review; TV review is separate). Still to do: mention "Android TV" in the description
-  ("Play store screenshots" workflow with tv-text; read prints the store text) — only with his yes.
+  4 Dec 2026 (Google restarted the review; TV review is separate). The "Android TV" line went into the description the same day
+  ("Play store screenshots" workflow: read prints the store text, tv-text adds the line).
 - **2.9.0** (sent to Google 21 Nov 2026, code 2033, replacing 2.8.0 in review; he chose to send it before 2.8.0 was approved): Android TV, Favourites as tiles (Settings → Favourites), Settings keeps its
   scroll place, alarm Save in the top bar, and the alarm fix from his silent 7:50 alarm (21 Nov 2026): another app taking the
   sound no longer ends a ringing alarm (only Stop / Snooze / his own pause do), and a guard 40 s after firing
