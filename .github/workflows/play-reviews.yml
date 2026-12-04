@@ -1,0 +1,19 @@
+name: Play reviews (list or reply)
+# By hand only. list = print recent written reviews; reply = post the approved replies in scripts/data/play-review-replies.json.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "list or reply"
+        default: "list"
+permissions:
+  contents: read
+jobs:
+  reviews:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-api-python-client google-auth
+      - env:
+          PLAY_SERVICE_ACCOUNT: ${{ secrets.PLAY_SERVICE_ACCOUNT }}
+        run: python3 scripts/play_reviews.py "${{ inputs.mode }}"
