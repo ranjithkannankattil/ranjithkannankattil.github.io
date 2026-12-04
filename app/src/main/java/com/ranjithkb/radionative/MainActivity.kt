@@ -268,7 +268,8 @@ fun App(c: MediaController?) {
     var arrangePins by remember { mutableStateOf(false) }
     var stations by remember { mutableStateOf<List<Station>>(emptyList()) }
     var loading by remember { mutableStateOf(true) }
-    var tab by remember { mutableIntStateOf(prefs.getInt("tab", 0)) }
+    // tabs: 3 Home (2.10, where the app opens), 0 Stations, 1 Favourites, 2 You
+    var tab by androidx.compose.runtime.saveable.rememberSaveable { mutableIntStateOf(HOME) }
     var cat by remember { mutableStateOf("all") }
     var q by remember { mutableStateOf("") }
     var pickLang by remember { mutableStateOf(false) }
@@ -281,6 +282,7 @@ fun App(c: MediaController?) {
     LaunchedEffect(colId, reload) {
         loading = true; if (reload == 0) cat = "all"; prefs.edit().putString("col", colId).apply()
         stations = when (colId) { PICKS -> Repo.picks(ctx); ALL -> Repo.allStations(ctx, cols.ifEmpty { Repo.collections(ctx) }); else -> Repo.stations(ctx, colId) }; loading = false
+        pendingCat?.let { cat = it; pendingCat = null }
         // show the saved copy at once, then fetch today's list (stations are added, fixed and removed every day)
         if (colId != PICKS && colId != ALL) { val id = colId; val fresh = Repo.stations(ctx, id, fresh = true)
             if (id == colId && fresh.isNotEmpty() && fresh != stations) stations = fresh }
@@ -303,8 +305,24 @@ fun App(c: MediaController?) {
     }
 
     fun go(t: Int) { tab = t; prefs.edit().putInt("tab", t).apply() }
+    // Home's own language (the rows), its stations, and a kind to open on Stations after "See all" / a mood
+    var homeCol by remember { mutableStateOf(prefs.getString("homeCol", null) ?: colId.takeIf { it != PICKS && it != ALL } ?: "malayalam") }
+    var homeStations by remember { mutableStateOf<List<Station>>(emptyList()) }
+    var homeLoading by remember { mutableStateOf(true) }
+    var pickHome by remember { mutableStateOf(false) }
+    var pendingCat by remember { mutableStateOf<String?>(null) }
+    LaunchedEffect(homeCol, reload) {
+        prefs.edit().putString("homeCol", homeCol).apply()
+        homeLoading = true; homeStations = Repo.stations(ctx, homeCol); homeLoading = false
+        Repo.stations(ctx, homeCol, fresh = true).takeIf { it.isNotEmpty() && it != homeStations }?.let { homeStations = it }
+    }
+    var moods by remember { mutableStateOf(Moods.mem ?: Moods.BUILT_IN) }
+    LaunchedEffect(Unit) { moods = Moods.get(ctx) }
+    // your favourites count as hearts (once per phone; after that every ♡ / ♥ sends its own)
+    LaunchedEffect(Unit) { Hearts.backfill(ctx, favs.keys().filter { !it.startsWith("$MINE:") }) }
     // Sort: usual · az · heard · rated (A–Z was the old default, so it stays the default)
-    var sort by remember { mutableStateOf(prefs.getString("sort", null) ?: if (prefs.getBoolean("az", true)) "az" else "usual") }
+    var sort by remember { mutableStateOf((prefs.getString("sort", null) ?: if (prefs.getBoolean("az", true)) "az" else "usual")
+        .let { if (it == "rated") "loved" else it }) }   // Top rated became Most loved in 2.10
     var sortSheet by remember { mutableStateOf(false) }
     // Velvet Selection has its own order choice; "usual" there = Velvet's hand-picked order (24 Nov)
     var picksSort by remember { mutableStateOf(prefs.getString("picksSort", "usual") ?: "usual") }
@@ -325,7 +343,7 @@ fun App(c: MediaController?) {
         when {
             full -> { full = false; BackStep.last = "player" }
             page != null -> { page = null; BackStep.last = "page" }
-            tab != 0 -> { go(0); BackStep.last = "tab" }
+            tab != HOME -> { go(HOME); BackStep.last = "tab" }
             System.currentTimeMillis() - lastBack < 2500 -> { BackStep.last = "leave"
                 // the screen's context can be wrapped (language), so find the activity underneath; the radio keeps playing
                 var cx: Context? = ctx
@@ -375,12 +393,23 @@ fun App(c: MediaController?) {
             }
         }
         Box(Modifier.weight(1f)) {
-            if (tab == 2) InfoTab(cols.size, update, onPage = { if (it == "tour") { go(0); tourStep = 1 } else page = it }, onSignIn = { openUrl(ctx, Account.SIGN_IN_URL) },
+            if (tab == HOME) HomeTab(cols, homeCol, homeStations, homeLoading, stats, recentPlayed, onPickLang = { pickHome = true },
+                onPlay = { l, s -> play(l, s) }, onRecent = { r -> play(recentPlayed.map { it.station }, r.station) },
+                onBrowse = { target ->
+                    // "See all" / a mood: open Stations on Home's language, in that order or kind
+                    when (target) {
+                        "heard", "loved" -> { sort = target; prefs.edit().putString("sort", target).apply() }
+                    }
+                    val k = if (target.startsWith("tag:")) target else "all"
+                    if (colId == homeCol) cat = k else { pendingCat = k; colId = homeCol }
+                    go(0)
+                })
+            else if (tab == 2) InfoTab(cols.size, update, onPage = { if (it == "tour") { go(0); tourStep = 1 } else page = it }, onSignIn = { openUrl(ctx, Account.SIGN_IN_URL) },
                 onSignOut = { Account.signOut(ctx); Session.name = null })
             else if (tab == 0) {
                 // A–Z in every list except the Velvet Selection (hand-picked order) and Favourites (your own order)
                 val shown = stations.filter { cat == "all" || it.category == cat || (cat == "fav" && it.key in favKeys) || (cat == "tv" && it.tv)
-                        || (cat.startsWith("tag:") && Tags.matches(cat.removePrefix("tag:"), it.name)) }
+                        || (cat.startsWith("tag:") && cat.removePrefix("tag:") in Moods.of(it, moods, stats?.tags ?: emptyMap())) }
                     .let { l -> Stats.sort(l, if (colId == PICKS) picksSort else sort, stats) }
                     .sortedBy { it.offline }
                 Column {
@@ -419,7 +448,8 @@ fun App(c: MediaController?) {
                     }
                     val cats2 = (if (stations.any { it.tv }) cats + Triple("tv", t("TV channels"), stations.count { it.tv }) else cats) +
                         // tags by name (Retro, 90s…): their labels start with "#" so the sheet shows them under "By name"
-                        Tags.present(stations.map { it.name }).map { (tag, n) -> Triple("tag:$tag", t(tag), n) }
+                        Moods.present(stations, moods, colId, stats?.tags ?: emptyMap(), stats?.moodsExtra ?: emptyMap())
+                            .map { (tag, n) -> Triple("tag:$tag", t(tag), n) }
                     if (kindSheet) KindSheet(cats2, cat, { cat = it }) { kindSheet = false }
                     val kindWord = cats2.find { it.first == cat }?.second?.let { if (cat == "all") t("All kinds") else it } ?: t("All kinds")
                     if (colId == PICKS && !loading && stations.isEmpty()) PicksHeading(true)
@@ -440,7 +470,7 @@ fun App(c: MediaController?) {
                                 val base = if (colId == PICKS || colId == ALL) langOf(s) else col?.cats?.find { it.first == s.category }?.second ?: ""
                                 val sub = when {
                                     curSort == "heard" -> listOf(Stats.heardLabel(stats?.total?.get(s.key)), base).filter { it.isNotBlank() }.joinToString(" · ")
-                                    curSort == "rated" -> listOf(Stats.ratedLabel(stats?.ratings?.get(s.key)), base).filter { it.isNotBlank() }.joinToString(" · ")
+                                    curSort == "loved" -> listOf(Stats.lovedLabel(stats?.hearts?.get(s.key)), base).filter { it.isNotBlank() }.joinToString(" · ")
                                     else -> base }.let { t ->
                                         // Data saver (or "Lightest first"): how heavy the station is
                                         val w = if (curSort == "light" || saving) DataSaver.label(DataSaver.lightest(s.br)) else ""
@@ -506,6 +536,7 @@ fun App(c: MediaController?) {
             } },
             confirmButton = { TextButton({ done() }) { Text(t("Cancel")) } })
     }
+    if (pickHome) LanguageDialog(cols.filter { it.id != PICKS }, homeCol, { if (it != PICKS && it != ALL) homeCol = it; pickHome = false }) { pickHome = false }
     if (arrangePins) ArrangePins(pinned.mapNotNull { id -> cols.find { it.id == id } }, onSave = { savePins(it) }) { arrangePins = false }
     if (pickLang) LanguageDialog(cols, colId, { if (it == PICKS && colId != PICKS) lastCol = colId; colId = it; go(0); pickLang = false },
         pinned = pinned, onPin = { id -> savePins(if (id in pinned) pinned - id else pinned + id) }, onArrange = { pickLang = false; arrangePins = true }) { pickLang = false }
@@ -515,7 +546,7 @@ fun App(c: MediaController?) {
         val forPicks = colId == PICKS
         SortSheet(if (forPicks) picksSort else sort, {
             if (forPicks) { picksSort = it; prefs.edit().putString("picksSort", it).apply() } else { sort = it; prefs.edit().putString("sort", it).apply() }
-            if (it == "heard" || it == "rated") scope.launch { stats = Stats.get(ctx) } }, { sortSheet = false }, picks = forPicks)
+            if (it == "heard" || it == "loved") scope.launch { stats = Stats.get(ctx) } }, { sortSheet = false }, picks = forPicks)
     }
     // Settings remembers how far down you were while you visit one of its pages; it opens at the top again next time
     val settingsScroll = androidx.compose.foundation.rememberScrollState()
@@ -807,7 +838,6 @@ fun FullPlayer(now: NowState, c: MediaController?, cast: CastUi, onCloseAll: () 
     val ctx = LocalContext.current
     var share by remember { mutableStateOf(false) }
     var sleep by remember { mutableStateOf(false) }
-    var comments by remember { mutableStateOf(false) }
     val station = now.md.station?.toString() ?: ""
     val song = now.md.title?.toString() ?: ""
     val hasSong = song.isNotBlank() && song != station
@@ -820,11 +850,9 @@ fun FullPlayer(now: NowState, c: MediaController?, cast: CastUi, onCloseAll: () 
         PlayerContent(now, c, now.md.extras?.getString("lang") ?: "", cast, onCast = { Cast.open(ctx, Theme.dark) },
             onShare = { share = true }, onSpotify = if (hasSong) ({ scope.launch { openInSpotify(ctx, song, artist) } }) else null,
             onSleep = { sleep = true }, onCloseAll = onCloseAll, collapse = close, isFav = isFav, onFav = onFav) {
-            now.id?.removePrefix("st|")?.let { k -> RatingRow(k)
-                TextButton({ comments = true }, Modifier.heightIn(min = 44.dp)) { Text(t("Comments"), color = AccentText, fontSize = 14.sp) } }
+            // 2.10: hearts, listening now and moods & eras instead of star ratings (his choice, 4 Dec 2026)
+            now.id?.removePrefix("st|")?.let { k -> if (k.contains(':')) LoveRow(k, isFav, onFav) }
         }
-        if (comments) now.id?.removePrefix("st|")?.let { k ->
-            CommentsScreen(k, now.md.extras?.getString("station") ?: station) { comments = false } }
         if (share) ShareMenu(now) { share = false }
         if (sleep) SleepDialog { sleep = false }
     }
@@ -986,38 +1014,9 @@ fun UpdateButton(u: Update, label: String) {
 }
 
 const val PICKS = "picks"
+/** The Home tab's number (the others: 0 Stations, 1 Favourites, 2 You). */
+const val HOME = 3
 val PICKS_COL = Collection(PICKS, "Velvet Selection", "", "", emptyList())
-
-/** Station rating in the player: the average (shared with ranjithkb.com) and five stars to give your own. */
-@Composable
-fun RatingRow(stKey: String) {
-    val ctx = LocalContext.current
-    val scope = rememberCoroutineScope()
-    var sum by remember(stKey) { mutableStateOf<Ratings.Summary?>(null) }
-    var mine by remember(stKey) { mutableStateOf<Int?>(null) }
-    var note by remember(stKey) { mutableStateOf<String?>(null) }
-    LaunchedEffect(stKey) { sum = Ratings.summary(stKey); mine = Ratings.mine(ctx, stKey) }
-    Column(Modifier.padding(top = 10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(when {
-            sum?.avg != null -> "★ " + String.format(java.util.Locale.UK, "%.1f", sum!!.avg) + " · ${sum!!.count} ratings"
-            (sum?.count ?: 0) > 0 -> "${sum!!.count} rating${if (sum!!.count == 1) "" else "s"} so far"
-            else -> "Be the first to rate this station"
-        }, color = InkSoft, fontSize = 14.sp)
-        Row {
-            (1..5).forEach { n ->
-                IconButton({ scope.launch {
-                    val old = mine; mine = n
-                    note = Ratings.rate(ctx, stKey, n)
-                    if (note != null) mine = old else { note = "Thanks for rating"; sum = Ratings.summary(stKey) }
-                } }, Modifier.size(44.dp)) {
-                    Icon(painterResource(if ((mine ?: 0) >= n) R.drawable.ln_star_fill else R.drawable.ln_star),
-                        "Rate $n out of 5", tint = Gold, modifier = Modifier.size(19.dp))
-                }
-            }
-        }
-        note?.let { Text(it, color = InkSoft, fontSize = 13.sp) }
-    }
-}
 
 /** Floating jump buttons for long lists: ↑ to the top, ↓ to the bottom (like the website's scroll arrows). */
 @Composable

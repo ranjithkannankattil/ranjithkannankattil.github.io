@@ -23,19 +23,21 @@ data class Station(val id: String, val name: String, val category: String, val s
                    /** kbps of each stream, same order (0 = not known): for Data saver. */
                    val br: List<Int> = emptyList(),
                    /** the sound of a TV channel (Asianet, Aaj Tak…): shows a small TV tag */
-                   val tv: Boolean = false) {
+                   val tv: Boolean = false,
+                   /** the day it joined the lists ("2026-11-23"), for New stations on Home; "" when not known */
+                   val added: String = "") {
     /** "Only plays in the UAE" for stations that stream inside one country only. */
     val geoNote get() = if (geo.isBlank()) "" else "Only plays in " + (mapOf("AE" to "the UAE", "QA" to "Qatar", "BH" to "Bahrain",
         "OM" to "Oman", "SA" to "Saudi Arabia", "KW" to "Kuwait", "IN" to "India", "US" to "the USA", "GB" to "the UK")[geo] ?: geo)
     val key get() = "$col:$id"
     fun toJson(): JSONObject = JSONObject().put("id", id).put("name", name).put("category", category)
-        .put("streams", JSONArray(streams)).put("col", col).put("geo", geo).put("br", JSONArray(br)).put("tv", tv)
+        .put("streams", JSONArray(streams)).put("col", col).put("geo", geo).put("br", JSONArray(br)).put("tv", tv).put("added", added)
     companion object {
         fun fromJson(o: JSONObject, col: String = o.optString("col")) = Station(
             o.getString("id"), o.getString("name"), o.optString("category"),
             List(o.getJSONArray("streams").length()) { o.getJSONArray("streams").getString(it) },
             col, o.optBoolean("offline") || o.optBoolean("hidden"), o.optString("geo"),
-            o.optJSONArray("br")?.let { a -> List(a.length()) { a.optInt(it) } } ?: emptyList(), o.optBoolean("tv"))
+            o.optJSONArray("br")?.let { a -> List(a.length()) { a.optInt(it) } } ?: emptyList(), o.optBoolean("tv"), o.optString("added"))
     }
 }
 
@@ -181,6 +183,8 @@ object Repo {
 }
 
 /** Favourites from every language, in the listener's own order (same "<collection>:<id>" keys as the website). */
+private val HEARTS_SCOPE = kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.SupervisorJob() + Dispatchers.IO)
+
 class Favs(ctx: Context) {
     private val p = ctx.getSharedPreferences("favs", Context.MODE_PRIVATE)
     fun all(): List<Station> {
@@ -188,7 +192,15 @@ class Favs(ctx: Context) {
         return List(a.length()) { Station.fromJson(a.getJSONObject(it)) }
     }
     fun keys() = all().map { it.key }.toSet()
-    private fun save(l: List<Station>) = p.edit().putString("list", JSONArray(l.map { it.toJson() }).toString()).apply()
+    private val appCtx = ctx.applicationContext
+    private fun save(l: List<Station>) {
+        val before = keys()
+        p.edit().putString("list", JSONArray(l.map { it.toJson() }).toString()).apply()
+        // 2.10: a favourite counts as a heart for the station (anonymous); taking it out takes the heart back
+        val after = l.map { it.key }.toSet()
+        val changes = (after - before).map { it to true } + (before - after).map { it to false }
+        changes.filter { !it.first.startsWith("$MINE:") }.forEach { (k, on) -> HEARTS_SCOPE.launch { Hearts.set(appCtx, k, on) } }
+    }
     fun toggle(s: Station) { val l = all(); save(if (l.any { it.key == s.key }) l.filter { it.key != s.key } else l + s) }
     fun move(key: String, to: Int) {
         val l = all().toMutableList(); val i = l.indexOfFirst { it.key == key }; if (i < 0) return

@@ -614,7 +614,7 @@ fun VizSwitcher() {
 
 // ------------------------------------------------------------------ Sort
 
-val SORTS = listOf("usual" to "Usual order", "az" to "A–Z", "heard" to "Most heard", "rated" to "Top rated", "light" to "Lightest first")
+val SORTS = listOf("usual" to "Usual order", "az" to "A–Z", "heard" to "Most heard", "loved" to "Most loved", "light" to "Lightest first")
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

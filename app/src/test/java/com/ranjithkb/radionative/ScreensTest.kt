@@ -85,7 +85,9 @@ class ScreensTest {
 
     private val stats = Stats.Data(mapOf("malayalam:radiomalabar" to 11100, "malayalam:radiomango" to 3000, "malayalam:homefm" to 480,
         "malayalam:clubfm" to 45), mapOf("malayalam:radiomango" to (4.6 to 38), "malayalam:clubfm" to (4.5 to 7), "malayalam:homefm" to (5.0 to 2),
-        "malayalam:radiomalabar" to (4.8 to 12)), "2026-11-15")
+        "malayalam:radiomalabar" to (4.8 to 12)), "2026-11-15",
+        hearts = mapOf("malayalam:radiomango" to 120, "malayalam:radiomalabar" to 64, "malayalam:clubfm" to 9),
+        tags = mapOf("malayalam:radiomango" to listOf("Today's hits", "2000s")))
 
     @Composable private fun Stations(playing: Boolean, sortBy: String = "az", tab: Int = 0) = Column(Modifier.fillMaxSize()) {
         Box(Modifier.tourTarget("header")) { Header(onSearch = {}, onAddOwn = {}) }
@@ -101,7 +103,7 @@ class ScreensTest {
             items(shown) { s ->
                 val base = mapOf("fm" to "FM", "air" to "Akashvani", "online" to "Online")[s.category] ?: ""
                 val sub = when (sortBy) { "heard" -> Stats.heardLabel(stats.week[s.key]) + " · " + base
-                    "rated" -> Stats.ratedLabel(stats.ratings[s.key]) + " · " + base; else -> base }
+                    "loved" -> Stats.lovedLabel(stats.hearts[s.key]) + " · " + base; else -> base }
                 Box(if (s == shown.first()) Modifier.tourTarget("row") else Modifier) {
                 StationRow(s, sub, s.id == "radiomango", s.id == "radiomalabar", playing, {}, {}, badge = s.key in top) } }
         }
@@ -292,11 +294,11 @@ class ScreensTest {
     }
 
     @Composable private fun Player(playing: Boolean, song: Boolean = true) = PlayerContent(now(playing, song), null, "Malayalam", CastUi(true, false),
-        {}, {}, if (song) ({}) else null, {}, {}, {}) { Text("★★★★☆  4.2 · 38 ratings", fontSize = 15.sp, color = Soft) }
+        {}, {}, if (song) ({}) else null, {}, {}, {}) { Text("♥  120 people love it", fontSize = 15.sp, color = Soft) }
 
     // ---- next update: sort, settings, sound, alarm, request, comments, recently played, widget, every theme
     @Test fun n01_most_heard() = shot("n01-most-heard", false) { Stations(true, "heard") }
-    @Test fun n02_top_rated() = shot("n02-top-rated", false) { Stations(true, "rated") }
+    @Test fun n02_most_loved() = shot("n02-most-loved", false) { Stations(true, "loved") }
     @Test fun n03_most_heard_dark() = shot("n03-most-heard-dark", true) { Stations(true, "heard") }
     @Test fun n04_settings() = shot("n04-settings", false) { SettingsScreen({}) {} }
     @Test fun n05_settings_dark() = shot("n05-settings-dark", true) { SettingsScreen({}) {} }
@@ -674,4 +676,39 @@ class ScreensTest {
         shot("r14b-list-failed", false) { ListEmpty(false) { n++ } }
         rule.onNodeWithText("Couldn't load the stations").assertExists()
         rule.onNodeWithText("Try again").performClick(); assertTrue("Try again reloads", n == 1) }
+
+    // ---- 2.10 (his choices, 4 Dec 2026): Home tab, hearts instead of stars, moods & eras
+    private val homeSts = sts.mapIndexed { i, st -> if (i < 3) st.copy(added = "2026-11-2$i") else st }
+    @Composable private fun Home() = Column(Modifier.fillMaxSize()) {
+        Header(onSearch = {}, onAddOwn = {})
+        Box(Modifier.weight(1f)) {
+            HomeTab(listOf(Collection("malayalam", "Malayalam", "", "", emptyList())), "malayalam", homeSts, false, stats,
+                emptyList(), {}, { _, _ -> }, {}, {}) }
+        MiniPlayer(now(true), null, true, {}, {}, CastUi(true, false), {}, {}) {}
+        BottomNav(HOME, 12) {}
+    }
+    @Test fun r15_home_rows() {
+        shot("r15-home", false) { Home() }
+        listOf("Top this week", "Most loved", "Moods & eras").forEach { rule.onNodeWithText(it).assertExists() }
+        rule.onNodeWithText("Browse all Malayalam stations ›").assertExists()
+        rule.onNodeWithText("Home").assertExists()
+    }
+    @Test fun r15b_home_dark() = shot("r15b-home-dark", true) { Home() }
+    @Test @Config(qualifiers = "w915dp-h412dp-land-xxhdpi") fun r15c_home_landscape() = shot("r15c-home-landscape", false) { Row(Modifier.fillMaxSize()) {
+        SideRail(HOME, 12) {}; Box(Modifier.weight(1f)) { HomeTab(listOf(Collection("malayalam", "Malayalam", "", "", emptyList())), "malayalam",
+            homeSts, false, stats, emptyList(), {}, { _, _ -> }, {}, {}) } } }
+    @Test fun r15d_home_in_malayalam() { Lang.code = "ml"; try { shot("r15d-home-ml", false) { Home() } } finally { Lang.code = "en" } }
+    @Test fun r16_tag_sheet_has_the_list_and_a_box_for_your_own() {
+        shot("r16-tag-sheet", false) { TagSheet("malayalam:radiomango", "Radio Mango", "malayalam", listOf("Today's hits")) {} }
+        rule.onNodeWithText("Which moods or eras fit?").assertExists()
+        rule.onNodeWithText("Not in the list? Suggest one").assertExists()
+        rule.onNodeWithText("Mappila songs").assertExists()
+        rule.onAllNodesWithText("Jazz").assertCountEquals(0)          // not offered for Malayalam
+    }
+    @Test fun r16b_player_hearts_no_stars() {
+        shot("r16b-player-hearts", false) { Column { LoveRow("malayalam:radiomango", true) {} } }
+        rule.onNodeWithTag("hearts").assertExists()
+        rule.onNodeWithTag("tag-open").assertExists()
+        rule.onAllNodesWithContentDescription("Rate 5 out of 5").assertCountEquals(0)
+    }
 }

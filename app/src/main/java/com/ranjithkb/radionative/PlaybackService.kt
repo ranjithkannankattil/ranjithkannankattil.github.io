@@ -238,6 +238,7 @@ class PlaybackService : MediaLibraryService() {
                 if (isPlaying && item != null) Listen.start(this@PlaybackService, item.mediaId.removePrefix("st|"),
                     item.mediaMetadata.extras?.getString("station") ?: item.mediaMetadata.station?.toString() ?: "")
                 else { Listen.stop(this@PlaybackService); scope.launch { Listen.flushStations(this@PlaybackService, all = true) } }
+                liveBeat()
             }
             override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
                 saveQueue(); applyDataSaver()
@@ -248,6 +249,7 @@ class PlaybackService : MediaLibraryService() {
                 if (System.currentTimeMillis() > alarmUntil) player.volume = 1f
                 if (player.isPlaying && mediaItem != null) Listen.start(this@PlaybackService, mediaItem.mediaId.removePrefix("st|"),
                     mediaItem.mediaMetadata.extras?.getString("station") ?: "")
+                liveBeat()
             }
         })
         eq = EqEngine(this); eq.attach(player.audioSessionId)
@@ -270,7 +272,18 @@ class PlaybackService : MediaLibraryService() {
                 override fun onCastSessionUnavailable() = switchTo(local)
             }) }
         } catch (e: Throwable) { castPlayer = null } }
-        scope.launch { while (true) { kotlinx.coroutines.delay(60_000); Listen.tick(this@PlaybackService) } }
+        scope.launch { while (true) { kotlinx.coroutines.delay(60_000); Listen.tick(this@PlaybackService); liveBeat() } }
+    }
+
+    /** "Listening now" (2.10): while a station plays, its small anonymous record is kept fresh; once you pause or
+     *  stop (not a moment of buffering) it's taken away. Your own stations are never sent. */
+    private fun liveBeat() {
+        val key = player.currentMediaItem?.mediaId?.removePrefix("st|")
+        when {
+            player.isPlaying && key != null && key.contains(':') && !key.startsWith("$MINE:") ->
+                scope.launch { Live.beat(this@PlaybackService, key) }
+            !player.playWhenReady -> scope.launch { Live.stop(this@PlaybackService) }
+        }
     }
 
     // ---- resume: the car (Android Auto), Bluetooth play button or the system media controls can start

@@ -522,22 +522,17 @@ class DeviceTest {
     }
 
     /** Tester on a car screen (26 Nov 2026): Back closed the app. Now Favourites → Stations first; leaving needs two Backs. */
+    /** 2.10: the app opens on Home; Back on Home shows the note, a second Back leaves. (Other tabs go back to Home:
+     *  the same one-line rule, checked by the screens tests.) */
     @Test fun t30_back_goes_back_before_leaving() {
-        val prefs = ctx.getSharedPreferences("app", Context.MODE_PRIVATE)
         Tour.done(ctx)                                               // the first-run tour opens on Stations and catches Back itself
-        prefs.edit().putInt("tab", 1).apply()                        // open on Favourites
         val sc = androidx.test.core.app.ActivityScenario.launch(MainActivity::class.java)
         try {
             Thread.sleep(3_000)
             fun back() { sc.onActivity { it.onBackPressedDispatcher.onBackPressed() }; Thread.sleep(600) }
-            assertEquals("opened on Favourites", 1, prefs.getInt("tab", 0))
             back()
-            assertEquals("Back from Favourites goes to Stations", 0, prefs.getInt("tab", 1))
-            assertEquals("tab", BackStep.last)
+            assertEquals("one Back on Home only shows the note", "note", BackStep.last)
             assertEquals("the app is still open", androidx.lifecycle.Lifecycle.State.RESUMED, sc.state)
-            back()
-            assertEquals("one Back on Stations only shows the note", "note", BackStep.last)
-            assertEquals(androidx.lifecycle.Lifecycle.State.RESUMED, sc.state)
             back()
             assertEquals("a second Back within 2.5 s leaves", "leave", BackStep.last)
             log("after leaving, the screen is ${sc.state}")

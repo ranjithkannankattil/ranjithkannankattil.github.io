@@ -22,6 +22,12 @@ object Ratings {
     /** Signed-in account if there is one, otherwise an anonymous one (created once, kept on the phone). */
     internal fun who(ctx: Context): Pair<String, String> {
         Account.token(ctx)?.let { return it }
+        return anon(ctx)
+    }
+
+    /** The phone's own anonymous id (hearts and listening now always use this one, signed in or not, so signing in
+     *  later never counts a listener twice). */
+    internal fun anon(ctx: Context): Pair<String, String> {
         val p = prefs(ctx)
         val uid = p.getString("uid", null)
         if (uid != null && System.currentTimeMillis() < p.getLong("exp", 0)) return uid to p.getString("token", "")!!

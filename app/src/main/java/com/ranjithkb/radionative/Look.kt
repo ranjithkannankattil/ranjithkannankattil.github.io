@@ -203,7 +203,7 @@ private fun FilterWord(text: String, label: String, onClick: () -> Unit) {
 fun orderPhrase(sort: String, picks: Boolean): String = when (sort) {
     "az" -> t("A to Z")
     "heard" -> t("most heard first")
-    "rated" -> t("top rated first")
+    "loved", "rated" -> t("most loved first")
     "light" -> t("lightest first")
     else -> if (picks) t("Velvet's order") else t("usual order")
 }
@@ -231,7 +231,7 @@ fun KindSheet(cats: List<Triple<String, String, Int>>, selected: String, onPick:
                 }
             }
             KindRows(kinds)
-            if (tags.isNotEmpty()) { GroupHead(t("BY NAME")); KindRows(tags) }
+            if (tags.isNotEmpty()) { GroupHead(t("MOODS & ERAS")); KindRows(tags) }
         }
     }
 }
@@ -411,7 +411,7 @@ fun BottomNav(tab: Int, favCount: Int, go: (Int) -> Unit) {
     Column(Modifier.background(Paper).navigationBarsPadding()) {
         HorizontalDivider(color = Line)
         Row(Modifier.fillMaxWidth().height(58.dp)) {
-            listOf(Triple(R.drawable.ln_radio, t("Stations"), 0), Triple(R.drawable.ln_heart, if (Theme.text >= 2) t("Favourites") else t("Favourites") + " $favCount", 1),
+            listOf(Triple(R.drawable.ln_home, t("Home"), HOME), Triple(R.drawable.ln_radio, t("Stations"), 0), Triple(R.drawable.ln_heart, if (Theme.text >= 2) t("Favourites") else t("Favourites") + " $favCount", 1),
                 Triple(R.drawable.ln_person, t("You"), 2)).forEach { (icon, label, i) ->
                 val on = tab == i
                 // the tab you're on sits in a soft pill of the theme's colour, so it's easy to see at a glance
@@ -436,7 +436,7 @@ fun BottomNav(tab: Int, favCount: Int, go: (Int) -> Unit) {
 fun SideRail(tab: Int, favCount: Int, go: (Int) -> Unit) {
     Row(Modifier.fillMaxHeight().background(Paper).statusBarsPadding().navigationBarsPadding()) {
         Column(Modifier.width(96.dp).fillMaxHeight(), verticalArrangement = Arrangement.Center) {
-            listOf(Triple(R.drawable.ln_radio, t("Stations"), 0), Triple(R.drawable.ln_heart, t("Favourites"), 1),
+            listOf(Triple(R.drawable.ln_home, t("Home"), HOME), Triple(R.drawable.ln_radio, t("Stations"), 0), Triple(R.drawable.ln_heart, t("Favourites"), 1),
                 Triple(R.drawable.ln_person, t("You"), 2)).forEach { (icon, label, i) ->
                 val on = tab == i
                 val pillInk = if (Theme.dark) GoldC else AccentText

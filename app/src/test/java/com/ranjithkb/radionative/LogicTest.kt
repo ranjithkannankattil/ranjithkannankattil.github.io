@@ -272,21 +272,24 @@ class LogicTest {
     private val d = Station("d", "(Beta)", "fm", listOf("x"), "malayalam")
     private val data = Stats.Data(mapOf("malayalam:b" to 9000),
         mapOf("malayalam:a" to (4.2 to 10), "malayalam:b" to (5.0 to 2), "malayalam:c" to (4.9 to 3), "malayalam:d" to (4.2 to 40)), "x",
-        total = mapOf("malayalam:a" to 600, "malayalam:c" to 30, "malayalam:d" to 6000))   // Most heard = all time, not this week
+        total = mapOf("malayalam:a" to 600, "malayalam:c" to 30, "malayalam:d" to 6000),   // Most heard = all time, not this week
+        hearts = mapOf("malayalam:c" to 40, "malayalam:a" to 7, "malayalam:d" to 7))
 
     @Test fun sort_usual_keeps_order() = assertEquals(listOf(a, b, c, d), Stats.sort(listOf(a, b, c, d), "usual", data))
     @Test fun sort_az_ignores_case_and_brackets() = assertEquals(listOf(b, d, c, a), Stats.sort(listOf(a, b, c, d), "az", data))
     @Test fun sort_heard() = assertEquals(listOf(d, a, c, b), Stats.sort(listOf(a, b, c, d), "heard", data))
-    @Test fun sort_rated_needs_three_ratings_then_more_ratings_win_ties() =
-        assertEquals(listOf(c, d, a, b), Stats.sort(listOf(a, b, c, d), "rated", data))
+    // 2.10: star ratings are gone; Most loved = how many have it in Favourites (an old "rated" choice means the same)
+    @Test fun sort_loved_by_hearts() {
+        assertEquals(listOf(c, a, d, b), Stats.sort(listOf(a, b, c, d), "loved", data))
+        assertEquals(listOf(c, a, d, b), Stats.sort(listOf(a, b, c, d), "rated", data))
+    }
     @Test fun sort_without_data_is_stable() = assertEquals(listOf(a, b, c, d), Stats.sort(listOf(a, b, c, d), "heard", null))
     @Test fun top3_needs_an_hour() = assertEquals(setOf("malayalam:d", "malayalam:a"), Stats.top3(listOf(a, b, c, d), data))
     @Test fun labels() {
         assertEquals("Still collecting", Stats.heardLabel(null)); assertEquals("Still collecting", Stats.heardLabel(0))
         assertEquals("45 min in all", Stats.heardLabel(45)); assertEquals("110 min in all", Stats.heardLabel(110)); assertEquals("2 hrs in all", Stats.heardLabel(150))
         assertEquals("1,240 hrs in all", Stats.heardLabel(1240 * 60 + 59))
-        assertEquals("Not enough ratings yet", Stats.ratedLabel(5.0 to 2)); assertEquals("★ 4.6 · 38 ratings", Stats.ratedLabel(4.6 to 38))
-        assertEquals("Not enough ratings yet", Stats.ratedLabel(null))
+        assertEquals("", Stats.lovedLabel(null)); assertEquals("♥ 1,240", Stats.lovedLabel(1240))
     }
     @Test fun stats_file_parses() {
         val j = JSONObject("""{"updated":"2026-11-14T20:59Z","week":{"malayalam:ahaliafm":185},"total":{"malayalam:ahaliafm":5100},"ratings":{"english-news:bbc-live-news":[3.33,3]},"days":[]}""")
@@ -744,5 +747,67 @@ class LogicTest {
         val item = androidx.media3.common.MediaItem.Builder().setMediaId("st|malayalam:x").setUri("https://example.com/a.mp3")
             .setMediaMetadata(inPhone).build()
         assertTrue(Cast.forCast(item).mediaMetadata.artworkUri.toString().startsWith("https://"))
+    }
+
+    // ---------------- 2.10: moods & eras, hearts, listening now, Home rows
+    private val moodJson = JSONObject("""{"eras":["80s","90s","Retro"],"moods":["Melody","Devotional","News & talk"],
+        "styles":{"malayalam":["Film songs","Mappila songs"],"english-music":["Pop","Jazz"],"default":["Pop","Rock"]},
+        "match":{"90s":"\\b(90s|nineties)\\b","Retro":"\\b(retro|oldies?|evergreen)\\b","Jazz":"\\bjazz\\b","Melody":"\\bmelod\\w*\\b"},
+        "categories":{"devotional":"Devotional","news":"News & talk"}}""")
+
+    @Test fun moods_each_language_gets_eras_moods_and_its_own_styles() {
+        val l = Moods.parse(moodJson)
+        assertEquals(listOf("80s", "90s", "Retro", "Melody", "Devotional", "News & talk", "Film songs", "Mappila songs"), Moods.listFor(l, "malayalam"))
+        assertTrue("English music has its own styles", Moods.listFor(l, "english-music").containsAll(listOf("Pop", "Jazz")))
+        assertFalse("Malayalam never shows Jazz", "Jazz" in Moods.listFor(l, "malayalam"))
+        assertEquals("a language without its own list gets the general styles", listOf("Pop", "Rock"), Moods.listFor(l, "swahili").takeLast(2))
+        assertEquals("styles he added from a listener's suggestion", "Qawwali", Moods.listFor(l, "urdu", mapOf("urdu" to listOf("Qawwali"))).last())
+    }
+
+    @Test fun moods_of_a_station_come_from_approvals_its_name_and_its_kind() {
+        val l = Moods.parse(moodJson)
+        val s = Station("x", "Evergreen 90s Melodies", "fm", listOf("u"), "malayalam")
+        assertEquals(listOf("90s", "Retro", "Melody"), Moods.of(s, l).sorted().let { listOf("90s", "Retro", "Melody").filter { t -> t in it } })
+        assertEquals(listOf("Mappila songs", "90s", "Retro", "Melody"), Moods.of(s, l, mapOf("malayalam:x" to listOf("Mappila songs"))))
+        assertEquals(listOf("Devotional"), Moods.of(Station("d", "Sree Krishna", "devotional", listOf("u"), "malayalam"), l))
+        val present = Moods.present(listOf(s, Station("y", "Retro Radio", "fm", listOf("u"), "malayalam")), l, "malayalam", emptyMap())
+        assertEquals("Retro" to 2, present.first { it.first == "Retro" })
+        assertTrue("in the language's list order", present.indexOfFirst { it.first == "90s" } < present.indexOfFirst { it.first == "Retro" })
+    }
+
+    @Test fun moods_built_in_list_works_without_the_website() {
+        assertTrue(Moods.listFor(Moods.BUILT_IN, "malayalam").containsAll(listOf("Retro", "Devotional", "Mappila songs")))
+        assertTrue("90s" in Moods.of(Station("n", "Nineties Hits 90s", "fm", listOf("u"), "malayalam"), Moods.BUILT_IN))
+    }
+
+    @Test fun stats_file_with_hearts_tags_and_added_styles() {
+        val d = Stats.parse(JSONObject("""{"updated":"x","week":{},"total":{},"ratings":{},"hearts":{"malayalam:radiomango":120},
+            "tags":{"malayalam:radiomango":["Hits","2000s"]},"moodsExtra":{"urdu":["Qawwali"]}}"""))
+        assertEquals(120, d.hearts["malayalam:radiomango"]); assertEquals(listOf("Hits", "2000s"), d.tags["malayalam:radiomango"])
+        assertEquals(listOf("Qawwali"), d.moodsExtra["urdu"])
+        val old = Stats.parse(JSONObject("""{"updated":"x","week":{},"ratings":{}}"""))
+        assertTrue("an older stats file still reads", old.hearts.isEmpty() && old.tags.isEmpty())
+    }
+
+    @Test fun home_rows_top_week_most_loved_new_stations() {
+        val s1 = Station("a", "A", "fm", listOf("u"), "malayalam", added = "2026-11-23")
+        val s2 = Station("b", "B", "fm", listOf("u"), "malayalam", added = "2025-01-01")
+        val s3 = Station("c", "C", "fm", listOf("u"), "malayalam", offline = true, added = "2026-11-30")
+        val st = Stats.Data(mapOf("malayalam:a" to 10, "malayalam:b" to 99, "malayalam:c" to 500), emptyMap(), "x",
+            hearts = mapOf("malayalam:a" to 5))
+        assertEquals(listOf(s2, s1), topWeek(listOf(s1, s2, s3), st))
+        assertEquals("only stations someone loves", listOf(s1), mostLoved(listOf(s1, s2, s3), st))
+        assertEquals("added within 45 days, never an offline one", listOf(s1), newStations(listOf(s1, s2, s3), java.time.LocalDate.of(2026, 12, 4)))
+        assertEquals("added", "2026-11-23", Station.fromJson(s1.toJson()).added)
+    }
+
+    @Test fun listening_now_counts_and_timing() {
+        val a = JSONArray("""[{"document":{"fields":{"key":{"stringValue":"malayalam~radiomango"}}}},
+            {"document":{"fields":{"key":{"stringValue":"malayalam~radiomango"}}}},{"document":{"fields":{"key":{"stringValue":"hindi~x"}}}},{"readTime":"x"}]""")
+        assertEquals(mapOf("malayalam:radiomango" to 2, "hindi:x" to 1), Live.parseCounts(a))
+        assertTrue("a new station is sent at once", Live.due("b", 1000, "a", 900))
+        assertFalse("the same station not again within 4 minutes", Live.due("a", 200_000, "a", 0))
+        assertTrue("…and again after 4", Live.due("a", Live.EVERY_MS, "a", 0))
+        assertEquals("", Hearts.label(0)); assertEquals("♥ 12", Hearts.label(12))
     }
 }
