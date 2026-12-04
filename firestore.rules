@@ -152,14 +152,16 @@ service cloud.firestore {
         && request.resource.data.keys().hasOnly(['ts']) && request.resource.data.ts == request.time;
       allow delete: if signedAs(uid) || isOwner();
     }
-    // Listening now: now/<collection~station>/l/<uid>, a time sent at most every 4 minutes while a station plays,
-    // removed when it stops. "Listening now" = how many were sent in the last 6 minutes (a count query).
-    match /now/{key}/l/{uid} {
+    // Listening now: live/<uid> = which station this listener has on (key) and when (ts), sent at most every 4
+    // minutes while playing (or at once on a new station), removed on stop. "Listening now" = records of the last 6
+    // minutes. Only an anonymous id and a station; nothing about the person.
+    match /live/{uid} {
       allow read: if true;
-      allow create: if signedAs(uid) && stationKey(key)
-        && request.resource.data.keys().hasOnly(['ts']) && request.resource.data.ts == request.time;
-      allow update: if signedAs(uid) && request.resource.data.keys().hasOnly(['ts'])
-        && request.resource.data.ts == request.time && resource.data.ts < request.time - duration.value(230, 's');
+      allow create: if signedAs(uid) && request.resource.data.keys().hasOnly(['key', 'ts'])
+        && stationKey(request.resource.data.key) && request.resource.data.ts == request.time;
+      allow update: if signedAs(uid) && request.resource.data.keys().hasOnly(['key', 'ts'])
+        && stationKey(request.resource.data.key) && request.resource.data.ts == request.time
+        && (request.resource.data.key != resource.data.key || resource.data.ts < request.time - duration.value(230, 's'));
       allow delete: if signedAs(uid) || isOwner();
     }
     // Moods & eras from listeners: ticks from the fixed list, plus at most one new one in their own words (other),
@@ -181,6 +183,13 @@ service cloud.firestore {
       allow write: if isOwner() && stationKey(key)
         && request.resource.data.keys().hasOnly(['tags', 'updated'])
         && request.resource.data.tags is list && request.resource.data.tags.size() <= 12;
+    }
+    // Styles the owner added to a language's list from a listener's suggestion (moodlist/<collection id>).
+    match /moodlist/{lang} {
+      allow read: if true;
+      allow write: if isOwner() && lang.matches('^[a-z0-9-]{1,40}$')
+        && request.resource.data.keys().hasOnly(['tags', 'updated'])
+        && request.resource.data.tags is list && request.resource.data.tags.size() <= 40;
     }
     // ---- Movies: the owner's private film log (movies.html). Only the owner can read or write it.
     // movielog/{uid}/watches/{id} and movielog/{uid}/watchlist/{tmdb id}

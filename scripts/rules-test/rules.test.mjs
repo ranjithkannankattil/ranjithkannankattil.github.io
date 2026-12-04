@@ -284,31 +284,40 @@ test("hearts: your own heart per station, public to count, nobody else's to writ
   await assertSucceeds(deleteDoc(doc(db("fan1"), `hearts/${K}/fans/fan1`)));
 });
 
-test("listening now: a time at most every 4 minutes, counted by anyone", async () => {
+test("listening now: one record per listener, refreshed at most every 4 minutes unless the station changes", async () => {
   const d = db("l1");
-  await assertSucceeds(setDoc(doc(d, `now/${K}/l/l1`), { ts: serverTimestamp() }));
-  await assertFails(setDoc(doc(d, `now/${K}/l/l1`), { ts: serverTimestamp() }));          // again at once
-  await seed((x) => setDoc(doc(x, `now/${K}/l/l1`), { ts: ago(300) }));
-  await assertSucceeds(setDoc(doc(d, `now/${K}/l/l1`), { ts: serverTimestamp() }));       // 5 min later: fine
-  await assertFails(setDoc(doc(db("l2"), `now/${K}/l/l1`), { ts: serverTimestamp() }));
-  const n = await getCountFromServer(query(collection(db(null), `now/${K}/l`), where("ts", ">", ago(360))));
-  assert.equal(n.data().count, 1);
-  await assertSucceeds(deleteDoc(doc(d, `now/${K}/l/l1`)));
+  await assertSucceeds(setDoc(doc(d, "live/l1"), { key: K, ts: serverTimestamp() }));
+  await assertFails(setDoc(doc(d, "live/l1"), { key: K, ts: serverTimestamp() }));                // same station, at once
+  await assertSucceeds(setDoc(doc(d, "live/l1"), { key: "malayalam~radio-mango", ts: serverTimestamp() }));  // new station
+  await seed((x) => setDoc(doc(x, "live/l1"), { key: K, ts: ago(300) }));
+  await assertSucceeds(setDoc(doc(d, "live/l1"), { key: K, ts: serverTimestamp() }));            // 5 min later
+  await assertFails(setDoc(doc(db("l2"), "live/l1"), { key: K, ts: serverTimestamp() }));
+  await assertFails(setDoc(doc(db("l2"), "live/l2"), { key: K, ts: serverTimestamp(), name: "x" }));
+  const n = await getDocs(query(collection(db(null), "live"), where("ts", ">", ago(360))));
+  assert.equal(n.size, 1);
+  await assertSucceeds(deleteDoc(doc(d, "live/l1")));
 });
 
 test("moods & eras: suggest one every 30 s, only the owner reads; only the owner sets a station's tags", async () => {
   const send = (uid, extra = {}) => {
     const d = db(uid); const b = writeBatch(d);
-    b.set(doc(d, `tagSuggest/${uid}__${Date.now()}`), { uid, key: K, tags: ["Retro", "90s"], from: "app", ts: serverTimestamp(), ...extra });
+    b.set(doc(d, `tagSuggest/${uid}__${Date.now()}`), { uid, key: K, tags: ["Retro", "90s"], other: "Mappila songs", from: "app", ts: serverTimestamp(), ...extra });
     b.set(doc(d, `limits/${uid}`), { lastTag: serverTimestamp() }, { merge: true });
     return b.commit();
   };
   await assertSucceeds(send("t1"));
   await assertFails(send("t1"));                                       // too soon
   await assertFails(send("t2", { tags: Array(13).fill("x") }));
+  await assertFails(send("t3", { other: "x".repeat(31) }));
   await assertFails(getDocs(collection(db("t1"), "tagSuggest")));
   await assertSucceeds(getDocs(collection(db("owner"), "tagSuggest")));
   await assertFails(setDoc(doc(db("t1"), `tags/${K}`), { tags: ["Retro"], updated: serverTimestamp() }));
   await assertSucceeds(setDoc(doc(db("owner"), `tags/${K}`), { tags: ["Retro"], updated: serverTimestamp() }));
   await assertSucceeds(getDoc(doc(db(null), `tags/${K}`)));
+});
+
+test("moodlist: only the owner adds styles to a language's list; anyone reads it", async () => {
+  await assertFails(setDoc(doc(db("x1"), "moodlist/malayalam"), { tags: ["Mappila songs"], updated: serverTimestamp() }));
+  await assertSucceeds(setDoc(doc(db("owner"), "moodlist/malayalam"), { tags: ["Mappila songs"], updated: serverTimestamp() }));
+  await assertSucceeds(getDoc(doc(db(null), "moodlist/malayalam")));
 });

@@ -82,21 +82,23 @@ def hearts() -> dict[str, int]:
     return out
 
 
-def tags() -> dict[str, list]:
-    """Moods & eras the owner approved per station (tags/<collection~station>.tags)."""
+def tags(coll: str = "tags", sep: bool = True) -> dict[str, list]:
+    """Moods & eras the owner approved per station (tags/<collection~station>.tags), or with coll="moodlist" the styles
+    he added to each language's list (moodlist/<collection id>.tags)."""
     out, token = {}, ""
     while True:
         q = {"key": KEY, "pageSize": 300}
         if token:
             q["pageToken"] = token
         try:
-            j = get(f"{DOCS}/tags?{urllib.parse.urlencode(q)}")
+            j = get(f"{DOCS}/{coll}?{urllib.parse.urlencode(q)}")
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return out
             raise
         for d in j.get("documents", []):
-            k = d["name"].rsplit("/", 1)[1].replace("~", ":", 1)
+            k = d["name"].rsplit("/", 1)[1]
+            k = k.replace("~", ":", 1) if sep else k
             vals = d.get("fields", {}).get("tags", {}).get("arrayValue", {}).get("values", [])
             t = [v["stringValue"] for v in vals if "stringValue" in v]
             if t:
@@ -129,7 +131,8 @@ def main() -> None:
             "week": dict(sorted(week.items())), "total": dict(sorted(total.items())),
             "ratings": dict(sorted(ratings().items())), "days": sorted(done)[-60:],
             "perday": dict(sorted(perday.items())[-800:]),
-            "hearts": dict(sorted(hearts().items())), "tags": dict(sorted(tags().items()))}
+            "hearts": dict(sorted(hearts().items())), "tags": dict(sorted(tags().items())),
+            "moodsExtra": dict(sorted(tags("moodlist", sep=False).items()))}
     OUT.write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False) + "\n")
     print(f"{len(week)} stations heard this week, {len(data['ratings'])} rated")
 

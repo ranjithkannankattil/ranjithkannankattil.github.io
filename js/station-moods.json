@@ -1,0 +1,41 @@
+{
+  "_about": "Moods & eras for Radio Velvet (2.10, his choices 4 Dec 2026). Every language shows the eras and moods, plus its own styles (else 'default'). Listeners tick these for a station; he approves on the owner page. Add a style here and every app picks it up (no app update). 'match' tags stations automatically by name (case-insensitive regex) before any approvals.",
+  "eras": ["60s", "70s", "80s", "90s", "2000s", "Retro", "Today's hits"],
+  "moods": ["Melody", "Romantic", "Chill", "Party", "Instrumental", "Devotional", "Kids", "News & talk"],
+  "styles": {
+    "malayalam": ["Film songs", "Old film songs", "Mappila songs", "Carnatic", "Light music"],
+    "hindi": ["Bollywood", "Ghazal", "Sufi", "Bhajan", "Hindustani classical"],
+    "urdu": ["Ghazal", "Qawwali", "Sufi"],
+    "punjabi": ["Bhangra", "Gurbani", "Sufi"],
+    "tamil": ["Film songs", "Carnatic", "Ilaiyaraaja era", "Kuthu"],
+    "telugu": ["Film songs", "Carnatic", "Folk"],
+    "kannada": ["Film songs", "Carnatic", "Folk"],
+    "bengali": ["Rabindra sangeet", "Film songs", "Folk"],
+    "arabic": ["Khaleeji", "Tarab", "Quran"],
+    "english-music": ["Pop", "Rock", "Jazz", "Classical", "Country", "Dance", "Hip-hop", "Soul & R&B"],
+    "english-news": ["News", "Talk", "Sport"],
+    "english-talk": ["Talk", "Comedy", "Sport"],
+    "default": ["Pop", "Rock", "Jazz", "Classical", "Folk", "Dance", "Hip-hop", "Talk"]
+  },
+  "match": {
+    "60s": "\\b(60s|sixties|1960s)\\b",
+    "70s": "\\b(70s|seventies|1970s)\\b",
+    "80s": "\\b(80s|eighties|1980s)\\b",
+    "90s": "\\b(90s|nineties|1990s)\\b",
+    "2000s": "\\b(2000s|00s|noughties)\\b",
+    "Retro": "\\b(retro|oldies?|old\\s*(songs?|gold|hits)|classics?|evergreen|golden|nostalgi\\w*|vintage)\\b",
+    "Today's hits": "\\b(hits?|top\\s*\\d+|chart)\\b",
+    "Melody": "\\b(melod\\w*)\\b",
+    "Romantic": "\\b(love|romantic|romance)\\b",
+    "Chill": "\\b(chill|lounge|relax\\w*|ambient)\\b",
+    "Instrumental": "\\b(instrumental|piano|veena|flute|sitar)\\b",
+    "Devotional": "\\b(devotional|bhakti|bhajan|christian|gospel|quran|islamic|church|temple|kirtan|gurbani)\\b",
+    "Kids": "\\b(kids?|children|junior)\\b",
+    "News & talk": "\\b(news|talk)\\b",
+    "Jazz": "\\bjazz\\b", "Rock": "\\brock\\b", "Classical": "\\bclassical\\b", "Country": "\\bcountry\\b",
+    "Dance": "\\b(dance|edm|club)\\b", "Ghazal": "\\bghazals?\\b", "Sufi": "\\bsufi\\b", "Carnatic": "\\bcarnatic\\b",
+    "Bollywood": "\\bbollywood\\b", "Qawwali": "\\bqawwali\\b", "Mappila songs": "\\bmappila\\b",
+    "Film songs": "\\b(film|cinema|movie)\\b", "Old film songs": "\\b(old (film|cinema)|evergreen)\\b"
+  },
+  "categories": { "devotional": "Devotional", "news": "News & talk", "talk": "News & talk" }
+}
