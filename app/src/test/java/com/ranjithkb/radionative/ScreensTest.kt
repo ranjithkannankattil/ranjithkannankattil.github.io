@@ -691,7 +691,7 @@ class ScreensTest {
         shot("r15-home", false) { Home() }
         listOf("Top this week", "Most loved", "Moods & eras").forEach { rule.onNodeWithText(it).assertExists() }
         rule.onNodeWithText("Browse all Malayalam stations ›").assertExists()
-        rule.onNodeWithText("Home").assertExists()
+        rule.onNodeWithText("HOME").assertExists()          // the bottom bar writes labels in capitals
     }
     @Test fun r15b_home_dark() = shot("r15b-home-dark", true) { Home() }
     @Test @Config(qualifiers = "w915dp-h412dp-land-xxhdpi") fun r15c_home_landscape() = shot("r15c-home-landscape", false) { Row(Modifier.fillMaxSize()) {
