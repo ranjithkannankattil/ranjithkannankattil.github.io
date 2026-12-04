@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: "Version folder on media.ranjithkb.com/radio/play/ (e.g. 2.7.0), or tv for the Android TV screenshots and banner"
+        description: "Version folder on media.ranjithkb.com/radio/play/ (e.g. 2.7.0); tv for the Android TV screenshots and banner; read to print the store text; tv-text to add a line about Android TV"
         required: true
 permissions:
   contents: read
@@ -20,4 +20,7 @@ jobs:
           PLAY_SERVICE_ACCOUNT: ${{ secrets.PLAY_SERVICE_ACCOUNT }}
         run: |
           pip install -q google-api-python-client google-auth
-          python3 scripts/play_listing_screenshots.py "${{ inputs.version }}"
+          case "${{ inputs.version }}" in
+            read|tv-text) python3 scripts/play_listing_text.py "${{ inputs.version }}" ;;
+            *) python3 scripts/play_listing_screenshots.py "${{ inputs.version }}" ;;
+          esac
