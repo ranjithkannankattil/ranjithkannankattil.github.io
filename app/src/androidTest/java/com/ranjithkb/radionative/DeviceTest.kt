@@ -625,6 +625,12 @@ class DeviceTest {
                 assertEquals("$lang: the screen was not restarted (that is what flashed)", first, now)
                 assertEquals(androidx.lifecycle.Lifecycle.State.RESUMED, sc.state)
             }
-        } finally { Lang.set(ctx, "en"); sc.close() }
+            // leaving the app hands the choice to the phone (Settings → Apps → Language shows it too)
+            sc.onActivity { Lang.set(it, "ml") }
+            sc.moveToState(androidx.lifecycle.Lifecycle.State.CREATED)
+            Thread.sleep(1_500)
+            if (android.os.Build.VERSION.SDK_INT >= 33) assertEquals("the phone knows the app is in Malayalam", "ml",
+                ctx.getSystemService(android.app.LocaleManager::class.java).applicationLocales.get(0)?.language)
+        } finally { Lang.set(ctx, "en"); Lang.applyToPhone(ctx); sc.close() }
     }
 }

@@ -179,6 +179,7 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun onStop() {
+        Lang.applyToPhone(this)   // a language picked in Settings reaches the phone now, out of sight (no flash)
         stoppedAt = android.os.SystemClock.elapsedRealtime()
         controller?.release(); controller = null
         super.onStop()

@@ -26,14 +26,28 @@ object Lang {
     fun load(ctx: Context) {
         val sys = if (Build.VERSION.SDK_INT >= 33) runCatching {
             ctx.getSystemService(LocaleManager::class.java)?.applicationLocales?.takeIf { !it.isEmpty }?.get(0)?.language }.getOrNull() else null
-        code = (sys ?: p(ctx).getString("lang", "en")!!).let { if (it in CODES) it else "en" }
+        // a choice made in the app but not yet handed to the phone (see [set]) wins over the phone's older one
+        val pending = p(ctx).getBoolean("langPending", false)
+        code = ((if (pending) null else sys) ?: p(ctx).getString("lang", "en")!!).let { if (it in CODES) it else "en" }
     }
+    /**
+     * The words change at once (the screen redraws from [code]). Telling the phone (Android 13+: Settings → Apps →
+     * Radio Velvet → Language shows the same choice) makes Android restart the screen, which flashed black (his
+     * report, 2 Dec 2026), so that waits until the app goes out of sight: [applyToPhone] from MainActivity.onStop.
+     */
     fun set(ctx: Context, c: String) {
         code = if (c in CODES) c else "en"
-        p(ctx).edit().putString("lang", code).apply()
-        if (Build.VERSION.SDK_INT >= 33) runCatching {
+        p(ctx).edit().putString("lang", code).putBoolean("langPending", Build.VERSION.SDK_INT >= 33).apply()
+    }
+
+    /** Hands a language chosen in the app to the phone, once the app is in the background. */
+    fun applyToPhone(ctx: Context) {
+        if (Build.VERSION.SDK_INT < 33 || !p(ctx).getBoolean("langPending", false)) return
+        runCatching {
             ctx.getSystemService(LocaleManager::class.java)?.applicationLocales =
-                if (code == "en") LocaleList.getEmptyLocaleList() else LocaleList.forLanguageTags(code) }
+                if (code == "en") LocaleList.getEmptyLocaleList() else LocaleList.forLanguageTags(code)
+        }
+        p(ctx).edit().putBoolean("langPending", false).apply()
     }
     fun tr(s: String): String = when (code) { "ml" -> ML[s]; "hi" -> HI[s]; else -> null } ?: s
 
