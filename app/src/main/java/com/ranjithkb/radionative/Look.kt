@@ -267,6 +267,8 @@ object RowLogos {
     private val mem = android.util.LruCache<String, androidx.compose.ui.graphics.ImageBitmap>(160)
     private val none = java.util.Collections.synchronizedSet(HashSet<String>())
     fun cached(key: String) = mem.get(key)
+    internal fun put(key: String, b: androidx.compose.ui.graphics.ImageBitmap) { mem.put(key, b) }   // tests
+    internal fun drop(key: String) { mem.remove(key) }
     suspend fun load(ctx: android.content.Context, key: String): androidx.compose.ui.graphics.ImageBitmap? =
         kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
             mem.get(key)?.let { return@withContext it }
@@ -371,7 +373,8 @@ fun MiniPlayer(now: NowState, c: androidx.media3.session.MediaController?, isFav
     val artist = (now.md.artist?.toString() ?: "").split(" · ").filter { it != station }.joinToString(" · ")
     // Half the old height (his idea, 27 Nov 2026, like JioSaavn): picture, station and song, play / pause.
     // Heart, next, sleep and cast live in the big player, one tap away; swipe the bar sideways to change station.
-    val key = c?.currentMediaItem?.mediaId?.takeIf { "st|" in it }?.substringAfterLast("st|")   // collection:station
+    // from NowState (watched by Compose), not the controller directly: that never redrew the picture (fixed 2.10.1)
+    val key = now.id?.takeIf { "st|" in it }?.substringAfterLast("st|")   // collection:station
     Surface(color = BarBg, shadowElevation = 8.dp) {
         Row(Modifier.fillMaxWidth().heightIn(min = 64.dp).clickable(onClickLabel = t("Open the player"), onClick = open)
             .pointerInput(c) { detectHorizontalDragGestures(onDragEnd = {
@@ -382,7 +385,7 @@ fun MiniPlayer(now: NowState, c: androidx.media3.session.MediaController?, isFav
             val cover = artBitmap(now.md.artworkUri?.toString()?.takeUnless(CarArt::isStationArt))
             if (cover != null) androidx.compose.foundation.Image(cover.asImageBitmap(), null,
                 Modifier.padding(end = 12.dp).size(44.dp).clip(RoundedCornerShape(8.dp)), contentScale = androidx.compose.ui.layout.ContentScale.Crop)
-            else if (key != null) StationLogo(key, 44, station)
+            else if (key != null || station.isNotBlank()) Box(Modifier.testTag("mini-logo")) { StationLogo(key ?: "", 44, station) }
             Column(Modifier.weight(1f).padding(end = 8.dp)) {
                 Text(if (cast.connected) "$station · " + t("on your TV / speaker") else station, fontSize = 14.sp, color = BarGold,
                     fontWeight = FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis)
@@ -521,7 +524,16 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                         if (bmp == null) Box(Modifier.fillMaxSize().padding(12.dp).border(1.dp, GoldC.copy(alpha = 0.5f))) {
                             Column(Modifier.fillMaxSize().padding(horizontal = 10.dp, vertical = 10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                                 Spacer(Modifier.weight(1f))
-                                Icon(painterResource(R.drawable.ic_logo_mark), null, Modifier.size((art * (if (band) 0.2f else 0.26f)).dp), tint = GoldC)
+                                // the station's own logo on a white tile (2.10.1, his ask); the Velvet mark only when it has none
+                                val logoKey = now.id?.takeIf { "st|" in it }?.substringAfterLast("st|")
+                                val ctx = androidx.compose.ui.platform.LocalContext.current
+                                val logo by produceState<androidx.compose.ui.graphics.ImageBitmap?>(logoKey?.let { RowLogos.cached(it) }, logoKey) {
+                                    value = logoKey?.let { RowLogos.cached(it) ?: RowLogos.load(ctx, it) } }
+                                val l = logo
+                                if (l != null) Box(Modifier.size((art * (if (band) 0.3f else 0.4f)).dp).clip(RoundedCornerShape(14.dp))
+                                    .background(Color.White).testTag("player-logo"), contentAlignment = Alignment.Center) {
+                                    Image(l, null, Modifier.fillMaxSize().padding(8.dp), contentScale = ContentScale.Fit) }
+                                else Icon(painterResource(R.drawable.ic_logo_mark), null, Modifier.size((art * (if (band) 0.2f else 0.26f)).dp), tint = GoldC)
                                 // the station name on the cover (not with the circle, which draws round the logo; it's shown below anyway)
                                 if (Theme.viz != "circle") Label(station, nameColor, 9, Modifier.padding(top = 10.dp, start = 4.dp, end = 4.dp))
                                 Spacer(Modifier.weight(1f))

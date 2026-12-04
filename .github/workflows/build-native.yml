@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
-      APP_VERSION: "2.10.0"
+      APP_VERSION: "2.10.1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -54,7 +54,7 @@ jobs:
             echo "- Tag a station's mood or era (Retro, 90s, Devotional…) to help others find it"
             echo "- On its side or on a car screen, the player fits without scrolling"
             echo "- Stations show at once on a weak signal; no flash when changing language"
-            echo "- Album art when casting; a smaller, faster app"
+            echo "- Station logos in the player; album art when casting; a smaller, faster app"
             echo "- Alarms ring reliably on a locked phone; if the radio can't play, the alarm sound rings instead"
             echo "- Radio Velvet on Android TV and Google TV: browse with the remote, big-screen player"
             echo "- Favourites as tiles: Settings → Favourites → Tiles"

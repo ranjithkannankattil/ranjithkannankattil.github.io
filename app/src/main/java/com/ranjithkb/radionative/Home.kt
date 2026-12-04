@@ -373,7 +373,7 @@ internal fun mostLoved(list: List<Station>, d: Stats.Data?) =
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun HomeTab(cols: List<Collection>, homeCol: String, stations: List<Station>, loading: Boolean, stats: Stats.Data?,
-            recent: List<Recent.Item>, onPickLang: () -> Unit, onPlay: (List<Station>, Station) -> Unit,
+            recent: List<Recent.Item>, playing: Boolean = false, onPickLang: () -> Unit, onPlay: (List<Station>, Station) -> Unit,
             onRecent: (Recent.Item) -> Unit, onBrowse: (cat: String) -> Unit) {
     val ctx = LocalContext.current
     var lists by remember { mutableStateOf(Moods.mem ?: Moods.BUILT_IN) }
@@ -390,7 +390,8 @@ fun HomeTab(cols: List<Collection>, homeCol: String, stations: List<Station>, lo
             OutlinedButton(onPickLang, Modifier.heightIn(min = 44.dp).semantics { contentDescription = "Language for Home: $langName. Change" }) {
                 Text(langName, color = Title, fontSize = 14.sp, maxLines = 1); Text("  ▾", color = Soft, fontSize = 12.sp) }
         }
-        recent.firstOrNull()?.let { r ->
+        // only while nothing plays: once a station is on, the bar at the bottom shows it (fixed 2.10.1)
+        if (!playing) recent.firstOrNull()?.let { r ->
             Row(Modifier.padding(horizontal = 16.dp).fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Velvet)
                 .clickable(onClickLabel = "Play ${r.station.name}") { onRecent(r) }.padding(14.dp),
                 verticalAlignment = Alignment.CenterVertically) {

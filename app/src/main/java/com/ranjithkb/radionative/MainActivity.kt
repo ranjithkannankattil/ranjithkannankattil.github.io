@@ -394,7 +394,7 @@ fun App(c: MediaController?) {
             }
         }
         Box(Modifier.weight(1f)) {
-            if (tab == HOME) HomeTab(cols, homeCol, homeStations, homeLoading, stats, recentPlayed, onPickLang = { pickHome = true },
+            if (tab == HOME) HomeTab(cols, homeCol, homeStations, homeLoading, stats, recentPlayed, now.playing || now.buffering, onPickLang = { pickHome = true },
                 onPlay = { l, s -> play(l, s) }, onRecent = { r -> play(recentPlayed.map { it.station }, r.station) },
                 onBrowse = { target ->
                     // "See all" / a mood: open Stations on Home's language, in that order or kind
@@ -818,6 +818,7 @@ fun LanguageDialog(cols: List<Collection>, current: String, onPick: (String) -> 
 @Composable
 fun artBitmap(uri: String?): Bitmap? {
     val b by produceState<Bitmap?>(null, uri) {
+        value = null      // a new station or song: drop the old cover at once, so the logo shows meanwhile
         value = if (uri == null) null else withContext(Dispatchers.IO) {
             try { URL(uri).openStream().use { BitmapFactory.decodeStream(it) } } catch (e: Exception) { null }
         }

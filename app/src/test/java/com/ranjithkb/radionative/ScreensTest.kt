@@ -23,6 +23,7 @@ import org.junit.Assert.*
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.graphics.asImageBitmap
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -686,7 +687,7 @@ class ScreensTest {
         Header(onSearch = {}, onAddOwn = {})
         Box(Modifier.weight(1f)) {
             HomeTab(listOf(Collection("malayalam", "Malayalam", "", "", emptyList())), "malayalam", homeSts, false, stats,
-                emptyList(), {}, { _, _ -> }, {}, {}) }
+                emptyList(), false, {}, { _, _ -> }, {}, {}) }
         MiniPlayer(now(true), null, true, {}, {}, CastUi(true, false), {}, {}) {}
         BottomNav(HOME, 12) {}
     }
@@ -699,8 +700,32 @@ class ScreensTest {
     @Test fun r15b_home_dark() = shot("r15b-home-dark", true) { Home() }
     @Test @Config(qualifiers = "w915dp-h412dp-land-xxhdpi") fun r15c_home_landscape() = shot("r15c-home-landscape", false) { Row(Modifier.fillMaxSize()) {
         SideRail(HOME, 12) {}; Box(Modifier.weight(1f)) { HomeTab(listOf(Collection("malayalam", "Malayalam", "", "", emptyList())), "malayalam",
-            homeSts, false, stats, emptyList(), {}, { _, _ -> }, {}, {}) } } }
+            homeSts, false, stats, emptyList(), false, {}, { _, _ -> }, {}, {}) } } }
     @Test fun r15d_home_in_malayalam() { Lang.code = "ml"; try { shot("r15d-home-ml", false) { Home() } } finally { Lang.code = "en" } }
+    // 2.10.1 (his report, 4 Dec 2026): "Continue listening" stayed after he pressed play; the mini player had no logo
+    private fun homeWith(playing: Boolean) = Column(Modifier.fillMaxSize()) {
+        Box(Modifier.weight(1f)) {
+            HomeTab(listOf(Collection("malayalam", "Malayalam", "", "", emptyList())), "malayalam", homeSts, false, stats,
+                listOf(Recent.Item(homeSts[1], "Malayalam", 1L)), playing, {}, { _, _ -> }, {}, {}) }
+        if (playing) MiniPlayer(now(true), null, true, {}, {}, CastUi(false, false), {}, {}) {}
+        BottomNav(HOME, 12) {}
+    }
+    @Test fun r17_continue_listening_only_when_nothing_plays() {
+        shot("r17-home-stopped", false) { homeWith(false) }
+        rule.onNodeWithText("CONTINUE LISTENING", ignoreCase = true).assertExists()
+    }
+    @Test fun r17b_home_while_playing_no_continue_card_and_mini_player_has_a_picture() {
+        shot("r17b-home-playing", false) { homeWith(true) }
+        rule.onAllNodesWithText("CONTINUE LISTENING", ignoreCase = true).assertCountEquals(0)
+        rule.onNodeWithTag("mini-logo", useUnmergedTree = true).assertExists()   // Radio Malabar's logo (letters when none)
+    }
+    @Test fun r17c_big_player_shows_the_station_logo() {
+        val b = android.graphics.Bitmap.createBitmap(120, 60, android.graphics.Bitmap.Config.ARGB_8888).apply { eraseColor(0xFFC0392B.toInt()) }
+        RowLogos.put("malayalam:radiomalabar", b.asImageBitmap())
+        try { shot("r17c-player-logo", false) { Player(true, song = false) }
+            rule.onNodeWithTag("player-logo", useUnmergedTree = true).assertExists()
+        } finally { RowLogos.drop("malayalam:radiomalabar") }
+    }
     @Test fun r16_tag_sheet_has_the_list_and_a_box_for_your_own() {
         shot("r16-tag-sheet", false) { TagSheet("malayalam:radiomango", "Radio Mango", "malayalam", listOf("Today's hits")) {} }
         rule.onNodeWithText("Which moods or eras fit?").assertExists()
