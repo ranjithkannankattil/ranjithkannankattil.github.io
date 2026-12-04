@@ -75,8 +75,8 @@ service cloud.firestore {
     match /limits/{uid} {
       allow read: if signedAs(uid);
       allow create, update: if signedAs(uid)
-        && request.resource.data.keys().hasOnly(['last', 'lastComment', 'lastRequest', 'lastCrash'])
-        && stamp('last') && stamp('lastComment') && stamp('lastRequest') && stamp('lastCrash');
+        && request.resource.data.keys().hasOnly(['last', 'lastComment', 'lastRequest', 'lastCrash', 'lastTag'])
+        && stamp('last') && stamp('lastComment') && stamp('lastRequest') && stamp('lastCrash') && stamp('lastTag');
     }
 
     // Comments: public only once approved; the author and the owner can read them before that.
@@ -138,6 +138,48 @@ service cloud.firestore {
         && (!('trace' in request.resource.data) || text(request.resource.data.trace, 0, 4000))
         && (!('at' in request.resource.data) || request.resource.data.at is int)
         && request.resource.data.ts == request.time && gap('lastCrash', 60);
+    }
+    // ---- 2.10: hearts, listening now, moods & eras (docs/radio-next-update.md, his ideas of 3 Dec 2026)
+    function stationKey(k) { return k.matches('^[a-z0-9-]+~[^/~]{1,200}$'); }
+    // Hearts: hearts/<collection~station>/fans/<uid> = this listener has the station in Favourites. Only the id and a
+    // time, nothing about the person; counted each night (collection group "fans") for "♥ 120" and Most loved.
+    match /{path=**}/fans/{uid} {
+      allow read: if true;
+    }
+    match /hearts/{key}/fans/{uid} {
+      allow read: if true;
+      allow create, update: if signedAs(uid) && stationKey(key)
+        && request.resource.data.keys().hasOnly(['ts']) && request.resource.data.ts == request.time;
+      allow delete: if signedAs(uid) || isOwner();
+    }
+    // Listening now: now/<collection~station>/l/<uid>, a time sent at most every 4 minutes while a station plays,
+    // removed when it stops. "Listening now" = how many were sent in the last 6 minutes (a count query).
+    match /now/{key}/l/{uid} {
+      allow read: if true;
+      allow create: if signedAs(uid) && stationKey(key)
+        && request.resource.data.keys().hasOnly(['ts']) && request.resource.data.ts == request.time;
+      allow update: if signedAs(uid) && request.resource.data.keys().hasOnly(['ts'])
+        && request.resource.data.ts == request.time && resource.data.ts < request.time - duration.value(230, 's');
+      allow delete: if signedAs(uid) || isOwner();
+    }
+    // Moods & eras suggested by listeners: only the owner reads them and approves; at most one every 30 s.
+    match /tagSuggest/{id} {
+      allow read, delete: if isOwner();
+      allow create: if request.auth != null && id.matches('^' + request.auth.uid + '__[0-9]{1,15}$')
+        && request.resource.data.keys().hasOnly(['uid', 'key', 'tags', 'other', 'from', 'ts'])
+        && request.resource.data.keys().hasAll(['uid', 'key', 'tags', 'from', 'ts'])
+        && request.resource.data.uid == request.auth.uid && stationKey(request.resource.data.key)
+        && request.resource.data.tags is list && request.resource.data.tags.size() <= 12
+        && (!('other' in request.resource.data) || text(request.resource.data.other, 0, 40))
+        && request.resource.data.from in ['web', 'app']
+        && request.resource.data.ts == request.time && gap('lastTag', 30);
+    }
+    // Approved moods & eras per station, set by the owner; read by everyone (and copied nightly into station-stats).
+    match /tags/{key} {
+      allow read: if true;
+      allow write: if isOwner() && stationKey(key)
+        && request.resource.data.keys().hasOnly(['tags', 'updated'])
+        && request.resource.data.tags is list && request.resource.data.tags.size() <= 12;
     }
     // ---- Movies: the owner's private film log (movies.html). Only the owner can read or write it.
     // movielog/{uid}/watches/{id} and movielog/{uid}/watchlist/{tmdb id}

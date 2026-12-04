@@ -5,8 +5,9 @@ import { readFileSync } from "node:fs";
 import { initializeTestEnvironment, assertSucceeds, assertFails } from "@firebase/rules-unit-testing";
 import {
   doc, setDoc, getDoc, updateDoc, writeBatch, serverTimestamp, Timestamp, collection,
-  query, where, getDocs, getCountFromServer, increment, collectionGroup,
+  query, where, getDocs, getCountFromServer, increment, collectionGroup, deleteDoc,
 } from "firebase/firestore";
+import assert from "node:assert/strict";
 
 const RULES = readFileSync(new URL("../../firestore.rules", import.meta.url), "utf8");
 function withOwner(uid, rules = RULES) {
@@ -271,4 +272,43 @@ test("crashes: create-only crash reports, only the owner reads", async () => {
   await assertFails(send("u2", 1, { trace: "x".repeat(5000) }));
   await assertFails(getDoc(doc(db("u1"), "crashes/u1__1")));
   await assertSucceeds(getDoc(doc(db("owner"), "crashes/u1__1")));
+});
+
+test("hearts: your own heart per station, public to count, nobody else's to write", async () => {
+  await assertSucceeds(setDoc(doc(db("fan1"), `hearts/${K}/fans/fan1`), { ts: serverTimestamp() }));
+  await assertFails(setDoc(doc(db("fan1"), `hearts/${K}/fans/fan2`), { ts: serverTimestamp() }));
+  await assertFails(setDoc(doc(db("fan1"), `hearts/${K}/fans/fan1`), { ts: serverTimestamp(), name: "Ranjith" }));
+  await assertFails(setDoc(doc(db("fan1"), `hearts/not-a-key/fans/fan1`), { ts: serverTimestamp() }));
+  await assertSucceeds(getDocs(collectionGroup(db(null), "fans")));
+  await assertFails(deleteDoc(doc(db("fan2"), `hearts/${K}/fans/fan1`)));
+  await assertSucceeds(deleteDoc(doc(db("fan1"), `hearts/${K}/fans/fan1`)));
+});
+
+test("listening now: a time at most every 4 minutes, counted by anyone", async () => {
+  const d = db("l1");
+  await assertSucceeds(setDoc(doc(d, `now/${K}/l/l1`), { ts: serverTimestamp() }));
+  await assertFails(setDoc(doc(d, `now/${K}/l/l1`), { ts: serverTimestamp() }));          // again at once
+  await seed((x) => setDoc(doc(x, `now/${K}/l/l1`), { ts: ago(300) }));
+  await assertSucceeds(setDoc(doc(d, `now/${K}/l/l1`), { ts: serverTimestamp() }));       // 5 min later: fine
+  await assertFails(setDoc(doc(db("l2"), `now/${K}/l/l1`), { ts: serverTimestamp() }));
+  const n = await getCountFromServer(query(collection(db(null), `now/${K}/l`), where("ts", ">", ago(360))));
+  assert.equal(n.data().count, 1);
+  await assertSucceeds(deleteDoc(doc(d, `now/${K}/l/l1`)));
+});
+
+test("moods & eras: suggest one every 30 s, only the owner reads; only the owner sets a station's tags", async () => {
+  const send = (uid, extra = {}) => {
+    const d = db(uid); const b = writeBatch(d);
+    b.set(doc(d, `tagSuggest/${uid}__${Date.now()}`), { uid, key: K, tags: ["Retro", "90s"], from: "app", ts: serverTimestamp(), ...extra });
+    b.set(doc(d, `limits/${uid}`), { lastTag: serverTimestamp() }, { merge: true });
+    return b.commit();
+  };
+  await assertSucceeds(send("t1"));
+  await assertFails(send("t1"));                                       // too soon
+  await assertFails(send("t2", { tags: Array(13).fill("x") }));
+  await assertFails(getDocs(collection(db("t1"), "tagSuggest")));
+  await assertSucceeds(getDocs(collection(db("owner"), "tagSuggest")));
+  await assertFails(setDoc(doc(db("t1"), `tags/${K}`), { tags: ["Retro"], updated: serverTimestamp() }));
+  await assertSucceeds(setDoc(doc(db("owner"), `tags/${K}`), { tags: ["Retro"], updated: serverTimestamp() }));
+  await assertSucceeds(getDoc(doc(db(null), `tags/${K}`)));
 });

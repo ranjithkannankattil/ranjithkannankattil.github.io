@@ -3,6 +3,7 @@
 
 - Listening: anonymous minutes per station per day (Firestore listens/<YYYY-MM-DD>/s/<collection:station>, written by
   the website and the app). "week" = the last 7 days including today; "total" = all complete days, added once each.
+- Hearts (2.10): how many listeners have each station in Favourites; Moods & eras the owner approved.
 - Ratings: every vote (ratings/<collection~station>/votes/*): average stars and number of ratings.
 Only public data is read (with the site's public API key), so no secrets are needed. No Claude involved.
 """
@@ -65,6 +66,46 @@ def ratings() -> dict[str, list]:
     return {k: [round(t / n, 2), n] for k, (t, n) in sums.items()}
 
 
+def hearts() -> dict[str, int]:
+    """How many listeners have each station in Favourites (hearts/<collection~station>/fans/<uid>), counted, no ids kept."""
+    rows = get(f"{DOCS}:runQuery?key={KEY}", {"structuredQuery": {
+        "from": [{"collectionId": "fans", "allDescendants": True}], "select": {"fields": [{"fieldPath": "__name__"}]}}})
+    out: dict[str, int] = {}
+    for r in rows:
+        d = r.get("document")
+        if not d:
+            continue
+        parts = d["name"].split("/documents/", 1)[1].split("/")      # hearts/<key>/fans/<uid>
+        if len(parts) == 4 and parts[0] == "hearts":
+            k = parts[1].replace("~", ":", 1)
+            out[k] = out.get(k, 0) + 1
+    return out
+
+
+def tags() -> dict[str, list]:
+    """Moods & eras the owner approved per station (tags/<collection~station>.tags)."""
+    out, token = {}, ""
+    while True:
+        q = {"key": KEY, "pageSize": 300}
+        if token:
+            q["pageToken"] = token
+        try:
+            j = get(f"{DOCS}/tags?{urllib.parse.urlencode(q)}")
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return out
+            raise
+        for d in j.get("documents", []):
+            k = d["name"].rsplit("/", 1)[1].replace("~", ":", 1)
+            vals = d.get("fields", {}).get("tags", {}).get("arrayValue", {}).get("values", [])
+            t = [v["stringValue"] for v in vals if "stringValue" in v]
+            if t:
+                out[k] = t
+        token = j.get("nextPageToken", "")
+        if not token:
+            return out
+
+
 def main() -> None:
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     today = dt.datetime.now(dt.timezone.utc).date()
@@ -87,7 +128,8 @@ def main() -> None:
     data = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
             "week": dict(sorted(week.items())), "total": dict(sorted(total.items())),
             "ratings": dict(sorted(ratings().items())), "days": sorted(done)[-60:],
-            "perday": dict(sorted(perday.items())[-800:])}
+            "perday": dict(sorted(perday.items())[-800:]),
+            "hearts": dict(sorted(hearts().items())), "tags": dict(sorted(tags().items()))}
     OUT.write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False) + "\n")
     print(f"{len(week)} stations heard this week, {len(data['ratings'])} rated")
 
