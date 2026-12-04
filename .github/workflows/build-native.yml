@@ -29,8 +29,8 @@ jobs:
           RADIO_WA_NUMBER: ${{ secrets.RADIO_WA_NUMBER }}
         run: |
           if [ -n "$RADIO_WA_NUMBER" ]; then echo "WhatsApp number secret: set"; else echo "WhatsApp number secret: MISSING"; fi
-          gradle --no-daemon :app:assembleWebRelease :app:bundlePlayRelease
-          cp app/build/outputs/apk/web/release/app-web-release.apk Radio.apk
+          # Google Play only from 2.10 (his choice, 4 Dec 2026): no downloadable APK any more
+          gradle --no-daemon :app:bundlePlayRelease
           cp app/build/outputs/bundle/playRelease/app-play-release.aab Radio-Velvet-Play.aab
       - name: Keep the crash-decoding files (code shrinking renames the code; these turn crash reports back into names)
         uses: actions/upload-artifact@v4
@@ -42,7 +42,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="radio-app-v${APP_VERSION}"
+          # a new tag name: apps installed from the old APK look for "radio-app-v…" and would offer a download that no
+          # longer exists; they get the in-app note pointing to Google Play instead (radio-notes.json)
+          TAG="radio-velvet-v${APP_VERSION}"
           {
             echo "Version ${APP_VERSION} · released $(TZ=Europe/Rome date '+%-d %b %Y, %H:%M %Z')"
             echo
@@ -110,13 +112,12 @@ jobs:
             echo "- Stations, Favourites and Info at the bottom of the screen; Android Auto support"
             echo "- Pauses for calls and comes back on afterwards; sleep timer"
             echo
-            echo "Install: download Radio.apk on your Android phone, open it, and allow the install. It updates the Radio app you have."
+            echo "Get it on Google Play: https://play.google.com/store/apps/details?id=com.ranjithkb.radio"
           } > notes.md
           if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release upload "$TAG" Radio.apk --clobber --repo "$GITHUB_REPOSITORY"
             gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --latest --title "Radio Velvet ${APP_VERSION}" --notes-file notes.md
           else
-            gh release create "$TAG" Radio.apk --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
               --title "Radio Velvet ${APP_VERSION}" --notes-file notes.md
           fi
       - name: Send to Google Play test tracks (skipped until the PLAY_SERVICE_ACCOUNT secret exists)
