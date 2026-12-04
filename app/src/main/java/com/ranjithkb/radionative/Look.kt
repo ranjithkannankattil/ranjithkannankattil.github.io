@@ -411,7 +411,7 @@ fun BottomNav(tab: Int, favCount: Int, go: (Int) -> Unit) {
     Column(Modifier.background(Paper).navigationBarsPadding()) {
         HorizontalDivider(color = Line)
         Row(Modifier.fillMaxWidth().height(58.dp)) {
-            listOf(Triple(R.drawable.ln_home, t("Home"), HOME), Triple(R.drawable.ln_radio, t("Stations"), 0), Triple(R.drawable.ln_heart, if (Theme.text >= 2) t("Favourites") else t("Favourites") + " $favCount", 1),
+            listOf(Triple(R.drawable.ln_home, t("Home"), HOME), Triple(R.drawable.ln_radio, t("Stations"), 0), Triple(R.drawable.ln_heart, t("Favourites"), 1),   // 4 tabs since 2.10: no count, it didn't fit
                 Triple(R.drawable.ln_person, t("You"), 2)).forEach { (icon, label, i) ->
                 val on = tab == i
                 // the tab you're on sits in a soft pill of the theme's colour, so it's easy to see at a glance
