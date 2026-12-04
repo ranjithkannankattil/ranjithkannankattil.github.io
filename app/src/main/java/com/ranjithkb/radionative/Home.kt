@@ -134,7 +134,7 @@ object Hearts {
     }
 
     /** Once per phone: the favourites you already had count too. */
-    suspend fun backfill(ctx: Context, keys: Collection<String>) = withContext(Dispatchers.IO) {
+    suspend fun backfill(ctx: Context, keys: kotlin.collections.Collection<String>) = withContext(Dispatchers.IO) {
         if (p(ctx).getBoolean("done", false) || keys.isEmpty()) return@withContext
         try {
             val (uid, tok) = Ratings.anon(ctx)

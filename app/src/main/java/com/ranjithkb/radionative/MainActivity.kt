@@ -278,6 +278,8 @@ fun App(c: MediaController?) {
 
     // "Try again" and the automatic retry below bump this to load the list again
     var reload by remember { mutableIntStateOf(0) }
+    // a kind to open on Stations after Home's "See all" / a mood, once that language's list has loaded
+    var pendingCat by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(reload) { if (cols.isEmpty()) cols = Repo.collections(ctx) }
     LaunchedEffect(colId, reload) {
         loading = true; if (reload == 0) cat = "all"; prefs.edit().putString("col", colId).apply()
@@ -310,7 +312,6 @@ fun App(c: MediaController?) {
     var homeStations by remember { mutableStateOf<List<Station>>(emptyList()) }
     var homeLoading by remember { mutableStateOf(true) }
     var pickHome by remember { mutableStateOf(false) }
-    var pendingCat by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(homeCol, reload) {
         prefs.edit().putString("homeCol", homeCol).apply()
         homeLoading = true; homeStations = Repo.stations(ctx, homeCol); homeLoading = false
@@ -851,7 +852,7 @@ fun FullPlayer(now: NowState, c: MediaController?, cast: CastUi, onCloseAll: () 
             onShare = { share = true }, onSpotify = if (hasSong) ({ scope.launch { openInSpotify(ctx, song, artist) } }) else null,
             onSleep = { sleep = true }, onCloseAll = onCloseAll, collapse = close, isFav = isFav, onFav = onFav) {
             // 2.10: hearts, listening now and moods & eras instead of star ratings (his choice, 4 Dec 2026)
-            now.id?.removePrefix("st|")?.let { k -> if (k.contains(':')) LoveRow(k, isFav, onFav) }
+            now.id?.removePrefix("st|")?.let { k -> if (k.contains(':')) LoveRow(k, isFav, onFav ?: {}) }
         }
         if (share) ShareMenu(now) { share = false }
         if (sleep) SleepDialog { sleep = false }
