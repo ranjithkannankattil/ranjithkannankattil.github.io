@@ -70,7 +70,8 @@ def main() -> None:
     names = {c["id"]: c["name"] for c in cols}
     wanted = [c["id"] for c in cols] if (not args or args == ["all"]) else args
     # Malayalam first, as everywhere on the site
-    wanted.sort(key=lambda c: (c != "malayalam", wanted.index(c)))
+    order = list(wanted)
+    wanted = sorted(order, key=lambda c: (c != "malayalam", order.index(c)))
     OUT.mkdir(parents=True, exist_ok=True)
     calls = 0
     for col in wanted:
