@@ -1,0 +1,317 @@
+{
+"_about": "Gemini's suggested Moods & eras per station (scripts/suggest_station_tags.py). Not shown to listeners until accepted on the owner page.",
+"model": "gemini-flash-lite-latest",
+"updated": "2026-12-04",
+"stations": {
+"986malayalamradio": [
+"Film songs"
+],
+"aahafmradio": [
+"Film songs"
+],
+"ahaliafm": [],
+"air-akashvani-malayalam": [
+"News & talk"
+],
+"airalappuzha": [],
+"aircalicut": [
+"Film songs"
+],
+"airdevikulam": [],
+"airkannur": [],
+"airkozhikodefm": [
+"Film songs"
+],
+"airmalayalam": [
+"News & talk"
+],
+"akashvanithrissur": [
+"News & talk"
+],
+"amenradio": [
+"Devotional"
+],
+"ananthapurifm": [
+"Film songs"
+],
+"anbu-fm-malayalam": [],
+"arradio": [],
+"ashrayafm": [],
+"asianet": [
+"News & talk"
+],
+"aural-oldies": [
+"Retro",
+"Old film songs"
+],
+"auralmelodies": [
+"Melody"
+],
+"auralradio": [
+"Melody"
+],
+"avefm": [
+"Devotional"
+],
+"bafaradio": [
+"Devotional"
+],
+"chitrahitsmalayalam": [
+"Melody",
+"Film songs"
+],
+"deshavanifm": [],
+"dvnradio": [
+"Devotional"
+],
+"enteradio": [
+"Film songs"
+],
+"ephphatharadio": [
+"Devotional"
+],
+"fm-city-100-1": [],
+"fmrainbowkochi": [
+"Film songs",
+"Today's hits"
+],
+"globalradio": [],
+"hallos-radio": [],
+"helloradio": [],
+"hit967": [
+"Today's hits"
+],
+"homefm": [],
+"janvanifm": [],
+"jesus-radio-malayalam": [
+"Devotional"
+],
+"junefm": [
+"Film songs"
+],
+"kaathoramlive": [
+"Romantic",
+"Melody",
+"Film songs"
+],
+"kairali-news": [
+"News & talk"
+],
+"kairaly-tv": [
+"News & talk"
+],
+"kalabhavan-mani-radio": [
+"Film songs"
+],
+"kancheeravamradio": [],
+"karunasairadio": [
+"Devotional"
+],
+"kjyesudas": [
+"Melody",
+"Film songs",
+"Devotional"
+],
+"kochifm": [
+"Film songs"
+],
+"livefm1072": [
+"Film songs"
+],
+"luminousradiomalayalam": [
+"Devotional"
+],
+"mala90": [
+"90s"
+],
+"malayalambhakthiradio": [
+"Devotional"
+],
+"malayalamfmnz": [
+"Film songs"
+],
+"malayalammusic": [
+"Film songs"
+],
+"malever": [],
+"malysadan": [],
+"manjerifm": [
+"Film songs"
+],
+"marymatharadio": [
+"Devotional"
+],
+"mohanlalhits": [
+"Film songs",
+"Retro"
+],
+"muthnabiradio": [
+"Devotional"
+],
+"myradio90fm": [
+"Film songs"
+],
+"naadanchaaya": [
+"Film songs"
+],
+"nammuderadio": [
+"Film songs"
+],
+"nradiodevotional": [
+"Devotional"
+],
+"paattupetti": [
+"Film songs",
+"Retro"
+],
+"peaceradio": [
+"Devotional"
+],
+"planet-black": [],
+"planetfmnz": [],
+"pranayamradio": [
+"Romantic",
+"Melody"
+],
+"pravasibharathi": [
+"News & talk",
+"Film songs"
+],
+"premamfm": [
+"Romantic",
+"Melody",
+"Film songs"
+],
+"psalmsradio": [
+"Devotional"
+],
+"puthiyerushalemradio": [
+"Devotional"
+],
+"raagam-air-24-7": [
+"Carnatic"
+],
+"radio4u": [
+"Film songs"
+],
+"radio90fm": [
+"Film songs"
+],
+"radiobeatmalayalamhd": [
+"Today's hits",
+"Party"
+],
+"radiobenziger": [],
+"radiocu": [],
+"radiodelhimalayalam": [],
+"radiodigitalmalayali": [
+"Film songs"
+],
+"radioilmussalaf": [
+"Devotional"
+],
+"radioislam": [
+"Devotional"
+],
+"radiokeralam": [
+"Film songs"
+],
+"radiokochi": [
+"Film songs"
+],
+"radiolemonlive": [
+"Film songs"
+],
+"radiolemonnz": [
+"Film songs"
+],
+"radiolimemalayalam": [
+"Film songs"
+],
+"radiomacfast": [
+"Film songs"
+],
+"radiomalabar": [
+"Film songs"
+],
+"radiomalayalam": [
+"Film songs"
+],
+"radiomango": [
+"Today's hits",
+"Film songs"
+],
+"radiomaria": [
+"Devotional"
+],
+"radiomate": [
+"Film songs"
+],
+"radiomattoli": [],
+"radiome": [
+"Film songs"
+],
+"radiomediavillage": [],
+"radiomythri": [],
+"radioneythal": [],
+"radioonattukara": [],
+"radiopalakkad": [],
+"radiosallapam": [
+"Film songs"
+],
+"radiosarangi": [],
+"radioshree": [],
+"radiosunobahrain": [
+"Film songs"
+],
+"radiosunomalayalam": [
+"Film songs"
+],
+"radiotirur": [],
+"radioutsav": [
+"Film songs"
+],
+"radiovoxa": [],
+"radiowind": [
+"Devotional"
+],
+"rafaradio": [
+"Devotional"
+],
+"recastfm": [
+"Film songs"
+],
+"retro-ma": [
+"Retro",
+"Old film songs"
+],
+"reviveradiomalayalam": [
+"Devotional"
+],
+"sargakshetrafm": [],
+"shahimsha-online-radio": [],
+"shaiva-lahari": [
+"Devotional"
+],
+"shalomradio": [
+"Devotional"
+],
+"swarnanjalidevotionalradio": [
+"Devotional"
+],
+"translation-of-the-quran-in-malayalam": [
+"Devotional"
+],
+"vbmalayalam": [
+"Film songs",
+"Old film songs"
+],
+"vividh-bharati-thiruvananthapuram": [
+"Film songs",
+"Light music"
+],
+"worldtoworldradio": [
+"Devotional"
+]
+}
+}
