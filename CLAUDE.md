@@ -139,8 +139,9 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
 - **Android TV** (on `radio-native-dev`, not released yet): `TvActivity.kt` (rows of stations for the remote, big player, always dark),
   its own LEANBACK launcher entry and banner. `tv-test.yml` drives it on an Android TV emulator (screenshots + video to branch
   `velvet-tv-results`). Play Console: Android TV form factor added by him 20 Nov 2026; TV screenshots + 1280×720 banner are on R2 at
-  `radio/play/tv/` and went on the listing (run "Play store screenshots" with `tv`). Still to do: release a bundle with TV in it
-  (2.9.0, sent 21 Nov), mention "Android TV" in the description, then he opts in under Form factors.
+  `radio/play/tv/` and went on the listing (run "Play store screenshots" with `tv`). He opted in to Android TV under Form factors on
+  4 Dec 2026 (Google restarted the review; TV review is separate). Still to do: mention "Android TV" in the description
+  ("Play store screenshots" workflow with tv-text; read prints the store text) — only with his yes.
 - **2.9.0** (sent to Google 21 Nov 2026, code 2033, replacing 2.8.0 in review; he chose to send it before 2.8.0 was approved): Android TV, Favourites as tiles (Settings → Favourites), Settings keeps its
   scroll place, alarm Save in the top bar, and the alarm fix from his silent 7:50 alarm (21 Nov 2026): another app taking the
   sound no longer ends a ringing alarm (only Stop / Snooze / his own pause do), and a guard 40 s after firing
