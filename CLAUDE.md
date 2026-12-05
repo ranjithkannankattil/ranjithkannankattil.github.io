@@ -136,6 +136,9 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   in-app note pointing to Play). The uploader (play-uploader) may release to **production** since 4 Dec 2026, so every push to
   `radio-native` now goes to production too (`PLAY_PRODUCTION=1`). **When 2.10 is approved**: merge branch `radio-web-2.10`
   into main (Radio page without ratings, Most loved, FAQ updated).
+- **"Latest" GitHub release must stay `radio-app-v2.9.0`** (fixed 5 Dec 2026): downloaded apps 2.0–2.8 fetch
+  `releases/latest/download/Radio.apk`; 2.9.0 then shows them the move-to-Play note. Play releases are created with
+  `--latest=false` (build-native.yml, on radio-native-dev until the next release); "Mark a release as latest" workflow resets it.
 - **2.10.1** (sent to Google 4 Dec 2026, code 2035, replacing 2.10.0 in review, with the TV opt-in and the "Android TV" line in
   the description): station logo in the mini player and on the big player's cover (Velvet mark only without a logo), Home's
   Continue listening hidden while playing, and after a call the radio stays silent until the phone leaves call mode, then
