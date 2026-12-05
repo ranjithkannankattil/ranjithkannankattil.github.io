@@ -1,0 +1,29 @@
+12-05 22:07:49.259  5024  5151 I TestRunner: started: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)
+12-05 22:07:49.262  5024  5024 I MediaController: Init 9e40c20 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 22:07:49.303  1527  1848 I AiAiEcho: Predicting[0]:
+12-05 22:07:49.303  1527  1848 I AiAiEcho: EchoTargets:
+12-05 22:07:49.303  1527  1848 I AiAiEcho: Filtered by AiAi flag check:
+12-05 22:07:49.303  1527  1848 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 22:07:49.304  1527  1848 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-05 22:07:49.311  1527  1872 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-05 22:07:49.311  1527  1872 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-05 22:07:49.313  1527  1872 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-05 22:07:49.313  1527  1872 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-05 22:07:49.329   878   996 V WallpaperService: Setting wallpaper dimming: 0
+12-05 22:07:49.336  5024  5151 I VELVET-TEST: next alarm: want Soon Sun Dec 06 01:10:00 UTC 2026, Android has Sun Dec 06 01:10:00 UTC 2026
+12-05 22:07:49.340   878   878 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-05 22:07:49.359   878   878 D Tonal   : Tonal Palette - index: 4. Main color: ff343e65
+12-05 22:07:49.359   878   878 D Tonal   : Colors: ff0b0c16, ff141627, ff1d2138, ff272d4c, ff343e65, ff41477e, ff4e5597, ff8184a4, ff898cc3, ff9e9ecd, ffb7b6d9, ffd9d7eb, ffefeef7
+12-05 22:07:49.359   878   878 D Tonal   : Gradients:
+12-05 22:07:49.359   878   878 D Tonal   : 	Normal GradientColors(ff343e65, ff343e65)
+12-05 22:07:49.359   878   878 D Tonal   : 	Dark GradientColors(ff272d4c, ff272d4c)
+12-05 22:07:49.359   878   878 D Tonal   : 	Extra dark: GradientColors(ff1d2138, ff1d2138)
+12-05 22:07:49.363  1527  1848 I AiAiEcho: Predicting[0]:
+12-05 22:07:49.364  1527  1848 I AiAiEcho: EchoTargets:
+12-05 22:07:49.364  1527  1848 I AiAiEcho: Filtered by AiAi flag check:
+12-05 22:07:49.365  1527  1848 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 22:07:49.369  1527  1848 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-05 22:07:49.370  5024  5024 I MediaController: Release 9e40c20 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 22:07:49.371  5024  5024 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 22:07:49.383   878   930 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-05 22:07:49.394  5024  5151 I TestRunner: finished: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)

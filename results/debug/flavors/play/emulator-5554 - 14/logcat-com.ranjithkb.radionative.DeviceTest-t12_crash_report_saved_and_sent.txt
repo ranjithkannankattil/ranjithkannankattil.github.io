@@ -1,0 +1,277 @@
+12-05 22:06:29.853  5024  5151 I TestRunner: started: t12_crash_report_saved_and_sent(com.ranjithkb.radionative.DeviceTest)
+12-05 22:06:29.859  3544  6215 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-05 22:06:29.859  3544  6215 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-05 22:06:29.859  3544  6215 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-05 22:06:29.860  3544  6215 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:29.866  3544  6215 I NamespaceManager: Package 1 name not found! Using module version.
+12-05 22:06:29.876  2799  6371 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-05 22:06:29.891   878   953 D EGL_emulation: app_time_stats: avg=397.53ms min=94.09ms max=1384.66ms count=5
+12-05 22:06:29.893  1527  1872 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-05 22:06:29.893  1527  1872 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-05 22:06:29.906  3544  6220 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-05 22:06:29.910  3544  6220 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-05 22:06:29.910  3544  6220 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:29.911  3544  6220 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-05 22:06:29.911  3544  6220 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-05 22:06:29.911  3544  6220 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-05 22:06:29.913  3544  6220 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:29.913  3544  6220 I NamespaceManager: Package 1 name not found! Using module version.
+12-05 22:06:29.919  1527  1872 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-05 22:06:29.919  1527  1872 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-05 22:06:29.919  5024  5024 I MediaController: Init 9790098 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 22:06:29.933  5970  5970 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-05 22:06:29.933  5970  5970 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-05 22:06:29.934  5970  5970 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-05 22:06:29.934  5970  5970 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-05 22:06:29.965  1633  6355 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-05 22:06:29.968  1468  1686 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onFailure():577 delight.registerManifest() cancelled
+12-05 22:06:29.968  1468  1686 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dictionarypack/Omei-normal/metadata.json to delight-2023020919.fetched (constraints: m:b:u:l)
+12-05 22:06:29.968  1468  1686 I SP      : Requesting download of URL https://dl.google.com/android/voice/gboard/terse/superpacks-manifest-20210519.json to gboard-small-speech-packs-1327534105.fetched (constraints: m:b:u:l)
+12-05 22:06:29.971  1633  6226 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-05 22:06:29.976  3544  6215 I PTCommittedOperation: Receive new configuration for com.google.android.gms.people
+12-05 22:06:29.980  1468  1616 I SuperDelight: SuperDelightManager$2.onSuccess():635 delight sync success, adding to data file manager
+12-05 22:06:29.980  1468  1686 I SP      : <==== Finishing job {W:b:u:l, bg}, 339 ms. elapsed since start
+12-05 22:06:29.981  1468  1616 I DataFileManager: DataFileManager.addDataWithoutNotify():162 data en-US already exists
+12-05 22:06:29.981  1468  1686 I SP      : Download stopped: manifests:content_cache-2022112214, succeeded, size: 797
+12-05 22:06:30.024  4540  4685 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@95bd3e8
+12-05 22:06:30.025   878   878 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-05 22:06:30.027   878   878 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-05 22:06:30.035   878   878 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.KeyguardSliceProvider$$ExternalSyntheticLambda0@f754f8
+12-05 22:06:30.038  2799  6387 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.dialer
+12-05 22:06:30.046  1633  6208 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-05 22:06:30.051  1633  6355 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-05 22:06:30.062  1633  6355 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-05 22:06:30.063  1633  6355 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-05 22:06:30.063  1633  6355 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.people [CONTEXT service_id=340 ]
+12-05 22:06:30.064   335  6403 I resolv  : GetAddrInfoHandler::run: {104 104 104 983144 10142 0}
+12-05 22:06:30.067  1633  6226 V Backup  : [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-05 22:06:30.068  1633  6226 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-05 22:06:30.069  1633  6226 I LocationHistory: [IntentOperation] Module is disabled [CONTEXT service_id=314 ]
+12-05 22:06:30.073  3544  6233 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-05 22:06:30.074  3544  6233 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-05 22:06:30.074  3544  6233 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:30.074  3544  6233 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-05 22:06:30.074  3544  6233 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-05 22:06:30.075  3544  6233 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-05 22:06:30.075  3544  6233 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:30.075  3544  6233 I NamespaceManager: Package 1 name not found! Using module version.
+12-05 22:06:30.081  4540  4679 I BugleRcsProvisioning: RcsProvisioningEventReceiver: Received ProvisioningEvent: Send Provisioning Session ID
+12-05 22:06:30.081   335  6418 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-05 22:06:30.083   878   878 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$showNextAlarm$1@9da8c4d
+12-05 22:06:30.089   335  6417 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-05 22:06:30.094   335  6418 I resolv  : res_nsend: used send_dg 95 terrno: 0
+12-05 22:06:30.094   335  6418 I resolv  : doQuery: rcode=0, ancount=4, return value=95
+12-05 22:06:30.095   335  6417 I resolv  : res_nsend: used send_dg 143 terrno: 0
+12-05 22:06:30.096   335  6417 I resolv  : doQuery: rcode=0, ancount=4, return value=143
+12-05 22:06:30.097  1468  6380 D TrafficStats: tagSocket(105) with statsTag=0xffffffff, statsUid=-1
+12-05 22:06:30.119  1468  6380 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-05 22:06:30.120  1468  6380 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-05 22:06:30.120  1468  6380 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (max-target-q, reflection, denied)
+12-05 22:06:30.120  1468  6380 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-05 22:06:30.120  1468  6380 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-05 22:06:30.120  1468  6380 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
+12-05 22:06:30.120  1468  6380 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
+12-05 22:06:30.120  1468  6380 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
+12-05 22:06:30.120  1468  6380 W putmethod.latin: Reached maximum number of hidden api access warnings.
+12-05 22:06:30.139  1527  1848 I AiAiEcho: Predicting[0]:
+12-05 22:06:30.139  1527  1848 I AiAiEcho: EchoTargets:
+12-05 22:06:30.139  1527  1848 I AiAiEcho: Filtered by AiAi flag check:
+12-05 22:06:30.141  1527  1848 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 22:06:30.143  1527  1848 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-05 22:06:30.160  1468  1686 I SP      : Successfully got manifest for emoji-manifest: manifests:emoji-2023020111
+12-05 22:06:30.164  5024  5151 I VELVET-ALARM: crash: IllegalStateException: TEST crash from the automated device check — please delete · at com.ranjithkb.radionative.DeviceTest.t12_crash_report_saved_and_sent(DeviceTest.kt:425)
+12-05 22:06:30.165  1633  6355 W PeoplePU: getComponentEnabledSetting failed.
+12-05 22:06:30.165  1633  6355 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:6034)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3097)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at bvox.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at bvgq.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at java.lang.Thread.run(Thread.java:1012)
+12-05 22:06:30.165  1633  6355 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at com.android.server.pm.ComputerEngine.getComponentEnabledSettingInternal(ComputerEngine.java:5159)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at com.android.server.pm.ComputerEngine.getComponentEnabledSetting(ComputerEngine.java:5141)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at com.android.server.pm.IPackageManagerBase.getComponentEnabledSetting(IPackageManagerBase.java:388)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:3012)
+12-05 22:06:30.165  1633  6355 W PeoplePU: 	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:6334)
+12-05 22:06:30.165  1633  6355 W PeoplePU:
+12-05 22:06:30.172   878   930 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-05 22:06:30.179   878   930 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-05 22:06:30.181  4540  4667 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.receiver.RcsProvisioningEventReceiver@da5dd57
+12-05 22:06:30.186  4540  4674 I BugleRcsProvisioning: RcsProvisioningEventReceiver: Received ProvisioningEvent: Availability updated
+12-05 22:06:30.186  4540  4674 I BugleRcsProvisioning: RcsProvisioningEventReceiver: Bugle receives rcs availability update to: 10
+12-05 22:06:30.194  1468  1613 E MDDMetricsProcessor: MDDMetricsProcessor.processDownloadSuccess():87 nebulae-lc-artifacts is not requested
+12-05 22:06:30.198  1468  1686 I SP      : Sync for emoticon_content_description succeeded in 413 ms: no changes
+12-05 22:06:30.207  1633  6355 I FsaEntryPointSwitcher: setting component enabled=1 for com.google.android.gms.people.sync.focus.ContactsSyncAdapterService
+12-05 22:06:30.208  1633  6355 I FsaEntryPointSwitcher: Setting component enabled succeeds.
+12-05 22:06:30.209  1633  6355 W PeoplePU: getComponentEnabledSetting failed.
+12-05 22:06:30.209  1633  6355 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:6034)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3097)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at bvox.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at bvgq.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):29)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 22:06:30.209  1633  6355 W PeoplePU: 	at java.lang.Thread.run(Thread.java:1012)
+12-05 22:06:30.210  1468  1686 I SP      : GC for 'emoticon_content_description' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-05 22:06:30.217  3544  6215 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-05 22:06:30.217  3544  6215 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-05 22:06:30.217  3544  6215 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:30.218  3544  6215 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-05 22:06:30.218  3544  6215 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-05 22:06:30.218  3544  6215 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-05 22:06:30.218  3544  6215 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:30.219  3544  6215 I NamespaceManager: Package 1 name not found! Using module version.
+12-05 22:06:30.224  1633  6355 W PeoplePU: getComponentEnabledSetting failed.
+12-05 22:06:30.224  1633  6355 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:6034)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3097)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at bvox.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at buru.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 22:06:30.224  1633  6355 W PeoplePU: 	at java.lang.Thread.run(Thread.java:1012)
+12-05 22:06:30.225  1468  1686 I SP      : Successfully got manifest for dynamic_art-manifest: manifests:dynamic_art-20220108
+12-05 22:06:30.229  1468  1686 I SP      : Successfully got manifest for content_cache-manifest: manifests:content_cache-2022112214
+12-05 22:06:30.235  1468  1686 I EmojiSlicingStrategy: EmojiSlicingStrategy.matchEnabledLocalesWithPackLocales():127 matchEnabledLocalesWithPackLocales() : User enabled 1 locales; returning 1 slices
+12-05 22:06:30.235  1468  1686 I SP      : Syncing emoji (2023020111) with slices: [{60932fe37d5f6d7a3e60488d8a1755c4, m:*:*:*}], metadata: false
+12-05 22:06:30.237  4540  4685 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.receiver.RcsProvisioningEventReceiver@869204f
+12-05 22:06:30.242  4540  4540 W BugleRcsEngine: [2] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-05 22:06:30.243  4540  4540 I BugleRcsEngine: [2] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-05 22:06:30.246  4540  4540 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-05 22:06:30.247  4540  4540 I BugleRcsEngine: [2] brox.b: Using config server URL from bqas
+12-05 22:06:30.251  4540  4540 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability subscription{id:1}, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-05 22:06:30.251  4540  4540 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: updateRcsAvailability, currentAvailability: 10, newAvailability: 10, hint: NO_HINT
+12-05 22:06:30.252  4540  6254 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailability is Carrier RCS is not set up, simId hash = 4233046615638149609, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-05 22:06:30.259  4540  4679 I BugleRcsProvisioning: RcsProvisioningEventReceiver: Received ProvisioningEvent: Update provisioning status
+12-05 22:06:30.261  4540  4685 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.receiver.RcsProvisioningEventReceiver@41726b
+12-05 22:06:30.262  1468  1686 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 1 candidates
+12-05 22:06:30.270   878   878 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-05 22:06:30.279   878   878 W ConstraintSet: id unknown center_vertical_guideline
+12-05 22:06:30.279   878   878 W ConstraintSet: id unknown action_button_guideline
+12-05 22:06:30.279   878   878 W ConstraintSet: id unknown icon
+12-05 22:06:30.279   878   878 W ConstraintSet: id unknown media_seamless
+12-05 22:06:30.279   878   878 W ConstraintSet: id unknown media_action_barrier_start
+12-05 22:06:30.279   878   878 W ConstraintSet: id unknown media_action_barrier_end
+12-05 22:06:30.279   878   878 W ConstraintSet: id unknown media_action_barrier_top
+12-05 22:06:30.279   878   878 W ConstraintSet: id unknown remove_text
+12-05 22:06:30.279   878   878 W ConstraintSet: id unknown settings
+12-05 22:06:30.279   878   878 W ConstraintSet: id unknown dismiss
+12-05 22:06:30.279   878   878 W ConstraintSet: id unknown cancel
+12-05 22:06:30.282   878   878 W ConstraintSet: id unknown center_vertical_guideline
+12-05 22:06:30.282   878   878 W ConstraintSet: id unknown action_button_guideline
+12-05 22:06:30.282   878   878 W ConstraintSet: id unknown icon
+12-05 22:06:30.282   878   878 W ConstraintSet: id unknown media_seamless
+12-05 22:06:30.282   878   878 W ConstraintSet: id unknown media_action_barrier_start
+12-05 22:06:30.282   878   878 W ConstraintSet: id unknown media_action_barrier_end
+12-05 22:06:30.283   878   878 W ConstraintSet: id unknown media_action_barrier_top
+12-05 22:06:30.283   878   878 W ConstraintSet: id unknown remove_text
+12-05 22:06:30.283   878   878 W ConstraintSet: id unknown settings
+12-05 22:06:30.283   878   878 W ConstraintSet: id unknown dismiss
+12-05 22:06:30.283   878   878 W ConstraintSet: id unknown cancel
+12-05 22:06:30.292  3544  6217 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-05 22:06:30.299  2799  6370 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.surveys#com.google.android.dialer
+12-05 22:06:30.321  1468  1468 I SpBackgroundTask: SuperpacksBackgroundJobService.onStartJob():23 onStartJob: android.app.job.JobParameters@bbe5e0e
+12-05 22:06:30.322  1468  1468 I SP      : ====> Starting job {m:b:u:l, bg}
+12-05 22:06:30.340  1633  6355 I PeopleGalProvider: Gal directories started.
+12-05 22:06:30.343  1633  6355 I PeopleGalProvider: Method 1 completed.
+12-05 22:06:30.344  1633  6355 I PeopleGalProvider: Method 1 finished successfully.
+12-05 22:06:30.349  1468  1686 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 1 pending: emoji:60932fe37d5f6d7a3e60488d8a1755c4 * {m:b:u:l, bg}
+12-05 22:06:30.350  1468  1686 I SP      : Syncing dynamic_art (20220108) with slices: [b1f6f47a53f7820be91b9fe247728980, 305f81355a729e382ea9f374dd286d9f], metadata: false
+12-05 22:06:30.350  1468  1686 I SP      : Successfully got manifest for transformer_concept-manifest: manifests:transformer_concept-2023011913
+12-05 22:06:30.352  3827  3827 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10130; state: ENABLED
+12-05 22:06:30.353  5970  5970 D BluetoothPbapService:  onChange on contact uri
+12-05 22:06:30.361  4711  4745 W BugleRcsEngine: [50] bpxc.w: Unable to send diagnostic log
+12-05 22:06:30.357  1633  6355 I GalProviderController: setting component enabled=1 for com.google.android.gms.people.service.galprovider.PeopleGalProvider
+12-05 22:06:30.362  1633  6355 I GalProviderController: Setting component enabled succeeds.
+12-05 22:06:30.362  4711  4745 I BugleRcsEngine: [50] brga.s: ProvisioningEngineManager: onCsLibPhenotypeUpdated, provisioningTaskInBugleEnabled = true, currentProvisioningStrategy = brka
+12-05 22:06:30.362  4711  4745 I BugleRcsEngine: [50] brga.s: ProvisioningEngineManager: onCsLibPhenotypeUpdated, provisioningTaskInBugleEnabled = true, currentProvisioningStrategy = brka
+12-05 22:06:30.362  4711  4745 I BugleRcsEngine: [50] brga.s: ProvisioningEngineManager: onCsLibPhenotypeUpdated, provisioningTaskInBugleEnabled = true, currentProvisioningStrategy = brka
+12-05 22:06:30.367  1468  1686 I SP      : Scheduling: job start ({m:b:u:l, bg}), 1 started, 0 paused, 0 scheduled, 1 pending: emoji:60932fe37d5f6d7a3e60488d8a1755c4 @ * {m:b:u:l, bg}
+12-05 22:06:30.367  1468  1686 I SP      : Successfully got manifest for delight-manifest: manifests:delight-2023020919
+12-05 22:06:30.375  1633  6355 I PeopleGalProvider: Gal directories started.
+12-05 22:06:30.397  1633  6355 I PeopleGalProvider: Method 1 completed.
+12-05 22:06:30.397  1633  6355 I PeopleGalProvider: Method 1 finished successfully.
+12-05 22:06:30.438   525   643 W system_server: Long monitor contention with owner binder:525_1 (540) at void com.android.server.am.OomAdjuster.performUpdateOomAdjPendingTargetsLocked(int)(OomAdjuster.java:920) waiters=0 in int com.android.server.am.ActivityManagerService.getUidState(int) for 115ms
+12-05 22:06:30.444  3544  6425 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-05 22:06:30.444  3827  5255 I ConfigUpdater: Update started
+12-05 22:06:30.448   878   996 V WallpaperService: Setting wallpaper dimming: 0
+12-05 22:06:30.472  3544  6215 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-05 22:06:30.475  3544  6215 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-05 22:06:30.481  3544  6215 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:30.481  3544  6215 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-05 22:06:30.482  3544  6215 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-05 22:06:30.482  3544  6215 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-05 22:06:30.482  3544  6215 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:30.483  3544  6215 I NamespaceManager: Package 1 name not found! Using module version.
+12-05 22:06:30.496   878   878 D Tonal   : Tonal Palette - index: 4. Main color: ff343e65
+12-05 22:06:30.496   878   878 D Tonal   : Colors: ff0b0c16, ff141627, ff1d2138, ff272d4c, ff343e65, ff41477e, ff4e5597, ff8184a4, ff898cc3, ff9e9ecd, ffb7b6d9, ffd9d7eb, ffefeef7
+12-05 22:06:30.496   878   878 D Tonal   : Gradients:
+12-05 22:06:30.496   878   878 D Tonal   : 	Normal GradientColors(ff343e65, ff343e65)
+12-05 22:06:30.496   878   878 D Tonal   : 	Dark GradientColors(ff272d4c, ff272d4c)
+12-05 22:06:30.496   878   878 D Tonal   : 	Extra dark: GradientColors(ff1d2138, ff1d2138)
+12-05 22:06:30.498  1468  1686 I SuperDelight: SuperDelightDownloadMetadataParser.parse():185 SuperDelightDownloadMetadataParser#parse(delight): Manifest parsed with 885 packs
+12-05 22:06:30.500  1468  1498 I putmethod.latin: Background concurrent copying GC freed 207370(7975KB) AllocSpace objects, 132(3500KB) LOS objects, 49% free, 10MB/21MB, paused 23us,20us total 126.772ms
+12-05 22:06:30.515  1468  1500 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[4]
+12-05 22:06:30.515  1468  1500 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[4]
+12-05 22:06:30.534  1468  1686 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji/20230201113008/en_us.zip to 60932fe37d5f6d7a3e60488d8a1755c4.zip.fetched (constraints: m:b:u:l)
+12-05 22:06:30.538  1468  6428 D TrafficStats: tagSocket(107) with statsTag=0xffffffff, statsUid=-1
+12-05 22:06:30.563  1633  3381 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=36
+12-05 22:06:30.565  1633  6355 W ChimeraUtils: Module com.google.android.gms.people missing resource null(0)
+12-05 22:06:30.572   878   878 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+12-05 22:06:30.574  3544  6217 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-05 22:06:30.582  3544  6217 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-05 22:06:30.583  3544  6217 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:30.584  3544  6217 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-05 22:06:30.585  3544  6217 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-05 22:06:30.585  3544  6217 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-05 22:06:30.586  3544  6217 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:30.586  3544  6217 I NamespaceManager: Package 1 name not found! Using module version.
+12-05 22:06:30.598   878   930 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-05 22:06:30.631  1633  6354 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation for action com.google.android.gms.phenotype.COMMITTED (6355) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 328ms
+12-05 22:06:30.638  3544  3681 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:06:30.646  3544  3681 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:06:30.647  3544  3681 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:06:30.649  5970  6427 D BluetoothPbapUtils: primaryVersionCounter = 0, secondaryVersionCounter=0
+12-05 22:06:30.650  3544  6220 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-05 22:06:30.655  3544  6220 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-05 22:06:30.657  3544  6220 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:30.658  3544  6220 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-05 22:06:30.658  3544  6220 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-05 22:06:30.659  3544  6220 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-05 22:06:30.659  3544  6220 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-05 22:06:30.662  3544  6220 I NamespaceManager: Package 1 name not found! Using module version.
+12-05 22:06:30.669  5024  5024 I MediaController: Release 9790098 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 22:06:30.669  5024  5024 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 22:06:30.672  5024  5151 I TestRunner: finished: t12_crash_report_saved_and_sent(com.ranjithkb.radionative.DeviceTest)

@@ -1,0 +1,7 @@
+12-05 22:12:33.604  5024  5151 I TestRunner: started: t35_listening_now_and_hearts_reach_the_database(com.ranjithkb.radionative.DeviceTest)
+12-05 22:12:33.619  5024  5024 I MediaController: Init ea82eb8 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 22:12:33.651   525  2024 W InputManager-JNI: Input channel object 'd40df70 com.ranjithkb.radio.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-05 22:12:34.107  5024  5151 I VELVET-TEST: listening now for the test station: 1
+12-05 22:12:35.055  5024  5024 I MediaController: Release ea82eb8 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 22:12:35.055  5024  5024 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 22:12:35.057  5024  5151 I TestRunner: finished: t35_listening_now_and_hearts_reach_the_database(com.ranjithkb.radionative.DeviceTest)

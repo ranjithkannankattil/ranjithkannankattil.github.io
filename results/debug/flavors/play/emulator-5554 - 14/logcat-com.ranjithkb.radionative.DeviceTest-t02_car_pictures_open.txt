@@ -1,0 +1,697 @@
+12-05 22:04:26.176  5024  5151 I TestRunner: started: t02_car_pictures_open(com.ranjithkb.radionative.DeviceTest)
+12-05 22:04:26.190  1100  1100 D CarrierSvcBindHelper: onPackageModified: com.google.android.apps.wellbeing
+12-05 22:04:26.200  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:26.201  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:26.203   525   631 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-05 22:04:26.212  1072  1072 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-05 22:04:26.212  1072  1072 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-05 22:04:26.213  1100  1100 D CarrierSvcBindHelper: No carrier app for: 0
+12-05 22:04:26.216  5024  5024 I MediaController: Init 72dca65 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 22:04:26.227   878   930 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-05 22:04:26.230  5024  5024 I SessionManager: End session for com.ranjithkb.radio
+12-05 22:04:26.245  1100  1391 D ImsResolver: maybeAddedImsService, packageName: com.google.android.apps.wellbeing
+12-05 22:04:26.247   878   930 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-05 22:04:26.255   878   878 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-05 22:04:26.277  5024  5024 I MediaSessionImpl: Release c7c7ab1 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-05 22:04:26.282  3544  3544 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.instantapps.START pkg=com.google.android.gms }
+12-05 22:04:26.286   878   930 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-05 22:04:26.294  5024  5024 I MediaController: Release 34989cd [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-05 22:04:26.296  1072  1072 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-05 22:04:26.299   525   955 W MediaSessionRecord: error unlinking to binder death
+12-05 22:04:26.299   525   955 W MediaSessionRecord: java.util.NoSuchElementException: Death link does not exist (NAME_NOT_FOUND)
+12-05 22:04:26.299   525   955 W MediaSessionRecord: 	at android.os.BinderProxy.unlinkToDeath(Native Method)
+12-05 22:04:26.299   525   955 W MediaSessionRecord: 	at com.android.server.media.MediaSessionRecord$ControllerStub.unregisterCallback(MediaSessionRecord.java:1648)
+12-05 22:04:26.299   525   955 W MediaSessionRecord: 	at android.media.session.ISessionController$Stub.onTransact(ISessionController.java:394)
+12-05 22:04:26.299   525   955 W MediaSessionRecord: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 22:04:26.299   525   955 W MediaSessionRecord: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 22:04:26.299   525   955 E JavaBinder: *** Uncaught remote exception! Exceptions are not yet supported across processes. Client PID 878 UID 10168.
+12-05 22:04:26.299   525   955 E JavaBinder: java.lang.ArrayIndexOutOfBoundsException: length=0; index=0
+12-05 22:04:26.299   525   955 E JavaBinder: 	at java.util.concurrent.CopyOnWriteArrayList.elementAt(CopyOnWriteArrayList.java:389)
+12-05 22:04:26.299   525   955 E JavaBinder: 	at java.util.concurrent.CopyOnWriteArrayList.remove(CopyOnWriteArrayList.java:482)
+12-05 22:04:26.299   525   955 E JavaBinder: 	at com.android.server.media.MediaSessionRecord$ControllerStub.unregisterCallback(MediaSessionRecord.java:1653)
+12-05 22:04:26.299   525   955 E JavaBinder: 	at android.media.session.ISessionController$Stub.onTransact(ISessionController.java:394)
+12-05 22:04:26.299   525   955 E JavaBinder: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 22:04:26.299   525   955 E JavaBinder: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 22:04:26.301  5024  5024 I ExoPlayerImpl: Release 4db2227 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-05 22:04:26.368  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:26.370   878   930 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-05 22:04:26.370   878   930 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-05 22:04:26.371   878   930 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-05 22:04:26.380  1072  1072 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-05 22:04:26.380  1072  1072 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-05 22:04:26.380  1072  1072 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-05 22:04:26.381   878   930 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-05 22:04:26.381   878   930 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-05 22:04:26.381   878   930 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-05 22:04:26.382   878   930 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-05 22:04:26.388  5024  5024 I ExoPlayerImpl: Init 9827219 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 22:04:26.397   878   930 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-05 22:04:26.411  3544  3544 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.INTERNAL_IDENTITY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 22:04:26.446  5024  5024 I MediaSessionImpl: Init f4ab4b7 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 22:04:26.454  1072  1072 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-05 22:04:26.454  1072  1072 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-05 22:04:26.454  1072  1072 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-05 22:04:26.455  1072  1072 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-05 22:04:26.465  1072  1072 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 2
+12-05 22:04:26.466  1072  1072 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-05 22:04:26.466  1072  1072 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+12-05 22:04:26.467  1072  1072 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 2
+12-05 22:04:26.468  1072  1072 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-05 22:04:26.468  1072  1072 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+12-05 22:04:26.469  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:26.473  5024  5024 W CarApp.Conn: Null response from content provider when checking connection to the car, treating as disconnected
+12-05 22:04:26.476  5024  5024 I MediaController: Init 9621e90 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 22:04:26.511  1527  1527 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.apps.wellbeing.
+12-05 22:04:26.512  1527  2918 I AiAiEcho: AppIndexer Package:[com.google.android.apps.wellbeing] UserProfile:[0] Enabled:[true].
+12-05 22:04:26.513  1527  2918 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.apps.wellbeing], userId:[0], reason:[package is updated.].
+12-05 22:04:26.535   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:26.537   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:26.537   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:26.538   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:26.560   525   618 E RoleControllerManager: Error calling grantDefaultRoles()
+12-05 22:04:26.560   525   618 E RoleControllerManager: java.util.concurrent.TimeoutException
+12-05 22:04:26.560   525   618 E RoleControllerManager: 	at android.permission.jarjar.com.android.internal.infra.AndroidFuture.triggerTimeout(AndroidFuture.java:289)
+12-05 22:04:26.560   525   618 E RoleControllerManager: 	at android.permission.jarjar.com.android.internal.infra.AndroidFuture$$ExternalSyntheticLambda1.run(Unknown Source:2)
+12-05 22:04:26.560   525   618 E RoleControllerManager: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-05 22:04:26.560   525   618 E RoleControllerManager: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 22:04:26.560   525   618 E RoleControllerManager: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-05 22:04:26.560   525   618 E RoleControllerManager: 	at android.os.Looper.loop(Looper.java:294)
+12-05 22:04:26.560   525   618 E RoleControllerManager: 	at com.android.server.SystemServer.run(SystemServer.java:970)
+12-05 22:04:26.560   525   618 E RoleControllerManager: 	at com.android.server.SystemServer.main(SystemServer.java:664)
+12-05 22:04:26.560   525   618 E RoleControllerManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-05 22:04:26.560   525   618 E RoleControllerManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-05 22:04:26.560   525   618 E RoleControllerManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:949)
+12-05 22:04:26.634  4540  4685 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@95bd3e8
+12-05 22:04:26.641  3544  5079 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-05 22:04:26.648  3544  5079 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-05 22:04:26.665  3544  3544 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-05 22:04:26.666  3544  3544 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-05 22:04:26.695  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:26.751  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:26.767   878   953 D EGL_emulation: app_time_stats: avg=1936.56ms min=1936.56ms max=1936.56ms count=1
+12-05 22:04:26.785  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:26.840   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:26.846   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:26.846   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:26.847   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:26.877   525   535 I system_server: Background young concurrent copying GC freed 599655(20MB) AllocSpace objects, 39(1420KB) LOS objects, 38% free, 33MB/54MB, paused 49us,59us total 179.700ms
+12-05 22:04:26.895  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:26.961  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.015   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:27.017   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:27.017   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:27.018   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:27.029  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:27.063  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.160  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:27.164   335  5239 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-05 22:04:27.164   335  5240 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-05 22:04:27.165   335  5241 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-05 22:04:27.203   335  5240 I resolv  : res_nsend: used send_dg 93 terrno: 0
+12-05 22:04:27.203   335  5240 I resolv  : doQuery: rcode=0, ancount=2, return value=93
+12-05 22:04:27.205   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:27.212   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:27.212   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:27.214   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:27.245   335  5241 I resolv  : res_nsend: used send_dg 69 terrno: 0
+12-05 22:04:27.245   335  5241 I resolv  : doQuery: rcode=0, ancount=2, return value=69
+12-05 22:04:27.250  5024  5151 D TrafficStats: tagSocket(107) with statsTag=0xffffffff, statsUid=-1
+12-05 22:04:27.308  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.309  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:27.444   335   335 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.10ms>
+12-05 22:04:27.447   335   335 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.04ms>
+12-05 22:04:27.449  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.449   335   335 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.05ms>
+12-05 22:04:27.450   335   335 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.03ms>
+12-05 22:04:27.457   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:27.468   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:27.468   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:27.471   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:27.513  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:27.515  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.517  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:27.531  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.543  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:27.617  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.632  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:27.680  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.684   463  3348 D mediaserver: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-05 22:04:27.684   463  3348 D mediaserver: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-05 22:04:27.696  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:27.727   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:27.729   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:27.729   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:27.730   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:27.751  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.752  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:27.777  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.778  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:27.843   335   335 I netd    : tetherGetStats() -> {[]} <0.54ms>
+12-05 22:04:27.848   335   335 I netd    : bandwidthSetGlobalAlert(2097152) <0.08ms>
+12-05 22:04:27.859  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.860  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:27.912  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.916  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:27.966  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:27.987  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:28.033   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:28.034   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:28.035   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:28.036   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:28.049  5024  5151 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10192; state: ENABLED
+12-05 22:04:28.063  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:28.064  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:28.161  1633  3736 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 22:04:28.169  1633  3736 I Icing   : Indexing done com.google.android.gms-apps
+12-05 22:04:28.330   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:28.332   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:28.332   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:28.333   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:28.712  3544  3622 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:28.726  3544  3622 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:28.801   525  2839 D WifiNl80211Manager: Scan result ready event
+12-05 22:04:28.801   525  2839 D WifiNative: Scan result ready event
+12-05 22:04:28.838  3544  3615 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:28.844  3544  3615 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:28.854  3544  3615 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:28.939  3544  4475 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:28.998  1101  4449 D SettingsSliceProvider: onSlicePinned: content://com.android.settings.slices/action/os_firmware_version
+12-05 22:04:28.998  1101  4449 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:28.999  1101  4472 D SettingsSliceProvider: content://com.android.settings.slices/action/os_firmware_version loaded from cache
+12-05 22:04:29.001  3544  4475 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:29.002  1101  4451 D SliceBuilder: Creating slice for: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController
+12-05 22:04:29.006  3544  4475 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:29.027   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:29.029   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:29.029   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:29.032   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:29.053  3544  3622 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:29.097  3544  3622 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:29.127  1101  4451 D SliceBuilder: Creating slice for: com.android.settings.accessibility.MagnificationGesturesPreferenceController
+12-05 22:04:29.128  1101  4449 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.133  1101  2798 D SettingsSliceProvider: content://com.android.settings.slices/action/screen_magnification_gestures_preference_screen loaded from cache
+12-05 22:04:29.143  1101  4472 D SlicesIndexer: Slices already indexed - returning.
+12-05 22:04:29.144  1101  4472 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/screen_magnification_gestures_preference_screen) in: 1
+12-05 22:04:29.150  1101  4451 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.150  1101  2798 D SettingsSliceProvider: content://com.android.settings.slices/action/gesture_double_tap_power loaded from cache
+12-05 22:04:29.151  3544  3622 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:29.151  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.gestures.DoubleTapPowerPreferenceController
+12-05 22:04:29.177  1101  4449 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.178  1101  4472 D SettingsSliceProvider: content://com.android.settings.slices/action/hardware_info_device_model loaded from cache
+12-05 22:04:29.180  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-05 22:04:29.187  1101  4451 D SliceBuilder: Creating slice for: com.android.settings.notification.MediaVolumePreferenceController
+12-05 22:04:29.188  1101  4451 D MediaVolumePreCtrl: The slice doesn't support end item
+12-05 22:04:29.190  1101  2798 D SlicesIndexer: Slices already indexed - returning.
+12-05 22:04:29.190  1101  4451 D SliceBuilder: Creating slice for: com.android.settings.notification.MediaVolumePreferenceController
+12-05 22:04:29.191  1101  2798 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-05 22:04:29.192  1101  2798 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/hardware_info_device_model) in: 2
+12-05 22:04:29.194  1101  4449 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.196   878   878 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 22:04:29.201  1101  4451 D MediaVolumePreCtrl: The slice doesn't support end item
+12-05 22:04:29.209   878   953 D EGL_emulation: app_time_stats: avg=2442.34ms min=2442.34ms max=2442.34ms count=1
+12-05 22:04:29.212  1101  4472 D SettingsSliceProvider: content://com.android.settings.slices/action/media_volume loaded from cache
+12-05 22:04:29.217  1101  4449 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/media_volume
+12-05 22:04:29.305  1101  1101 D SettingsSliceProvider: Stopping background worker for: content://com.android.settings.slices/action/media_volume
+12-05 22:04:29.306  1101  2798 D SlicesIndexer: Slices already indexed - returning.
+12-05 22:04:29.307  1101  2798 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/gesture_double_tap_power) in: 1
+12-05 22:04:29.307  1101  4449 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.308  1101  4472 D SettingsSliceProvider: content://com.android.settings.slices/action/gesture_double_tap_power loaded from cache
+12-05 22:04:29.308  1101  4449 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.309  1101  2798 D SettingsSliceProvider: content://com.android.settings.slices/action/call_volume loaded from cache
+12-05 22:04:29.313  1101  4451 D SliceBuilder: Creating slice for: com.android.settings.notification.CallVolumePreferenceController
+12-05 22:04:29.320   335   335 I netd    : tetherGetStats() -> {[]} <0.44ms>
+12-05 22:04:29.327   335   335 I netd    : bandwidthSetGlobalAlert(2097152) <0.07ms>
+12-05 22:04:29.357  3544  3615 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:29.375  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.notification.CallVolumePreferenceController
+12-05 22:04:29.379  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.notification.SeparateRingVolumePreferenceController
+12-05 22:04:29.385  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.notification.NotificationVolumePreferenceController
+12-05 22:04:29.390  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.notification.NotificationVolumePreferenceController
+12-05 22:04:29.409  1101  4451 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/call_volume
+12-05 22:04:29.418  1101  4451 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.420  3544  3615 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:29.426  1101  4472 D SlicesIndexer: Slices already indexed - returning.
+12-05 22:04:29.427  1101  4472 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/call_volume
+12-05 22:04:29.428  1101  4472 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/call_volume) in: 2
+12-05 22:04:29.430  1101  4451 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.445  3544  3544 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-05 22:04:29.451  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.notification.AlarmVolumePreferenceController
+12-05 22:04:29.454  1101  2798 D SettingsSliceProvider: content://com.android.settings.slices/action/separate_ring_volume loaded from cache
+12-05 22:04:29.461  3544  3615 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:29.462  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.notification.SeparateRingVolumePreferenceController
+12-05 22:04:29.469  1101  4451 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.469  1101  4472 D SettingsSliceProvider: content://com.android.settings.slices/action/notification_volume loaded from cache
+12-05 22:04:29.474  1101  4451 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/separate_ring_volume
+12-05 22:04:29.479  1101  4451 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/notification_volume
+12-05 22:04:29.485  1101  4451 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.498  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.notification.AlarmVolumePreferenceController
+12-05 22:04:29.501  1101  2798 D SlicesIndexer: Slices already indexed - returning.
+12-05 22:04:29.502  1101  2798 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/notification_volume
+12-05 22:04:29.503  1101  2798 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/notification_volume) in: 2
+12-05 22:04:29.510  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.notification.AlarmVolumePreferenceController
+12-05 22:04:29.518  1101  4451 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.524  1101  4472 D SettingsSliceProvider: content://com.android.settings.slices/action/alarm_volume loaded from cache
+12-05 22:04:29.526   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:29.526  1101  4451 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.527   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:29.530   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:29.530   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:29.537  1101  2798 D SlicesIndexer: Slices already indexed - returning.
+12-05 22:04:29.537  1101  2798 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/separate_ring_volume
+12-05 22:04:29.538  1101  2798 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/separate_ring_volume) in: 1
+12-05 22:04:29.542  3544  4475 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: Failed to apply ContentProviderOperation(type=insert uri=content://media/internal/file values={instance_id=null, compilation=null, disc_number=null, duration=10170, is_ringtone=1, album_artist=null, resolution=null, orientation=null, artist=<unknown>, author=null, height=null, is_drm=0, is_audiobook=0, date_modified=1720722121, writer=null, composer=null, _modifier=3, is_recording=0, datetaken=null, mime_type=audio/ogg, is_notification=0, bitrate=192000, cd_track_number=null, xmp=[], year=null, _data=/product/media/audio/ringtones/Perseus.ogg, _size=236343, album=ringtones, genre=null, is_alarm=0, title=Perseus, track=null, width=null, is_music=0, document_id=null, is_podcast=0, capture_framerate=null, num_tracks=1, original_document_id=null, media_type=2} exceptionAllowed)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.util.DatabaseUtils.executeInsert(DatabaseUtils.java:456)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:611)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.lambda$insert$1(SQLiteQueryBuilder.java:575)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.$r8$lambda$z6PmNgi8nEawad46M5nyYc14aRM(SQLiteQueryBuilder.java:0)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder$$ExternalSyntheticLambda4.apply(R8$$SyntheticClass:0)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:574)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$20(MediaProvider.java:4846)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.$r8$lambda$A8_bSAcDGkyGiCcvRo57xoMQkf8(MediaProvider.java:0)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider$$ExternalSyntheticLambda39.apply(R8$$SyntheticClass:0)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertAllowingUpsert(MediaProvider.java:4836)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:4818)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:5287)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:4980)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:375)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2653)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:5339)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2644)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2246)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:938)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.maybeApplyPending(ModernMediaScanner.java:928)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:834)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:319)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2670)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:435)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.runInternal(ModernMediaScanner.java:398)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:387)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:246)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1939)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:204)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:172)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:95)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:396)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:387)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 22:04:29.549  1538  2098 W ModernMediaScanner: 	at java.lang.Thread.run(Thread.java:1012)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: Failed to apply ContentProviderOperation(type=insert uri=content://media/internal/file values={instance_id=null, compilation=null, disc_number=null, duration=3498, is_ringtone=1, album_artist=null, resolution=null, orientation=null, artist=<unknown>, author=null, height=null, is_drm=0, is_audiobook=0, date_modified=1720722121, writer=null, composer=null, _modifier=3, is_recording=0, datetaken=null, mime_type=audio/ogg, is_notification=0, bitrate=80000, cd_track_number=null, xmp=[], year=null, _data=/product/media/audio/ringtones/CanisMajor.ogg, _size=31133, album=ringtones, genre=null, is_alarm=0, title=Canis Major, track=null, width=null, is_music=0, document_id=null, is_podcast=0, capture_framerate=null, num_tracks=1, original_document_id=null, media_type=2} exceptionAllowed)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.util.DatabaseUtils.executeInsert(DatabaseUtils.java:456)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:611)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.lambda$insert$1(SQLiteQueryBuilder.java:575)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.$r8$lambda$z6PmNgi8nEawad46M5nyYc14aRM(SQLiteQueryBuilder.java:0)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder$$ExternalSyntheticLambda4.apply(R8$$SyntheticClass:0)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:574)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$20(MediaProvider.java:4846)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.$r8$lambda$A8_bSAcDGkyGiCcvRo57xoMQkf8(MediaProvider.java:0)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider$$ExternalSyntheticLambda39.apply(R8$$SyntheticClass:0)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertAllowingUpsert(MediaProvider.java:4836)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:4818)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:5287)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:4980)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:375)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2653)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:5339)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2644)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2246)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:938)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.maybeApplyPending(ModernMediaScanner.java:928)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:834)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:319)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2670)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:435)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.runInternal(ModernMediaScanner.java:398)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:387)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:246)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1939)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:204)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:172)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:95)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:396)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:387)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 22:04:29.550  1538  2098 W ModernMediaScanner: 	at java.lang.Thread.run(Thread.java:1012)
+12-05 22:04:29.551  1101  4451 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/alarm_volume
+12-05 22:04:29.562  1101  4451 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.564  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.network.AirplaneModePreferenceController
+12-05 22:04:29.571  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.fuelgauge.batterysaver.BatterySaverButtonPreferenceController
+12-05 22:04:29.614  1101  4472 D SlicesIndexer: Slices already indexed - returning.
+12-05 22:04:29.615  1101  4472 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/alarm_volume
+12-05 22:04:29.617  1101  4472 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/alarm_volume) in: 3
+12-05 22:04:29.636  1101  4451 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.664  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.network.AirplaneModePreferenceController
+12-05 22:04:29.674  1101  2798 D SettingsSliceProvider: content://android.settings.slices/action/airplane_mode loaded from cache
+12-05 22:04:29.685  1101  4451 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.694  1101  4472 D SettingsSliceProvider: content://android.settings.slices/action/battery_saver loaded from cache
+12-05 22:04:29.699  1101  4451 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.700  1101  2798 D SlicesIndexer: Slices already indexed - returning.
+12-05 22:04:29.704  1101  2798 D SettingsSliceProvider: Built slice (content://android.settings.slices/action/airplane_mode) in: 4
+12-05 22:04:29.712  1101  4451 D SliceBuilder: Creating slice for: com.android.settings.notification.CallVolumePreferenceController
+12-05 22:04:29.746  1101  4451 D SliceBuilder: Creating slice for: com.android.settings.notification.SeparateRingVolumePreferenceController
+12-05 22:04:29.751  1101  4449 D SliceBuilder: Creating slice for: com.android.settings.notification.NotificationVolumePreferenceController
+12-05 22:04:29.757  1101  4449 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 22:04:29.759  1101  4472 D SlicesIndexer: Slices already indexed - returning.
+12-05 22:04:29.759  1101  4472 D SettingsSliceProvider: Built slice (content://android.settings.slices/action/battery_saver) in: 1
+12-05 22:04:29.762  1101  2798 D SettingsSliceProvider: content://android.settings.slices/action/battery_saver loaded from cache
+12-05 22:04:29.781   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:29.782   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:29.782   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:29.783   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:29.980   525   535 I system_server: Background young concurrent copying GC freed 675466(20MB) AllocSpace objects, 5(516KB) LOS objects, 35% free, 34MB/54MB, paused 33us,45us total 119.686ms
+12-05 22:04:30.050   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:30.051   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:30.052   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:30.052   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:30.182   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:30.184   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:30.184   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:30.186   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:30.400   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-05 22:04:30.402   879  1069 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-05 22:04:30.402   879  1069 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-05 22:04:30.403   879  1069 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-05 22:04:30.534  2081  3402 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 38498810 bytes from URL [https://storage.googleapis.com/captions/aiai-en-US-v3003.zip].
+12-05 22:04:30.535  1527  2372 I AstreaHttpConnection: Download completed for url [https://storage.googleapis.com/captions/aiai-en-US-v3003.zip].
+12-05 22:04:30.536  1527  1928 I SP.AiAi : <==== Finishing job {W:b:u:l, bg}, 34233 ms. elapsed since start
+12-05 22:04:30.536  1527  1928 I SP.AiAi : Download stopped: captions_i18n_v0_en-US:asr_en-US_v3003, succeeded, size: 38498810
+12-05 22:04:30.553  1527  1928 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 22:04:30.556  1527  1928 I SP.AiAi : Scheduling job with delay of 0s for {W:b:u:l, bg}, 3 candidates
+12-05 22:04:30.566  1527  1527 I SP.AiAi : ====> Starting job {W:b:u:l, bg}
+12-05 22:04:30.608  1527  1928 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 4 scheduled, 4 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}, manifests:text-classifier-annotator-272525175 * {W:b:u:l, bg}, manifests:text-classifier-actions-1140547708 * {W:b:u:l, bg}, manifests:text-classifier-langid-1941001461 * {W:b:u:l, bg}
+12-05 22:04:30.645   335   335 I netd    : tetherGetStats() -> {[]} <0.26ms>
+12-05 22:04:30.647   335   335 I netd    : bandwidthSetGlobalAlert(2097152) <0.06ms>
+12-05 22:04:30.877  1527  1928 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 22:04:30.965  1527  1928 I SP.AiAi : Scheduling: job start ({W:b:u:l, bg}), 3 started, 0 paused, 1 scheduled, 4 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}, manifests:text-classifier-annotator-272525175 @ * {W:b:u:l, bg}, manifests:text-classifier-actions-1140547708 @ * {W:b:u:l, bg}, manifests:text-classifier-langid-1941001461 @ * {W:b:u:l, bg}
+12-05 22:04:30.966  1527  1928 I SP.AiAi : Requesting download of URL https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip to text-classifier-annotator-272525175.zip.fetched (constraints: W:b:u:l)
+12-05 22:04:30.984  1527  1928 I SP.AiAi : Requesting download of URL https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip to text-classifier-actions-1140547708.zip.fetched (constraints: W:b:u:l)
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: Phenotype bulk registration failed [CONTEXT service_id=231 ]
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: 	at com.google.android.gms.common.config.PhenotypeRegistrationOperation.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: 	at com.google.android.gms.common.config.PhenotypeRegistrationOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):19)
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 22:04:30.994  1633  4853 W PhenotypeRegOp: 	at java.lang.Thread.run(Thread.java:1012)
+12-05 22:04:31.001  1633  4855 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=com.google.android.gms.update.BASE_MODULE_INIT cat=[targeted_intent_op_prefix:.update.control.ReceiverIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-05 22:04:31.007  1633  3344 I Auth    : [WorkAccount] update authenticator enabled for boot or update
+12-05 22:04:31.007  1633  5068 W SystemServiceRegistry: No service published for: persistent_data_block
+12-05 22:04:31.010  1633  5070 I Auth    : [FRP,FrpUpdateIntentOperation] FRP is not supported for this device / user
+12-05 22:04:31.018  1633  5068 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 1.
+12-05 22:04:31.020  1633  5070 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-05 22:04:31.032  1527  1928 I SP.AiAi : Requesting download of URL https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip to text-classifier-langid-1941001461.zip.fetched (constraints: W:b:u:l)
+12-05 22:04:31.035  3544  3825 I Auth    : [WorkAccountServiceImpl] init work authenticator
+12-05 22:04:31.036  1633  5070 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+12-05 22:04:31.048  1633  5070 I Ads     : Initialized AdMob in container 23.18.18 (190800-535401451)
+12-05 22:04:31.049  1633  4855 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.BOOT_COMPLETED
+12-05 22:04:31.050  1633  4855 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-05 22:04:31.050  1633  3344 W Auth    : [PubsubPeriodicSyncherRuntimeInit] Initializing periodic tasks, IntentAction=android.intent.action.BOOT_COMPLETED, InitRuntimeState=2
+12-05 22:04:31.056  3544  5079 W EasyUnlock: [EasyUnlockSupportReporterIntentOperation] Invalid account list. [CONTEXT service_id=234 ]
+12-05 22:04:31.058  1633  4855 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] Initializing auth_folsom
+12-05 22:04:31.059  1633  4855 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.FolsomPublicKeyUpdateService is already enabled. Ignore.
+12-05 22:04:31.059  1633  4855 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+12-05 22:04:31.061   525  2839 V RecoverableKeyStoreMgr: Not updating secret types - same as old value.
+12-05 22:04:31.062  1633  4855 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] Setting vault handle
+12-05 22:04:31.062   525  2836 V RecoverableKeyStoreMgr: Not updating server params - same as old value.
+12-05 22:04:31.064   525   983 I RecoverySnapshotLstnrs: Registered listener for agent with uid 10131
+12-05 22:04:31.064  1633  4855 I RecoverableKeyStoreGms: [EnrollmentManager] Returning certificates list from cache [CONTEXT service_id=172 ]
+12-05 22:04:31.068   525   983 I RecoverableKeyStoreMgr: The cert file serial number is the same, so skip updating.
+12-05 22:04:31.068  1633  5070 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Updating password complexity components state.
+12-05 22:04:31.068  1633  5070 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-05 22:04:31.068  1633  5070 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-05 22:04:31.069  1633  5070 I Auth    : [AuthManaged, AuthManagedModuleInitIntentOperation] enabling com.google.android.gms.auth.managed.ui.EmmActivity
+12-05 22:04:31.071  1633  5070 I Auth    : [AuthManaged, AuthManagedModuleInitIntentOperation] enabling com.google.android.gms.auth.managed.ui.PhoneskyDpcInstallActivity
+12-05 22:04:31.071  3544  3892 W EasyUnlock: [HostValidator] Invalid account list. [CONTEXT service_id=234 ]
+12-05 22:04:31.071  1633  4855 I RecoverableKeyStoreGms: [EnrollmentManager] Recovery service is initialized. [CONTEXT service_id=172 ]
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: Error reading snapshot for 10131 from disk
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10131.xml: open failed: ENOENT (No such file or directory)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at com.android.server.locksettings.recoverablekeystore.storage.RecoverySnapshotStorage.readFromDisk(RecoverySnapshotStorage.java:152)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at com.android.server.locksettings.recoverablekeystore.storage.RecoverySnapshotStorage.get(RecoverySnapshotStorage.java:104)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at com.android.server.locksettings.recoverablekeystore.RecoverableKeyStoreManager.getKeyChainSnapshot(RecoverableKeyStoreManager.java:369)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at com.android.server.locksettings.LockSettingsService.getKeyChainSnapshot(LockSettingsService.java:2494)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at com.android.internal.widget.ILockSettings$Stub.onTransact(ILockSettings.java:838)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at libcore.io.Linux.open(Native Method)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-05 22:04:31.073   525  2839 E RecoverySnapshotStorage: 	... 8 more
+12-05 22:04:31.074   525  2839 W PlatformKeyManager: Platform generation ID was 0 but no entry was present in AndroidKeyStore. Generating fresh key.
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.generateKey(RecoveryController.java:569)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at qiw.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at qiw.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):15)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at qfw.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):68)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at com.google.android.gms.auth.folsom.operation.FolsomModuleInitIntentOperation.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at zdm.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at java.lang.Thread.run(Thread.java:1012)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at com.android.internal.widget.ILockSettings$Stub$Proxy.generateKey(ILockSettings.java:1679)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.generateKey(RecoveryController.java:556)
+12-05 22:04:31.075  1633  4855 W RecoverableKeyStoreGms: 	... 13 more
+12-05 22:04:31.087  1633  5070 W Auth    : [AuthManaged, SettingsSecurityDeviceOwnerChimeraActivity] device owner: n/a
+12-05 22:04:31.087  1633  5070 I Auth    : [AuthManaged, AuthManagedModuleInitIntentOperation] disabling com.google.android.gms.auth.managed.ui.SettingsSecurityDeviceOwnerActivity
+12-05 22:04:31.089  1633  5070 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Updating password complexity components state.
+12-05 22:04:31.090  1633  5070 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-05 22:04:31.090  1633  5070 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-05 22:04:31.092  1633  4855 I AutofillModuleInitInten: AutofillModuleInitIntentOperation onInitRuntimeState(2) [CONTEXT service_id=177 ]
+12-05 22:04:31.095  1633  5070 V Backup  : [G1ModuleInitIntentOperation] BbG1 notifications disabled by flag
+12-05 22:04:31.096  1633  5070 V Backup  : [SettingsModuleInit] onInitRuntimeState
+12-05 22:04:31.096  1633  5070 V Backup  : [NoBackupNotification] Disabled, not scheduling
+12-05 22:04:31.098  1633  5070 V Backup  : [AccountChangedIO] Received intent, action = android.intent.action.BOOT_COMPLETED
+12-05 22:04:31.107  1633  5250 I Authzen : [AuthZenEventHandler] Handling event: android.intent.action.BOOT_COMPLETED
+12-05 22:04:31.109  1633  1633 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.109  1633  1633 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.112  2081  2424 I HttpGrpcBindableService: Downloading requested for URL 'https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip'
+12-05 22:04:31.110  1633  5250 I Authzen : [TransactionCache] Clearing transaction cache
+12-05 22:04:31.119  1633  5245 V Backup  : [MigrateUtil] Clearing migrate temp dir: /data/user/0/com.google.android.gms/files/migrate_dir
+12-05 22:04:31.119  1633  1633 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.130  1633  5245 D Backup  : [MigrateCleaner] D2D transport was not selected, not selecting cloud transport.
+12-05 22:04:31.131  1633  5245 I Backup  : [TargetEnabler] Setting target components to enabled = false
+12-05 22:04:31.133  1633  5070 I Backup  : [GmsBackupAccountManager] Backup account not found in gmscore.
+12-05 22:04:31.134  1633  5245 I Backup  : [TargetEnabler] Enabling D2dMigrateHelperService on non-Pixel on P+
+12-05 22:04:31.137  3544  5079 W ChimeraUtils: Module com.google.android.gms.backup_base missing resource null(0)
+12-05 22:04:31.140  3544  5079 V Backup  : [BackupAccountNotifier] Handling new intent. Show notification: true
+12-05 22:04:31.141  2081  2424 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip'
+12-05 22:04:31.143  2081  3402 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 404 bytes from URL [https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip].
+12-05 22:04:31.143  1527  2372 I AstreaHttpConnection: Started download from url='https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip'
+12-05 22:04:31.144  1527  2372 I AstreaHttpConnection: Download completed for url [https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip].
+12-05 22:04:31.146  1633  5245 I Backup  : [SourceEnabler] Setting source components to enabled = true
+12-05 22:04:31.146  1633  5245 V Backup  : [MigrateUtil] Using O+ select transport api
+12-05 22:04:31.148  1633  5245 W Backup  : [ComponentEnablerUtil] Unable to set component 'com.google.android.gms.backup.component.CloudRestoreFlowActivity' to enabled=true
+12-05 22:04:31.148  1633  5245 W Backup  : [ComponentEnablerUtil] Unable to set component 'com.google.android.gms.backup.component.RestoreSessionV0Service' to enabled=true
+12-05 22:04:31.149  1633  5245 W Backup  : [ComponentEnablerUtil] Unable to set component 'com.google.android.gms.backup.component.D2dMigrateFlowActivity' to enabled=false
+12-05 22:04:31.150  1633  5245 V Backup  : [GmsBackupScheduler] Disabled, not scheduling.
+12-05 22:04:31.151  1633  5245 V Backup  : [ClearcutLoggerWithVerifier] Logging to Clearcut eventCode: 30, event: # dirw@b5357b6b
+12-05 22:04:31.157  1633  5070 I Backup  : [GmsBackupAccountManager] Backup account not found in gmscore.
+12-05 22:04:31.159  3544  5079 W ChimeraUtils: Module com.google.android.gms.backup_base missing resource null(0)
+12-05 22:04:31.160  3544  4819 V Backup  : [BackupAccountNotifier] Handling new intent. Show notification: true
+12-05 22:04:31.161  1633  5070 V Backup  : [AccountChangedIO] currentDestinationString: null
+12-05 22:04:31.162  1633  1633 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.162  1633  1633 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.172  1633  1633 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.174  1633  1633 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.174  1633  1633 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.177  1633  5245 V Backup  : [MmsBackupScheduler] Scheduled task to run in 1440 minutes, while idle: true, require charging: true, require wifi: true
+12-05 22:04:31.179  1633  1633 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.180  3544  3544 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.chimera.container.BIND_FIND_BUFFER_SIZE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-05 22:04:31.180  3544  3544 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.chimera.container.BIND_FIND_BUFFER_SIZE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-05 22:04:31.185  1633  3344 I WakefulBroadcastRcvr: Processing wakeful broadcast: com.google.android.gms.checkin.CHECKIN_START_ACTION
+12-05 22:04:31.187  1633  3344 I SyncIntentOperation: Handling the intent: Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-05 22:04:31.189  1633  5246 I Checkin : [EventLogChimeraService] Opted in for usage reporting: false
+12-05 22:04:31.195  1633  5246 W GmsTaskScheduler: ScheduledCheckinGmsTaskService is not available. This may cause the task to be lost.
+12-05 22:04:31.196  1633  5246 I Checkin : [EventLogChimeraService] Accumulating logs since 1796508255825
+12-05 22:04:31.218  1527  1928 I SP.AiAi : Download stopped: manifests:text-classifier-annotator-272525175, succeeded, size: 404
+12-05 22:04:31.226  2081  2424 I HttpGrpcBindableService: Downloading requested for URL 'https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip'
+12-05 22:04:31.247  1633  5245 E IPCThreadState: Binder transaction failure: 482334/29201/-28
+12-05 22:04:31.253  2081  2424 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip'
+12-05 22:04:31.253  2081  3402 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 408 bytes from URL [https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip].
+12-05 22:04:31.254  1527  2372 I AstreaHttpConnection: Started download from url='https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip'
+12-05 22:04:31.255  1527  2372 I AstreaHttpConnection: Download completed for url [https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip].
+12-05 22:04:31.257  1633  5245 W BpBinder: Large outgoing transaction of 1056768 bytes, interface descriptor , code 1
+12-05 22:04:31.257  1633  5245 E JavaBinder: !!! FAILED BINDER TRANSACTION !!!  (parcel size = 1056768)
+12-05 22:04:31.259  3544  3544 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.BIND_FIND_BUFFER_SIZE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-05 22:04:31.262  1633  5070 I AppDoctorManager: Updating appdoctor Uri Permissions. [CONTEXT service_id=256 ]
+12-05 22:04:31.272  2081  2424 I HttpGrpcBindableService: Downloading requested for URL 'https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip'
+12-05 22:04:31.278   525  2839 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-05 22:04:31.282  1633  5070 I constellation: [intent_handler] Received onBootCompleted intent
+12-05 22:04:31.287   525   525 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-05 22:04:31.289  1633  5070 I constellation: [reboot_checker] Reboot checker check status.
+12-05 22:04:31.292   525   864 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-05 22:04:31.295  1633  1633 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.295  1633  1633 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.299   525  2836 I RemoteProvisionSysSvc: Fetching key 10131 for client 254070495
+12-05 22:04:31.299   525  2836 I RegistrationProxy: getKeyAsync operation started with callback 154023724
+12-05 22:04:31.299  4046  4209 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10131, callback: 188566471
+12-05 22:04:31.300  4046  4209 I RkpdRegistrationBinder: Key successfully assigned to client
+12-05 22:04:31.300   525   525 I RemoteProvisionSysSvc: Successfully fetched key for client 254070495
+12-05 22:04:31.303  2081  2424 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip'
+12-05 22:04:31.304  2081  3402 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 399 bytes from URL [https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip].
+12-05 22:04:31.305  1633  1633 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.309  1633  5070 I constellation: [reboot_checker] Reboot Sync didn't run.
+12-05 22:04:31.312  1527  1928 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 22:04:31.316  1527  2372 I AstreaHttpConnection: Started download from url='https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip'
+12-05 22:04:31.317  1527  2372 I AstreaHttpConnection: Download completed for url [https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip].
+12-05 22:04:31.318  1633  1633 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.318  1633  1633 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.323  1633  1633 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.333  1633  1633 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
+12-05 22:04:31.333  1633  1633 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
+12-05 22:04:31.335  1633  4855 W ChimeraUtils: Module com.google.android.gms.dck_stub missing resource null(0)
+12-05 22:04:31.336  1633  4855 I DckStubModuleInit: Loading stub module components [CONTEXT service_id=289 ]
+12-05 22:04:31.337  1633  4855 I Dck     : doesDeviceHaveSupportedWirelessCapabilities: wccSysProp:0, wccMendel:1, deviceWccOverride:false [CONTEXT service_id=289 ]
+12-05 22:04:31.337  1633  4855 I Dck     : isDckModuleEligible: isAtLeastR:true, hasWccSupport:false, downloadAllowed:false [CONTEXT service_id=289 ]
+12-05 22:04:31.337  1633  4855 W Dck     : Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-05 22:04:31.343  1633  4855 I AlarmManager: set [name: ApiService type: 2 triggerAtMillis: 120000 windowMillis: -1 intervalMillis: 0]
+12-05 22:04:31.344  3633  3633 W binder:3633_7: type=1400 audit(0.0:187): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-05 22:04:31.354  3633  5199 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-05 22:04:31.352  3633  3633 W binder:3633_7: type=1400 audit(0.0:188): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-05 22:04:31.361  3633  5199 W libc    : Access denied finding property "service.adb.tls.port"
+12-05 22:04:31.369  3633  5199 W SystemServiceRegistry: No service published for: persistent_data_block
+12-05 22:04:31.415  1527  1928 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 3 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}, manifests:text-classifier-actions-1140547708 @ {W:b:u:l, bg}, manifests:text-classifier-langid-1941001461 @ {W:b:u:l, bg}
+12-05 22:04:31.431  1527  1928 I SP.AiAi : Download stopped: manifests:text-classifier-actions-1140547708, succeeded, size: 408
+12-05 22:04:31.436  3544  3892 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.CheckinService started execution. cause:7 exec_start_elapsed_seconds: 160 [CONTEXT service_id=218 ]
+12-05 22:04:31.438  3544  4749 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.checkin.CheckinService finished executing. cause:7 result: 3 elapsed_millis: 33 uptime_millis: 33 exec_start_elapsed_seconds: 160 [CONTEXT service_id=218 ]
+12-05 22:04:31.442   335  5254 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10131 0}
+12-05 22:04:31.443  3633  5199 D TrafficStats: tagSocket(118) with statsTag=0x1809, statsUid=-1
+12-05 22:04:31.445  3633  5199 D TrafficStats: tagSocket(118) with statsTag=0x1809, statsUid=-1
+12-05 22:04:31.446  3633  5199 D TrafficStats: tagSocket(118) with statsTag=0x1809, statsUid=-1
+12-05 22:04:31.480  1633  1633 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.481  1633  1633 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.485  3827  5255 I ConfigUpdater: Update started
+12-05 22:04:31.500  1633  5070 I constellation: [intent_handler] on init with intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
+12-05 22:04:31.500  1633  1633 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:04:31.503  1633  5070 I Dtdi    : [DtdiModuleInitIntentOperation] Cannot initialize Device Discovery. Flag is disabled. [CONTEXT service_id=312 ]
+12-05 22:04:31.503  1633  5070 I Dtdi    : [DtdiModuleInitIntentOperation] Cannot initialize Spatial Orchestration. Flag is disabled. [CONTEXT service_id=312 ]
+12-05 22:04:31.504  1633  5070 I Dtdi    : [DtdiModuleInitIntentOperation] Cannot initialize Media Transfer. Flag is disabled. [CONTEXT service_id=312 ]
+12-05 22:04:31.513  1633  4855 I EnterpriseLoader: [ConditionsChecker] ZT config not present. [CONTEXT service_id=225 ]
+12-05 22:04:31.513  1633  5070 I EsimModuleInit: onHandleIntent action: android.intent.action.BOOT_COMPLETED [CONTEXT service_id=333 ]
+12-05 22:04:31.514  1633  5070 I Fido    : [FidoInitIntentOperation] Initializing Fido module, InitRuntimeState=2
+12-05 22:04:31.545  1633  5245 W ChimeraUtils: Module com.google.android.gms.growth missing resource growth_module_display_name(0)
+12-05 22:04:31.549  1633  5245 W ChimeraUtils: Module com.google.android.gms.growth missing resource growth_module_display_name(0)
+12-05 22:04:31.558  1527  1928 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 22:04:31.561  3544  4819 I Herrevad: [192] aqwl.a: updateListenState
+12-05 22:04:31.567  1633  5245 I MobileDataHub: Scheduling periodic tasks
+12-05 22:04:31.567  1633  5245 W MobileDataHub: [Service] appsupload-periodic periodic task disabled
+12-05 22:04:31.572  1527  1928 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 2 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}, manifests:text-classifier-langid-1941001461 @ {W:b:u:l, bg}
+12-05 22:04:31.582  1527  1928 I SP.AiAi : <==== Finishing job {W:b:u:l, bg}, 1016 ms. elapsed since start
+12-05 22:04:31.586  1527  1928 I SP.AiAi : Download stopped: manifests:text-classifier-langid-1941001461, succeeded, size: 399
+12-05 22:04:31.588   525   864 D ConnectivityService: requestNetwork for uid/pid:1000/525 asUid: 10130 activeRequest: null callbackRequest: 143 [NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10130 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-05 22:04:31.590   525   804 D ConnectivityService: NetReassign [144 : null → 100] [c 0] [a 0] [i 1]
+12-05 22:04:31.590   525   797 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10130 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-05 22:04:31.590   525   797 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10130 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-05 22:04:31.591   525   797 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10130 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-05 22:04:31.591   525   797 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=144, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10130 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-05 22:04:31.600  1527  1928 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 22:04:31.603  3827  5255 I ConfigUpdater: Update started
+12-05 22:04:31.608  1942  2633 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10086; state: ENABLED
+12-05 22:04:31.614  1527  1928 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 1 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}
+12-05 22:04:31.645  1942  5257 D DownloadManager: [1] Starting
+12-05 22:04:31.743  1942  5259 D DownloadManager: [2] Starting
+12-05 22:04:31.765  1633  5245 I LSRModuleInit: Attempting to change container components state to enabled: true [CONTEXT service_id=277 ]
+12-05 22:04:31.773  3544  4819 I LSR     : Handling LSR module init in persistent process [CONTEXT service_id=277 ]
+12-05 22:04:31.777   335  5260 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10086 0}
+12-05 22:04:31.780  3544  4334 I LSR     : No upload requests, reporting should be disabled [CONTEXT service_id=277 ]
+12-05 22:04:31.780  3544  4819 I LSR     : Refreshing periodic location reporting state [CONTEXT service_id=277 ]
+12-05 22:04:31.780   335  5262 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-05 22:04:31.780  3544  4334 I LSR     : No upload requests, reporting should be disabled [CONTEXT service_id=277 ]
+12-05 22:04:31.781   335  5262 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x77a149cb8630
+12-05 22:04:31.781   335  5262 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-05 22:04:31.785   335  5261 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-05 22:04:31.785   335  5261 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x77a229cba810
+12-05 22:04:31.785   335  5261 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-05 22:04:31.785  1942  5257 D TrafficStats: tagSocket(78) with statsTag=0xffffff01, statsUid=10130
+12-05 22:04:31.790  1633  5070 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.magictether, using defaults.
+12-05 22:04:31.792  3544  3892 I LSR     : Reporting should be enabled: false [CONTEXT service_id=277 ]
+12-05 22:04:31.792  3544  3892 I LSR     : Stopping periodic location reporting [CONTEXT service_id=277 ]
+12-05 22:04:31.804  1633  5070 W MagicTether: [MagicTetherInitializer] Invalid account list. [CONTEXT service_id=276 ]
+12-05 22:04:31.808  1633  5070 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.maps#com.google.android.gms, using defaults.
+12-05 22:04:31.809  1633  5070 I Google Maps Android API: Validating conditions for requesting maps_core feature. [CONTEXT service_id=71 ]
+12-05 22:04:31.809  1633  5070 I Google Maps Android API: Is maps_core feature installed? 1 [CONTEXT service_id=71 ]
+12-05 22:04:31.810  1633  5070 I Google Maps Android API: cutoffSize=2147483648, internalFreeBytes=5296300032
+12-05 22:04:31.810  1633  5070 I Google Maps Android API: Eligible to request maps_core feature. [CONTEXT service_id=71 ]
+12-05 22:04:31.815  1633  5245 I GmsDebugLogger: [53] +maps_core:-1
+12-05 22:04:31.824  1633  5070 I Google Maps Android API: maps_core feature request succeeded. [CONTEXT service_id=71 ]
+12-05 22:04:31.828  1633  5070 I MS_Utils: version of com.google.android.apps.maps = 1066937505
+12-05 22:04:31.834  3544  3544 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.magictether, using defaults.
+12-05 22:04:31.838  3544  4334 I LSR     : Cancelling periodic location reporting maintenance task [CONTEXT service_id=277 ]
+12-05 22:04:31.844  1942  5259 D TrafficStats: tagSocket(81) with statsTag=0xffffff01, statsUid=10130
+12-05 22:04:31.847  1633  5245 I MS_RegisterService: Tachyon host: www.google.com, Tachyon port: 443
+12-05 22:04:31.859  1633  1633 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-05 22:04:31.860  1633  1633 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-05 22:04:31.860  1633  1633 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+12-05 22:04:31.882  1633  4855 I MdiSyncModule: initializing module...
+12-05 22:04:31.885  1633  4855 I MdiSyncModule: module initialization completed
+12-05 22:04:31.896  1633  4853 W MDM     : [259] aywf.d: Q+ devices does not need device admin.
+12-05 22:04:31.898  1633  4853 I MlBenchmarkInstaller: Intent: android.intent.action.BOOT_COMPLETED [CONTEXT service_id=340 ]
+12-05 22:04:31.898  1633  4853 I MlBenchmarkInstaller: onInitRuntimeState(), intent action=android.intent.action.BOOT_COMPLETED [CONTEXT service_id=340 ]
+12-05 22:04:31.904  1633  4853 I MlBenchmarkInstaller: Feature is disabled. [CONTEXT service_id=340 ]
+12-05 22:04:31.916  1633  5245 I MS_RegUtils: checking registration with Lighter
+12-05 22:04:31.917  1633  4853 W ChimeraUtils: Module com.google.android.gms.mobiledataplan missing resource null(0)
+12-05 22:04:31.925  1633  1633 I MlBenchmarkInstaller: Feature unrequest success = true [CONTEXT service_id=340 ]
+12-05 22:04:31.932  1633  5070 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-05 22:04:31.944  1633  5070 I NearbyDiscovery: Trigger rescan contextual cards [CONTEXT service_id=265 ]
+12-05 22:04:31.972  1633  5070 I NearbyDiscovery: FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+12-05 22:04:32.012  3544  4749 I TetheringManager: registerTetheringEventCallback:com.google.android.gms
+12-05 22:04:32.018  1633  5070 I NearbyFastPair: onInitRuntimeState isEnableWearableListener: false [CONTEXT service_id=265 ]
+12-05 22:04:32.020  1633  5070 I NearbyFastPair: FastPairInitIntentOperation: check the Footprints sync tasks. [CONTEXT service_id=265 ]
+12-05 22:04:32.021  1633  5070 I NearbyFastPair: TaskSchedulerUtils cancelTask TAG_FOOTPRINTS_PERIODIC_SCHEDULE success. [CONTEXT service_id=265 ]
+12-05 22:04:32.021  1633  5070 I NearbyFastPair: TSS cancel footprints recon sync [CONTEXT service_id=265 ]
+12-05 22:04:32.022  1633  5070 I NearbyFastPair: TaskSchedulerUtils cancelTask TAG_FOOTPRINTS_RECON_SYNC_SCHEDULE success. [CONTEXT service_id=265 ]
+12-05 22:04:32.022  1633  5070 I NearbyFastPair: TSS scheduleFootprintsOneOffSync: not enable [CONTEXT service_id=265 ]
+12-05 22:04:32.026  1633  4930 I NearbySharing: onBindSlice failed since shareTargets is empty [CONTEXT service_id=194 ]
+12-05 22:04:32.027  3544  3544 I NearbySharing: ReceiveSurfaceService started [CONTEXT service_id=194 ]
+12-05 22:04:32.028  1633  4853 I NearbySharing: Runtime state initialization complete. Sharing is enabled. [CONTEXT service_id=194 ]
+12-05 22:04:32.029  1633  4853 W libc    : Access denied finding property "ro.hardware.chipname"
+12-05 22:04:32.029  1633  4853 W ChipsetHelper: Unknown chipset! [CONTEXT service_id=301 ]
+12-05 22:04:32.030  1633  4853 I NnApiDriverManager: Registering application with chipset 'unknown' [CONTEXT service_id=301 ]
+12-05 22:04:32.034  1633  4930 I NearbySharing: Granted slice and Uri permissions to android [CONTEXT service_id=194 ]
+12-05 22:04:32.040  5024  5151 I VELVET-TEST: car pictures: 13 logos, 27 badges in the first 40 Malayalam stations
+12-05 22:04:32.042  5024  5024 I MediaController: Release 72dca65 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-05 22:04:32.043  5024  5024 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 22:04:32.046  5024  5151 I TestRunner: finished: t02_car_pictures_open(com.ranjithkb.radionative.DeviceTest)

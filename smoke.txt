@@ -1,0 +1,6 @@
+ok: the station list shows stations
+ok: Android reports the station playing
+ok: still playing on its side
+ok: media button pauses
+ok: media button plays again
+SMOKE TEST PASSED on the shrunk app

@@ -1,0 +1,80 @@
+12-05 22:06:30.674  5024  5151 I TestRunner: started: t13_stats_and_logos_files_load(com.ranjithkb.radionative.DeviceTest)
+12-05 22:06:30.680  5024  5024 I MediaController: Init 351364f [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 22:06:30.721   878   953 E OpenGLRenderer: Unable to match the desired swap behavior.
+12-05 22:06:30.736  3544  3544 D BoundBrokerSvc: onBind: Intent { act=com.google.android.contextmanager.service.ContextManagerService.START pkg=com.google.android.gms }
+12-05 22:06:30.736  3544  3544 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.contextmanager.service.ContextManagerService.START pkg=com.google.android.gms }
+12-05 22:06:30.762  3544  3544 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 22:06:30.762  3544  3544 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.icing.LIGHTWEIGHT_INDEX_SERVICE dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 22:06:30.767   335  6433 I resolv  : GetAddrInfoHandler::run: {104 104 104 983144 10192 0}
+12-05 22:06:30.807   335  6434 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-05 22:06:30.807   335  6435 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-05 22:06:30.818  3544  6216 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-05 22:06:30.820   335  6435 I resolv  : res_nsend: used send_dg 95 terrno: 0
+12-05 22:06:30.820   335  6435 I resolv  : doQuery: rcode=0, ancount=4, return value=95
+12-05 22:06:30.836  4108  4116 I ogle.android.gm: CollectorTransition concurrent copying GC freed 18104(1077KB) AllocSpace objects, 2(104KB) LOS objects, 49% free, 3821KB/7643KB, paused 24us,18us total 123.598ms
+12-05 22:06:30.843   878   887 I ndroid.systemui: Background concurrent copying GC freed 551009(17MB) AllocSpace objects, 33(4716KB) LOS objects, 50% free, 16MB/32MB, paused 752us,36us total 284.686ms
+12-05 22:06:30.844  3544  6220 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-05 22:06:30.852   525  2836 W system_server: Long monitor contention with owner binder:525_4 (643) at int com.android.server.job.JobSchedulerService.getUidProcState(int)(JobSchedulerService.java:2305) waiters=1 in boolean com.android.server.job.JobSchedulerService.cancelJob(int, java.lang.String, int, int, int) for 132ms
+12-05 22:06:30.856  1468  1686 I SP      : Scheduling: download registered, 1 started, 0 paused, 0 scheduled, 2 pending: emoji:60932fe37d5f6d7a3e60488d8a1755c4 @ {m:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ * {m:b:u:l, bg}
+12-05 22:06:30.859   335  6434 I resolv  : res_nsend: used send_dg 91 terrno: 0
+12-05 22:06:30.859   335  6434 I resolv  : doQuery: rcode=0, ancount=0, return value=91
+12-05 22:06:30.861  5024  5213 D TrafficStats: tagSocket(171) with statsTag=0xffffffff, statsUid=-1
+12-05 22:06:30.880  1527  5720 I AiAiEcho: Settings changed for uri: content://settings/secure/show_qr_code_scanner_setting
+12-05 22:06:30.881  1527  1848 I AiAiEcho: Predicting[0]:
+12-05 22:06:30.881  1527  1848 I AiAiEcho: EchoTargets:
+12-05 22:06:30.881  1527  1848 I AiAiEcho: Filtered by AiAi flag check:
+12-05 22:06:30.882  1527  1848 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 22:06:30.885  1527  1848 I AiAiEcho: Predicting[0]:
+12-05 22:06:30.885  1527  1848 I AiAiEcho: EchoTargets:
+12-05 22:06:30.885  1527  1848 I AiAiEcho: Filtered by AiAi flag check:
+12-05 22:06:30.889  3544  6216 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-05 22:06:30.889  5024  5024 I MediaController: Release 97853b9 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 22:06:30.896  1527  1848 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 22:06:30.896  1527  1848 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-05 22:06:30.902   525   544 I GnssBlocklistHelper: Update GNSS satellite blocklist:
+12-05 22:06:30.911  1942  6470 D DownloadManager: [6] Starting
+12-05 22:06:30.918   878   930 I InterpreterImpl: Loaded native library: tensorflowlite_jni
+12-05 22:06:30.919   335  6478 I resolv  : GetAddrInfoHandler::run: {104 983144 104 983144 10086 0}
+12-05 22:06:30.921  1468  1686 I SP      : Scheduling: download registered, 1 started, 0 paused, 0 scheduled, 3 pending: emoji:60932fe37d5f6d7a3e60488d8a1755c4 @ {m:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ * {m:b:u:l, bg}
+12-05 22:06:30.922  1527  1848 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-05 22:06:30.922   878   930 I InterpreterImpl: Didn't load native library: tensorflowlite_jni_gms_client
+12-05 22:06:30.927   878   878 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-05 22:06:30.929  3827  5255 I ConfigUpdater: Update started
+12-05 22:06:30.932  1468  1686 I SP      : Syncing content_cache (2022112214) with slices: [e9a5a2de48a4f8b9a658b411bcfb375d, 8722425f4121ffdea802b1066df73991, fa1da98da1212aad6fb9a8efaff48148], metadata: true
+12-05 22:06:30.933  1468  1617 I SuperDelight: SuperDelightManager.lambda$syncDownloadableLanguageModels$8():568 SuperDelightManager#syncDownloadableLanguageModels(delight): [OnDevice] Syncing for version 2023020919
+12-05 22:06:30.934  1468  1686 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/animation.zip to b1f6f47a53f7820be91b9fe247728980.zip.fetched (constraints: m:b:u:l)
+12-05 22:06:30.934  1468  1686 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/fonts.zip to 305f81355a729e382ea9f374dd286d9f.zip.fetched (constraints: m:b:u:l)
+12-05 22:06:30.937   878   930 I tflite  : Initialized TensorFlow Lite runtime.
+12-05 22:06:30.944   335  6479 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-05 22:06:30.946   335  6479 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x77a229cbb290
+12-05 22:06:30.946   335  6479 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-05 22:06:30.948   335  6480 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-05 22:06:30.948   335  6480 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x77a149cb6530
+12-05 22:06:30.948   335  6480 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-05 22:06:30.951  1942  6470 D TrafficStats: tagSocket(80) with statsTag=0xffffff01, statsUid=10130
+12-05 22:06:30.960  1633  6426 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-05 22:06:31.017  3544  6092 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:06:31.064   878   878 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-05 22:06:31.111  1942  6482 D DownloadManager: [7] Starting
+12-05 22:06:31.128  1942  6482 D TrafficStats: tagSocket(84) with statsTag=0xffffff01, statsUid=10130
+12-05 22:06:31.156  3544  6092 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:06:31.158  3544  6092 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-05 22:06:31.159  3827  5255 I ConfigUpdater: Update started
+12-05 22:06:31.159  1633  4930 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-05 22:06:31.163  1942  6470 D DownloadManager: [6] Finished with status SUCCESS
+12-05 22:06:31.163  1468  1686 I SP      : Scheduling: download registered, 1 started, 0 paused, 0 scheduled, 4 pending: emoji:60932fe37d5f6d7a3e60488d8a1755c4 @ {m:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d @ * {m:b:u:l, bg}
+12-05 22:06:31.193  1633  6426 W Icing   : No valid account for uploading user actions
+12-05 22:06:31.220  1468  1686 I SP      : Scheduling: download registered, 1 started, 0 paused, 0 scheduled, 5 pending: emoji:60932fe37d5f6d7a3e60488d8a1755c4 @ {m:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d @ {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 @ * {m:b:u:l, bg}
+12-05 22:06:31.236  1942  6482 D DownloadManager: [7] Finished with status SUCCESS
+12-05 22:06:31.253  1942  6484 D DownloadManager: [8] Starting
+12-05 22:06:31.258  1942  6484 D TrafficStats: tagSocket(80) with statsTag=0xffffff01, statsUid=10130
+12-05 22:06:31.261  1468  1686 I SP      : Scheduling: download registered, 1 started, 0 paused, 0 scheduled, 6 pending: emoji:60932fe37d5f6d7a3e60488d8a1755c4 @ {m:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ {m:b:u:l, bg}, content_cache:e9a5a2de48a4f8b9a658b411bcfb375d @ {m:b:u:l, bg}, content_cache:8722425f4121ffdea802b1066df73991 @ {m:b:u:l, bg}, content_cache:fa1da98da1212aad6fb9a8efaff48148 @ * {m:b:u:l, bg}
+12-05 22:06:31.261  1468  1686 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/emoji2expr.pb to e9a5a2de48a4f8b9a658b411bcfb375d.fetched (constraints: m:b:u:l)
+12-05 22:06:31.262  1468  1686 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/text2expr.pb to 8722425f4121ffdea802b1066df73991.fetched (constraints: m:b:u:l)
+12-05 22:06:31.262  1468  1686 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/contentcache/202211221443/contextual_ek.pb to fa1da98da1212aad6fb9a8efaff48148.fetched (constraints: m:b:u:l)
+12-05 22:06:31.262  1468  1686 I SP      : Syncing transformer_concept (2023011913) with slices: [2023011913_en], metadata: false
+12-05 22:06:31.263  1468  1686 I SP      : Download stopped: emoji:60932fe37d5f6d7a3e60488d8a1755c4, succeeded, size: 89667
+12-05 22:06:31.267  5024  5151 I VELVET-TEST: stats: 311 heard, 98 rated
+12-05 22:06:31.268  5024  5024 I MediaController: Release 351364f [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 22:06:31.268  5024  5024 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 22:06:31.277  5024  5151 I TestRunner: finished: t13_stats_and_logos_files_load(com.ranjithkb.radionative.DeviceTest)

@@ -1,0 +1,501 @@
+12-05 22:11:35.977  5024  5151 I TestRunner: started: t34_language_change_keeps_the_screen(com.ranjithkb.radionative.DeviceTest)
+12-05 22:11:35.979  5024  5024 I MediaController: Init 7fdd7f9 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 22:11:35.987  5024  5151 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-05 22:11:35.993   878   922 D SplashScreenView: Build android.window.SplashScreenView{e874090 V.E...... ......ID 0,0-0,0}
+12-05 22:11:35.993   878   922 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-05 22:11:35.993   878   922 D SplashScreenView: Branding: view: android.view.View{4a28d89 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-05 22:11:36.002  5024  5024 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@85ccb6d in: PRE_ON_CREATE
+12-05 22:11:36.003  5024  5024 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-05 22:11:36.006   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-05 22:11:36.069  7074  7096 D EGL_emulation: app_time_stats: avg=867.69ms min=51.79ms max=3084.50ms count=4
+12-05 22:11:36.132  5024  5024 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@85ccb6d in: CREATED
+12-05 22:11:36.132  5024  5024 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.ranjithkb.radionative.MainActivity@85ccb6d
+12-05 22:11:36.135  5024  5024 I MediaController: Init 315e508 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 22:11:36.136  5024  5024 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@85ccb6d in: STARTED
+12-05 22:11:36.140  5024  5024 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.ranjithkb.radionative.MainActivity@85ccb6d
+12-05 22:11:36.150  5024  5024 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@85ccb6d in: RESUMED
+12-05 22:11:36.153  5024  5024 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.ranjithkb.radionative.MainActivity@85ccb6d
+12-05 22:11:36.161  1537  1537 I GsaVoiceInteractionSrv: Handling ACTION_STOP_HOTWORD
+12-05 22:11:36.196   878   953 D EGL_emulation: app_time_stats: avg=1662.21ms min=15.79ms max=3308.63ms count=2
+12-05 22:11:36.216  5024  5024 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@85ccb6d in: PAUSED
+12-05 22:11:36.216  5024  5024 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.ranjithkb.radionative.MainActivity@85ccb6d
+12-05 22:11:36.313  5024  5024 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-05 22:11:36.350   879   879 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-05 22:11:36.428   878   953 D EGL_emulation: app_time_stats: avg=3679.54ms min=3679.54ms max=3679.54ms count=1
+12-05 22:11:36.429  5024  5024 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-05 22:11:36.429  5024  5024 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-05 22:11:36.439   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-05 22:11:36.454  5024  5030 I ranjithkb.radio: Method exceeds compiler instruction limit: 18712 in void com.ranjithkb.radionative.MainActivityKt.App(androidx.media3.session.MediaController, androidx.compose.runtime.Composer, int)
+12-05 22:11:36.541   878   921 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@f1055cb
+12-05 22:11:36.638   525  1263 W InputManager-JNI: Input channel object '398d34e Splash Screen com.ranjithkb.radio (client)' was disposed without first being removed with the input manager!
+12-05 22:11:36.652   335  7474 I resolv  : GetAddrInfoHandler::run: {104 104 104 983144 10192 0}
+12-05 22:11:36.652   335  7476 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-05 22:11:36.653   335  7476 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x77a1b9cbc470
+12-05 22:11:36.653   335  7476 I resolv  : doQuery: rcode=0, ancount=4, return value=95
+12-05 22:11:36.655   335  7475 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-05 22:11:36.687   335  7475 I resolv  : res_nsend: used send_dg 91 terrno: 0
+12-05 22:11:36.687   335  7475 I resolv  : doQuery: rcode=0, ancount=0, return value=91
+12-05 22:11:36.688  7074  7103 I ImeTracker: com.google.android.apps.nexuslauncher:d6191159: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-05 22:11:36.689   525  1786 I ImeTracker: com.google.android.apps.nexuslauncher:d6191159: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-05 22:11:36.707  7074  7121 D OneSearchSuggestProvider: Shut down the binder channel
+12-05 22:11:36.708  7074  7280 I IPCThreadState: oneway function results for code 2 on binder at 0x765deb66d820 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-05 22:11:36.736  5024  7322 D TrafficStats: tagSocket(149) with statsTag=0xffffffff, statsUid=-1
+12-05 22:11:36.744   879   879 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@527ccb0
+12-05 22:11:36.745   525  1263 W InputManager-JNI: Input channel object '73545f3 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity (client)' was disposed without first being removed with the input manager!
+12-05 22:11:36.936  5024  5033 W System  : A resource failed to call end.
+12-05 22:11:37.121  5024  5024 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@85ccb6d in: RESUMED
+12-05 22:11:37.121  5024  5024 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.ranjithkb.radionative.MainActivity@85ccb6d
+12-05 22:11:37.126   525  1263 I ImeTracker: com.ranjithkb.radio:ea2d40ec: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-05 22:11:37.126   525  1263 I ImeTracker: com.ranjithkb.radio:ea2d40ec: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-05 22:11:37.128  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-05 22:11:37.129  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-05 22:11:37.130  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.ranjithkb.radio fieldId=0 fieldName=null extras=null}, false)
+12-05 22:11:37.130  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-05 22:11:37.131  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-05 22:11:37.157  5024  6035 I OpenGLRenderer: Davey! duration=850ms; Flags=0, FrameTimelineVsyncId=81500, IntendedVsync=585254782491, Vsync=585588115811, InputEventId=0, HandleInputStart=585595717769, AnimationStart=585595721266, PerformTraversalsStart=585925535452, DrawStart=585925714497, FrameDeadline=585538115813, FrameInterval=585595581404, FrameStartTime=16666666, SyncQueued=586085300675, SyncStart=586085362713, IssueDrawCommandsStart=586085557668, SwapBuffers=586086541936, FrameCompleted=586105099664, DequeueBufferDuration=3116, QueueBufferDuration=137186, GpuCompleted=586105099664, SwapBuffersCompleted=586100719195, DisplayPresentTime=288234774265332736, CommandSubmissionCompleted=586086541936,
+12-05 22:11:37.424  5970  6021 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-05 22:11:37.424  5970  6021 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-05 22:11:37.424  5970  6021 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-05 22:11:37.427  6567  7341 I DiscoveryManager: Filter criteria(CC1AD845) scannerFlags(0)
+12-05 22:11:37.428  6567  7341 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-05 22:11:37.428  6567  6567 I CastMediaRouteProvider: Published 0 routes
+12-05 22:11:37.428  6567  7341 W GuestModeDeviceProber: setFilterCriteria
+12-05 22:11:37.429  6567  7341 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-05 22:11:37.430  6567  7341 D TrafficStats: tagSocket(67) with statsTag=0x30000900, statsUid=-1
+12-05 22:11:37.432   525   804 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+12-05 22:11:37.433   525  1263 I WifiService: acquireMulticastLock uid=10131
+12-05 22:11:37.434  1043  5992 D IpClient.wlan0: set max DTIM multiplier to 1
+12-05 22:11:37.435   525   797 E WifiStaIfaceAidlImpl: installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-05 22:11:37.435   525   797 E WifiStaIfaceAidlImpl: setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-05 22:11:38.902  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=31152, speed=0.0, updated=587866, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:38.902  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:38.902  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=31152, speed=0.0, updated=587866, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:38.902  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:39.190   878   878 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 22:11:39.210   878   953 D EGL_emulation: app_time_stats: avg=1502.22ms min=69.29ms max=2935.14ms count=2
+12-05 22:11:40.165  5024  7281 D EGL_emulation: app_time_stats: avg=907.47ms min=37.59ms max=2845.44ms count=4
+12-05 22:11:40.428  6567  7319 W AdaptiveDiscoveryWorker: Exiting Adaptive Discovery. Current NetworkInfo is NULL.
+12-05 22:11:42.119  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=35160, speed=0.0, updated=591083, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:42.119  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:42.120  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=35160, speed=0.0, updated=591083, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:42.120  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:42.134  5024  7281 D EGL_emulation: app_time_stats: avg=972.73ms min=26.76ms max=1918.70ms count=2
+12-05 22:11:43.931  5024  7281 D EGL_emulation: app_time_stats: avg=897.05ms min=24.20ms max=1769.91ms count=2
+12-05 22:11:45.123  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=37152, speed=0.0, updated=594087, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:45.123  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:45.123  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=37152, speed=0.0, updated=594087, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:45.124  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:45.830   878   922 D SplashScreenView: Build android.window.SplashScreenView{b7a8dc6 V.E...... ......ID 0,0-0,0}
+12-05 22:11:45.830   878   922 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-05 22:11:45.830   878   922 D SplashScreenView: Branding: view: android.view.View{784e187 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-05 22:11:45.835  5024  5024 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@85ccb6d in: PAUSED
+12-05 22:11:45.836  5024  5024 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.ranjithkb.radionative.MainActivity@85ccb6d
+12-05 22:11:45.873   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-05 22:11:45.877  7351  7360 W thkb.radio.test: Cleared Reference was only reachable from finalizer (only reported once)
+12-05 22:11:46.005  7351  7369 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-05 22:11:46.036  7074  7080 I s.nexuslauncher: NativeAlloc concurrent copying GC freed 20784(2485KB) AllocSpace objects, 2(40KB) LOS objects, 49% free, 5357KB/10MB, paused 19us,14us total 106.217ms
+12-05 22:11:46.038  7074  7082 W System  : A resource failed to call release.
+12-05 22:11:46.038  7074  7082 W System  : A resource failed to call release.
+12-05 22:11:46.038  7074  7082 W System  : A resource failed to call release.
+12-05 22:11:46.039  7074  7082 W System  : A resource failed to call release.
+12-05 22:11:46.039  7074  7082 W System  : A resource failed to call release.
+12-05 22:11:46.039  7074  7082 W System  : A resource failed to call release.
+12-05 22:11:46.209   525   544 W ziparchive: Unable to open '/data/app/~~jzn8keqH7tIkBItMz67DeA==/com.ranjithkb.radio.test-VipSWzmS1EJaQoyhaQbPLA==/base.dm': No such file or directory
+12-05 22:11:46.212   525   544 I ActivityTaskManager: Displayed com.ranjithkb.radio.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +381ms
+12-05 22:11:46.220  1797  1797 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPLOAD_ASSISTANT_DEVICE_SETTINGS.
+12-05 22:11:46.265   525   983 I ImeTracker: com.ranjithkb.radio.test:1c6539ef: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-05 22:11:46.265   525   983 I ImeTracker: com.ranjithkb.radio.test:1c6539ef: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-05 22:11:46.266  1797  2229 I A       : Using proto config with mendel
+12-05 22:11:46.267  1797  2229 I A       : Proto config empty. Exit merge.
+12-05 22:11:46.270  1797  2229 I MicroDetectionState: Should stop hotword detection immediately - false
+12-05 22:11:46.283  1797  7350 I NetworkRecognitionRnr: Using pair HTTP connection
+12-05 22:11:46.288  1797  4795 W LocationOracle: getBestLocation(): no location is available
+12-05 22:11:46.288   878   921 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@759d9
+12-05 22:11:46.289  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-05 22:11:46.298   878   953 D EGL_emulation: app_time_stats: avg=7087.90ms min=7087.90ms max=7087.90ms count=1
+12-05 22:11:46.304  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-05 22:11:46.304  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.ranjithkb.radio.test fieldId=0 fieldName=null extras=null}, false)
+12-05 22:11:46.304  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-05 22:11:46.304  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-05 22:11:46.320  1797  2597 I A       : [Upload] Connected
+12-05 22:11:46.322   525  2679 W InputManager-JNI: Input channel object '54786be Splash Screen com.ranjithkb.radio.test (client)' was disposed without first being removed with the input manager!
+12-05 22:11:46.350  1797  2043 W CronetNetworkRqstWrppr: Upload request without a content type.
+12-05 22:11:46.403  1797  2005 W LocationOracle: No location returned by GMS core getLastLocation()
+12-05 22:11:46.405  1797  2597 I NetworkRecognitionRnr: Using pair HTTP connection
+12-05 22:11:46.406  1797  1797 E A       : onError
+12-05 22:11:46.406  1797  1797 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:3)
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.cd.g.a.f.e(PG:2)
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-05 22:11:46.406  1797  1797 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-05 22:11:46.406  1797  1797 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-05 22:11:46.406  1797  1797 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 22:11:46.406  1797  1797 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 22:11:46.406  1797  1797 E A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-05 22:11:46.406  1797  1797 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-05 22:11:46.406  1797  1797 E A       : 	... 15 more
+12-05 22:11:46.406  1797  1797 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.h.a(PG:5)
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hE(PG:2)
+12-05 22:11:46.406  1797  1797 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:16)
+12-05 22:11:46.406  1797  1797 E A       : 	... 12 more
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: Exception in upload method
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.cd.g.a.f.e(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
+12-05 22:11:46.407  1797  2078 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-05 22:11:46.408  1797  4795 I A       : [Upload] Connected
+12-05 22:11:46.415  1797  1797 W A       : Failed to sync device settings.
+12-05 22:11:46.415  1797  1797 I A       : Retrying to sync device settings.
+12-05 22:11:46.416   878   953 D EGL_emulation: app_time_stats: avg=9987.58ms min=9987.58ms max=9987.58ms count=1
+12-05 22:11:46.575  5024  7281 D EGL_emulation: app_time_stats: avg=1311.40ms min=25.47ms max=2597.33ms count=2
+12-05 22:11:46.607  5024  5024 I MediaController: Release 315e508 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 22:11:46.608  5024  5024 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@85ccb6d in: STOPPED
+12-05 22:11:46.608  5024  5024 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.ranjithkb.radionative.MainActivity@85ccb6d
+12-05 22:11:46.619  5970  6021 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-05 22:11:46.619  5970  6021 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-05 22:11:46.619  5970  6021 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-05 22:11:46.620  6567  6697 I DiscoveryManager: Filter criteria(null) scannerFlags(0)
+12-05 22:11:46.621  6567  6697 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-05 22:11:46.621  6567  6567 I CastMediaRouteProvider: Published 0 routes
+12-05 22:11:46.622  6567  6697 W GuestModeDeviceProber: setFilterCriteria
+12-05 22:11:46.623  6567  6697 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-05 22:11:46.623  6567  6697 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-05 22:11:46.624   525  1786 I WifiService: releaseMulticastLock uid=10131
+12-05 22:11:46.625  1043  5992 D IpClient.wlan0: set max DTIM multiplier to 2
+12-05 22:11:46.626   525   797 E WifiStaIfaceAidlImpl: installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-05 22:11:46.627   525   797 E WifiStaIfaceAidlImpl: setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-05 22:11:46.663  5024  5030 I ranjithkb.radio: Method exceeds compiler instruction limit: 18712 in void com.ranjithkb.radionative.MainActivityKt.App(androidx.media3.session.MediaController, androidx.compose.runtime.Composer, int)
+12-05 22:11:46.706  5024  5024 W GlobalMediaRouter: Ignoring invalid provider descriptor: null
+12-05 22:11:48.126  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=39360, speed=0.0, updated=597090, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:48.127  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:48.127  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=39360, speed=0.0, updated=597090, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:48.128  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:48.221   878   960 D KeyguardService: setOccluded(false)
+12-05 22:11:48.221   878   960 D KeyguardViewMediator: setOccluded(false)
+12-05 22:11:48.221   878   878 D KeyguardViewMediator: handleSetOccluded(false)
+12-05 22:11:49.190   878   878 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 22:11:49.990  1797  2154 W A       : [Download] response code: 400
+12-05 22:11:51.131  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=43344, speed=0.0, updated=600095, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:51.131  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:51.131  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=43344, speed=0.0, updated=600095, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:51.131  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:54.135  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=47160, speed=0.0, updated=603100, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:54.136  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:54.136  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=47160, speed=0.0, updated=603100, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:54.137  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:56.089  5970  6021 D BtGatt.ScanManager: regularScanTimeout - client scan time was too long
+12-05 22:11:56.089  5970  6021 W BtGatt.ScanManager: Moving filtered scan client to downgraded scan (scannerId 1)
+12-05 22:11:56.090  5970  6021 D BtGatt.ScanManager: configureRegularScanParams() - queue=3
+12-05 22:11:56.091  5970  6021 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
+12-05 22:11:56.091  5970  6005 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:193 unregister_client: Client unregistered
+12-05 22:11:56.091  5970  6005 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:197 unregister_client: Cancelled address rotation alarm
+12-05 22:11:56.091  5970  6021 D BtGatt.ScanManager: Start gattClientScanNative with old scanMode 1 new scanMode 0 ( in MS: 1400 / 140, in scan unit: 2240 / 224 ) [ScanClient scanModeApp 1 scanModeUsed 0 [appScanStats com.google.uid.shared:10131]]
+12-05 22:11:56.091  5970  6021 I bt_stack: [INFO:le_scanning_manager.cc(346)] SetScanParameters in shim layer
+12-05 22:11:56.091  5970  6021 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer started
+12-05 22:11:56.091  5970  6005 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:588 stop_scan: Scanning already stopped, return!
+12-05 22:11:56.091  5970  6009 D BtGatt.GattService: onScanParamSetupCompleted : 0
+12-05 22:11:56.091  5970  6005 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Scheduled address rotation for first client registered
+12-05 22:11:56.091  5970  6005 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:178 register_client: Client registered
+12-05 22:11:57.141  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=51144, speed=0.0, updated=606105, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:57.141  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:57.141  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=51144, speed=0.0, updated=606105, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:57.142  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:59.189   878   878 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 22:12:00.002  1527  1848 I AiAiEcho: Predicting[0]:
+12-05 22:12:00.002  1527  1848 I AiAiEcho: EchoTargets:
+12-05 22:12:00.002  1527  1848 I AiAiEcho: Filtered by AiAi flag check:
+12-05 22:12:00.002  1527  1848 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 22:12:00.002  1527  1848 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-05 22:12:00.009   878   878 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-05 22:12:00.014   878   953 D EGL_emulation: app_time_stats: avg=6857.54ms min=50.99ms max=13664.09ms count=2
+12-05 22:12:00.145  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=53160, speed=0.0, updated=609110, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:00.146  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:00.146  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=53160, speed=0.0, updated=609110, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:00.146  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:01.635  6567  6567 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.mdns.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 22:12:03.151  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=55152, speed=0.0, updated=612115, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:03.151  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:03.151  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=55152, speed=0.0, updated=612115, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:03.151  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:06.155  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=57144, speed=0.0, updated=615120, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:06.156  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:06.156  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=57144, speed=0.0, updated=615120, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:06.156  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:09.160  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=61152, speed=0.0, updated=618125, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:09.160  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:09.161  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=61152, speed=0.0, updated=618125, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:09.161  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:09.189   878   878 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 22:12:12.165  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=63960, speed=0.0, updated=621129, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:12.165  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:12.165  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=63960, speed=0.0, updated=621129, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:12.165  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:15.170  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=68160, speed=0.0, updated=624134, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:15.170  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:15.171  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=68160, speed=0.0, updated=624134, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:15.171  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:18.174  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=71160, speed=0.0, updated=627138, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:18.174  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:18.174  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=71160, speed=0.0, updated=627138, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:18.174  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:19.189   878   878 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 22:12:21.179  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=75144, speed=0.0, updated=630143, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:21.179  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:21.180  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=75144, speed=0.0, updated=630143, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:21.180  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:21.600  2799  2916 W TimedProcessReaper: Memory state is: 230
+12-05 22:12:21.603   525  2642 D ConnectivityService: requestNetwork for uid/pid:10128/2799 activeRequest: null callbackRequest: 167 [NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-05 22:12:21.606   525   797 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-05 22:12:21.606   525   797 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-05 22:12:21.606   525   797 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-05 22:12:21.606   525   797 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-05 22:12:21.606   525   804 D ConnectivityService: NetReassign [168 : null → 104] [c 0] [a 1] [i 0]
+12-05 22:12:21.610  6567  7319 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 630 [CONTEXT service_id=218 ]
+12-05 22:12:21.610  6567  7319 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:4 exec_start_elapsed_seconds: 630 [CONTEXT service_id=218 ]
+12-05 22:12:21.611  6567  7319 V NFC     : this device does not have NFC support
+12-05 22:12:21.611  6567  7319 W TapAndPay: NfcAdapter is null while obtaining CardEmulation instance. [CONTEXT service_id=79 ]
+12-05 22:12:21.611  6567  7319 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+12-05 22:12:21.611  6567  7319 W TapAndPay: 	at android.nfc.cardemulation.CardEmulation.getInstance(CardEmulation.java:152)
+12-05 22:12:21.611  6567  7319 W TapAndPay: 	at cdoy.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 22:12:21.611  6567  7319 W TapAndPay: 	at com.google.android.gms.tapandpay.hce.task.TapAndPayAidRegistrationTaskOperation.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-05 22:12:21.611  6567  7319 W TapAndPay: 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-05 22:12:21.611  6567  7319 W TapAndPay: 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-05 22:12:21.611  6567  7319 W TapAndPay: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-05 22:12:21.611  6567  7319 W TapAndPay: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-05 22:12:21.611  6567  7319 W TapAndPay: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-05 22:12:21.611  6567  7319 W TapAndPay: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 22:12:21.611  6567  7319 W TapAndPay: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 22:12:21.611  6567  7319 W TapAndPay: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 22:12:21.611  6567  7319 W TapAndPay: 	at java.lang.Thread.run(Thread.java:1012)
+12-05 22:12:21.614  6567  7319 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 54 uptime_millis: 54 exec_start_elapsed_seconds: 630 [CONTEXT service_id=218 ]
+12-05 22:12:21.620  2799  2799 I DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.startWork:66 starting work
+12-05 22:12:21.621  2799  2933 I DialerCountryCodeProvider: com.android.dialer.businessvoice.verifiedcall.impl.i18n.CountryCodeProvider.getSimCountryCodeInternal:85 returning Redacted-2-chars
+12-05 22:12:21.622  2799  2953 I DialerCachedVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.CachedVerifiedNumberProvider.refreshConstellationInfo:190 Retrieving constellation info and refreshing the cache.
+12-05 22:12:21.634  6599  6599 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
+12-05 22:12:21.634  6599  6599 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
+12-05 22:12:21.643  6599  7494 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-05 22:12:21.656  6599  7494 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-05 22:12:21.662  6599  7494 I GmsDebugLogger: [73] 1801
+12-05 22:12:21.665  3633  7492 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-05 22:12:21.665  3633  7492 W libc    : Access denied finding property "service.adb.tls.port"
+12-05 22:12:21.665  6599  7494 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-05 22:12:21.665  6599  7494 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-05 22:12:21.666  6567  6697 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 630 [CONTEXT service_id=218 ]
+12-05 22:12:21.671  6599  7494 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-05 22:12:21.671  6599  7494 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-05 22:12:21.673  6599  7488 W Vision  : Request for optional module download of ocr failed. Request again.
+12-05 22:12:21.673  6599  7488 W Vision  : Would have logged:
+12-05 22:12:21.673  6599  7488 W Vision  : # dsae@37884fe7
+12-05 22:12:21.673  6599  7488 I Vision  : Schedule retrying download ocr at 630638 with backoff 320 seconds
+12-05 22:12:21.664  3633  3633 W binder:3633_C: type=1400 audit(0.0:205): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-05 22:12:21.679  6567  7489 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 28 uptime_millis: 28 exec_start_elapsed_seconds: 630 [CONTEXT service_id=218 ]
+12-05 22:12:21.683   335  7496 I resolv  : GetAddrInfoHandler::run: {104 786536 104 983144 10131 0}
+12-05 22:12:21.683  3633  7492 D TrafficStats: tagSocket(117) with statsTag=0x1809, statsUid=-1
+12-05 22:12:21.664  3633  3633 W binder:3633_C: type=1400 audit(0.0:206): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-05 22:12:21.690  6567  6625 W GmsUrlRequestImpl: Content-Type header is overwritten.
+12-05 22:12:21.692  6599  6599 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:12:21.693  6599  6599 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:12:21.693   335  7497 I resolv  : GetAddrInfoHandler::run: {104 786536 104 983144 10131 0}
+12-05 22:12:21.694   335  7498 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-05 22:12:21.695   335  7499 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-05 22:12:21.698  6599  6599 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-05 22:12:21.699  6599  6682 E constellation: [api_verify_phone_operation] Failed to generate Client Signature
+12-05 22:12:21.699  6599  6682 E constellation: acwp: Stored private key deleted
+12-05 22:12:21.699  6599  6682 E constellation: 	at acos.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-05 22:12:21.699  6599  6682 E constellation: 	at acos.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-05 22:12:21.699  6599  6682 E constellation: 	at acoa.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-05 22:12:21.699  6599  6682 E constellation: 	at acoa.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+12-05 22:12:21.699  6599  6682 E constellation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-05 22:12:21.699  6599  6682 E constellation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-05 22:12:21.699  6599  6682 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:12:21.699  6599  6682 E constellation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-05 22:12:21.699  6599  6682 E constellation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-05 22:12:21.699  6599  6682 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 22:12:21.699  6599  6682 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 22:12:21.699  6599  6682 E constellation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 22:12:21.699  6599  6682 E constellation: 	at java.lang.Thread.run(Thread.java:1012)
+12-05 22:12:21.700  2799  2933 W DialerVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.VerifiedNumberProvider.lambda$getConstellationResponse$1:155 Failed to get constellation token.
+12-05 22:12:21.700  2799  2933 W DialerVerifiedNumberProvider: nkq: 5004:
+12-05 22:12:21.700  2799  2933 W DialerVerifiedNumberProvider: 	at nov.au(PG:1)
+12-05 22:12:21.700  2799  2933 W DialerVerifiedNumberProvider: 	at nnf.g(PG:2)
+12-05 22:12:21.700  2799  2933 W DialerVerifiedNumberProvider: 	at npo.a(Unknown Source:2)
+12-05 22:12:21.700  2799  2933 W DialerVerifiedNumberProvider: 	at npy.dm(PG:9)
+12-05 22:12:21.700  2799  2933 W DialerVerifiedNumberProvider: 	at ncz.onTransact(PG:4)
+12-05 22:12:21.700  2799  2933 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-05 22:12:21.700  2799  2933 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 22:12:21.704  2799  2933 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5004
+12-05 22:12:21.704  2799  2934 I WM-WorkerWrapper: Worker result RETRY for Work [ id=b52f2a72-8a0d-49d7-8561-b1f1f9a82148, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker } ]
+12-05 22:12:21.710  6599  6611 I gle.android.gms: Compiler allocated 4724KB to compile boolean zec.j(int, zdr, java.util.List, zeb)
+12-05 22:12:21.713   335  7498 I resolv  : res_nsend: used send_dg 264 terrno: 0
+12-05 22:12:21.713   335  7498 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+12-05 22:12:21.718   335  7499 I resolv  : res_nsend: used send_dg 168 terrno: 0
+12-05 22:12:21.718   335  7499 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+12-05 22:12:21.720  6567  6790 D TrafficStats: tagSocket(181) with statsTag=0x401, statsUid=10131
+12-05 22:12:21.813  6567  6625 W GLSUser : [AppCertManager] Exception while requesting key:
+12-05 22:12:21.813  6567  6625 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at dlnv.s(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at dlnv.get(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at oub.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at otz.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at otu.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at otx.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at lzq.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at java.lang.Thread.run(Thread.java:1012)
+12-05 22:12:21.813  6567  6625 W GLSUser : Caused by: avvw: Parse Proto Exception.
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at avxk.onSucceeded(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at jf.onSucceeded(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):0)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at ie.run(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):4)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	... 6 more
+12-05 22:12:21.813  6567  6625 W GLSUser : Caused by: dzfz: Protocol message contained an invalid tag (zero).
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at dzdb.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):13)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at dzha.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):47)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at dzha.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):45)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at dzfd.A(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at dzex.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at dzcx.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at dzcx.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at dzcx.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at avwn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-05 22:12:21.813  6567  6625 W GLSUser : 	... 9 more
+12-05 22:12:21.817  6567  6697 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:4 result: 3 elapsed_millis: 249 uptime_millis: 249 exec_start_elapsed_seconds: 630 [CONTEXT service_id=218 ]
+12-05 22:12:24.184  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=77160, speed=0.0, updated=633148, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:24.184  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:24.185  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=77160, speed=0.0, updated=633148, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:24.185  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:27.189  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=79152, speed=0.0, updated=636153, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:27.189  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:27.189  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=79152, speed=0.0, updated=636153, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:27.189  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:28.721  6599  6612 W gle.android.gms: Cleared Reference was only reachable from finalizer (only reported once)
+12-05 22:12:29.189   878   878 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 22:12:30.193  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=81144, speed=0.0, updated=639158, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:30.194  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:30.194  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=81144, speed=0.0, updated=639158, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:30.195  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:33.198  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=85152, speed=0.0, updated=642163, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:33.199  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:33.199  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=85152, speed=0.0, updated=642163, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:12:33.200  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:12:33.236   525  1554 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-05 22:12:33.238  7074  7121 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=21, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@1f3764a
+12-05 22:12:33.239   400   400 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-05 22:12:33.273  1527  1848 I AiAiEcho: Predicting[0]:
+12-05 22:12:33.273  1527  1848 I AiAiEcho: EchoTargets:
+12-05 22:12:33.273  1527  1848 I AiAiEcho: Filtered by AiAi flag check:
+12-05 22:12:33.273  1527  1848 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 22:12:33.278  1527  1848 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-05 22:12:33.283  1797  1797 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-05 22:12:33.297  1537  1537 I GsaVoiceInteractionSrv: Handling ACTION_START_HOTWORD
+12-05 22:12:33.305  1537  1989 I GsaVoiceInteractionSrv: disregardVoiceMatch: false
+12-05 22:12:33.393  7074  7074 D SearchTargetUtil:  query= size=15
+12-05 22:12:33.393  7074  7074 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/png;base64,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,suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=true,is_personal=false,suggest_raw_text=georgia bulldogs football,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=Georgia Bulldogs football searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: dbf321ad-f72d-413f-ae2e-afe0e1ce23ca
+12-05 22:12:33.394  7074  7074 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=eetha movie review,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=eetha movie review searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: cf4124e3-69da-4637-93a4-354e3f9b820b
+12-05 22:12:33.394  7074  7074 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=redeem codes genshin impact,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=redeem codes genshin impact searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 85291ac0-12d3-4ce4-909f-d0d06678d252
+12-05 22:12:33.394  7074  7074 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=cheerios protein shakes launch,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=cheerios protein shakes launch searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 1a95c220-1e19-400d-9981-ed361aa7a269
+12-05 22:12:33.394  7074  7074 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=flash flooding atlanta,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=flash flooding atlanta searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 81e866b4-64de-4ba2-a8bd-d726356b25a8
+12-05 22:12:33.395  7074  7074 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=congress government shutdown,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=congress government shutdown searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 35aacb65-a715-49e6-9f6e-2a8758b804d6
+12-05 22:12:33.395  7074  7074 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=salman khan movie review,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=salman khan movie review searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 5d264437-1093-402e-935b-a34fce09bc47
+12-05 22:12:33.395  7074  7074 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=devon dampier heisman,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=devon dampier heisman searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 41f82e5b-60fe-45b9-9aba-c45ad84aa5ae
+12-05 22:12:33.395  7074  7074 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=ai stocks,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=ai stocks searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: cb195942-ac72-4e9f-a8e0-d6a8623422b7
+12-05 22:12:33.395  7074  7074 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nyt strands hints,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=nyt strands hints searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 3a490084-dd59-4cb8-942d-924d4a1a848a
+12-05 22:12:33.395  7074  7074 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=college football playoffs,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=college football playoffs searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 0d9a58fe-eb8f-4fb0-8648-d88813066445
+12-05 22:12:33.395  7074  7074 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=el nino christmas forecast,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=el nino christmas forecast searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 46eb7750-4a2d-4367-80da-ad16cab9fa62
+12-05 22:12:33.395  7074  7074 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=little debbie christmas cosmic brownies,group_id=web446155,response_id=0fccd1d5-3d7b-425e-ae56-91192d56e8b6,support_query_builder=false,} searchAction=little debbie christmas cosmic brownies searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: bf3f098f-6aa8-405a-90c3-84c3a1523b53
+12-05 22:12:33.395  7074  7074 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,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
+12-05 22:12:33.396  7074  7074 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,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
+12-05 22:12:33.408  5024  5024 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@85ccb6d in: DESTROYED
+12-05 22:12:33.408  5024  5024 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-05 22:12:33.409  5024  5024 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@d5f8716
+12-05 22:12:33.444   525  2024 I ImeTracker: com.google.android.apps.nexuslauncher:8030297e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-05 22:12:33.444   525  2024 I ImeTracker: com.google.android.apps.nexuslauncher:8030297e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-05 22:12:33.446  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-05 22:12:33.450  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-05 22:12:33.450  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-05 22:12:33.450  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-05 22:12:33.481  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-05 22:12:33.481   525  2024 W InputManager-JNI: Input channel object '59d8a0a com.ranjithkb.radio/com.ranjithkb.radionative.MainActivity (client)' was disposed without first being removed with the input manager!
+12-05 22:12:33.521  7351  7351 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@ca84e18
+12-05 22:12:33.567  5024  5024 I MediaController: Release 7fdd7f9 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 22:12:33.567  5024  5024 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 22:12:33.570  5024  5151 I TestRunner: finished: t34_language_change_keeps_the_screen(com.ranjithkb.radionative.DeviceTest)

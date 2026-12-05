@@ -1,0 +1,16 @@
+12-05 22:11:32.922  5024  5151 I TestRunner: started: t33_old_saved_list_opens_at_once(com.ranjithkb.radionative.DeviceTest)
+12-05 22:11:32.943  5024  5024 I MediaController: Init 4cbad66 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 22:11:32.982  7351  7351 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@34989cd
+12-05 22:11:32.984  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=26952, speed=0.0, updated=581854, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:32.999  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:33.036  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=26952, speed=0.0, updated=581854, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:33.036   525  2023 W InputManager-JNI: Input channel object 'aaf78b6 com.ranjithkb.radio.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-05 22:11:33.036  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:33.109   525   535 I system_server: NativeAlloc concurrent copying GC freed 236136(7503KB) AllocSpace objects, 4(80KB) LOS objects, 48% free, 25MB/49MB, paused 37us,62us total 200.139ms
+12-05 22:11:35.898  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=29160, speed=0.0, updated=584862, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:35.898  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:35.899  5970  5970 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=3026, buffered position=29160, speed=0.0, updated=584862, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 22:11:35.899  5970  5970 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 22:11:35.973  5024  5024 I MediaController: Release 4cbad66 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 22:11:35.973  5024  5024 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 22:11:35.975  5024  5151 I TestRunner: finished: t33_old_saved_list_opens_at_once(com.ranjithkb.radionative.DeviceTest)
