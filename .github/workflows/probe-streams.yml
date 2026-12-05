@@ -1,0 +1,15 @@
+name: Probe radio streams
+# By hand: what is this stream? (status, the station's own name, format, current song). From GitHub's US servers.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Stream links, separated by spaces"
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/probe_stream.py ${{ inputs.urls }}
