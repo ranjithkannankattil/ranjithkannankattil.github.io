@@ -351,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2429
+      774
     ]
   },
   {
@@ -397,9 +397,7 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -422,7 +420,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      174
+      160
     ]
   },
   {
@@ -724,6 +722,33 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "soraya-radio",
+    "name": "Soraya Radio",
+    "category": "music",
+    "streams": [
+      "https://radio14.plathong.net/7146/stream.mp3"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "station-8",
+    "name": "เพื่อนเพลงสเตชั่น",
+    "category": "music",
+    "streams": [
+      "https://radio14.plathong.net/7060/stream.mp3"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "sukson",
+    "name": "Sukson",
+    "category": "music",
+    "streams": [
+      "https://stream.pjcdn.com:9000/SuksonRadio?t=1461247913065"
+    ],
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

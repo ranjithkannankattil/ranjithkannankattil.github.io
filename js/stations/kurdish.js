@@ -208,9 +208,7 @@ window.STATIONS = [
     "streams": [
       "https://ssl22.radyotelekom.com:8172/;"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "gevas-sesi-radyosu",
@@ -364,4 +362,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

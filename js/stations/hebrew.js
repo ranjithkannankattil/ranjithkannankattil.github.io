@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      96
+      80
     ]
   },
   {
@@ -570,10 +570,7 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23",
-    "br": [
-      32
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "kol-radio",
@@ -858,7 +855,10 @@ window.STATIONS = [
     "streams": [
       "https://live.ecast.co.il/stream/dudifm"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-har-carmel",
@@ -867,7 +867,10 @@ window.STATIONS = [
     "streams": [
       "https://15113.live.streamtheworld.com:443/SAM04AAC608_SC"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-hevrati-harishon",
@@ -876,7 +879,37 @@ window.STATIONS = [
     "streams": [
       "https://live.ecast.co.il/stream/hevrati"
     ],
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-neto",
+    "name": "Radio Neto",
+    "category": "music",
+    "streams": [
+      "https://live.ecast.co.il/stream/radioneto1"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-orenu",
+    "name": "Radio Orenu",
+    "category": "music",
+    "streams": [
+      "https://myradio24.org/orenu"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-kol-yizrael",
+    "name": "Radio Kol Yizrael",
+    "category": "music",
+    "streams": [
+      "https://radio.streamgates.net/stream/yezreel"
+    ],
     "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

@@ -72,7 +72,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/EuropaFM_aac"
     ],
     "br": [
-      64
+      40
     ]
   },
   {
@@ -1760,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

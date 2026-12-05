@@ -1370,7 +1370,9 @@ window.STATIONS = [
       "https://stream.blits-fm.ua/stream64"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "happy-radio",
@@ -1416,7 +1418,9 @@ window.STATIONS = [
       "https://stream.blits-fm.ua/aac32"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-31",
@@ -1679,7 +1683,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -1767,4 +1771,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

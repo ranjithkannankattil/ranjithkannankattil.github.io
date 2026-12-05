@@ -43,7 +43,7 @@ window.STATIONS = [
       "https://myradio24.org/bosscomaz"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4370
+      4080
     ]
   },
   {
@@ -229,7 +229,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2388
+      2691
     ]
   },
   {
@@ -410,4 +410,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

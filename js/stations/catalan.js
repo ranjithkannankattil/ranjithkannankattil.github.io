@@ -1146,7 +1146,10 @@ window.STATIONS = [
     "streams": [
       "https://cast4.my-control-panel.com/proxy/rmonto/stream"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-cubelles",
@@ -1155,7 +1158,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.enacast.com/cubelles128.mp3"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-cunit",
@@ -1164,7 +1170,37 @@ window.STATIONS = [
     "streams": [
       "https://streaming.enacast.com/radiocunitHD.mp3"
     ],
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "ser-reus",
+    "name": "SER Reus",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_REUS.mp3"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-sabadell",
+    "name": "Ràdio Sabadell",
+    "category": "music",
+    "streams": [
+      "https://streamer.radio.co/s39e9c768a/listen"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-santpedor-90-0fm",
+    "name": "Ràdio Santpedor 90.0FM",
+    "category": "music",
+    "streams": [
+      "https://radiosantpedor.radioca.st/stream"
+    ],
     "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

@@ -55,7 +55,8 @@ window.STATIONS = [
     ],
     "br": [
       138
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -282,7 +283,9 @@ window.STATIONS = [
     "streams": [
       "https://kesaseuraradio.out.airtime.pro/kesaseuraradio_b"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "kerhoradio",
@@ -748,4 +751,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

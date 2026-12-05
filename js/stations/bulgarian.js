@@ -64,7 +64,9 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "badrock-hard-heavy",
@@ -133,7 +135,7 @@ window.STATIONS = [
       "https://a12.asurahosting.com/listen/darik_radio/radio.mp3"
     ],
     "br": [
-      192
+      320
     ]
   },
   {
@@ -1270,6 +1272,33 @@ window.STATIONS = [
     "br": [
       48
     ]
+  },
+  {
+    "id": "bg-radio",
+    "name": "БГ Радио (BG Radio)",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-orgazam-folk",
+    "name": "Radio Orgazam Folk",
+    "category": "music",
+    "streams": [
+      "https://ams-pioneer02.dedicateware.com:1185/stream"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "station-15",
+    "name": "БГ Радио",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_L_SC"
+    ],
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

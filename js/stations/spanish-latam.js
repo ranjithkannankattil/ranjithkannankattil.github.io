@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://live.convoynetwork.com/stream"
     ],
     "br": [
-      56
+      64
     ]
   },
   {
@@ -748,10 +748,7 @@ window.STATIONS = [
     "streams": [
       "https://ice42.securenetsystems.net/HRN"
     ],
-    "added": "2026-10-26",
-    "br": [
-      32
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "metro-95-1",
@@ -1185,10 +1182,7 @@ window.STATIONS = [
     "streams": [
       "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F"
     ],
-    "added": "2026-11-01",
-    "br": [
-      64
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "tropical-100-mix",
@@ -1762,4 +1756,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

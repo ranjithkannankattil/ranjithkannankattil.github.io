@@ -239,7 +239,9 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -488,7 +490,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      128
+      32
     ]
   },
   {
@@ -678,7 +680,10 @@ window.STATIONS = [
     "streams": [
       "https://efmradio-atunwadigital.streamguys1.com/efmradio"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      192
+    ]
   },
   {
     "id": "tbc-taifa",
@@ -687,7 +692,10 @@ window.STATIONS = [
     "streams": [
       "https://a4.asurahosting.com:8210/radio.mp3"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "free-nature-radio",
@@ -696,7 +704,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/9ougf5vnqyhvv"
     ],
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-maisha",
+    "name": "Radio Maisha",
+    "category": "music",
+    "streams": [
+      "https://radiomaisha-atunwadigital.streamguys1.com/radiomaisha"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-47",
+    "name": "Radio 47",
+    "category": "music",
+    "streams": [
+      "https://streaming.shoutcast.com/radio-47"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "habari-njema-radio",
+    "name": "Habari Njema Radio",
+    "category": "music",
+    "streams": [
+      "https://uk4-vn.mixstream.net/8084/listen.mp3"
+    ],
     "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

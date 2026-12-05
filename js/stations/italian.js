@@ -415,7 +415,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -470,7 +470,10 @@ window.STATIONS = [
     "streams": [
       "https://rci.canaleitalia.tv:8009/;"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "discoradio-il-ritmo-della-tua-citta",
@@ -916,7 +919,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      131
+      130
     ]
   },
   {
@@ -1175,7 +1178,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1762,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

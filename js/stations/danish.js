@@ -723,7 +723,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -771,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -831,7 +831,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -879,7 +879,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      192
+      160
     ]
   },
   {
@@ -973,7 +973,8 @@ window.STATIONS = [
     "streams": [
       "https://radioserver.dk/silkeborg"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "offline": true
   },
   {
     "id": "dansktop-favoritter",
@@ -982,7 +983,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/RP38_premium_96.aac"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      95
+    ]
   },
   {
     "id": "radio-flde",
@@ -991,7 +995,37 @@ window.STATIONS = [
     "streams": [
       "https://radio2.digidi.net/listen/radio_flode/radio.mp3"
     ],
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-slr-slagelse",
+    "name": "Radio SLR Slagelse",
+    "category": "music",
+    "streams": [
+      "https://stream.probroadcast.dk/slagelsemp3"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "meditation",
+    "name": "Meditation",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/RP12_premium_96.aac"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-sonik-80s-and-more",
+    "name": "Radio Sonik - 80s and more",
+    "category": "music",
+    "streams": [
+      "https://str01.fluidstream.net/Fluid01_7210.aac"
+    ],
     "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

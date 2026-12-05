@@ -66,7 +66,9 @@ window.STATIONS = [
     "streams": [
       "https://sunny-radio-server.cloud-ip.cc/radio/sunnyradio?t=1782488511159"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "agoo-96-9-fm",
@@ -539,7 +541,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      64
+      56
     ]
   },
   {
@@ -649,4 +651,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

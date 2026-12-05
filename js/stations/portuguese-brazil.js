@@ -370,9 +370,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://srv1.braudio.com.br:7308/;stream.nsv"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -690,7 +687,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -762,7 +759,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10948/stream"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      48
+    ]
   },
   {
     "id": "89fm-radio-rock",
@@ -1765,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

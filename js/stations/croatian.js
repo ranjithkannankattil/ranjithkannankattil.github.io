@@ -87,9 +87,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.pumpaj.info/listen/pumpaj_radio/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -1209,9 +1206,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1294,7 +1289,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      52
+      56
     ]
   },
   {
@@ -1320,6 +1315,33 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "radio-zepa",
+    "name": "Radio Žepa",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/f39fzp6gc18uv"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-vallis-aurea",
+    "name": "Radio Vallis Aurea",
+    "category": "music",
+    "streams": [
+      "https://ec2s.crolive.com.hr:2265/stream"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-san",
+    "name": "Radio San",
+    "category": "music",
+    "streams": [
+      "https://stream.master-dizajn.com/8020/stream"
+    ],
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      74
+      78
     ]
   },
   {
@@ -458,7 +458,9 @@ window.STATIONS = [
       "https://us1.amfmph.com/ssl/rmniloilo?mp=/stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      24
+    ]
   },
   {
     "id": "palawan-wave-fm",
@@ -885,7 +887,10 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8040/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "102-4-bhestfriend-fm",
@@ -1038,7 +1043,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.hornhost.com/8066/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "88-9-nc-fm",
@@ -1059,7 +1067,10 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8024/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "raudio-bai-fm",
@@ -1084,6 +1095,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "sweet-cali-dylan",
+    "name": "Sweet Cali Dylan",
+    "category": "music",
+    "streams": [
+      "https://stream3.hornhost.com/8094/stream"
+    ],
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

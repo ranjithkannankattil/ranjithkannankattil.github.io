@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      191,
+      192,
       128
     ]
   },
@@ -45,7 +45,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h"
     ],
     "br": [
-      159
+      158
     ]
   },
   {
@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      64
+      63
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      191
+      192
     ]
   },
   {
@@ -250,7 +250,7 @@ window.STATIONS = [
       "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
     ],
     "br": [
-      159,
+      158,
       192
     ]
   },
@@ -383,7 +383,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h"
     ],
     "br": [
-      158
+      159
     ]
   },
   {
@@ -447,6 +447,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.radiorakel.no/radiorakel_hq"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -506,7 +509,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      158
+      159
     ]
   },
   {
@@ -554,7 +557,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-15",
     "br": [
-      159
+      158
     ]
   },
   {
@@ -852,7 +855,10 @@ window.STATIONS = [
     "streams": [
       "https://lyttradio.no/live.mp3"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-grenland",
@@ -861,7 +867,10 @@ window.STATIONS = [
     "streams": [
       "https://audio.radiogrenland.no/grenland_hq"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-jul-i-innlandet",
@@ -870,7 +879,37 @@ window.STATIONS = [
     "streams": [
       "https://lyd.radioene.no/jul.mp3"
     ],
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-z",
+    "name": "Radio Z",
+    "category": "music",
+    "streams": [
+      "https://straumod.blindeforbundet.no/radio.mp3"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-st",
+    "name": "Radio Øst",
+    "category": "music",
+    "streams": [
+      "https://stream.radio-ost.no/radioost_hq"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "sabbath-radio",
+    "name": "Sabbath Radio",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/460760/stream/516014"
+    ],
     "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

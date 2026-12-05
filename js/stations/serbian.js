@@ -200,9 +200,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.pumpaj.info/listen/pumpaj_radio/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -698,7 +695,9 @@ window.STATIONS = [
       "https://onair.superfm.rs/superfm.mp3"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "big-radio-2-banja-luka",
@@ -1726,4 +1725,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

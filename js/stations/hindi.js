@@ -86,9 +86,7 @@ window.STATIONS = [
     "streams": [
       "https://www.desizoneradio.com/relay3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "big-92-7-fm",
@@ -118,9 +116,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
-    ],
-    "br": [
-      93
     ]
   },
   {
@@ -507,8 +502,7 @@ window.STATIONS = [
     "hidden": true,
     "br": [
       32
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "sandesh-radio",
@@ -699,7 +693,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -733,10 +727,7 @@ window.STATIONS = [
     "streams": [
       "https://www.desizoneradio.com/relay2"
     ],
-    "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "arijitsingh",
@@ -889,10 +880,7 @@ window.STATIONS = [
     "streams": [
       "https://ice6.securenetsystems.net/INTRADIO?type=.mp3"
     ],
-    "added": "2026-10-28",
-    "br": [
-      32
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "hits-fm-91-2",
@@ -963,7 +951,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1318,8 +1306,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio083/playlist.m3u8"
     ],
-    "added": "2026-11-03",
-    "offline": true
+    "added": "2026-11-03"
   },
   {
     "id": "aural-radio",
@@ -1493,8 +1480,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio212/chunklist.m3u8"
     ],
-    "added": "2026-11-05",
-    "offline": true
+    "added": "2026-11-05"
   },
   {
     "id": "retrobollywood",
@@ -1727,10 +1713,7 @@ window.STATIONS = [
     "streams": [
       "https://ice66.securenetsystems.net/TAJ"
     ],
-    "added": "2026-11-09",
-    "br": [
-      32
-    ]
+    "added": "2026-11-09"
   },
   {
     "id": "hindvani-fm",
@@ -1749,9 +1732,7 @@ window.STATIONS = [
       "https://radiocast.cr8tive-digital.com/radiofaza"
     ],
     "added": "2026-11-10",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "brisvaani-radio",
@@ -1766,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

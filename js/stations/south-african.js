@@ -292,7 +292,9 @@ window.STATIONS = [
       "https://zas7.ndx.co.za:8032/stream"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "vuma-fm",
@@ -320,6 +322,33 @@ window.STATIONS = [
       "https://edge.iono.fm/xice/70_medium.aac"
     ],
     "added": "2026-12-05"
+  },
+  {
+    "id": "sikanye-nawe",
+    "name": "Sikanye Nawe",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/avuxx3srp7zuv"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "inanda-fm-884",
+    "name": "Inanda FM 884",
+    "category": "music",
+    "streams": [
+      "https://streaming.fabrik.fm/inandafm/echocast/audio/low/index.m3u8"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "trulight-radio-xm",
+    "name": "TruLight Radio XM",
+    "category": "music",
+    "streams": [
+      "https://s18.myradiostream.com/:9438/listen.mp3"
+    ],
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

@@ -898,10 +898,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.bounce.radio/streamhd"
     ],
-    "added": "2026-10-29",
-    "br": [
-      256
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "zet-same-hity",
@@ -1115,7 +1112,9 @@ window.STATIONS = [
       "https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-misiek",
@@ -1222,7 +1221,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1763,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

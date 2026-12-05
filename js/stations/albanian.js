@@ -85,9 +85,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.nestnews.al/listen/nest-radio/radio.mp3"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -138,7 +135,9 @@ window.STATIONS = [
     "streams": [
       "https://broadcast.shoutcheap.com/proxy/alban/stream"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-maria-albania-programi-per-amerike",
@@ -334,7 +333,9 @@ window.STATIONS = [
     "streams": [
       "https://a1.asurahosting.com:8780/radio.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "energy-radio",
@@ -409,9 +410,7 @@ window.STATIONS = [
     "streams": [
       "https://onair.pulsefm.cloud/listen/pulsefm/pulsefm"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-ngjallja",
@@ -480,7 +479,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -699,9 +698,7 @@ window.STATIONS = [
       "https://streams.radiomast.io/346318d3-5312-4a69-8f80-64d75640fd35"
     ],
     "added": "2026-11-13",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-helix-104-4-fm",
@@ -858,6 +855,15 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "high-hood-radio",
+    "name": "High Hood Radio",
+    "category": "music",
+    "streams": [
+      "https://servidor23-3.brlogic.com:7162/live"
+    ],
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

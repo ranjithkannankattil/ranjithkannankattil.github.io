@@ -434,7 +434,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      320
+    ]
   },
   {
     "id": "walm-2",
@@ -505,7 +508,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -772,7 +775,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "where": "US",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -820,7 +823,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "where": "US",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "bbc-radio-3-unwind",
@@ -1838,9 +1843,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "where": "UK",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "progressive-rock-azusa",
@@ -1865,7 +1868,7 @@ window.STATIONS = [
     "added": "2026-11-07",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1882,4 +1885,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

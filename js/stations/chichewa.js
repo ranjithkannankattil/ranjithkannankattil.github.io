@@ -42,9 +42,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/btsynod"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "angoni-radio",
@@ -84,7 +82,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/umunthu"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -160,7 +158,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/yetu"
     ],
     "br": [
-      64
+      120
     ]
   },
   {
@@ -181,9 +179,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/profkradio"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "nathenje-community-radio",
@@ -214,9 +210,7 @@ window.STATIONS = [
     "streams": [
       "https://host2.streamafrica.net/listen/mzati_radio/radio.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "police-fm-malawi",
@@ -237,7 +231,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/vol"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -270,7 +264,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/tigabane"
     ],
     "br": [
-      128
+      140
     ]
   },
   {
@@ -280,9 +274,7 @@ window.STATIONS = [
     "streams": [
       "https://s7.myradiostream.com:60218/;;"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "moyo-fm",
@@ -547,4 +539,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";

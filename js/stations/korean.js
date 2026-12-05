@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      132
+      126
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      142
+      135
     ]
   },
   {
@@ -356,7 +356,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1165
+      1150
     ]
   },
   {
@@ -369,7 +369,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1245
+      1318
     ]
   },
   {
@@ -382,7 +382,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1151
+      1152
     ]
   },
   {
@@ -394,7 +394,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      97
+      98
     ]
   },
   {
@@ -419,7 +419,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1144
+      1149
     ]
   },
   {
@@ -432,7 +432,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4445
+      4433
     ],
     "offline": true
   },
@@ -633,7 +633,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1145
+      1152
     ]
   },
   {
@@ -646,7 +646,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1150
+      1109
     ]
   },
   {
@@ -668,7 +668,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1149
+      1147
     ]
   },
   {
@@ -831,7 +831,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2252
+      2351
     ]
   },
   {
@@ -853,7 +853,19 @@ window.STATIONS = [
     "streams": [
       "https://radio.verthi.me/stream/kr-news.aac"
     ],
+    "added": "2026-12-05",
+    "br": [
+      160
+    ]
+  },
+  {
+    "id": "104-2-verthi-indie-city-pop-seoul",
+    "name": "104.2 베르디 라디오 - VERTHI Indie & City-Pop Seoul",
+    "category": "music",
+    "streams": [
+      "https://radio.verthi.me/stream/kr-music.aac"
+    ],
     "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T09:02Z";
+window.STATIONS_CHECKED = "2026-12-05T22:02Z";
