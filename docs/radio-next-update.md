@@ -6,6 +6,8 @@
   app language follows where we have it: English / Malayalam / Hindi).
 - **The same one-time screen also offers the player look** (yes, 5 Dec 2026): step 2 after language, big picture tiles,
   their current look ticked, the vintage radio shown first so existing listeners discover it.
+- **The same one-time screen also offers the player look** (his yes, 5 Dec 2026): big picture tiles, their current look
+  selected, so existing listeners can try the vintage radio in the same step.
 - **Vintage player with VU meters as the default look** (the 1970s hi-fi receiver in Eras.kt has the two VU meters — confirm
   with him that's the one). New installs only; people who already chose a look keep it.
 - **Player look chooser on the big player screen itself**, not only in Settings.
