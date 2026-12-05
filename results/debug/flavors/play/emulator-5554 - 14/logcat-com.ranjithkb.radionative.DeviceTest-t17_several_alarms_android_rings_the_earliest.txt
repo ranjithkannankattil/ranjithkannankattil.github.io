@@ -1,0 +1,53 @@
+12-05 07:16:25.511  4647  4706 I TestRunner: started: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)
+12-05 07:16:25.514  4647  4647 I MediaController: Init bf59acf [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 07:16:25.560  1606  2038 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-05 07:16:25.560  1606  2038 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-05 07:16:25.561  1606  2038 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-05 07:16:25.561  1606  2038 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-05 07:16:25.621   869   924 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-05 07:16:25.636   869   924 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-05 07:16:25.640   869   869 W ConstraintSet: id unknown center_vertical_guideline
+12-05 07:16:25.640   869   869 W ConstraintSet: id unknown action_button_guideline
+12-05 07:16:25.640   869   869 W ConstraintSet: id unknown icon
+12-05 07:16:25.640   869   869 W ConstraintSet: id unknown media_seamless
+12-05 07:16:25.640   869   869 W ConstraintSet: id unknown media_action_barrier_start
+12-05 07:16:25.640   869   869 W ConstraintSet: id unknown media_action_barrier_end
+12-05 07:16:25.640   869   869 W ConstraintSet: id unknown media_action_barrier_top
+12-05 07:16:25.640   869   869 W ConstraintSet: id unknown remove_text
+12-05 07:16:25.640   869   869 W ConstraintSet: id unknown settings
+12-05 07:16:25.640   869   869 W ConstraintSet: id unknown dismiss
+12-05 07:16:25.640   869   869 W ConstraintSet: id unknown cancel
+12-05 07:16:25.651   869   869 W ConstraintSet: id unknown center_vertical_guideline
+12-05 07:16:25.651   869   869 W ConstraintSet: id unknown action_button_guideline
+12-05 07:16:25.651   869   869 W ConstraintSet: id unknown icon
+12-05 07:16:25.655   869   869 W ConstraintSet: id unknown media_seamless
+12-05 07:16:25.655   869   869 W ConstraintSet: id unknown media_action_barrier_start
+12-05 07:16:25.655   869   869 W ConstraintSet: id unknown media_action_barrier_end
+12-05 07:16:25.655   869   869 W ConstraintSet: id unknown media_action_barrier_top
+12-05 07:16:25.658   869   869 W ConstraintSet: id unknown remove_text
+12-05 07:16:25.658   869   869 W ConstraintSet: id unknown settings
+12-05 07:16:25.658   869   869 W ConstraintSet: id unknown dismiss
+12-05 07:16:25.659   869   869 W ConstraintSet: id unknown cancel
+12-05 07:16:25.707  4647  4706 I VELVET-TEST: next alarm: want Soon Sat Dec 05 10:10:00 UTC 2026, Android has Sat Dec 05 10:10:00 UTC 2026
+12-05 07:16:25.711  1606  1813 I AiAiEcho: Predicting[0]:
+12-05 07:16:25.711  1606  1813 I AiAiEcho: EchoTargets:
+12-05 07:16:25.711  1606  1813 I AiAiEcho: Filtered by AiAi flag check:
+12-05 07:16:25.712  1606  1813 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 07:16:25.712  1606  1813 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-05 07:16:25.728   869   869 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-05 07:16:25.735   869  1046 V WallpaperService: Setting wallpaper dimming: 0
+12-05 07:16:25.737  1606  1813 I AiAiEcho: Predicting[0]:
+12-05 07:16:25.738  1606  1813 I AiAiEcho: EchoTargets:
+12-05 07:16:25.738  1606  1813 I AiAiEcho: Filtered by AiAi flag check:
+12-05 07:16:25.738  1606  1813 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 07:16:25.738  1606  1813 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-05 07:16:25.742   869   869 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-05 07:16:25.746  4647  4647 I MediaController: Release bf59acf [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 07:16:25.746  4647  4647 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 07:16:25.754  1606  1813 I AiAiEcho: Predicting[0]:
+12-05 07:16:25.755  1606  1813 I AiAiEcho: EchoTargets:
+12-05 07:16:25.755  1606  1813 I AiAiEcho: Filtered by AiAi flag check:
+12-05 07:16:25.755  1606  1813 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 07:16:25.756  1606  1813 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-05 07:16:25.757   869   869 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-05 07:16:25.763  4647  4706 I TestRunner: finished: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)

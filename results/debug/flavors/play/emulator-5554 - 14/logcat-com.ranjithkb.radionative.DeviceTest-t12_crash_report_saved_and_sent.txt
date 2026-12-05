@@ -1,0 +1,117 @@
+12-05 07:15:09.129  4647  4706 I TestRunner: started: t12_crash_report_saved_and_sent(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:09.129  1606  2038 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-05 07:15:09.129  1606  2038 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-05 07:15:09.131  4647  4647 I MediaController: Init 84e4543 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 07:15:09.141   869   924 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-05 07:15:09.146  1749  3208 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_BISTO
+12-05 07:15:09.146  1749  3208 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_BISTO
+12-05 07:15:09.150   869   924 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-05 07:15:09.153   869   869 W ConstraintSet: id unknown center_vertical_guideline
+12-05 07:15:09.153   869   869 W ConstraintSet: id unknown action_button_guideline
+12-05 07:15:09.153   869   869 W ConstraintSet: id unknown icon
+12-05 07:15:09.153   869   869 W ConstraintSet: id unknown media_seamless
+12-05 07:15:09.153   869   869 W ConstraintSet: id unknown media_action_barrier_start
+12-05 07:15:09.154   869   869 W ConstraintSet: id unknown media_action_barrier_end
+12-05 07:15:09.154   869   869 W ConstraintSet: id unknown media_action_barrier_top
+12-05 07:15:09.154   869   869 W ConstraintSet: id unknown remove_text
+12-05 07:15:09.154   869   869 W ConstraintSet: id unknown settings
+12-05 07:15:09.154   869   869 W ConstraintSet: id unknown dismiss
+12-05 07:15:09.154   869   869 W ConstraintSet: id unknown cancel
+12-05 07:15:09.158  1749  3208 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_HEAD_SUGGEST
+12-05 07:15:09.158  1749  3208 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_HEAD_SUGGEST
+12-05 07:15:09.174   869   869 W ConstraintSet: id unknown center_vertical_guideline
+12-05 07:15:09.174   869   869 W ConstraintSet: id unknown action_button_guideline
+12-05 07:15:09.174   869   869 W ConstraintSet: id unknown icon
+12-05 07:15:09.174   869   869 W ConstraintSet: id unknown media_seamless
+12-05 07:15:09.174   869   869 W ConstraintSet: id unknown media_action_barrier_start
+12-05 07:15:09.174   869   869 W ConstraintSet: id unknown media_action_barrier_end
+12-05 07:15:09.174   869   869 W ConstraintSet: id unknown media_action_barrier_top
+12-05 07:15:09.174   869   869 W ConstraintSet: id unknown remove_text
+12-05 07:15:09.174   869   869 W ConstraintSet: id unknown settings
+12-05 07:15:09.174   869   869 W ConstraintSet: id unknown dismiss
+12-05 07:15:09.174   869   869 W ConstraintSet: id unknown cancel
+12-05 07:15:09.216  1749  3225 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_SMART_ACTION_MODELS
+12-05 07:15:09.216  1749  3225 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_SMART_ACTION_MODELS
+12-05 07:15:09.217  1749  2301 W A       : onTaskDone() callback not found; batchId=1
+12-05 07:15:09.217  1749  5859 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task MDD_CELLULAR_CHARGING_TASK.
+12-05 07:15:09.222  1749  2255 W A       : Corpus: GDD_APA_LIGHTWEIGHT_TOKENS is disabled
+12-05 07:15:09.222  1749  2257 I A       : Scheduling a pending sync for corpus: GDD_APA_HEAD_SUGGEST
+12-05 07:15:09.222  1749  2254 I A       : Scheduling a pending sync for corpus: GDD_APA_SMART_ACTION_MODELS
+12-05 07:15:09.223  1749  2298 I A       : Starting batch sync for corpora: [1015]
+12-05 07:15:09.223  1749  2301 I A       : Starting batch sync for corpora: [1014]
+12-05 07:15:09.234  1749  2254 I A       : Scheduling a pending sync for corpus: GDD_APA_BISTO
+12-05 07:15:09.234  1749  2301 I A       : Starting batch sync for corpora: [1004]
+12-05 07:15:09.236  4647  4706 I VELVET-ALARM: crash: IllegalStateException: TEST crash from the automated device check — please delete · at com.ranjithkb.radionative.DeviceTest.t12_crash_report_saved_and_sent(DeviceTest.kt:425)
+12-05 07:15:09.251  1749  3225 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-05 07:15:09.254  1749  3225 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_HEAD_SUGGEST to true.
+12-05 07:15:09.254  1749  2301 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_HEAD_SUGGEST.
+12-05 07:15:09.255  1749  2301 I A       : There are 0 elements to delete from the server for corpus GDD_APA_HEAD_SUGGEST.
+12-05 07:15:09.256  1749  3221 I A       : The syncToken for corpus GDD_APA_HEAD_SUGGEST is EgkIid7mhdy7mAM=.
+12-05 07:15:09.257  1749  3221 D TrafficStats: tagSocket(212) with statsTag=0x0, statsUid=-1
+12-05 07:15:09.261  1749  3212 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-05 07:15:09.262  1749  3208 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-05 07:15:09.264  1749  3208 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_SMART_ACTION_MODELS to true.
+12-05 07:15:09.265  1749  2298 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_SMART_ACTION_MODELS.
+12-05 07:15:09.265  1749  2298 I A       : There are 0 elements to delete from the server for corpus GDD_APA_SMART_ACTION_MODELS.
+12-05 07:15:09.266  1749  3212 I A       : The syncToken for corpus GDD_APA_SMART_ACTION_MODELS is EgkIzvTmhdy7mAM=.
+12-05 07:15:09.266  1749  3208 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_BISTO to true.
+12-05 07:15:09.266  1749  2298 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_BISTO.
+12-05 07:15:09.267  1749  2298 I A       : There are 0 elements to delete from the server for corpus GDD_APA_BISTO.
+12-05 07:15:09.268  1749  3208 I A       : The syncToken for corpus GDD_APA_BISTO is Ei4I5uHmhdy7mAPiPiIKIGJjZjkwNDk4ZTNlMjI3Mjc2NTdhYWE3ODQ1YzQ4MmIw.
+12-05 07:15:09.269  1749  3212 D TrafficStats: tagSocket(215) with statsTag=0x0, statsUid=-1
+12-05 07:15:09.269  1749  3208 D TrafficStats: tagSocket(216) with statsTag=0x0, statsUid=-1
+12-05 07:15:09.315  1749  3208 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_HEAD_SUGGEST
+12-05 07:15:09.315  1749  3208 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_HEAD_SUGGEST
+12-05 07:15:09.329  1749  3208 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_SMART_ACTION_MODELS
+12-05 07:15:09.329  1749  3208 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_SMART_ACTION_MODELS
+12-05 07:15:09.335  1749  3208 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_BISTO
+12-05 07:15:09.337  1749  3208 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_BISTO
+12-05 07:15:09.340  1749  2298 W A       : onTaskDone() callback not found; batchId=2
+12-05 07:15:09.341  1749  3225 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task MDD_CELLULAR_CHARGING_TASK.
+12-05 07:15:09.343  1749  2257 I A       : Scheduling a pending sync for corpus: GDD_APA_HEAD_SUGGEST
+12-05 07:15:09.343   869   924 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-05 07:15:09.344  1749  2257 I A       : Scheduling a pending sync for corpus: GDD_APA_BISTO
+12-05 07:15:09.344  1749  2254 W A       : Corpus: GDD_APA_LIGHTWEIGHT_TOKENS is disabled
+12-05 07:15:09.344  1749  2298 I A       : Starting batch sync for corpora: [1014]
+12-05 07:15:09.345  1749  2256 I A       : Scheduling a pending sync for corpus: GDD_APA_SMART_ACTION_MODELS
+12-05 07:15:09.346   869   869 W ConstraintSet: id unknown center_vertical_guideline
+12-05 07:15:09.346   869   869 W ConstraintSet: id unknown action_button_guideline
+12-05 07:15:09.346   869   869 W ConstraintSet: id unknown icon
+12-05 07:15:09.346   869   869 W ConstraintSet: id unknown media_seamless
+12-05 07:15:09.346   869   869 W ConstraintSet: id unknown media_action_barrier_start
+12-05 07:15:09.346   869   869 W ConstraintSet: id unknown media_action_barrier_end
+12-05 07:15:09.346   869   869 W ConstraintSet: id unknown media_action_barrier_top
+12-05 07:15:09.346   869   869 W ConstraintSet: id unknown remove_text
+12-05 07:15:09.346   869   869 W ConstraintSet: id unknown settings
+12-05 07:15:09.346   869   869 W ConstraintSet: id unknown dismiss
+12-05 07:15:09.346   869   869 W ConstraintSet: id unknown cancel
+12-05 07:15:09.347  1749  2301 I A       : Starting batch sync for corpora: [1004]
+12-05 07:15:09.347  1749  2301 I A       : Starting batch sync for corpora: [1015]
+12-05 07:15:09.400  1749  3221 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-05 07:15:09.401  1749  3208 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-05 07:15:09.405  1749  3221 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_SMART_ACTION_MODELS to true.
+12-05 07:15:09.405  1749  2301 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_SMART_ACTION_MODELS.
+12-05 07:15:09.405  1749  2301 I A       : There are 0 elements to delete from the server for corpus GDD_APA_SMART_ACTION_MODELS.
+12-05 07:15:09.406  1749  3208 I A       : The syncToken for corpus GDD_APA_SMART_ACTION_MODELS is EgkIqpDzhdy7mAM=.
+12-05 07:15:09.414  1749  3221 D TrafficStats: tagSocket(212) with statsTag=0x0, statsUid=-1
+12-05 07:15:09.429  1749  3212 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_HEAD_SUGGEST to true.
+12-05 07:15:09.430  1749  2301 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_HEAD_SUGGEST.
+12-05 07:15:09.430  1749  2301 I A       : There are 0 elements to delete from the server for corpus GDD_APA_HEAD_SUGGEST.
+12-05 07:15:09.431  1749  3212 I A       : The syncToken for corpus GDD_APA_HEAD_SUGGEST is EgkIir/yhdy7mAM=.
+12-05 07:15:09.432  1749  3212 D TrafficStats: tagSocket(215) with statsTag=0x0, statsUid=-1
+12-05 07:15:09.433  1749  3208 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-05 07:15:09.435  1749  3208 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_BISTO to true.
+12-05 07:15:09.436  1749  2298 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_BISTO.
+12-05 07:15:09.436  1749  2298 I A       : There are 0 elements to delete from the server for corpus GDD_APA_BISTO.
+12-05 07:15:09.437  1749  3225 I A       : The syncToken for corpus GDD_APA_BISTO is Ei4I5uHmhdy7mAPiPiIKIGJjZjkwNDk4ZTNlMjI3Mjc2NTdhYWE3ODQ1YzQ4MmIw.
+12-05 07:15:09.438  1749  3225 D TrafficStats: tagSocket(216) with statsTag=0x0, statsUid=-1
+12-05 07:15:09.463  1749  5859 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_SMART_ACTION_MODELS
+12-05 07:15:09.464  1749  5859 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_SMART_ACTION_MODELS
+12-05 07:15:09.487  1749  5859 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_BISTO
+12-05 07:15:09.487  1749  5859 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_BISTO
+12-05 07:15:09.488  1749  3208 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_HEAD_SUGGEST
+12-05 07:15:09.489  1749  3208 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_HEAD_SUGGEST
+12-05 07:15:09.490  1749  2298 I A       : Batch succeeded; batchId=3 taskId=-1000008
+12-05 07:15:09.493  4647  4647 I MediaController: Release 84e4543 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 07:15:09.493  4647  4647 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 07:15:09.496  4647  4706 I TestRunner: finished: t12_crash_report_saved_and_sent(com.ranjithkb.radionative.DeviceTest)

@@ -1,0 +1,298 @@
+12-05 07:20:04.078  4647  4706 I TestRunner: started: t34_language_change_keeps_the_screen(com.ranjithkb.radionative.DeviceTest)
+12-05 07:20:04.080  4647  4647 I MediaController: Init 3dd5d4f [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 07:20:04.084  4647  4706 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-05 07:20:04.089   869   922 D SplashScreenView: Build android.window.SplashScreenView{959cc3d V.E...... ......ID 0,0-0,0}
+12-05 07:20:04.089   869   922 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-05 07:20:04.089   869   922 D SplashScreenView: Branding: view: android.view.View{ba4bc32 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-05 07:20:04.099   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-05 07:20:04.112  4647  4647 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@74770e3 in: PRE_ON_CREATE
+12-05 07:20:04.112  4647  4647 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-05 07:20:04.169  1141  1773 D EGL_emulation: app_time_stats: avg=509.23ms min=43.18ms max=2902.23ms count=7
+12-05 07:20:04.199  4647  4647 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@74770e3 in: CREATED
+12-05 07:20:04.206  4647  4647 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.ranjithkb.radionative.MainActivity@74770e3
+12-05 07:20:04.208  4647  4647 I MediaController: Init 2a9b30d [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 07:20:04.209  4647  4647 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@74770e3 in: STARTED
+12-05 07:20:04.209  4647  4647 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.ranjithkb.radionative.MainActivity@74770e3
+12-05 07:20:04.210  4647  4647 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@74770e3 in: RESUMED
+12-05 07:20:04.211  4647  4647 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.ranjithkb.radionative.MainActivity@74770e3
+12-05 07:20:04.228   869   925 D EGL_emulation: app_time_stats: avg=1390.25ms min=9.73ms max=3464.40ms count=3
+12-05 07:20:04.291  4647  4647 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@74770e3 in: PAUSED
+12-05 07:20:04.295  4647  4647 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.ranjithkb.radionative.MainActivity@74770e3
+12-05 07:20:04.317  4647  4647 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-05 07:20:04.322  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=25152, speed=0.0, updated=525442, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:04.322  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:04.322  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=25152, speed=0.0, updated=525442, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:04.323  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:04.360  6900  6900 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-05 07:20:04.407   869   925 D EGL_emulation: app_time_stats: avg=1222.99ms min=181.02ms max=3097.41ms count=3
+12-05 07:20:04.428  4647  4647 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-05 07:20:04.428  4647  4647 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-05 07:20:04.562   336  7428 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-05 07:20:04.565   336  7430 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-05 07:20:04.565   336  7429 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-05 07:20:04.565   336  7429 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e8b408b3170
+12-05 07:20:04.565   336  7429 I resolv  : doQuery: rcode=0, ancount=0, return value=91
+12-05 07:20:04.566   336  7430 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e8b408b1110
+12-05 07:20:04.566   336  7430 I resolv  : doQuery: rcode=0, ancount=4, return value=95
+12-05 07:20:04.583  4647  7281 D TrafficStats: tagSocket(143) with statsTag=0xffffffff, statsUid=-1
+12-05 07:20:04.590   869   921 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@247272c
+12-05 07:20:04.591   524  2384 W InputManager-JNI: Input channel object '3d8ac67 Splash Screen com.ranjithkb.radio (client)' was disposed without first being removed with the input manager!
+12-05 07:20:04.622  6900  6900 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@43e9ffa
+12-05 07:20:04.633  1749  5856 I PBSessionCacheImpl: Deleted sessionId[7693979802674985] from persistence.
+12-05 07:20:04.645  1141  2118 D OneSearchSuggestProvider: Shut down the binder channel
+12-05 07:20:04.646  1141  1711 I IPCThreadState: oneway function results for code 2 on binder at 0x74dc020d90e0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-05 07:20:04.648  1141  1175 I ImeTracker: com.google.android.apps.nexuslauncher:665a2a5a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-05 07:20:04.648   524  1596 I ImeTracker: com.google.android.apps.nexuslauncher:665a2a5a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-05 07:20:04.656  1749  2438 W SearchServiceCore: Abort, client detached.
+12-05 07:20:04.657   524  2373 W InputManager-JNI: Input channel object 'eb9126b com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity (client)' was disposed without first being removed with the input manager!
+12-05 07:20:04.660  6031  6086 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-05 07:20:04.926  4647  4647 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@74770e3 in: RESUMED
+12-05 07:20:04.926  4647  4647 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.ranjithkb.radionative.MainActivity@74770e3
+12-05 07:20:04.933   524   538 I ImeTracker: com.ranjithkb.radio:d27a35f3: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-05 07:20:04.933   524   538 I ImeTracker: com.ranjithkb.radio:d27a35f3: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-05 07:20:04.934  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-05 07:20:04.935  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-05 07:20:04.935  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.ranjithkb.radio fieldId=0 fieldName=null extras=null}, false)
+12-05 07:20:04.936  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-05 07:20:04.937  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-05 07:20:05.007  4647  4661 I ranjithkb.radio: Method exceeds compiler instruction limit: 18712 in void com.ranjithkb.radionative.MainActivityKt.App(androidx.media3.session.MediaController, androidx.compose.runtime.Composer, int)
+12-05 07:20:05.228  6031  6086 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-05 07:20:05.230  5376  6373 I DiscoveryManager: Filter criteria(CC1AD845) scannerFlags(0)
+12-05 07:20:05.230  5376  6373 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-05 07:20:05.230  5376  5376 I CastMediaRouteProvider: Published 0 routes
+12-05 07:20:05.230  5376  6373 W GuestModeDeviceProber: setFilterCriteria
+12-05 07:20:05.231  5376  6373 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-05 07:20:05.231  5376  6373 D TrafficStats: tagSocket(223) with statsTag=0x30000900, statsUid=-1
+12-05 07:20:05.233   524   798 D ConnectivityService: NetReassign [no changes] [c 0] [a 1] [i 0]
+12-05 07:20:05.234   524  2373 I WifiService: acquireMulticastLock uid=10128
+12-05 07:20:05.235  1014  6051 D IpClient.wlan0: set max DTIM multiplier to 1
+12-05 07:20:05.235   524   791 E WifiStaIfaceAidlImpl: installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-05 07:20:05.235   524   791 E WifiStaIfaceAidlImpl: setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-05 07:20:05.732  5376  6715 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-05 07:20:05.732  5376  5376 I CastMediaRouteProvider: Published 0 routes
+12-05 07:20:07.044   869   869 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 07:20:07.293  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=27168, speed=0.0, updated=528449, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:07.293  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:07.294  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=27168, speed=0.0, updated=528449, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:07.294  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:07.812  4647  7232 D EGL_emulation: app_time_stats: avg=820.37ms min=30.75ms max=2716.58ms count=4
+12-05 07:20:08.732  5376  6715 W AdaptiveDiscoveryWorker: Exiting Adaptive Discovery. Current NetworkInfo is NULL.
+12-05 07:20:09.787  4647  7232 D EGL_emulation: app_time_stats: avg=987.21ms min=38.91ms max=1935.51ms count=2
+12-05 07:20:10.296  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=30552, speed=0.0, updated=531452, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:10.296  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:10.297  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=30552, speed=0.0, updated=531452, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:10.297  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:11.679  4647  7232 D EGL_emulation: app_time_stats: avg=932.14ms min=22.05ms max=1842.23ms count=2
+12-05 07:20:13.299  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=34752, speed=0.0, updated=534455, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:13.299  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:13.300  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=34752, speed=0.0, updated=534455, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:13.300  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:13.604   869   922 D SplashScreenView: Build android.window.SplashScreenView{5b541db V.E...... ......ID 0,0-0,0}
+12-05 07:20:13.604   869   922 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-05 07:20:13.604   869   922 D SplashScreenView: Branding: view: android.view.View{29ff478 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-05 07:20:13.648   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-05 07:20:13.779  4647  4647 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@74770e3 in: PAUSED
+12-05 07:20:13.779  4647  4647 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.ranjithkb.radionative.MainActivity@74770e3
+12-05 07:20:13.791  4647  7232 D EGL_emulation: app_time_stats: avg=1055.94ms min=42.59ms max=2069.29ms count=2
+12-05 07:20:13.913  5422  7438 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-05 07:20:13.941  7306  7325 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-05 07:20:13.945  5422  7438 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-05 07:20:13.957  5422  7438 I GmsDebugLogger: [73] 1801
+12-05 07:20:13.958  5422  7438 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-05 07:20:13.958  5422  7438 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-05 07:20:13.961  5422  7438 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-05 07:20:13.961  5422  7438 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-05 07:20:13.962  5422  7437 W Vision  : Request for optional module download of ocr failed. Request again.
+12-05 07:20:13.962  5422  7437 W Vision  : Would have logged:
+12-05 07:20:13.962  5422  7437 W Vision  : # dsae@37884fe7
+12-05 07:20:13.962  5422  7437 I Vision  : Schedule retrying download ocr at 535119 with backoff 40 seconds
+12-05 07:20:13.972  4647  4647 I MediaController: Release 2a9b30d [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 07:20:13.973  4647  4647 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@74770e3 in: STOPPED
+12-05 07:20:13.973  4647  4647 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.ranjithkb.radionative.MainActivity@74770e3
+12-05 07:20:14.005  5376  6715 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:4 exec_start_elapsed_seconds: 535 [CONTEXT service_id=218 ]
+12-05 07:20:14.147   524   542 W ziparchive: Unable to open '/data/app/~~K0MFix5m6XYY16BscXrr6g==/com.ranjithkb.radio.test-1EGqo9y4tRvMwkjiTQJLuA==/base.dm': No such file or directory
+12-05 07:20:14.148   524   542 I ActivityTaskManager: Displayed com.ranjithkb.radio.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +544ms
+12-05 07:20:14.173   869   921 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@ae8ad42
+12-05 07:20:14.174   524   538 I ImeTracker: com.ranjithkb.radio.test:17ec3d87: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-05 07:20:14.174   524   538 I ImeTracker: com.ranjithkb.radio.test:17ec3d87: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-05 07:20:14.176  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-05 07:20:14.178   524   538 W InputManager-JNI: Input channel object 'b8ff6ed Splash Screen com.ranjithkb.radio.test (client)' was disposed without first being removed with the input manager!
+12-05 07:20:14.179  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-05 07:20:14.180  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.ranjithkb.radio.test fieldId=0 fieldName=null extras=null}, false)
+12-05 07:20:14.180  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-05 07:20:14.181  1490  1490 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-05 07:20:14.214   869   925 D EGL_emulation: app_time_stats: avg=4986.02ms min=44.68ms max=9927.36ms count=2
+12-05 07:20:14.239  5376  7409 I DiscoveryManager: Filter criteria(null) scannerFlags(0)
+12-05 07:20:14.240  5376  7409 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-05 07:20:14.240  5376  5376 I CastMediaRouteProvider: Published 0 routes
+12-05 07:20:14.240  5376  7409 W GuestModeDeviceProber: setFilterCriteria
+12-05 07:20:14.241  5376  7409 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-05 07:20:14.241  5376  7409 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-05 07:20:14.241  6031  6086 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-05 07:20:14.243  4647  4647 W GlobalMediaRouter: Ignoring invalid provider descriptor: null
+12-05 07:20:14.243   524  1589 I WifiService: releaseMulticastLock uid=10128
+12-05 07:20:14.245  1014  6051 D IpClient.wlan0: set max DTIM multiplier to 2
+12-05 07:20:14.245   524   791 E WifiStaIfaceAidlImpl: installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-05 07:20:14.245   524   791 E WifiStaIfaceAidlImpl: setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-05 07:20:14.267   336  7447 I resolv  : GetAddrInfoHandler::run: {105 786537 105 983145 10128 0}
+12-05 07:20:14.268  3483  7443 D TrafficStats: tagSocket(113) with statsTag=0x1809, statsUid=-1
+12-05 07:20:14.271  3483  7443 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-05 07:20:14.271  3483  7443 W libc    : Access denied finding property "service.adb.tls.port"
+12-05 07:20:14.268  3483  3483 W binder:3483_C: type=1400 audit(0.0:197): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-05 07:20:14.287  5376  5412 W GmsUrlRequestImpl: Content-Type header is overwritten.
+12-05 07:20:14.289   336  7448 I resolv  : GetAddrInfoHandler::run: {105 786537 105 983145 10128 0}
+12-05 07:20:14.289   336  7449 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-05 07:20:14.268  3483  3483 W binder:3483_C: type=1400 audit(0.0:198): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-05 07:20:14.290   336  7450 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-05 07:20:14.299   336  7449 I resolv  : res_nsend: used send_dg 264 terrno: 0
+12-05 07:20:14.302   336  7449 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+12-05 07:20:14.302   336  7450 I resolv  : res_nsend: used send_dg 168 terrno: 0
+12-05 07:20:14.302   336  7450 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+12-05 07:20:14.304  5376  5830 D TrafficStats: tagSocket(83) with statsTag=0x401, statsUid=10128
+12-05 07:20:14.342  5376  5412 W GLSUser : [AppCertManager] Exception while requesting key:
+12-05 07:20:14.342  5376  5412 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at dlnv.s(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at dlnv.get(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at oub.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at otz.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at otu.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at otx.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at lzq.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at java.lang.Thread.run(Thread.java:1012)
+12-05 07:20:14.342  5376  5412 W GLSUser : Caused by: avvw: Parse Proto Exception.
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at avxk.onSucceeded(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at jf.onSucceeded(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):0)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at ie.run(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):4)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	... 6 more
+12-05 07:20:14.342  5376  5412 W GLSUser : Caused by: dzfz: Protocol message contained an invalid tag (zero).
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at dzdb.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):13)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at dzha.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):47)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at dzha.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):45)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at dzfd.A(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at dzex.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at dzcx.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at dzcx.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at dzcx.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at avwn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-05 07:20:14.342  5376  5412 W GLSUser : 	... 9 more
+12-05 07:20:14.346  5376  6373 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:4 result: 3 elapsed_millis: 381 uptime_millis: 381 exec_start_elapsed_seconds: 535 [CONTEXT service_id=218 ]
+12-05 07:20:14.636  1749  2438 I WorkerManager: dispose()
+12-05 07:20:14.636  1749  2438 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-05 07:20:15.754  4647  4661 I ranjithkb.radio: Method exceeds compiler instruction limit: 18712 in void com.ranjithkb.radionative.MainActivityKt.App(androidx.media3.session.MediaController, androidx.compose.runtime.Composer, int)
+12-05 07:20:15.808   869  1450 D KeyguardService: setOccluded(false)
+12-05 07:20:15.808   869  1450 D KeyguardViewMediator: setOccluded(false)
+12-05 07:20:15.809   869   869 D KeyguardViewMediator: handleSetOccluded(false)
+12-05 07:20:16.301  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=37152, speed=0.0, updated=537457, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:16.302  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:16.302  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=37152, speed=0.0, updated=537457, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:16.302  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:17.044   869   869 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 07:20:19.303  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=41160, speed=0.0, updated=540460, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:19.304  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:19.304  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=41160, speed=0.0, updated=540460, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:19.304  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:22.308  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=43152, speed=0.0, updated=543464, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:22.308  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:22.308  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=43152, speed=0.0, updated=543464, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:22.309  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:25.311  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=45144, speed=0.0, updated=546468, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:25.311  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:25.312  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=45144, speed=0.0, updated=546468, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:25.312  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:27.044   869   869 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 07:20:27.049   869   925 D EGL_emulation: app_time_stats: avg=6407.31ms min=1.54ms max=12813.08ms count=2
+12-05 07:20:27.083   869   925 D EGL_emulation: app_time_stats: avg=22675.91ms min=22675.91ms max=22675.91ms count=1
+12-05 07:20:28.315  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=47544, speed=0.0, updated=549472, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:28.315  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:28.316  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=47544, speed=0.0, updated=549472, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:28.316  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:29.243  5376  5376 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.mdns.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-05 07:20:31.320  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=51744, speed=0.0, updated=552476, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:31.320  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:31.321  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=51744, speed=0.0, updated=552476, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:31.321  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:34.324  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=55944, speed=0.0, updated=555480, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:34.324  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:34.325  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=55944, speed=0.0, updated=555480, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:34.325  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:37.044   869   869 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 07:20:37.329  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=59160, speed=0.0, updated=558485, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:37.329  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:37.330  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=59160, speed=0.0, updated=558485, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:37.330  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:40.334  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=61152, speed=0.0, updated=561490, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:40.335  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:40.335  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=61152, speed=0.0, updated=561490, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:40.335  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:43.339  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=63144, speed=0.0, updated=564495, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:43.339  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:43.339  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=63144, speed=0.0, updated=564495, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:43.339  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:46.343  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=67344, speed=0.0, updated=567499, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:46.344  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:46.344  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=67344, speed=0.0, updated=567499, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:46.345  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:47.044   869   869 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 07:20:49.348  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=69144, speed=0.0, updated=570504, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:49.348  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:49.348  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=69144, speed=0.0, updated=570504, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:49.348  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:52.352  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=72552, speed=0.0, updated=573508, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:52.352  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:52.353  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=72552, speed=0.0, updated=573508, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:52.353  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:53.334   336   376 I netd    : tetherGetStats() -> {[]} <1.20ms>
+12-05 07:20:53.337   336   376 I netd    : bandwidthSetGlobalAlert(2097152) <0.09ms>
+12-05 07:20:53.339   336   376 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.33ms>
+12-05 07:20:53.340   336   376 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.29ms>
+12-05 07:20:53.341   336   376 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.24ms>
+12-05 07:20:53.341   336   376 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.34ms>
+12-05 07:20:53.342   524   866 D NetworkStatsObservers: Unregistering RequestInfo from pid/uid:524/1000(android) for DataUsageRequest [ requestId=22, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3293296 ] accessLevel:3
+12-05 07:20:53.342   524   789 D NetworkStatsObservers: Registering observer for RequestInfo from pid/uid:524/1000(android) for DataUsageRequest [ requestId=23, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3284112 ] accessLevel:3
+12-05 07:20:53.373   336   376 I netd    : tetherGetStats() -> {[]} <0.22ms>
+12-05 07:20:55.356  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=76944, speed=0.0, updated=576513, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:55.357  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:55.357  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=76944, speed=0.0, updated=576513, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:55.357  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:57.045   869   869 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-05 07:20:57.050   869   925 D EGL_emulation: app_time_stats: avg=30001.04ms min=30001.04ms max=30001.04ms count=1
+12-05 07:20:58.361  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=79152, speed=0.0, updated=579517, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:58.361  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:20:58.361  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2451, buffered position=79152, speed=0.0, updated=579517, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:20:58.361  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:21:00.034  1606  1813 I AiAiEcho: Predicting[0]:
+12-05 07:21:00.035  1606  1813 I AiAiEcho: EchoTargets:
+12-05 07:21:00.035  1606  1813 I AiAiEcho: Filtered by AiAi flag check:
+12-05 07:21:00.035  1606  1813 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 07:21:00.035  1606  1813 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-05 07:21:00.036   869   925 D EGL_emulation: app_time_stats: avg=2985.26ms min=2985.26ms max=2985.26ms count=1
+12-05 07:21:00.048   869   869 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-05 07:21:00.832   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-05 07:21:00.836   524  1646 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-05 07:21:00.838  1141  2118 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=25, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@ef874df
+12-05 07:21:00.843  1606  1813 I AiAiEcho: Predicting[0]:
+12-05 07:21:00.843  1606  1813 I AiAiEcho: EchoTargets:
+12-05 07:21:00.843  1606  1813 I AiAiEcho: Filtered by AiAi flag check:
+12-05 07:21:00.844  1606  1813 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 07:21:00.845  1606  1813 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-05 07:21:00.864  4647  4647 D LifecycleMonitor: Lifecycle status change: com.ranjithkb.radionative.MainActivity@74770e3 in: DESTROYED
+12-05 07:21:00.864  4647  4647 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-05 07:21:00.864  4647  4647 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@c774c12
+12-05 07:21:00.875   524  2384 W InputManager-JNI: Input channel object '8beaa62 com.ranjithkb.radio/com.ranjithkb.radionative.MainActivity (client)' was disposed without first being removed with the input manager!
+12-05 07:21:00.922   524  2225 D ConnectivityService: requestNetwork for uid/pid:10129/2906 activeRequest: null callbackRequest: 160 [NetworkRequest [ REQUEST id=161, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 10129 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-05 07:21:00.924   524   798 D ConnectivityService: NetReassign [161 : null → 105] [c 0] [a 1] [i 0]
+12-05 07:21:00.924   524   791 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=161, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 10129 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-05 07:21:00.924   524   791 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=161, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 10129 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-05 07:21:00.925   524   791 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=161, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 10129 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-05 07:21:00.925   524   791 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=161, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 10129 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-05 07:21:00.930  4647  4647 I MediaController: Release 3dd5d4f [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 07:21:00.931  4647  4647 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 07:21:00.949  4647  4706 I TestRunner: finished: t34_language_change_keeps_the_screen(com.ranjithkb.radionative.DeviceTest)

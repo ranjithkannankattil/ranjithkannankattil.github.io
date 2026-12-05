@@ -1,0 +1,225 @@
+--------- beginning of main
+12-05 07:13:14.081  4647  4706 I TestRunner: run started: 50 tests
+12-05 07:13:14.082  4647  4706 I TestRunner: started: t01_car_browse_tree(com.ranjithkb.radionative.DeviceTest)
+12-05 07:13:14.918  4647  4706 I VELVET-TEST: top folders: 75 ([Favourites, Velvet Selection, English News, English Talk, English Music])
+12-05 07:13:15.181  4647  4706 I VELVET-TEST: malayalam in the car: 118 stations
+12-05 07:13:15.298  4647  4706 I TestRunner: finished: t01_car_browse_tree(com.ranjithkb.radionative.DeviceTest)
+12-05 07:13:15.301  4647  4706 I TestRunner: started: t02_car_pictures_open(com.ranjithkb.radionative.DeviceTest)
+12-05 07:13:18.994  4647  4706 I VELVET-TEST: car pictures: 10 logos, 30 badges in the first 40 Malayalam stations
+12-05 07:13:18.997  4647  4706 I TestRunner: finished: t02_car_pictures_open(com.ranjithkb.radionative.DeviceTest)
+12-05 07:13:18.999  4647  4706 I TestRunner: started: t03_plays_and_car_next_previous(com.ranjithkb.radionative.DeviceTest)
+12-05 07:13:21.996  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:13:22.541  4647  4706 I VELVET-TEST: next: st|english-news:bbc-world-service -> st|english-news:npr-24-hour-program-stream
+12-05 07:13:25.070  4647  4706 I VELVET-TEST: list 151, started at 0, wrap ok (app and car)
+12-05 07:13:25.094  4647  4706 I TestRunner: finished: t03_plays_and_car_next_previous(com.ranjithkb.radionative.DeviceTest)
+12-05 07:13:25.100  4647  4706 I TestRunner: started: t04_lost_signal_comes_back(com.ranjithkb.radionative.DeviceTest)
+12-05 07:13:26.636  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:13:26.747  4647  4706 I VELVET-TEST: airplane mode ON
+12-05 07:14:06.751  4647  4706 I VELVET-TEST: after 40 s without signal: playing=false state=2
+12-05 07:14:06.782  4647  4706 I VELVET-TEST: airplane mode OFF
+12-05 07:14:10.166  4647  4706 I VELVET-TEST: reconnected by itself
+12-05 07:14:10.183  4647  4706 I TestRunner: finished: t04_lost_signal_comes_back(com.ranjithkb.radionative.DeviceTest)
+12-05 07:14:10.191  4647  4706 I TestRunner: started: t05_short_dropout_is_bridged(com.ranjithkb.radionative.DeviceTest)
+12-05 07:14:11.612  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:14:17.849  4647  4706 I TestRunner: finished: t05_short_dropout_is_bridged(com.ranjithkb.radionative.DeviceTest)
+12-05 07:14:17.850  4647  4706 I TestRunner: started: t06_resumes_after_another_apps_video(com.ranjithkb.radionative.DeviceTest)
+12-05 07:14:20.750  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:14:26.511  4647  4706 I VELVET-TEST: resumed after another app's sound
+12-05 07:14:26.616  4647  4706 I TestRunner: finished: t06_resumes_after_another_apps_video(com.ranjithkb.radionative.DeviceTest)
+12-05 07:14:26.622  4647  4706 I TestRunner: started: t07_own_pause_is_respected(com.ranjithkb.radionative.DeviceTest)
+12-05 07:14:28.716  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:14:43.720  4647  4706 I TestRunner: finished: t07_own_pause_is_respected(com.ranjithkb.radionative.DeviceTest)
+12-05 07:14:43.722  4647  4706 I TestRunner: started: t08_equaliser_on_off_keeps_playing(com.ranjithkb.radionative.DeviceTest)
+12-05 07:14:45.630  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:14:57.358  4647  4706 I TestRunner: finished: t08_equaliser_on_off_keeps_playing(com.ranjithkb.radionative.DeviceTest)
+12-05 07:14:57.359  4647  4706 I TestRunner: started: t09_visualiser_hears_the_music(com.ranjithkb.radionative.DeviceTest)
+12-05 07:14:59.074  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:15:02.075  4647  4706 I VELVET-TEST: visualiser: fresh=true, loudest band=0.7712337, loudest sample=0.97055054
+12-05 07:15:02.103  4647  4706 I TestRunner: finished: t09_visualiser_hears_the_music(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:02.104  4647  4706 I TestRunner: started: t10_alarm_rings_and_fades_in(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:03.803  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:15:05.953  4647  4706 I VELVET-TEST: exact alarms allowed: true
+12-05 07:15:05.962  4647  4706 I VELVET-TEST: next alarm clock: 1796625000000
+12-05 07:15:06.071  4647  4706 I TestRunner: finished: t10_alarm_rings_and_fades_in(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:06.072  4647  4706 I TestRunner: started: t11_widget_play_button(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:07.325  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:15:09.123  4647  4706 I VELVET-TEST: widget shows: BBC World Service playing=false
+12-05 07:15:09.127  4647  4706 I TestRunner: finished: t11_widget_play_button(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:09.129  4647  4706 I TestRunner: started: t12_crash_report_saved_and_sent(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:09.496  4647  4706 I TestRunner: finished: t12_crash_report_saved_and_sent(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:09.497  4647  4706 I TestRunner: started: t13_stats_and_logos_files_load(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:09.782  4647  4706 I VELVET-TEST: stats: 260 heard, 92 rated
+12-05 07:15:09.785  4647  4706 I TestRunner: finished: t13_stats_and_logos_files_load(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:09.786  4647  4706 I TestRunner: started: t14_dead_station_falls_back_to_a_favourite(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:11.921  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:15:22.694  4647  4706 I VELVET-TEST: dead station → st|col|english-news>st|english-news:bbc-world-service in 10768 ms; log: [05 Dec 07:15:22  on air: st|col|english-news>st|english-news:bbc-world-service, 05 Dec 07:15:22  10 s: not on air yet (connecting), 05 Dec 07:15:21  trying st|col|english-news>st|english-news:bbc-world-service]
+12-05 07:15:22.713  4647  4706 I TestRunner: finished: t14_dead_station_falls_back_to_a_favourite(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:22.715  4647  4706 I TestRunner: started: t15_nothing_plays_so_the_alarm_sound_rings_then_stop(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:43.269  4647  4706 I VELVET-TEST: tone after 20503 ms; log: [05 Dec 07:15:43  tone, 05 Dec 07:15:43  20 s: not on air yet (connecting), 05 Dec 07:15:33  10 s: not on air yet (connecting), 05 Dec 07:15:22  ring 7: st|english-news:deadtest, 0 backups]
+12-05 07:15:43.663  4647  4706 I TestRunner: finished: t15_nothing_plays_so_the_alarm_sound_rings_then_stop(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:43.664  4647  4706 I TestRunner: started: t16_snooze_rings_again_in_ten_minutes(com.ranjithkb.radionative.DeviceTest)
+12-05 07:16:25.508  4647  4706 I TestRunner: finished: t16_snooze_rings_again_in_ten_minutes(com.ranjithkb.radionative.DeviceTest)
+12-05 07:16:25.511  4647  4706 I TestRunner: started: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)
+12-05 07:16:25.707  4647  4706 I VELVET-TEST: next alarm: want Soon Sat Dec 05 10:10:00 UTC 2026, Android has Sat Dec 05 10:10:00 UTC 2026
+12-05 07:16:25.763  4647  4706 I TestRunner: finished: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)
+12-05 07:16:25.764  4647  4706 I TestRunner: started: t18_quiet_check_before_the_alarm(com.ranjithkb.radionative.DeviceTest)
+12-05 07:16:27.599  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:16:28.450  4647  4706 I VELVET-TEST: quiet check: working station true, dead one false
+12-05 07:16:28.454  4647  4706 I TestRunner: finished: t18_quiet_check_before_the_alarm(com.ranjithkb.radionative.DeviceTest)
+12-05 07:16:28.455  4647  4706 I TestRunner: started: t19_known_down_goes_straight_to_the_backup(com.ranjithkb.radionative.DeviceTest)
+12-05 07:16:29.883  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:16:31.269  4647  4706 I TestRunner: finished: t19_known_down_goes_straight_to_the_backup(com.ranjithkb.radionative.DeviceTest)
+12-05 07:16:31.271  4647  4706 I TestRunner: started: t20_pausing_ends_the_alarm(com.ranjithkb.radionative.DeviceTest)
+12-05 07:16:33.647  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:16:57.808  4647  4706 I TestRunner: finished: t20_pausing_ends_the_alarm(com.ranjithkb.radionative.DeviceTest)
+12-05 07:16:57.809  4647  4706 I TestRunner: started: t21_pause_stays_paused(com.ranjithkb.radionative.DeviceTest)
+12-05 07:16:59.957  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:17:45.037  4647  4706 I VELVET-TEST: play log: [05 Dec 07:17:00  pause by com.ranjithkb.radio, 05 Dec 07:16:59  pause by com.ranjithkb.radio, 05 Dec 07:16:57  play by com.ranjithkb.radio, 05 Dec 07:16:57  pause by com.ranjithkb.radio, 05 Dec 07:16:35  player volume 1.00 · even volume on 2.1 dB, 05 Dec 07:16:35  pause by com.ranjithkb.radio]
+12-05 07:17:45.040  4647  4706 I TestRunner: finished: t21_pause_stays_paused(com.ranjithkb.radionative.DeviceTest)
+12-05 07:17:45.041  4647  4706 I TestRunner: started: t22_alarm_survives_another_app_taking_the_sound(com.ranjithkb.radionative.DeviceTest)
+12-05 07:17:46.696  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:17:49.373  4647  4706 I VELVET-TEST: alarm after another app took the sound: playing=true, log=[05 Dec 07:17:49  on air: st|col|english-news>st|english-news:bbc-world-service, 05 Dec 07:17:47  another app took the sound; the alarm carries on, 05 Dec 07:17:46  ring 1: st|col|english-news>st|english-news:bbc-world-service, 4 backups]
+12-05 07:17:50.402  4647  4706 I TestRunner: finished: t22_alarm_survives_another_app_taking_the_sound(com.ranjithkb.radionative.DeviceTest)
+12-05 07:17:50.403  4647  4706 I TestRunner: started: t23_malayalam_keeps_jost_for_english(com.ranjithkb.radionative.DeviceTest)
+12-05 07:17:50.421  4647  4706 I VELVET-TEST: mixed Jost + Manjari font built: true (Android 34)
+12-05 07:17:50.427  4647  4706 I TestRunner: finished: t23_malayalam_keeps_jost_for_english(com.ranjithkb.radionative.DeviceTest)
+12-05 07:17:50.428  4647  4706 I TestRunner: started: t24_alarm_from_the_background_plays_as_a_foreground_service(com.ranjithkb.radionative.DeviceTest)
+12-05 07:17:52.314  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:17:56.198  4647  4706 I VELVET-TEST: alarm from background: log=[05 Dec 07:17:55  on air: st|col|english-news>st|english-news:bbc-world-service, 05 Dec 07:17:53  ring 1: st|col|english-news>st|english-news:bbc-world-service, 4 backups, 05 Dec 07:17:53  fired 1]; foreground=true
+12-05 07:17:57.468  4647  4706 I TestRunner: finished: t24_alarm_from_the_background_plays_as_a_foreground_service(com.ranjithkb.radionative.DeviceTest)
+12-05 07:17:57.470  4647  4706 I TestRunner: started: t25_car_next_stays_in_favourites(com.ranjithkb.radionative.DeviceTest)
+12-05 07:17:57.615  4647  4706 I VELVET-TEST: car favourites: [favs>st|malayalam:radiomango, favs>st|malayalam:homefm, favs>st|malayalam:hit967, favs>st|malayalam:radiosunobahrain]
+12-05 07:17:58.832  4647  4706 I TestRunner: finished: t25_car_next_stays_in_favourites(com.ranjithkb.radionative.DeviceTest)
+12-05 07:17:58.833  4647  4706 I TestRunner: started: t26_even_volume_on_off_keeps_playing(com.ranjithkb.radionative.DeviceTest)
+12-05 07:17:59.790  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:18:08.862  4647  4706 I TestRunner: finished: t26_even_volume_on_off_keeps_playing(com.ranjithkb.radionative.DeviceTest)
+12-05 07:18:08.863  4647  4706 I TestRunner: started: t27_silent_stream_moves_to_the_next_link(com.ranjithkb.radionative.DeviceTest)
+12-05 07:18:10.415  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:18:37.002  4647  4706 I VELVET-TEST: play log: [05 Dec 07:18:35  trying the station's link 2 of 3, 05 Dec 07:18:35  still connecting after 25 s, 05 Dec 07:18:10  play by com.ranjithkb.radio, 05 Dec 07:18:09  play by com.ranjithkb.radio, 05 Dec 07:18:08  pause by com.ranjithkb.radio]
+12-05 07:19:27.150  4647  4706 I VELVET-TEST: list 151 at 0
+12-05 07:19:27.160  4647  4706 I TestRunner: finished: t27_silent_stream_moves_to_the_next_link(com.ranjithkb.radionative.DeviceTest)
+12-05 07:19:27.161  4647  4706 I TestRunner: started: t28_own_station_plays_and_shows_in_the_car(com.ranjithkb.radionative.DeviceTest)
+12-05 07:19:28.291  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:19:30.139  4647  4706 I TestRunner: finished: t28_own_station_plays_and_shows_in_the_car(com.ranjithkb.radionative.DeviceTest)
+12-05 07:19:30.140  4647  4706 I TestRunner: started: t29_resume_last_station(com.ranjithkb.radionative.DeviceTest)
+12-05 07:19:32.316  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:19:33.585  4647  4706 I TestRunner: finished: t29_resume_last_station(com.ranjithkb.radionative.DeviceTest)
+12-05 07:19:33.586  4647  4706 I TestRunner: started: t30_back_goes_back_before_leaving(com.ranjithkb.radionative.DeviceTest)
+12-05 07:19:41.435  4647  4706 I VELVET-TEST: after leaving, the screen is STARTED
+12-05 07:19:42.634  4647  4706 I TestRunner: finished: t30_back_goes_back_before_leaving(com.ranjithkb.radionative.DeviceTest)
+12-05 07:19:42.636  4647  4706 I TestRunner: started: t31_car_favourites_follow_tiles_setting(com.ranjithkb.radionative.DeviceTest)
+12-05 07:19:42.853  4647  4706 I TestRunner: finished: t31_car_favourites_follow_tiles_setting(com.ranjithkb.radionative.DeviceTest)
+12-05 07:19:42.855  4647  4706 I TestRunner: started: t32_play_last_station_on_opening(com.ranjithkb.radionative.DeviceTest)
+12-05 07:19:44.853  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:20:00.933  4647  4706 I TestRunner: finished: t32_play_last_station_on_opening(com.ranjithkb.radionative.DeviceTest)
+12-05 07:20:00.937  4647  4706 I TestRunner: started: t33_old_saved_list_opens_at_once(com.ranjithkb.radionative.DeviceTest)
+12-05 07:20:04.077  4647  4706 I TestRunner: finished: t33_old_saved_list_opens_at_once(com.ranjithkb.radionative.DeviceTest)
+12-05 07:20:04.078  4647  4706 I TestRunner: started: t34_language_change_keeps_the_screen(com.ranjithkb.radionative.DeviceTest)
+12-05 07:21:00.949  4647  4706 I TestRunner: finished: t34_language_change_keeps_the_screen(com.ranjithkb.radionative.DeviceTest)
+12-05 07:21:00.968  4647  4706 I TestRunner: started: t35_listening_now_and_hearts_reach_the_database(com.ranjithkb.radionative.DeviceTest)
+12-05 07:21:01.791  4647  4706 I VELVET-TEST: listening now for the test station: 1
+12-05 07:21:02.764  4647  4706 I TestRunner: finished: t35_listening_now_and_hearts_reach_the_database(com.ranjithkb.radionative.DeviceTest)
+12-05 07:21:02.766  4647  4706 I TestRunner: started: t36_after_a_call_it_waits_for_the_phone_then_fades_in(com.ranjithkb.radionative.DeviceTest)
+12-05 07:21:04.381  4647  4706 I VELVET-TEST: playing BBC World Service
+12-05 07:21:10.390  4647  4706 I VELVET-TEST: still in call mode: volume 0.0
+12-05 07:21:12.270  4647  4706 I TestRunner: finished: t36_after_a_call_it_waits_for_the_phone_then_fades_in(com.ranjithkb.radionative.DeviceTest)
+12-05 07:21:12.272  4647  4706 I TestRunner: started: e01_every_radio_draws_original_and_theme_light_and_dark(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:21:16.175  4647  4706 I VELVET-TEST: cathedral original light: 803x1103, 395 colours
+12-05 07:21:16.386  4647  4706 I VELVET-TEST: cathedral original dark: 803x1103, 398 colours
+12-05 07:21:16.605  4647  4706 I VELVET-TEST: cathedral theme light: 803x1103, 409 colours
+12-05 07:21:16.821  4647  4706 I VELVET-TEST: cathedral theme dark: 803x1103, 412 colours
+12-05 07:21:17.235  4647  4706 I VELVET-TEST: valve original light: 1080x1099, 308 colours
+12-05 07:21:17.457  4647  4706 I VELVET-TEST: valve original dark: 1080x1099, 307 colours
+12-05 07:21:17.663  4647  4706 I VELVET-TEST: valve theme light: 1080x1099, 330 colours
+12-05 07:21:17.890  4647  4706 I VELVET-TEST: valve theme dark: 1080x1099, 331 colours
+12-05 07:21:18.109  4647  4706 I VELVET-TEST: transistor original light: 1080x935, 381 colours
+12-05 07:21:18.322  4647  4706 I VELVET-TEST: transistor original dark: 1080x935, 383 colours
+12-05 07:21:18.522  4647  4706 I VELVET-TEST: transistor theme light: 1080x935, 416 colours
+12-05 07:21:18.705  4647  4706 I VELVET-TEST: transistor theme dark: 1080x935, 415 colours
+12-05 07:21:19.034  4647  4706 I VELVET-TEST: receiver original light: 1080x953, 352 colours
+12-05 07:21:19.271  4647  4706 I VELVET-TEST: receiver original dark: 1080x953, 351 colours
+12-05 07:21:19.453  4647  4706 I VELVET-TEST: receiver theme light: 1080x953, 439 colours
+12-05 07:21:19.646  4647  4706 I VELVET-TEST: receiver theme dark: 1080x953, 443 colours
+12-05 07:21:19.993  4647  4706 I VELVET-TEST: boombox original light: 1080x584, 163 colours
+12-05 07:21:20.170  4647  4706 I VELVET-TEST: boombox original dark: 1080x584, 162 colours
+12-05 07:21:20.314  4647  4706 I VELVET-TEST: boombox theme light: 1080x584, 334 colours
+12-05 07:21:20.477  4647  4706 I VELVET-TEST: boombox theme dark: 1080x584, 332 colours
+12-05 07:21:20.652  4647  4706 I VELVET-TEST: digital original light: 1080x953, 252 colours
+12-05 07:21:20.818  4647  4706 I VELVET-TEST: digital original dark: 1080x953, 267 colours
+12-05 07:21:20.984  4647  4706 I VELVET-TEST: digital theme light: 1080x953, 466 colours
+12-05 07:21:21.178  4647  4706 I VELVET-TEST: digital theme dark: 1080x953, 465 colours
+12-05 07:21:21.696  4647  4706 I TestRunner: finished: e01_every_radio_draws_original_and_theme_light_and_dark(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:21:21.713  4647  4706 I TestRunner: started: e02_tuning_knob_changes_station_both_ways(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:21:25.251  4647  4706 I VELVET-TEST: tuning: 2 -> 3 -> 2
+12-05 07:21:27.454  4647  4706 I TestRunner: finished: e02_tuning_knob_changes_station_both_ways(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:21:27.487  4647  4706 I TestRunner: started: e02b_tuning_knob_turns_smoothly(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:21:33.728  4647  4706 I VELVET-TEST: cathedral: knob 31.813288° → 193.81302°, steps back: 0
+12-05 07:21:36.821  4647  4706 I VELVET-TEST: valve: knob 193.81302° → 341.13254°, steps back: 0
+12-05 07:21:39.860  4647  4706 I VELVET-TEST: transistor: knob 341.13254° → 480.0078°, steps back: 0
+12-05 07:21:43.316  4647  4706 I VELVET-TEST: receiver: knob 480.0078° → 642.00745°, steps back: 0
+12-05 07:21:44.052  4647  4706 I TestRunner: finished: e02b_tuning_knob_turns_smoothly(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:21:44.085  4647  4706 I TestRunner: started: e03_volume_knob_is_the_phone_volume(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:21:47.705  4647  4706 I VELVET-TEST: volume: 7 -> 9
+12-05 07:21:48.721  4647  4706 I TestRunner: finished: e03_volume_knob_is_the_phone_volume(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:21:48.722  4647  4706 I TestRunner: started: e04_bass_and_treble_knobs_are_the_equaliser_and_keep_playing(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:21:51.611  4647  4706 I VELVET-TEST: equaliser from knobs: [6, 0, 0, 0, -6] (Custom)
+12-05 07:21:53.758  4647  4706 I TestRunner: finished: e04_bass_and_treble_knobs_are_the_equaliser_and_keep_playing(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:21:53.764  4647  4706 I TestRunner: started: e05_boombox_keys(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:21:59.498  4647  4706 I TestRunner: finished: e05_boombox_keys(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:21:59.511  4647  4706 I TestRunner: started: e06_meters_follow_the_music(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:22:05.002  4647  4706 I VELVET-TEST: radio meters get sound: fresh=true peak=0.07203674
+12-05 07:22:05.744  4647  4706 I TestRunner: finished: e06_meters_follow_the_music(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:22:05.746  4647  4706 I TestRunner: started: e07_every_knob_on_every_radio(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:22:08.119  4647  4706 I VELVET-TEST: ---- cathedral
+12-05 07:22:08.752  4647  4706 I VELVET-TEST: cathedral tuning ok
+12-05 07:22:09.836  4647  4706 I VELVET-TEST: cathedral volume ok
+12-05 07:22:09.884  4647  4706 I VELVET-TEST: ---- valve
+12-05 07:22:10.425  4647  4706 I VELVET-TEST: valve tuning ok
+12-05 07:22:11.335  4647  4706 I VELVET-TEST: valve volume ok
+12-05 07:22:11.363  4647  4706 I VELVET-TEST: ---- transistor
+12-05 07:22:12.162  4647  4706 I VELVET-TEST: transistor tuning ok
+12-05 07:22:13.240  4647  4706 I VELVET-TEST: transistor volume ok
+12-05 07:22:13.262  4647  4706 I VELVET-TEST: ---- receiver
+12-05 07:22:13.798  4647  4706 I VELVET-TEST: receiver tuning ok
+12-05 07:22:14.700  4647  4706 I VELVET-TEST: receiver volume ok
+12-05 07:22:16.771  4647  4706 I VELVET-TEST: receiver Bass ok
+12-05 07:22:18.663  4647  4706 I VELVET-TEST: receiver Treble ok
+12-05 07:22:18.678  4647  4706 I VELVET-TEST: ---- boombox
+12-05 07:22:20.834  4647  4706 I VELVET-TEST: boombox keys ok
+12-05 07:22:20.860  4647  4706 I VELVET-TEST: ---- digital
+12-05 07:22:22.722  4647  4706 I VELVET-TEST: digital Bass ok
+12-05 07:22:24.502  4647  4706 I VELVET-TEST: digital Mid ok
+12-05 07:22:26.314  4647  4706 I VELVET-TEST: digital Treble ok
+12-05 07:22:27.308  4647  4706 I VELVET-TEST: digital volume ok
+12-05 07:22:28.007  4647  4706 I TestRunner: finished: e07_every_knob_on_every_radio(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:22:28.029  4647  4706 I TestRunner: started: e08_the_drawn_knob_turns(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:22:35.144  4647  4706 I VELVET-TEST: volume knob redraw: 227 pixels changed
+12-05 07:22:35.737  4647  4706 I TestRunner: finished: e08_the_drawn_knob_turns(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:22:35.763  4647  4706 I TestRunner: started: e09_turning_knobs_round_like_real_ones(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:22:39.343  4647  4706 I VELVET-TEST: cathedral tuning by turning round ok
+12-05 07:22:39.803  4647  4706 I VELVET-TEST: valve tuning by turning round ok
+12-05 07:22:40.266  4647  4706 I VELVET-TEST: receiver tuning by turning round ok
+12-05 07:22:40.621  4647  4706 I VELVET-TEST: cathedral volume by turning round ok: 7 -> 10 -> 5
+12-05 07:22:41.022  4647  4706 I VELVET-TEST: valve volume by turning round ok: 7 -> 10 -> 4
+12-05 07:22:41.330  4647  4706 I VELVET-TEST: receiver volume by turning round ok: 7 -> 10 -> 4
+12-05 07:22:41.684  4647  4706 I VELVET-TEST: digital volume by turning round ok: 7 -> 10 -> 5
+12-05 07:22:42.301  4647  4706 I VELVET-TEST: after the knob turns: MSNBC playing=true
+12-05 07:22:43.060  4647  4706 I TestRunner: finished: e09_turning_knobs_round_like_real_ones(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:22:43.091  4647  4706 I TestRunner: started: e10_swiping_the_radio_flips_the_look_once_and_knobs_never_do(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:22:46.078  4647  4706 I VELVET-TEST: cathedral: look swipe ok
+12-05 07:22:46.451  4647  4706 I VELVET-TEST: valve: look swipe ok
+12-05 07:22:46.751  4647  4706 I VELVET-TEST: transistor: look swipe ok
+12-05 07:22:47.061  4647  4706 I VELVET-TEST: receiver: look swipe ok
+12-05 07:22:47.348  4647  4706 I VELVET-TEST: boombox: look swipe ok
+12-05 07:22:47.677  4647  4706 I VELVET-TEST: digital: look swipe ok
+12-05 07:22:49.763  4647  4706 I TestRunner: finished: e10_swiping_the_radio_flips_the_look_once_and_knobs_never_do(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:22:49.789  4647  4706 I TestRunner: started: e11_fast_spin_and_shaky_finger(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:22:53.048  4647  4706 I VELVET-TEST: fast spin: 17 stations on (list of 151)
+12-05 07:22:55.727  4647  4706 I TestRunner: finished: e11_fast_spin_and_shaky_finger(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:22:55.729  4647  4706 I TestRunner: started: e12_bottom_bar_swipe_still_changes_station(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:23:00.735  4647  4706 I TestRunner: finished: e12_bottom_bar_swipe_still_changes_station(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:23:00.741  4647  4706 I TestRunner: started: e13_reset_knobs_puts_the_tone_back_to_flat(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:23:04.846  4647  4706 I VELVET-TEST: receiver reset knobs ok
+12-05 07:23:06.101  4647  4706 I VELVET-TEST: digital reset knobs ok
+12-05 07:23:06.919  4647  4706 I TestRunner: finished: e13_reset_knobs_puts_the_tone_back_to_flat(com.ranjithkb.radionative.EraDeviceTest)
+12-05 07:23:06.938  4647  4706 I TestRunner: run finished: 50 tests, 0 failed, 0 ignored

@@ -1,0 +1,16 @@
+12-05 07:19:42.636  4647  4706 I TestRunner: started: t31_car_favourites_follow_tiles_setting(com.ranjithkb.radionative.DeviceTest)
+12-05 07:19:42.655  4647  4647 I MediaController: Init 916b28 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 07:19:42.799  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=24, buffered position=17760, speed=0.0, updated=503940, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:19:42.800  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:19:42.800  6031  6031 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=24, buffered position=17760, speed=0.0, updated=503940, actions=7339703, custom actions=[], active item id=0, error=null}
+12-05 07:19:42.801  6031  6031 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-05 07:19:42.801   524  1594 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10193 pid=0
+12-05 07:19:42.801   524  1594 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10193 => denied (193 us)
+12-05 07:19:42.802   524  1594 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10193 pid=0
+12-05 07:19:42.802   524  1594 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10193 => denied (31 us)
+12-05 07:19:42.802   524  1594 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10193 pid=0
+12-05 07:19:42.802   524  1594 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10193 => denied (11 us)
+12-05 07:19:42.815   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-05 07:19:42.844  4647  4647 I MediaController: Release 916b28 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 07:19:42.844  4647  4647 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 07:19:42.853  4647  4706 I TestRunner: finished: t31_car_favourites_follow_tiles_setting(com.ranjithkb.radionative.DeviceTest)

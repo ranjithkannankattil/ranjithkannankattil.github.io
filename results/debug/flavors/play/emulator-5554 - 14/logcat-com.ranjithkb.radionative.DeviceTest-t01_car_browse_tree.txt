@@ -1,0 +1,653 @@
+12-05 07:13:14.082  4647  4706 I TestRunner: started: t01_car_browse_tree(com.ranjithkb.radionative.DeviceTest)
+12-05 07:13:14.086  2851  3653 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-05 07:13:14.089  2851  3653 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-05 07:13:14.098  4647  4647 I MediaController: Init 9577208 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 07:13:14.101  2851  3653 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-05 07:13:14.108  2851  3653 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-05 07:13:14.120  1606  2067 I SP.AiAi : Download stopped: actions-ranking-table:table_5f787033cc44fc7a8804e0030b2bf848, succeeded, size: 309
+12-05 07:13:14.121  2070  2334 I HttpGrpcBindableService: Downloading requested for URL 'https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip'
+12-05 07:13:14.149  2070  2334 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip'
+12-05 07:13:14.151  1606  2307 I AstreaHttpConnection: Started download from url='https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip'
+12-05 07:13:14.150  2070  2930 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 404 bytes from URL [https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip].
+12-05 07:13:14.152  1606  2307 I AstreaHttpConnection: Download completed for url [https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip].
+12-05 07:13:14.167  2851  3653 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-05 07:13:14.170  2851  3653 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-05 07:13:14.178  2851  3653 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-05 07:13:14.180  2851  3653 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-05 07:13:14.201  2851  3653 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-05 07:13:14.210  4647  4647 I ExoPlayerImpl: Init 6cdbe52 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 07:13:14.214  2851  3653 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-05 07:13:14.221  1606  2067 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 07:13:14.229  2851  3653 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.243  2851  3653 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.271  4647  4647 W ranjithkb.radio: Accessing hidden method Landroid/media/AudioTrack;->getLatency()I (unsupported, reflection, allowed)
+12-05 07:13:14.301  2851  3653 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.308  2851  3653 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.330  4647  4647 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10192; state: ENABLED
+12-05 07:13:14.334  4647  4647 I MediaSessionImpl: Init 9aa24e4 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 07:13:14.353  1066  1066 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-05 07:13:14.354  1066  1066 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-05 07:13:14.357  1066  1066 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-05 07:13:14.358  1066  1066 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-05 07:13:14.377  2851  3653 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.385  1066  1066 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 2
+12-05 07:13:14.385  1066  1066 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-05 07:13:14.385  1066  1066 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+12-05 07:13:14.387  1066  1066 I MediaPlayerList: Adding wrapped media player: com.ranjithkb.radio at key: 2
+12-05 07:13:14.388  1066  1066 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 2
+12-05 07:13:14.388  1066  1066 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-05 07:13:14.389  1066  1066 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+12-05 07:13:14.389  1066  1066 I MediaPlayerList: Adding wrapped media player: com.ranjithkb.radio at key: 2
+12-05 07:13:14.390  2851  3653 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.392  2851  3653 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.402  2851  3653 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.404  2070  2334 I HttpGrpcBindableService: Downloading requested for URL 'https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip'
+12-05 07:13:14.413  2851  3653 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.417  4647  4647 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-05 07:13:14.419  2851  3653 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.420  4647  4647 I MediaRouter: Skip setBluetoothA2dpOn(): types=8388615, isPlaybackActive()=false, BT route=null
+12-05 07:13:14.422  4647  4647 I GlobalMediaRouter: Found default route: MediaRouter.RouteInfo{ uniqueId=DEFAULT_ROUTE, name=Phone, description=null, iconUri=null, enabled=true, isSystemRoute=true, connectionState=0, canDisconnect=false, playbackType=0, playbackStream=3, deviceType=0, volumeHandling=1, volume=5, volumeMax=15, presentationDisplayId=-1, extras=null, settingsIntent=null, providerPackageName=android }
+12-05 07:13:14.423  4647  4647 I GlobalMediaRouter: Unselecting the current route because it is no longer selectable: null
+12-05 07:13:14.429  2070  2334 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip'
+12-05 07:13:14.430  2070  2930 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 408 bytes from URL [https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip].
+12-05 07:13:14.431  1606  2307 I AstreaHttpConnection: Started download from url='https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip'
+12-05 07:13:14.431  1606  2307 I AstreaHttpConnection: Download completed for url [https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip].
+12-05 07:13:14.433  1606  2067 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 4 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}, manifests:text-classifier-annotator-272525175 @ {W:b:u:l, bg}, manifests:text-classifier-actions-1140547708 @ {W:b:u:l, bg}, manifests:text-classifier-langid-1941001461 @ {W:b:u:l, bg}
+12-05 07:13:14.442  2851  3382 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.444  2851  3382 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.446  4647  4647 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-05 07:13:14.447  4647  4647 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-05 07:13:14.452  4647  4647 I DynamiteModule: Considering local module com.google.android.gms.cast.framework.dynamite:0 and remote module com.google.android.gms.cast.framework.dynamite:226
+12-05 07:13:14.457  4647  4647 I DynamiteModule: Selected remote version of com.google.android.gms.cast.framework.dynamite, version >= 226
+12-05 07:13:14.457  4647  4647 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+12-05 07:13:14.465  2851  3382 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.468  2851  3382 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.477  4647  4647 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.dm': No such file or directory
+12-05 07:13:14.478  4647  4647 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.dm': No such file or directory
+12-05 07:13:14.485  2851  3382 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.496  2851  3382 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.498  4647  4647 I CastDynamiteModuleImpl: vk created by ClassLoader dalvik.system.DelegateLastClassLoader[DexPathList[[zip file "/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk"],nativeLibraryDirectories=[/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk!/lib/x86_64, /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]].
+12-05 07:13:14.501  2851  3382 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.505  2851  3382 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.507  2851  3382 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.508  2851  3382 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.517  2851  3382 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.518  2851  3382 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.522   524   798 D ConnectivityService: NetReassign [no changes] [c 1] [a 0] [i 0]
+12-05 07:13:14.535  4647  4647 W CarApp.Conn: Null response from content provider when checking connection to the car, treating as disconnected
+12-05 07:13:14.537  4647  4647 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-05 07:13:14.541  2851  3382 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.551  4647  4647 I MediaController: Init e560762 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 07:13:14.552  2851  3382 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.563  1606  2067 I SP.AiAi : Download stopped: manifests:text-classifier-annotator-272525175, succeeded, size: 404
+12-05 07:13:14.563  4647  4647 I MediaRouterProxy: Set up output switcher flags: true (from module), true (from CastOptions)
+12-05 07:13:14.564  4647  4647 I MediaRouterProxy: media transfer = false, session transfer = true, transfer to local = false, in-app output switcher = false
+12-05 07:13:14.566  2851  3382 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-05 07:13:14.571  2851  3382 I Icing   : Indexing done com.google.android.gms-apps
+12-05 07:13:14.594  2070  2334 I HttpGrpcBindableService: Downloading requested for URL 'https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip'
+12-05 07:13:14.607   336  4727 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-05 07:13:14.609  1606  2067 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 07:13:14.610   336  4729 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-05 07:13:14.610   336  4728 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-05 07:13:14.618  2070  2334 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip'
+12-05 07:13:14.621  2070  2930 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 399 bytes from URL [https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip].
+12-05 07:13:14.622  1606  2307 I AstreaHttpConnection: Started download from url='https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip'
+12-05 07:13:14.623  1606  2067 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 3 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}, manifests:text-classifier-actions-1140547708 @ {W:b:u:l, bg}, manifests:text-classifier-langid-1941001461 @ {W:b:u:l, bg}
+12-05 07:13:14.623  4135  4477 W AllowlistedPackageIdentifiers: Is debuggable: false
+12-05 07:13:14.624  1606  2307 I AstreaHttpConnection: Download completed for url [https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip].
+12-05 07:13:14.624  1606  2067 I SP.AiAi : Download stopped: manifests:text-classifier-actions-1140547708, succeeded, size: 408
+12-05 07:13:14.646   336  4728 I resolv  : res_nsend: used send_dg 91 terrno: 0
+12-05 07:13:14.646   336  4728 I resolv  : doQuery: rcode=0, ancount=0, return value=91
+12-05 07:13:14.656   336  4729 I resolv  : res_nsend: used send_dg 95 terrno: 0
+12-05 07:13:14.656   336  4729 I resolv  : doQuery: rcode=0, ancount=4, return value=95
+12-05 07:13:14.659  4647  4724 D TrafficStats: tagSocket(103) with statsTag=0xffffffff, statsUid=-1
+12-05 07:13:14.677  1606  2067 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 07:13:14.741  1606  2067 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 2 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}, manifests:text-classifier-langid-1941001461 @ {W:b:u:l, bg}
+12-05 07:13:14.745  1606  2067 I SP.AiAi : <==== Finishing job {W:b:u:l, bg}, 970 ms. elapsed since start
+12-05 07:13:14.752  1606  2067 I SP.AiAi : Download stopped: manifests:text-classifier-langid-1941001461, succeeded, size: 399
+12-05 07:13:14.753  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838115
+12-05 07:13:14.759  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837916
+12-05 07:13:14.760  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837985
+12-05 07:13:14.760  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838179
+12-05 07:13:14.760  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837907
+12-05 07:13:14.760  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838300
+12-05 07:13:14.761  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838299
+12-05 07:13:14.761  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838322
+12-05 07:13:14.761  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838089
+12-05 07:13:14.762  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837972
+12-05 07:13:14.762  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838186
+12-05 07:13:14.762  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837941
+12-05 07:13:14.763  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838032
+12-05 07:13:14.763  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838049
+12-05 07:13:14.763  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837940
+12-05 07:13:14.765  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837993
+12-05 07:13:14.765  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837988
+12-05 07:13:14.765  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837994
+12-05 07:13:14.765  4135  4477 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837905
+12-05 07:13:14.782  1606  2067 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 07:13:14.805  1606  1990 I SP.AiAi : Successfully got manifest for text-classifier-annotator-manifest: manifests:text-classifier-annotator-272525175
+12-05 07:13:14.809  1083  1125 D SlicesDatabaseHelper: Created databases
+12-05 07:13:14.812  1083  1125 D SlicesDatabaseHelper: Created databases
+12-05 07:13:14.814  1606  1990 I SP.AiAi : Sync for captions_i18n_v0_en-US succeeded in 21254 ms: {added: [asr_en-US_v3003], metadata: false
+12-05 07:13:14.830  1606  1990 I SP.AiAi : Sync for actions-ranking-table succeeded in 30654 ms: {added: [table_5f787033cc44fc7a8804e0030b2bf848], metadata: false
+12-05 07:13:14.834  1606  1990 I SP.AiAi : Successfully got manifest for text-classifier-actions-manifest: manifests:text-classifier-actions-1140547708
+12-05 07:13:14.835  1083  1125 D RTTSettingsCtr: init controller
+12-05 07:13:14.838  1606  1990 I SP.AiAi : GC for 'captions_i18n_v0_en-US' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-05 07:13:14.838  1606  1990 I SP.AiAi : GC for 'actions-ranking-table' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-05 07:13:14.839  1083  1125 E ScreenResolutionController: No support
+12-05 07:13:14.839  1083  1125 D RefreshRatePrefCtr: DEFAULT_REFRESH_RATE : 60.0 mPeakRefreshRate : 60.0
+12-05 07:13:14.839  1083  1125 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:143)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 07:13:14.840  1083  1125 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 07:13:14.841  1083  1125 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController
+12-05 07:13:14.845  1083  1125 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-05 07:13:14.845  1083  1125 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-05 07:13:14.854  1606  1990 I AiAiNowPlaying: Superpacks changed. Refreshing FA controller
+12-05 07:13:14.855  1606  1990 I AiAiNowPlaying: Superpacks changed. Refreshing FA controller
+12-05 07:13:14.869  1606  3066 I AiAiTextClassifier: [ResourceDownloaderImpl]: downloadResource(): Successfully loaded embedded superpacks manifest for 'text-classifier-actions' (download version 1140547708), starting to download superpack.
+12-05 07:13:14.872  1606  3064 I AiAiTextClassifier: [ResourceDownloaderImpl]: downloadResource(): Successfully loaded embedded superpacks manifest for 'text-classifier-annotator' (download version 272525175), starting to download superpack.
+12-05 07:13:14.876  1083  1125 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-05 07:13:14.877  1606  2067 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 1 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}
+12-05 07:13:14.880  1606  1990 I SP.AiAi : Syncing text-classifier-actions (1140547708) with slices: [tc_model_e202592534082c01f9642f709a627dd9], metadata: false
+12-05 07:13:14.880  1606  1990 I SP.AiAi : Syncing text-classifier-annotator (272525175) with slices: [tc_model_a3d2c1298643d7cc3b5703308fd5b2d0], metadata: false
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: Get slice data from XML failed
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.NetworkProviderSimsCategoryController
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.NetworkProviderSimsCategoryController.<init> [class android.content.Context, class java.lang.String]
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at java.lang.Class.getConstructor0(Class.java:3325)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at java.lang.Class.getConstructor(Class.java:2485)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:141)
+12-05 07:13:14.883  1083  1125 W SliceDataConverter: 	... 19 more
+12-05 07:13:14.883  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:14.890  1083  1125 D CustomizableLockScreenUtils: is_custom_lock_screen_quick_affordances_feature_enabled=1
+12-05 07:13:14.891  1083  1125 D CustomizableLockScreenUtils: is_custom_lock_screen_quick_affordances_feature_enabled=1
+12-05 07:13:14.892  1083  1125 D CustomizableLockScreenUtils: is_custom_lock_screen_quick_affordances_feature_enabled=1
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: Get slice data from XML failed
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.credentials.CredentialManagerPreferenceController
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:143)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	... 19 more
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1083_4,5,main] that has not called Looper.prepare()
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at android.os.Handler.<init>(Handler.java:227)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at android.os.Handler.<init>(Handler.java:129)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	at com.android.settings.applications.credentials.CredentialManagerPreferenceController.<init>(CredentialManagerPreferenceController.java:105)
+12-05 07:13:14.894  1083  1125 W SliceDataConverter: 	... 22 more
+12-05 07:13:14.894  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: Get slice data from XML failed
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at java.lang.Class.classForName(Native Method)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:536)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:467)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:139)
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	... 19 more
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-05 07:13:14.902  1083  1125 W SliceDataConverter: 	... 23 more
+12-05 07:13:14.902  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:14.908  1606  4735 I AiAiTextClassifier: [ResourceDownloaderImpl]: downloadResource(): Successfully downloaded superpack 'actions-ranking-table', download version 211005.
+12-05 07:13:14.909  1606  4734 I AiAiCaptions: downloadSuperpack(): Successfully downloaded superpack 'captions_i18n_v0_en-US' version 20210623.
+12-05 07:13:14.910  1606  2630 I AiAiCaptions: ComponentsManagerImpl::update()
+12-05 07:13:14.910  1606  2630 I AiAiCaptions: updateBasicComponents::updateBasicComponents()
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: Get slice data from XML failed
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.accessibility.VibrationMainSwitchPreferenceController
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:143)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	... 19 more
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1083_4,5,main] that has not called Looper.prepare()
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at android.os.Handler.<init>(Handler.java:227)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at android.os.Handler.<init>(Handler.java:194)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	at com.android.settings.accessibility.VibrationMainSwitchPreferenceController.<init>(VibrationMainSwitchPreferenceController.java:52)
+12-05 07:13:14.914  1083  1125 W SliceDataConverter: 	... 22 more
+12-05 07:13:14.914  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: Get slice data from XML failed
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.<init> [class android.content.Context, class java.lang.String]
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at java.lang.Class.getConstructor0(Class.java:3325)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at java.lang.Class.getConstructor(Class.java:2485)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:141)
+12-05 07:13:14.917  1083  1125 W SliceDataConverter: 	... 19 more
+12-05 07:13:14.917  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:14.918  4647  4706 I VELVET-TEST: top folders: 75 ([Favourites, Velvet Selection, English News, English Talk, English Music])
+12-05 07:13:14.918  1606  2630 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.settingsui.settingsactivity.CaptionsSettingsActivity but already enabled
+12-05 07:13:14.919  1606  2630 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.CaptionsSettingsActivity but already enabled
+12-05 07:13:14.919  1606  2630 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.downloadservice.CaptionsDownloadService but already enabled
+12-05 07:13:14.922  1606  1990 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 07:13:14.923  1083  1125 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-05 07:13:14.923  1083  1125 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-05 07:13:14.925  1606  1990 I SP.AiAi : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: No service published for: ethernet
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:166)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$139.createService(SystemServiceRegistry.java:1872)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:1971)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1645)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2212)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:934)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.content.Context.getSystemService(Context.java:4420)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at com.android.settings.network.EthernetTetherPreferenceController.<init>(EthernetTetherPreferenceController.java:48)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:143)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 07:13:14.926  1083  1125 E SystemServiceRegistry: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 07:13:14.930  1606  2630 I AiAiCaptions: initialize(): bound to superpacks service.
+12-05 07:13:14.931  1083  1125 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-05 07:13:14.931  1606  2630 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.CaptionsForegroundService
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: Get slice data from XML failed
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at java.lang.Class.classForName(Native Method)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:536)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:467)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:139)
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	... 19 more
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-05 07:13:14.934  1083  1125 W SliceDataConverter: 	... 23 more
+12-05 07:13:14.934  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:14.936  1083  1125 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-05 07:13:14.937  1606  2630 I AiAiCaptions: initialize(): bound to superpacks service.
+12-05 07:13:14.938  1606  1606 I SP.AiAi : ====> Starting job {W:b:u:l, bg}
+12-05 07:13:14.939  1606  2630 I AiAiCaptions: shouldEnableCaptionsForCalls: isCallCaptioningEnabled is true
+12-05 07:13:14.939  1606  2630 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.tulip.audiosource.impl.CIS
+12-05 07:13:14.941  1606  2630 I AiAiCaptions: initialize(): bound to superpacks service.
+12-05 07:13:14.941  1606  1990 I SP.AiAi : Scheduling: download registered, 0 started, 0 paused, 2 scheduled, 2 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}, text-classifier-actions:tc_model_e202592534082c01f9642f709a627dd9 * {W:b:u:l, bg}
+12-05 07:13:14.942  1606  2630 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.CaptionsOnboardingService
+12-05 07:13:14.943  1083  1125 I ActiveUnlockStatusUtils: authority not set
+12-05 07:13:14.943  1083  1125 I ActiveUnlockStatusUtils: authority not set
+12-05 07:13:14.943  1083  1125 I ActiveUnlockStatusUtils: authority not set
+12-05 07:13:14.944  1083  1125 W LocalMediaManager: BluetoothAdapter is null or muting expected device not exist
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: Get slice data from XML failed
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.telephony.CallsDefaultSubscriptionController.<init> [class android.content.Context, class java.lang.String]
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at java.lang.Class.getConstructor0(Class.java:3325)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at java.lang.Class.getConstructor(Class.java:2485)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:141)
+12-05 07:13:14.946  1083  1125 W SliceDataConverter: 	... 19 more
+12-05 07:13:14.946  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: Get slice data from XML failed
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.telephony.CallsDefaultSubscriptionController.<init> [class android.content.Context, class java.lang.String]
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at java.lang.Class.getConstructor0(Class.java:3325)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at java.lang.Class.getConstructor(Class.java:2485)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:141)
+12-05 07:13:14.951  1083  1125 W SliceDataConverter: 	... 19 more
+12-05 07:13:14.951  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:14.954  1606  2630 I AiAiCaptions: initialize(): bound to superpacks service.
+12-05 07:13:14.959  1606  2630 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.notificationbroadcastreceiver.CaptionsNotificationBroadcastReceiver
+12-05 07:13:14.959  1606  2067 E SP.Service.AiAi: captions_i18n_v0_en-US is opened by other clients. It will stay open until all clients close it.
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: Get slice data from XML failed
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at java.lang.Class.classForName(Native Method)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:536)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:467)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:139)
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	... 19 more
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-05 07:13:14.959  1083  1125 W SliceDataConverter: 	... 23 more
+12-05 07:13:14.960  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:14.966  1606  2630 I AiAiCaptions: initialize(): bound to superpacks service.
+12-05 07:13:14.968  1606  2067 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 07:13:14.969  1606  2630 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.quicksetting.CaptionsTileService
+12-05 07:13:14.971  1606  2630 I AiAiCaptions: initialize(): bound to superpacks service.
+12-05 07:13:14.972  1606  2630 I AiAiCaptions: setVolumeControlEnabled() changing volume control state to enabled because: volume control behavior is: ENABLE
+12-05 07:13:14.974  1083  1125 W SliceData: Highlight menu key res is empty: com.android.settings.accessibility.AccessibilitySlicePreferenceController
+12-05 07:13:14.974  1083  1125 W SliceData: Highlight menu key res is empty: com.android.settings.accessibility.AccessibilitySlicePreferenceController
+12-05 07:13:14.974  1606  3281 I AiAiEcho: Settings changed for uri: content://settings/secure/odi_captions_volume_ui_enabled
+12-05 07:13:14.974  1606  1813 I AiAiEcho: Predicting[0]:
+12-05 07:13:14.974  1606  1813 I AiAiEcho: EchoTargets:
+12-05 07:13:14.974  1606  1813 I AiAiEcho: Filtered by AiAi flag check:
+12-05 07:13:14.975  1606  1813 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 07:13:14.975  1606  1813 I AiAiEcho: Predicting[0]:
+12-05 07:13:14.975  1606  1813 I AiAiEcho: EchoTargets:
+12-05 07:13:14.975  1606  1813 I AiAiEcho: Filtered by AiAi flag check:
+12-05 07:13:14.975  1606  1813 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-05 07:13:14.975  1606  1813 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-05 07:13:14.977  1606  2630 I AiAiCaptions: updateComponents(): Updated components state
+12-05 07:13:14.977  1606  2630 I AiAiCaptions: updateTriggerState(): stopping trigger.
+12-05 07:13:14.977  1606  2630 I AiAiCaptions: stop(): stop is called but CaptionsTriggerImpl already stopped
+12-05 07:13:14.977  1606  1813 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-05 07:13:14.977  1083  1125 D SlicesIndexer: Indexing slices database took: 165
+12-05 07:13:14.978   869   869 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-05 07:13:14.979  1606  2067 I SP.AiAi : Scheduling: job start ({W:b:u:l, bg}), 1 started, 0 paused, 1 scheduled, 2 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}, text-classifier-actions:tc_model_e202592534082c01f9642f709a627dd9 @ * {W:b:u:l, bg}
+12-05 07:13:14.983  1606  1990 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 07:13:14.983  1083  1125 D SettingsSliceProvider: Allowlisting 13 uris to 3 pkgs.
+12-05 07:13:14.985  1606  2067 I SP.AiAi : Requesting download of URL https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/tc_model_e202592534082c01f9642f709a627dd9.zip to tc_model_e202592534082c01f9642f709a627dd9.zip.fetched (constraints: W:b:u:l)
+12-05 07:13:14.986  1606  2067 I SP.AiAi : Requesting download of URL https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/tc_model_a3d2c1298643d7cc3b5703308fd5b2d0.zip to tc_model_a3d2c1298643d7cc3b5703308fd5b2d0.zip.fetched (constraints: W:b:u:l)
+12-05 07:13:14.987  1606  1990 I SP.AiAi : Scheduling: download registered, 1 started, 0 paused, 1 scheduled, 3 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}, text-classifier-actions:tc_model_e202592534082c01f9642f709a627dd9 @ {W:b:u:l, bg}, text-classifier-annotator:tc_model_a3d2c1298643d7cc3b5703308fd5b2d0 @ * {W:b:u:l, bg}
+12-05 07:13:14.988  1083  1125 D SlicesIndexer: Slices already indexed - returning.
+12-05 07:13:14.989  1083  1125 D SettingsSliceProvider: Allowlisting 5 uris to 3 pkgs.
+12-05 07:13:14.992  2070  2334 I HttpGrpcBindableService: Downloading requested for URL 'https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/tc_model_e202592534082c01f9642f709a627dd9.zip'
+12-05 07:13:14.996  1083  1125 D SettingsSliceProvider: onBindSlice start: content://com.android.settings.slices/action/screen_magnification_gestures_preference_screen
+12-05 07:13:14.997  1083  2915 D SlicesIndexer: Slices already indexed - returning.
+12-05 07:13:14.998  1083  1125 V SettingsSliceProvider: onBindSlice end
+12-05 07:13:14.999  1083  2915 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/screen_magnification_gestures_preference_screen) in: 2
+12-05 07:13:14.999  1083  4246 D SlicesIndexer: Slices already indexed - returning.
+12-05 07:13:15.000  1083  1125 D SettingsSliceProvider: onSlicePinned: content://com.android.settings.slices/action/screen_magnification_gestures_preference_screen
+12-05 07:13:15.000  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:15.001  1083  2915 D SettingsSliceProvider: content://com.android.settings.slices/action/screen_magnification_gestures_preference_screen loaded from cache
+12-05 07:13:15.001  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:15.001  1083  2915 D SettingsSliceProvider: content://com.android.settings.slices/action/gesture_double_tap_power loaded from cache
+12-05 07:13:15.002  1083  4246 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/gesture_double_tap_power) in: 3
+12-05 07:13:15.003  1083  2915 D SlicesIndexer: Slices already indexed - returning.
+12-05 07:13:15.003  1083  2915 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-05 07:13:15.003  1083  2915 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/hardware_info_device_model) in: 0
+12-05 07:13:15.003  1606  1990 I SP.AiAi : Successfully got manifest for text-classifier-langid-manifest: manifests:text-classifier-langid-1941001461
+12-05 07:13:15.004  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:15.005  1083  4246 D SettingsSliceProvider: content://com.android.settings.slices/action/hardware_info_device_model loaded from cache
+12-05 07:13:15.005  1083  2915 D SlicesIndexer: Slices already indexed - returning.
+12-05 07:13:15.006  1083  2915 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController
+12-05 07:13:15.007  1083  2915 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/os_firmware_version) in: 2
+12-05 07:13:15.009  1083  4246 D SlicesIndexer: Slices already indexed - returning.
+12-05 07:13:15.009  1083  4246 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/media_volume
+12-05 07:13:15.009  1083  4246 D SliceBroadcastRelay: Registering Uri for broadcast relay: content://com.android.settings.slices/action/volume_slices
+12-05 07:13:15.010  1083  2915 D SlicesIndexer: Slices already indexed - returning.
+12-05 07:13:15.010  1083  2915 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/call_volume
+12-05 07:13:15.013  1083  2915 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/call_volume) in: 3
+12-05 07:13:15.013  1083  1083 D SettingsSliceProvider: Starting background worker for: content://com.android.settings.slices/action/media_volume
+12-05 07:13:15.013  1083  2915 D SlicesIndexer: Slices already indexed - returning.
+12-05 07:13:15.013  1083  1083 D SliceBackgroundWorker: create instance: class com.android.settings.media.MediaOutputIndicatorWorker
+12-05 07:13:15.013  1083  2915 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/separate_ring_volume
+12-05 07:13:15.014  1083  2915 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/separate_ring_volume) in: 1
+12-05 07:13:15.014  1083  2915 D SlicesIndexer: Slices already indexed - returning.
+12-05 07:13:15.014  1083  2915 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/notification_volume
+12-05 07:13:15.014  1083  2915 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/notification_volume) in: 0
+12-05 07:13:15.015  1083  4246 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/media_volume) in: 6
+12-05 07:13:15.016  1083  4231 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:15.016  1083  2915 D SettingsSliceProvider: content://com.android.settings.slices/action/call_volume loaded from cache
+12-05 07:13:15.016  1083  2915 D SlicesIndexer: Slices already indexed - returning.
+12-05 07:13:15.017  1083  2915 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/alarm_volume
+12-05 07:13:15.017  1083  1125 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-05 07:13:15.017  1083  2915 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/alarm_volume) in: 1
+12-05 07:13:15.017  1083  2915 D SettingsSliceProvider: content://com.android.settings.slices/action/separate_ring_volume loaded from cache
+12-05 07:13:15.018  1083  4246 W LocalMediaManager: BluetoothAdapter is null or muting expected device not exist
+12-05 07:13:15.019  1606  4734 I AiAiTextClassifier: [ResourceDownloaderImpl]: downloadResource(): Successfully loaded embedded superpacks manifest for 'text-classifier-langid' (download version 1941001461), starting to download superpack.
+12-05 07:13:15.020  1606  1990 I SP.AiAi : Syncing text-classifier-langid (1941001461) with slices: [tc_model_436dc3fd14049b93d75788a8c0cc8eea], metadata: false
+12-05 07:13:15.023  2070  2334 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/tc_model_e202592534082c01f9642f709a627dd9.zip'
+12-05 07:13:15.041  1606  2307 I AstreaHttpConnection: Started download from url='https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/tc_model_e202592534082c01f9642f709a627dd9.zip'
+12-05 07:13:15.043  1083  1125 D SubscriptionUtil: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-16749196 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: null access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: null access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: null access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: null access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT]]
+12-05 07:13:15.045  4135  4135 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10118; state: ENABLED
+12-05 07:13:15.052  1083  1125 D SubscriptionUtil: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-16749196 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: null access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: null access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: null access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: null access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT]]
+12-05 07:13:15.066  1083  1125 D SubscriptionUtil: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-16749196 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: null access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: null access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: null access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: null access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT]]
+12-05 07:13:15.072  1606  1990 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-05 07:13:15.079  1606  1990 I SP.AiAi : Scheduling: download registered, 1 started, 0 paused, 1 scheduled, 4 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}, text-classifier-actions:tc_model_e202592534082c01f9642f709a627dd9 @ {W:b:u:l, bg}, text-classifier-annotator:tc_model_a3d2c1298643d7cc3b5703308fd5b2d0 @ {W:b:u:l, bg}, text-classifier-langid:tc_model_436dc3fd14049b93d75788a8c0cc8eea @ * {W:b:u:l, bg}
+12-05 07:13:15.084  1083  1125 D SubscriptionUtil: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-16749196 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: null access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: null access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: null access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: null access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT]]
+12-05 07:13:15.086  1606  2067 I SP.AiAi : Requesting download of URL https://gstatic.com/matchmaker/tclib_models/langid/v1/tc_model_436dc3fd14049b93d75788a8c0cc8eea.zip to tc_model_436dc3fd14049b93d75788a8c0cc8eea.zip.fetched (constraints: W:b:u:l)
+12-05 07:13:15.117  1749  2405 W A       : [Download] response code: 400
+12-05 07:13:15.161  2918  4510 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
+12-05 07:13:15.161  2918  4510 D BluetoothAdapter: isLeEnabled(): ON
+12-05 07:13:15.163  1066  1078 D BtGatt.GattService: stopScan() - queue size =2
+12-05 07:13:15.164  1066  1078 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-05 07:13:15.165  1066  1078 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+12-05 07:13:15.165  1066  1402 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10128]]
+12-05 07:13:15.165  1066  1402 D BtGatt.ScanManager: stop gattClientScanNative
+12-05 07:13:15.165  1066  1402 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
+12-05 07:13:15.165  1066  1334 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:193 unregister_client: Client unregistered
+12-05 07:13:15.165  1066  1334 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:197 unregister_client: Cancelled address rotation alarm
+12-05 07:13:15.167  1066  1588 D BtGatt.GattService: unregisterScanner() - scannerId=2
+12-05 07:13:15.168  1066  1588 I bt_stack: [INFO:le_scanning_manager.cc(162)] Unregister in shim layer, scanner_id:2
+12-05 07:13:15.168  2918  4510 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
+12-05 07:13:15.169  1066  1402 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-05 07:13:15.169  1066  1362 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-05 07:13:15.169  1066  1362 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-05 07:13:15.169  1066  1402 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-05 07:13:15.169  2918  4510 D BluetoothAdapter: isLeEnabled(): ON
+12-05 07:13:15.169  1066  1362 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-05 07:13:15.169  1066  1362 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-05 07:13:15.170  1066  1402 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-05 07:13:15.170  1066  1362 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-05 07:13:15.170  1066  1362 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-05 07:13:15.171  1066  1402 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-05 07:13:15.172  1066  1588 D BtGatt.GattService: registerScanner() - UUID=2764eacc-1ad6-45c2-8590-3db5f062939e
+12-05 07:13:15.173  1066  1362 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-05 07:13:15.173  1066  1362 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-05 07:13:15.173  1066  1402 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+12-05 07:13:15.174  1066  1588 I bt_stack: [INFO:le_scanning_manager.cc(155)] RegisterScanner in shim layer
+12-05 07:13:15.174  1066  1362 D BtGatt.GattService: onScannerRegistered() - UUID=2764eacc-1ad6-45c2-8590-3db5f062939e, scannerId=2, status=0
+12-05 07:13:15.174  2918  2996 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=2 mScannerId=0
+12-05 07:13:15.175  1066  1362 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+12-05 07:13:15.175  1066  1362 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+12-05 07:13:15.175  1066  1402 D BtGatt.ScanManager: configureRegularScanParams() - queue=1
+12-05 07:13:15.175  1066  1402 D BtGatt.ScanManager: configureRegularScanParams() - queue empty, scan stopped
+12-05 07:13:15.176  1066  1078 D BtGatt.GattService: start scan with filters
+12-05 07:13:15.177  1066  1078 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+12-05 07:13:15.179  1066  1078 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10128]]
+12-05 07:13:15.179  1066  1078 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+12-05 07:13:15.179  1066  1078 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+12-05 07:13:15.179  1066  1402 D BtGatt.ScanManager: handling starting scan
+12-05 07:13:15.181  4647  4706 I VELVET-TEST: malayalam in the car: 118 stations
+12-05 07:13:15.183  4647  4647 I MediaController: Release 9577208 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-05 07:13:15.183  4647  4647 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 07:13:15.191  1083  1125 D WifiCallingSliceHelper: Wifi calling is either not provisioned or not enabled by Platform
+12-05 07:13:15.199  1083  2915 D SlicesIndexer: Slices already indexed - returning.
+12-05 07:13:15.200  1083  2915 D SettingsSliceProvider: Built slice (content://android.settings.slices/action/battery_saver) in: 1
+12-05 07:13:15.209  1083  4246 D SlicesIndexer: Slices already indexed - returning.
+12-05 07:13:15.210  1083  4246 D SettingsSliceProvider: Built slice (content://android.settings.slices/action/airplane_mode) in: 1
+12-05 07:13:15.288   524   533 I system_server: Background young concurrent copying GC freed 1110416(24MB) AllocSpace objects, 1(20KB) LOS objects, 42% free, 29MB/50MB, paused 34us,235us total 143.669ms
+12-05 07:13:15.298  4647  4706 I TestRunner: finished: t01_car_browse_tree(com.ranjithkb.radionative.DeviceTest)

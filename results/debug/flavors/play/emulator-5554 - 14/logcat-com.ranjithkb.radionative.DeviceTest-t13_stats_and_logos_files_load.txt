@@ -1,0 +1,26 @@
+12-05 07:15:09.497  4647  4706 I TestRunner: started: t13_stats_and_logos_files_load(com.ranjithkb.radionative.DeviceTest)
+12-05 07:15:09.500  4647  4647 I MediaController: Init 802231 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-05 07:15:09.507  1749  3221 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/9ddd15509ef1423e75c283efb4659f475c74ee60
+12-05 07:15:09.507  1749  3221 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/9ddd15509ef1423e75c283efb4659f475c74ee60)
+12-05 07:15:09.508  1749  3208 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/ed62ea940f5a5958c55577276e8511a01a19ea87
+12-05 07:15:09.508  1749  3208 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/ed62ea940f5a5958c55577276e8511a01a19ea87)
+12-05 07:15:09.510   336  6279 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-05 07:15:09.511   336  6280 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-05 07:15:09.511   336  6281 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-05 07:15:09.514   336  6281 I resolv  : res_nsend: used send_dg 95 terrno: 0
+12-05 07:15:09.514   336  6281 I resolv  : doQuery: rcode=0, ancount=4, return value=95
+12-05 07:15:09.522  1749  3221 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1796454791709
+12-05 07:15:09.523  1749  3208 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1796454791708
+12-05 07:15:09.524  1749  5859 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-head-suggest/13542/4a4841d2932d2e54913c9bdb2c19268dda35e6ed
+12-05 07:15:09.524  1749  5859 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-head-suggest/13542/4a4841d2932d2e54913c9bdb2c19268dda35e6ed)
+12-05 07:15:09.540  1749  5859 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1796454791710
+12-05 07:15:09.591   336  6280 I resolv  : res_nsend: used send_dg 91 terrno: 0
+12-05 07:15:09.591   336  6280 I resolv  : doQuery: rcode=0, ancount=0, return value=91
+12-05 07:15:09.596  4647  6054 D TrafficStats: tagSocket(108) with statsTag=0xffffffff, statsUid=-1
+12-05 07:15:09.674  1749  2298 I A       : NGA Sync: MDD Task: MDD.CELLULAR.CHARGING.PERIODIC.TASK done.
+12-05 07:15:09.675  1749  2298 I A       : NGA Sync: isNgaSyncEnabled: false; enableFileGroupPopulator: false; requiresMddAssets: false
+12-05 07:15:09.675  1749  2254 I A       : Refresh account policy.
+12-05 07:15:09.782  4647  4706 I VELVET-TEST: stats: 260 heard, 92 rated
+12-05 07:15:09.783  4647  4647 I MediaController: Release 802231 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-05 07:15:09.783  4647  4647 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-05 07:15:09.785  4647  4706 I TestRunner: finished: t13_stats_and_logos_files_load(com.ranjithkb.radionative.DeviceTest)
