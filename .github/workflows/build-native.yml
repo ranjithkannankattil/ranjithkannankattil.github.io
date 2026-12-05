@@ -121,9 +121,11 @@ jobs:
             echo "Get it on Google Play: https://play.google.com/store/apps/details?id=com.ranjithkb.radio"
           } > notes.md
           if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --latest --title "Radio Velvet ${APP_VERSION}" --notes-file notes.md
+            # never "latest": old downloaded apps (2.0–2.8) fetch releases/latest/download/Radio.apk, which must stay the
+            # 2.9.0 APK; it updates them to 2.9.0, which then shows the "Get Radio Velvet from Google Play" note
+            gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --latest=false --title "Radio Velvet ${APP_VERSION}" --notes-file notes.md
           else
-            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false \
               --title "Radio Velvet ${APP_VERSION}" --notes-file notes.md
           fi
       - name: Send to Google Play (test tracks and, since the app is public, production)
