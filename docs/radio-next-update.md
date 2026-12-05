@@ -1,7 +1,8 @@
 # Radio Velvet: plan for the next update
 
 ## Next update after 2.10.1 — his ideas, 5 Dec 2026 (mainly to help older listeners, who won't go into Settings)
-- **Choose the language on first launch**: a first screen on fresh installs, big buttons, Malayalam first (station language;
+- **Choose the language on first launch**: a first screen on fresh installs AND, once, for everyone on the first launch after
+  this update (his call, 5 Dec 2026; their current language ticked already, so one tap keeps it), big buttons, Malayalam first (station language;
   app language follows where we have it: English / Malayalam / Hindi).
 - **Vintage player with VU meters as the default look** (the 1970s hi-fi receiver in Eras.kt has the two VU meters — confirm
   with him that's the one). New installs only; people who already chose a look keep it.
