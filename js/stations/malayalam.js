@@ -204,7 +204,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
     ],
     "br": [
-      94
+      95
     ]
   },
   {
@@ -235,6 +235,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://ice42.securenetsystems.net/CR90?type=.mp3"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -274,6 +277,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -402,6 +408,9 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -447,6 +456,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://onair.junefm.in/live"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -499,7 +511,7 @@ window.STATIONS = [
       "https://a5.asurahosting.com:7450/radio.mp3"
     ],
     "br": [
-      192
+      320
     ]
   },
   {
@@ -524,7 +536,7 @@ window.STATIONS = [
       "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
     ],
     "br": [
-      150,
+      151,
       135
     ]
   },
@@ -1126,6 +1138,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ice7.securenetsystems.net/AMENFM"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -1341,7 +1356,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      94
+      93
     ]
   },
   {
@@ -1513,7 +1528,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-14",
     "br": [
-      1850
+      2520
     ]
   },
   {
@@ -1537,4 +1552,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T03:58Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

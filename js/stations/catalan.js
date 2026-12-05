@@ -1110,7 +1110,10 @@ window.STATIONS = [
     "streams": [
       "https://relay.stream.enacast-cloud.com:30324/radiogranollersHD.mp3"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-montblanc",
@@ -1119,7 +1122,10 @@ window.STATIONS = [
     "streams": [
       "https://relay.stream.enacast-cloud.com:40045/radiomontblanc128.mp3"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-caldes",
@@ -1128,7 +1134,37 @@ window.STATIONS = [
     "streams": [
       "https://relay.stream.enacast-cloud.com:40062/radiocaldes128.mp3"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-montornes",
+    "name": "Ràdio Montornès",
+    "category": "music",
+    "streams": [
+      "https://cast4.my-control-panel.com/proxy/rmonto/stream"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-cubelles",
+    "name": "Ràdio Cubelles",
+    "category": "music",
+    "streams": [
+      "https://streaming.enacast.com/cubelles128.mp3"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-cunit",
+    "name": "Ràdio Cunit",
+    "category": "music",
+    "streams": [
+      "https://streaming.enacast.com/radiocunitHD.mp3"
+    ],
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

@@ -226,7 +226,7 @@ window.STATIONS = [
       "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8"
     ],
     "br": [
-      90
+      89
     ]
   },
   {
@@ -410,4 +410,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

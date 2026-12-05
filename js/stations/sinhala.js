@@ -102,7 +102,9 @@ window.STATIONS = [
     "streams": [
       "https://s11.myradiostream.com:25116/listen.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "hiru-fm",
@@ -244,4 +246,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

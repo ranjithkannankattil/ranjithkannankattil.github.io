@@ -239,9 +239,7 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -467,9 +465,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/c7wmzug90rhvv"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "biblia-husema",
@@ -492,7 +488,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      32
+      128
     ]
   },
   {
@@ -646,7 +642,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/hg18dkfn1v8uv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-maria",
@@ -655,7 +654,10 @@ window.STATIONS = [
     "streams": [
       "https://dreamsiteradiocp2.com/proxy/rmtanzania2?mp=%2Fstream%3Fver%3D679444"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      32
+    ]
   },
   {
     "id": "radio-daima",
@@ -664,7 +666,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiojar.com/gdd5qhmrg48uv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "e-fm-radio",
+    "name": "E-FM Radio",
+    "category": "music",
+    "streams": [
+      "https://efmradio-atunwadigital.streamguys1.com/efmradio"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "tbc-taifa",
+    "name": "TBC Taifa",
+    "category": "music",
+    "streams": [
+      "https://a4.asurahosting.com:8210/radio.mp3"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "free-nature-radio",
+    "name": "Free Nature Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/9ougf5vnqyhvv"
+    ],
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

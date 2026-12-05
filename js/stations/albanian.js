@@ -138,9 +138,7 @@ window.STATIONS = [
     "streams": [
       "https://broadcast.shoutcheap.com/proxy/alban/stream"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-maria-albania-programi-per-amerike",
@@ -294,9 +292,7 @@ window.STATIONS = [
     "streams": [
       "https://radios.albaniadigitalradio.al/albanialoveradio"
     ],
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "radio-lushnja",
@@ -484,7 +480,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -495,9 +491,7 @@ window.STATIONS = [
       "https://radios.albaniadigitalradio.al/albaniaradiodj"
     ],
     "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-popullore",
@@ -705,7 +699,9 @@ window.STATIONS = [
       "https://streams.radiomast.io/346318d3-5312-4a69-8f80-64d75640fd35"
     ],
     "added": "2026-11-13",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-helix-104-4-fm",
@@ -864,4 +860,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

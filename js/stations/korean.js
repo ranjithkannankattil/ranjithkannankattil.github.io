@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      144
+      142
     ]
   },
   {
@@ -52,6 +52,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mediaworks.dema.mil.kr/live_edge/audio.sdp/playlist.m3u8"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -72,7 +75,9 @@ window.STATIONS = [
     "streams": [
       "https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "24",
@@ -351,7 +356,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1145
+      1165
     ]
   },
   {
@@ -364,7 +369,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1290
+      1245
     ]
   },
   {
@@ -377,7 +382,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1152
+      1151
     ]
   },
   {
@@ -414,7 +419,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1154
+      1144
     ]
   },
   {
@@ -427,8 +432,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4406
-    ]
+      4445
+    ],
+    "offline": true
   },
   {
     "id": "96-kool-fm",
@@ -627,7 +633,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1157
+      1145
     ]
   },
   {
@@ -640,7 +646,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1110
+      1150
     ]
   },
   {
@@ -662,7 +668,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1147
+      1149
     ]
   },
   {
@@ -825,7 +831,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2229
+      2252
     ]
   },
   {
@@ -839,6 +845,15 @@ window.STATIONS = [
     "br": [
       414
     ]
+  },
+  {
+    "id": "98-4-verthi-news-seoul",
+    "name": "98.4 베르디 뉴스 - VERTHI News Seoul",
+    "category": "news",
+    "streams": [
+      "https://radio.verthi.me/stream/kr-news.aac"
+    ],
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

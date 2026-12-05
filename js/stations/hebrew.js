@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      80
+      96
     ]
   },
   {
@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      147
+      145
     ]
   },
   {
@@ -570,7 +570,10 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      32
+    ]
   },
   {
     "id": "kol-radio",
@@ -713,7 +716,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      24
+      96
     ]
   },
   {
@@ -819,7 +822,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/1036kh"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-mahut-hahaim",
@@ -828,7 +834,10 @@ window.STATIONS = [
     "streams": [
       "https://eol-live.cdnwiz.com/eol/eolsite/icecast.audio"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      187
+    ]
   },
   {
     "id": "radio-mania",
@@ -837,7 +846,37 @@ window.STATIONS = [
     "streams": [
       "https://cast.ereznet.co.il/radio/8030/radio.mp3"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-dudi-fm",
+    "name": "Radio Dudi FM",
+    "category": "music",
+    "streams": [
+      "https://live.ecast.co.il/stream/dudifm"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-har-carmel",
+    "name": "Radio Har Carmel",
+    "category": "music",
+    "streams": [
+      "https://15113.live.streamtheworld.com:443/SAM04AAC608_SC"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-hevrati-harishon",
+    "name": "Radio Hevrati HaRishon",
+    "category": "music",
+    "streams": [
+      "https://live.ecast.co.il/stream/hevrati"
+    ],
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

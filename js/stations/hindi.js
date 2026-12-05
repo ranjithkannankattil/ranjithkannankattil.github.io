@@ -120,7 +120,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
     ],
     "br": [
-      94
+      93
     ]
   },
   {
@@ -699,7 +699,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -889,7 +889,10 @@ window.STATIONS = [
     "streams": [
       "https://ice6.securenetsystems.net/INTRADIO?type=.mp3"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      32
+    ]
   },
   {
     "id": "hits-fm-91-2",
@@ -960,7 +963,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1724,7 +1727,10 @@ window.STATIONS = [
     "streams": [
       "https://ice66.securenetsystems.net/TAJ"
     ],
-    "added": "2026-11-09"
+    "added": "2026-11-09",
+    "br": [
+      32
+    ]
   },
   {
     "id": "hindvani-fm",
@@ -1760,4 +1766,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

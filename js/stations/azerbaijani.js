@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4380
+      4370
     ]
   },
   {
@@ -229,7 +229,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2011
+      2388
     ]
   },
   {
@@ -300,7 +300,9 @@ window.STATIONS = [
       "https://stream.surfernetwork.com/rxzd8t0l1ivvv"
     ],
     "added": "2026-11-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "day-az-radio",
@@ -408,4 +410,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

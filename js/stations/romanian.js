@@ -71,7 +71,9 @@ window.STATIONS = [
     "streams": [
       "https://astreaming.edi.ro:8443/EuropaFM_aac"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "magic-party-mix",
@@ -536,7 +538,10 @@ window.STATIONS = [
     "streams": [
       "https://asculta.muzicaok.de:8002/stream"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-liberty-muzica-romaneasca-bucurest",
@@ -1755,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

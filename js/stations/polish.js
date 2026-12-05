@@ -552,7 +552,8 @@ window.STATIONS = [
       "https://pc.costa-server.info.pl:11020/listen/costas_ambient_radio/radio.mp3"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radioparty-pl-vocal-trance",
@@ -1114,9 +1115,7 @@ window.STATIONS = [
       "https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-misiek",
@@ -1223,7 +1222,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1764,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

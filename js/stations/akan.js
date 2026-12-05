@@ -66,9 +66,7 @@ window.STATIONS = [
     "streams": [
       "https://sunny-radio-server.cloud-ip.cc/radio/sunnyradio?t=1782488511159"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "agoo-96-9-fm",
@@ -387,7 +385,9 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/happyfm989accra"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "cape-fm",
@@ -649,4 +649,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

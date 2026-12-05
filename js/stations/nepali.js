@@ -75,7 +75,8 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10996/;stream.nsv&type=mp3&volume=60"
     ],
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "universal-health-radio",
@@ -171,7 +172,9 @@ window.STATIONS = [
       "https://stream.hamropatro.com/8112"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-harpal-90-9-mhz",
@@ -258,4 +261,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

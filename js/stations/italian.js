@@ -175,9 +175,7 @@ window.STATIONS = [
     "streams": [
       "https://onair.armisa.it/listen/armisa/radio.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "virgin-radio-classic-rock",
@@ -645,7 +643,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      88
     ]
   },
   {
@@ -1764,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

@@ -40,6 +40,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cdn-edge.iiptvcdn.com/radio_edge/45d4-d521-cbfc-d686-0123/playlist.m3u8"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -246,7 +249,7 @@ window.STATIONS = [
       "https://radio10.plathong.net/7590/;stream.mp3"
     ],
     "br": [
-      192
+      185
     ]
   },
   {
@@ -394,7 +397,9 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -691,7 +696,10 @@ window.STATIONS = [
     "streams": [
       "https://radio9.plathong.net/7264/stream.mp3"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
   },
   {
     "id": "sunshine-radio",
@@ -700,7 +708,10 @@ window.STATIONS = [
     "streams": [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8030"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "thai-muslim-radio",
@@ -709,7 +720,10 @@ window.STATIONS = [
     "streams": [
       "https://radio12.plathong.net/7234/stream.mp3"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

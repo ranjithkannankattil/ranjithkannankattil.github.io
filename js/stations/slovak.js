@@ -251,9 +251,7 @@ window.STATIONS = [
     "streams": [
       "https://online.radiokiks.sk:8000/kiks_big90s.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "fun-radio-chill",
@@ -738,7 +736,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -910,4 +908,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

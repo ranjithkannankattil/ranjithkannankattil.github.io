@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "badrock-hard-heavy",
@@ -135,7 +133,7 @@ window.STATIONS = [
       "https://a12.asurahosting.com/listen/darik_radio/radio.mp3"
     ],
     "br": [
-      320
+      192
     ]
   },
   {
@@ -691,7 +689,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      71
+      70
     ]
   },
   {
@@ -1244,7 +1242,10 @@ window.STATIONS = [
     "streams": [
       "https://streamer.atlantis.bg:8443/fresh"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-maxx-fm-bulgaria",
@@ -1253,7 +1254,10 @@ window.STATIONS = [
     "streams": [
       "https://play.radiomaxxfm.com/maxx-lo"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-nova-101-7",
@@ -1262,7 +1266,10 @@ window.STATIONS = [
     "streams": [
       "https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      48
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

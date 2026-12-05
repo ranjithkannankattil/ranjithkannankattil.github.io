@@ -55,9 +55,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/20500172/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-5",
@@ -237,7 +235,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/20500215/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-17",
@@ -423,10 +423,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/270/64k.mp3"
     ],
-    "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "50",
@@ -513,10 +510,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/339/64k.mp3"
     ],
-    "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "sdba-classics-94-7-shanghai",
@@ -526,9 +520,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/267/64k.mp3?listening-from-radio-garden=1696445196"
     ],
     "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "ma",
@@ -627,8 +619,7 @@ window.STATIONS = [
     "streams": [
       "https://live.fm891.net/192k.aac"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "station-31",
@@ -668,9 +659,7 @@ window.STATIONS = [
       "https://lhttp.qtfm.cn/live/1260/64k.mp3"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "fm103-7",
@@ -722,9 +711,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/5021912/64k.mp3"
     ],
     "added": "2026-10-28",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "needs-radio",
@@ -1072,10 +1059,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/20071/64k.mp3"
     ],
-    "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "station-43",
@@ -1121,9 +1105,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/267/64k.mp3"
     ],
     "added": "2026-11-03",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "hi-fi-radio",
@@ -1180,10 +1162,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/4847/64k.mp3"
     ],
-    "added": "2026-11-04",
-    "br": [
-      64
-    ]
+    "added": "2026-11-04"
   },
   {
     "id": "station-49",
@@ -1192,7 +1171,8 @@ window.STATIONS = [
     "streams": [
       "https://play-radio-stream3.hndt.com/now/yorSd1X2/chunklist.m3u8"
     ],
-    "added": "2026-11-04"
+    "added": "2026-11-04",
+    "offline": true
   },
   {
     "id": "fred-film-radio",
@@ -1250,9 +1230,7 @@ window.STATIONS = [
       "https://stream4.rcast.net/71937/#?.mp3"
     ],
     "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "station-50",
@@ -1262,9 +1240,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/1270/64k.mp3"
     ],
     "added": "2026-11-05",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "neuro-21-station",
@@ -1430,9 +1406,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/273/64k.mp3"
     ],
     "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "fm89-9",
@@ -1441,10 +1415,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/275/64k.mp3"
     ],
-    "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "added": "2026-11-07"
   },
   {
     "id": "my-fm",
@@ -1600,4 +1571,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

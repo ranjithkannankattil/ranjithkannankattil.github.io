@@ -86,7 +86,9 @@ window.STATIONS = [
     "streams": [
       "https://icast.connectmedia.hu/5401/live.mp3"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "danubius",
@@ -282,7 +284,9 @@ window.STATIONS = [
     "streams": [
       "https://icast.connectmedia.hu/5115/live.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-1-sopron",
@@ -291,7 +295,9 @@ window.STATIONS = [
     "streams": [
       "https://icast.connectmedia.hu/5015/live.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-47",
@@ -322,7 +328,9 @@ window.STATIONS = [
     "streams": [
       "https://icast.connectmedia.hu/5232/live.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "best-fm-budapest",
@@ -688,9 +696,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/6vc4ddpr3ehvv"
     ],
     "added": "2026-10-26",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "eurodisco80-radio",
@@ -737,7 +743,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      192
+      256
     ]
   },
   {
@@ -1060,7 +1066,9 @@ window.STATIONS = [
       "https://icast.connectmedia.hu/5128/live.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "best-fm-szekesfehervar",
@@ -1070,7 +1078,9 @@ window.STATIONS = [
       "https://icast.connectmedia.hu/5113/live.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "clubflashh-radio",
@@ -1116,7 +1126,9 @@ window.STATIONS = [
       "https://icast.connectmedia.hu/5112/live.mp3/;"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "lahmacun-radio",
@@ -1246,7 +1258,9 @@ window.STATIONS = [
       "https://icast.connectmedia.hu/5111/live.mp3/;"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "wksu-hd4-news-more",
@@ -1268,7 +1282,9 @@ window.STATIONS = [
       "https://icast.connectmedia.hu/5116/live.mp3/;"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-gaga-csikszek",
@@ -1515,7 +1531,9 @@ window.STATIONS = [
       "https://icast.connectmedia.hu/5216/live.mp3"
     ],
     "added": "2026-11-20",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "groove-cafe",
@@ -1734,4 +1752,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

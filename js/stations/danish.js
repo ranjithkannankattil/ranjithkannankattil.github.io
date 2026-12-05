@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -723,7 +723,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -735,7 +735,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -747,7 +747,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -759,7 +759,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -771,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -831,7 +831,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -903,7 +903,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -937,7 +937,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/radio100-premium_96.aac"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      95
+    ]
   },
   {
     "id": "radio-soft",
@@ -946,7 +949,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/radiosoft_dk_mp3"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-10fm",
@@ -955,7 +961,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.radio10fm.dk/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "radio-silkeborg",
+    "name": "Radio Silkeborg",
+    "category": "music",
+    "streams": [
+      "https://radioserver.dk/silkeborg"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "dansktop-favoritter",
+    "name": "Dansktop Favoritter",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/RP38_premium_96.aac"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "radio-flde",
+    "name": "Radio Fløde",
+    "category": "music",
+    "streams": [
+      "https://radio2.digidi.net/listen/radio_flode/radio.mp3"
+    ],
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

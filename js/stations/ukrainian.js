@@ -328,9 +328,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/newshanson_main_public_mp3_hq"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radivo",
@@ -1739,7 +1737,10 @@ window.STATIONS = [
     "streams": [
       "https://listen7.myradio24.com/radiometal"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-felichita",
@@ -1748,7 +1749,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/sb0v1ne2w7zuv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-kmusic-megahit",
@@ -1757,7 +1761,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/znxobui4izduv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

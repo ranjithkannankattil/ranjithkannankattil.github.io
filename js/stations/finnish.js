@@ -282,9 +282,7 @@ window.STATIONS = [
     "streams": [
       "https://kesaseuraradio.out.airtime.pro/kesaseuraradio_b"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "kerhoradio",
@@ -750,4 +748,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

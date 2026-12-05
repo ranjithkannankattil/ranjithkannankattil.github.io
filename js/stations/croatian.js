@@ -628,7 +628,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      80
+      96
     ]
   },
   {
@@ -982,7 +982,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      128
+      170
     ]
   },
   {
@@ -1209,7 +1209,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-deejay",
@@ -1290,7 +1292,10 @@ window.STATIONS = [
     "streams": [
       "https://sonicpanel.vmakerhost.com/8027/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      52
+    ]
   },
   {
     "id": "radio-dee",
@@ -1299,7 +1304,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/7wbvyq20qg0uv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-gospic",
@@ -1308,7 +1316,10 @@ window.STATIONS = [
     "streams": [
       "https://sonic.brzioblak.eu/8002/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";

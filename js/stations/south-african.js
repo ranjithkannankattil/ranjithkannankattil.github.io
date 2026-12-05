@@ -245,7 +245,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -267,7 +267,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/sact73uquzzuv"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "vibe-fm",
@@ -276,7 +279,10 @@ window.STATIONS = [
     "streams": [
       "https://zas3.ndx.co.za:8016/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      48
+    ]
   },
   {
     "id": "bay-fm",
@@ -285,7 +291,35 @@ window.STATIONS = [
     "streams": [
       "https://zas7.ndx.co.za:8032/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "offline": true
+  },
+  {
+    "id": "vuma-fm",
+    "name": "Vuma FM",
+    "category": "music",
+    "streams": [
+      "https://edge.iono.fm/xice/77_medium.aac"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "ofm",
+    "name": "OFM",
+    "category": "music",
+    "streams": [
+      "https://edge.iono.fm/xice/ofm_live_high.aac"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "rmr",
+    "name": "RMR",
+    "category": "music",
+    "streams": [
+      "https://edge.iono.fm/xice/70_medium.aac"
+    ],
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-04T22:10Z";
+window.STATIONS_CHECKED = "2026-12-05T09:02Z";
