@@ -187,6 +187,19 @@ object Rotary {
     fun roundDelta(c: Offset, prev: Offset, now: Offset, minR: Float): Float =
         if ((prev - c).getDistance() < minR / 2 || (now - c).getDistance() < minR / 2) 0f else angleDelta(c, prev, now)
     fun straightDelta(prev: Offset, now: Offset, pxPerDeg: Float) = ((now.x - prev.x) - (now.y - prev.y)) / pxPerDeg
+
+    /** One touch on a knob: waits until the finger has moved [decide] px, then fixes turn-or-swipe for the rest of it,
+     *  counting from where the finger went down (so nothing is lost while it waited). */
+    class Touch(private val c: Offset, private val start: Offset, private val minR: Float, private val pxPerDeg: Float,
+                private val decide: Float, wheel: Boolean = false) {
+        var round: Boolean? = if (wheel) false else null; private set
+        private var last = start
+        fun move(now: Offset): Float {
+            if (round == null) { if ((now - start).getDistance() < decide) return 0f; round = isRound(c, start, now, minR) }
+            val d = if (round == true) roundDelta(c, last, now, minR) else straightDelta(last, now, pxPerDeg)
+            last = now; return d
+        }
+    }
     /** Whole steps in [acc] degrees, and what's left over. */
     fun steps(acc: Float, perStep: Float): Pair<Int, Float> { val n = (acc / perStep).toInt(); return n to (acc - n * perStep) }
 }
@@ -374,14 +387,11 @@ private fun Modifier.knob(wheel: Boolean, perStep: Float, key: String, turn: Mut
     val minR = 14.dp.toPx(); val pxPerDeg = 0.85.dp.toPx()
     val c = Offset(size.width / 2f, size.height / 2f)
     var acc = 0f
-    var start = Offset.Zero
-    var round: Boolean? = null                 // turning round the knob, or a straight swipe: fixed for the whole touch
-    detectDragGestures(onDragStart = { acc = 0f; start = it; round = null },
+    var t: Rotary.Touch? = null                // turning round the knob, or a straight swipe: fixed for the whole touch
+    detectDragGestures(onDragStart = { acc = 0f; t = Rotary.Touch(c, it, minR, pxPerDeg, 10.dp.toPx(), wheel) },
         onDragEnd = { acc = 0f; turn.remove(key) }, onDragCancel = { acc = 0f; turn.remove(key) }) { ch, _ ->
         ch.consume()
-        val r = round ?: (!wheel && Rotary.isRound(c, start, ch.position, minR)).also { round = it }
-        val d = if (r) Rotary.roundDelta(c, ch.previousPosition, ch.position, minR)
-                else Rotary.straightDelta(ch.previousPosition, ch.position, pxPerDeg)
+        val d = t?.move(ch.position) ?: 0f
         acc += d
         val (n, rest) = Rotary.steps(acc, perStep)
         if (n != 0) { onSteps(n); tick() }

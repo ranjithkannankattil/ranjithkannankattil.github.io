@@ -825,15 +825,14 @@ class LogicTest {
             fun at(deg: Double, r: Float) = androidx.compose.ui.geometry.Offset(
                 (100 + r * Math.cos(Math.toRadians(deg))).toFloat(), (100 + r * Math.sin(Math.toRadians(deg))).toFloat())
             val start = at(startDeg.toDouble(), 30f)
-            var prev = start; var round: Boolean? = null; var acc = 0f
+            val t = Rotary.Touch(c, start, 14f, 2f, decide = 26f); var acc = 0f   // 10 dp on a 2.6x phone
             for (k in 1..60) {                       // clockwise (screen), 3° a step, the radius wobbling 22–38 px
                 val p = at(startDeg + 3.0 * k, 30f + (rnd.nextFloat() - 0.5f) * 16f)
-                val r = round ?: Rotary.isRound(c, start, p, 14f).also { round = it }
-                val d = if (r) Rotary.roundDelta(c, prev, p, 14f) else Rotary.straightDelta(prev, p, 2f)
+                val d = t.move(p)
                 assertTrue("from $startDeg° step $k went backwards: $d", d >= 0f)
-                acc += d; prev = p
+                acc += d
             }
-            assertEquals("from $startDeg°", true, round)
+            assertEquals("from $startDeg°", true, t.round)
             assertTrue("turned about 180° from $startDeg°: $acc", acc in 150f..210f)
         }
     }
