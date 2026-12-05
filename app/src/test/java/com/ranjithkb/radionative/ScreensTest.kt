@@ -24,6 +24,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.runtime.mutableStateOf
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -725,6 +726,20 @@ class ScreensTest {
         try { shot("r17c-player-logo", false) { Player(true, song = false) }
             rule.onNodeWithTag("player-logo", useUnmergedTree = true).assertExists()
         } finally { RowLogos.drop("malayalam:radiomalabar") }
+    }
+    // 2.10.2, his report 5 Dec 2026: changing Home's language changed the names but tiles kept the old logos
+    @Test fun r17d_logo_follows_a_new_station_in_the_same_tile() {
+        val b = android.graphics.Bitmap.createBitmap(60, 60, android.graphics.Bitmap.Config.ARGB_8888).apply { eraseColor(0xFF2255AA.toInt()) }
+        RowLogos.put("english:oldstation", b.asImageBitmap())
+        val key = mutableStateOf("english:oldstation"); val name = mutableStateOf("Old Station")
+        try {
+            rule.setContent { StationLogo(key.value, 64, name.value) }
+            rule.waitForIdle()
+            rule.onAllNodesWithText("NS").assertCountEquals(0)
+            key.value = "zz-test:new-station-without-logo"; name.value = "New Station"
+            rule.waitUntil(5_000) { rule.onAllNodesWithText("NS").fetchSemanticsNodes().isNotEmpty() }
+            rule.onNodeWithText("NS").assertExists()               // the new station's letters, not the old logo
+        } finally { RowLogos.drop("english:oldstation") }
     }
     @Test fun r16_tag_sheet_has_the_list_and_a_box_for_your_own() {
         shot("r16-tag-sheet", false) { TagSheet("malayalam:radiomango", "Radio Mango", "malayalam", listOf("Today's hits")) {} }

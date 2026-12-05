@@ -291,7 +291,12 @@ object RowLogos {
 fun StationLogo(key: String, size: Int, name: String = "") {
     val ctx = androidx.compose.ui.platform.LocalContext.current
     // null = still looking; then the logo, or "none"
-    val state by produceState<Any?>(RowLogos.cached(key), key) { if (value == null) value = RowLogos.load(ctx, key) ?: "none" }
+    // A tile can be handed a new station (Home after changing language): always start again from that station's own
+    // logo, never keep the last one's (2.10.2, his report 5 Dec 2026: "names change but logos don't").
+    val state by produceState<Any?>(RowLogos.cached(key), key) {
+        value = RowLogos.cached(key)
+        if (value == null) value = RowLogos.load(ctx, key) ?: "none"
+    }
     Box(Modifier.padding(end = 12.dp).size(size.dp).clip(RoundedCornerShape(10.dp))
         .background(if (state is androidx.compose.ui.graphics.ImageBitmap) Color.White else AccentSoft), contentAlignment = Alignment.Center) {
         when (val v = state) {
@@ -528,7 +533,8 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                                 val logoKey = now.id?.takeIf { "st|" in it }?.substringAfterLast("st|")
                                 val ctx = androidx.compose.ui.platform.LocalContext.current
                                 val logo by produceState<androidx.compose.ui.graphics.ImageBitmap?>(logoKey?.let { RowLogos.cached(it) }, logoKey) {
-                                    value = logoKey?.let { RowLogos.cached(it) ?: RowLogos.load(ctx, it) } }
+                                    value = logoKey?.let { RowLogos.cached(it) }
+                                    if (value == null) value = logoKey?.let { RowLogos.load(ctx, it) } }
                                 val l = logo
                                 if (l != null) Box(Modifier.size((art * (if (band) 0.3f else 0.4f)).dp).clip(RoundedCornerShape(14.dp))
                                     .background(Color.White).testTag("player-logo"), contentAlignment = Alignment.Center) {
