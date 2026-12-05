@@ -1,5 +1,14 @@
 # Radio Velvet: plan for the next update
 
+## Next update after 2.10.1 — his ideas, 5 Dec 2026 (mainly to help older listeners, who won't go into Settings)
+- **Choose the language on first launch**: a first screen on fresh installs, big buttons, Malayalam first (station language;
+  app language follows where we have it: English / Malayalam / Hindi).
+- **Vintage player with VU meters as the default look** (the 1970s hi-fi receiver in Eras.kt has the two VU meters — confirm
+  with him that's the one). New installs only; people who already chose a look keep it.
+- **Player look chooser on the big player screen itself**, not only in Settings.
+- **Show that swiping (and the tuning knob) changes station**: a gentle, creative hint on the player, e.g. the cover nudges
+  sideways once with "Swipe for the next station", and visible ◀ ▶ arrows on the player for people who don't swipe.
+
 ## Next version after 2.9.0 (his call, 21 Nov 2026): **fluid UI**
 He wants the next app version to be about a fluid UI: smooth, natural movement everywhere (screen changes, lists,
 the player opening and closing, tabs, sheets), no jumps or sudden redraws. Ask him for the moments that feel stiff
