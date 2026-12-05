@@ -1,0 +1,20 @@
+name: Mark a release as "latest"
+# By hand. Old downloaded Radio apps (2.0–2.8) fetch releases/latest/download/Radio.apk, so "latest" must stay the
+# 2.9.0 APK release (radio-app-v2.9.0); it updates them to 2.9.0, which shows the "Get it from Google Play" note.
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag"
+        default: "radio-app-v2.9.0"
+permissions:
+  contents: write
+jobs:
+  latest:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release edit "${{ inputs.tag }}" --repo "$GITHUB_REPOSITORY" --latest
+          gh release view --repo "$GITHUB_REPOSITORY" --json tagName,assets -q '"latest is now " + .tagName + " with " + ([.assets[].name]|join(","))'
