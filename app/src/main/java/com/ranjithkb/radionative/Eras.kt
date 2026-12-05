@@ -7,6 +7,9 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectDragGestures
+import kotlinx.coroutines.withTimeoutOrNull
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.Text
@@ -170,6 +173,20 @@ object Rotary {
         val across = u.x * v.y - u.y * v.x; val along = u.x * v.x + u.y * v.y
         return if (kotlin.math.abs(across) >= kotlin.math.abs(along)) angleDelta(c, prev, now) else straight
     }
+    /**
+     * Turning or swiping, decided ONCE per touch from where the finger started and its first real movement (2.10.2: he
+     * found the knob "switches back and forth": each wobble was judged on its own, and a wobble that looked like a straight
+     * swipe counted the other way on half the knob). [start] is where the finger went down.
+     */
+    fun isRound(c: Offset, start: Offset, now: Offset, minR: Float): Boolean {
+        if ((start - c).getDistance() < minR) return false
+        val u = (start - c) / (start - c).getDistance(); val v = now - start
+        return kotlin.math.abs(u.x * v.y - u.y * v.x) >= kotlin.math.abs(u.x * v.x + u.y * v.y)
+    }
+    /** One movement while the touch is a turn: always the angle round the centre; right over the centre counts nothing. */
+    fun roundDelta(c: Offset, prev: Offset, now: Offset, minR: Float): Float =
+        if ((prev - c).getDistance() < minR / 2 || (now - c).getDistance() < minR / 2) 0f else angleDelta(c, prev, now)
+    fun straightDelta(prev: Offset, now: Offset, pxPerDeg: Float) = ((now.x - prev.x) - (now.y - prev.y)) / pxPerDeg
     /** Whole steps in [acc] degrees, and what's left over. */
     fun steps(acc: Float, perStep: Float): Pair<Int, Float> { val n = (acc / perStep).toInt(); return n to (acc - n * perStep) }
 }
@@ -290,18 +307,18 @@ fun EraRadio(era: Eras.Era, now: NowState, c: androidx.media3.session.MediaContr
                     Ctl.PLAY -> m.clickable(onClickLabel = name) { c?.let { it.prepare(); it.play() } }.semantics { contentDescription = name; role = Role.Button }
                     Ctl.STOP -> m.clickable(onClickLabel = name) { c?.pause() }.semantics { contentDescription = name; role = Role.Button }
                     Ctl.TUNE -> m.knob(z.wheel, 40f, "TUNE", turn, ::tick, restartOn = c) { n -> repeat(abs(n)) { if (n > 0) c?.nextStation() else c?.prevStation() } }
-                        .pointerInput(c) { detectTapGestures { o -> when (side(o.x, size.width)) { 1 -> c?.nextStation(); -1 -> c?.prevStation() } } }
+                        .knobTap(c) { when (it) { 1 -> c?.nextStation(); -1 -> c?.prevStation() } }
                         .semantics { contentDescription = Lang.tr("Tuning knob: turn or tap the right side for the next station, the left side for the previous")
                             customActions = listOf(CustomAccessibilityAction("Next station") { c?.nextStation(); true },
                                 CustomAccessibilityAction("Previous station") { c?.prevStation(); true }) }
                     Ctl.VOLUME -> m.knob(z.wheel, (270f / max).coerceIn(10f, 30f), "VOLUME", turn, ::tick) { n -> setVol(vol + n) }
-                        .pointerInput(Unit) { detectTapGestures { o -> val d = side(o.x, size.width); if (d != 0) setVol(vol + d) } }
+                        .knobTap(Unit) { d -> if (d != 0) setVol(vol + d) }
                         .semantics { contentDescription = Lang.tr("Volume knob"); stateDescription = "${vol * 100 / max} percent"
                             customActions = listOf(CustomAccessibilityAction("Louder") { setVol(vol + 1); true },
                                 CustomAccessibilityAction("Quieter") { setVol(vol - 1); true }) }
                     else -> { val i = bandOf(z.ctl)
                         m.knob(z.wheel, 11f, z.ctl.name, turn, ::tick) { n -> setBand(i, bands[i] + n) }
-                            .pointerInput(Unit) { detectTapGestures { o -> val d = side(o.x, size.width); if (d != 0) setBand(i, bands[i] + 2 * d) } }
+                            .knobTap(i) { d -> if (d != 0) setBand(i, bands[i] + 2 * d) }
                             .semantics { contentDescription = "$name knob"; stateDescription = "%+d dB".format(bands[i])
                                 customActions = listOf(CustomAccessibilityAction("More $name") { setBand(i, bands[i] + 2); true },
                                     CustomAccessibilityAction("Less $name") { setBand(i, bands[i] - 2); true }) } }
@@ -328,6 +345,28 @@ fun EraRadio(era: Eras.Era, now: NowState, c: androidx.media3.session.MediaContr
  *  so a finger that only rests or wobbles on the knob changes nothing. */
 internal fun side(x: Float, width: Int): Int = when { x > width * 2f / 3f -> 1; x < width / 3f -> -1; else -> 0 }
 
+/** A real tap on a knob's side: short, and the finger stayed within 4 dp (a slow little turn is not a tap). 2.10.2 */
+internal fun Modifier.knobTap(key: Any?, onSide: (Int) -> Unit) = pointerInput(key) {
+    awaitEachGesture {
+        val down = awaitFirstDown(requireUnconsumed = false)
+        var moved = false
+        val up = withTimeoutOrNull(400L) {
+            var res: androidx.compose.ui.input.pointer.PointerInputChange? = null
+            var going = true
+            while (going) {
+                val ch = awaitPointerEvent().changes.firstOrNull { it.id == down.id }
+                if (ch == null) going = false
+                else {
+                    if ((ch.position - down.position).getDistance() > 4.dp.toPx()) moved = true
+                    if (!ch.pressed) { res = ch; going = false }
+                }
+            }
+            res
+        }
+        if (up != null && !moved && !up.isConsumed) onSide(side(up.position.x, size.width))
+    }
+}
+
 /** Turning gesture for a knob: [perStep] degrees per step; [onSteps] gets whole steps (+ clockwise); the part-way turn is drawn. */
 private fun Modifier.knob(wheel: Boolean, perStep: Float, key: String, turn: MutableMap<String, Float>, tick: () -> Unit,
                           restartOn: Any? = null, onSteps: (Int) -> Unit) = pointerInput(key, perStep, wheel, restartOn) {
@@ -335,9 +374,14 @@ private fun Modifier.knob(wheel: Boolean, perStep: Float, key: String, turn: Mut
     val minR = 14.dp.toPx(); val pxPerDeg = 0.85.dp.toPx()
     val c = Offset(size.width / 2f, size.height / 2f)
     var acc = 0f
-    detectDragGestures(onDragStart = { acc = 0f }, onDragEnd = { acc = 0f; turn.remove(key) }, onDragCancel = { acc = 0f; turn.remove(key) }) { ch, _ ->
+    var start = Offset.Zero
+    var round: Boolean? = null                 // turning round the knob, or a straight swipe: fixed for the whole touch
+    detectDragGestures(onDragStart = { acc = 0f; start = it; round = null },
+        onDragEnd = { acc = 0f; turn.remove(key) }, onDragCancel = { acc = 0f; turn.remove(key) }) { ch, _ ->
         ch.consume()
-        val d = Rotary.turn(c, ch.previousPosition, ch.position, minR, pxPerDeg, wheel)
+        val r = round ?: (!wheel && Rotary.isRound(c, start, ch.position, minR)).also { round = it }
+        val d = if (r) Rotary.roundDelta(c, ch.previousPosition, ch.position, minR)
+                else Rotary.straightDelta(ch.previousPosition, ch.position, pxPerDeg)
         acc += d
         val (n, rest) = Rotary.steps(acc, perStep)
         if (n != 0) { onSteps(n); tick() }

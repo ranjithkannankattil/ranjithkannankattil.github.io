@@ -816,4 +816,31 @@ class LogicTest {
         assertEquals(1f, SoftReturn.level(SoftReturn.STEPS), 0.0001f)
         for (i in 1 until SoftReturn.STEPS) assertTrue(SoftReturn.level(i) < SoftReturn.level(i + 1))
     }
+
+    // 2.10.2, his report 5 Dec 2026: "knob turning switches back and forth sometimes"
+    @Test fun knob_turn_never_goes_backwards_with_a_wobbly_finger() {
+        val c = androidx.compose.ui.geometry.Offset(100f, 100f)
+        val rnd = java.util.Random(7)
+        for (startDeg in listOf(0, 90, 180, 270)) {
+            fun at(deg: Double, r: Float) = androidx.compose.ui.geometry.Offset(
+                (100 + r * Math.cos(Math.toRadians(deg))).toFloat(), (100 + r * Math.sin(Math.toRadians(deg))).toFloat())
+            val start = at(startDeg.toDouble(), 30f)
+            var prev = start; var round: Boolean? = null; var acc = 0f
+            for (k in 1..60) {                       // clockwise (screen), 3° a step, the radius wobbling 22–38 px
+                val p = at(startDeg + 3.0 * k, 30f + (rnd.nextFloat() - 0.5f) * 16f)
+                val r = round ?: Rotary.isRound(c, start, p, 14f).also { round = it }
+                val d = if (r) Rotary.roundDelta(c, prev, p, 14f) else Rotary.straightDelta(prev, p, 2f)
+                assertTrue("from $startDeg° step $k went backwards: $d", d >= 0f)
+                acc += d; prev = p
+            }
+            assertEquals("from $startDeg°", true, round)
+            assertTrue("turned about 180° from $startDeg°: $acc", acc in 150f..210f)
+        }
+    }
+    @Test fun knob_straight_swipe_stays_a_swipe() {
+        val c = androidx.compose.ui.geometry.Offset(100f, 100f)
+        val start = androidx.compose.ui.geometry.Offset(60f, 100f)        // left of centre, swiping right through it
+        assertFalse(Rotary.isRound(c, start, androidx.compose.ui.geometry.Offset(70f, 101f), 14f))
+        assertTrue(Rotary.straightDelta(start, androidx.compose.ui.geometry.Offset(70f, 100f), 2f) > 0f)
+    }
 }
