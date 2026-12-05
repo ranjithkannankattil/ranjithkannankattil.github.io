@@ -18,6 +18,13 @@ def probe(url):
                 r.read(mi); n = r.read(1)[0] * 16
                 meta = r.read(n).rstrip(b"\0").decode("utf-8", "replace") if n else "(no title this moment)"
                 print("  now playing:", meta)
+            elif "html" in (h.get("content-type") or "").lower():     # a station page: list the stream-like links in it
+                import re
+                page = r.read(800_000).decode("utf-8", "replace")
+                links = sorted(set(re.findall(r"""https?://[^\s"'<>()]+""", page)))
+                hits = [l for l in links if re.search(r"stream|listen|/live|\.m3u8|\.mp3|\.aac|:\d{4}|openstream|fastcast|radio\.co|zeno|shoutcast|icecast|audio", l, re.I)
+                        and not re.search(r"\.(png|jpe?g|webp|svg|css|js|ico)(\?|$)|facebook|twitter|instagram|google|youtube|whatsapp", l, re.I)]
+                print("  stream-like links on the page:"); [print("   ", l) for l in hits[:40]]
             elif "mpegurl" in (h.get("content-type") or "").lower():
                 print("  playlist:", r.read(600).decode("utf-8", "replace").replace("\n", " | ")[:600])
     except Exception as e:
