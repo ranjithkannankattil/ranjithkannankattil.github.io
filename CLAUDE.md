@@ -154,6 +154,11 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   touch (`Rotary.Touch`); Dev sign-in returns to the Dev app (`&app=dev` on auth-app.html). TV listing pictures:
   R2 `radio/play/tv-2.10.2/` (run "Play store screenshots" with that name). Fire TV Downloader code for the Dev build:
   4883941 (aftv.news, points at the velvet-dev APK).
+- **2.10.3** (sent to Google 6 Dec 2026, replacing 2.10.2 in review): Google Play in-app update (`PlayUpdate`, play flavour
+  `Update.kt` with app-update-ktx; web flavour stub): Google's sheet offers a newer version at most once every 2 days per
+  version, it downloads in the background, then a bar "A new version is ready · Later · Restart". Also optimised resource
+  shrinking (gradle.properties) and no android:statusBarColor in the theme (Play Console's R8 / edge-to-edge notes).
+  The 1.15% crash rate in Play Console is one 2.9.0 crash (casting ending → switchTo), already fixed in 2.10.
 - **Android TV** (on `radio-native-dev`, not released yet): `TvActivity.kt` (rows of stations for the remote, big player, always dark),
   its own LEANBACK launcher entry and banner. `tv-test.yml` drives it on an Android TV emulator (screenshots + video to branch
   `velvet-tv-results`). Play Console: Android TV form factor added by him 20 Nov 2026; TV screenshots + 1280×720 banner are on R2 at
