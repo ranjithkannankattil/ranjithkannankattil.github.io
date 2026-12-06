@@ -842,4 +842,13 @@ class LogicTest {
         assertFalse(Rotary.isRound(c, start, androidx.compose.ui.geometry.Offset(70f, 101f), 14f))
         assertTrue(Rotary.straightDelta(start, androidx.compose.ui.geometry.Offset(70f, 100f), 2f) > 0f)
     }
+
+    // 2.10.2, his ask 6 Dec 2026: swiping the app away should close the radio
+    @Test fun swiping_away_closes_the_radio_except_in_the_car_casting_or_an_alarm() {
+        assertFalse(SwipeAway.keepPlaying(playing = true, inCar = false, casting = false, alarm = false))
+        assertTrue(SwipeAway.keepPlaying(playing = true, inCar = true, casting = false, alarm = false))
+        assertTrue(SwipeAway.keepPlaying(playing = true, inCar = false, casting = true, alarm = false))
+        assertTrue(SwipeAway.keepPlaying(playing = true, inCar = false, casting = false, alarm = true))
+        assertFalse(SwipeAway.keepPlaying(playing = false, inCar = true, casting = false, alarm = false))
+    }
 }

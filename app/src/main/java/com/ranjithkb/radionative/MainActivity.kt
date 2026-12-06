@@ -121,6 +121,10 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // On a TV (Fire TV, Google TV) the phone screens can't be used with a remote: always open the TV app instead.
+        // Fire TV's Downloader "Open" button and some launchers start this phone screen (his report, 6 Dec 2026). 2.10.2
+        if (isTv(this)) { startActivity(android.content.Intent(this, TvActivity::class.java)
+            .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)); finish(); return }
         freshLaunch = savedInstanceState == null
         enableEdgeToEdge()
         if (Build.VERSION.SDK_INT >= 33) requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 1)
@@ -1288,4 +1292,13 @@ fun ListEmpty(loading: Boolean, retry: () -> Unit) {
             OutlinedButton(retry, Modifier.padding(top = 14.dp).heightIn(min = 48.dp)) { Text(t("Try again")) }
         }
     }
+}
+
+/** A television: Android TV / Google TV (leanback), Fire TV, or anything that reports TV mode. */
+fun isTv(ctx: android.content.Context): Boolean {
+    val pm = ctx.packageManager
+    return pm.hasSystemFeature(android.content.pm.PackageManager.FEATURE_LEANBACK) ||
+        pm.hasSystemFeature("amazon.hardware.fire_tv") ||
+        (ctx.getSystemService(android.content.Context.UI_MODE_SERVICE) as? android.app.UiModeManager)?.currentModeType ==
+            android.content.res.Configuration.UI_MODE_TYPE_TELEVISION
 }

@@ -33,6 +33,9 @@ key DPAD_LEFT 0.3; key DPAD_LEFT 0.3; adb shell input keyevent DPAD_CENTER DPAD_
 key BACK 3; shot 10-back-to-rows      # the card it played from is the one lit
 key BACK 4; adb shell dumpsys media_session > $OUT/media-session-after-exit.txt; shot 10b-after-back-exit   # radio stopped, app closed
 adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.LEANBACK_LAUNCHER -n $PKG/com.ranjithkb.radionative.TvActivity; sleep 8
+# 2.10.2: opening the phone screen on a TV (Fire TV's Downloader "Open" does this) must land in the TV app
+adb shell am start -W -n $PKG/com.ranjithkb.radionative.MainActivity; sleep 8; shot 10c-phone-screen-opens-tv-app
+adb shell dumpsys activity activities | grep -E "topResumedActivity|mResumedActivity" > $OUT/after-phone-screen.txt
 key HOME 6; shot 11-tv-home-screen
 adb shell am start -a android.settings.APPLICATION_SETTINGS >/dev/null 2>&1; sleep 1; key HOME 2
 adb shell am start -n com.google.android.tvlauncher/.appsview.AppsViewActivity >/dev/null 2>&1 || true; sleep 6; shot 12-tv-apps

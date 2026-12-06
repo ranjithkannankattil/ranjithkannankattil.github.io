@@ -815,9 +815,17 @@ class PlaybackService : MediaLibraryService() {
 
     // App swiped away: if the radio is paused (or nothing is loaded) close fully, so the notification goes too
     // (some phones, e.g. Samsung Galaxy A14, otherwise keep it). While playing, it carries on as before.
+    // Swiping the app away from recent apps closes the radio (his ask, 6 Dec 2026: "it doesn't close if I swipe it
+    // away"). It keeps playing only where there's no app screen to swipe: in the car (Android Auto), while casting to a
+    // speaker or TV, or while an alarm rings.
     override fun onTaskRemoved(rootIntent: android.content.Intent?) {
         val p = session.player
-        if (!p.playWhenReady || p.mediaItemCount == 0) { p.stop(); stopSelf() }
+        val inCar = carType == androidx.car.app.connection.CarConnection.CONNECTION_TYPE_PROJECTION
+        val casting = castPlayer != null && p === castPlayer
+        if (!SwipeAway.keepPlaying(p.playWhenReady && p.mediaItemCount > 0, inCar, casting, ringing)) {
+            PlayLog.note(this, "app swiped away: radio closed")
+            giveUpReconnect(); p.stop(); p.clearMediaItems(); stopSelf()
+        }
     }
 
     override fun onDestroy() {
@@ -839,4 +847,9 @@ object SoftReturn {
     const val STEPS = 10
     const val STEP_MS = 100L
     fun level(step: Int): Float { val x = (step.toFloat() / STEPS).coerceIn(0f, 1f); return x * x }
+}
+
+/** Whether swiping the app away leaves the radio playing (pure, for the logic tests). 2.10.2 */
+object SwipeAway {
+    fun keepPlaying(playing: Boolean, inCar: Boolean, casting: Boolean, alarm: Boolean) = playing && (inCar || casting || alarm)
 }
