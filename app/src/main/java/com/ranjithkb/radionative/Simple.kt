@@ -105,8 +105,13 @@ fun SimpleHome(now: NowState, c: MediaController?, mine: List<Station>, play: (L
             // what's playing, with the big buttons (the radio's own velvet, like the app's other dark cards)
             Column(Modifier.fillMaxWidth().padding(top = 8.dp).clip(RoundedCornerShape(28.dp)).background(Color(0xFF2A1424))
                 .padding(horizontal = 18.dp, vertical = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                Box(Modifier.size(116.dp).clip(RoundedCornerShape(22.dp)).background(Color.White), contentAlignment = Alignment.Center) {
-                    StationLogo(nowKey, 96, station) }
+                // the 1970s hi-fi receiver with its moving VU meters (his choice for Simple mode, 6 Dec 2026); its Tuning knob
+                // changes station and its volume knob the phone's volume, just as in the full player
+                val era = Eras.byId("receiver")!!
+                BoxWithConstraints(Modifier.fillMaxWidth()) {
+                    val w = maxWidth.value; val h = w * era.h / era.w
+                    Box(Modifier.size(w.dp, h.dp).testTag("simple-radio")) { EraRadio(era, now, c, Modifier.fillMaxSize()) }
+                }
                 Text(if (now.playing || now.buffering) t("NOW PLAYING") else t("PAUSED"), fontSize = 15.sp, letterSpacing = 2.sp,
                     color = GoldC, modifier = Modifier.padding(top = 12.dp))
                 Text(station, fontSize = 30.sp, lineHeight = 34.sp, color = Color.White, textAlign = TextAlign.Center, maxLines = 2,

@@ -582,7 +582,8 @@ fun App(c: MediaController?) {
     }
     if (welcome) {
         WelcomeFlow(cols, homeCol, newInstall, onMoreLanguages = { welcomeLang = it }) { col, look, simple ->
-            colId = col; homeCol = col; Theme.look = look; Theme.simple = simple; if (simple) Theme.text = maxOf(Theme.text, 1)
+            colId = col; homeCol = col; Theme.look = if (simple) "receiver" else look; Theme.simple = simple
+            if (simple) Theme.text = maxOf(Theme.text, 1)
             Theme.save(ctx); Welcome.done(ctx); welcome = false; go(HOME)
             if (simple) Tour.done(ctx)              // the tour explains the full app; Simple mode needs none
         }

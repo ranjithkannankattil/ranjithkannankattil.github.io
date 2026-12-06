@@ -784,6 +784,7 @@ class ScreensTest {
     @Test fun s01_simple_home_playing() {
         shot("s01-simple-home", false) { SimpleHome(now(true, false).apply { id = "st|" + simpleSts[0].key }, null, simpleSts, { _, _ -> }, {}, {}) }
         rule.onNodeWithTag("simple-play").assertExists(); rule.onNodeWithText("Softer", substring = true).assertExists()
+        rule.onNodeWithTag("simple-radio").assertExists()                       // the 1970s receiver with its VU meters
         rule.onAllNodesWithTag("simple-row").assertCountEquals(4)
     }
     @Test fun s02_simple_pick() = shot("s02-simple-pick", false) { SimplePick(wCols, "malayalam", sts.take(2), emptyMap()) {} }
