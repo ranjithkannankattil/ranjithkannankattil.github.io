@@ -11,6 +11,11 @@
 - **Vintage player with VU meters as the default look** (the 1970s hi-fi receiver in Eras.kt, with the two VU meters —
   confirmed by him 5 Dec 2026). **Mock-ups first, then build** (his call).. New installs only; people who already chose a look keep it.
 - **Player look chooser on the big player screen itself**, not only in Settings.
+- **"Say thanks" tips, in the app only** (his choice, 7 Dec 2026, like mygrid.app/donate): through Google Play's own
+  payments (Play rules: no outside links for tips), three sizes ~₹49 / ₹149 / ₹499 (Google shows local prices), they
+  unlock nothing; message "If Radio Velvet brightens your day, you can say thanks." Button in Info and Settings, and once
+  after long listening. Not in Simple mode's main screen. **Waits for him** to set up the payments profile in Play Console
+  (Monetise with Play → Payments profile); then create the products (tip_small / tip_medium / tip_large) and build.
 - **Home's top card never disappears** (6 Dec 2026, his "not now, add to plan"): while a station plays it reads
   "Now playing · <station>" with a pause button, and turns back into "Continue listening" when paused (today it hides
   while playing, which looks odd with "Play the last station on opening" on).
