@@ -128,7 +128,6 @@
     "malayalam:radiokerala": 40,
     "malayalam:radiolalsalam": 95,
     "malayalam:radiolemonbengaluru": 50,
-    "malayalam:radiomacfast": 1,
     "malayalam:radiomallu": 95,
     "malayalam:radiomangalam": 95,
     "malayalam:radionellika": 95,
@@ -1654,11 +1653,6 @@
     "fails": 74,
     "last_reason": "HTTP 404 error page",
     "since": "2026-11-01"
-  },
-  "https://icecast.octosignals.com/radiomacfast": {
-    "fails": 1,
-    "last_reason": "HTTP 404 error page",
-    "since": "2026-12-05"
   },
   "https://irvess.com/stream/irvess": {
     "fails": 51,
