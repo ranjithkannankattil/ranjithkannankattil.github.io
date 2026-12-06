@@ -1,18 +1,18 @@
-# Scholarship page check, 2026-12-05
+# Scholarship page check, 2026-12-06
 
 These pages changed. Update `js/scholarships-data.js` if the facts changed.
 
-## Poland My First Choice
-https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme
+## Khalifa University Graduate Scholarship
+https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students
 
-- Gone: NAWA office and Welcome Center closed to visitors on 3–4 December
-- Gone: Please note that the Welcome Center and the NAWA office will be closed to visitors on 3-4 December 2026.
+- Gone: Global Higher Education Leaders Focus on Talent Development for Future Economies at QS Higher Ed Summit: Middle East 2026 in Abu Dhabi
 
 ## Could not read from GitHub today
 
 - DAAD EPOS courses, DAAD Research Grants, DAAD IIT Delhi In-Country Scholarship: https://www.daad.in/en/study-research-in-germany/studying-in-germany/daad-scholarships/ (HTTP Error 403: Forbidden; Gemini found no date lines)
 - DAAD KOSPIE for IIT students: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57504697 (HTTP Error 403: Forbidden; Gemini: 'parts')
 - Monash international scholarships: https://www.monash.edu/india/study/scholarships-and-finance-options (HTTP Error 403: Forbidden; Gemini found no date lines)
+- University of Melbourne scholarships: https://study.unimelb.edu.au/connect-with-us/international/india (HTTP Error 403: Forbidden; Gemini found no date lines)
 - Chinese Government Scholarship: https://www.campuschina.org/ (HTTP Error 412: Precondition Failed; Gemini could not open it either)
 - National Overseas Scholarship (SC and others): https://socialjustice.gov.in/schemes/28 (HTTP Error 503: Service Unavailable; Gemini could not open it either)
 - Auckland India High Achievers Scholarship: https://cdn.auckland.ac.nz/assets/Scholarships/regulations/university-of-auckland-india-high-achievers-scholarship.pdf (HTTP Error 404: Not Found; Gemini could not open it either)
