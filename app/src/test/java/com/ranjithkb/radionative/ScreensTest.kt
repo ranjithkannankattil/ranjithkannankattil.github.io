@@ -756,12 +756,15 @@ class ScreensTest {
         Collection("hindi", "Hindi", "हिन्दी", "", emptyList()), Collection("english-news", "English news", "", "", emptyList()))
     @Test fun w01_welcome_language() {
         shot("w01-welcome-language", false) { WelcomeFlow(wCols, "malayalam", true, {}) { _, _ -> } }
+        rule.onNodeWithText("Choose your language").assertExists()
+        rule.onNodeWithText("ഭാഷ തിരഞ്ഞെടുക്കുക").assertExists(); rule.onNodeWithText("भाषा चुनें").assertExists()
+        rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
         rule.onNodeWithText("Which language do you listen in?").assertExists()
-        rule.onNodeWithText("മലയാളം").assertExists()
     }
     @Test fun w02_welcome_radio_new_install_starts_on_the_1970s() {
         var got: Pair<String, String>? = null
         rule.setContent { WelcomeFlow(wCols, "malayalam", true, {}) { c, l -> got = c to l } }
+        rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
         rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
         rule.onNodeWithText("Pick your radio").assertExists()
         rule.onNodeWithTag("look-receiver").assertIsSelected()

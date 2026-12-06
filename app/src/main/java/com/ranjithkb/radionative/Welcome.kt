@@ -31,8 +31,9 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 /**
- * The one-time welcome (2.10.2, agreed on the canvas 5 Dec 2026, mainly for older listeners who won't go into Settings):
- * step 1 the language you listen in (and the app's own words), step 2 how the radio looks, as big pictures.
+ * The one-time welcome (2.10.2, agreed on the canvas 5–6 Dec 2026, mainly for older listeners who won't go into Settings):
+ * step 1 the app's language, asked in all three (Malayalam, English, Hindi); step 2 the language you listen in;
+ * step 3 how the radio looks, as big pictures.
  * New installs see it first; everyone else sees it once after this update, with their current choices ticked, so
  * one tap keeps them. New installs start on the 1970s hi-fi receiver (his choice), everyone else keeps their look.
  */
@@ -121,12 +122,23 @@ fun WelcomeFlow(cols: List<Collection>, currentCol: String, newInstall: Boolean,
     var step by rememberSaveable { mutableIntStateOf(0) }
     var col by rememberSaveable { mutableStateOf(currentCol) }
     var look by rememberSaveable { mutableStateOf(Welcome.startLook(newInstall, Theme.look)) }
-    androidx.activity.compose.BackHandler(step > 0) { step = 0 }
+    androidx.activity.compose.BackHandler(step > 0) { step -= 1 }
     Column(Modifier.fillMaxSize().background(Paper).statusBarsPadding().navigationBarsPadding().testTag("welcome")
         .padding(horizontal = 22.dp, vertical = 16.dp)) {
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
             Label("Radio Velvet", AccentText, 11, Modifier.padding(top = 18.dp))
             if (step == 0) {
+                // asked first, in all three of the app's languages (his ask, 6 Dec 2026)
+                Text("Choose your language", fontSize = 28.sp, color = Title, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 10.dp))
+                Text("ഭാഷ തിരഞ്ഞെടുക്കുക", fontSize = 26.sp, color = Title, textAlign = TextAlign.Center)
+                Text("भाषा चुनें", fontSize = 24.sp, color = Title, textAlign = TextAlign.Center)
+                Column(Modifier.padding(top = 26.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    listOf("ml", "en", "hi").forEach { code ->
+                        BigChoice(Lang.NAMES[code] ?: code, Lang.NAMES_EN[code]?.takeIf { it != Lang.NAMES[code] }, Lang.code == code,
+                            Modifier.heightIn(min = 84.dp).testTag("app-lang-$code")) { Lang.set(ctx, code) }
+                    }
+                }
+            } else if (step == 1) {
                 Text(t("Which language do you listen in?"), fontSize = 30.sp, lineHeight = 35.sp, fontWeight = FontWeight.Light, color = Title,
                     textAlign = TextAlign.Center, modifier = Modifier.padding(top = 10.dp))
                 Text(t("We'll open on these stations. You can change it any time."), fontSize = 16.sp, color = Soft,
@@ -137,18 +149,6 @@ fun WelcomeFlow(cols: List<Collection>, currentCol: String, newInstall: Boolean,
                     }
                     Text(t("More languages") + " ▾", fontSize = 17.sp, color = AccentText, modifier = Modifier.align(Alignment.CenterHorizontally)
                         .heightIn(min = 48.dp).clickable { onMoreLanguages { col = it } }.padding(12.dp))
-                }
-                Column(Modifier.fillMaxWidth().padding(top = 6.dp)) {
-                    Text(t("Show the app's words in"), fontSize = 15.sp, color = Soft)
-                    Row(Modifier.padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Lang.CODES.forEach { code ->
-                            val sel = Lang.code == code
-                            Box(Modifier.weight(1f).heightIn(min = 52.dp).clip(RoundedCornerShape(14.dp)).background(if (sel) AccentSoft else Paper2)
-                                .border(if (sel) 2.dp else 1.dp, if (sel) AccentText else Line, RoundedCornerShape(14.dp))
-                                .clickable(role = Role.RadioButton) { Lang.set(ctx, code) }.semantics { selected = sel },
-                                contentAlignment = Alignment.Center) { Text(Lang.NAMES[code] ?: code, fontSize = 17.sp, color = if (sel) AccentText else Title) }
-                        }
-                    }
                 }
             } else {
                 Text(t("Pick your radio"), fontSize = 30.sp, fontWeight = FontWeight.Light, color = Title, textAlign = TextAlign.Center,
@@ -161,12 +161,12 @@ fun WelcomeFlow(cols: List<Collection>, currentCol: String, newInstall: Boolean,
             }
         }
         Box(Modifier.fillMaxWidth().heightIn(min = 58.dp).clip(RoundedCornerShape(29.dp)).background(AccentText)
-            .clickable { if (step == 0) step = 1 else onDone(col, look) }.testTag("welcome-next"), contentAlignment = Alignment.Center) {
-            Text(if (step == 0) t("Next") else t("Start listening"), color = Color.White, fontSize = 19.sp)
+            .clickable { if (step < 2) step += 1 else onDone(col, look) }.testTag("welcome-next"), contentAlignment = Alignment.Center) {
+            Text(if (step < 2) t("Next") else t("Start listening"), color = Color.White, fontSize = 19.sp)
         }
-        if (step == 1) Text(t("Back"), fontSize = 16.sp, color = Soft, modifier = Modifier.align(Alignment.CenterHorizontally)
-            .heightIn(min = 44.dp).clickable { step = 0 }.padding(10.dp))
-        StepDots(step)
+        if (step > 0) Text(t("Back"), fontSize = 16.sp, color = Soft, modifier = Modifier.align(Alignment.CenterHorizontally)
+            .heightIn(min = 44.dp).clickable { step -= 1 }.padding(10.dp))
+        StepDots(step, of = 3)
     }
 }
 
