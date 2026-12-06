@@ -36,6 +36,13 @@ adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.L
 # 2.10.2: opening the phone screen on a TV (Fire TV's Downloader "Open" does this) must land in the TV app
 adb shell am start -W -n $PKG/com.ranjithkb.radionative.MainActivity; sleep 8; shot 10c-phone-screen-opens-tv-app
 adb shell dumpsys activity activities | grep -E "topResumedActivity|mResumedActivity" > $OUT/after-phone-screen.txt
+# 2.10.2: the page buttons at the top — Favourites, Settings (sleep timer), Info — and Back to the stations
+key DPAD_UP 2; shot 13-page-buttons
+key DPAD_RIGHT; key DPAD_CENTER 3; shot 14-favourites
+key DPAD_UP; key DPAD_RIGHT; key DPAD_CENTER 3; shot 15-settings
+key DPAD_DOWN; key DPAD_RIGHT; key DPAD_CENTER 2; shot 16-sleep-15-min
+key DPAD_UP; key DPAD_UP; key DPAD_UP 1; key DPAD_RIGHT; key DPAD_CENTER 3; shot 17-info
+key BACK 3; shot 18-back-to-stations
 key HOME 6; shot 11-tv-home-screen
 adb shell am start -a android.settings.APPLICATION_SETTINGS >/dev/null 2>&1; sleep 1; key HOME 2
 adb shell am start -n com.google.android.tvlauncher/.appsview.AppsViewActivity >/dev/null 2>&1 || true; sleep 6; shot 12-tv-apps

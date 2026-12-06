@@ -197,6 +197,16 @@ class ScreensTest {
         TvHome(tvCols, sts.take(3), now(true), onOpenPlayer = {}, load = { sts }) { _, _ -> } }
     @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv01_home() = shot("tv01-home", true) { Tv() }
     @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv02_player() = shot("tv02-player", true) { Box(Modifier.fillMaxSize().background(Paper)) { TvPlayer(now(true), null, isFav = true) {} } }
+    // 2.10.2: the TV's own pages (Favourites, Settings, Info), reached from the buttons at the top
+    @Composable private fun TvPage(p: String) = Box(Modifier.fillMaxSize().background(Paper)) {
+        TvHome(tvCols, sts.take(6), now(true), onOpenPlayer = {}, screen = p, load = { sts }) { _, _ -> } }
+    @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv04_favourites() {
+        shot("tv04-favourites", true) { TvPage(TV_FAVS) }; rule.onNodeWithText("Favourites", substring = false, useUnmergedTree = true).assertExists() }
+    @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv05_settings() {
+        shot("tv05-settings", true) { TvPage(TV_SETTINGS) }
+        rule.onNodeWithText("Sleep timer").assertExists(); rule.onNodeWithText("Even volume").assertExists() }
+    @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv06_info() {
+        shot("tv06-info", true) { TvPage(TV_INFO) }; rule.onNodeWithText("hello@ranjithkb.com").assertExists() }
     @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv03_home_malayalam() = inLang("ml", "tv03-home-ml", true) { Tv() }
     @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv04_player_hindi() = inLang("hi", "tv04-player-hi", true) { Box(Modifier.fillMaxSize().background(Paper)) { TvPlayer(now(false), null, isFav = false) {} } }
     @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv05_first_station_has_focus() {

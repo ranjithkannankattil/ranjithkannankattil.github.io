@@ -22,6 +22,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -93,6 +94,7 @@ fun TvApp(c: MediaController?) {
     var favs by remember { mutableStateOf(Favs(ctx).all()) }
     var player by remember { mutableStateOf(false) }
     var lastCard by remember { mutableStateOf<String?>(null) }    // row id + station key the remote was on
+    var screen by rememberSaveable { mutableStateOf(TV_STATIONS) }      // Stations · Favourites · Settings · Info (2.10.2)
     LaunchedEffect(Unit) { cols = Repo.collections(ctx) }
     fun langOf(s: Station) = cols.find { it.id == s.col }?.name ?: ""
     fun play(list: List<Station>, s: Station) {
@@ -105,6 +107,7 @@ fun TvApp(c: MediaController?) {
     // Back on the rows: a TV has no notification to stop the radio from, so leaving the app stops it (2.10.2)
     val act = ctx as? android.app.Activity
     BackHandler(enabled = !player) { runCatching { c?.stop(); c?.clearMediaItems() }; act?.finish() }
+    BackHandler(enabled = !player && screen != TV_STATIONS) { screen = TV_STATIONS }    // Back from a page: to Stations first
     Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Color(0xFF2A1424), Paper)))) {
         // the player stays open while it's open, even for the moment between two stations (it used to drop back to
         // the rows then, so remote presses landed on hidden tiles: "clicks lost or random", 2.10.2)
@@ -120,14 +123,16 @@ fun TvApp(c: MediaController?) {
                     else Station(key.substringAfter(':'), ex.getString("station") ?: "", "", streams, col = key.substringBefore(':'))
                 })?.let { Favs(ctx).toggle(it); favs = Favs(ctx).all() }
             })
-        } else TvHome(cols, favs, now, lastCard, onFocusCard = { lastCard = it }, onOpenPlayer = { player = true }) { list, s -> play(list, s) }
+        } else TvHome(cols, favs, now, lastCard, onFocusCard = { lastCard = it }, onOpenPlayer = { player = true },
+            screen = screen, onScreen = { screen = it }, onFavsChanged = { favs = Favs(ctx).all() }) { list, s -> play(list, s) }
     }
 }
 
 @OptIn(androidx.compose.ui.ExperimentalComposeUiApi::class)
 @Composable
 fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, lastCard: String? = null, onFocusCard: (String) -> Unit = {},
-           onOpenPlayer: () -> Unit, load: (suspend (String) -> List<Station>)? = null, play: (List<Station>, Station) -> Unit) {
+           onOpenPlayer: () -> Unit, screen: String = TV_STATIONS, onScreen: (String) -> Unit = {}, onFavsChanged: () -> Unit = {},
+           load: (suspend (String) -> List<Station>)? = null, play: (List<Station>, Station) -> Unit) {
     val ctx = LocalContext.current
     val first = remember { FocusRequester() }
     // A TV is driven by the remote: make sure Compose is in remote (keyboard) mode, where tiles can take focus,
@@ -141,10 +146,19 @@ fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, lastCard:
         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(start = 14.dp, end = 48.dp)) {
             Icon(painterResource(R.drawable.ic_logo_mark), null, Modifier.size(40.dp), tint = GoldC)
             Text("RADIO VELVET", Modifier.padding(start = 14.dp), fontSize = 22.sp, letterSpacing = 8.sp, color = Title, fontWeight = FontWeight.Medium)
+            // the pages, for the remote (2.10.2: "only tiles, no settings, favourites or info" on Fire TV)
+            Row(Modifier.padding(start = 36.dp).focusGroup(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                TV_PAGES.forEach { (id, label) -> TvChip(t(label), selected = screen == id) { onScreen(id) } }
+            }
             Spacer(Modifier.weight(1f))
             if (now.id != null) TvChip((if (now.playing) "▶  " else "❚❚  ") + (now.md.extras?.getString("station") ?: now.md.station ?: ""), onOpenPlayer)
         }
-        LazyColumn(Modifier.fillMaxSize().padding(top = 18.dp), contentPadding = PaddingValues(bottom = 60.dp),
+        when (screen) {
+            TV_FAVS -> TvFavourites(favs, now) { s -> play(favs, s) }
+            TV_SETTINGS -> TvSettings(onFavsChanged)
+            TV_INFO -> TvInfo(cols.size, favs.size)
+        }
+        if (screen == TV_STATIONS) LazyColumn(Modifier.fillMaxSize().padding(top = 18.dp), contentPadding = PaddingValues(bottom = 60.dp),
             verticalArrangement = Arrangement.spacedBy(22.dp)) {
             items(rows, key = { it.id }) { r ->
                 var list by remember(r.id) { mutableStateOf<List<Station>?>(null) }
@@ -204,12 +218,12 @@ fun TvCard(s: Station, row: String, playing: Boolean, mod: Modifier = Modifier, 
 }
 
 @Composable
-fun TvChip(text: String, onClick: () -> Unit) {
+fun TvChip(text: String, selected: Boolean = false, mod: Modifier = Modifier, onClick: () -> Unit) {
     var focused by remember { mutableStateOf(false) }
-    Box(Modifier.clip(RoundedCornerShape(24.dp)).background(if (focused) AccentSoft else Paper2)
-        .border(if (focused) 2.dp else 1.dp, if (focused) GoldC else Line, RoundedCornerShape(24.dp))
-        .onFocusChanged { focused = it.isFocused }.clickable(onClickLabel = t("Open the player")) { onClick() }
-        .padding(horizontal = 18.dp, vertical = 10.dp)) { Text(text, color = Title, fontSize = 15.sp, maxLines = 1) }
+    Box(mod.clip(RoundedCornerShape(24.dp)).background(if (focused) AccentSoft else if (selected) Paper2 else Color.Transparent)
+        .border(if (focused) 2.dp else 1.dp, if (focused || selected) GoldC else Line, RoundedCornerShape(24.dp))
+        .onFocusChanged { focused = it.isFocused }.clickable(onClickLabel = text) { onClick() }
+        .padding(horizontal = 18.dp, vertical = 10.dp)) { Text(text, color = if (selected && !focused) GoldC else Title, fontSize = 16.sp, maxLines = 1) }
 }
 
 /** The full-screen player: cover, station, song and big buttons for the remote. Back returns to the rows. */
@@ -254,5 +268,91 @@ fun TvButton(icon: String, label: String, mod: Modifier = Modifier, big: Boolean
         .onFocusChanged { focused = it.isFocused }.clickable(onClickLabel = label) { onClick() }
         .semantics { contentDescription = label }, contentAlignment = Alignment.Center) {
         Text(icon, fontSize = if (big) 34.sp else 26.sp, color = if (focused) Color(0xFF2A1424) else Title)
+    }
+}
+
+const val TV_STATIONS = "stations"; const val TV_FAVS = "favs"; const val TV_SETTINGS = "settings"; const val TV_INFO = "info"
+val TV_PAGES = listOf(TV_STATIONS to "Stations", TV_FAVS to "Favourites", TV_SETTINGS to "Settings", TV_INFO to "Info")
+
+/** Favourites on the TV: big tiles in a grid, four across. */
+@Composable
+fun TvFavourites(favs: List<Station>, now: NowState, play: (Station) -> Unit) {
+    val first = remember { FocusRequester() }
+    Column(Modifier.fillMaxSize().padding(start = 14.dp, top = 26.dp, end = 48.dp)) {
+        Text(t("Favourites"), fontSize = 30.sp, color = Title, fontWeight = FontWeight.Medium)
+        if (favs.isEmpty())
+            Text(t("No favourites yet. Open a station and press ♡ to keep it here."), fontSize = 20.sp, color = InkSoft,
+                modifier = Modifier.padding(top = 14.dp))
+        else androidx.compose.foundation.lazy.grid.LazyVerticalGrid(androidx.compose.foundation.lazy.grid.GridCells.Fixed(4),
+            Modifier.padding(top = 18.dp), contentPadding = PaddingValues(top = 10.dp, bottom = 60.dp),
+            horizontalArrangement = Arrangement.spacedBy(18.dp), verticalArrangement = Arrangement.spacedBy(18.dp)) {
+            items(favs.size, key = { favs[it].key }) { i ->
+                val s = favs[i]
+                TvCard(s, t("Favourites"), playing = now.id == "st|${s.key}",
+                    mod = (if (i == 0) Modifier.focusRequester(first) else Modifier).fillMaxWidth()) { play(s) }
+            }
+        }
+    }
+    LaunchedEffect(favs.isNotEmpty()) { if (favs.isNotEmpty()) runCatching { first.requestFocus() } }
+}
+
+/** One setting on the TV: its name, then its choices as big buttons; the chosen one is outlined in gold. */
+@Composable
+fun TvSetting(label: String, note: String?, options: List<Pair<String, String>>, chosen: String, mod: Modifier = Modifier, pick: (String) -> Unit) {
+    Column(Modifier.padding(bottom = 26.dp)) {
+        Text(label, fontSize = 22.sp, color = Title, fontWeight = FontWeight.Medium)
+        if (note != null) Text(note, fontSize = 16.sp, color = Soft, modifier = Modifier.padding(top = 2.dp))
+        Row(Modifier.padding(top = 12.dp).focusGroup(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            options.forEachIndexed { i, (id, text) ->
+                TvChip(text, selected = id == chosen, mod = if (i == 0) mod else Modifier) { pick(id) }
+            }
+        }
+    }
+}
+
+/** Settings that make sense on a TV: the app's language, a sleep timer and even volume. */
+@Composable
+fun TvSettings(onChanged: () -> Unit = {}) {
+    val ctx = LocalContext.current
+    val act = ctx as? android.app.Activity
+    val first = remember { FocusRequester() }
+    var even by remember { mutableStateOf(Theme.prefs(ctx).getBoolean("evenVolume", true)) }
+    val sleepLeft = if (SleepTimer.at > 0) ((SleepTimer.at - System.currentTimeMillis()) / 60_000L).toInt() + 1 else 0
+    Column(Modifier.fillMaxSize().padding(start = 14.dp, top = 26.dp, end = 48.dp)) {
+        Text(t("Settings"), fontSize = 30.sp, color = Title, fontWeight = FontWeight.Medium, modifier = Modifier.padding(bottom = 22.dp))
+        TvSetting(t("App language"), null, Lang.CODES.map { it to (Lang.NAMES_EN[it] ?: it) }, Lang.code, Modifier.focusRequester(first)) {
+            Lang.set(ctx, it); act?.recreate()
+        }
+        TvSetting(t("Sleep timer"), if (sleepLeft > 0) t("The radio stops in about %d min").replace("%d", sleepLeft.toString()) else null,
+            listOf("0" to t("Off"), "15" to "15 min", "30" to "30 min", "60" to "1 h", "90" to "1 h 30"),
+            if (SleepTimer.at == 0L) "0" else "") { m -> if (m == "0") SleepTimer.off() else SleepTimer.set(m.toInt()) }
+        TvSetting(t("Even volume"), t("Quiet and loud stations play at about the same level"),
+            listOf("on" to t("On"), "off" to t("Off")), if (even) "on" else "off") {
+            even = it == "on"; Theme.prefs(ctx).edit().putBoolean("evenVolume", even).apply(); EvenVolume.on = even; onChanged()
+        }
+    }
+    LaunchedEffect(Unit) { runCatching { first.requestFocus() } }
+}
+
+/** About the app, on the TV. Nothing to press: the remote stays on the page buttons. */
+@Composable
+fun TvInfo(languages: Int, favourites: Int) {
+    val ctx = LocalContext.current
+    Column(Modifier.fillMaxSize().padding(start = 14.dp, top = 26.dp, end = 48.dp).focusable()) {
+        Text("Radio Velvet", fontSize = 30.sp, color = Title, fontWeight = FontWeight.Medium)
+        Text(t("Elegant sounds, always free"), fontSize = 20.sp, color = GoldC, modifier = Modifier.padding(top = 4.dp))
+        val lines = listOf(
+            t("Version") to appVersion(ctx),
+            t("Stations") to t("%d languages").replace("%d", languages.toString()),
+            t("Favourites on this TV") to favourites.toString(),
+            t("On your phone") to t("Radio Velvet on Google Play"),
+            t("Questions or a station to add") to "hello@ranjithkb.com",
+            t("Website") to "ranjithkb.com/radio")
+        Column(Modifier.padding(top = 26.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            lines.forEach { (k, v) ->
+                Row { Text(k, fontSize = 19.sp, color = Soft, modifier = Modifier.width(320.dp)); Text(v, fontSize = 19.sp, color = Title) }
+            }
+        }
+        Text(t("Press Back to return to the stations."), fontSize = 16.sp, color = Soft, modifier = Modifier.padding(top = 30.dp))
     }
 }
