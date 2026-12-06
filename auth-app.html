@@ -30,7 +30,11 @@
 // ASWebAuthenticationSession) or a secure Chrome tab (Android, Custom Tabs). Here it signs in on ranjithkb.com as usual, then sends the
 // Google sign-in tokens back to the app through com.ranjithkb.radio://auth and the sheet
 // closes. Nothing is kept here: the session ends as soon as the tokens are handed over.
-const CALLBACK = "com.ranjithkb.radio://auth";
+// The Dev test build listens on its own address (com.ranjithkb.radio.dev); it asks for it with &app=dev, which is
+// kept for the round trip through Google. Only these two addresses are ever used.
+const qs = new URLSearchParams(location.search);
+if (qs.has("start")) sessionStorage.setItem("rkb-app-cb", qs.get("app") === "dev" ? "dev" : "");
+const CALLBACK = sessionStorage.getItem("rkb-app-cb") === "dev" ? "com.ranjithkb.radio.dev://auth" : "com.ranjithkb.radio://auth";
 const V = "10.12.2";
 const msg = (t, s) => {
   document.getElementById("msg").textContent = t;
