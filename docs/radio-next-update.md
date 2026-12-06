@@ -11,6 +11,11 @@
 - **Vintage player with VU meters as the default look** (the 1970s hi-fi receiver in Eras.kt, with the two VU meters —
   confirmed by him 5 Dec 2026). **Mock-ups first, then build** (his call).. New installs only; people who already chose a look keep it.
 - **Player look chooser on the big player screen itself**, not only in Settings.
+- **Senior mode** (his idea, 6 Dec 2026): a minimal mode offered on the one-time welcome screen — big text and buttons,
+  just favourites and a few stations, play/stop and next, no Home rows, tags, settings clutter. Mock-up first.
+- **TV app: more than tiles** (his report, 6 Dec 2026 on Fire TV / Google TV): Favourites, Settings (language, look,
+  data saver) and Info screens that work with the remote; no pointer (TV remotes have none) — proper D-pad paths instead.
+- **Phone: swiping the app away from recent apps** (he expected it to close the radio): decide whether that stops it.
 - **Show that swiping (and the tuning knob) changes station**: a gentle, creative hint on the player, e.g. the cover nudges
   sideways once with "Swipe for the next station", and visible ◀ ▶ arrows on the player for people who don't swipe.
 
