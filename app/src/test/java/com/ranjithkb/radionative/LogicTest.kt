@@ -851,4 +851,21 @@ class LogicTest {
         assertTrue(SwipeAway.keepPlaying(playing = true, inCar = false, casting = false, alarm = true))
         assertFalse(SwipeAway.keepPlaying(playing = false, inCar = true, casting = false, alarm = false))
     }
+
+    // 2.10.2: the one-time welcome and the player hint
+    @Test fun welcome_starts_new_installs_on_the_1970s_radio_and_keeps_everyone_elses_look() {
+        assertEquals("receiver", Welcome.startLook(newInstall = true, current = "std"))
+        assertEquals("std", Welcome.startLook(newInstall = false, current = "std"))
+        assertEquals("valve", Welcome.startLook(newInstall = false, current = "valve"))
+    }
+    @Test fun welcome_offers_the_current_language_first_then_the_sites_order() {
+        val cols = listOf("malayalam", "tamil", "hindi", "telugu", "kannada", "arabic", "english-news").map { Collection(it, it, "", "", emptyList()) }
+        assertEquals(listOf("malayalam", "tamil", "hindi", "telugu", "kannada"), Welcome.offered(cols, "malayalam").map { it.id })
+        assertEquals(listOf("arabic", "malayalam", "tamil", "hindi", "telugu"), Welcome.offered(cols, "arabic").map { it.id })
+    }
+    @Test fun player_hint_says_what_really_changes_the_station() {
+        assertTrue(PlayerHint.text("receiver").contains("Tuning knob"))
+        assertTrue(PlayerHint.text("std").contains("Next station"))
+        assertFalse(PlayerHint.text("std").contains("Tuning"))
+    }
 }

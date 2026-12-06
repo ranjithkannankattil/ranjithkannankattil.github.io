@@ -359,6 +359,10 @@ fun App(c: MediaController?) {
                 android.widget.Toast.makeText(ctx, t("Press back again to leave"), android.widget.Toast.LENGTH_SHORT).show() }
         }
     }
+    // the one-time welcome (language, then the radio): new installs, and everyone once after 2.10.2
+    val newInstall = remember { !prefs.contains("col") && !prefs.contains("homeCol") }
+    var welcome by remember { mutableStateOf(Welcome.shouldShow(ctx)) }
+    var welcomeLang by remember { mutableStateOf<((String) -> Unit)?>(null) }
     // first-time tour (fresh installs only; Info → Quick tour replays it)
     var tourStep by remember { mutableIntStateOf(if (Tour.shouldShow(ctx)) 0 else -1) }
     fun endTour() { tourStep = -1; Tour.done(ctx) }
@@ -576,7 +580,13 @@ fun App(c: MediaController?) {
             }
         }
     }
-    if (tourStep >= 0 && page == null && !search && !full) {
+    if (welcome) {
+        WelcomeFlow(cols, homeCol, newInstall, onMoreLanguages = { welcomeLang = it }) { col, look ->
+            colId = col; homeCol = col; Theme.look = look; Theme.save(ctx); Welcome.done(ctx); welcome = false; go(HOME)
+        }
+        welcomeLang?.let { pick -> LanguageDialog(cols.filter { it.id != PICKS && it.id != ALL }, homeCol, { pick(it); welcomeLang = null }) { welcomeLang = null } }
+    }
+    if (!welcome && tourStep >= 0 && page == null && !search && !full) {
         LaunchedEffect(Unit) { if (tab != 0) go(0) }
         TourOverlay(tourStep, onStep = { tourStep = it }, onEnd = ::endTour)
     }

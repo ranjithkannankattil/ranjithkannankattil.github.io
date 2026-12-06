@@ -751,6 +751,30 @@ class ScreensTest {
             rule.onNodeWithText("NS").assertExists()               // the new station's letters, not the old logo
         } finally { RowLogos.drop("english:oldstation") }
     }
+    // 2.10.2: the one-time welcome (language, then the radio), the Radio look sheet and the player's hint
+    private val wCols = listOf(Collection("malayalam", "Malayalam", "മലയാളം", "", emptyList()), Collection("tamil", "Tamil", "தமிழ்", "", emptyList()),
+        Collection("hindi", "Hindi", "हिन्दी", "", emptyList()), Collection("english-news", "English news", "", "", emptyList()))
+    @Test fun w01_welcome_language() {
+        shot("w01-welcome-language", false) { WelcomeFlow(wCols, "malayalam", true, {}) { _, _ -> } }
+        rule.onNodeWithText("Which language do you listen in?").assertExists()
+        rule.onNodeWithText("മലയാളം").assertExists()
+    }
+    @Test fun w02_welcome_radio_new_install_starts_on_the_1970s() {
+        var got: Pair<String, String>? = null
+        rule.setContent { WelcomeFlow(wCols, "malayalam", true, {}) { c, l -> got = c to l } }
+        rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
+        rule.onNodeWithText("Pick your radio").assertExists()
+        rule.onNodeWithTag("look-receiver").assertIsSelected()
+        rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
+        assertEquals("malayalam" to "receiver", got)
+    }
+    @Test fun w03_look_sheet() = shot("w03-look-sheet", false) { LookSheet {} }
+    @Test fun w04_player_with_hint_and_look_button() {
+        shot("w04-player-hint", false) { Player(true, song = false) }
+        rule.onNodeWithTag("look-button").assertExists()
+        rule.onNodeWithTag("player-hint", useUnmergedTree = true).assertExists()
+        rule.onAllNodesWithText("Next station").assertCountEquals(1)
+    }
     @Test fun r16_tag_sheet_has_the_list_and_a_box_for_your_own() {
         shot("r16-tag-sheet", false) { TagSheet("malayalam:radiomango", "Radio Mango", "malayalam", listOf("Today's hits")) {} }
         rule.onNodeWithText("Which moods or eras fit?").assertExists()

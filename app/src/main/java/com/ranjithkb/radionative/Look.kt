@@ -487,11 +487,35 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
         // whichever look you swipe to, and nothing is pushed off the bottom (he saw both, 26 Nov 2026)
         val slot = if (wide) h.value - 12f else maxOf(h.value * 0.42f, art + 66f)
         val visW = if (wide) leftW - 16f else fullW.value - 48f
+        val pctx = androidx.compose.ui.platform.LocalContext.current
+        var lookSheet by remember { mutableStateOf(false) }
+        if (lookSheet) LookSheet { lookSheet = false }
+        // the first few times the player opens: a hint and a gentle nudge of the picture (2.10.2, for older listeners)
+        var hint by remember { mutableStateOf(PlayerHint.shouldShow(pctx)) }
+        val nudge = remember { androidx.compose.animation.core.Animatable(0f) }
+        LaunchedEffect(Unit) {
+            if (!hint) return@LaunchedEffect
+            PlayerHint.shown(pctx)
+            kotlinx.coroutines.delay(900)
+            repeat(2) {
+                nudge.animateTo(-26f, androidx.compose.animation.core.tween(380))
+                nudge.animateTo(10f, androidx.compose.animation.core.tween(300))
+                nudge.animateTo(0f, androidx.compose.animation.core.tween(260))
+                kotlinx.coroutines.delay(500)
+            }
+        }
         val headerPart: @Composable () -> Unit = {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     IconButton(collapse, Modifier.size(48.dp).offset(x = (-12).dp)) { LineIcon(R.drawable.ln_down, "Back to the stations", 24) }
                     Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
                         Label(if (language.isNotBlank()) "Now playing · $language" else "Now playing", Soft, 10) }
+                    // the looks, straight from the player (2.10.2: older listeners won't find them in Settings)
+                    Row(Modifier.heightIn(min = 44.dp).clip(RoundedCornerShape(22.dp)).border(1.dp, Line, RoundedCornerShape(22.dp))
+                        .clickable(onClickLabel = t("Radio look")) { lookSheet = true }.testTag("look-button").padding(horizontal = 12.dp),
+                        verticalAlignment = Alignment.CenterVertically) {
+                        LineIcon(R.drawable.ln_radio, null, 18, AccentText)
+                        Text(t("Radio look"), fontSize = 13.sp, color = AccentText, modifier = Modifier.padding(start = 6.dp))
+                    }
                     if (!now.playing && !now.buffering) IconButton(onCloseAll, Modifier.size(48.dp).offset(x = 12.dp)) {
                         LineIcon(R.drawable.ln_close, "Stop and close the player", 20, Soft) }
                     else Spacer(Modifier.size(48.dp))
@@ -508,7 +532,7 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                 Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
                 // every look gets the same room, so the station, song and buttons below stay in exactly the same place
                 // whichever look you swipe to, and nothing is pushed off the bottom (he saw both, 26 Nov 2026)
-                Column(Modifier.fillMaxWidth().height(slot.dp).lookSlide(slide), horizontalAlignment = Alignment.CenterHorizontally,
+                Column(Modifier.fillMaxWidth().height(slot.dp).offset(x = nudge.value.dp).lookSlide(slide), horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.Center) {
                 if (era != null) {
                     // a radio from one era: it takes the cover's place (its own needles and meters replace the visualiser)
@@ -561,6 +585,12 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                 }
         }
         val infoPart: @Composable () -> Unit = {
+                if (hint) Row(Modifier.fillMaxWidth().padding(top = 10.dp).clip(RoundedCornerShape(16.dp)).background(Title.copy(alpha = 0.92f))
+                    .testTag("player-hint").padding(start = 14.dp, top = 8.dp, bottom = 8.dp, end = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text(t(PlayerHint.text(Theme.look)), fontSize = 14.sp, lineHeight = 19.sp, color = PlayerBg, modifier = Modifier.weight(1f))
+                    Text(t("Got it"), fontSize = 15.sp, color = GoldC, modifier = Modifier.heightIn(min = 44.dp)
+                        .clickable { hint = false; PlayerHint.gotIt(pctx) }.padding(horizontal = 12.dp, vertical = 12.dp))
+                }
                 Column(Modifier.fillMaxWidth().padding(top = if (wide) 0.dp else 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     // the ♡ sits right by the station's name, within thumb reach (agreed 26 Nov)
                     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -582,14 +612,21 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
         }
         val controlsPart: @Composable () -> Unit = {
                 Row(Modifier.padding(top = if (wide) 2.dp else 6.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(if (wide) 32.dp else 40.dp)) {
-                    IconButton({ c?.prevStation() }, Modifier.size(56.dp)) { LineIcon(R.drawable.ln_prev, "Previous station", 26) }
+                    // with words under them, so the station buttons are found (2.10.2, for older listeners)
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        IconButton({ c?.prevStation() }, Modifier.size(56.dp)) { LineIcon(R.drawable.ln_prev, "Previous station", 26) }
+                        Text(t("Previous station"), fontSize = 11.sp, lineHeight = 13.sp, color = Soft, textAlign = TextAlign.Center, modifier = Modifier.width(72.dp))
+                    }
                     val ring = if (Theme.dark) GoldC else Title
                     Box(Modifier.size(if (wide) 64.dp else 80.dp).clip(CircleShape).border(1.dp, ring, CircleShape)
                         .clickable(onClickLabel = if (now.playing) "Pause" else "Play") { c?.let { if (it.isPlaying) it.pause() else { it.prepare(); it.play() } } },
                         contentAlignment = Alignment.Center) {
                         LineIcon(if (now.playing) R.drawable.ln_pause else R.drawable.ln_play, if (now.playing) "Pause" else "Play", 26, ring)
                     }
-                    IconButton({ c?.nextStation() }, Modifier.size(56.dp)) { LineIcon(R.drawable.ln_next, "Next station", 26) }
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        IconButton({ c?.nextStation() }, Modifier.size(56.dp)) { LineIcon(R.drawable.ln_next, "Next station", 26) }
+                        Text(t("Next station"), fontSize = 11.sp, lineHeight = 13.sp, color = Soft, textAlign = TextAlign.Center, modifier = Modifier.width(72.dp))
+                    }
                 }
         }
         val cellsPart: @Composable () -> Unit = {

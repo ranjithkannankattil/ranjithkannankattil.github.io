@@ -48,6 +48,7 @@ class DeviceTest {
         android.os.ParcelFileDescriptor.AutoCloseInputStream(pfd).bufferedReader().use { it.readText() } }
 
     @Before fun connect() {
+        Welcome.done(ctx)                                            // 2.10.2: the one-time welcome would cover every screen
         val tok = SessionToken(ctx, ComponentName(ctx, PlaybackService::class.java))
         b = main { MediaBrowser.Builder(ctx, tok).buildAsync() }.get(20, TimeUnit.SECONDS)
     }
@@ -528,7 +529,7 @@ class DeviceTest {
     /** 2.10: the app opens on Home; Back on Home shows the note, a second Back leaves. (Other tabs go back to Home:
      *  the same one-line rule, checked by the screens tests.) */
     @Test fun t30_back_goes_back_before_leaving() {
-        Tour.done(ctx)                                               // the first-run tour opens on Stations and catches Back itself
+        Tour.done(ctx); Welcome.done(ctx)                                               // the first-run tour opens on Stations and catches Back itself
         val sc = androidx.test.core.app.ActivityScenario.launch(MainActivity::class.java)
         try {
             Thread.sleep(3_000)
@@ -559,7 +560,7 @@ class DeviceTest {
 
     /** He turned on "Play the last station on opening", left the app, cleared the notification, opened it: nothing. */
     @Test fun t32_play_last_station_on_opening() {
-        Tour.done(ctx)
+        Tour.done(ctx); Welcome.done(ctx)
         playSomething()
         val last = main { b.currentMediaItem!!.mediaId }
         Theme.prefs(ctx).edit().putBoolean("autoPlay", true).commit()
@@ -610,7 +611,7 @@ class DeviceTest {
     /** His report, 2 Dec 2026: changing the app language flashed the whole screen black. The screen must now stay the
      *  same one (no restart), keep its place, and just show the new words. */
     @Test fun t34_language_change_keeps_the_screen() {
-        Tour.done(ctx)
+        Tour.done(ctx); Welcome.done(ctx)
         val sc = androidx.test.core.app.ActivityScenario.launch(MainActivity::class.java)
         try {
             Thread.sleep(2_500)
