@@ -1,0 +1,258 @@
+### Cinema build
+```
+anteo.spaziocinema: 17 V.O. films; V.O. shows by day [9, 17, 18, 20, 15, 15, 18]; 41 dubbed
+citylife.spaziocinema: 9 V.O. films; V.O. shows by day [1, 3, 3, 4, 4, 4, 4]; 32 dubbed
+ariosto.spaziocinema: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 9 dubbed
+arlecchino.cinetecadimilano: 60 V.O. films; V.O. shows by day [3, 4, 4, 2, 1, 3, 3]; 10 dubbed
+mic.cinetecadimilano: 11 V.O. films; V.O. shows by day [0, 0, 0, 1, 0, 1, 0]; 16 dubbed
+capitol.spaziocinema: 2 V.O. films; V.O. shows by day [0, 2, 0, 0, 0, 0, 0]; 22 dubbed
+cinema.barberini: 16 V.O. films; V.O. shows by day [16, 17, 18, 19, 2, 2, 2]; 11 dubbed
+quattrofontane.ccroma: 8 V.O. films; V.O. shows by day [5, 5, 0, 0, 0, 0, 0]; 6 dubbed
+giuliocesare.ccroma: 7 V.O. films; V.O. shows by day [6, 6, 0, 0, 0, 0, 0]; 13 dubbed
+roma.andromeda: 1 V.O. films; V.O. shows by day [1, 1, 1, 0, 0, 0, 0]; 21 dubbed
+lux.cdr: 5 V.O. films; V.O. shows by day [1, 3, 3, 0, 0, 0, 0]; 25 dubbed
+nazionale.cctorino: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 5 dubbed
+arlecchino.popupcinema: 6 V.O. films; V.O. shows by day [1, 2, 3, 1, 0, 0, 0]; 5 dubbed
+medica.popupcinema: 4 V.O. films; V.O. shows by day [1, 2, 3, 1, 0, 0, 0]; 5 dubbed
+odeon.ccb: 5 V.O. films; V.O. shows by day [1, 1, 1, 0, 0, 0, 0]; 12 dubbed
+rialto.ccb: 1 V.O. films; V.O. shows by day [1, 1, 1, 1, 0, 0, 0]; 3 dubbed
+roma.ccb: 1 V.O. films; V.O. shows by day [1, 1, 1, 1, 0, 0, 0]; 1 dubbed
+europa.ccb: 2 V.O. films; V.O. shows by day [0, 1, 0, 0, 0, 0, 0]; 1 dubbed
+lumiere.cinetecabologna: 5 V.O. films; V.O. shows by day [5, 3, 3, 6, 1, 1, 0]; 2 dubbed
+flora.ccroma: 10 V.O. films; V.O. shows by day [3, 3, 3, 0, 0, 0, 0]; 4 dubbed
+casacinema: 6 V.O. films; V.O. shows by day [6, 6, 7, 8, 0, 0, 0]; 4 dubbed
+corallo.ccgenova: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 4 dubbed
+city.ccgenova: 1 V.O. films; V.O. shows by day [1, 0, 0, 0, 0, 0, 0]; 5 dubbed
+carignano.ccgenova: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 4 dubbed
+ariston.ccgenova: 1 V.O. films; V.O. shows by day [1, 0, 0, 0, 0, 0, 0]; 2 dubbed
+lab80: 2 V.O. films; V.O. shows by day [0, 1, 0, 1, 0, 0, 0]; 10 dubbed
+alcione: 0 V.O. film-days
+Milano: 28 films (19 English)
+    + new from arlecchino.cinetecadimilano: High Hopes
+    sites: 13 per-show links, 1 times added, 1 Italian times dropped; venues not on MYmovies: ariosto.spaziocinema:Ariosto→Ariosto spazioCinema
+    2026-12-07: 13 films (8 English)
+    2026-12-08: 14 films (8 English)
+    2026-12-09: 14 films (9 English)
+    2026-12-10: 12 films (9 English)
+    2026-12-11: 13 films (11 English)
+    2026-12-12: 15 films (12 English)
+    EN Club Kid [English via cinema] syn poster imdb · 3 links
+    EN Butterfly Jam [English via cinema] syn poster imdb · 1 links
+    EN November 1963 [English via cinema] syn poster · 2 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 1 links
+    EN Ebenezer: A Christmas Carol [English via cinema] syn poster · 0 links
+    EN Focker In-Law [English via cinema] syn poster · 0 links
+    EN Shrek [English via tmdb] syn poster imdb stream · 0 links
+    -- Majo no Takkyuubin [Japanese via wikidata] syn poster · 0 links
+    -- Qui Brille Au Combat [French via cinema] syn poster · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster · 1 links
+    -- El Ser Querido [Spanish via cinema] syn poster · 0 links
+    EN Fjord [English / Norwegian via cinema] syn poster imdb ott · 2 links
+    -- La Gradiva [French via cinema] syn poster imdb · 0 links
+    -- Parallel Tales [French via cinema] syn poster imdb · 2 links
+    EN Hexed [English via cinema] syn poster · 0 links
+    -- Girl [Dutch via tmdb] syn poster imdb stream ott · 0 links
+    EN Modern Times [English via tmdb] syn poster imdb stream · 0 links
+    EN Spider-Man - Brand New Day [English via tmdb] syn poster imdb ott · 0 links
+    EN Palestine 36 [English via tmdb] syn poster imdb ott · 0 links
+    EN Sense and Sensibility [English via manual] syn poster imdb ott · 0 links
+    EN Gentlemen prefer blondes [English via tmdb] syn poster imdb · 0 links
+    -- Poetry [Korean via tmdb] syn poster imdb stream · 0 links
+    -- Mou gaan dou [Cantonese via tmdb] syn poster imdb stream · 0 links
+    EN The Tragedy of Othello: The Moor of Venice [English via country] syn · 0 links
+    -- Un giorno senza donne [Original language via country] syn poster · 0 links
+    EN Urchin [English via cinema] syn poster imdb ott · 0 links
+    EN High Hopes [English via tmdb] syn poster imdb · 0 links
+    EN High Hopes [English via tmdb] syn poster imdb · 1 links
+Roma: 27 films (13 English)
+    + new from cinema.barberini: Spider-Man: (Brand New) Brand New Day
+    sites: 29 per-show links, 2 times added, 1 Italian times dropped
+    2026-12-07: 13 films (10 English)
+    2026-12-08: 10 films (9 English)
+    2026-12-09: 9 films (9 English)
+    2026-12-10: 1 films (1 English)
+    2026-12-11: 1 films (1 English)
+    2026-12-12: 1 films (1 English)
+    EN Club Kid [English via cinema] syn poster imdb · 4 links
+    EN Behemoth! [English via cinema] syn poster stream · 4 links
+    EN November 1963 [English via cinema] syn poster · 3 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 3 links
+    EN Focker In-Law [English via cinema] syn poster · 2 links
+    EN Shrek [English via tmdb] syn poster imdb stream · 0 links
+    -- Majo no Takkyuubin [Japanese via wikidata] syn poster · 2 links
+    EN Wild Horse Nine [English via cinema] syn poster · 5 links
+    -- El Ser Querido [Spanish via cinema] syn poster · 0 links
+    EN Fjord [English / Norwegian via cinema] syn poster imdb ott · 2 links
+    -- Look Back [Japanese via cinema] syn poster imdb · 0 links
+    -- La Gradiva [French via cinema] syn poster imdb · 0 links
+    -- Parallel Tales [French via cinema] syn poster imdb · 2 links
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 0 links
+    EN Spider-Man - Brand New Day [English via tmdb] syn poster imdb ott · 0 links
+    -- Fatherland [German via cinema] syn poster imdb · 0 links
+    -- Minotaur [Russian via cinema] syn poster imdb · 0 links
+    -- La femme d'à côté [French via wikidata] syn poster · 0 links
+    EN Picnic at Hanging Rock [English via tmdb] syn poster imdb stream ott · 0 links
+    -- Butterfly [Korean via tmdb] syn poster · 0 links
+    EN Shadows [English via tmdb] syn poster imdb stream · 0 links
+    -- Radio Praga - Le onde della libertà [Czech / Russian via wikidata] syn poster · 0 links
+    -- Werner Herzog [Original language via country] syn · 0 links
+    -- Something Familiar [Romanian via tmdb] syn poster imdb · 0 links
+    -- Out of School [Arabic via tmdb] syn poster · 0 links
+    -- Gaza Twins, come Back To Me [Arabic via tmdb] syn poster imdb · 0 links
+    EN Spider-Man: (Brand New) Brand New Day [English via cinema] · 2 links
+Torino: 10 films (6 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-07: 0 films (0 English)
+    2026-12-08: 0 films (0 English)
+    2026-12-09: 0 films (0 English)
+    2026-12-10: 0 films (0 English)
+    2026-12-11: 0 films (0 English)
+    2026-12-12: 0 films (0 English)
+    EN Club Kid [English via cinema] syn poster imdb · 0 links
+    EN Behemoth! [English via cinema] syn poster stream · 0 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+    EN Shrek [English via tmdb] syn poster imdb stream · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster · 0 links
+    -- La Furia [Original language via country] syn poster · 0 links
+    EN Trespass Against Us [English via tmdb] syn poster imdb stream ott · 0 links
+    -- Le chant des forêts [French via wikidata] syn poster · 0 links
+    -- Radio Praga - Le onde della libertà [Czech / Russian via wikidata] syn poster · 0 links
+    -- Ziemia obiecana [Polish via cinema] syn poster · 0 links
+Bologna: 7 films (5 English)
+    sites: 10 per-show links, 6 times added, 0 Italian times dropped; venues not on MYmovies: europa.ccb:Europa→Europa, lumiere.cinetecabologna:Cinema Lumiere→Lumière, roma.ccb:Roma→Roma d'Essai
+    2026-12-07: 7 films (4 English)
+    2026-12-08: 8 films (6 English)
+    2026-12-09: 5 films (4 English)
+    2026-12-10: 1 films (1 English)
+    2026-12-11: 1 films (1 English)
+    2026-12-12: 0 films (0 English)
+    EN Club Kid [English via cinema] syn poster imdb · 1 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 1 links
+    EN Wild Horse Nine [English via cinema] syn poster · 3 links
+    EN Fjord [English / Norwegian / Swedish via cinema] syn poster imdb ott · 4 links
+    -- Parallel Tales [French via cinema] syn poster imdb · 1 links
+    EN Spider-Man - Brand New Day [English via tmdb] syn poster imdb ott · 0 links
+    -- Hangar Rojo [Spanish via wikidata] syn poster · 0 links
+Firenze: 10 films (6 English)
+    sites: 3 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-07: 3 films (2 English)
+    2026-12-08: 3 films (2 English)
+    2026-12-09: 0 films (0 English)
+    2026-12-10: 0 films (0 English)
+    2026-12-11: 0 films (0 English)
+    2026-12-12: 0 films (0 English)
+    EN Club Kid [English via cinema] syn poster imdb · 0 links
+    EN Behemoth! [English via cinema] syn poster stream · 1 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+    -- Majo no Takkyuubin [Japanese via wikidata] syn poster · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster · 1 links
+    EN Fjord [English / Norwegian / Swedish via cinema] syn poster imdb ott · 0 links
+    -- Parallel Tales [French via cinema] syn poster imdb · 1 links
+    EN Starlet [English via tmdb] syn poster imdb · 0 links
+    -- Past Future Continuous [Persian via tmdb] syn poster · 0 links
+    -- In the Chaos of Diwali [Hindi via tmdb] syn poster · 0 links
+Napoli: 8 films (5 English)
+    sites: 6 per-show links, 0 times added, 1 Italian times dropped
+    2026-12-07: 5 films (4 English)
+    2026-12-08: 5 films (4 English)
+    2026-12-09: 4 films (4 English)
+    2026-12-10: 0 films (0 English)
+    2026-12-11: 0 films (0 English)
+    2026-12-12: 0 films (0 English)
+    EN Club Kid [English via cinema] syn poster imdb · 2 links
+    EN Butterfly Jam [English via cinema] syn poster imdb · 2 links
+    EN Behemoth! [English via cinema] syn poster stream · 0 links
+    -- Majo no Takkyuubin [Japanese via wikidata] syn poster · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster · 1 links
+    EN Fjord [English / Swedish / Norwegian via cinema] syn poster imdb ott · 1 links
+    -- Parallel Tales [French via cinema] syn poster imdb · 0 links
+    -- Mustang [Italian via tmdb] syn poster · 0 links
+Genova: 6 films (5 English)
+    sites: 2 per-show links, 0 times added, 0 Italian times dropped; venues not on MYmovies: carignano.ccgenova:Filmclub→Circuito Filmclub, corallo.ccgenova:Corallo→Corallo
+    2026-12-07: 0 films (0 English)
+    2026-12-08: 0 films (0 English)
+    2026-12-09: 0 films (0 English)
+    2026-12-10: 0 films (0 English)
+    2026-12-11: 0 films (0 English)
+    2026-12-12: 0 films (0 English)
+    EN Club Kid [English via cinema] syn poster imdb · 1 links
+    EN Behemoth! [English via cinema] syn poster stream · 0 links
+    EN November 1963 [English via cinema] syn poster · 0 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster · 0 links
+    -- Fjord [Norwegian / English via cinema] syn poster imdb ott · 1 links
+Venezia: 3 films (2 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-07: 0 films (0 English)
+    2026-12-08: 0 films (0 English)
+    2026-12-09: 0 films (0 English)
+    2026-12-10: 0 films (0 English)
+    2026-12-11: 0 films (0 English)
+    2026-12-12: 0 films (0 English)
+    EN Behemoth! [English via cinema] syn poster stream · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster · 0 links
+    -- Fjord [Norwegian / English via cinema] syn poster imdb ott · 0 links
+Padova: 1 films (1 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-07: 0 films (0 English)
+    2026-12-08: 0 films (0 English)
+    2026-12-09: 0 films (0 English)
+    2026-12-10: 0 films (0 English)
+    2026-12-11: 0 films (0 English)
+    2026-12-12: 0 films (0 English)
+    EN Club Kid [English via cinema] syn poster imdb · 0 links
+Verona: 2 films (2 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-07: 0 films (0 English)
+    2026-12-08: 0 films (0 English)
+    2026-12-09: 0 films (0 English)
+    2026-12-10: 0 films (0 English)
+    2026-12-11: 0 films (0 English)
+    2026-12-12: 0 films (0 English)
+    EN Behemoth! [English via cinema] syn poster stream · 0 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+Bergamo: 1 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-07: 1 films (0 English)
+    2026-12-08: 0 films (0 English)
+    2026-12-09: 1 films (0 English)
+    2026-12-10: 0 films (0 English)
+    2026-12-11: 0 films (0 English)
+    2026-12-12: 0 films (0 English)
+    -- Fjord [Norwegian / English via cinema] syn poster imdb ott · 0 links
+Brescia: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-07: 0 films (0 English)
+    2026-12-08: 0 films (0 English)
+    2026-12-09: 0 films (0 English)
+    2026-12-10: 0 films (0 English)
+    2026-12-11: 0 films (0 English)
+    2026-12-12: 0 films (0 English)
+Monza: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped; venues not on MYmovies: capitol.spaziocinema:Capitol Anteo Spazio Cinema→Capitol
+    2026-12-07: 1 films (1 English)
+    2026-12-08: 0 films (0 English)
+    2026-12-09: 0 films (0 English)
+    2026-12-10: 0 films (0 English)
+    2026-12-11: 0 films (0 English)
+    2026-12-12: 0 films (0 English)
+Pisa: 1 films (1 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-07: 0 films (0 English)
+    2026-12-08: 0 films (0 English)
+    2026-12-09: 0 films (0 English)
+    2026-12-10: 0 films (0 English)
+    2026-12-11: 0 films (0 English)
+    2026-12-12: 0 films (0 English)
+    EN Butterfly Jam [English via cinema] syn poster imdb · 0 links
+Trieste: 2 films (2 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-07: 0 films (0 English)
+    2026-12-08: 0 films (0 English)
+    2026-12-09: 0 films (0 English)
+    2026-12-10: 0 films (0 English)
+    2026-12-11: 0 films (0 English)
+    2026-12-12: 0 films (0 English)
+    EN Butterfly Jam [English via cinema] syn poster imdb · 0 links
+    EN Minnie and Moskowitz [English via cinema] syn poster imdb · 0 links
+```
