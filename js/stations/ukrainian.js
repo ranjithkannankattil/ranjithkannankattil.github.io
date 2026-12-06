@@ -868,7 +868,9 @@ window.STATIONS = [
       "https://sv5.golosmira.com/radio/8020/rgm.mp3"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-social-net-ua",
@@ -1771,4 +1773,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

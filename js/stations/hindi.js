@@ -86,7 +86,9 @@ window.STATIONS = [
     "streams": [
       "https://www.desizoneradio.com/relay3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "big-92-7-fm",
@@ -116,6 +118,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
+    ],
+    "br": [
+      94
     ]
   },
   {
@@ -502,7 +507,8 @@ window.STATIONS = [
     "hidden": true,
     "br": [
       32
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "sandesh-radio",
@@ -693,7 +699,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -880,7 +886,10 @@ window.STATIONS = [
     "streams": [
       "https://ice6.securenetsystems.net/INTRADIO?type=.mp3"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      32
+    ]
   },
   {
     "id": "hits-fm-91-2",
@@ -951,7 +960,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1306,7 +1315,8 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio083/playlist.m3u8"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "offline": true
   },
   {
     "id": "aural-radio",
@@ -1480,7 +1490,8 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio212/chunklist.m3u8"
     ],
-    "added": "2026-11-05"
+    "added": "2026-11-05",
+    "offline": true
   },
   {
     "id": "retrobollywood",
@@ -1713,7 +1724,10 @@ window.STATIONS = [
     "streams": [
       "https://ice66.securenetsystems.net/TAJ"
     ],
-    "added": "2026-11-09"
+    "added": "2026-11-09",
+    "br": [
+      32
+    ]
   },
   {
     "id": "hindvani-fm",
@@ -1747,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

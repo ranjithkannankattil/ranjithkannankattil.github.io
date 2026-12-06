@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      987
+      972
     ]
   },
   {
@@ -463,7 +463,9 @@ window.STATIONS = [
       "https://channel_2.waveani.fun/stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "animenfo-radio",
@@ -886,10 +888,7 @@ window.STATIONS = [
     "streams": [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
-    "added": "2026-10-29",
-    "br": [
-      320
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "radio-gambaru",
@@ -1225,6 +1224,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "culture-failure",
+    "name": "Culture Failure",
+    "category": "music",
+    "streams": [
+      "https://culturefailure.com:8000/;"
+    ],
+    "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

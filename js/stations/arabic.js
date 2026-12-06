@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5"
     ],
     "br": [
-      64
+      80
     ]
   },
   {
@@ -108,7 +108,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/8s5u5tpdtwzuv"
     ],
     "br": [
-      96
+      80
     ]
   },
   {
@@ -473,9 +473,7 @@ window.STATIONS = [
       "https://webradio2.tda.dz:8001/Illizi_64K.mp3"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "noor-al-eman",
@@ -533,9 +531,7 @@ window.STATIONS = [
       "https://webradio3.tda.dz:8001/ElBahdja_64K.mp3"
     ],
     "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "darusalam-radio",
@@ -689,9 +685,7 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Chaine1_64K.mp3"
     ],
     "added": "2026-10-25",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-12",
@@ -725,9 +719,7 @@ window.STATIONS = [
       "https://webradio3.tda.dz:8001/Internationale_64K.mp3"
     ],
     "added": "2026-10-25",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "maura-ar",
@@ -799,7 +791,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -858,9 +850,7 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Jeunesse_64K.mp3"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "u-radio",
@@ -1002,9 +992,7 @@ window.STATIONS = [
       "https://webradio2.tda.dz:8001/TiziOuzou_64K.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "coran",
@@ -1014,9 +1002,7 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Coran_64K.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "zaman-fm",
@@ -1026,9 +1012,7 @@ window.STATIONS = [
       "https://webradio2.tda.dz:8001/Zamen_64K.mp3"
     ],
     "added": "2026-10-30",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "oran",
@@ -1038,9 +1022,7 @@ window.STATIONS = [
       "https://webradio2.tda.dz:8001/Oran_64K.mp3"
     ],
     "added": "2026-10-30",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "chaine-3",
@@ -1050,9 +1032,7 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Chaine3_64K.mp3"
     ],
     "added": "2026-10-30",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "fenn-radio",
@@ -1086,9 +1066,7 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Tlemcen_64K.mp3"
     ],
     "added": "2026-10-31",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "105-7-fm",
@@ -1098,7 +1076,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/r6eprdta6nhvv"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "hala-fm",
@@ -1192,9 +1172,7 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Ghardaia_64K.mp3"
     ],
     "added": "2026-11-01",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "101-4-hatay-tempo-fm",
@@ -1216,9 +1194,7 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Tamanrasset_64K.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "chaine-2",
@@ -1228,9 +1204,7 @@ window.STATIONS = [
       "https://webradio2.tda.dz:8001/Chaine2_64K.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "tripoli-fm-lebanon",
@@ -1276,9 +1250,7 @@ window.STATIONS = [
       "https://webradio3.tda.dz:8001/Setif_64K.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "constantine",
@@ -1288,9 +1260,7 @@ window.STATIONS = [
       "https://webradio3.tda.dz:8001/Constantine_64K.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "medina-fm",
@@ -1324,9 +1294,7 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Annaba_64K.mp3"
     ],
     "added": "2026-11-03",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "omniradio-sheikh-mahmoud-ali-al-banna",
@@ -1573,9 +1541,7 @@ window.STATIONS = [
       "https://webradio3.tda.dz:8001/Culture_64K.mp3"
     ],
     "added": "2026-11-06",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "virgin-radio-lebanon-stars",
@@ -1609,9 +1575,7 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/AinTimouchent_64K.mp3"
     ],
     "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "atlantic-radio-maroc",
@@ -1750,9 +1714,7 @@ window.STATIONS = [
       "https://webradio3.tda.dz:8001/Biskra_64K.mp3"
     ],
     "added": "2026-11-09",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "omniradio-abu-bakr-al-shatri",
@@ -1767,4 +1729,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

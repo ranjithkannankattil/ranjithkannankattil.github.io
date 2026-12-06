@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://icecast.livetv.az/yurdfm"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "naxcvan-radiosu",
@@ -94,9 +92,7 @@ window.STATIONS = [
     "streams": [
       "https://icecast.livetv.az/mediafm"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "naz-radio",
@@ -136,9 +132,7 @@ window.STATIONS = [
     "streams": [
       "https://icecast.livetv.az/antennfm"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "media-fm-mugam",
@@ -147,9 +141,7 @@ window.STATIONS = [
     "streams": [
       "https://icecast.livetv.az/mediamugam"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "dalgafm-92-5",
@@ -192,9 +184,7 @@ window.STATIONS = [
     "streams": [
       "https://icecast.livetv.az/mediajazz"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "vintage-radio-azerbaijan",
@@ -216,7 +206,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4080
+      4610
     ]
   },
   {
@@ -229,7 +219,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2691
+      2028
     ]
   },
   {
@@ -369,9 +359,7 @@ window.STATIONS = [
       "https://icecast.livetv.az/yusif"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "usaqlar-radio",
@@ -410,4 +398,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

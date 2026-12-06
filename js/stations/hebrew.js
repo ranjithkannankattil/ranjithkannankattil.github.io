@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      145
+      146
     ]
   },
   {
@@ -570,7 +570,10 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      32
+    ]
   },
   {
     "id": "kol-radio",
@@ -713,7 +716,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      96
+      24
     ]
   },
   {
@@ -796,9 +799,7 @@ window.STATIONS = [
       "https://listen.radioking.com/radio/37085/stream/73406"
     ],
     "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-2000",
@@ -891,7 +892,10 @@ window.STATIONS = [
     "streams": [
       "https://live.ecast.co.il/stream/radioneto1"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-orenu",
@@ -900,7 +904,10 @@ window.STATIONS = [
     "streams": [
       "https://myradio24.org/orenu"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-kol-yizrael",
@@ -909,7 +916,37 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/yezreel"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "toker-fm",
+    "name": "Toker FM",
+    "category": "music",
+    "streams": [
+      "https://broadcast.adpronet.com/radio/6060/radio.mp3"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "tshuva-fm",
+    "name": "Tshuva FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/0n5wzu13cpeuv"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "station-8",
+    "name": "Лучшее радио",
+    "category": "music",
+    "streams": [
+      "https://servidor35-5.brlogic.com:7080/live"
+    ],
+    "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

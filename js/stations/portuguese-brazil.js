@@ -370,7 +370,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://srv1.braudio.com.br:7308/;stream.nsv"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-bandeirantes-sao-paulo",
@@ -1765,4 +1766,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

@@ -328,9 +328,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream1.468.gr/8004/stream"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -1157,10 +1154,7 @@ window.STATIONS = [
     "streams": [
       "https://stream1.468.gr/8108/stream"
     ],
-    "added": "2026-11-01",
-    "br": [
-      320
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "athens-free-radio",
@@ -1680,7 +1674,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -1756,4 +1750,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

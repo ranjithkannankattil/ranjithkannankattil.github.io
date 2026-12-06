@@ -474,7 +474,8 @@ window.STATIONS = [
     "streams": [
       "https://28513.live.streamtheworld.com/HR_POP_SC"
     ],
-    "added": "2026-10-25"
+    "added": "2026-10-25",
+    "offline": true
   },
   {
     "id": "radio-rojc",
@@ -507,7 +508,8 @@ window.STATIONS = [
     "streams": [
       "https://28503.live.streamtheworld.com/DUBROVNIKAAC_SC"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "offline": true
   },
   {
     "id": "hrt-radio-pula",
@@ -625,7 +627,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -827,7 +829,8 @@ window.STATIONS = [
     "streams": [
       "https://28513.live.streamtheworld.com/HR_CLASSICS_SC"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "offline": true
   },
   {
     "id": "hrt-radio-zadar",
@@ -979,7 +982,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      170
+      160
     ]
   },
   {
@@ -1323,7 +1326,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/f39fzp6gc18uv"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-vallis-aurea",
@@ -1332,7 +1338,10 @@ window.STATIONS = [
     "streams": [
       "https://ec2s.crolive.com.hr:2265/stream"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-san",
@@ -1341,7 +1350,28 @@ window.STATIONS = [
     "streams": [
       "https://stream.master-dizajn.com/8020/stream"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "rama",
+    "name": "Rama",
+    "category": "music",
+    "streams": [
+      "https://stream1.srvnetplus.com:18157/stream"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "free",
+    "name": "Free",
+    "category": "music",
+    "streams": [
+      "https://eliot.vestreams.com/8008/stream"
+    ],
+    "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

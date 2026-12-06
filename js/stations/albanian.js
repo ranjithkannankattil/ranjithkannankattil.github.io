@@ -85,6 +85,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.nestnews.al/listen/nest-radio/radio.mp3"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -291,7 +294,9 @@ window.STATIONS = [
     "streams": [
       "https://radios.albaniadigitalradio.al/albanialoveradio"
     ],
-    "offline": true
+    "br": [
+      160
+    ]
   },
   {
     "id": "radio-lushnja",
@@ -490,7 +495,9 @@ window.STATIONS = [
       "https://radios.albaniadigitalradio.al/albaniaradiodj"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-popullore",
@@ -863,7 +870,10 @@ window.STATIONS = [
     "streams": [
       "https://servidor23-3.brlogic.com:7162/live"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

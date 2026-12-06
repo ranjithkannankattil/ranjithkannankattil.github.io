@@ -506,7 +506,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/avuxx3srp7zuv"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "inanda-fm-884",
@@ -516,6 +519,24 @@ window.STATIONS = [
       "https://streaming.fabrik.fm/inandafm/echocast/audio/low/index.m3u8"
     ],
     "added": "2026-12-05"
+  },
+  {
+    "id": "trulight-radio-xm",
+    "name": "TruLight Radio XM",
+    "category": "music",
+    "streams": [
+      "https://s18.myradiostream.com/:9438/listen.mp3"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "voice-of-the-cape",
+    "name": "Voice of the Cape",
+    "category": "music",
+    "streams": [
+      "https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8"
+    ],
+    "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

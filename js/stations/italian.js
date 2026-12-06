@@ -175,7 +175,9 @@ window.STATIONS = [
     "streams": [
       "https://onair.armisa.it/listen/armisa/radio.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "virgin-radio-classic-rock",
@@ -341,7 +343,7 @@ window.STATIONS = [
       "https://icy.unitedradio.it/101Legend.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -646,7 +648,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      88
+      128
     ]
   },
   {
@@ -1082,7 +1084,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      88
+      128
     ]
   },
   {
@@ -1178,7 +1180,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1765,4 +1767,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

@@ -1329,7 +1329,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      64
+      96
     ]
   },
   {
@@ -1457,9 +1457,7 @@ window.STATIONS = [
       "https://radiohub.kz/s/retrofm/112/playlist.m3u8"
     ],
     "added": "2026-11-06",
-    "br": [
-      116
-    ]
+    "offline": true
   },
   {
     "id": "stand-up",
@@ -1550,9 +1548,7 @@ window.STATIONS = [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
     "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "89-1fm",
@@ -1700,4 +1696,4 @@ window.STATIONS = [
     "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

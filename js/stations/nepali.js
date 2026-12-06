@@ -160,9 +160,7 @@ window.STATIONS = [
       "https://stream1.radionepal.gov.np/live/"
     ],
     "added": "2026-11-13",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "dhadkan-fm-91-8-mhz",
@@ -244,9 +242,7 @@ window.STATIONS = [
       "https://astream.nepalipatro.com.np:8119/index.html"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "unique-fm",
@@ -261,4 +257,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

@@ -38,7 +38,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      128
+      127
     ]
   },
   {
@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -130,9 +130,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      178
-    ],
-    "offline": true
+      172
+    ]
   },
   {
     "id": "m80-radio-ballads",
@@ -192,7 +191,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://27793.live.streamtheworld.com/RFM_PORTUGALAAC.aac"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "antena-1-main",
@@ -280,8 +280,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      172,
-      172
+      177,
+      177
     ]
   },
   {
@@ -314,7 +314,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      167
+      169
     ],
     "offline": true
   },
@@ -382,9 +382,10 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR"
     ],
     "br": [
-      259,
+      260,
       262
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "rca-radio-clube-de-armamar",
@@ -461,7 +462,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -473,9 +474,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      167
-    ],
-    "offline": true
+      173
+    ]
   },
   {
     "id": "antena-1-acores-portugal",
@@ -486,7 +486,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      179
+      166
     ]
   },
   {
@@ -571,8 +571,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       165
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-observador",
@@ -619,7 +618,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -643,7 +642,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -751,7 +750,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -785,7 +784,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -807,7 +806,8 @@ window.STATIONS = [
     "streams": [
       "https://27793.live.streamtheworld.com/LIVESTREAMAAC.aac"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "offline": true
   },
   {
     "id": "76-8-oceano-pacifico",
@@ -1166,7 +1166,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1453,7 +1453,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      167
+      170
     ]
   },
   {
@@ -1603,7 +1603,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      171
+      177
     ]
   },
   {
@@ -1651,7 +1651,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -1775,4 +1775,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

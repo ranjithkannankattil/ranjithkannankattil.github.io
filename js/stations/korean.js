@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      126
+      121
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      135
+      155
     ]
   },
   {
@@ -356,7 +356,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1150
+      1148
     ]
   },
   {
@@ -369,7 +369,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1318
+      1272
     ]
   },
   {
@@ -382,7 +382,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1152
+      1138
     ]
   },
   {
@@ -394,7 +394,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      98
+      97
     ]
   },
   {
@@ -419,7 +419,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1149
+      1136
     ]
   },
   {
@@ -432,9 +432,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4433
-    ],
-    "offline": true
+      4462
+    ]
   },
   {
     "id": "96-kool-fm",
@@ -633,7 +632,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1152
+      1150
     ]
   },
   {
@@ -646,7 +645,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1109
+      1134
     ]
   },
   {
@@ -831,7 +830,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2351
+      2222
     ]
   },
   {
@@ -865,7 +864,19 @@ window.STATIONS = [
     "streams": [
       "https://radio.verthi.me/stream/kr-music.aac"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      160
+    ]
+  },
+  {
+    "id": "culture-failure",
+    "name": "Culture Failure",
+    "category": "music",
+    "streams": [
+      "https://culturefailure.com:8000/;"
+    ],
+    "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

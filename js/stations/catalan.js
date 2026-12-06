@@ -274,9 +274,7 @@ window.STATIONS = [
     "streams": [
       "https://directe.eixamplebarcelonaradio.com:8443/radioOnline"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "comboi-la-radio-de-la-terreta",
@@ -1182,7 +1180,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_REUS.mp3"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-sabadell",
@@ -1191,7 +1192,10 @@ window.STATIONS = [
     "streams": [
       "https://streamer.radio.co/s39e9c768a/listen"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-santpedor-90-0fm",
@@ -1200,7 +1204,37 @@ window.STATIONS = [
     "streams": [
       "https://radiosantpedor.radioca.st/stream"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "ser-lleida",
+    "name": "SER Lleida",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_LLEIDA.mp3"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "radio5-islas-baleares",
+    "name": "radio5 Islas Baleares",
+    "category": "music",
+    "streams": [
+      "https://dispatcher.rndfnk.com/crtve/rne5/pmi/mp3/high"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "ser-ibiza",
+    "name": "SER Ibiza",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_IBIZA.mp3"
+    ],
+    "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

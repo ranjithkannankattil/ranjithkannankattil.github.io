@@ -123,9 +123,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/5022308/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "nhk-world-radio",
@@ -236,8 +234,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qtfm.cn/live/20500215/64k.mp3"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "station-17",
@@ -257,9 +254,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/276/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-19",
@@ -327,9 +322,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qtfm.cn/live/20500182/64k.mp3"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -627,8 +619,7 @@ window.STATIONS = [
     "streams": [
       "https://live.fm891.net/192k.aac"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "station-31",
@@ -655,10 +646,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/336/64k.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "station-33",
@@ -872,9 +860,7 @@ window.STATIONS = [
       "https://lhttp.qtfm.cn/live/15318341/64k.mp3"
     ],
     "added": "2026-10-30",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "jesus-is-lord-radio",
@@ -1069,10 +1055,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/20071/64k.mp3"
     ],
-    "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "station-43",
@@ -1117,10 +1100,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/267/64k.mp3"
     ],
-    "added": "2026-11-03",
-    "br": [
-      64
-    ]
+    "added": "2026-11-03"
   },
   {
     "id": "hi-fi-radio",
@@ -1568,7 +1548,9 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/4581/64k.mp3"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "971-fm97-1",
@@ -1595,4 +1577,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

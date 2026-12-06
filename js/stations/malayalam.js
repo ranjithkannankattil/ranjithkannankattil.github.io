@@ -73,6 +73,10 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/chunklist.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/playlist.m3u8"
+    ],
+    "br": [
+      0,
+      96
     ]
   },
   {
@@ -220,8 +224,7 @@ window.STATIONS = [
     "name": "AIR Kozhikode FM",
     "category": "air",
     "streams": [
-      "https://radio.wavespb.com/live/b69c296065db7627/b69c296065db7627.m3u8",
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio083/playlist.m3u8"
+      "https://radio.wavespb.com/live/b69c296065db7627/b69c296065db7627.m3u8"
     ],
     "akv": "Akashvani Kozhikode Real FM"
   },
@@ -231,6 +234,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://ice42.securenetsystems.net/CR90?type=.mp3"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -270,7 +276,8 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "airkannur",
@@ -398,6 +405,9 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -443,6 +453,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://onair.junefm.in/live"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -495,7 +508,7 @@ window.STATIONS = [
       "https://a5.asurahosting.com:7450/radio.mp3"
     ],
     "br": [
-      192
+      320
     ]
   },
   {
@@ -1122,6 +1135,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ice7.securenetsystems.net/AMENFM"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -1335,7 +1351,10 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      94
+    ]
   },
   {
     "id": "aural-oldies",
@@ -1530,4 +1549,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T03:06Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

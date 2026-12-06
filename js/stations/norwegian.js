@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      192,
+      191,
       128
     ]
   },
@@ -45,7 +45,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h"
     ],
     "br": [
-      158
+      159
     ]
   },
   {
@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      192
+      191
     ]
   },
   {
@@ -250,7 +250,7 @@ window.STATIONS = [
       "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
     ],
     "br": [
-      158,
+      159,
       192
     ]
   },
@@ -361,7 +361,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -383,7 +383,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h"
     ],
     "br": [
-      159
+      158
     ]
   },
   {
@@ -447,9 +447,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.radiorakel.no/radiorakel_hq"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -509,7 +506,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      159
+      158
     ]
   },
   {
@@ -557,7 +554,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-15",
     "br": [
-      158
+      159
     ]
   },
   {
@@ -891,7 +888,10 @@ window.STATIONS = [
     "streams": [
       "https://straumod.blindeforbundet.no/radio.mp3"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-st",
@@ -900,7 +900,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radio-ost.no/radioost_hq"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      192
+    ]
   },
   {
     "id": "sabbath-radio",
@@ -909,7 +912,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/460760/stream/516014"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radios",
+    "name": "RadiOs",
+    "category": "music",
+    "streams": [
+      "https://lyd.radios.no/radios_hq"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "solr-radioen",
+    "name": "Solør Radioen",
+    "category": "music",
+    "streams": [
+      "https://lyd.radioene.no/solor.mp3"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "nrk-p1-telemark",
+    "name": "NRK P1 Telemark",
+    "category": "music",
+    "streams": [
+      "https://lyd.nrk.no/nrk_radio_p1_telemark_mp3_h"
+    ],
+    "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

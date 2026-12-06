@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      78
+      75
     ]
   },
   {
@@ -446,9 +446,7 @@ window.STATIONS = [
     "streams": [
       "https://streamnavs.net:8133/live"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "rmn-dyri-iloilo",
@@ -1031,10 +1029,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.hornhost.com/8084/stream"
     ],
-    "added": "2026-12-04",
-    "br": [
-      96
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "88-9-ofw-cool-radio",
@@ -1103,7 +1098,10 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8094/stream"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      96
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

@@ -183,7 +183,7 @@ window.STATIONS = [
       "https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8"
     ],
     "br": [
-      48
+      50
     ]
   },
   {
@@ -326,10 +326,7 @@ window.STATIONS = [
       "https://stream.radiotedu.com/cazz-flac",
       "https://stream.radiotedu.com/cazz"
     ],
-    "br": [
-      320,
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radyo-ilahi",
@@ -496,7 +493,8 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "power-dance",
@@ -567,7 +565,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -698,9 +696,7 @@ window.STATIONS = [
       "https://stream.radiotedu.com/lofi"
     ],
     "added": "2026-10-26",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "canliradyo-tr-canl-radyo-mac-dinle",
@@ -1192,11 +1188,13 @@ window.STATIONS = [
     "name": "RadioTEDU Classic",
     "category": "music",
     "streams": [
+      "https://stream.radiotedu.com/classic",
       "https://stream.radiotedu.com/classic-flac"
     ],
     "added": "2026-11-02",
     "br": [
-      320
+      320,
+      0
     ]
   },
   {
@@ -1629,10 +1627,7 @@ window.STATIONS = [
     "streams": [
       "https://icecast.netmedya.net/kupefm"
     ],
-    "added": "2026-11-08",
-    "br": [
-      192
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "mega-radyo-fm-97-7",
@@ -1690,9 +1685,7 @@ window.STATIONS = [
       "https://stream.radiotedu.com/rock"
     ],
     "added": "2026-11-09",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-turkish",
@@ -1743,4 +1736,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

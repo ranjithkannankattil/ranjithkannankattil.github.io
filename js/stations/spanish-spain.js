@@ -52,9 +52,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://wecast09-h-cloud.flumotion.com/copesedes/sevilla-mas.mp3"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -231,9 +228,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://wecast09-h-cloud.flumotion.com/copesedes/cartagena.mp3"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -405,7 +399,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://27833.live.streamtheworld.com/RADIOLEAAC_SC"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "rne-radio-clasica",
@@ -549,7 +544,8 @@ window.STATIONS = [
     "streams": [
       "https://20043.live.streamtheworld.com/RADIOLE.mp3"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "offline": true
   },
   {
     "id": "los-40-catalunya",
@@ -870,7 +866,8 @@ window.STATIONS = [
     "streams": [
       "https://20043.live.streamtheworld.com/SER_VALENCIA_SC"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "offline": true
   },
   {
     "id": "dark-city-signal",
@@ -1757,4 +1754,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -735,7 +735,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -759,7 +759,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -771,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -831,7 +831,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -903,7 +903,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -939,7 +939,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -974,7 +974,9 @@ window.STATIONS = [
       "https://radioserver.dk/silkeborg"
     ],
     "added": "2026-12-05",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "dansktop-favoritter",
@@ -985,7 +987,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1007,7 +1009,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.probroadcast.dk/slagelsemp3"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      192
+    ]
   },
   {
     "id": "meditation",
@@ -1016,7 +1021,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/RP12_premium_96.aac"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      95
+    ]
   },
   {
     "id": "radio-sonik-80s-and-more",
@@ -1025,7 +1033,37 @@ window.STATIONS = [
     "streams": [
       "https://str01.fluidstream.net/Fluid01_7210.aac"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "tnt-radio",
+    "name": "TNT Radio",
+    "category": "music",
+    "streams": [
+      "https://usa18.fastcast4u.com/proxy/tanderse2?mp=%2F1"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "radiomojn-gold-dk",
+    "name": "Radiomojn-gold.dk",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/698273/stream/763235"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "sommerhits",
+    "name": "Sommerhits",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/RP02_premium_96.aac"
+    ],
+    "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

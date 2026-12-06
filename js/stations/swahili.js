@@ -65,7 +65,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/5w8y7wcf9x8uv"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -490,7 +490,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      32
+      128
     ]
   },
   {
@@ -621,9 +621,7 @@ window.STATIONS = [
       "https://uksoutha.streaming.broadcast.radio/familyradio"
     ],
     "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "capital-fm-kenya",
@@ -681,9 +679,7 @@ window.STATIONS = [
       "https://efmradio-atunwadigital.streamguys1.com/efmradio"
     ],
     "added": "2026-12-05",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "tbc-taifa",
@@ -716,7 +712,10 @@ window.STATIONS = [
     "streams": [
       "https://radiomaisha-atunwadigital.streamguys1.com/radiomaisha"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-47",
@@ -725,7 +724,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.shoutcast.com/radio-47"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "habari-njema-radio",
@@ -734,7 +736,37 @@ window.STATIONS = [
     "streams": [
       "https://uk4-vn.mixstream.net/8084/listen.mp3"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "radio44-kenya",
+    "name": "Radio44 Kenya",
+    "category": "music",
+    "streams": [
+      "https://main.smanelcast.com:8030/radio.mp3"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "ruben-fm",
+    "name": "Ruben FM",
+    "category": "music",
+    "streams": [
+      "https://rubenfm-atunwadigital.streamguys1.com/RubenFM"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "hot96-fm",
+    "name": "Hot96 FM",
+    "category": "music",
+    "streams": [
+      "https://hot96-atunwadigital.streamguys1.com/hot96"
+    ],
+    "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";

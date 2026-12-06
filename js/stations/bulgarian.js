@@ -1280,7 +1280,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-orgazam-folk",
@@ -1289,7 +1292,10 @@ window.STATIONS = [
     "streams": [
       "https://ams-pioneer02.dedicateware.com:1185/stream"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-15",
@@ -1298,7 +1304,19 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_L_SC"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      48
+    ]
+  },
+  {
+    "id": "station-16",
+    "name": "Радио Вероника",
+    "category": "music",
+    "streams": [
+      "https://play.global.audio/veronika.opus"
+    ],
+    "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-05T22:02Z";
+window.STATIONS_CHECKED = "2026-12-06T08:49Z";
