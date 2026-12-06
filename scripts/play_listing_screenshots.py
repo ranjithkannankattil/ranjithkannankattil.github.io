@@ -14,7 +14,7 @@ from googleapiclient.http import MediaFileUpload
 
 PKG = "com.ranjithkb.radio"
 version = sys.argv[1]
-tv = version == "tv"
+tv = version.startswith("tv")   # "tv" or a dated TV set such as "tv-2.10.2"
 base = f"https://media.ranjithkb.com/radio/play/{version}"
 prefix, kind = ("tv", "tvScreenshots") if tv else ("play", "phoneScreenshots")
 
