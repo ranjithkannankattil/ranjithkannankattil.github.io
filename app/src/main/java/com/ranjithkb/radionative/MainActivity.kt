@@ -581,12 +581,16 @@ fun App(c: MediaController?) {
         }
     }
     if (welcome) {
-        WelcomeFlow(cols, homeCol, newInstall, onMoreLanguages = { welcomeLang = it }) { col, look ->
-            colId = col; homeCol = col; Theme.look = look; Theme.save(ctx); Welcome.done(ctx); welcome = false; go(HOME)
+        WelcomeFlow(cols, homeCol, newInstall, onMoreLanguages = { welcomeLang = it }) { col, look, simple ->
+            colId = col; homeCol = col; Theme.look = look; Theme.simple = simple; if (simple) Theme.text = maxOf(Theme.text, 1)
+            Theme.save(ctx); Welcome.done(ctx); welcome = false; go(HOME)
+            if (simple) Tour.done(ctx)              // the tour explains the full app; Simple mode needs none
         }
         welcomeLang?.let { pick -> LanguageDialog(cols.filter { it.id != PICKS && it.id != ALL }, homeCol, { pick(it); welcomeLang = null }) { welcomeLang = null } }
     }
-    if (!welcome && tourStep >= 0 && page == null && !search && !full) {
+    // Simple mode: one big-button screen over everything (the player service, car and alarms carry on as usual)
+    if (!welcome && Theme.simple) SimpleApp(cols, now, c, stats?.week ?: emptyMap(), homeCol, ::play) { Theme.simple = false; Theme.save(ctx) }
+    if (!welcome && !Theme.simple && tourStep >= 0 && page == null && !search && !full) {
         LaunchedEffect(Unit) { if (tab != 0) go(0) }
         TourOverlay(tourStep, onStep = { tourStep = it }, onEnd = ::endTour)
     }

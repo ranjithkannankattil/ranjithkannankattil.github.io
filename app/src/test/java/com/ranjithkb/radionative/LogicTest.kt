@@ -868,4 +868,12 @@ class LogicTest {
         assertTrue(PlayerHint.text("std").contains("Next station"))
         assertFalse(PlayerHint.text("std").contains("Tuning"))
     }
+
+    @Test fun simple_mode_starts_with_favourites_else_the_most_listened() {
+        val a = Station("a", "A", "", listOf("https://a"), col = "malayalam"); val b = Station("b", "B", "", listOf("https://b"), col = "malayalam")
+        val c = Station("c", "C", "", listOf("https://c"), col = "malayalam")
+        assertEquals(listOf(c), Simple.starting(listOf(c), listOf(a, b), emptyMap()))
+        assertEquals(listOf(b, a), Simple.starting(emptyList(), listOf(a, b), mapOf("malayalam:b" to 90, "malayalam:a" to 10)))
+        assertEquals(listOf(b, a, c), Simple.byListening(listOf(a, b, c), mapOf("malayalam:b" to 5)))
+    }
 }

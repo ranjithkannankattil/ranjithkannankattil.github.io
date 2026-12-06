@@ -244,6 +244,10 @@ fun SettingsScreen(close: () -> Unit, scroll: androidx.compose.foundation.Scroll
             ToggleItem(t("Carry on after videos"), Theme.resume, icon = Icons.Outlined.Replay,
                 sub = t("The radio comes back after a video in another app. Never during calls.")) { Theme.resume = it; save() }
             RowLine()
+            // 2.10.2: back to the big-button Simple mode (its own Settings has "Switch to the full app")
+            ToggleItem(t("Simple mode"), Theme.simple, icon = Icons.Outlined.TouchApp,
+                sub = t("Big buttons and big letters. Just your stations: play, stop, next.")) { Theme.simple = it; save() }
+            RowLine()
             ToggleItem(t("Play the last station on opening"), Theme.autoPlay, icon = Icons.Outlined.PlayCircle,
                 sub = t("Opening the app, on the phone or in the car, starts the station you last played")) { Theme.autoPlay = it; save() }
         }

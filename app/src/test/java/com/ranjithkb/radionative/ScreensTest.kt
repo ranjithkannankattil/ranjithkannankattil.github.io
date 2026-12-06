@@ -755,7 +755,7 @@ class ScreensTest {
     private val wCols = listOf(Collection("malayalam", "Malayalam", "മലയാളം", "", emptyList()), Collection("tamil", "Tamil", "தமிழ்", "", emptyList()),
         Collection("hindi", "Hindi", "हिन्दी", "", emptyList()), Collection("english-news", "English news", "", "", emptyList()))
     @Test fun w01_welcome_language() {
-        shot("w01-welcome-language", false) { WelcomeFlow(wCols, "malayalam", true, {}) { _, _ -> } }
+        shot("w01-welcome-language", false) { WelcomeFlow(wCols, "malayalam", true, {}) { _, _, _ -> } }
         rule.onNodeWithText("Choose your language").assertExists()
         rule.onNodeWithText("ഭാഷ തിരഞ്ഞെടുക്കുക").assertExists(); rule.onNodeWithText("भाषा चुनें").assertExists()
         rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
@@ -763,13 +763,33 @@ class ScreensTest {
     }
     @Test fun w02_welcome_radio_new_install_starts_on_the_1970s() {
         var got: Pair<String, String>? = null
-        rule.setContent { WelcomeFlow(wCols, "malayalam", true, {}) { c, l -> got = c to l } }
-        rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
-        rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
+        rule.setContent { WelcomeFlow(wCols, "malayalam", true, {}) { c, l, _ -> got = c to l } }
+        repeat(3) { rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle() }     // language, stations, Full
         rule.onNodeWithText("Pick your radio").assertExists()
         rule.onNodeWithTag("look-receiver").assertIsSelected()
         rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
         assertEquals("malayalam" to "receiver", got)
+    }
+    @Test fun w05_choosing_simple_skips_the_radio_looks() {
+        var got: Triple<String, String, Boolean>? = null
+        rule.setContent { WelcomeFlow(wCols, "malayalam", true, {}) { c, l, simple -> got = Triple(c, l, simple) } }
+        repeat(2) { rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle() }
+        rule.onNodeWithTag("mode-simple").performClick(); rule.waitForIdle()
+        rule.onNodeWithText("Start listening").assertExists()                 // no radio step in Simple mode
+        rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
+        assertEquals(true, got?.third)
+    }
+    // 2.10.2 Simple mode (canvas, 6 Dec 2026)
+    private val simpleSts get() = sts.take(4)
+    @Test fun s01_simple_home_playing() {
+        shot("s01-simple-home", false) { SimpleHome(now(true, false).apply { id = "st|" + simpleSts[0].key }, null, simpleSts, { _, _ -> }, {}, {}) }
+        rule.onNodeWithTag("simple-play").assertExists(); rule.onNodeWithText("Softer", substring = true).assertExists()
+        rule.onAllNodesWithTag("simple-row").assertCountEquals(4)
+    }
+    @Test fun s02_simple_pick() = shot("s02-simple-pick", false) { SimplePick(wCols, "malayalam", sts.take(2), emptyMap()) {} }
+    @Test fun s03_simple_settings_has_the_way_back() {
+        shot("s03-simple-settings", false) { SimpleSettings({}, {}, {}) }
+        rule.onNodeWithTag("simple-full").assertExists()
     }
     @Test fun w03_look_sheet() = shot("w03-look-sheet", false) { LookSheet {} }
     @Test fun w04_player_with_hint_and_look_button() {

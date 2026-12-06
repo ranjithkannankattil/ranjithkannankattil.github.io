@@ -33,7 +33,7 @@ import androidx.compose.ui.unit.sp
 /**
  * The one-time welcome (2.10.2, agreed on the canvas 5–6 Dec 2026, mainly for older listeners who won't go into Settings):
  * step 1 the app's language, asked in all three (Malayalam, English, Hindi); step 2 the language you listen in;
- * step 3 how the radio looks, as big pictures.
+ * step 3 Simple or Full; step 4 (Full only) how the radio looks, as big pictures.
  * New installs see it first; everyone else sees it once after this update, with their current choices ticked, so
  * one tap keeps them. New installs start on the 1970s hi-fi receiver (his choice), everyone else keeps their look.
  */
@@ -117,11 +117,13 @@ fun LookTiles(selected: String, suggested: String? = null, columns: Int = 2, onP
 /** The welcome: language, then the radio. [onDone] gets the chosen station language and look. */
 @Composable
 fun WelcomeFlow(cols: List<Collection>, currentCol: String, newInstall: Boolean, onMoreLanguages: (onPick: (String) -> Unit) -> Unit,
-                onDone: (col: String, look: String) -> Unit) {
+                onDone: (col: String, look: String, simple: Boolean) -> Unit) {
     val ctx = LocalContext.current
     var step by rememberSaveable { mutableIntStateOf(0) }
     var col by rememberSaveable { mutableStateOf(currentCol) }
     var look by rememberSaveable { mutableStateOf(Welcome.startLook(newInstall, Theme.look)) }
+    var simple by rememberSaveable { mutableStateOf(Theme.simple) }
+    val last = if (simple) 2 else 3          // Simple mode has no radio looks to pick
     androidx.activity.compose.BackHandler(step > 0) { step -= 1 }
     Column(Modifier.fillMaxSize().background(Paper).statusBarsPadding().navigationBarsPadding().testTag("welcome")
         .padding(horizontal = 22.dp, vertical = 16.dp)) {
@@ -150,6 +152,18 @@ fun WelcomeFlow(cols: List<Collection>, currentCol: String, newInstall: Boolean,
                     Text(t("More languages") + " ▾", fontSize = 17.sp, color = AccentText, modifier = Modifier.align(Alignment.CenterHorizontally)
                         .heightIn(min = 48.dp).clickable { onMoreLanguages { col = it } }.padding(12.dp))
                 }
+            } else if (step == 2) {
+                Text(t("How would you like the radio?"), fontSize = 30.sp, lineHeight = 35.sp, fontWeight = FontWeight.Light, color = Title,
+                    textAlign = TextAlign.Center, modifier = Modifier.padding(top = 10.dp))
+                Text(t("You can change this any time."), fontSize = 16.sp, color = Soft, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 6.dp))
+                Column(Modifier.padding(top = 22.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    BigChoice(t("Simple"), t("Big buttons and big letters. Just your stations: play, stop, next."), simple,
+                        Modifier.heightIn(min = 96.dp).testTag("mode-simple")) { simple = true }
+                    BigChoice(t("Full"), t("Everything: Home, moods, all languages, settings."), !simple,
+                        Modifier.heightIn(min = 96.dp).testTag("mode-full")) { simple = false }
+                }
+                Text(t("Setting this up for someone else? Choose Simple, then pick their stations."), fontSize = 15.sp, color = Soft,
+                    textAlign = TextAlign.Center, modifier = Modifier.padding(top = 16.dp))
             } else {
                 Text(t("Pick your radio"), fontSize = 30.sp, fontWeight = FontWeight.Light, color = Title, textAlign = TextAlign.Center,
                     modifier = Modifier.padding(top = 10.dp))
@@ -161,12 +175,12 @@ fun WelcomeFlow(cols: List<Collection>, currentCol: String, newInstall: Boolean,
             }
         }
         Box(Modifier.fillMaxWidth().heightIn(min = 58.dp).clip(RoundedCornerShape(29.dp)).background(AccentText)
-            .clickable { if (step < 2) step += 1 else onDone(col, look) }.testTag("welcome-next"), contentAlignment = Alignment.Center) {
-            Text(if (step < 2) t("Next") else t("Start listening"), color = Color.White, fontSize = 19.sp)
+            .clickable { if (step < last) step += 1 else onDone(col, look, simple) }.testTag("welcome-next"), contentAlignment = Alignment.Center) {
+            Text(if (step < last) t("Next") else t("Start listening"), color = Color.White, fontSize = 19.sp)
         }
         if (step > 0) Text(t("Back"), fontSize = 16.sp, color = Soft, modifier = Modifier.align(Alignment.CenterHorizontally)
             .heightIn(min = 44.dp).clickable { step -= 1 }.padding(10.dp))
-        StepDots(step, of = 3)
+        StepDots(step, of = last + 1)
     }
 }
 

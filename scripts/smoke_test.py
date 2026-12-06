@@ -73,7 +73,7 @@ sh(f"adb shell am start -W -n {PKG}/com.ranjithkb.radionative.MainActivity", che
 time.sleep(8)
 
 # the one-time welcome (2.10.2): Next, then Start listening (Malayalam and the 1970s radio are already chosen)
-for label in ("next", "next", "start listening"):
+for label in ("next", "next", "next", "start listening"):
     for _ in range(10):
         hit = [b for t, d, b in nodes() if t.lower() == label]
         if hit:
