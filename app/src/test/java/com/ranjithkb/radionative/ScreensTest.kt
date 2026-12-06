@@ -798,7 +798,7 @@ class ScreensTest {
         shot("w04-player-hint", false) { Player(true, song = false) }
         rule.onNodeWithTag("look-button").assertExists()
         rule.onNodeWithTag("player-hint", useUnmergedTree = true).assertExists()
-        rule.onAllNodesWithText("Next station").assertCountEquals(1)
+        rule.onAllNodesWithText("Next\nstation").assertCountEquals(1)
     }
     @Test fun r16_tag_sheet_has_the_list_and_a_box_for_your_own() {
         shot("r16-tag-sheet", false) { TagSheet("malayalam:radiomango", "Radio Mango", "malayalam", listOf("Today's hits")) {} }

@@ -508,7 +508,8 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     IconButton(collapse, Modifier.size(48.dp).offset(x = (-12).dp)) { LineIcon(R.drawable.ln_down, "Back to the stations", 24) }
                     Box(Modifier.weight(1f), contentAlignment = Alignment.Center) {
-                        Label(if (language.isNotBlank()) "Now playing · $language" else "Now playing", Soft, 10) }
+                        // just the language now that the Radio look button shares the line (2.10.2)
+                        Label(language.ifBlank { "Now playing" }, Soft, 10) }
                     // the looks, straight from the player (2.10.2: older listeners won't find them in Settings)
                     Row(Modifier.heightIn(min = 44.dp).clip(RoundedCornerShape(22.dp)).border(1.dp, Line, RoundedCornerShape(22.dp))
                         .clickable(onClickLabel = t("Radio look")) { lookSheet = true }.testTag("look-button").padding(horizontal = 12.dp),
@@ -615,7 +616,7 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                     // with words under them, so the station buttons are found (2.10.2, for older listeners)
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                         IconButton({ c?.prevStation() }, Modifier.size(56.dp)) { LineIcon(R.drawable.ln_prev, "Previous station", 26) }
-                        Text(t("Previous station"), fontSize = 11.sp, lineHeight = 13.sp, color = Soft, textAlign = TextAlign.Center, modifier = Modifier.width(72.dp))
+                        Text(t("Previous station").replaceFirst(" ", "\n"), fontSize = 11.sp, lineHeight = 13.sp, color = Soft, textAlign = TextAlign.Center, modifier = Modifier.width(72.dp))
                     }
                     val ring = if (Theme.dark) GoldC else Title
                     Box(Modifier.size(if (wide) 64.dp else 80.dp).clip(CircleShape).border(1.dp, ring, CircleShape)
@@ -625,7 +626,7 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                     }
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                         IconButton({ c?.nextStation() }, Modifier.size(56.dp)) { LineIcon(R.drawable.ln_next, "Next station", 26) }
-                        Text(t("Next station"), fontSize = 11.sp, lineHeight = 13.sp, color = Soft, textAlign = TextAlign.Center, modifier = Modifier.width(72.dp))
+                        Text(t("Next station").replaceFirst(" ", "\n"), fontSize = 11.sp, lineHeight = 13.sp, color = Soft, textAlign = TextAlign.Center, modifier = Modifier.width(72.dp))
                     }
                 }
         }
