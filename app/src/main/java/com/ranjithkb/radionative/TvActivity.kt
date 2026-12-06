@@ -151,7 +151,7 @@ fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, lastCard:
                 TV_PAGES.forEach { (id, label) -> TvChip(t(label), selected = screen == id) { onScreen(id) } }
             }
             Spacer(Modifier.weight(1f))
-            if (now.id != null) TvChip((if (now.playing) "▶  " else "❚❚  ") + (now.md.extras?.getString("station") ?: now.md.station ?: ""), onOpenPlayer)
+            if (now.id != null) TvChip((if (now.playing) "▶  " else "❚❚  ") + (now.md.extras?.getString("station") ?: now.md.station ?: ""), onClick = onOpenPlayer)
         }
         when (screen) {
             TV_FAVS -> TvFavourites(favs, now) { s -> play(favs, s) }
