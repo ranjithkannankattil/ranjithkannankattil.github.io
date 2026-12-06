@@ -143,6 +143,17 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   the description): station logo in the mini player and on the big player's cover (Velvet mark only without a logo), Home's
   Continue listening hidden while playing, and after a call the radio stays silent until the phone leaves call mode, then
   fades in (`softReturn` in PlaybackService; device test t36). **When approved**: still merge `radio-web-2.10` into main.
+- **2.10.2** (sent to Google 6 Dec 2026, code 2036, production + both test tracks, replacing 2.10.1 in review):
+  one-time welcome (`Welcome.kt`: app language asked in ml/en/hi, stations' language, Simple or Full, radio look;
+  new installs start on the 1970s receiver), **Simple mode** (`Simple.kt`, `Theme.simple`: the 1970s receiver with VU
+  meters, big Previous · Stop · Next, Softer · Louder, My stations; its Settings has "Switch to the full app"; full
+  Settings has a Simple mode switch), Radio look button on the player (`LookSheet`), first-time hint (`PlayerHint`),
+  labelled station buttons; TV pages Stations · Favourites · Settings · Info, remote paths that retrace, Back closes
+  and stops; on a TV the phone screen hands over to TvActivity (`isTv`); swiping the app away closes the radio
+  (`SwipeAway`, except car / casting / alarm); Home logos follow the language; knob decides turn-or-swipe once per
+  touch (`Rotary.Touch`); Dev sign-in returns to the Dev app (`&app=dev` on auth-app.html). TV listing pictures:
+  R2 `radio/play/tv-2.10.2/` (run "Play store screenshots" with that name). Fire TV Downloader code for the Dev build:
+  4883941 (aftv.news, points at the velvet-dev APK).
 - **Android TV** (on `radio-native-dev`, not released yet): `TvActivity.kt` (rows of stations for the remote, big player, always dark),
   its own LEANBACK launcher entry and banner. `tv-test.yml` drives it on an Android TV emulator (screenshots + video to branch
   `velvet-tv-results`). Play Console: Android TV form factor added by him 20 Nov 2026; TV screenshots + 1280×720 banner are on R2 at
