@@ -194,7 +194,7 @@ class ScreensTest {
     private val tvCols = listOf(Collection("malayalam", "Malayalam", "മലയാളം", "", emptyList()), Collection("english-news", "English news", "", "", emptyList()),
         Collection("tamil", "Tamil", "", "", emptyList()), Collection("hindi", "Hindi", "", "", emptyList()))
     @Composable private fun Tv() = Box(Modifier.fillMaxSize().background(Paper)) {
-        TvHome(tvCols, sts.take(3), now(true), {}, load = { sts }) { _, _ -> } }
+        TvHome(tvCols, sts.take(3), now(true), onOpenPlayer = {}, load = { sts }) { _, _ -> } }
     @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv01_home() = shot("tv01-home", true) { Tv() }
     @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv02_player() = shot("tv02-player", true) { Box(Modifier.fillMaxSize().background(Paper)) { TvPlayer(now(true), null, isFav = true) {} } }
     @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv03_home_malayalam() = inLang("ml", "tv03-home-ml", true) { Tv() }
