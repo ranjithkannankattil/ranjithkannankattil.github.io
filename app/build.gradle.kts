@@ -86,6 +86,7 @@ dependencies {
     implementation("androidx.appcompat:appcompat:1.7.0")
     // Google Play's in-app "rate us" sheet (Play version only)
     "playImplementation"("com.google.android.play:review-ktx:2.0.2")
+    "playImplementation"("com.google.android.play:app-update-ktx:2.1.0")     // in-app update (2.10.3)
     // screenshots of the screens in test builds (Robolectric, no phone needed)
     testImplementation("junit:junit:4.13.2")
     // the app tested on a real Android system (emulator on GitHub): .github/workflows/device-test.yml

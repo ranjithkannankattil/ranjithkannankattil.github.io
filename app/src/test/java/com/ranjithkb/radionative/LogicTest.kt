@@ -876,4 +876,13 @@ class LogicTest {
         assertEquals(listOf(b, a), Simple.starting(emptyList(), listOf(a, b), mapOf("malayalam:b" to 90, "malayalam:a" to 10)))
         assertEquals(listOf(b, a, c), Simple.byListening(listOf(a, b, c), mapOf("malayalam:b" to 5)))
     }
+
+    // 2.10.3: Google Play's in-app update is offered at most once every 2 days for the same version
+    @Test fun update_offer_waits_two_days_for_the_same_version() {
+        val day = 24L * 60 * 60 * 1000
+        assertTrue(PlayUpdate.dueFor(0, 0, 2037, 10 * day))
+        assertFalse(PlayUpdate.dueFor(2037, 10 * day, 2037, 11 * day))
+        assertTrue(PlayUpdate.dueFor(2037, 10 * day, 2037, 12 * day))
+        assertTrue(PlayUpdate.dueFor(2037, 10 * day, 2038, 10 * day + 1))
+    }
 }

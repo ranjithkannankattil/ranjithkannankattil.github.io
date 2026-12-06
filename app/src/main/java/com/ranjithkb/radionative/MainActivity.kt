@@ -46,6 +46,8 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.zIndex
 import androidx.compose.ui.draw.shadow
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.ui.graphics.Color
@@ -339,6 +341,7 @@ fun App(c: MediaController?) {
     var recentPlayed by remember { mutableStateOf(Recent.all(ctx)) }
     LaunchedEffect(now.id) { kotlinx.coroutines.delay(500); recentPlayed = Recent.all(ctx) }
     LaunchedEffect(Unit) { Review.maybeAsk(ctx) }
+    LaunchedEffect(Unit) { (ctx as? android.app.Activity)?.let { PlayUpdate.check(it) } }   // Google Play's in-app update
     var search by remember { mutableStateOf(false) }
     // Back (tester, 26 Nov 2026: on a car screen Back kept closing the app). Pages, search and the big player close
     // themselves first (their own handlers come later, so they win); then Favourites / You go back to Stations, and
@@ -588,6 +591,19 @@ fun App(c: MediaController?) {
             if (simple) Tour.done(ctx)              // the tour explains the full app; Simple mode needs none
         }
         welcomeLang?.let { pick -> LanguageDialog(cols.filter { it.id != PICKS && it.id != ALL }, homeCol, { pick(it); welcomeLang = null }) { welcomeLang = null } }
+    }
+    // the new version has downloaded in the background: one tap restarts into it (2.10.3)
+    var laterUpdate by remember { mutableStateOf(false) }
+    if (PlayUpdate.ready && !laterUpdate && !welcome) Box(Modifier.fillMaxSize().statusBarsPadding().padding(12.dp).zIndex(5f),
+        contentAlignment = Alignment.TopCenter) {
+        Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Title).testTag("update-ready")
+            .padding(start = 16.dp, top = 6.dp, bottom = 6.dp, end = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(t("A new version is ready"), color = PlayerBg, fontSize = 15.sp, modifier = Modifier.weight(1f))
+            Text(t("Later"), color = PlayerBg.copy(alpha = 0.7f), fontSize = 15.sp, modifier = Modifier.heightIn(min = 44.dp)
+                .clickable { laterUpdate = true }.padding(horizontal = 10.dp, vertical = 12.dp))
+            Text(t("Restart"), color = GoldC, fontSize = 15.sp, fontWeight = FontWeight.Medium, modifier = Modifier.heightIn(min = 44.dp)
+                .clickable { PlayUpdate.restart(ctx) }.padding(horizontal = 10.dp, vertical = 12.dp))
+        }
     }
     // Simple mode: one big-button screen over everything (the player service, car and alarms carry on as usual)
     if (!welcome && Theme.simple) SimpleApp(cols, now, c, stats?.week ?: emptyMap(), homeCol, ::play) { Theme.simple = false; Theme.save(ctx) }
