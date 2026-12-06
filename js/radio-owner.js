@@ -58,6 +58,10 @@
 
   async function run() {
     S = await fetch("js/station-stats.json?d=" + Date.now()).then(function (r) { return r.json(); });
+    // the total hours and the chart come first, on their own, so nothing later on the page can stop them (6 Dec 2026:
+    // the total showed only "–" and the 7 days / 30 days buttons did nothing)
+    try { draw(); } catch (e) { console.warn("listening chart", e); }
+    document.querySelectorAll(".ow-pill button").forEach(function (b) { b.onclick = function () { period = b.dataset.p; try { draw(); } catch (e) { console.warn(e); } }; });
     var top = Object.entries(S.total || {}).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 10);
     var rated = Object.entries(S.hearts || {}).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 10);   // Most loved (hearts)
     await loadNames(top.map(function (e) { return e[0]; }).concat(rated.map(function (e) { return e[0]; })));
@@ -69,8 +73,7 @@
     tagsSection().catch(function (e) { console.warn(e); $("#owTags").innerHTML = "<li>Couldn't read the suggestions.</li>"; });
     bulkSection().catch(function (e) { console.warn(e); $("#bkMsg").textContent = "Couldn't load the bulk tagging."; });
     $("#owUpd").textContent = "Worked out every night from anonymous minutes per station. Last update " + (S.updated || "").replace("T", " ") + " (UTC). It can't count people or countries.";
-    draw();
-    document.querySelectorAll(".ow-pill button").forEach(function (b) { b.onclick = function () { period = b.dataset.p; draw(); }; });
+    try { draw(); } catch (e) { console.warn("listening chart", e); }
     $("#owShare").onclick = function () {
       var t = "Radio Velvet: " + $("#owHours").textContent + " of listening (" + document.querySelector('.ow-pill [aria-pressed="true"]').textContent + ")"
         + (top[0] ? ". Most heard: " + stName(top[0][0]) : "") + ". https://ranjithkb.com/radio.html";
