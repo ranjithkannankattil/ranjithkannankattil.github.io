@@ -343,7 +343,7 @@ window.STATIONS = [
       "https://icy.unitedradio.it/101Legend.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -417,7 +417,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -648,7 +648,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      88
     ]
   },
   {
@@ -1084,7 +1084,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      128
+      88
     ]
   },
   {
@@ -1380,9 +1380,7 @@ window.STATIONS = [
       "https://s1.forstream.it:8070/radiocentrale.mp3"
     ],
     "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-manila",
@@ -1767,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

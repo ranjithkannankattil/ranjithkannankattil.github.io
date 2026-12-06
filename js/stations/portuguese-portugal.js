@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -97,7 +97,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      128
+      127
     ]
   },
   {
@@ -130,8 +130,9 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      172
-    ]
+      165
+    ],
+    "offline": true
   },
   {
     "id": "m80-radio-ballads",
@@ -235,7 +236,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -280,8 +281,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      177,
-      177
+      173,
+      174
     ]
   },
   {
@@ -314,9 +315,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      169
-    ],
-    "offline": true
+      167
+    ]
   },
   {
     "id": "cidade-fm-2",
@@ -378,14 +378,13 @@ window.STATIONS = [
     "name": "Antena 2",
     "category": "music",
     "streams": [
-      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8",
-      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR"
+      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR",
+      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8"
     ],
     "br": [
-      260,
-      262
-    ],
-    "offline": true
+      262,
+      259
+    ]
   },
   {
     "id": "rca-radio-clube-de-armamar",
@@ -462,7 +461,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -474,8 +473,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      173
-    ]
+      167
+    ],
+    "offline": true
   },
   {
     "id": "antena-1-acores-portugal",
@@ -486,7 +486,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      166
+      163
     ]
   },
   {
@@ -618,7 +618,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -726,7 +726,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -750,7 +750,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -796,7 +796,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -854,7 +854,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -878,7 +878,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1360,7 +1360,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1394,7 +1394,8 @@ window.STATIONS = [
     "streams": [
       "https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac"
     ],
-    "added": "2026-11-04"
+    "added": "2026-11-04",
+    "offline": true
   },
   {
     "id": "radio-alto-minho",
@@ -1603,7 +1604,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      177
+      171
     ]
   },
   {
@@ -1651,7 +1652,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      112
+      96
     ]
   },
   {
@@ -1775,4 +1776,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

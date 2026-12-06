@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -723,7 +723,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -747,7 +747,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -903,7 +903,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -939,7 +939,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1045,7 +1045,10 @@ window.STATIONS = [
     "streams": [
       "https://usa18.fastcast4u.com/proxy/tanderse2?mp=%2F1"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radiomojn-gold-dk",
@@ -1054,7 +1057,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/698273/stream/763235"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "sommerhits",
@@ -1063,7 +1069,37 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/RP02_premium_96.aac"
     ],
+    "added": "2026-12-06",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "dr-p5-esbjerg-aac-320-kbps",
+    "name": "DR P5 Esbjerg AAC 320 kbps",
+    "category": "music",
+    "streams": [
+      "https://drliveradio2.akamaized.net/hls/live/2118698/p5esbjerg/playlist-320000.m3u8"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "70er-hits",
+    "name": "70er Hits",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/RP37_premium_96.aac"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "the-voice-k-pop",
+    "name": "The Voice K-Pop",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/RP36_premium_96.aac"
+    ],
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

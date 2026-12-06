@@ -84,7 +84,7 @@ window.STATIONS = [
       "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3"
     ],
     "br": [
-      96,
+      95,
       128,
       128
     ]
@@ -534,7 +534,8 @@ window.STATIONS = [
     "streams": [
       "https://21223.live.streamtheworld.com/VERONICAAAC.aac"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "slam-housuh-in-de-pauzuh",
@@ -641,7 +642,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -1016,7 +1017,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1218,7 +1219,8 @@ window.STATIONS = [
     "streams": [
       "https://21633.live.streamtheworld.com/DAB02_AAC.aac"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "offline": true
   },
   {
     "id": "q-foute-radio",
@@ -1453,7 +1455,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1513,7 +1515,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1561,7 +1563,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1703,7 +1705,8 @@ window.STATIONS = [
     "streams": [
       "https://21633.live.streamtheworld.com/DAB01_AAC.aac"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "offline": true
   },
   {
     "id": "sinterklaas-radio",
@@ -1778,4 +1781,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

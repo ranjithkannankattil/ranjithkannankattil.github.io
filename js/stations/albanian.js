@@ -482,10 +482,7 @@ window.STATIONS = [
     "streams": [
       "https://radiocast.ch:8000/stream"
     ],
-    "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "radio-dj-98-2",
@@ -705,7 +702,9 @@ window.STATIONS = [
       "https://streams.radiomast.io/346318d3-5312-4a69-8f80-64d75640fd35"
     ],
     "added": "2026-11-13",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-helix-104-4-fm",
@@ -876,4 +875,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

@@ -274,7 +274,9 @@ window.STATIONS = [
     "streams": [
       "https://directe.eixamplebarcelonaradio.com:8443/radioOnline"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "comboi-la-radio-de-la-terreta",
@@ -1216,7 +1218,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_LLEIDA.mp3"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio5-islas-baleares",
@@ -1225,7 +1230,10 @@ window.STATIONS = [
     "streams": [
       "https://dispatcher.rndfnk.com/crtve/rne5/pmi/mp3/high"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ser-ibiza",
@@ -1234,7 +1242,37 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_IBIZA.mp3"
     ],
+    "added": "2026-12-06",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "tot-ib3",
+    "name": "tot IB3",
+    "category": "music",
+    "streams": [
+      "https://icecast.ib3radio.com/ib3radio_pitiuses"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "styl-fm",
+    "name": "Styl FM",
+    "category": "music",
+    "streams": [
+      "https://ssl.nexuscast.com:8077/stream"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "u-radio",
+    "name": "U Ràdio",
+    "category": "music",
+    "streams": [
+      "https://streaming.enacast.com/radioulldecona128.mp3"
+    ],
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

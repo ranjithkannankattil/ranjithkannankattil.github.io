@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      972
+      1301
     ]
   },
   {
@@ -888,7 +888,10 @@ window.STATIONS = [
     "streams": [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-gambaru",
@@ -1232,7 +1235,10 @@ window.STATIONS = [
     "streams": [
       "https://culturefailure.com:8000/;"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

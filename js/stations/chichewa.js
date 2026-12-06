@@ -83,9 +83,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/umunthu"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "mphate-community-radio",
@@ -232,9 +230,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/vol"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "kasupe-radio",
@@ -276,7 +272,9 @@ window.STATIONS = [
     "streams": [
       "https://s7.myradiostream.com:60218/;;"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "moyo-fm",
@@ -384,7 +382,9 @@ window.STATIONS = [
     "streams": [
       "https://lbsradio-dexterity.radioca.st/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "marweltan-radio59",
@@ -466,7 +466,9 @@ window.STATIONS = [
       "https://radioalinafe.live/stream"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "love-fm",
@@ -541,4 +543,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

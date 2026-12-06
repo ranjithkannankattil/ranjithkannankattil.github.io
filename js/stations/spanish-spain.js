@@ -52,6 +52,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://wecast09-h-cloud.flumotion.com/copesedes/sevilla-mas.mp3"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -228,6 +231,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://wecast09-h-cloud.flumotion.com/copesedes/cartagena.mp3"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -832,7 +838,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      96
+      320
     ]
   },
   {
@@ -1754,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

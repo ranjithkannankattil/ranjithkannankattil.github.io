@@ -1317,6 +1317,33 @@ window.STATIONS = [
       "https://play.global.audio/veronika.opus"
     ],
     "added": "2026-12-06"
+  },
+  {
+    "id": "station-17",
+    "name": "Бинар - БГ Поп",
+    "category": "music",
+    "streams": [
+      "https://lb-hls.cdn.bg/2003/fls/BINAR-BgPop.stream/playlist.m3u8"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "zorana-fm",
+    "name": "Zorana FM",
+    "category": "music",
+    "streams": [
+      "https://play-radio7.jump.bg:7000/stream"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "station-18",
+    "name": "Астра Плюс",
+    "category": "music",
+    "streams": [
+      "https://radio.jump.bg/proxy/aleksan3/stream"
+    ],
+    "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

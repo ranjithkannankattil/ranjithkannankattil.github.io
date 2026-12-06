@@ -9,7 +9,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/yerp85sughwtv"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-kassara-barikama-107-4-kayes",
@@ -29,7 +31,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/f38bxpt3v2quv"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-woyowayanko-93-0-bamako",
@@ -133,4 +137,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

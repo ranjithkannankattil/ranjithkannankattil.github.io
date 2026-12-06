@@ -214,7 +214,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      67
+      66
     ]
   },
   {
@@ -793,7 +793,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      128
     ]
   },
   {
@@ -957,9 +957,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/czdkk32qduhvv"
     ],
     "added": "2026-10-29",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "primera-88-1",
@@ -1599,9 +1597,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/uus2ugdadkhvv"
     ],
     "added": "2026-11-07",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "baladas-del-recuerdo",
@@ -1760,4 +1756,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

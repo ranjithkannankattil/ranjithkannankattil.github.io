@@ -36,7 +36,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/5022379/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "903",
@@ -65,8 +67,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://1716664847.rsc.cdn77.org/1716664847/tracks-a1/mono.ts.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "station-6",
@@ -310,6 +311,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qingting.fm/live/4848/64k.mp3"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -340,8 +344,7 @@ window.STATIONS = [
     ],
     "br": [
       220
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "chkt-am1430-fairchild",
@@ -512,7 +515,10 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/468/64k.mp3"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-27",
@@ -596,7 +602,10 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/20071/64k.mp3"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-30",
@@ -642,9 +651,7 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/1283/64k.mp3"
     ],
     "added": "2026-10-25",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-33",
@@ -654,7 +661,9 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/20500213/64k.mp3"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-34",
@@ -675,7 +684,10 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/5061/64k.mp3"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      64
+    ]
   },
   {
     "id": "m80-radio-macau-80s",
@@ -686,7 +698,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -720,10 +732,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/5037/64k.mp3"
     ],
-    "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "kradio",
@@ -823,9 +832,7 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/1282/64k.mp3"
     ],
     "added": "2026-11-15",
-    "br": [
-      64
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

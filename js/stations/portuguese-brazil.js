@@ -371,7 +371,9 @@ window.STATIONS = [
     "streams": [
       "https://srv1.braudio.com.br:7308/;stream.nsv"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-bandeirantes-sao-paulo",
@@ -1488,9 +1490,7 @@ window.STATIONS = [
       "https://streaming.livespanel.com:9430/stream"
     ],
     "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-conda",
@@ -1766,4 +1766,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

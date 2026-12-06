@@ -8,6 +8,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://a3.asurahosting.com/listen/ranfm/radio.mp3"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -60,9 +63,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio-station.hadawatha.lk/listen/jothi-fm/radio.mp3"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -246,4 +246,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

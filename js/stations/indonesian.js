@@ -82,8 +82,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.rcs.revma.com/k02rmq48kxcwv"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "hardrock-87-6-fm-jakarta",
@@ -351,9 +350,7 @@ window.STATIONS = [
     "streams": [
       "https://i.klikhost.com:8500/;super.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "bahtera-yudha-fm-surabaya",
@@ -608,9 +605,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9622/stream"
     ],
     "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro1-banjarmasin",
@@ -728,9 +723,7 @@ window.STATIONS = [
       "https://i.klikhost.com/8228/;radio"
     ],
     "added": "2026-10-26",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "bandung-death-metal-syndicate",
@@ -823,9 +816,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9610/stream"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro-1-kupang",
@@ -868,9 +859,7 @@ window.STATIONS = [
       "https://svara-stream.radioddns.net/bali_voksradio_993fm"
     ],
     "added": "2026-10-28",
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "imelda-fm",
@@ -880,9 +869,7 @@ window.STATIONS = [
       "https://server.radioimeldafm.co.id:8030/imeldafm"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "voks-radio-bali",
@@ -1263,7 +1250,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -1395,7 +1382,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      64
+      96
     ]
   },
   {
@@ -1539,7 +1526,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      94
     ]
   },
   {
@@ -1655,9 +1642,7 @@ window.STATIONS = [
       "https://s2.free-shoutcast.com/stream/18096"
     ],
     "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "onix-radio",
@@ -1691,9 +1676,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9616/stream"
     ],
     "added": "2026-11-14",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "cybernet-fm-banjarmasin",
@@ -1742,4 +1725,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

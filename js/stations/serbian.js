@@ -731,9 +731,7 @@ window.STATIONS = [
       "https://stream.iradio.pro/proxy/radioforca?mp=/stream"
     ],
     "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "jat-radio",
@@ -1065,10 +1063,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.bigfm.de/balkan/mp3-128/onlineradiobox"
     ],
-    "added": "2026-11-01",
-    "br": [
-      128
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "radio-sumadinac",
@@ -1725,4 +1720,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      191,
+      192,
       128
     ]
   },
@@ -45,7 +45,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h"
     ],
     "br": [
-      159
+      158
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -383,7 +383,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h"
     ],
     "br": [
-      158
+      159
     ]
   },
   {
@@ -447,6 +447,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.radiorakel.no/radiorakel_hq"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -554,7 +557,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-15",
     "br": [
-      159
+      158
     ]
   },
   {
@@ -924,7 +927,10 @@ window.STATIONS = [
     "streams": [
       "https://lyd.radios.no/radios_hq"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      192
+    ]
   },
   {
     "id": "solr-radioen",
@@ -933,7 +939,10 @@ window.STATIONS = [
     "streams": [
       "https://lyd.radioene.no/solor.mp3"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "nrk-p1-telemark",
@@ -942,7 +951,37 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/nrk_radio_p1_telemark_mp3_h"
     ],
+    "added": "2026-12-06",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "thuthi-fm",
+    "name": "Thuthi FM",
+    "category": "music",
+    "streams": [
+      "https://streams.radio.co/s790fe269d/listen"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "danseband-2",
+    "name": "Danseband 2",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/wrx3pc66ng0uv"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "radio-tromso",
+    "name": "Radio Tromso",
+    "category": "music",
+    "streams": [
+      "https://stream.radio3.no/radiotromso"
+    ],
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

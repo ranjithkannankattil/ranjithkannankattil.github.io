@@ -86,7 +86,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "89-4-tamil-fm",
@@ -107,7 +108,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/r2gn1pgm4qruv"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -346,9 +347,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://psrlive4.listenon.in/mohan?station=mohanradio"
-    ],
-    "br": [
-      48
     ]
   },
   {
@@ -368,7 +366,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
     ],
     "br": [
-      79
+      80
     ]
   },
   {
@@ -798,7 +796,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      79
+      80
     ]
   },
   {
@@ -942,7 +940,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1423,10 +1421,7 @@ window.STATIONS = [
     "streams": [
       "https://mars.streamerr.co/8274/stream"
     ],
-    "added": "2026-11-04",
-    "br": [
-      128
-    ]
+    "added": "2026-11-04"
   },
   {
     "id": "radiovaanam",
@@ -1737,4 +1732,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

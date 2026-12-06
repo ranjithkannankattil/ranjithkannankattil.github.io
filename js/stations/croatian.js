@@ -554,7 +554,8 @@ window.STATIONS = [
     "streams": [
       "https://22193.live.streamtheworld.com/OSIJEKAAC_SC"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "offline": true
   },
   {
     "id": "radio-maestral",
@@ -839,7 +840,8 @@ window.STATIONS = [
     "streams": [
       "https://28563.live.streamtheworld.com/ZADARAAC_SC"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "offline": true
   },
   {
     "id": "super-radio",
@@ -1362,7 +1364,10 @@ window.STATIONS = [
     "streams": [
       "https://stream1.srvnetplus.com:18157/stream"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "free",
@@ -1371,7 +1376,10 @@ window.STATIONS = [
     "streams": [
       "https://eliot.vestreams.com/8008/stream"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      96
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

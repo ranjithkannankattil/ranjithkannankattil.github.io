@@ -513,9 +513,7 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "dostii4ever-fm",
@@ -590,4 +588,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

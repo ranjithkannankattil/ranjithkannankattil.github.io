@@ -64,8 +64,8 @@ window.STATIONS = [
       "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
     ],
     "br": [
-      63,
-      63
+      64,
+      64
     ]
   },
   {
@@ -326,7 +326,10 @@ window.STATIONS = [
       "https://stream.radiotedu.com/cazz-flac",
       "https://stream.radiotedu.com/cazz"
     ],
-    "offline": true
+    "br": [
+      320,
+      320
+    ]
   },
   {
     "id": "radyo-ilahi",
@@ -696,7 +699,9 @@ window.STATIONS = [
       "https://stream.radiotedu.com/lofi"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "canliradyo-tr-canl-radyo-mac-dinle",
@@ -750,7 +755,8 @@ window.STATIONS = [
     "streams": [
       "https://28553.live.streamtheworld.com/SUPER_FM_ITUNES.mp3"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "offline": true
   },
   {
     "id": "radyo-eksen",
@@ -1012,7 +1018,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1194,7 +1200,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       320,
-      0
+      320
     ]
   },
   {
@@ -1563,7 +1569,8 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:6040/stream"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "genc-fm",
@@ -1627,7 +1634,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast.netmedya.net/kupefm"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "br": [
+      192
+    ]
   },
   {
     "id": "mega-radyo-fm-97-7",
@@ -1685,7 +1695,9 @@ window.STATIONS = [
       "https://stream.radiotedu.com/rock"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "translation-of-the-quran-in-turkish",
@@ -1736,4 +1748,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

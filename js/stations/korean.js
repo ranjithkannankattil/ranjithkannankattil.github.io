@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      121
+      132
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      155
+      140
     ]
   },
   {
@@ -356,7 +356,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1148
+      1142
     ]
   },
   {
@@ -369,7 +369,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1272
+      1298
     ]
   },
   {
@@ -382,7 +382,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1138
+      1141
     ]
   },
   {
@@ -394,7 +394,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      97
+      99
     ]
   },
   {
@@ -419,7 +419,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1136
+      1151
     ]
   },
   {
@@ -432,7 +432,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4462
+      4421
     ]
   },
   {
@@ -504,7 +504,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      614
+      613
     ]
   },
   {
@@ -548,10 +548,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/20324/64k.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "gukak",
@@ -632,7 +629,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1150
+      1147
     ]
   },
   {
@@ -645,7 +642,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1134
+      1110
     ]
   },
   {
@@ -667,7 +664,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1147
+      1152
     ]
   },
   {
@@ -830,7 +827,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2222
+      2288
     ]
   },
   {
@@ -876,7 +873,10 @@ window.STATIONS = [
     "streams": [
       "https://culturefailure.com:8000/;"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

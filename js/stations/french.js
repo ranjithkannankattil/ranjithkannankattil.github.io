@@ -553,7 +553,9 @@ window.STATIONS = [
       "https://webradio3.tda.dz:8001/ElBahdja_64K.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "generations-rap-fr-gold",
@@ -689,7 +691,9 @@ window.STATIONS = [
       "https://webradio3.tda.dz:8001/Internationale_64K.mp3"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "00-radio-canada-montreal",
@@ -891,7 +895,9 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Chaine1_64K.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "medi-1-radio",
@@ -913,7 +919,9 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Jeunesse_64K.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "rci-martinique",
@@ -935,7 +943,9 @@ window.STATIONS = [
       "https://webradio2.tda.dz:8001/TiziOuzou_64K.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "coran",
@@ -944,8 +954,7 @@ window.STATIONS = [
     "streams": [
       "https://webradio1.tda.dz:8001/Coran_64K.mp3"
     ],
-    "added": "2026-10-30",
-    "offline": true
+    "added": "2026-10-30"
   },
   {
     "id": "zaman-fm",
@@ -955,7 +964,9 @@ window.STATIONS = [
       "https://webradio2.tda.dz:8001/Zamen_64K.mp3"
     ],
     "added": "2026-10-30",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "oran",
@@ -965,7 +976,9 @@ window.STATIONS = [
       "https://webradio2.tda.dz:8001/Oran_64K.mp3"
     ],
     "added": "2026-10-30",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "exo-fm-reunion",
@@ -1080,7 +1093,9 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Ghardaia_64K.mp3"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "fip-electro",
@@ -1114,7 +1129,9 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Tamanrasset_64K.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "chaine-2",
@@ -1124,7 +1141,9 @@ window.STATIONS = [
       "https://webradio2.tda.dz:8001/Chaine2_64K.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "mfm-radio",
@@ -1158,7 +1177,9 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Chaine3_64K.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-star-maroc-fm",
@@ -1180,7 +1201,9 @@ window.STATIONS = [
       "https://webradio3.tda.dz:8001/Setif_64K.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "tlemcen",
@@ -1190,7 +1213,9 @@ window.STATIONS = [
       "https://webradio1.tda.dz:8001/Tlemcen_64K.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "constantine",
@@ -1200,7 +1225,9 @@ window.STATIONS = [
       "https://webradio3.tda.dz:8001/Constantine_64K.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "ancient-fm",
@@ -1510,7 +1537,7 @@ window.STATIONS = [
     "added": "2026-11-07",
     "br": [
       128,
-      0
+      64
     ]
   },
   {
@@ -1641,7 +1668,9 @@ window.STATIONS = [
       "https://webradio3.tda.dz:8001/Biskra_64K.mp3"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "bordj-bou-arreridj",
@@ -1651,7 +1680,9 @@ window.STATIONS = [
       "https://webradio3.tda.dz:8001/BordjBouArreridj_64K.mp3"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "la-grosse-radio-metal",
@@ -1738,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

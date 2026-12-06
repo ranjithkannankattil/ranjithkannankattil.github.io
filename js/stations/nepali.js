@@ -242,7 +242,9 @@ window.STATIONS = [
       "https://astream.nepalipatro.com.np:8119/index.html"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "unique-fm",
@@ -257,4 +259,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

@@ -679,6 +679,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-sabur",
+    "name": "Radio Sabur",
+    "category": "devotional",
+    "streams": [
+      "https://dzemat.sabur.dk/radio/radio.mp3"
+    ],
+    "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      312
+      0
     ]
   },
   {
@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      280
+      128
     ]
   },
   {
@@ -160,7 +160,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -194,7 +194,7 @@ window.STATIONS = [
       "https://sverigesradio.se/topsy/direkt/213-lo-mp3.m3u"
     ],
     "br": [
-      188,
+      86,
       0
     ]
   },
@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      98
+      88
     ]
   },
   {
@@ -311,9 +311,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
-    ],
-    "br": [
-      164
     ]
   },
   {
@@ -434,7 +431,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      288
+      312
     ]
   },
   {
@@ -526,7 +523,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      114
+      102
     ]
   },
   {
@@ -998,7 +995,28 @@ window.STATIONS = [
     "streams": [
       "https://stream.tligradio.org/listen/swedish/radio.mp3"
     ],
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "the-beat",
+    "name": "The Beat",
+    "category": "music",
+    "streams": [
+      "https://soundicradio.radioca.st/stream"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "radiohits",
+    "name": "RadioHits",
+    "category": "music",
+    "streams": [
+      "https://stream.rcast.net/71184"
+    ],
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

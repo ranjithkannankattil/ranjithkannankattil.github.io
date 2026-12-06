@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -993,7 +993,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1738,7 +1738,7 @@ window.STATIONS = [
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1762,7 +1762,8 @@ window.STATIONS = [
       "https://28573.live.streamtheworld.com/FM702_SC"
     ],
     "added": "2026-11-12",
-    "where": "South Africa"
+    "where": "South Africa",
+    "offline": true
   },
   {
     "id": "radio-stella-toscana",
@@ -1802,7 +1803,7 @@ window.STATIONS = [
     "added": "2026-11-12",
     "where": "Ghana",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1894,4 +1895,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

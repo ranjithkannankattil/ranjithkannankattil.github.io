@@ -119,9 +119,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.mfm.ua/online128"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "nrj-ukraine",
@@ -392,9 +390,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/chillout320"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "station-2",
@@ -532,9 +528,7 @@ window.STATIONS = [
       "https://cast.mediaonline.net.ua/avtoradio320"
     ],
     "added": "2026-10-23",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "station-6",
@@ -544,9 +538,7 @@ window.STATIONS = [
       "https://cast.mediaonline.net.ua/radiopyatnica320"
     ],
     "added": "2026-10-23",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "station-7",
@@ -1773,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

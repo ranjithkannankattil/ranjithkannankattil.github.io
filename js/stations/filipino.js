@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      75
+      78
     ]
   },
   {
@@ -446,7 +446,9 @@ window.STATIONS = [
     "streams": [
       "https://streamnavs.net:8133/live"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "rmn-dyri-iloilo",
@@ -885,10 +887,7 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8040/stream"
     ],
-    "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "102-4-bhestfriend-fm",
@@ -1029,7 +1028,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.hornhost.com/8084/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
   },
   {
     "id": "88-9-ofw-cool-radio",
@@ -1038,10 +1040,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.hornhost.com/8066/stream"
     ],
-    "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "88-9-nc-fm",
@@ -1062,10 +1061,7 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8024/stream"
     ],
-    "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "raudio-bai-fm",
@@ -1098,10 +1094,7 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8094/stream"
     ],
-    "added": "2026-12-05",
-    "br": [
-      96
-    ]
+    "added": "2026-12-05"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";

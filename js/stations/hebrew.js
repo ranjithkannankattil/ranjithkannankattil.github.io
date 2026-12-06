@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      80
+      96
     ]
   },
   {
@@ -928,7 +928,10 @@ window.STATIONS = [
     "streams": [
       "https://broadcast.adpronet.com/radio/6060/radio.mp3"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "tshuva-fm",
@@ -937,7 +940,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/0n5wzu13cpeuv"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-8",
@@ -946,7 +952,37 @@ window.STATIONS = [
     "streams": [
       "https://servidor35-5.brlogic.com:7080/live"
     ],
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-90-fm",
+    "name": "Radio 90 FM",
+    "category": "music",
+    "streams": [
+      "https://radio.streamgates.net/stream/90fm"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "station-9",
+    "name": "רדיו גוספל ברשת מימד",
+    "category": "music",
+    "streams": [
+      "https://stream2.svrdedicado.org/8326/stream"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "radio-kol-hagolan",
+    "name": "Radio Kol HaGolan",
+    "category": "music",
+    "streams": [
+      "https://liveradio.co.il/kolhagolan"
+    ],
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T08:49Z";
+window.STATIONS_CHECKED = "2026-12-06T22:04Z";
