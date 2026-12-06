@@ -29,7 +29,7 @@ import androidx.compose.ui.draw.scale
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
-import androidx.compose.ui.focus.focusRestorer
+import androidx.compose.ui.focus.focusProperties
 import androidx.compose.foundation.focusGroup
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -136,6 +136,7 @@ fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, lastCard:
     LaunchedEffect(Unit) { runCatching {
         input.requestInputMode(androidx.compose.ui.input.InputMode.Keyboard) } }
     val rows = remember(cols, favs.isNotEmpty()) { tvRows(cols, favs.isNotEmpty()) }
+    val rowMemory = remember { androidx.compose.runtime.mutableStateMapOf<String, String>() }   // row id -> station key
     Column(Modifier.fillMaxSize().padding(start = 34.dp, top = 28.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(start = 14.dp, end = 48.dp)) {
             Icon(painterResource(R.drawable.ic_logo_mark), null, Modifier.size(40.dp), tint = GoldC)
@@ -154,18 +155,25 @@ fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, lastCard:
                     Text(r.title, fontSize = 20.sp, color = Title, fontWeight = FontWeight.Medium, modifier = Modifier.padding(start = 14.dp, bottom = 4.dp))
                     val l = list
                     if (l == null) Text(t("Loading…"), color = Soft, fontSize = 15.sp, modifier = Modifier.padding(start = 14.dp).height(96.dp))
-                    // each row is one group that remembers its card, so up then down comes back to the same tile (2.10.2)
-                    else LazyRow(Modifier.focusRestorer().focusGroup(), horizontalArrangement = Arrangement.spacedBy(16.dp),
+                    // each row remembers the tile the remote was on; coming back into the row (up or down) goes straight to
+                    // it, so the path retraces (2.10.2). Only tiles can hold focus, never the row itself.
+                    else {
+                    val reqs = remember(r.id) { mutableMapOf<String, FocusRequester>() }   // only tiles on screen now
+                    LazyRow(Modifier.focusProperties { enter = { rowMemory[r.id]?.let { reqs[it] } ?: FocusRequester.Default } }.focusGroup(),
+                        horizontalArrangement = Arrangement.spacedBy(16.dp),
                         contentPadding = PaddingValues(start = 14.dp, end = 48.dp, top = 10.dp, bottom = 10.dp)) {
                         items(l, key = { it.key }) { s ->
                             val id = r.id + "|" + s.key
+                            val req = remember(s.key) { FocusRequester() }
+                            DisposableEffect(s.key) { reqs[s.key] = req; onDispose { reqs.remove(s.key) } }
                             // the remote starts on the card it was on (coming back from the player), else the very first one
                             val isStart = if (lastCard != null) id == lastCard else r.id == rows.first().id && s == l.first()
                             TvCard(s, r.title, playing = now.id == "st|${s.key}",
-                                mod = (if (isStart) Modifier.focusRequester(first) else Modifier)
-                                    .onFocusChanged { if (it.isFocused) onFocusCard(id) }) { play(l, s) }
+                                mod = (if (isStart) Modifier.focusRequester(first) else Modifier).focusRequester(req)
+                                    .onFocusChanged { if (it.isFocused) { rowMemory[r.id] = s.key; onFocusCard(id) } }) { play(l, s) }
                             if (isStart) LaunchedEffect(Unit) { runCatching { first.requestFocus() } }
                         }
+                    }
                     }
                 }
             }
