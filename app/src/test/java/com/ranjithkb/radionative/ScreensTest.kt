@@ -201,7 +201,7 @@ class ScreensTest {
     @Composable private fun TvPage(p: String) = Box(Modifier.fillMaxSize().background(Paper)) {
         TvHome(tvCols, sts.take(6), now(true), onOpenPlayer = {}, screen = p, load = { sts }) { _, _ -> } }
     @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv04_favourites() {
-        shot("tv04-favourites", true) { TvPage(TV_FAVS) }; rule.onNodeWithText("Favourites", substring = false, useUnmergedTree = true).assertExists() }
+        shot("tv04-favourites", true) { TvPage(TV_FAVS) }; assertTrue(rule.onAllNodesWithText("Favourites", useUnmergedTree = true).fetchSemanticsNodes().size >= 2) }
     @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv05_settings() {
         shot("tv05-settings", true) { TvPage(TV_SETTINGS) }
         rule.onNodeWithText("Sleep timer").assertExists(); rule.onNodeWithText("Even volume").assertExists() }
@@ -610,6 +610,7 @@ class ScreensTest {
     /** He saw the song and buttons jump between player looks, and Share / Cast cut off at the bottom (26 Nov 2026). */
     private fun sameSpotInEveryLook(tag: String) {
         Theme.viz = "off"; Theme.text = 0; Theme.font = "jost"; Theme.spacing = 1; Theme.playerOpen = true
+        PlayerHint.gotIt(androidx.test.core.app.ApplicationProvider.getApplicationContext())   // the first-time hint is checked in w04
         rule.mainClock.autoAdvance = false
         rule.setContent { MaterialTheme(typography = PoppinsType) { Surface(Modifier.fillMaxSize(), color = Paper) { Player(true) } } }
         val tops = HashMap<String, Float>()
@@ -782,7 +783,7 @@ class ScreensTest {
     // 2.10.2 Simple mode (canvas, 6 Dec 2026)
     private val simpleSts get() = sts.take(4)
     @Test fun s01_simple_home_playing() {
-        shot("s01-simple-home", false) { SimpleHome(now(true, false).apply { id = "st|" + simpleSts[0].key }, null, simpleSts, { _, _ -> }, {}, {}) }
+        shot("s01-simple-home", false) { SimpleHome(now(false, false).apply { id = "st|" + simpleSts[0].key }, null, simpleSts, { _, _ -> }, {}, {}) }   // paused: the meters rest
         rule.onNodeWithTag("simple-play").assertExists(); rule.onNodeWithText("Softer", substring = true).assertExists()
         rule.onNodeWithTag("simple-radio").assertExists()                       // the 1970s receiver with its VU meters
         rule.onAllNodesWithTag("simple-row").assertCountEquals(4)
