@@ -10,6 +10,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.focusable
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
@@ -147,8 +148,11 @@ fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, lastCard:
             Icon(painterResource(R.drawable.ic_logo_mark), null, Modifier.size(40.dp), tint = GoldC)
             Text("RADIO VELVET", Modifier.padding(start = 14.dp), fontSize = 22.sp, letterSpacing = 8.sp, color = Title, fontWeight = FontWeight.Medium)
             // the pages, for the remote (2.10.2: "only tiles, no settings, favourites or info" on Fire TV)
-            Row(Modifier.padding(start = 36.dp).focusGroup(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                TV_PAGES.forEach { (id, label) -> TvChip(t(label), selected = screen == id) { onScreen(id) } }
+            // coming up into the buttons always lands on the page you're on, so up then right is predictable (2.10.2)
+            val pageReq = remember { TV_PAGES.associate { it.first to FocusRequester() } }
+            Row(Modifier.padding(start = 36.dp).focusProperties { enter = { pageReq[screen] ?: FocusRequester.Default } }.focusGroup(),
+                horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                TV_PAGES.forEach { (id, label) -> TvChip(t(label), selected = screen == id, mod = Modifier.focusRequester(pageReq.getValue(id))) { onScreen(id) } }
             }
             Spacer(Modifier.weight(1f))
             if (now.id != null) TvChip((if (now.playing) "▶  " else "❚❚  ") + (now.md.extras?.getString("station") ?: now.md.station ?: ""), onClick = onOpenPlayer)
@@ -318,7 +322,8 @@ fun TvSettings(onChanged: () -> Unit = {}) {
     val first = remember { FocusRequester() }
     var even by remember { mutableStateOf(Theme.prefs(ctx).getBoolean("evenVolume", true)) }
     val sleepLeft = if (SleepTimer.at > 0) ((SleepTimer.at - System.currentTimeMillis()) / 60_000L).toInt() + 1 else 0
-    Column(Modifier.fillMaxSize().padding(start = 14.dp, top = 26.dp, end = 48.dp)) {
+    Column(Modifier.fillMaxSize().verticalScroll(androidx.compose.foundation.rememberScrollState())
+        .padding(start = 14.dp, top = 26.dp, end = 48.dp, bottom = 60.dp)) {
         Text(t("Settings"), fontSize = 30.sp, color = Title, fontWeight = FontWeight.Medium, modifier = Modifier.padding(bottom = 22.dp))
         TvSetting(t("App language"), null, Lang.CODES.map { it to (Lang.NAMES_EN[it] ?: it) }, Lang.code, Modifier.focusRequester(first)) {
             Lang.set(ctx, it); act?.recreate()
