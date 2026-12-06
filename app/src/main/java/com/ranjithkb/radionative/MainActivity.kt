@@ -405,7 +405,7 @@ fun App(c: MediaController?) {
                     if (colId == homeCol) cat = k else { pendingCat = k; colId = homeCol }
                     go(0)
                 })
-            else if (tab == 2) InfoTab(cols.size, update, onPage = { if (it == "tour") { go(0); tourStep = 1 } else page = it }, onSignIn = { openUrl(ctx, Account.SIGN_IN_URL) },
+            else if (tab == 2) InfoTab(cols.size, update, onPage = { if (it == "tour") { go(0); tourStep = 1 } else page = it }, onSignIn = { openUrl(ctx, Account.signInUrl(ctx)) },
                 onSignOut = { Account.signOut(ctx); Session.name = null })
             else if (tab == 0) {
                 // A–Z in every list except the Velvet Selection (hand-picked order) and Favourites (your own order)
@@ -496,7 +496,7 @@ fun App(c: MediaController?) {
                         verticalAlignment = Alignment.CenterVertically) {
                         Text(if (Session.busy) t("Signing in…") else t("Sign in to keep your favourites on every device and on ranjithkb.com."),
                             Modifier.weight(1f), fontSize = 15.sp)
-                        if (!Session.busy) Button({ openUrl(ctx, Account.SIGN_IN_URL) }, Modifier.heightIn(min = 48.dp)) { Text(t("Sign in")) }
+                        if (!Session.busy) Button({ openUrl(ctx, Account.signInUrl(ctx)) }, Modifier.heightIn(min = 48.dp)) { Text(t("Sign in")) }
                         IconButton({ hidSignIn = true; prefs.edit().putString("signInHidden", today).apply() }, Modifier.size(48.dp)) {
                             Icon(Icons.Outlined.Close, t("Hide for today"), tint = InkSoft) }
                     }

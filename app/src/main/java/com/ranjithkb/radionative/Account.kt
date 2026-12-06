@@ -19,6 +19,8 @@ import java.net.URLEncoder
 object Account {
     const val KEY = "AIzaSyDGsaqqamWbS6RCtyU9v54o-oqZqYzdDEo"   // public web key, as on the website
     const val SIGN_IN_URL = "https://ranjithkb.com/auth-app.html?start=1"
+    /** The Dev build listens on com.ranjithkb.radio.dev://auth, so it asks the page for that address (2.10.2). */
+    fun signInUrl(ctx: Context) = SIGN_IN_URL + if (ctx.packageName.endsWith(".dev")) "&app=dev" else ""
     const val DOCS = "https://firestore.googleapis.com/v1/projects/ranjithkb-radio/databases/(default)/documents"
 
     private fun prefs(ctx: Context) = ctx.getSharedPreferences("account", Context.MODE_PRIVATE)

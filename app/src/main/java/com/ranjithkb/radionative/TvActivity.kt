@@ -29,6 +29,8 @@ import androidx.compose.ui.draw.scale
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.focus.focusRestorer
+import androidx.compose.foundation.focusGroup
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
@@ -90,6 +92,7 @@ fun TvApp(c: MediaController?) {
     var cols by remember { mutableStateOf<List<Collection>>(emptyList()) }
     var favs by remember { mutableStateOf(Favs(ctx).all()) }
     var player by remember { mutableStateOf(false) }
+    var lastCard by remember { mutableStateOf<String?>(null) }    // row id + station key the remote was on
     LaunchedEffect(Unit) { cols = Repo.collections(ctx) }
     fun langOf(s: Station) = cols.find { it.id == s.col }?.name ?: ""
     fun play(list: List<Station>, s: Station) {
@@ -99,8 +102,13 @@ fun TvApp(c: MediaController?) {
         ctl.prepare(); ctl.play()
         player = true
     }
+    // Back on the rows: a TV has no notification to stop the radio from, so leaving the app stops it (2.10.2)
+    val act = ctx as? android.app.Activity
+    BackHandler(enabled = !player) { runCatching { c?.stop(); c?.clearMediaItems() }; act?.finish() }
     Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Color(0xFF2A1424), Paper)))) {
-        if (player && now.id != null) {
+        // the player stays open while it's open, even for the moment between two stations (it used to drop back to
+        // the rows then, so remote presses landed on hidden tiles: "clicks lost or random", 2.10.2)
+        if (player) {
             BackHandler { player = false }
             TvPlayer(now, c, isFav = favs.any { "st|${it.key}" == now.id }, onFav = {
                 val key = now.id?.removePrefix("st|")
@@ -112,14 +120,15 @@ fun TvApp(c: MediaController?) {
                     else Station(key.substringAfter(':'), ex.getString("station") ?: "", "", streams, col = key.substringBefore(':'))
                 })?.let { Favs(ctx).toggle(it); favs = Favs(ctx).all() }
             })
-        } else TvHome(cols, favs, now, onOpenPlayer = { player = true }) { list, s -> play(list, s) }
+        } else TvHome(cols, favs, now, lastCard, onFocusCard = { lastCard = it }, onOpenPlayer = { player = true }) { list, s -> play(list, s) }
     }
 }
 
 @OptIn(androidx.compose.ui.ExperimentalComposeUiApi::class)
 @Composable
-fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, onOpenPlayer: () -> Unit,
-           load: (suspend (String) -> List<Station>)? = null, play: (List<Station>, Station) -> Unit) {
+@OptIn(androidx.compose.ui.ExperimentalComposeUiApi::class)
+fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, lastCard: String? = null, onFocusCard: (String) -> Unit = {},
+           onOpenPlayer: () -> Unit, load: (suspend (String) -> List<Station>)? = null, play: (List<Station>, Station) -> Unit) {
     val ctx = LocalContext.current
     val first = remember { FocusRequester() }
     // A TV is driven by the remote: make sure Compose is in remote (keyboard) mode, where tiles can take focus,
@@ -146,12 +155,17 @@ fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, onOpenPla
                     Text(r.title, fontSize = 20.sp, color = Title, fontWeight = FontWeight.Medium, modifier = Modifier.padding(start = 14.dp, bottom = 4.dp))
                     val l = list
                     if (l == null) Text(t("Loading…"), color = Soft, fontSize = 15.sp, modifier = Modifier.padding(start = 14.dp).height(96.dp))
-                    else LazyRow(horizontalArrangement = Arrangement.spacedBy(16.dp), contentPadding = PaddingValues(start = 14.dp, end = 48.dp, top = 10.dp, bottom = 10.dp)) {
+                    // each row is one group that remembers its card, so up then down comes back to the same tile (2.10.2)
+                    else LazyRow(Modifier.focusRestorer().focusGroup(), horizontalArrangement = Arrangement.spacedBy(16.dp),
+                        contentPadding = PaddingValues(start = 14.dp, end = 48.dp, top = 10.dp, bottom = 10.dp)) {
                         items(l, key = { it.key }) { s ->
-                            val isFirst = r.id == rows.first().id && s == l.first()
-                            TvCard(s, r.title, playing = now.id == "st|${s.key}", mod = if (isFirst) Modifier.focusRequester(first) else Modifier) { play(l, s) }
-                            // the remote starts on the very first station (asked from that card, which is always on screen)
-                            if (isFirst) LaunchedEffect(Unit) { runCatching { first.requestFocus() } }
+                            val id = r.id + "|" + s.key
+                            // the remote starts on the card it was on (coming back from the player), else the very first one
+                            val isStart = if (lastCard != null) id == lastCard else r.id == rows.first().id && s == l.first()
+                            TvCard(s, r.title, playing = now.id == "st|${s.key}",
+                                mod = (if (isStart) Modifier.focusRequester(first) else Modifier)
+                                    .onFocusChanged { if (it.isFocused) onFocusCard(id) }) { play(l, s) }
+                            if (isStart) LaunchedEffect(Unit) { runCatching { first.requestFocus() } }
                         }
                     }
                 }
