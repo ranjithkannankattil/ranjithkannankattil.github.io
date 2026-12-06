@@ -126,7 +126,6 @@ fun TvApp(c: MediaController?) {
 
 @OptIn(androidx.compose.ui.ExperimentalComposeUiApi::class)
 @Composable
-@OptIn(androidx.compose.ui.ExperimentalComposeUiApi::class)
 fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, lastCard: String? = null, onFocusCard: (String) -> Unit = {},
            onOpenPlayer: () -> Unit, load: (suspend (String) -> List<Station>)? = null, play: (List<Station>, Station) -> Unit) {
     val ctx = LocalContext.current
