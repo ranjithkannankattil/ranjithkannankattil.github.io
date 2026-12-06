@@ -149,7 +149,7 @@
     sel.value = "malayalam";
     bk.approved = await R.allTags();
     sel.onchange = function () { loadLang(sel.value); };
-    $("#bkShow").onchange = draw; $("#bkFind").oninput = draw;
+    $("#bkShow").onchange = drawBulk; $("#bkFind").oninput = drawBulk;
     $("#bkAll").onchange = function () { [].forEach.call(document.querySelectorAll("#bkList input"), function (i) { i.checked = $("#bkAll").checked; }); };
     $("#bkAdd").onclick = function () { apply("add"); };
     $("#bkDel").onclick = function () { apply("del"); };
@@ -166,10 +166,10 @@
     $("#bkTags").innerHTML = list.filter(function (x, i) { return list.indexOf(x) === i; }).map(function (x) {
       return '<label><input type="radio" name="bkTag" value="' + esc(x) + '"> ' + esc(x) + "</label>"; }).join("");
     [].forEach.call(document.querySelectorAll('#bkTags input'), function (i) { i.onchange = function () { $("#bkAdd").disabled = $("#bkDel").disabled = false; }; });
-    $("#bkMsg").textContent = ""; draw();
+    $("#bkMsg").textContent = ""; drawBulk();
   }
   function keyOf(s) { return bk.lang + "~" + s.id; }
-  function draw() {
+  function drawBulk() { // was "draw", which hid the listening chart's draw (6 Dec 2026)
     var q = $("#bkFind").value.trim().toLowerCase(), show = $("#bkShow").value;
     var rows = bk.stations.filter(function (s) {
       var a = bk.approved[keyOf(s)] || [], g = (bk.gem[s.id] || []).filter(function (x) { return a.indexOf(x) < 0; });
@@ -205,7 +205,7 @@
       try { await R.setTags(k, next); bk.approved[k] = next; done++; } catch (e) { console.warn(e); failed++; }
     }
     $("#bkMsg").textContent = "Saved " + done + (failed ? ", " + failed + " failed (try again)" : "") + ". The app shows them after tonight's update.";
-    draw();
+    drawBulk();
   }
 
   window.addEventListener("radio:owner", function () { run().catch(function (e) { console.warn(e); $("#owUpd").textContent = "Couldn't load the numbers."; }); });
