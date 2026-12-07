@@ -2,7 +2,7 @@
 """Tell what a radio stream is: HTTP status, the station's own name/description/website (ICY headers), the format and
 bitrate, and the song title it sends now. Run by hand from Actions ("Probe radio streams"); no Claude involved.
 Usage: python3 scripts/probe_stream.py URL [URL ...]"""
-import sys, urllib.request
+import re, sys, urllib.request
 
 def probe(url):
     print("==", url)
@@ -18,10 +18,10 @@ def probe(url):
                 r.read(mi); n = r.read(1)[0] * 16
                 meta = r.read(n).rstrip(b"\0").decode("utf-8", "replace") if n else "(no title this moment)"
                 print("  now playing:", meta)
-            elif "html" in (h.get("content-type") or "").lower():     # a station page: list the stream-like links in it
+            elif re.search("html|json", (h.get("content-type") or ""), re.I):  # a station page or a directory's data     # a station page: list the stream-like links in it
                 import re
                 page = r.read(800_000).decode("utf-8", "replace")
-                links = sorted(set(re.findall(r"""https?://[^\s"'<>()]+""", page)))
+                links = sorted(set(re.findall(r"""https?://[^\s"'<>()\\]+""", page.replace("\\/", "/"))))
                 hits = [l for l in links if re.search(r"stream|listen|/live|\.m3u8|\.mp3|\.aac|:\d{4}|openstream|fastcast|radio\.co|zeno|shoutcast|icecast|audio", l, re.I)
                         and not re.search(r"\.(png|jpe?g|webp|svg|css|js|ico)(\?|$)|facebook|twitter|instagram|google|youtube|whatsapp", l, re.I)]
                 print("  stream-like links on the page:"); [print("   ", l) for l in hits[:40]]
