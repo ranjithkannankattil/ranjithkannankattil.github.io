@@ -118,7 +118,6 @@
     "macedonian:just-music-radio": 1,
     "malay:myfriends-station": 55,
     "malayalam:air-akashvani-malayalam": 5,
-    "malayalam:airdevikulam": 1,
     "malayalam:greenradio": 97,
     "malayalam:keralafm": 97,
     "malayalam:mazhavilfm": 97,
@@ -1977,11 +1976,6 @@
     "fails": 3,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-05"
-  },
-  "https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-06"
   },
   "https://radio11.plathong.net/7050/;stream.mp3": {
     "fails": 1,
