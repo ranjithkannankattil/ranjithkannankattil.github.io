@@ -215,9 +215,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://ice42.securenetsystems.net/CR90?type=.mp3"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -257,6 +254,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -385,6 +385,9 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -430,6 +433,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://onair.junefm.in/live"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -1109,9 +1115,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ice7.securenetsystems.net/AMENFM"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -1523,4 +1526,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T08:13Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

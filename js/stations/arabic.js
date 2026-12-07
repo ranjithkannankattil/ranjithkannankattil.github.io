@@ -294,7 +294,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/0tpy1h0kxtzuv"
     ],
     "br": [
-      96
+      80
     ]
   },
   {
@@ -677,9 +677,7 @@ window.STATIONS = [
       "https://radio.garden/api/ara/content/listen/TBbZ87vu/channel.mp3"
     ],
     "added": "2026-10-25",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "chaine-1",
@@ -774,7 +772,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      112
     ]
   },
   {
@@ -1011,7 +1009,10 @@ window.STATIONS = [
     "streams": [
       "https://webradio1.tda.dz:8001/Coran_64K.mp3"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      64
+    ]
   },
   {
     "id": "zaman-fm",
@@ -1093,7 +1094,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/r6eprdta6nhvv"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "hala-fm",
@@ -1762,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

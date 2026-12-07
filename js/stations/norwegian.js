@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      192,
+      191,
       128
     ]
   },
@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      191
+      192
     ]
   },
   {
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      63
+      64
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      191
+      192
     ]
   },
   {
@@ -361,7 +361,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -963,7 +963,10 @@ window.STATIONS = [
     "streams": [
       "https://streams.radio.co/s790fe269d/listen"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      192
+    ]
   },
   {
     "id": "danseband-2",
@@ -972,7 +975,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/wrx3pc66ng0uv"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-tromso",
@@ -981,7 +987,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.radio3.no/radiotromso"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "radiostavanger",
+    "name": "RadioStavanger",
+    "category": "music",
+    "streams": [
+      "https://driver.radiostavanger.no/listen/radiostavanger/lav"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "id": "radio-p24-7-fun",
+    "name": "Radio P24-7 Fun",
+    "category": "music",
+    "streams": [
+      "https://live-bauerno.sharp-stream.com/station10_no_aac"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "id": "nrk-p1-troms",
+    "name": "NRK P1 Troms",
+    "category": "music",
+    "streams": [
+      "https://lyd.nrk.no/nrk_radio_p1_troms_mp3_h"
+    ],
+    "added": "2026-12-07"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

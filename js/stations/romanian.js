@@ -70,7 +70,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/EuropaFM_aac"
     ],
     "br": [
-      64
+      40
     ]
   },
   {
@@ -101,7 +101,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://live.radioanisoara.ro:8080/stream"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "rockfm",
@@ -133,7 +134,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -535,10 +536,7 @@ window.STATIONS = [
     "streams": [
       "https://asculta.muzicaok.de:8002/stream"
     ],
-    "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "radio-liberty-muzica-romaneasca-bucurest",
@@ -652,10 +650,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.clever-host.ro/8008/stream"
     ],
-    "added": "2026-10-26",
-    "br": [
-      160
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "bistrita-fm-92-6",
@@ -1754,4 +1749,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

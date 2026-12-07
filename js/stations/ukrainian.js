@@ -118,8 +118,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.mfm.ua/online128"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "nrj-ukraine",
@@ -390,7 +389,9 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/chillout320"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-2",
@@ -468,9 +469,7 @@ window.STATIONS = [
       "https://globalic.stream:1810/stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "lounge-fm",
@@ -528,7 +527,9 @@ window.STATIONS = [
       "https://cast.mediaonline.net.ua/avtoradio320"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-6",
@@ -538,7 +539,9 @@ window.STATIONS = [
       "https://cast.mediaonline.net.ua/radiopyatnica320"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-7",
@@ -1687,10 +1690,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.urg.ua/radio-stilnoe"
     ],
-    "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "radio-dance",
@@ -1765,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

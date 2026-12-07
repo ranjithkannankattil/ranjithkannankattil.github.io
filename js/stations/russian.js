@@ -22,9 +22,7 @@ window.STATIONS = [
     "streams": [
       "https://pub0201.101.ru/stream/trust/mp3/128/24?"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rock-fm",
@@ -470,9 +468,7 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/pro/aac/64/144"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "trance-is-star-radio",
@@ -611,9 +607,7 @@ window.STATIONS = [
       "https://radio.mediacdn.ru/radio/zvezda/zvezda_96"
     ],
     "added": "2026-10-24",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "radio-shanson",
@@ -681,7 +675,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -749,9 +743,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-ultra",
@@ -845,9 +837,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "russian-chinese-music-radio",
@@ -968,9 +958,7 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/trust/mp3/128/31?"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "station-30",
@@ -1202,9 +1190,7 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/pro/aac/64/28?"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "record-chill-house",
@@ -1698,4 +1684,4 @@ window.STATIONS = [
     "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

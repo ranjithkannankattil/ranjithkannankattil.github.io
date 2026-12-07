@@ -596,10 +596,7 @@ window.STATIONS = [
     "streams": [
       "https://uksouth.streaming.broadcast.radio/nrg"
     ],
-    "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "pine-radio-uganda",
@@ -788,7 +785,10 @@ window.STATIONS = [
     "streams": [
       "https://swahilipotfm.out.airtime.pro/swahilipotfm_a"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "milele-fm",
@@ -797,7 +797,10 @@ window.STATIONS = [
     "streams": [
       "https://milelefm-atunwadigital.streamguys1.com/milelefm"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "vision-radio",
@@ -806,7 +809,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/rmtdek37zxhvv"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "rubanda-tukore-fm",
+    "name": "Rubanda Tukore FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/449xd1stlsqtv"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "id": "sdn-radio",
+    "name": "SDN Radio",
+    "category": "music",
+    "streams": [
+      "https://radios.solumedia.com/6432/stream"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "id": "jambo-fm",
+    "name": "Jambo FM",
+    "category": "music",
+    "streams": [
+      "https://cast3.asurahosting.com/proxy/jambocom/stream"
+    ],
+    "added": "2026-12-07"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

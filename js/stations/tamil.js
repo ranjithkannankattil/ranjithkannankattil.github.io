@@ -86,8 +86,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "89-4-tamil-fm",
@@ -355,8 +354,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "air-tuticorin",
@@ -364,9 +362,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
-    ],
-    "br": [
-      80
     ]
   },
   {
@@ -796,7 +791,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      78
     ]
   },
   {
@@ -1164,7 +1159,10 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      48
+    ]
   },
   {
     "id": "kannadasan-radio",
@@ -1173,7 +1171,10 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/kavi?station=kaviyarasarradio"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      48
+    ]
   },
   {
     "id": "isaiyaruvi-fm",
@@ -1421,7 +1422,10 @@ window.STATIONS = [
     "streams": [
       "https://mars.streamerr.co/8274/stream"
     ],
-    "added": "2026-11-04"
+    "added": "2026-11-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radiovaanam",
@@ -1467,7 +1471,8 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/chunklist.m3u8"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "sweety-fm",
@@ -1732,4 +1737,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

@@ -175,9 +175,7 @@ window.STATIONS = [
     "streams": [
       "https://onair.armisa.it/listen/armisa/radio.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "virgin-radio-classic-rock",
@@ -343,7 +341,7 @@ window.STATIONS = [
       "https://icy.unitedradio.it/101Legend.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -374,7 +372,8 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.radioblackout.org/blackout.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "neu-radio",
@@ -417,7 +416,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -921,7 +920,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      130
+      132
     ]
   },
   {
@@ -1558,7 +1557,8 @@ window.STATIONS = [
       "https://ams-pioneer02.dedicateware.com:2655/stream"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "virgin-radio-rock-ballads",
@@ -1737,7 +1737,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      66
+      68
     ]
   },
   {
@@ -1765,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

@@ -54,9 +54,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qtfm.cn/live/20500172/64k.mp3"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -77,9 +74,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/20500149/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "cri",
@@ -123,9 +118,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/5022308/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "nhk-world-radio",
@@ -188,9 +181,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/4938/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-14",
@@ -237,7 +228,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/20500215/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-17",
@@ -256,9 +249,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qingting.fm/live/276/64k.mp3"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -350,9 +340,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/5022107/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-23",
@@ -421,9 +409,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/270/64k.mp3"
     ],
     "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "50",
@@ -432,7 +418,8 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/5022308/64k.mp3"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "offline": true
   },
   {
     "id": "101-fm101-7",
@@ -441,10 +428,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/274/64k.mp3"
     ],
-    "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "ufm-100-3-radio",
@@ -507,10 +491,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/339/64k.mp3"
     ],
-    "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "sdba-classics-94-7-shanghai",
@@ -519,10 +500,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/267/64k.mp3?listening-from-radio-garden=1696445196"
     ],
-    "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "ma",
@@ -621,8 +599,7 @@ window.STATIONS = [
     "streams": [
       "https://live.fm891.net/192k.aac"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "station-31",
@@ -661,10 +638,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/1260/64k.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "fm103-7",
@@ -674,9 +648,7 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/273/64k.mp3"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "voa-macau",
@@ -809,9 +781,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/274/64k.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "cnr-9",
@@ -868,10 +838,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/15318341/64k.mp3"
     ],
-    "added": "2026-10-30",
-    "br": [
-      64
-    ]
+    "added": "2026-10-30"
   },
   {
     "id": "jesus-is-lord-radio",
@@ -1067,9 +1034,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/20071/64k.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-43",
@@ -1091,9 +1056,7 @@ window.STATIONS = [
       "https://lhttp.qtfm.cn/live/332/64k.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "bridge-radio-hits-2",
@@ -1115,9 +1078,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/267/64k.mp3"
     ],
     "added": "2026-11-03",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "hi-fi-radio",
@@ -1174,10 +1135,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/4847/64k.mp3"
     ],
-    "added": "2026-11-04",
-    "br": [
-      64
-    ]
+    "added": "2026-11-04"
   },
   {
     "id": "station-49",
@@ -1289,9 +1247,7 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/276/64k.mp3"
     ],
     "added": "2026-11-05",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "happyradio",
@@ -1346,9 +1302,7 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/270/64k.mp3"
     ],
     "added": "2026-11-06",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "bigcowfm",
@@ -1370,9 +1324,7 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/4917/64k.mp3"
     ],
     "added": "2026-11-06",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-54",
@@ -1436,9 +1388,7 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/275/64k.mp3"
     ],
     "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "my-fm",
@@ -1564,7 +1514,10 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/4581/64k.mp3"
     ],
-    "added": "2026-11-09"
+    "added": "2026-11-09",
+    "br": [
+      64
+    ]
   },
   {
     "id": "971-fm97-1",
@@ -1588,4 +1541,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

@@ -111,7 +111,8 @@ window.STATIONS = [
     "streams": [
       "https://stream.hostbee.nl:5740/stream"
     ],
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "raadio-kidzone",
@@ -716,4 +717,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

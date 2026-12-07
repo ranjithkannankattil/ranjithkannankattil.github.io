@@ -116,9 +116,7 @@ window.STATIONS = [
     "streams": [
       "https://radiostream.neotel.mk/kanal103"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "makedonsko-radio-1-radio-skopje",
@@ -273,7 +271,10 @@ window.STATIONS = [
     "streams": [
       "https://live.playfm.mk:8046/live"
     ],
-    "added": "2026-11-12"
+    "added": "2026-11-12",
+    "br": [
+      128
+    ]
   },
   {
     "id": "90-1-nbc-fm-narwee-90-1-fm",
@@ -297,4 +298,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

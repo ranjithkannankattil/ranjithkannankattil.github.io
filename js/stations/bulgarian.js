@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "badrock-hard-heavy",
@@ -1325,7 +1323,10 @@ window.STATIONS = [
     "streams": [
       "https://lb-hls.cdn.bg/2003/fls/BINAR-BgPop.stream/playlist.m3u8"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      41
+    ]
   },
   {
     "id": "zorana-fm",
@@ -1334,7 +1335,10 @@ window.STATIONS = [
     "streams": [
       "https://play-radio7.jump.bg:7000/stream"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      256
+    ]
   },
   {
     "id": "station-18",
@@ -1343,7 +1347,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.jump.bg/proxy/aleksan3/stream"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

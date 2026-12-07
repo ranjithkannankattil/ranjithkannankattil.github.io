@@ -183,7 +183,9 @@ window.STATIONS = [
     "streams": [
       "https://sapircast.caster.fm:17039/aRsGW"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "tp-tv-channel-digital-tv-channel-10",
@@ -326,8 +328,9 @@ window.STATIONS = [
       "https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8"
     ],
     "br": [
-      128
-    ]
+      250
+    ],
+    "offline": true
   },
   {
     "id": "requestradio-string-alt",
@@ -349,7 +352,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      750
+      2426
     ]
   },
   {
@@ -383,7 +386,9 @@ window.STATIONS = [
       "https://nontawat3664.i234.me:8443/stream"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "cwk-radio",
@@ -393,7 +398,9 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -475,7 +482,9 @@ window.STATIONS = [
       "https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;"
     ],
     "added": "2026-11-13",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "green-wave-106-5",
@@ -760,7 +769,10 @@ window.STATIONS = [
     "streams": [
       "https://radio12.plathong.net/7346/stream.mp3"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "fm-91-mhz",
@@ -769,7 +781,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-org-01-ott.prd.go.th/pre_fm91"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "thespot-fm",
@@ -778,7 +793,37 @@ window.STATIONS = [
     "streams": [
       "https://rsas.bkk.fm/spot"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "jakkajee-radio-station",
+    "name": "Jakkajee Radio Station",
+    "category": "music",
+    "streams": [
+      "https://inter.lannaradio.com/radio/8020/radio.mp3"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "id": "ibestradio",
+    "name": "Ibestradio",
+    "category": "music",
+    "streams": [
+      "https://radio11.plathong.net/7040/stream.mp3"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "id": "looktung-eingdoi-station",
+    "name": "Looktung Eingdoi Station เพลงลูกทุ่ง เพื่อชีวิต",
+    "category": "music",
+    "streams": [
+      "https://inter.lannaradio.com/radio/8000/radio.aac"
+    ],
+    "added": "2026-12-07"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

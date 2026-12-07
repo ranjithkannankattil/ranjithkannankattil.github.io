@@ -292,7 +292,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/v73tc5gwaphvv"
     ],
     "br": [
-      112
+      192
     ]
   },
   {
@@ -387,7 +387,9 @@ window.STATIONS = [
       "https://radiosimba-atunwadigital.streamguys1.com/radiosimba"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      96
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

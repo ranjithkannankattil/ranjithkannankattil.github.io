@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      0
+      312
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -194,7 +194,7 @@ window.STATIONS = [
       "https://sverigesradio.se/topsy/direkt/213-lo-mp3.m3u"
     ],
     "br": [
-      86,
+      188,
       0
     ]
   },
@@ -246,7 +246,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      304,
+      328,
       128
     ]
   },
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      172
+      112
     ]
   },
   {
@@ -269,7 +269,7 @@ window.STATIONS = [
       "https://sstream.ueteknik.se/listen/wolffm/radio.mp3"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      88
+      98
     ]
   },
   {
@@ -398,7 +398,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      128
+      32
     ]
   },
   {
@@ -431,7 +431,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      312
+      288
     ]
   },
   {
@@ -523,7 +523,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      102
+      114
     ]
   },
   {
@@ -1007,7 +1007,10 @@ window.STATIONS = [
     "streams": [
       "https://soundicradio.radioca.st/stream"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radiohits",
@@ -1016,7 +1019,19 @@ window.STATIONS = [
     "streams": [
       "https://stream.rcast.net/71184"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "rockklassiker",
+    "name": "Rockklassiker",
+    "category": "music",
+    "streams": [
+      "https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_aacp"
+    ],
+    "added": "2026-12-07"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

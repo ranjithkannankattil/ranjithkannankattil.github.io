@@ -42,9 +42,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.leftor.com/proxy/studiom2/stream"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-glas-drine",
@@ -558,7 +556,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "krajiski-radio-dubica",
@@ -687,7 +687,10 @@ window.STATIONS = [
     "streams": [
       "https://dzemat.sabur.dk/radio/radio.mp3"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

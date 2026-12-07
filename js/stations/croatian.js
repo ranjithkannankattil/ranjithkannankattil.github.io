@@ -628,7 +628,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      80
+      96
     ]
   },
   {
@@ -984,7 +984,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      160
+      170
     ]
   },
   {
@@ -1211,7 +1211,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-deejay",
@@ -1380,6 +1382,15 @@ window.STATIONS = [
     "br": [
       96
     ]
+  },
+  {
+    "id": "radio-kastela",
+    "name": "Radio Kaštela",
+    "category": "music",
+    "streams": [
+      "https://streams.radio.co/s1b59a32d7/listen"
+    ],
+    "added": "2026-12-07"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

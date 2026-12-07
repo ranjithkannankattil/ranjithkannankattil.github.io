@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      96
+      192
     ]
   },
   {
@@ -570,10 +570,7 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23",
-    "br": [
-      32
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "kol-radio",
@@ -620,7 +617,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -964,7 +961,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/90fm"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-9",
@@ -973,7 +973,10 @@ window.STATIONS = [
     "streams": [
       "https://stream2.svrdedicado.org/8326/stream"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-kol-hagolan",
@@ -982,7 +985,37 @@ window.STATIONS = [
     "streams": [
       "https://liveradio.co.il/kolhagolan"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "kol-ramat-hasharon",
+    "name": "Kol Ramat Hasharon",
+    "category": "music",
+    "streams": [
+      "https://radio.streamgates.net/stream/1036"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "id": "radio-770-jerusalem",
+    "name": "Radio 770 Jerusalem",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/321044/stream/368747"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "id": "radio-kesem",
+    "name": "Radio Kesem",
+    "category": "music",
+    "streams": [
+      "https://cdn.cybercdn.live/Kessem_Radio/live/icecast.audio"
+    ],
+    "added": "2026-12-07"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

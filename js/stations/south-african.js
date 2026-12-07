@@ -292,7 +292,9 @@ window.STATIONS = [
       "https://zas7.ndx.co.za:8032/stream"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "vuma-fm",
@@ -364,4 +366,4 @@ window.STATIONS = [
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

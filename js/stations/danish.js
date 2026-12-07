@@ -735,7 +735,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -747,7 +747,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -903,7 +903,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -939,7 +939,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -975,7 +975,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      128
+      256
     ]
   },
   {
@@ -987,7 +987,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1090,7 +1090,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/RP37_premium_96.aac"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      95
+    ]
   },
   {
     "id": "the-voice-k-pop",
@@ -1099,7 +1102,37 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/RP36_premium_96.aac"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "radio-marlab",
+    "name": "Radio Marlab",
+    "category": "music",
+    "streams": [
+      "https://marlab.radioca.st/stream"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "id": "vipradio-one-world",
+    "name": "VIPradio One World",
+    "category": "music",
+    "streams": [
+      "https://usa6.fastcast4u.com/proxy/vipradio_one?mp=%2F1"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "id": "mix-7",
+    "name": "Mix 7",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/Mix7.mp3"
+    ],
+    "added": "2026-12-07"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

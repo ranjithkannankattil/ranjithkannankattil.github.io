@@ -589,9 +589,7 @@ window.STATIONS = [
       "https://f111.rndfnk.com/star/crtve/rne5/bcn/aac/128/stream.aac?cid=01GEP66PD2Z35HZMWWYTNPZDNA&sid=3FcfW2W3jdWkXz7vkD72zU2Ngq6&token=LHRzylmDW8bb20dv4Y5loVc683Q4WaYIA3aHusJnd9Q&tvf=VK9SHi5cvBhmMTExLnJuZGZuay5jb20"
     ],
     "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-manlleu",
@@ -1254,7 +1252,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast.ib3radio.com/ib3radio_pitiuses"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "styl-fm",
@@ -1263,7 +1264,10 @@ window.STATIONS = [
     "streams": [
       "https://ssl.nexuscast.com:8077/stream"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "u-radio",
@@ -1272,7 +1276,37 @@ window.STATIONS = [
     "streams": [
       "https://streaming.enacast.com/radioulldecona128.mp3"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "cope-mallorca",
+    "name": "COPE Mallorca",
+    "category": "music",
+    "streams": [
+      "https://wecast-bl01.flumotion.com/copesedes/mallorca.mp3"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "id": "rce-106-9-fm",
+    "name": "RCE 106.9 FM",
+    "category": "music",
+    "streams": [
+      "https://c688s1.kapitalproductions.net/listen/rce/radio.mp3"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "id": "ona-la-torre",
+    "name": "Ona la Torre",
+    "category": "music",
+    "streams": [
+      "https://streaming.enacast.com/onalatorreSD.mp3"
+    ],
+    "added": "2026-12-07"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

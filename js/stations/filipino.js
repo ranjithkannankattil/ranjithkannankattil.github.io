@@ -90,8 +90,8 @@ window.STATIONS = [
       "https://stream.zeno.fm/26ea0anpms8uv"
     ],
     "br": [
-      64,
-      64
+      128,
+      128
     ]
   },
   {
@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      78
+      69
     ]
   },
   {
@@ -887,7 +887,10 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8040/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "102-4-bhestfriend-fm",
@@ -1040,7 +1043,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.hornhost.com/8066/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "88-9-nc-fm",
@@ -1061,7 +1067,10 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8024/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "raudio-bai-fm",
@@ -1094,7 +1103,10 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8094/stream"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      96
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

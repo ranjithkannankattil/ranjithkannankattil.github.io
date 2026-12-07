@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      132
+      114
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      140
+      152
     ]
   },
   {
@@ -356,7 +356,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1142
+      1155
     ]
   },
   {
@@ -369,7 +369,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1298
+      1336
     ]
   },
   {
@@ -382,7 +382,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1141
+      1158
     ]
   },
   {
@@ -394,7 +394,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      99
+      97
     ]
   },
   {
@@ -419,7 +419,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1151
+      1142
     ]
   },
   {
@@ -432,7 +432,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4421
+      4429
     ]
   },
   {
@@ -504,7 +504,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      613
+      626
     ]
   },
   {
@@ -527,9 +527,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
     "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "gugakfm",
@@ -629,7 +627,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1147
+      1141
     ]
   },
   {
@@ -642,7 +640,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1110
+      1143
     ]
   },
   {
@@ -664,7 +662,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1152
+      1151
     ]
   },
   {
@@ -827,7 +825,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2288
+      2270
     ]
   },
   {
@@ -879,4 +877,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

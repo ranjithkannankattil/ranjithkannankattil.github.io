@@ -77,7 +77,8 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "axa-rojava",
@@ -208,7 +209,9 @@ window.STATIONS = [
     "streams": [
       "https://ssl22.radyotelekom.com:8172/;"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "gevas-sesi-radyosu",
@@ -357,9 +360,7 @@ window.STATIONS = [
       "https://usa13.fastcast4u.com/proxy/mradio02?mp=%2F1"
     ],
     "added": "2026-12-02",
-    "br": [
-      192
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";

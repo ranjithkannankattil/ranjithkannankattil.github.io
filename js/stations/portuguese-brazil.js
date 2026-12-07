@@ -1490,7 +1490,9 @@ window.STATIONS = [
       "https://streaming.livespanel.com:9430/stream"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-conda",
@@ -1559,10 +1561,7 @@ window.STATIONS = [
     "streams": [
       "https://servidor24.brlogic.com:7134/live"
     ],
-    "added": "2026-11-06",
-    "br": [
-      64
-    ]
+    "added": "2026-11-06"
   },
   {
     "id": "conecta-fm-marilia",
@@ -1766,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-06T22:04Z";
+window.STATIONS_CHECKED = "2026-12-07T09:35Z";
