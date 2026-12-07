@@ -19,7 +19,6 @@ def probe(url):
                 meta = r.read(n).rstrip(b"\0").decode("utf-8", "replace") if n else "(no title this moment)"
                 print("  now playing:", meta)
             elif re.search("html|json", (h.get("content-type") or ""), re.I):  # a station page or a directory's data     # a station page: list the stream-like links in it
-                import re
                 page = r.read(800_000).decode("utf-8", "replace")
                 links = sorted(set(re.findall(r"""https?://[^\s"'<>()\\]+""", page.replace("\\/", "/"))))
                 hits = [l for l in links if re.search(r"stream|listen|/live|\.m3u8|\.mp3|\.aac|:\d{4}|openstream|fastcast|radio\.co|zeno|shoutcast|icecast|audio", l, re.I)
