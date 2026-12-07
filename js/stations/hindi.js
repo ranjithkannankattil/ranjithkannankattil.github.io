@@ -582,6 +582,42 @@ window.STATIONS = [
     ]
   },
   {
+    "id": "ghazal-radio",
+    "name": "Ghazal Radio",
+    "category": "music",
+    "streams": [
+      "https://radio.ghazalradio.com/listen/ghazal_radio/radio.mp3"
+    ],
+    "added": "2026-12-07",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "hindi-gazal-lovers",
+    "name": "Hindi Gazal Lovers",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/yo0kzyzedittv"
+    ],
+    "added": "2026-12-07",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "ghazals-zeno",
+    "name": "Ghazals",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/1rkrpc4d0k8uv"
+    ],
+    "added": "2026-12-07",
+    "br": [
+      128
+    ]
+  },
+  {
     "id": "mohobbat-radio",
     "name": "Mohobbat Radio",
     "category": "music",
