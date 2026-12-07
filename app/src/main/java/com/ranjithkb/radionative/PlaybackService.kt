@@ -172,6 +172,7 @@ class PlaybackService : MediaLibraryService() {
 
     override fun onCreate() {
         super.onCreate()
+        Removed.load(this)
         Crash.install(this); CarArt.init(this); DataUse.init(this); DataSaver.refresh(this); EvenVolume.load(this)
         // any other app making a sound (a WhatsApp sticker, a notification): Even volume holds still meanwhile
         runCatching { getSystemService(android.media.AudioManager::class.java)?.registerAudioPlaybackCallback(otherSounds, null) }
@@ -745,7 +746,11 @@ class PlaybackService : MediaLibraryService() {
 
         // Items from the phone app / Android Auto arrive without their stream address: restore it.
         override fun onAddMediaItems(s: MediaSession, c: MediaSession.ControllerInfo, items: MutableList<MediaItem>)
-                : ListenableFuture<MutableList<MediaItem>> = Futures.immediateFuture(items.map {
+                : ListenableFuture<MutableList<MediaItem>> = Futures.immediateFuture(items.filter {
+            // a station taken off Radio Velvet (e.g. a broadcaster's request) never plays, even from an old favourite
+            val id = plainId(it.mediaId).substringAfter("st|")
+            !Removed.isRemoved(id, it.requestMetadata.mediaUri?.toString() ?: it.localConfiguration?.uri?.toString())
+        }.map {
             val id = plainId(it.mediaId)
             val uri = it.requestMetadata.mediaUri ?: known[id]?.requestMetadata?.mediaUri
             val base = known[id] ?: it.buildUpon().setMediaId(id).build()

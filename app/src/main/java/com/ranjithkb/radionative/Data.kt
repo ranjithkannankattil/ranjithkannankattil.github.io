@@ -132,6 +132,13 @@ object Repo {
         }
     }
 
+    /** Stations taken off on purpose (e.g. Radio Mango at Manorama's request, 7 Dec 2026): js/stations-removed.json. */
+    suspend fun removed(ctx: Context): Pair<Set<String>, Set<String>> {
+        val js = cached(ctx, "stations-removed.json", "$SITE/js/stations-removed.json?d=${System.currentTimeMillis() / 3600_000}", false)
+            ?: return emptySet<String>() to emptySet()
+        return Removed.parse(js)
+    }
+
     /** The listener FAQ (same file the Radio page uses), cached like the station lists. */
     suspend fun faq(ctx: Context, fresh: Boolean = false): String? =
         cached(ctx, "radio-faq.json", "$SITE/radio-faq.json?d=${System.currentTimeMillis() / 3600_000}", fresh)
@@ -235,3 +242,33 @@ object Tags {
         LIST.map { (tag, rx) -> tag to names.count { rx.containsMatchIn(it) } }.filter { it.second > 0 }
 }
 
+/**
+ * Stations taken off Radio Velvet on purpose (2.10.4). The station lists no longer have them, but a phone keeps its own
+ * copies in favourites, recent and Simple mode: those are dropped too, and the player won't play them or their links.
+ */
+object Removed {
+    @Volatile var keys: Set<String> = emptySet(); private set
+    @Volatile var urls: Set<String> = emptySet(); private set
+    /** Pure: the keys and stream links in stations-removed.json. */
+    fun parse(js: String): Pair<Set<String>, Set<String>> = runCatching {
+        val st = JSONObject(js).getJSONObject("stations")
+        val k = st.keys().asSequence().toSet()
+        val u = k.flatMap { key -> st.getJSONObject(key).optJSONArray("streams")?.let { a -> List(a.length()) { a.getString(it) } }.orEmpty() }.toSet()
+        k to u
+    }.getOrDefault(emptySet<String>() to emptySet())
+    fun isRemoved(key: String?, url: String? = null) = (key != null && key in keys) || (url != null && url in urls)
+    private fun p(ctx: Context) = ctx.getSharedPreferences("removed", Context.MODE_PRIVATE)
+    fun load(ctx: Context) {
+        keys = p(ctx).getStringSet("keys", emptySet()).orEmpty(); urls = p(ctx).getStringSet("urls", emptySet()).orEmpty()
+    }
+    /** Fetch the list, remember it (so the player knows it even offline), and drop removed stations from the phone's copies. */
+    suspend fun refresh(ctx: Context) {
+        val (k, u) = Repo.removed(ctx)
+        if (k.isEmpty()) { load(ctx); return }
+        keys = k; urls = u
+        p(ctx).edit().putStringSet("keys", k).putStringSet("urls", u).apply()
+        val f = Favs(ctx); f.all().filter { isRemoved(it.key) }.forEach { f.remove(it.key) }
+        Recent.drop(ctx, k)
+        Simple.stations(ctx)?.let { l -> if (l.any { isRemoved(it.key) }) Simple.save(ctx, l.filter { !isRemoved(it.key) }) }
+    }
+}

@@ -340,6 +340,7 @@ fun App(c: MediaController?) {
     var page by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf<String?>(null) }      // settings · themes · eq · viz · alarm · request
     var recentPlayed by remember { mutableStateOf(Recent.all(ctx)) }
     LaunchedEffect(now.id) { kotlinx.coroutines.delay(500); recentPlayed = Recent.all(ctx) }
+    LaunchedEffect(Unit) { Removed.refresh(ctx) }      // stations taken off on purpose leave favourites, recent and Simple too
     LaunchedEffect(Unit) { Review.maybeAsk(ctx) }
     LaunchedEffect(Unit) { (ctx as? android.app.Activity)?.let { PlayUpdate.check(it) } }   // Google Play's in-app update
     var search by remember { mutableStateOf(false) }

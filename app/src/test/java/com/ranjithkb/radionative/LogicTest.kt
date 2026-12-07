@@ -885,4 +885,12 @@ class LogicTest {
         assertTrue(PlayUpdate.dueFor(2037, 10 * day, 2037, 12 * day))
         assertTrue(PlayUpdate.dueFor(2037, 10 * day, 2038, 10 * day + 1))
     }
+
+    // 2.10.4: stations taken off on purpose (Radio Mango, 7 Dec 2026)
+    @Test fun removed_stations_are_read_from_the_sites_list() {
+        val (k, u) = Removed.parse("""{"stations":{"malayalam:radiomango":{"name":"Radio Mango","streams":["https://listen.openstream.co/4635/audio"]}}}""")
+        assertEquals(setOf("malayalam:radiomango"), k)
+        assertTrue("https://listen.openstream.co/4635/audio" in u)
+        assertEquals(emptySet<String>(), Removed.parse("not json").first)
+    }
 }

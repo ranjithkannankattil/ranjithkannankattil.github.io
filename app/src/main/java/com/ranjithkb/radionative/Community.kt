@@ -237,6 +237,12 @@ object Recent {
     } catch (e: Exception) { emptyList() }
 
     fun clear(ctx: Context) = p(ctx).edit().remove("list").apply()
+    /** Forget stations taken off Radio Velvet (2.10.4). */
+    fun drop(ctx: Context, keys: Set<String>) {
+        val a = JSONArray(p(ctx).getString("list", "[]")); val out = JSONArray()
+        for (i in 0 until a.length()) { val x = a.getJSONObject(i); if (x.optString("key") !in keys) out.put(x) }
+        if (out.length() != a.length()) p(ctx).edit().putString("list", out.toString()).apply()
+    }
 
     /** "Now", "Today", "Yesterday", or the weekday / date. */
     fun whenLabel(at: Long, now: Long = System.currentTimeMillis()): String {
