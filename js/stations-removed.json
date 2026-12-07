@@ -1,0 +1,19 @@
+{
+ "_about": "Stations taken off Radio Velvet on purpose (e.g. the broadcaster's request). Discovery and the stream checks never add them back; the app drops them from favourites (from 2.10.4).",
+ "stations": {
+  "malayalam:radiomango": {
+   "name": "Radio Mango",
+   "removed": "2026-12-07",
+   "why": "Radio Mango (Manorama) allows its feed only with written permission; paused until they give it.",
+   "streams": [
+    "https://listen.openstream.co/4635/audio",
+    "https://ais-edge105-live365-dal02.cdnstream.com/a50671",
+    "https://ais-edge51-live365-dal02.cdnstream.com/a50671",
+    "https://eu10.fastcast4u.com/clubfmuae",
+    "https://listen.openstream.co/4626/audio",
+    "https://sp14.instainternet.com/8050/stream",
+    "https://stream.aiir.com/dbv0rxpwp6ytv"
+   ]
+  }
+ }
+}

@@ -11,6 +11,10 @@ from tidy_names import tidy as tidy_name   # same name tidying as the 14 Nov cle
 import concurrent.futures as cf
 import datetime as dt
 import re
+import json as _json
+from pathlib import Path as _Path
+# streams taken off on purpose (js/stations-removed.json, e.g. Radio Mango at Manorama's request): never added back
+REMOVED_URLS = {u for st in _json.loads((_Path(__file__).resolve().parent.parent / "js" / "stations-removed.json").read_text(encoding="utf-8"))["stations"].values() for u in st.get("streams", [])}
 
 PER_RUN_TEST = 6      # new candidates tested per collection per run
 PER_RUN_ADD = 3       # at most this many added per collection per run
@@ -117,7 +121,7 @@ def discover(cols: list[dict], files: dict, health: dict, test_stream, OK: str) 
             u = bc.norm_url(raw)
             name = re.sub(r"\s*\([^)]{18,}\)", "", bc.clean(r.get("name") or "")).strip(" ,-–")   # drop long bracketed frequency lists
             nk = re.sub(r"[^\w]", "", name.lower())
-            if not nk or u in have_urls or nk in have_names or u in tried or nk in seen or bc.BLOCK.search(name):
+            if not nk or u in have_urls or nk in have_names or u in tried or nk in seen or bc.BLOCK.search(name) or u in REMOVED_URLS:
                 continue
             if not sane_name(name) or PROPAGANDA.search(name) or (
                     REGION_LOCKED.search(u) and (r.get("countrycode") or "").upper() == "US"):

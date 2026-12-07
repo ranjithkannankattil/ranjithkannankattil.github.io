@@ -7,25 +7,6 @@
    akv: name in the Akashvani station list, used to pick up new official links */
 window.STATIONS = [
   {
-    "id": "radiomango",
-    "name": "Radio Mango",
-    "category": "fm",
-    "streams": [
-      "https://listen.openstream.co/4635/audio"
-    ],
-    "exclude": [
-      "https://ais-edge105-live365-dal02.cdnstream.com/a50671",
-      "https://ais-edge51-live365-dal02.cdnstream.com/a50671",
-      "https://eu10.fastcast4u.com/clubfmuae",
-      "https://listen.openstream.co/4626/audio",
-      "https://sp14.instainternet.com/8050/stream",
-      "https://stream.aiir.com/dbv0rxpwp6ytv"
-    ],
-    "br": [
-      128
-    ]
-  },
-  {
     "id": "homefm",
     "name": "Home FM",
     "category": "fm",

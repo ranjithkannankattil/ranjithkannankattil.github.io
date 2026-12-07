@@ -127,7 +127,7 @@ def fetch(params: dict) -> list[dict]:
     return []
 
 
-BLOCK = re.compile(r"supreme master|^test\b|^untitled", re.I)
+BLOCK = re.compile(r"supreme master|^test\b|^untitled|radio\s*mango", re.I)   # radio mango: removed at Manorama's request (7 Dec 2026)
 
 
 def category(r: dict) -> str:
