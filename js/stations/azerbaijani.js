@@ -116,7 +116,6 @@ window.STATIONS = [
     "streams": [
       "https://str.yodacdn.net/radio_respublica/video.m3u8"
     ],
-    "offline": true,
     "hidden": true
   },
   {
@@ -127,9 +126,7 @@ window.STATIONS = [
     "streams": [
       "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8"
     ],
-    "br": [
-      2417
-    ]
+    "offline": true
   },
   {
     "id": "radio-enerji-101-1-fm",
@@ -218,7 +215,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4180
+      4150
     ]
   },
   {
@@ -231,7 +228,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2544
+      2497
     ]
   },
   {
@@ -412,4 +409,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3223
+      3091
     ]
   },
   {
@@ -761,9 +761,7 @@ window.STATIONS = [
       "https://icecast8.play.cz/samsonfm128.mp3"
     ],
     "added": "2026-10-26",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "queenradio-net",
@@ -1067,7 +1065,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3551
+      3431
     ]
   },
   {
@@ -1745,4 +1743,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

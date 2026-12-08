@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      72
+      69
     ]
   },
   {
@@ -787,7 +787,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1107,6 +1107,15 @@ window.STATIONS = [
     "br": [
       96
     ]
+  },
+  {
+    "id": "glitchy-radio",
+    "name": "Glitchy Radio",
+    "category": "music",
+    "streams": [
+      "https://cast1.typicalmedia.net/stream/glitchy-radio/mp3"
+    ],
+    "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

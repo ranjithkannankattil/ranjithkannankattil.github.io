@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://live.convoynetwork.com/stream"
     ],
     "br": [
-      56
+      64
     ]
   },
   {
@@ -108,7 +108,9 @@ window.STATIONS = [
     "streams": [
       "https://liveradio.mediainbox.net/popular.mp3"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "cafe-romantico-radio-monterrey-online-ww",
@@ -212,7 +214,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      67
+      66
     ]
   },
   {
@@ -1758,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

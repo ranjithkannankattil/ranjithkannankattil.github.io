@@ -186,7 +186,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
     ],
     "br": [
-      95
+      94
     ]
   },
   {
@@ -216,9 +216,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://ice42.securenetsystems.net/CR90?type=.mp3"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -258,6 +255,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -1334,7 +1334,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      94
+      93
     ]
   },
   {
@@ -1539,4 +1539,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T08:43Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

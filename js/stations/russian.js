@@ -100,7 +100,7 @@ window.STATIONS = [
       "https://listen9.myradio24.com/6262"
     ],
     "br": [
-      320
+      192
     ]
   },
   {
@@ -470,9 +470,7 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/pro/aac/64/144"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "trance-is-star-radio",
@@ -562,7 +560,10 @@ window.STATIONS = [
     "streams": [
       "https://rr-vysockij.hostingradio.ru/vysockij96.aacp"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      96
+    ]
   },
   {
     "id": "fm-93-6",
@@ -1199,9 +1200,7 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/pro/aac/64/28?"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "record-chill-house",
@@ -1326,7 +1325,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      64
+      96
     ]
   },
   {
@@ -1695,4 +1694,4 @@ window.STATIONS = [
     "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

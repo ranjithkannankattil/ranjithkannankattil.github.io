@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      133
+      144
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      148
+      139
     ]
   },
   {
@@ -63,9 +63,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -370,7 +367,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1282
+      1260
     ]
   },
   {
@@ -383,7 +380,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1154
+      1156
     ]
   },
   {
@@ -395,7 +392,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      96
+      97
     ]
   },
   {
@@ -420,7 +417,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1143
+      1147
     ]
   },
   {
@@ -433,7 +430,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4423
+      4429
     ]
   },
   {
@@ -505,7 +502,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      638
+      614
     ]
   },
   {
@@ -527,7 +524,8 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "offline": true
   },
   {
     "id": "gugakfm",
@@ -546,7 +544,8 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/20324/64k.mp3"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "offline": true
   },
   {
     "id": "gukak",
@@ -627,7 +626,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1140
+      1147
     ]
   },
   {
@@ -640,7 +639,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1137
+      1150
     ]
   },
   {
@@ -662,7 +661,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1158
+      1146
     ]
   },
   {
@@ -826,7 +825,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2249
+      2279
     ]
   },
   {
@@ -878,4 +877,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

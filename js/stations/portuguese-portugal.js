@@ -38,7 +38,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -130,9 +130,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      166
-    ],
-    "offline": true
+      185
+    ]
   },
   {
     "id": "m80-radio-ballads",
@@ -175,7 +174,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8060.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -235,7 +234,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -280,8 +279,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      169,
-      169
+      168,
+      168
     ]
   },
   {
@@ -314,8 +313,9 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      167
-    ]
+      166
+    ],
+    "offline": true
   },
   {
     "id": "cidade-fm-2",
@@ -383,8 +383,7 @@ window.STATIONS = [
     "br": [
       262,
       259
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "rca-radio-clube-de-armamar",
@@ -438,7 +437,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -461,7 +460,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -473,7 +472,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      191
+      171
     ]
   },
   {
@@ -485,8 +484,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      168
-    ]
+      180
+    ],
+    "offline": true
   },
   {
     "id": "radio-festival-madeira-98-4-fm",
@@ -569,8 +569,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      166
-    ]
+      165
+    ],
+    "offline": true
   },
   {
     "id": "radio-observador",
@@ -641,7 +642,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -749,7 +750,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -772,7 +773,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -784,7 +785,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -796,7 +797,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1165,7 +1166,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1249,7 +1250,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1359,7 +1360,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      8
+      320
     ]
   },
   {
@@ -1455,7 +1456,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      174
+      170
     ]
   },
   {
@@ -1605,8 +1606,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      167
-    ]
+      169
+    ],
+    "offline": true
   },
   {
     "id": "radio-quantica",
@@ -1777,4 +1779,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

@@ -350,6 +350,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://psrlive4.listenon.in/mohan?station=mohanradio"
+    ],
+    "br": [
+      48
     ]
   },
   {
@@ -370,7 +373,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
     ],
     "br": [
-      79
+      80
     ]
   },
   {
@@ -389,7 +392,9 @@ window.STATIONS = [
     "streams": [
       "https://cast4.asurahosting.com/proxy/neville/stream"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "minnal-fm",
@@ -536,8 +541,7 @@ window.STATIONS = [
     "name": "Chennai FM Rainbow",
     "category": "music",
     "streams": [
-      "https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8",
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8"
+      "https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8"
     ],
     "added": "2026-10-23"
   },
@@ -549,7 +553,8 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "mellisai-fm",
@@ -799,7 +804,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      78
+      80
     ]
   },
   {
@@ -1838,4 +1843,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

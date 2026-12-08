@@ -47,7 +47,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -220,7 +220,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      95
+      0
     ]
   },
   {
@@ -276,7 +276,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/willy.mp3"
     ],
     "br": [
-      96,
+      95,
       128
     ]
   },
@@ -689,7 +689,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -713,7 +713,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -886,12 +886,10 @@ window.STATIONS = [
     "name": "VRT Radio 1 Classics",
     "category": "music",
     "streams": [
+      "https://icecast.vrtcdn.be/radio1_classics.aac",
       "https://icecast.vrtcdn.be/radio1_classics-high.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "538-90s",
@@ -1019,7 +1017,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1338,7 +1336,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.bnlradio.be/stream.mp3"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "citymusic",
@@ -1564,7 +1565,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1784,4 +1785,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

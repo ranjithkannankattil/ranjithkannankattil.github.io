@@ -982,7 +982,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      96
+      170
     ]
   },
   {
@@ -1209,7 +1209,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-deejay",
@@ -1398,7 +1400,10 @@ window.STATIONS = [
     "streams": [
       "https://ec2s.crolive.com.hr:1515/stream"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "rujnica",
@@ -1407,7 +1412,28 @@ window.STATIONS = [
     "streams": [
       "https://r.name.ba:7115/stream.mp3"
     ],
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-iskrica",
+    "name": "Radio Iskrica",
+    "category": "music",
+    "streams": [
+      "https://server4p.com/8010/stream/"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "radio-svirajka",
+    "name": "Radio Svirajka",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/29c91ysennruv"
+    ],
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "badrock-hard-heavy",
@@ -678,9 +676,7 @@ window.STATIONS = [
       "https://radio.jump.bg/proxy/stanimi1/radioRETRO"
     ],
     "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "station-9",
@@ -1361,7 +1357,10 @@ window.STATIONS = [
     "streams": [
       "https://streams.badrockradio.net/national?station=badrock"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      320
+    ]
   },
   {
     "id": "badrock-radio-national",
@@ -1370,7 +1369,10 @@ window.STATIONS = [
     "streams": [
       "https://streams.badrockradio.net/national?station=badrock-national"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      320
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

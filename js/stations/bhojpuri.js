@@ -31,7 +31,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/7yhq985hnxhvv"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "madhur-radio",
@@ -56,4 +58,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

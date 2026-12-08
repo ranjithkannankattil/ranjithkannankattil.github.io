@@ -351,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2398
+      2410
     ]
   },
   {
@@ -840,7 +840,10 @@ window.STATIONS = [
     "streams": [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8895"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "farclubradio",
@@ -849,7 +852,10 @@ window.STATIONS = [
     "streams": [
       "https://radio14.plathong.net/7030/stream.mp3"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      96
+    ]
   },
   {
     "id": "9-mcot-hd-digital-tv-channel-30",
@@ -858,7 +864,10 @@ window.STATIONS = [
     "streams": [
       "https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      500
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

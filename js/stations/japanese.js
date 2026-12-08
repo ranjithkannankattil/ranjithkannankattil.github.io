@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1300
+      988
     ]
   },
   {
@@ -666,7 +666,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      256
+      96
     ]
   },
   {
@@ -1196,9 +1196,7 @@ window.STATIONS = [
       "https://stream.rcvfm.fr:8000/rcv32k.aac"
     ],
     "added": "2026-12-04",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "tactac",
@@ -1237,4 +1235,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

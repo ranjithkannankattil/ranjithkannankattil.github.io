@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -747,7 +747,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -831,7 +831,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -903,7 +903,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1023,7 +1023,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1071,7 +1071,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1092,7 +1092,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1150,7 +1150,8 @@ window.STATIONS = [
     "streams": [
       "https://stream.ocea.dk/radio/b1b81725-203f-4847-88c3-29ad711e8151/95661600-b4b9-438f-a3d3-09e246f5be67/320.mp3"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "nm-server",
@@ -1159,7 +1160,10 @@ window.STATIONS = [
     "streams": [
       "https://nm-server.stream.laut.fm/nm-server"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "northernsounds",
@@ -1168,7 +1172,37 @@ window.STATIONS = [
     "streams": [
       "https://northernsounds.stream.laut.fm/northernsounds"
     ],
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-sydhavserne",
+    "name": "Radio SydhavsØerne",
+    "category": "music",
+    "streams": [
+      "https://radio1.jfmtech.dk/sydhavfalster"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "pop-fm-premium",
+    "name": "Pop FM - Premium",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/popfm-premium_96.aac"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "r-b-classics",
+    "name": "R&B Classics",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/RP33_premium_96.aac"
+    ],
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

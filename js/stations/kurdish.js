@@ -64,7 +64,9 @@ window.STATIONS = [
     "streams": [
       "https://radio.host247.net/spedafm"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "trt-radyo-kurdi",
@@ -360,4 +362,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

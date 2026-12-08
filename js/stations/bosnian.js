@@ -31,9 +31,7 @@ window.STATIONS = [
     "streams": [
       "https://team-data.ba:10000/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-studio-m",
@@ -77,8 +75,7 @@ window.STATIONS = [
     ],
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "hrvatski-katolicki-radio",
@@ -133,8 +130,7 @@ window.STATIONS = [
     ],
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-bet",
@@ -155,7 +151,7 @@ window.STATIONS = [
       "https://zpilipov-geckohost.radioca.st/stream"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -220,8 +216,7 @@ window.STATIONS = [
     ],
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-usk-1",
@@ -357,8 +352,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-bosanski-petrovac",
@@ -382,8 +376,7 @@ window.STATIONS = [
     "added": "2026-10-24",
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-ljubuski",
@@ -455,8 +448,7 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-gracanica",
@@ -562,7 +554,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "krajiski-radio-dubica",
@@ -697,4 +691,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

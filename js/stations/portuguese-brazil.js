@@ -110,9 +110,7 @@ window.STATIONS = [
     "streams": [
       "https://stm5.painelcast.com:7662/stream"
     ],
-    "br": [
-      104
-    ]
+    "offline": true
   },
   {
     "id": "radio-studio-flashback",
@@ -1585,10 +1583,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br/8300/stream/"
     ],
-    "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "added": "2026-11-07"
   },
   {
     "id": "gold-classic",
@@ -1751,9 +1746,7 @@ window.STATIONS = [
       "https://stm17.painelcast.com:7442/stream"
     ],
     "added": "2026-11-09",
-    "br": [
-      64
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

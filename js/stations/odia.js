@@ -11,7 +11,8 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
     ],
     "br": [
-      94
+      0,
+      93
     ]
   },
   {
@@ -149,7 +150,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/82893b35c7d1fa49/82893b35c7d1fa49.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-rourkela",
@@ -170,4 +172,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

@@ -112,7 +112,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      94
+      93
     ]
   },
   {
@@ -689,7 +689,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/4bf7a85c38f41705/4bf7a85c38f41705.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-kohima-nagaland",
@@ -737,4 +738,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

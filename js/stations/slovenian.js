@@ -21,6 +21,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mp3.rtvslo.si/val202"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -119,7 +122,7 @@ window.STATIONS = [
       "https://zvok.ragla.si/gr"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -238,6 +241,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mp3.rtvslo.si/rmb"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -290,6 +296,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mp3.rtvslo.si/rakp"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -507,7 +516,10 @@ window.STATIONS = [
     "streams": [
       "https://mp3.rtvslo.si/rsi"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

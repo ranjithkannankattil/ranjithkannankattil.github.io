@@ -85,9 +85,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.desizoneradio.com/relay3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -120,7 +117,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
     ],
     "br": [
-      94
+      93
     ]
   },
   {
@@ -769,8 +766,7 @@ window.STATIONS = [
     "streams": [
       "https://www.desizoneradio.com/relay2"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "arijitsingh",
@@ -1633,7 +1629,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -2535,7 +2531,10 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      148
+    ]
   },
   {
     "id": "akashvani-kotputli",
@@ -2547,4 +2546,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

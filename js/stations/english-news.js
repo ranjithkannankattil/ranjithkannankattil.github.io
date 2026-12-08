@@ -482,9 +482,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "where": "US",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "abc-radio-sydney",
@@ -993,7 +991,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1661,10 +1659,7 @@ window.STATIONS = [
       "https://live.leanstream.co/CHQRAM-MP3"
     ],
     "added": "2026-11-10",
-    "where": "Canada",
-    "br": [
-      128
-    ]
+    "where": "Canada"
   },
   {
     "id": "96-6-sky-abc-radio",
@@ -1739,7 +1734,8 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       48
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "kpub-npr-arizona",
@@ -1897,4 +1893,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

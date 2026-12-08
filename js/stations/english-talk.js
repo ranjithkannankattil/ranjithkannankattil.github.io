@@ -283,7 +283,8 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       47
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "bloomberg-radio-boston",
@@ -305,9 +306,7 @@ window.STATIONS = [
       "https://streams.kcrw.com/kcrw_mp3?aw_0_1st.playerid=radio-browser.info"
     ],
     "where": "US",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "bbc-world-service",
@@ -720,7 +719,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "where": "UK",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1848,10 +1847,7 @@ window.STATIONS = [
       "https://live.leanstream.co/CHQRAM-MP3"
     ],
     "added": "2026-11-10",
-    "where": "Canada",
-    "br": [
-      128
-    ]
+    "where": "Canada"
   },
   {
     "id": "crtv-poste-national",
@@ -1877,4 +1873,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

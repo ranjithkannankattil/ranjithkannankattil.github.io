@@ -492,7 +492,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      128
+      32
     ]
   },
   {
@@ -683,9 +683,7 @@ window.STATIONS = [
       "https://efmradio-atunwadigital.streamguys1.com/efmradio"
     ],
     "added": "2026-12-05",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "tbc-taifa",
@@ -862,7 +860,10 @@ window.STATIONS = [
     "streams": [
       "https://radiotadio.co.tz/mazingira-fm-stream"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      96
+    ]
   },
   {
     "id": "chamgei-fm",
@@ -871,7 +872,10 @@ window.STATIONS = [
     "streams": [
       "https://chamgeifm-atunwadigital.streamguys1.com/chamgeifm"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      66
+    ]
   },
   {
     "id": "ukombozi-fm-geita",
@@ -880,7 +884,37 @@ window.STATIONS = [
     "streams": [
       "https://a12.asurahosting.com/listen/ukombozi_fm_geita/radio.mp3"
     ],
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "on-air-church-media",
+    "name": "On Air Church Media",
+    "category": "devotional",
+    "streams": [
+      "https://stream.zeno.fm/4a73xnfmgxuuv"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "street-one-radio",
+    "name": "Street One Radio",
+    "category": "music",
+    "streams": [
+      "https://listen.openstream.co/5234/audio"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "boona-fm",
+    "name": "Boona FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/ndi9k9r4lp9uv"
+    ],
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

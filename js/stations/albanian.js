@@ -85,9 +85,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.nestnews.al/listen/nest-radio/radio.mp3"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -271,6 +268,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://play.primeradio.al/primeshqip"
+    ],
+    "br": [
+      256
     ]
   },
   {
@@ -467,7 +467,10 @@ window.STATIONS = [
     "streams": [
       "https://play.primeradio.al/primegold"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-rainca",
@@ -662,7 +665,10 @@ window.STATIONS = [
     "streams": [
       "https://play.primeradio.al/prime"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      256
+    ]
   },
   {
     "id": "truth-fm-albania",
@@ -869,4 +875,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      312
+      0
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -160,7 +160,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -246,7 +246,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      304,
+      328,
       128
     ]
   },
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      172
+      112
     ]
   },
   {
@@ -311,9 +311,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
-    ],
-    "br": [
-      208
     ]
   },
   {
@@ -401,7 +398,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      32
+      128
     ]
   },
   {
@@ -619,7 +616,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      112
     ]
   },
   {
@@ -688,7 +685,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      248
+      312
     ]
   },
   {
@@ -1046,7 +1043,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.943.se/radio88"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-krokom",
@@ -1055,7 +1055,10 @@ window.STATIONS = [
     "streams": [
       "https://radiokrokom.ddns.net/"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      160
+    ]
   },
   {
     "id": "radio-nattsudd",
@@ -1064,7 +1067,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/405787/stream/458038"
     ],
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-pe20",
+    "name": "Radio pE20",
+    "category": "music",
+    "streams": [
+      "https://streaming.943.se/radiope20"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "radio-kempele",
+    "name": "Radio Kempele",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/283663/stream/329548"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "rql",
+    "name": "RQL",
+    "category": "music",
+    "streams": [
+      "https://a8.asurahosting.com:8140/radio.mp3"
+    ],
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

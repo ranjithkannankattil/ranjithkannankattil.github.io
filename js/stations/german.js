@@ -27,7 +27,7 @@ window.STATIONS = [
       128,
       256,
       24,
-      96
+      128
     ]
   },
   {
@@ -386,9 +386,7 @@ window.STATIONS = [
     "streams": [
       "https://live.streams.klassikradio.de/klassikradio-deutschland/stream/mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "antenne-bayern-chillout",
@@ -463,10 +461,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.bigfm.de/deutschland/mp3-128/radio-browser"
     ],
-    "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "orf-hitradio-o3",
@@ -537,7 +532,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      192
+      256
     ]
   },
   {
@@ -1103,7 +1098,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      192
+      320
     ]
   },
   {
@@ -1790,4 +1785,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

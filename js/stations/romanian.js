@@ -101,8 +101,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://live.radioanisoara.ro:8080/stream"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "rockfm",
@@ -548,7 +547,10 @@ window.STATIONS = [
     "streams": [
       "https://sonicssl.namehost.ro/7060/stream"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      128
+    ]
   },
   {
     "id": "tranquila-manele-romania",
@@ -686,7 +688,10 @@ window.STATIONS = [
     "streams": [
       "https://sonicssl.namehost.ro/8790/stream/;"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-oradea",
@@ -791,7 +796,10 @@ window.STATIONS = [
     "streams": [
       "https://sonicssl.namehost.ro/8520/stream"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-folclor-buzau",
@@ -893,10 +901,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.radioplai.md/live"
     ],
-    "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "radio-ai-nostri",
@@ -1119,10 +1124,7 @@ window.STATIONS = [
     "streams": [
       "https://mp3.radiostill.ro:8888/stream"
     ],
-    "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "fun-radio-romania",
@@ -1156,9 +1158,7 @@ window.STATIONS = [
       "https://s10.streamingcloud.online/stream/13664"
     ],
     "added": "2026-11-02",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radio-doxologia",
@@ -1179,7 +1179,10 @@ window.STATIONS = [
     "streams": [
       "https://sonicssl.namehost.ro/8050/;"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      48
+    ]
   },
   {
     "id": "vocea-basarabiei",
@@ -1236,7 +1239,10 @@ window.STATIONS = [
     "streams": [
       "https://sonicssl.namehost.ro/7770/stream"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "traditional-radio-manele",
@@ -1743,4 +1749,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

@@ -45,7 +45,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h"
     ],
     "br": [
-      159
+      158
     ]
   },
   {
@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      191
+      192
     ]
   },
   {
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      63
+      64
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      191
+      192
     ]
   },
   {
@@ -250,7 +250,7 @@ window.STATIONS = [
       "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
     ],
     "br": [
-      158,
+      159,
       192
     ]
   },
@@ -383,7 +383,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h"
     ],
     "br": [
-      158
+      159
     ]
   },
   {
@@ -447,9 +447,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.radiorakel.no/radiorakel_hq"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -509,7 +506,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      159
+      158
     ]
   },
   {
@@ -557,7 +554,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-15",
     "br": [
-      159
+      158
     ]
   },
   {
@@ -1013,7 +1010,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-07",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1035,7 +1032,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radio.co/s81da37707/listen"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-asky",
@@ -1044,7 +1044,10 @@ window.STATIONS = [
     "streams": [
       "https://radioaskoy.radioca.st/sender"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-nordsjo",
@@ -1053,7 +1056,37 @@ window.STATIONS = [
     "streams": [
       "https://audio.jaerradiogruppen.no/nordsjo_hq"
     ],
+    "added": "2026-12-08",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "radio-rehoboth",
+    "name": "Radio Rehoboth",
+    "category": "music",
+    "streams": [
+      "https://audio.rehoboth.no/rehoboth_mq"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "radio-rjukan",
+    "name": "Radio Rjukan",
+    "category": "music",
+    "streams": [
+      "https://stream.radiorjukan.no/rjukan_hq"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "studentradioen",
+    "name": "Studentradioen",
+    "category": "music",
+    "streams": [
+      "https://radio.srib.no/listen/studentradioen_i_bergen/srib.mp3"
+    ],
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

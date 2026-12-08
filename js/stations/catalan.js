@@ -1326,7 +1326,10 @@ window.STATIONS = [
     "streams": [
       "https://control.streaming-pro.com:8018/stream.mp3"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "das-inselradio",
@@ -1335,7 +1338,10 @@ window.STATIONS = [
     "streams": [
       "https://inselradiomallorca.do-not-publish.com/inselradiomallorca-live/mp3-128"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-igualada",
@@ -1344,7 +1350,37 @@ window.STATIONS = [
     "streams": [
       "https://srv7031.dns-lcinternet.com/8024/stream"
     ],
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "cope-girona",
+    "name": "COPE Girona",
+    "category": "music",
+    "streams": [
+      "https://wecast-bl01.flumotion.com/copesedes/gerona.mp3"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "ripollet-radio",
+    "name": "Ripollet Ràdio",
+    "category": "music",
+    "streams": [
+      "https://directe.ripolletradio.cat/live?mp3"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "radioilla-formentera",
+    "name": "Ràdioilla Formentera",
+    "category": "music",
+    "streams": [
+      "https://srv6021.dns-lcinternet.com:10220/stream"
+    ],
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";

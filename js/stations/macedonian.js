@@ -9,7 +9,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostream.neotel.mk/justmusicradio"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "balkan-radio",
@@ -300,4 +302,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T03:44Z";
+window.STATIONS_CHECKED = "2026-12-08T11:52Z";
