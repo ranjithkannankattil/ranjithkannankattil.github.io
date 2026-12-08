@@ -18,12 +18,21 @@ def probe(url):
                 r.read(mi); n = r.read(1)[0] * 16
                 meta = r.read(n).rstrip(b"\0").decode("utf-8", "replace") if n else "(no title this moment)"
                 print("  now playing:", meta)
-            elif re.search("html|json", (h.get("content-type") or ""), re.I):  # a station page or a directory's data     # a station page: list the stream-like links in it
-                page = r.read(800_000).decode("utf-8", "replace")
-                links = sorted(set(re.findall(r"""https?://[^\s"'<>()\\]+""", page.replace("\\/", "/"))))
-                hits = [l for l in links if re.search(r"stream|listen|/live|\.m3u8|\.mp3|\.aac|:\d{4}|openstream|fastcast|radio\.co|zeno|shoutcast|icecast|audio", l, re.I)
-                        and not re.search(r"\.(png|jpe?g|webp|svg|css|js|ico)(\?|$)|facebook|twitter|instagram|google|youtube|whatsapp", l, re.I)]
-                print("  stream-like links on the page:"); [print("   ", l) for l in hits[:40]]
+            elif re.search("html|json", (h.get("content-type") or ""), re.I):  # a station page or a directory's data: list its stream-like links
+                page = r.read(3_000_000).decode("utf-8", "replace").replace("\\/", "/")
+                seen, hits = set(), []
+                for m in re.finditer(r"""https?://[^\s"'<>()\\]+""", page):
+                    l = m.group(0)
+                    if l in seen or not re.search(r"stream|listen|/live|\.m3u8|\.mp3|\.aac|:\d{4}|openstream|fastcast|radio\.co|zeno|shoutcast|icecast|audio", l, re.I) \
+                            or re.search(r"\.(png|jpe?g|webp|svg|css|js|ico)(\?|$)|facebook|twitter|instagram|google|youtube|whatsapp", l, re.I):
+                        continue
+                    seen.add(l)
+                    # the words just before the link on the page (a directory's station name), to tell links apart
+                    before = re.sub(r"<[^>]*>", "|", page[max(0, m.start() - 1500):m.start()])
+                    words = [w.strip() for w in re.split(r"\|+|\n", before) if re.search(r"[A-Za-zऀ-෿]{3}", w.strip() or "")]
+                    hits.append((l, " / ".join(words[-3:])[:120]))
+                print(f"  stream-like links on the page ({len(hits)}):")
+                for l, ctx in hits[:400]: print("   ", l, "  <-", ctx)
             elif "mpegurl" in (h.get("content-type") or "").lower():
                 print("  playlist:", r.read(600).decode("utf-8", "replace").replace("\n", " | ")[:600])
     except Exception as e:
