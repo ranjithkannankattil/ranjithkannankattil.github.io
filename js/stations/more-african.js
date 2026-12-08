@@ -264,6 +264,15 @@ window.STATIONS = [
       "https://edge.iono.fm/xice/134_medium.aac"
     ],
     "added": "2026-12-04"
+  },
+  {
+    "id": "darwiish-radio",
+    "name": "Darwiish Radio",
+    "category": "news",
+    "streams": [
+      "https://servidor36-5.brlogic.com:7128/live"
+    ],
+    "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

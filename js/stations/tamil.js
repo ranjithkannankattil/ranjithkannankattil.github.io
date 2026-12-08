@@ -354,7 +354,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8"
-    ]
+    ],
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "air-tuticorin",
@@ -362,6 +364,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
+    ],
+    "br": [
+      79
     ]
   },
   {
@@ -379,9 +384,7 @@ window.STATIONS = [
     "streams": [
       "https://cast4.asurahosting.com/proxy/neville/stream"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "minnal-fm",
@@ -1159,10 +1162,7 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f"
     ],
-    "added": "2026-11-01",
-    "br": [
-      48
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "kannadasan-radio",
@@ -1171,10 +1171,7 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/kavi?station=kaviyarasarradio"
     ],
-    "added": "2026-11-01",
-    "br": [
-      48
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "isaiyaruvi-fm",
@@ -1737,4 +1734,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

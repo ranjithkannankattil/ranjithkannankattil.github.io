@@ -536,7 +536,10 @@ window.STATIONS = [
     "streams": [
       "https://asculta.muzicaok.de:8002/stream"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-liberty-muzica-romaneasca-bucurest",
@@ -545,10 +548,7 @@ window.STATIONS = [
     "streams": [
       "https://sonicssl.namehost.ro/7060/stream"
     ],
-    "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "tranquila-manele-romania",
@@ -650,7 +650,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.clever-host.ro/8008/stream"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      160
+    ]
   },
   {
     "id": "bistrita-fm-92-6",
@@ -683,10 +686,7 @@ window.STATIONS = [
     "streams": [
       "https://sonicssl.namehost.ro/8790/stream/;"
     ],
-    "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "radio-oradea",
@@ -695,7 +695,10 @@ window.STATIONS = [
     "streams": [
       "https://live.radiooradea.ro/9000/stream"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      128
+    ]
   },
   {
     "id": "love-pro-dj-radio-chisinau",
@@ -788,10 +791,7 @@ window.STATIONS = [
     "streams": [
       "https://sonicssl.namehost.ro/8520/stream"
     ],
-    "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "radio-folclor-buzau",
@@ -1179,10 +1179,7 @@ window.STATIONS = [
     "streams": [
       "https://sonicssl.namehost.ro/8050/;"
     ],
-    "added": "2026-11-02",
-    "br": [
-      48
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "vocea-basarabiei",
@@ -1239,10 +1236,7 @@ window.STATIONS = [
     "streams": [
       "https://sonicssl.namehost.ro/7770/stream"
     ],
-    "added": "2026-11-03",
-    "br": [
-      128
-    ]
+    "added": "2026-11-03"
   },
   {
     "id": "traditional-radio-manele",
@@ -1749,4 +1743,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

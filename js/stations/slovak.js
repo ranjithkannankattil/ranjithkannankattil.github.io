@@ -571,7 +571,9 @@ window.STATIONS = [
       "https://mpc2.mediacp.eu:8200/rebecaweb"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-viva-metropol",
@@ -910,4 +912,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

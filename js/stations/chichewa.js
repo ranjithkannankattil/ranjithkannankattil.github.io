@@ -42,9 +42,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/btsynod"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "angoni-radio",
@@ -162,7 +160,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/yetu"
     ],
     "br": [
-      64
+      120
     ]
   },
   {
@@ -234,9 +232,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/vol"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "kasupe-radio",
@@ -388,9 +384,7 @@ window.STATIONS = [
     "streams": [
       "https://lbsradio-dexterity.radioca.st/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "marweltan-radio59",
@@ -472,9 +466,7 @@ window.STATIONS = [
       "https://radioalinafe.live/stream"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "love-fm",
@@ -549,4 +541,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

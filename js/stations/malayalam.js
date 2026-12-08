@@ -31,10 +31,11 @@ window.STATIONS = [
     "name": "Radio Suno",
     "category": "fm",
     "streams": [
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SUNO917_SC",
-      "https://playerservices.streamtheworld.com/api/livestream-redirect/SUNO917.mp3"
+      "https://osrnstream.olivesuno.com/suno917.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radiosunobahrain",
@@ -215,6 +216,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://ice42.securenetsystems.net/CR90?type=.mp3"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -255,9 +259,7 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "airkannur",
@@ -413,7 +415,7 @@ window.STATIONS = [
     ],
     "br": [
       0,
-      128
+      32
     ]
   },
   {
@@ -513,7 +515,7 @@ window.STATIONS = [
       "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
     ],
     "br": [
-      151,
+      150,
       135
     ]
   },
@@ -1115,6 +1117,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ice7.securenetsystems.net/AMENFM"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -1526,4 +1531,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

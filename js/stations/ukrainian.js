@@ -118,7 +118,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.mfm.ua/online128"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "nrj-ukraine",
@@ -325,7 +326,9 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/newshanson_main_public_mp3_hq"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radivo",
@@ -1391,9 +1394,7 @@ window.STATIONS = [
       "https://online-novodnistrovsk.pp.ua:8443/playHD"
     ],
     "added": "2026-11-05",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "station-30",
@@ -1690,7 +1691,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.urg.ua/radio-stilnoe"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-dance",
@@ -1765,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

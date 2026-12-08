@@ -175,7 +175,9 @@ window.STATIONS = [
     "streams": [
       "https://onair.armisa.it/listen/armisa/radio.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "virgin-radio-classic-rock",
@@ -341,7 +343,7 @@ window.STATIONS = [
       "https://icy.unitedradio.it/101Legend.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -920,7 +922,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      132
+      130
     ]
   },
   {
@@ -1083,7 +1085,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1179,7 +1181,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1461,9 +1463,7 @@ window.STATIONS = [
       "https://stream.studiocentrale.it/radio/8020/radio.mp3?_=1"
     ],
     "added": "2026-11-06",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radio-gelosa",
@@ -1737,7 +1737,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      68
+      66
     ]
   },
   {
@@ -1765,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

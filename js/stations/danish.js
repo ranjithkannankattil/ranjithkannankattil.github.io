@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -735,7 +735,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -747,7 +747,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -759,7 +759,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -771,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1104,7 +1104,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1114,7 +1114,10 @@ window.STATIONS = [
     "streams": [
       "https://marlab.radioca.st/stream"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      128
+    ]
   },
   {
     "id": "vipradio-one-world",
@@ -1123,7 +1126,10 @@ window.STATIONS = [
     "streams": [
       "https://usa6.fastcast4u.com/proxy/vipradio_one?mp=%2F1"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      128
+    ]
   },
   {
     "id": "mix-7",
@@ -1132,7 +1138,37 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/Mix7.mp3"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "charlie-hit-radio",
+    "name": "Charlie Hit Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.ocea.dk/radio/b1b81725-203f-4847-88c3-29ad711e8151/95661600-b4b9-438f-a3d3-09e246f5be67/320.mp3"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "nm-server",
+    "name": "NM Server",
+    "category": "music",
+    "streams": [
+      "https://nm-server.stream.laut.fm/nm-server"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "northernsounds",
+    "name": "Northernsounds",
+    "category": "music",
+    "streams": [
+      "https://northernsounds.stream.laut.fm/northernsounds"
+    ],
+    "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

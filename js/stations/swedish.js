@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      128
+      280
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -194,7 +194,7 @@ window.STATIONS = [
       "https://sverigesradio.se/topsy/direkt/213-lo-mp3.m3u"
     ],
     "br": [
-      188,
+      86,
       0
     ]
   },
@@ -246,7 +246,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      328,
+      304,
       128
     ]
   },
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      112
+      172
     ]
   },
   {
@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      98
+      88
     ]
   },
   {
@@ -311,6 +311,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
+    ],
+    "br": [
+      208
     ]
   },
   {
@@ -321,7 +324,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      164
+      144
     ]
   },
   {
@@ -616,7 +619,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -1031,7 +1034,37 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_aacp"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      56
+    ]
+  },
+  {
+    "id": "radio-88-partille",
+    "name": "Radio 88 Partille",
+    "category": "music",
+    "streams": [
+      "https://streaming.943.se/radio88"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "radio-krokom",
+    "name": "Radio Krokom",
+    "category": "music",
+    "streams": [
+      "https://radiokrokom.ddns.net/"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "radio-nattsudd",
+    "name": "Radio Nattsudd",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/405787/stream/458038"
+    ],
+    "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

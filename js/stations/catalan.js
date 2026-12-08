@@ -589,7 +589,9 @@ window.STATIONS = [
       "https://f111.rndfnk.com/star/crtve/rne5/bcn/aac/128/stream.aac?cid=01GEP66PD2Z35HZMWWYTNPZDNA&sid=3FcfW2W3jdWkXz7vkD72zU2Ngq6&token=LHRzylmDW8bb20dv4Y5loVc683Q4WaYIA3aHusJnd9Q&tvf=VK9SHi5cvBhmMTExLnJuZGZuay5jb20"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-manlleu",
@@ -1288,7 +1290,10 @@ window.STATIONS = [
     "streams": [
       "https://wecast-bl01.flumotion.com/copesedes/mallorca.mp3"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      96
+    ]
   },
   {
     "id": "rce-106-9-fm",
@@ -1297,7 +1302,10 @@ window.STATIONS = [
     "streams": [
       "https://c688s1.kapitalproductions.net/listen/rce/radio.mp3"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ona-la-torre",
@@ -1306,7 +1314,37 @@ window.STATIONS = [
     "streams": [
       "https://streaming.enacast.com/onalatorreSD.mp3"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "21-radio",
+    "name": "21 Ràdio",
+    "category": "music",
+    "streams": [
+      "https://control.streaming-pro.com:8018/stream.mp3"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "das-inselradio",
+    "name": "Das Inselradio",
+    "category": "music",
+    "streams": [
+      "https://inselradiomallorca.do-not-publish.com/inselradiomallorca-live/mp3-128"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "radio-igualada",
+    "name": "Ràdio Igualada",
+    "category": "music",
+    "streams": [
+      "https://srv7031.dns-lcinternet.com/8024/stream"
+    ],
+    "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

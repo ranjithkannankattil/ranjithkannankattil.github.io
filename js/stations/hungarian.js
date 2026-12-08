@@ -662,7 +662,8 @@ window.STATIONS = [
       "https://oxygenmusic.hu:8443/oxygenmusic_gyor_hd"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "klasszik-radio-92-1",
@@ -745,7 +746,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -1404,9 +1405,7 @@ window.STATIONS = [
       "https://stream.tilos.hu/tilos_32.mp3"
     ],
     "added": "2026-11-07",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "tilos-radio-fm-90-3",
@@ -1754,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

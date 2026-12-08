@@ -151,6 +151,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice8.securenetsystems.net/SGTRADIO"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -332,7 +335,10 @@ window.STATIONS = [
     "streams": [
       "https://ice24.securenetsystems.net/CKYE"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      32
+    ]
   },
   {
     "id": "radio-mirpur",
@@ -386,7 +392,10 @@ window.STATIONS = [
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
     ],
-    "added": "2026-11-13"
+    "added": "2026-11-13",
+    "br": [
+      32
+    ]
   },
   {
     "id": "friendchatzone-radio",
@@ -581,4 +590,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

@@ -64,8 +64,8 @@ window.STATIONS = [
       "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
     ],
     "br": [
-      64,
-      64
+      63,
+      63
     ]
   },
   {
@@ -304,7 +304,7 @@ window.STATIONS = [
       "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -567,7 +567,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -675,7 +675,8 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "dinamo-fm-legacy",
@@ -753,8 +754,7 @@ window.STATIONS = [
     "streams": [
       "https://28553.live.streamtheworld.com/SUPER_FM_ITUNES.mp3"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "radyo-eksen",
@@ -1016,7 +1016,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1039,9 +1039,7 @@ window.STATIONS = [
       "https://sslyayin.radyoyayini.com:7067/stream"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "metropol-fm-anadolu-nun-sesi",
@@ -1599,10 +1597,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radyo.in/8062/stream"
     ],
-    "added": "2026-11-08",
-    "br": [
-      96
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "radyo-zile-fm-93-5",
@@ -1749,4 +1744,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

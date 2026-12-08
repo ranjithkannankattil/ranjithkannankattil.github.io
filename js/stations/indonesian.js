@@ -19,7 +19,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.radiojar.com/4ywdgup3bnzuv"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "elshinta-fm-jakarta",
@@ -38,9 +39,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.denger.in/"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -405,7 +403,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/ar3nv92ahfhvv"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -631,7 +629,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      32
+      64
     ]
   },
   {
@@ -1065,7 +1063,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      128
+      94
     ]
   },
   {
@@ -1459,7 +1457,9 @@ window.STATIONS = [
       "https://radio.safasindo.com/listen/radio_safasindo/radio.mp3"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rri-pro-3-palembang",
@@ -1735,4 +1735,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

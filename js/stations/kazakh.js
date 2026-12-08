@@ -31,7 +31,9 @@ window.STATIONS = [
     "streams": [
       "https://radio-streams.kaztrk.kz/shalqar/shalqar/icecast.audio"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "beu",
@@ -95,7 +97,9 @@ window.STATIONS = [
     "streams": [
       "https://radio-streams.kaztrk.kz/classic/classic/icecast.audio"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-azamat",
@@ -148,7 +152,9 @@ window.STATIONS = [
     "streams": [
       "https://live.zhanafm.kz:8443/zhanamix"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-3",
@@ -320,4 +326,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

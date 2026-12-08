@@ -193,9 +193,7 @@ window.STATIONS = [
       "https://s46.myradiostream.com:11156/listen.mp3"
     ],
     "added": "2026-10-22",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "shaa-fm",
@@ -246,4 +244,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

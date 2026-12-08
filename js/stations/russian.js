@@ -22,7 +22,9 @@ window.STATIONS = [
     "streams": [
       "https://pub0201.101.ru/stream/trust/mp3/128/24?"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rock-fm",
@@ -468,7 +470,9 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/pro/aac/64/144"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "trance-is-star-radio",
@@ -558,10 +562,7 @@ window.STATIONS = [
     "streams": [
       "https://rr-vysockij.hostingradio.ru/vysockij96.aacp"
     ],
-    "added": "2026-10-23",
-    "br": [
-      96
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "fm-93-6",
@@ -607,7 +608,9 @@ window.STATIONS = [
       "https://radio.mediacdn.ru/radio/zvezda/zvezda_96"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "radio-shanson",
@@ -743,7 +746,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-ultra",
@@ -837,7 +842,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "russian-chinese-music-radio",
@@ -958,7 +965,9 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/trust/mp3/128/31?"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-30",
@@ -1190,7 +1199,9 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/pro/aac/64/28?"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "record-chill-house",
@@ -1315,7 +1326,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      96
+      64
     ]
   },
   {
@@ -1684,4 +1695,4 @@ window.STATIONS = [
     "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

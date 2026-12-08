@@ -12,7 +12,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      192
+      64
     ]
   },
   {
@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      146
+      148
     ]
   },
   {
@@ -570,7 +570,10 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      32
+    ]
   },
   {
     "id": "kol-radio",
@@ -997,7 +1000,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/1036"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-770-jerusalem",
@@ -1006,7 +1012,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/321044/stream/368747"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-kesem",
@@ -1015,7 +1024,37 @@ window.STATIONS = [
     "streams": [
       "https://cdn.cybercdn.live/Kessem_Radio/live/icecast.audio"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-kol-hakinneret",
+    "name": "Radio Kol HaKinneret",
+    "category": "music",
+    "streams": [
+      "https://radio.streamgates.net/stream/kinneret"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "radio-menta",
+    "name": "Radio Menta",
+    "category": "music",
+    "streams": [
+      "https://menta-fm.co.il/radio/"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "radio-kol-hagalil-haelion",
+    "name": "Radio Kol Hagalil Haelion",
+    "category": "music",
+    "streams": [
+      "https://radio.streamgates.net/stream/galil"
+    ],
+    "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

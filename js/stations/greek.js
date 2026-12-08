@@ -406,9 +406,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiojar.com/kokkino-ath.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "kosmos-jazz",
@@ -1215,9 +1213,7 @@ window.STATIONS = [
       "https://r1.cloudskep.com/radio3/supersportfm/icecast.audio"
     ],
     "added": "2026-11-01",
-    "br": [
-      56
-    ]
+    "offline": true
   },
   {
     "id": "hyevibes",
@@ -1680,7 +1676,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -1756,4 +1752,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

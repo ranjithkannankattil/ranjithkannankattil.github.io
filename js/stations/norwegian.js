@@ -45,7 +45,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h"
     ],
     "br": [
-      158
+      159
     ]
   },
   {
@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      192
+      191
     ]
   },
   {
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      64
+      63
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      192
+      191
     ]
   },
   {
@@ -250,7 +250,7 @@ window.STATIONS = [
       "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
     ],
     "br": [
-      159,
+      158,
       192
     ]
   },
@@ -383,7 +383,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h"
     ],
     "br": [
-      159
+      158
     ]
   },
   {
@@ -509,7 +509,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      158
+      159
     ]
   },
   {
@@ -557,7 +557,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-15",
     "br": [
-      158
+      159
     ]
   },
   {
@@ -999,7 +999,10 @@ window.STATIONS = [
     "streams": [
       "https://driver.radiostavanger.no/listen/radiostavanger/lav"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      48
+    ]
   },
   {
     "id": "radio-p24-7-fun",
@@ -1008,7 +1011,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerno.sharp-stream.com/station10_no_aac"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      63
+    ]
   },
   {
     "id": "nrk-p1-troms",
@@ -1017,7 +1023,37 @@ window.STATIONS = [
     "streams": [
       "https://lyd.nrk.no/nrk_radio_p1_troms_mp3_h"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "radio-2-bergen",
+    "name": "Radio 2 Bergen",
+    "category": "music",
+    "streams": [
+      "https://stream.radio.co/s81da37707/listen"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "radio-asky",
+    "name": "Radio Askøy",
+    "category": "music",
+    "streams": [
+      "https://radioaskoy.radioca.st/sender"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "radio-nordsjo",
+    "name": "Radio Nordsjo",
+    "category": "music",
+    "streams": [
+      "https://audio.jaerradiogruppen.no/nordsjo_hq"
+    ],
+    "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

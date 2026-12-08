@@ -42,7 +42,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.leftor.com/proxy/studiom2/stream"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-glas-drine",
@@ -75,7 +77,8 @@ window.STATIONS = [
     ],
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "hrvatski-katolicki-radio",
@@ -130,7 +133,8 @@ window.STATIONS = [
     ],
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-bet",
@@ -194,9 +198,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radiomajevica.com:7520/live"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-tk",
@@ -218,7 +220,8 @@ window.STATIONS = [
     ],
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-usk-1",
@@ -354,7 +357,8 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-bosanski-petrovac",
@@ -378,7 +382,8 @@ window.STATIONS = [
     "added": "2026-10-24",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-ljubuski",
@@ -450,7 +455,8 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-gracanica",
@@ -556,9 +562,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -693,4 +697,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

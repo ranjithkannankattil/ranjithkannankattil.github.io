@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://live.convoynetwork.com/stream"
     ],
     "br": [
-      64
+      56
     ]
   },
   {
@@ -161,9 +161,7 @@ window.STATIONS = [
     "streams": [
       "https://27593.live.streamtheworld.com/CARACOL_RADIOAAC_SC"
     ],
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "exa-fm",
@@ -214,7 +212,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      66
+      67
     ]
   },
   {
@@ -746,7 +744,10 @@ window.STATIONS = [
     "streams": [
       "https://ice42.securenetsystems.net/HRN"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      32
+    ]
   },
   {
     "id": "metro-95-1",
@@ -954,7 +955,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/czdkk32qduhvv"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "primera-88-1",
@@ -1236,13 +1239,13 @@ window.STATIONS = [
     "name": "La Kalle",
     "category": "music",
     "streams": [
-      "https://26663.live.streamtheworld.com/LA_KALLE_SC",
-      "https://24273.live.streamtheworld.com/LA_KALLE_SC"
+      "https://24273.live.streamtheworld.com/LA_KALLE_SC",
+      "https://26663.live.streamtheworld.com/LA_KALLE_SC"
     ],
     "added": "2026-11-02",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1594,7 +1597,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/uus2ugdadkhvv"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "baladas-del-recuerdo",
@@ -1753,4 +1758,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

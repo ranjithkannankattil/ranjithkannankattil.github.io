@@ -474,8 +474,7 @@ window.STATIONS = [
     "streams": [
       "https://28513.live.streamtheworld.com/HR_POP_SC"
     ],
-    "added": "2026-10-25",
-    "offline": true
+    "added": "2026-10-25"
   },
   {
     "id": "radio-rojc",
@@ -508,8 +507,7 @@ window.STATIONS = [
     "streams": [
       "https://28503.live.streamtheworld.com/DUBROVNIKAAC_SC"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "hrt-radio-pula",
@@ -555,7 +553,9 @@ window.STATIONS = [
       "https://22193.live.streamtheworld.com/OSIJEKAAC_SC"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-maestral",
@@ -616,7 +616,7 @@ window.STATIONS = [
     "added": "2026-10-28",
     "br": [
       64,
-      0
+      64
     ]
   },
   {
@@ -830,8 +830,7 @@ window.STATIONS = [
     "streams": [
       "https://28513.live.streamtheworld.com/HR_CLASSICS_SC"
     ],
-    "added": "2026-11-01",
-    "offline": true
+    "added": "2026-11-01"
   },
   {
     "id": "hrt-radio-zadar",
@@ -840,8 +839,7 @@ window.STATIONS = [
     "streams": [
       "https://28563.live.streamtheworld.com/ZADARAAC_SC"
     ],
-    "added": "2026-11-01",
-    "offline": true
+    "added": "2026-11-01"
   },
   {
     "id": "super-radio",
@@ -984,7 +982,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      170
+      96
     ]
   },
   {
@@ -1211,9 +1209,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1390,7 +1386,28 @@ window.STATIONS = [
     "streams": [
       "https://streams.radio.co/s1b59a32d7/listen"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-busovaca-101-9-fm",
+    "name": "Radio Busovača 101.9 FM",
+    "category": "music",
+    "streams": [
+      "https://ec2s.crolive.com.hr:1515/stream"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "rujnica",
+    "name": "Rujnica",
+    "category": "music",
+    "streams": [
+      "https://r.name.ba:7115/stream.mp3"
+    ],
+    "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

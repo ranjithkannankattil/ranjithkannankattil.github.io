@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -97,7 +97,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -130,8 +130,9 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      178
-    ]
+      166
+    ],
+    "offline": true
   },
   {
     "id": "m80-radio-ballads",
@@ -191,8 +192,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://27793.live.streamtheworld.com/RFM_PORTUGALAAC.aac"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "antena-1-main",
@@ -280,8 +280,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      182,
-      182
+      169,
+      169
     ]
   },
   {
@@ -314,7 +314,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      168
+      167
     ]
   },
   {
@@ -383,7 +383,8 @@ window.STATIONS = [
     "br": [
       262,
       259
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "rca-radio-clube-de-armamar",
@@ -460,7 +461,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -472,9 +473,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      168
-    ],
-    "offline": true
+      191
+    ]
   },
   {
     "id": "antena-1-acores-portugal",
@@ -485,7 +485,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      163
+      168
     ]
   },
   {
@@ -617,7 +617,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -641,7 +641,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -725,7 +725,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -749,7 +749,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -760,7 +760,8 @@ window.STATIONS = [
       "https://servidor15-3.brlogic.com:7088/live?source=15118"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-comercial-rock",
@@ -771,7 +772,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -783,7 +784,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -795,7 +796,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -805,8 +806,7 @@ window.STATIONS = [
     "streams": [
       "https://27793.live.streamtheworld.com/LIVESTREAMAAC.aac"
     ],
-    "added": "2026-10-27",
-    "offline": true
+    "added": "2026-10-27"
   },
   {
     "id": "76-8-oceano-pacifico",
@@ -877,7 +877,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -913,7 +913,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -961,7 +961,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -997,7 +997,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      128
+      32
     ]
   },
   {
@@ -1359,7 +1359,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      160
+      8
     ]
   },
   {
@@ -1394,7 +1394,9 @@ window.STATIONS = [
       "https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-alto-minho",
@@ -1453,7 +1455,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      169
+      174
     ]
   },
   {
@@ -1603,7 +1605,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      178
+      167
     ]
   },
   {
@@ -1651,7 +1653,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -1775,4 +1777,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

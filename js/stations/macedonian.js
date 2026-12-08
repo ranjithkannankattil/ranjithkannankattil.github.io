@@ -116,7 +116,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostream.neotel.mk/kanal103"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "makedonsko-radio-1-radio-skopje",
@@ -298,4 +300,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

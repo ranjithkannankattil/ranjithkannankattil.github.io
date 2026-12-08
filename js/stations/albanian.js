@@ -271,9 +271,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://play.primeradio.al/primeshqip"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -470,10 +467,7 @@ window.STATIONS = [
     "streams": [
       "https://play.primeradio.al/primegold"
     ],
-    "added": "2026-10-22",
-    "br": [
-      256
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "radio-rainca",
@@ -482,7 +476,10 @@ window.STATIONS = [
     "streams": [
       "https://radiocast.ch:8000/stream"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-dj-98-2",
@@ -665,10 +662,7 @@ window.STATIONS = [
     "streams": [
       "https://play.primeradio.al/prime"
     ],
-    "added": "2026-10-27",
-    "br": [
-      256
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "truth-fm-albania",
@@ -875,4 +869,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";

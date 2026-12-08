@@ -467,7 +467,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/c7wmzug90rhvv"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "biblia-husema",
@@ -490,7 +492,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      32
+      128
     ]
   },
   {
@@ -596,7 +598,10 @@ window.STATIONS = [
     "streams": [
       "https://uksouth.streaming.broadcast.radio/nrg"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "pine-radio-uganda",
@@ -821,7 +826,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/449xd1stlsqtv"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      80
+    ]
   },
   {
     "id": "sdn-radio",
@@ -830,7 +838,10 @@ window.STATIONS = [
     "streams": [
       "https://radios.solumedia.com/6432/stream"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      32
+    ]
   },
   {
     "id": "jambo-fm",
@@ -839,7 +850,37 @@ window.STATIONS = [
     "streams": [
       "https://cast3.asurahosting.com/proxy/jambocom/stream"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "mazingira-fm-91-7",
+    "name": "Mazingira FM 91.7",
+    "category": "news",
+    "streams": [
+      "https://radiotadio.co.tz/mazingira-fm-stream"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "chamgei-fm",
+    "name": "Chamgei FM",
+    "category": "music",
+    "streams": [
+      "https://chamgeifm-atunwadigital.streamguys1.com/chamgeifm"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "ukombozi-fm-geita",
+    "name": "Ukombozi FM Geita",
+    "category": "music",
+    "streams": [
+      "https://a12.asurahosting.com/listen/ukombozi_fm_geita/radio.mp3"
+    ],
+    "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-07T09:35Z";
+window.STATIONS_CHECKED = "2026-12-08T03:44Z";
