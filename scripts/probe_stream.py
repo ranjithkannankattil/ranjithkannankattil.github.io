@@ -6,6 +6,12 @@ import re, sys, urllib.request
 
 def probe(url):
     print("==", url)
+    if re.search(r"\.m3u8(\?|$)", url, re.I):            # HLS: the same test the twice-daily stream check uses
+        import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import check_streams as cs
+        st, why = cs.test_stream(url)
+        print(f"  check: {st} ({why})" + (f" | {cs.BITRATE[url]} kbps" if url in cs.BITRATE else ""))
+        return
     try:
         req = urllib.request.Request(url, headers={"Icy-MetaData": "1", "User-Agent": "Mozilla/5.0 RadioVelvet-probe"})
         with urllib.request.urlopen(req, timeout=15) as r:
