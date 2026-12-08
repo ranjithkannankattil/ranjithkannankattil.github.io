@@ -1,5 +1,12 @@
 # Radio Velvet: plan for the next update
 
+## Station count wording (his note, 8 Dec 2026: "to be updated in future")
+After the ~200 All India Radio stations (8 Dec 2026) the list is about **6,500 stations in 73 lists** (shown, not hidden).
+The old figures still appear in: `index.html` ("5,000 stations", "70 languages"), `radio.html` (twice "70 languages"),
+`radio-faq.json` ("70 languages"), `js/nav.js` ("70+ languages"), the app's Info text (`MainActivity.kt` "70+ languages")
+and the Google Play description (read it with the "Play store screenshots" workflow → read). Update them together, with
+one rounded figure (e.g. "6,500+ stations"), next time the website or the app is updated — not before he says.
+
 ## Next update after 2.10.1 — his ideas, 5 Dec 2026 (mainly to help older listeners, who won't go into Settings)
 - **Choose the language on first launch**: a first screen on fresh installs AND, once, for everyone on the first launch after
   this update (his call, 5 Dec 2026; their current language ticked already, so one tap keeps it), big buttons, Malayalam first (station language;
