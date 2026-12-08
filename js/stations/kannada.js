@@ -224,6 +224,114 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "akashvani-bhadravati",
+    "name": "Akashvani Bhadravati",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/ad5b1f0e1fd2e000/ad5b1f0e1fd2e000.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-bijapur",
+    "name": "Akashvani Bijapur",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/8a8894314ac7be31/8a8894314ac7be31.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-chitradurga",
+    "name": "Akashvani Chitradurga",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/c0b739e6443d99be/c0b739e6443d99be.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-dharwad",
+    "name": "Akashvani Dharwad",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/449dcf0b33491e65/449dcf0b33491e65.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-kalaburgi-gulbarga",
+    "name": "Akashvani Kalaburgi (Gulbarga)",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/9b085f63b2c25275/9b085f63b2c25275.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-hassan",
+    "name": "Akashvani Hassan",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/9b1044084099f01c/9b1044084099f01c.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-hospet",
+    "name": "Akashvani Hospet",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/113d144f4ecf1dd5/113d144f4ecf1dd5.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-karwar",
+    "name": "Akashvani Karwar",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/723ab703b250900f/723ab703b250900f.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-mysuru",
+    "name": "Akashvani Mysuru",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/9d18e57ddfb1d4b4/9d18e57ddfb1d4b4.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-mangalore",
+    "name": "Akashvani Mangalore",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/3c522579906d4dcb/3c522579906d4dcb.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-madikeri",
+    "name": "Akashvani Madikeri",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/5f58506ab7d090ec/5f58506ab7d090ec.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-raichur",
+    "name": "Akashvani Raichur",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/e39bab8a1a843e9e/e39bab8a1a843e9e.m3u8"
+    ],
+    "added": "2026-12-08"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-08T03:44Z";

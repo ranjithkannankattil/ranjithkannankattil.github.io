@@ -85,6 +85,7 @@ window.STATIONS = [
     "name": "AIR Kodai FM",
     "category": "music",
     "streams": [
+      "https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8"
     ]
   },
@@ -181,6 +182,7 @@ window.STATIONS = [
     "name": "AIR Madurai FM",
     "category": "music",
     "streams": [
+      "https://radio.wavespb.com/live/5c28fdbb318c1f13/5c28fdbb318c1f13.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/chunklist.m3u8"
     ]
   },
@@ -222,6 +224,7 @@ window.STATIONS = [
     "name": "AIR Tirunelveli FM",
     "category": "music",
     "streams": [
+      "https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8"
     ]
   },
@@ -326,6 +329,7 @@ window.STATIONS = [
     "name": "Vividh Bharati Chennai",
     "category": "music",
     "streams": [
+      "https://radio.wavespb.com/live/f893db91dedcb4ab/f893db91dedcb4ab.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/chunklist.m3u8"
     ]
   },
@@ -374,6 +378,7 @@ window.STATIONS = [
     "name": "AIR Nagercoil",
     "category": "music",
     "streams": [
+      "https://radio.wavespb.com/live/10c64309264eb009/10c64309264eb009.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio129/chunklist.m3u8"
     ]
   },
@@ -531,10 +536,10 @@ window.STATIONS = [
     "name": "Chennai FM Rainbow",
     "category": "music",
     "streams": [
+      "https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8"
     ],
-    "added": "2026-10-23",
-    "offline": true
+    "added": "2026-10-23"
   },
   {
     "id": "fmrainbowtamil",
@@ -1732,6 +1737,105 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "akashvani-tamil-nadu",
+    "name": "Akashvani Tamil Nadu",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/d533f2af4f49bd6f/d533f2af4f49bd6f.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-karaikal",
+    "name": "Akashvani Karaikal",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-puducherry",
+    "name": "Akashvani Puducherry",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/6b93ba50696fddcd/6b93ba50696fddcd.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "fm-rainbow-puducherry",
+    "name": "FM Rainbow Puducherry",
+    "category": "music",
+    "streams": [
+      "https://radio.wavespb.com/live/0e2a3509c6d25e11/0e2a3509c6d25e11.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-coimbatore",
+    "name": "Akashvani Coimbatore",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/a6eec8ec7d6ee49d/a6eec8ec7d6ee49d.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "fm-rainbow-coimbatore",
+    "name": "FM Rainbow Coimbatore",
+    "category": "music",
+    "streams": [
+      "https://radio.wavespb.com/live/3622d8d5aa1809b2/3622d8d5aa1809b2.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-dharmapuri",
+    "name": "Akashvani Dharmapuri",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/36378083c1be092b/36378083c1be092b.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-ooty",
+    "name": "Akashvani Ooty",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/e2ac3971fdada7d1/e2ac3971fdada7d1.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-tiruchirapalli",
+    "name": "Akashvani Tiruchirapalli",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/bd8f073da8cde368/bd8f073da8cde368.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-tiruchirappalli-fm",
+    "name": "Akashvani Tiruchirappalli FM",
+    "category": "music",
+    "streams": [
+      "https://radio.wavespb.com/live/340834aaac8e1081/340834aaac8e1081.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "fm-rainbow-tirunelveli",
+    "name": "FM Rainbow Tirunelveli",
+    "category": "music",
+    "streams": [
+      "https://radio.wavespb.com/live/a8b9f00a52568fbd/a8b9f00a52568fbd.m3u8"
+    ],
+    "added": "2026-12-08"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-08T03:44Z";

@@ -234,6 +234,42 @@ window.STATIONS = [
       "https://radio.wavespb.com/live/3bcd83926d6c3cca/3bcd83926d6c3cca.m3u8"
     ],
     "added": "2026-11-13"
+  },
+  {
+    "id": "akashvani-aadilabad",
+    "name": "Akashvani Aadilabad",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/e47c5f0cec4af335/e47c5f0cec4af335.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-kadapa",
+    "name": "Akashvani Kadapa",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/26ec521ec4f7c684/26ec521ec4f7c684.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-kurnool",
+    "name": "Akashvani Kurnool",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/57d77b93b7580e24/57d77b93b7580e24.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-andhra-pradesh",
+    "name": "Akashvani Andhra Pradesh",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/2d38e3dcb8d4e0a4/2d38e3dcb8d4e0a4.m3u8"
+    ],
+    "added": "2026-12-08"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-08T03:44Z";

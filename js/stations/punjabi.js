@@ -443,6 +443,42 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "akashvani-bhatinda",
+    "name": "Akashvani Bhatinda",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/8651d3d0c2021750/8651d3d0c2021750.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "fm-rainbow-jalandhar",
+    "name": "FM Rainbow Jalandhar",
+    "category": "music",
+    "streams": [
+      "https://radio.wavespb.com/live/027744169f5fad66/027744169f5fad66.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-patiala",
+    "name": "Akashvani Patiala",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/8d1636496b33c77e/8d1636496b33c77e.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-ludhiana",
+    "name": "Akashvani Ludhiana",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/1a7150879f9e362c/1a7150879f9e362c.m3u8"
+    ],
+    "added": "2026-12-08"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-08T03:44Z";

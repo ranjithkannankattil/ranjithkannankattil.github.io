@@ -1528,6 +1528,15 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "offline": true
+  },
+  {
+    "id": "air-kavaratti-lakshadweep",
+    "name": "AIR Kavaratti (Lakshadweep)",
+    "category": "air",
+    "streams": [
+      "https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8"
+    ],
+    "added": "2026-12-08"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-08T08:43Z";

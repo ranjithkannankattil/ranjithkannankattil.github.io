@@ -588,6 +588,24 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "akashvani-srinagar",
+    "name": "Akashvani Srinagar",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/01e2be674a0543a6/01e2be674a0543a6.m3u8"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "id": "akashvani-poonch",
+    "name": "Akashvani Poonch",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8"
+    ],
+    "added": "2026-12-08"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-08T03:44Z";
