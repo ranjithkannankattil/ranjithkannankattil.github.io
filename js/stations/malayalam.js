@@ -1523,8 +1523,7 @@ window.STATIONS = [
     "streams": [
       "https://d3hrxqn1tritdh.cloudfront.net/6ff13de7ea9b53d7/6ff13de7ea9b53d7.m3u8"
     ],
-    "added": "2026-11-17",
-    "offline": true
+    "added": "2026-11-17"
   },
   {
     "id": "air-kavaratti-lakshadweep",
@@ -1536,4 +1535,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T05:47Z";
+window.STATIONS_CHECKED = "2026-12-09T07:47Z";
