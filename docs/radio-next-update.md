@@ -1,5 +1,17 @@
 # Radio Velvet: plan for the next update
 
+## Listeners' community (his yes, 9 Dec 2026: options 1 and 2; no open chat or comments)
+- **Radio Velvet WhatsApp Channel** (he creates it; only he posts, listeners react): new stations, station of the week,
+  festival specials. Once it exists: an in-app note (`radio-notes.json`) and a line in the app's Info + the Radio page
+  pointing to it. Channel link is public, so it may go on the site (it's not his number).
+- **Community without free text** (next app version + Radio page):
+  - Emoji reactions (❤️ 🔥 🎶) on the song playing now, shown as a live count for that station; stored anonymously in
+    Firestore like listens (per station per day, one reaction per song per phone), rules tested in scripts/rules-test/.
+  - "Listeners' favourites this week" row on Home, per language, from the nightly station-stats.json.
+  - "Most loved in Kerala / the Gulf / Europe": needs a rough region with each anonymous listen (country only, from the
+    phone's locale/timezone, never location); decide before building. Mock-ups first.
+- No user-written text anywhere (keeps Google Play's user-content rules and moderation off his plate).
+
 ## Station count wording (his note, 8 Dec 2026: "to be updated in future")
 After the ~200 All India Radio stations (8 Dec 2026) the list is about **6,500 stations in 73 lists** (shown, not hidden).
 The old figures still appear in: `index.html` ("5,000 stations", "70 languages"), `radio.html` (twice "70 languages"),
