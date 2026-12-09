@@ -38,7 +38,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -130,7 +130,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      169
+      170
     ]
   },
   {
@@ -141,7 +141,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80ballads.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -163,7 +163,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -279,8 +279,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      172,
-      172
+      173,
+      173
     ]
   },
   {
@@ -313,7 +313,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      170
+      165
     ],
     "offline": true
   },
@@ -325,7 +325,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -377,12 +377,12 @@ window.STATIONS = [
     "name": "Antena 2",
     "category": "music",
     "streams": [
-      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR",
-      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8"
+      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8",
+      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR"
     ],
     "br": [
-      262,
-      259
+      259,
+      262
     ]
   },
   {
@@ -460,7 +460,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -473,7 +473,8 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       167
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "antena-1-acores-portugal",
@@ -484,8 +485,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      167
-    ]
+      183
+    ],
+    "offline": true
   },
   {
     "id": "radio-festival-madeira-98-4-fm",
@@ -568,7 +570,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      165
+      167
     ]
   },
   {
@@ -640,7 +642,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -724,7 +726,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -876,7 +878,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -912,7 +914,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1358,7 +1360,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      112
+      160
     ]
   },
   {
@@ -1605,7 +1607,8 @@ window.STATIONS = [
     "added": "2026-11-07",
     "br": [
       171
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-quantica",
@@ -1652,7 +1655,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -1776,4 +1779,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

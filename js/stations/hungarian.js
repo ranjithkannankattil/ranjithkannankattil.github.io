@@ -746,7 +746,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      256
+      320
     ]
   },
   {
@@ -877,7 +877,9 @@ window.STATIONS = [
       "https://icast.connectmedia.hu/4780/live.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-dikh",
@@ -1091,9 +1093,7 @@ window.STATIONS = [
       "https://clubflashh.streammachine.co.uk/stream/clubflashh"
     ],
     "added": "2026-11-02",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "szent-korona-radio",
@@ -1725,7 +1725,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1753,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

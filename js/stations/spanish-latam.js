@@ -212,7 +212,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      66
+      67
     ]
   },
   {
@@ -742,10 +742,7 @@ window.STATIONS = [
     "streams": [
       "https://ice42.securenetsystems.net/HRN"
     ],
-    "added": "2026-10-26",
-    "br": [
-      32
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "metro-95-1",
@@ -1756,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

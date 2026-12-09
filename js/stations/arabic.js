@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5"
     ],
     "br": [
-      64
+      80
     ]
   },
   {
@@ -108,7 +108,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/8s5u5tpdtwzuv"
     ],
     "br": [
-      80
+      96
     ]
   },
   {
@@ -294,7 +294,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/0tpy1h0kxtzuv"
     ],
     "br": [
-      96
+      80
     ]
   },
   {
@@ -367,12 +367,12 @@ window.STATIONS = [
     "tv": true,
     "category": "news",
     "streams": [
-      "https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8",
-      "https://live-hls-web-aja.getaj.net/AJA/index.m3u8"
+      "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
+      "https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8"
     ],
     "br": [
-      99,
-      429
+      429,
+      99
     ]
   },
   {
@@ -799,7 +799,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -906,9 +906,7 @@ window.STATIONS = [
       "https://media2.streambrothers.com:2020/stream/8194"
     ],
     "added": "2026-10-28",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "anghamy",
@@ -1767,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

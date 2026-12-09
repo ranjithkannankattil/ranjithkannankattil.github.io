@@ -64,8 +64,8 @@ window.STATIONS = [
       "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
     ],
     "br": [
-      63,
-      63
+      64,
+      64
     ]
   },
   {
@@ -304,7 +304,7 @@ window.STATIONS = [
       "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -403,9 +403,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://my.radiolize.com/radio/8000/radio.mp3"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -496,7 +493,8 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "power-dance",
@@ -555,7 +553,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      151
+      150
     ]
   },
   {
@@ -602,7 +600,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -639,7 +637,8 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radyo-mezopotamya",
@@ -1016,7 +1015,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1338,7 +1337,8 @@ window.STATIONS = [
     "added": "2026-11-04",
     "br": [
       106
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "gonul-fm-97-3",
@@ -1749,4 +1749,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

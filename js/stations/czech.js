@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3286
+      3129
     ]
   },
   {
@@ -785,7 +785,9 @@ window.STATIONS = [
       "https://ice.abradio.cz/magicbrno128.mp3"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "pigy-cz-disko-trysko",
@@ -1065,7 +1067,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3648
+      3407
     ]
   },
   {
@@ -1743,4 +1745,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

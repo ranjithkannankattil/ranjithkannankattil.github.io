@@ -153,7 +153,7 @@ window.STATIONS = [
       "https://zpilipov-geckohost.radioca.st/stream"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -558,7 +558,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "krajiski-radio-dubica",
@@ -691,6 +693,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-gorazde",
+    "name": "Radio Goražde",
+    "category": "music",
+    "streams": [
+      "https://webtvstream.bhtelecom.ba/radio_gorazde.m3u8"
+    ],
+    "added": "2026-12-09"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

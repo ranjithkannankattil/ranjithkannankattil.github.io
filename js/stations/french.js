@@ -376,7 +376,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.zenolive.com/rq40edfn3reuv"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "sud-radio",
@@ -980,7 +982,9 @@ window.STATIONS = [
       "https://exofmreunion.ice.infomaniak.ch/exofmreunion-64.aac"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "rtl-100-80",
@@ -1369,7 +1373,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1756,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

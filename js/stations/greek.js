@@ -208,7 +208,9 @@ window.STATIONS = [
     "streams": [
       "https://r1.cloudskep.com/radio/diesi/icecast.audio"
     ],
-    "offline": true
+    "br": [
+      56
+    ]
   },
   {
     "id": "99-1",
@@ -723,9 +725,7 @@ window.STATIONS = [
       "https://fresh.vanillaradio.com:8028/live"
     ],
     "added": "2026-10-25",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "1st-greek-folk-flac-radio",
@@ -1677,7 +1677,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      320
     ]
   },
   {
@@ -1753,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

@@ -98,9 +98,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice41.securenetsystems.net/KIRN"
-    ],
-    "br": [
-      24
     ]
   },
   {
@@ -131,9 +128,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ic2326.c1261.fastserv.com/rm128"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -208,9 +202,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice9.securenetsystems.net/SHADI"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -321,10 +312,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sbe3f44c5d/listen"
     ],
-    "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

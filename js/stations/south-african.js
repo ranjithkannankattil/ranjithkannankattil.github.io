@@ -56,9 +56,7 @@ window.STATIONS = [
     "streams": [
       "https://radiohost.ifastekpanel.com/listen/kingdom/live"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "sekhukhune-fm",
@@ -364,4 +362,4 @@ window.STATIONS = [
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

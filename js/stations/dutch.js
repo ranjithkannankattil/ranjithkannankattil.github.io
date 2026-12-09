@@ -47,7 +47,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -276,7 +276,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/willy.mp3"
     ],
     "br": [
-      95,
+      96,
       128
     ]
   },
@@ -499,9 +499,7 @@ window.STATIONS = [
       "https://stream.realhardstyle.nl/"
     ],
     "added": "2026-10-22",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "klara-continuo",
@@ -608,7 +606,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -689,7 +687,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -713,7 +711,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1021,7 +1019,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1271,8 +1269,7 @@ window.STATIONS = [
     "streams": [
       "https://icecast.vrtcdn.be/ra2ovl.aac"
     ],
-    "added": "2026-11-02",
-    "offline": true
+    "added": "2026-11-02"
   },
   {
     "id": "radio-rgr-dance-rotselaar-be",
@@ -1341,7 +1338,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.bnlradio.be/stream.mp3"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "citymusic",
@@ -1519,7 +1519,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1567,7 +1567,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1787,4 +1787,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

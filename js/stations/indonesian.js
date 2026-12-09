@@ -38,6 +38,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.denger.in/"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -150,9 +153,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streaming.classynetradio.com:8000/classySD"
-    ],
-    "br": [
-      80
     ]
   },
   {
@@ -412,9 +412,7 @@ window.STATIONS = [
     "streams": [
       "https://server.radioimeldafm.co.id/radio/8040/gajahmadafm"
     ],
-    "br": [
-      112
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro-1-sungailiat",
@@ -542,10 +540,7 @@ window.STATIONS = [
     "streams": [
       "https://server.radioimeldafm.co.id:8040/gajahmadafm"
     ],
-    "added": "2026-10-23",
-    "br": [
-      112
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "yaski-radio",
@@ -639,9 +634,7 @@ window.STATIONS = [
       "https://eu1.fastcast4u.com/proxy/kiarafm?mp=/1"
     ],
     "added": "2026-10-24",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "arif-channel",
@@ -723,7 +716,9 @@ window.STATIONS = [
       "https://i.klikhost.com/8228/;radio"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "bandung-death-metal-syndicate",
@@ -969,7 +964,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-30",
     "br": [
-      94
+      96
     ]
   },
   {
@@ -1180,7 +1175,9 @@ window.STATIONS = [
       "https://stream.stylefmtasik.com/listen/stylefmtasik/stream"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "joss-885-am",
@@ -1405,10 +1402,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.gjfm.my.id/listen/gjfm/siaran"
     ],
-    "added": "2026-11-05",
-    "br": [
-      80
-    ]
+    "added": "2026-11-05"
   },
   {
     "id": "radio-cmn",
@@ -1491,7 +1485,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      44
+      43
     ]
   },
   {
@@ -1679,9 +1673,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9616/stream"
     ],
     "added": "2026-11-14",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "cybernet-fm-banjarmasin",
@@ -1732,4 +1724,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

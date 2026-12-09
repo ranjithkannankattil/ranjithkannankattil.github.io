@@ -446,9 +446,7 @@ window.STATIONS = [
       "https://stream.rusradio.by:8443/live128"
     ],
     "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "breaking-bass-air",
@@ -599,9 +597,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/52"
     ],
     "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "95-6-fm",
@@ -1034,9 +1030,7 @@ window.STATIONS = [
       "https://air.dnbfm.ru/listen/player/play"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "maximum-2",
@@ -1079,9 +1073,7 @@ window.STATIONS = [
       "https://stream.roks.com:8443/live256"
     ],
     "added": "2026-10-31",
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "monte-carlo",
@@ -1548,7 +1540,9 @@ window.STATIONS = [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "89-1fm",
@@ -1696,4 +1690,4 @@ window.STATIONS = [
     "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

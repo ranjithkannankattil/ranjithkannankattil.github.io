@@ -97,7 +97,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/yetzdv442k8uv"
     ],
     "br": [
-      128
+      80
     ]
   },
   {
@@ -982,7 +982,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      170
+      112
     ]
   },
   {
@@ -1209,7 +1209,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-deejay",
@@ -1446,7 +1448,10 @@ window.STATIONS = [
     "streams": [
       "https://stream3.dns69it.com/*.mp3"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

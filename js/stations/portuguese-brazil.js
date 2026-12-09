@@ -282,9 +282,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://server02.ouvir.radio.br:8050/stream?1609720768800"
-    ],
-    "br": [
-      48
     ]
   },
   {
@@ -762,10 +759,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10948/stream"
     ],
-    "added": "2026-10-26",
-    "br": [
-      48
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "89fm-radio-rock",
@@ -888,10 +882,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10913/stream"
     ],
-    "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "lovetimes-romantic-music-hits",
@@ -1370,9 +1361,7 @@ window.STATIONS = [
       "https://radio.saopaulo01.com.br/8016/stream"
     ],
     "added": "2026-11-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "massa-fm-sao-paulo",
@@ -1466,7 +1455,9 @@ window.STATIONS = [
       "https://ssl.zoeweb.net/proxy/inconfidencia?mp=/stream"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-grenal-95-9-fm",
@@ -1595,10 +1586,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br/8300/stream/"
     ],
-    "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "added": "2026-11-07"
   },
   {
     "id": "gold-classic",
@@ -1766,4 +1754,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

@@ -900,9 +900,7 @@ window.STATIONS = [
       "https://eu8.fastcast4u.com/proxy/bhestfriendfm?mp=%2F1"
     ],
     "added": "2026-12-02",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "104-7-ofw-heart-fm",
@@ -1121,4 +1119,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

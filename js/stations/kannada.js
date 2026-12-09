@@ -286,7 +286,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/113d144f4ecf1dd5/113d144f4ecf1dd5.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-karwar",
@@ -295,8 +296,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/723ab703b250900f/723ab703b250900f.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-mysuru",
@@ -333,6 +333,15 @@ window.STATIONS = [
       "https://radio.wavespb.com/live/e39bab8a1a843e9e/e39bab8a1a843e9e.m3u8"
     ],
     "added": "2026-12-08"
+  },
+  {
+    "id": "mangalore-konkans-fm-kannada-hymns",
+    "name": "Mangalore Konkans FM - Kannada Hymns",
+    "category": "devotional",
+    "streams": [
+      "https://mangalorekonkansfm.com/kannada"
+    ],
+    "added": "2026-12-09"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

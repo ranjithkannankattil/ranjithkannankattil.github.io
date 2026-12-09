@@ -544,7 +544,9 @@ window.STATIONS = [
       "https://streaming.enacast.com/radiolaselva56.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-valencianismo",
@@ -1396,7 +1398,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.enacast.com:8000/taronjadigital-bages56.mp3"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-ripoll",
@@ -1405,7 +1410,10 @@ window.STATIONS = [
     "streams": [
       "https://eu1.lhdserver.es:3065/stream"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ona-de-sants-montjuic",
@@ -1414,7 +1422,37 @@ window.STATIONS = [
     "streams": [
       "https://edge.mixlr.com/channel/dlyio"
     ],
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "onda-cero-lleida",
+    "name": "Onda Cero Lleida",
+    "category": "music",
+    "streams": [
+      "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_LLEIDAAAC.m3u8"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "onda-cero-vilanova",
+    "name": "Onda Cero Vilanova",
+    "category": "music",
+    "streams": [
+      "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_VILANOVAAAC.m3u8"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "radio-nacional-islas-baleares",
+    "name": "Radio Nacional Islas Baleares",
+    "category": "music",
+    "streams": [
+      "https://dispatcher.rndfnk.com/crtve/rne1/bal/mp3/high"
+    ],
     "added": "2026-12-09"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

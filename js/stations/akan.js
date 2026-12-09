@@ -20,7 +20,9 @@ window.STATIONS = [
     "streams": [
       "https://mmg.streamguys1.com/AsempaFM-mp3?key=23f81ad063fc94d769b3f56668d742562a0645bb7ba0f5633dbce7d73d151195adfd4a7b4b2afeeff7fb81cf4ef6e790&awparams=playerid%3ASGplayer%3B&amsparams=playerid%3ASGplayer%3Bskey%3A1609843961148%3B&aw_0_req.gdpr=true&us_privacy=1YNN"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "angel-fm",
@@ -64,7 +66,9 @@ window.STATIONS = [
     "streams": [
       "https://sunny-radio-server.cloud-ip.cc/radio/sunnyradio?t=1782488511159"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "agoo-96-9-fm",
@@ -339,9 +343,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiovexa.com/allos-fm.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "pentradio-107-9-fm-takoradi",
@@ -438,7 +440,9 @@ window.STATIONS = [
       "https://peacefm-atunwadigital.streamguys1.com/peacefm?amsparams=playerid%3ASGplayer%3Bskey%3A1611468493100%3B&awparams=playerid%3ASGplayer%3Bplayerid%3ASGplayer%3Bplayerid%3ASGplayer%3B&us_privacy=1YNN&us_privacy=1YNN&us_privacy=1YNN"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "ahenfie-fm-106-1mhz",
@@ -535,7 +539,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -645,4 +649,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

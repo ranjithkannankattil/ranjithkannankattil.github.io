@@ -249,7 +249,7 @@ window.STATIONS = [
       "https://radio10.plathong.net/7590/;stream.mp3"
     ],
     "br": [
-      185
+      192
     ]
   },
   {
@@ -328,7 +328,7 @@ window.STATIONS = [
       "https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8"
     ],
     "br": [
-      128
+      250
     ]
   },
   {
@@ -337,6 +337,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ozone2.javmemory.com/Music.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -348,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      808
+      2427
     ]
   },
   {
@@ -419,7 +422,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      160
+      174
     ]
   },
   {
@@ -742,9 +745,7 @@ window.STATIONS = [
       "https://radio14.plathong.net/7060/stream.mp3"
     ],
     "added": "2026-12-05",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "sukson",
@@ -867,4 +868,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

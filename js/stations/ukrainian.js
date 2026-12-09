@@ -207,9 +207,7 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "24-breaking-live",
@@ -414,6 +412,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://cast.mediaonline.net.ua/prmfm320"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -987,7 +988,9 @@ window.STATIONS = [
       "https://live.1tv.od.ua/radio/stream/icecast.audio"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "fm-5",
@@ -1426,10 +1429,7 @@ window.STATIONS = [
     "streams": [
       "https://ipradio.net:8443/radiosmak"
     ],
-    "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "added": "2026-11-07"
   },
   {
     "id": "radio-druzi",
@@ -1768,4 +1768,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

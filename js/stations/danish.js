@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -366,9 +366,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://tx-2.retro-radio.dk/TX-2"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -723,7 +720,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -735,7 +732,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -747,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -771,7 +768,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -903,7 +900,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1023,7 +1020,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1092,7 +1089,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1104,7 +1101,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1222,7 +1219,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/RP27_premium_96.aac"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      96
+    ]
   },
   {
     "id": "r-b-modern",
@@ -1231,7 +1231,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP34.aac"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-jazz",
@@ -1240,7 +1243,37 @@ window.STATIONS = [
     "streams": [
       "https://radiojazzcopenhagen.out.airtime.pro/radiojazzcopenhagen_a"
     ],
+    "added": "2026-12-09",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "radio-weekend",
+    "name": "Radio Weekend",
+    "category": "music",
+    "streams": [
+      "https://usa2.fastcast4u.com/proxy/rolars00?mp=%2F1"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "radio-kolding",
+    "name": "Radio Kolding",
+    "category": "music",
+    "streams": [
+      "https://s4.radio.co/sf3f766dec/listen"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "valentines-radio",
+    "name": "Valentines Radio",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/RP18_premium_96.aac"
+    ],
     "added": "2026-12-09"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

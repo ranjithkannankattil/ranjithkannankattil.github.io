@@ -77,7 +77,8 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "axa-rojava",
@@ -359,7 +360,9 @@ window.STATIONS = [
       "https://usa13.fastcast4u.com/proxy/mradio02?mp=%2F1"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

@@ -239,7 +239,9 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -333,9 +335,7 @@ window.STATIONS = [
       "https://eu4.fastcast4u.com/proxy/makiemaxradio?mp=/1"
     ],
     "added": "2026-10-23",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-ssese-101-9-fm",
@@ -596,7 +596,10 @@ window.STATIONS = [
     "streams": [
       "https://uksouth.streaming.broadcast.radio/nrg"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "pine-radio-uganda",
@@ -906,9 +909,7 @@ window.STATIONS = [
       "https://listen.openstream.co/5234/audio"
     ],
     "added": "2026-12-08",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "boona-fm",
@@ -929,7 +930,10 @@ window.STATIONS = [
     "streams": [
       "https://sulwefm-atunwadigital.streamguys1.com/sulwefm"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      50
+    ]
   },
   {
     "id": "pango-radio",
@@ -938,7 +942,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/xqg3tdbcz98uv"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
   },
   {
     "id": "musyi-fm",
@@ -947,7 +954,37 @@ window.STATIONS = [
     "streams": [
       "https://musyifm-atunwadigital.streamguys1.com/musyifm"
     ],
+    "added": "2026-12-09",
+    "br": [
+      66
+    ]
+  },
+  {
+    "id": "egesa-fm",
+    "name": "Egesa FM",
+    "category": "music",
+    "streams": [
+      "https://egesafm-atunwadigital.streamguys1.com/egesafm"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "radio-ngoma-90-7-fm",
+    "name": "Radio Ngoma 90.7 FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/rb5umr1wu38uv"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "innerman-fm-107-5",
+    "name": "Innerman FM 107.5",
+    "category": "music",
+    "streams": [
+      "https://dc4.serverse.com/proxy/aqzyrakq/stream"
+    ],
     "added": "2026-12-09"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

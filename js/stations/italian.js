@@ -338,7 +338,7 @@ window.STATIONS = [
       "https://icy.unitedradio.it/101Legend.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -412,7 +412,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -829,7 +829,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1253,7 +1253,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1703,7 +1703,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1715,7 +1715,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      69
+      66
     ]
   },
   {
@@ -1743,4 +1743,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";

@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      191,
+      192,
       128
     ]
   },
@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -361,7 +361,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -1107,7 +1107,10 @@ window.STATIONS = [
     "streams": [
       "https://streams.radio.co/s07e510a23/listen"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      192
+    ]
   },
   {
     "id": "fm-8000",
@@ -1116,7 +1119,10 @@ window.STATIONS = [
     "streams": [
       "https://radio8000.radioca.st/radio8000"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
   },
   {
     "id": "elverumsradioen",
@@ -1125,7 +1131,37 @@ window.STATIONS = [
     "streams": [
       "https://lyd.radioene.no/elverum.mp3"
     ],
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "gudbrandsdals-radioen",
+    "name": "Gudbrandsdals Radioen",
+    "category": "music",
+    "streams": [
+      "https://lyd.radioene.no/gdal.mp3"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "p7-kristen-riksradio",
+    "name": "P7 Kristen Riksradio",
+    "category": "music",
+    "streams": [
+      "https://radio.p7.no/radio/8020/kristen_riksradio?1616927958="
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "radio-toten",
+    "name": "Radio Toten",
+    "category": "music",
+    "streams": [
+      "https://lyd.radioene.no/radiototen-mp3"
+    ],
     "added": "2026-12-09"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T12:36Z";
