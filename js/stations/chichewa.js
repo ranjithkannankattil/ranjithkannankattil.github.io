@@ -42,9 +42,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/btsynod"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "angoni-radio",
@@ -549,4 +547,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

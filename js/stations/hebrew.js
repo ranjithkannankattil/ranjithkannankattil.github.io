@@ -135,7 +135,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      64
+      0
     ]
   },
   {
@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      160
+      112
     ]
   },
   {
@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      147
+      146
     ]
   },
   {
@@ -620,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -866,11 +866,13 @@ window.STATIONS = [
     "name": "Radio Har Carmel",
     "category": "music",
     "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SAM04AAC608_SC",
       "https://15113.live.streamtheworld.com:443/SAM04AAC608_SC"
     ],
     "added": "2026-12-05",
     "br": [
-      64
+      64,
+      0
     ]
   },
   {
@@ -1066,4 +1068,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

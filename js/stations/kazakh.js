@@ -162,7 +162,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qtfm.cn/live/1908/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-bulbul",
@@ -182,7 +183,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022692/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "cnr-17",
@@ -259,10 +262,7 @@ window.STATIONS = [
     "streams": [
       "https://listen.myrh.ru/balalarfm"
     ],
-    "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "station-6",
@@ -325,4 +325,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      988
+      985
     ]
   },
   {
@@ -886,8 +886,7 @@ window.STATIONS = [
     "streams": [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
-    "added": "2026-10-29",
-    "offline": true
+    "added": "2026-10-29"
   },
   {
     "id": "radio-gambaru",
@@ -1196,7 +1195,9 @@ window.STATIONS = [
       "https://stream.rcvfm.fr:8000/rcv32k.aac"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "tactac",
@@ -1235,4 +1236,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

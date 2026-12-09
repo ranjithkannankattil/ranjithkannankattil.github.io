@@ -1115,7 +1115,10 @@ window.STATIONS = [
     "streams": [
       "https://cast1.typicalmedia.net/stream/glitchy-radio/mp3"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

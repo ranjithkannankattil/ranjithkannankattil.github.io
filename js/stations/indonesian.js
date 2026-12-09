@@ -38,9 +38,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.denger.in/"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -874,7 +871,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1183,9 +1180,7 @@ window.STATIONS = [
       "https://stream.stylefmtasik.com/listen/stylefmtasik/stream"
     ],
     "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "joss-885-am",
@@ -1695,7 +1690,10 @@ window.STATIONS = [
     "streams": [
       "https://cybernet.web.id/studio/stream.php"
     ],
-    "added": "2026-11-22"
+    "added": "2026-11-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-kita-tasikmalaya",
@@ -1734,4 +1732,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

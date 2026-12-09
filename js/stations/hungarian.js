@@ -877,9 +877,7 @@ window.STATIONS = [
       "https://icast.connectmedia.hu/4780/live.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-dikh",
@@ -1405,7 +1403,9 @@ window.STATIONS = [
       "https://stream.tilos.hu/tilos_32.mp3"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "tilos-radio-fm-90-3",
@@ -1725,7 +1725,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      64
+      160
     ]
   },
   {
@@ -1753,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

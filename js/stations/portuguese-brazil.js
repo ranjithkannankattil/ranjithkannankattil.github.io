@@ -110,7 +110,9 @@ window.STATIONS = [
     "streams": [
       "https://stm5.painelcast.com:7662/stream"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-studio-flashback",
@@ -193,7 +195,9 @@ window.STATIONS = [
     "streams": [
       "https://27583.live.streamtheworld.com/NOVABRASIL_RIOAAC.aac?1771933348412"
     ],
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "kiss-fm-92-5-sao-paulo",
@@ -202,7 +206,9 @@ window.STATIONS = [
     "streams": [
       "https://26593.live.streamtheworld.com/RADIO_KISSFM_ADP.aac"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "super-radio-tupi-96-5",
@@ -222,7 +228,9 @@ window.STATIONS = [
     "streams": [
       "https://26573.live.streamtheworld.com/MELODIAFMAAC.aac?1771864900231"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "smooth-jazz-lounge",
@@ -418,7 +426,9 @@ window.STATIONS = [
     "streams": [
       "https://27573.live.streamtheworld.com/POSITIVIDADE_FM_SC"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "mgt-gospel",
@@ -451,7 +461,9 @@ window.STATIONS = [
       "https://26573.live.streamtheworld.com/JBFMAAC.aac?1771934687401"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "radio-motel",
@@ -605,7 +617,9 @@ window.STATIONS = [
       "https://26583.live.streamtheworld.com:443/RADIO_GLOBO_RJAAC.aac?dist=radioscombr"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-pampa",
@@ -1452,9 +1466,7 @@ window.STATIONS = [
       "https://ssl.zoeweb.net/proxy/inconfidencia?mp=/stream"
     ],
     "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-grenal-95-9-fm",
@@ -1583,7 +1595,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br/8300/stream/"
     ],
-    "added": "2026-11-07"
+    "added": "2026-11-07",
+    "br": [
+      128
+    ]
   },
   {
     "id": "gold-classic",
@@ -1746,7 +1761,9 @@ window.STATIONS = [
       "https://stm17.painelcast.com:7442/stream"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

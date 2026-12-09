@@ -544,9 +544,7 @@ window.STATIONS = [
       "https://streaming.enacast.com/radiolaselva56.mp3"
     ],
     "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-valencianismo",
@@ -1362,7 +1360,10 @@ window.STATIONS = [
     "streams": [
       "https://wecast-bl01.flumotion.com/copesedes/gerona.mp3"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      96
+    ]
   },
   {
     "id": "ripollet-radio",
@@ -1371,7 +1372,10 @@ window.STATIONS = [
     "streams": [
       "https://directe.ripolletradio.cat/live?mp3"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radioilla-formentera",
@@ -1380,7 +1384,37 @@ window.STATIONS = [
     "streams": [
       "https://srv6021.dns-lcinternet.com:10220/stream"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "cadena-ser-catalunya-central",
+    "name": "Cadena SER Catalunya Central",
+    "category": "music",
+    "streams": [
+      "https://streaming.enacast.com:8000/taronjadigital-bages56.mp3"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "radio-ripoll",
+    "name": "Radio Ripoll",
+    "category": "music",
+    "streams": [
+      "https://eu1.lhdserver.es:3065/stream"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "ona-de-sants-montjuic",
+    "name": "Ona de Sants-Montjuïc",
+    "category": "music",
+    "streams": [
+      "https://edge.mixlr.com/channel/dlyio"
+    ],
+    "added": "2026-12-09"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

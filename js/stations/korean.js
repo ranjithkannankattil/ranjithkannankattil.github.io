@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      144
+      151
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      139
+      150
     ]
   },
   {
@@ -354,7 +354,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1153
+      1152
     ]
   },
   {
@@ -367,7 +367,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1260
+      1252
     ]
   },
   {
@@ -380,7 +380,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1156
+      1155
     ]
   },
   {
@@ -417,7 +417,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1147
+      1149
     ]
   },
   {
@@ -430,7 +430,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4429
+      4484
     ]
   },
   {
@@ -502,7 +502,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      614
+      625
     ]
   },
   {
@@ -524,8 +524,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "gugakfm",
@@ -626,7 +625,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1147
+      1140
     ]
   },
   {
@@ -639,7 +638,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1150
+      1151
     ]
   },
   {
@@ -661,7 +660,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1146
+      1152
     ]
   },
   {
@@ -825,7 +824,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2279
+      2252
     ]
   },
   {
@@ -877,4 +876,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

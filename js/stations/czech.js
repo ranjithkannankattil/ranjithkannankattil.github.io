@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3091
+      3286
     ]
   },
   {
@@ -761,7 +761,9 @@ window.STATIONS = [
       "https://icecast8.play.cz/samsonfm128.mp3"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "queenradio-net",
@@ -783,9 +785,7 @@ window.STATIONS = [
       "https://ice.abradio.cz/magicbrno128.mp3"
     ],
     "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "pigy-cz-disko-trysko",
@@ -1065,7 +1065,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3431
+      3648
     ]
   },
   {
@@ -1743,4 +1743,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

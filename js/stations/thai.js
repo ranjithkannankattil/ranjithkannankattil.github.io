@@ -337,9 +337,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ozone2.javmemory.com/Music.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -351,7 +348,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2410
+      808
     ]
   },
   {
@@ -870,4 +867,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

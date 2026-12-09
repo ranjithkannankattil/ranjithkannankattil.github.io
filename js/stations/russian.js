@@ -470,7 +470,9 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/pro/aac/64/144"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "trance-is-star-radio",
@@ -1200,7 +1202,9 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/pro/aac/64/28?"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "record-chill-house",
@@ -1544,9 +1548,7 @@ window.STATIONS = [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
     "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "89-1fm",
@@ -1694,4 +1696,4 @@ window.STATIONS = [
     "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

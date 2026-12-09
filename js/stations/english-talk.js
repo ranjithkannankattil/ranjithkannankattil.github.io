@@ -282,9 +282,8 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      47
-    ],
-    "offline": true
+      48
+    ]
   },
   {
     "id": "bloomberg-radio-boston",
@@ -306,7 +305,9 @@ window.STATIONS = [
       "https://streams.kcrw.com/kcrw_mp3?aw_0_1st.playerid=radio-browser.info"
     ],
     "where": "US",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "bbc-world-service",
@@ -559,14 +560,14 @@ window.STATIONS = [
     "name": "CJAD 800",
     "category": "canada",
     "streams": [
-      "https://26303.live.streamtheworld.com/CJADAM_SC",
-      "https://26183.live.streamtheworld.com/CJADAM_SC"
+      "https://26183.live.streamtheworld.com/CJADAM_SC",
+      "https://26303.live.streamtheworld.com/CJADAM_SC"
     ],
     "added": "2026-10-24",
     "where": "Canada",
     "br": [
       48,
-      48
+      0
     ]
   },
   {
@@ -1607,10 +1608,7 @@ window.STATIONS = [
       "https://ice42.securenetsystems.net/TAMBRIN"
     ],
     "added": "2026-11-07",
-    "where": "Trinidad And Tobago",
-    "br": [
-      32
-    ]
+    "where": "Trinidad And Tobago"
   },
   {
     "id": "ghana-waves-radio",
@@ -1847,7 +1845,10 @@ window.STATIONS = [
       "https://live.leanstream.co/CHQRAM-MP3"
     ],
     "added": "2026-11-10",
-    "where": "Canada"
+    "where": "Canada",
+    "br": [
+      128
+    ]
   },
   {
     "id": "crtv-poste-national",
@@ -1873,4 +1874,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

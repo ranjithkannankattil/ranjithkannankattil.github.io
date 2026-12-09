@@ -25,9 +25,9 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      256,
+      192,
       24,
-      128
+      96
     ]
   },
   {
@@ -374,9 +374,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.srg-ssr.ch/m/drs3/mp3_128"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -386,7 +383,9 @@ window.STATIONS = [
     "streams": [
       "https://live.streams.klassikradio.de/klassikradio-deutschland/stream/mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "antenne-bayern-chillout",
@@ -461,7 +460,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.bigfm.de/deutschland/mp3-128/radio-browser"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "orf-hitradio-o3",
@@ -532,7 +534,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      256
+      192
     ]
   },
   {
@@ -782,10 +784,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/drs4news/mp3_128"
     ],
-    "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "radio-bob-classic-rock",
@@ -880,10 +879,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/drs3/aacp_96"
     ],
-    "added": "2026-10-27",
-    "br": [
-      88
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "mdr-aktuell",
@@ -952,10 +948,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/rsc_de/mp3_128"
     ],
-    "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "bremen-vier",
@@ -1098,7 +1091,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      320
+      192
     ]
   },
   {
@@ -1395,10 +1388,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/rsj/mp3_128"
     ],
-    "added": "2026-11-04",
-    "br": [
-      128
-    ]
+    "added": "2026-11-04"
   },
   {
     "id": "chillout-piano-by-epic-piano",
@@ -1785,4 +1775,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

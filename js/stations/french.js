@@ -376,9 +376,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.zenolive.com/rq40edfn3reuv"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "sud-radio",
@@ -516,10 +514,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/la-1ere/mp3_128"
     ],
-    "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "chante-france",
@@ -678,10 +673,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/rsj/mp3_128"
     ],
-    "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "algerie-internationale",
@@ -738,10 +730,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/couleur3/aacp_96"
     ],
-    "added": "2026-10-27",
-    "br": [
-      88
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "nostalgie-best-of-70-80-90",
@@ -991,9 +980,7 @@ window.STATIONS = [
       "https://exofmreunion.ice.infomaniak.ch/exofmreunion-64.aac"
     ],
     "added": "2026-10-31",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "rtl-100-80",
@@ -1251,10 +1238,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/srgssr/rsc_de/aac/96"
     ],
-    "added": "2026-11-03",
-    "br": [
-      88
-    ]
+    "added": "2026-11-03"
   },
   {
     "id": "radio-contact",
@@ -1385,7 +1369,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1772,4 +1756,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

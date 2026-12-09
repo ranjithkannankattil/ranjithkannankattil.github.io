@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      64
+      63
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -250,7 +250,7 @@ window.STATIONS = [
       "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
     ],
     "br": [
-      159,
+      158,
       192
     ]
   },
@@ -447,6 +447,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.radiorakel.no/radiorakel_hq"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -506,7 +509,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      158
+      159
     ]
   },
   {
@@ -1068,7 +1071,10 @@ window.STATIONS = [
     "streams": [
       "https://audio.rehoboth.no/rehoboth_mq"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-rjukan",
@@ -1077,7 +1083,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiorjukan.no/rjukan_hq"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      192
+    ]
   },
   {
     "id": "studentradioen",
@@ -1086,7 +1095,37 @@ window.STATIONS = [
     "streams": [
       "https://radio.srib.no/listen/studentradioen_i_bergen/srib.mp3"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "duen-radio",
+    "name": "Duen Radio",
+    "category": "music",
+    "streams": [
+      "https://streams.radio.co/s07e510a23/listen"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "fm-8000",
+    "name": "FM 8000",
+    "category": "music",
+    "streams": [
+      "https://radio8000.radioca.st/radio8000"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "elverumsradioen",
+    "name": "ElverumsRadioen",
+    "category": "music",
+    "streams": [
+      "https://lyd.radioene.no/elverum.mp3"
+    ],
+    "added": "2026-12-09"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

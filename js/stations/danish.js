@@ -831,7 +831,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -879,7 +879,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      160
+      192
     ]
   },
   {
@@ -975,7 +975,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -987,7 +987,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1092,7 +1092,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1151,7 +1151,9 @@ window.STATIONS = [
       "https://stream.ocea.dk/radio/b1b81725-203f-4847-88c3-29ad711e8151/95661600-b4b9-438f-a3d3-09e246f5be67/320.mp3"
     ],
     "added": "2026-12-08",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "nm-server",
@@ -1184,7 +1186,10 @@ window.STATIONS = [
     "streams": [
       "https://radio1.jfmtech.dk/sydhavfalster"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      192
+    ]
   },
   {
     "id": "pop-fm-premium",
@@ -1193,7 +1198,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/popfm-premium_96.aac"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      96
+    ]
   },
   {
     "id": "r-b-classics",
@@ -1202,7 +1210,37 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/RP33_premium_96.aac"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      95
+    ]
+  },
+  {
+    "id": "dennis-weekendmix",
+    "name": "Dennis' Weekendmix",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/RP27_premium_96.aac"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "r-b-modern",
+    "name": "R&B Modern",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/DK_HQ_RP34.aac"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "radio-jazz",
+    "name": "Radio Jazz",
+    "category": "music",
+    "streams": [
+      "https://radiojazzcopenhagen.out.airtime.pro/radiojazzcopenhagen_a"
+    ],
+    "added": "2026-12-09"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

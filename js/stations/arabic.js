@@ -774,7 +774,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      160
+      80
     ]
   },
   {
@@ -990,9 +990,7 @@ window.STATIONS = [
       "https://radiohelmna.com/stream/;"
     ],
     "added": "2026-10-29",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "tizi-ouzou",
@@ -1769,4 +1767,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

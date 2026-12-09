@@ -31,7 +31,9 @@ window.STATIONS = [
     "streams": [
       "https://team-data.ba:10000/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-studio-m",
@@ -194,7 +196,9 @@ window.STATIONS = [
     "streams": [
       "https://live.radiomajevica.com:7520/live"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-tk",
@@ -554,9 +558,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -691,4 +693,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

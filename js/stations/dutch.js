@@ -220,7 +220,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      0
+      95
     ]
   },
   {
@@ -608,7 +608,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -689,7 +689,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -889,7 +889,11 @@ window.STATIONS = [
       "https://icecast.vrtcdn.be/radio1_classics.aac",
       "https://icecast.vrtcdn.be/radio1_classics-high.mp3"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      0,
+      128
+    ]
   },
   {
     "id": "538-90s",
@@ -1267,7 +1271,8 @@ window.STATIONS = [
     "streams": [
       "https://icecast.vrtcdn.be/ra2ovl.aac"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "offline": true
   },
   {
     "id": "radio-rgr-dance-rotselaar-be",
@@ -1336,10 +1341,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.bnlradio.be/stream.mp3"
     ],
-    "added": "2026-11-03",
-    "br": [
-      192
-    ]
+    "added": "2026-11-03"
   },
   {
     "id": "citymusic",
@@ -1785,4 +1787,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

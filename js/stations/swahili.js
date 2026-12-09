@@ -239,9 +239,7 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -598,10 +596,7 @@ window.STATIONS = [
     "streams": [
       "https://uksouth.streaming.broadcast.radio/nrg"
     ],
-    "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "pine-radio-uganda",
@@ -683,7 +678,9 @@ window.STATIONS = [
       "https://efmradio-atunwadigital.streamguys1.com/efmradio"
     ],
     "added": "2026-12-05",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "tbc-taifa",
@@ -896,7 +893,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/4a73xnfmgxuuv"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "street-one-radio",
@@ -905,7 +905,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.openstream.co/5234/audio"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      96
+    ]
   },
   {
     "id": "boona-fm",
@@ -914,7 +917,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/ndi9k9r4lp9uv"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      80
+    ]
+  },
+  {
+    "id": "sulwe-fm",
+    "name": "Sulwe FM",
+    "category": "music",
+    "streams": [
+      "https://sulwefm-atunwadigital.streamguys1.com/sulwefm"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "pango-radio",
+    "name": "Pango Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/xqg3tdbcz98uv"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "id": "musyi-fm",
+    "name": "Musyi FM",
+    "category": "music",
+    "streams": [
+      "https://musyifm-atunwadigital.streamguys1.com/musyifm"
+    ],
+    "added": "2026-12-09"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

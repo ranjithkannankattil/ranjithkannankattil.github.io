@@ -112,7 +112,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      93
+      94
     ]
   },
   {
@@ -158,7 +158,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/1f781b48497e67d3/1f781b48497e67d3.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-gujarati-gujarati",
@@ -212,7 +213,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/464360d5ed44082b/464360d5ed44082b.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-tawang-arunachal",
@@ -221,7 +223,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/0ab7e5a9701ec9e2/0ab7e5a9701ec9e2.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-tezu-arunachal",
@@ -230,7 +233,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/7579db5ef9660a6e/7579db5ef9660a6e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-dibrugarh-assamese",
@@ -284,7 +288,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/f2619d605f469c55/f2619d605f469c55.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-tezpur-assamese",
@@ -293,7 +298,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/9260e7a38d76ffda/9260e7a38d76ffda.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-daman-gujarati",
@@ -338,7 +344,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/0b169b8c30f2f151/0b169b8c30f2f151.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-bhuj-gujarati",
@@ -401,7 +408,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/283b994f330d1e21/283b994f330d1e21.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-leh-ladakh",
@@ -410,7 +418,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/f0dd9a4b04d3df3f/f0dd9a4b04d3df3f.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-ahilyanagar-marathi",
@@ -738,4 +747,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

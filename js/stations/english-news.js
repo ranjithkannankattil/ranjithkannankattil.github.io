@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -482,7 +482,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "where": "US",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "abc-radio-sydney",
@@ -939,7 +941,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1583,7 +1585,7 @@ window.STATIONS = [
     "added": "2026-11-09",
     "where": "Uganda",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1604,12 +1606,14 @@ window.STATIONS = [
     "name": "CBC Radio One - Ottawa, ON",
     "category": "canada",
     "streams": [
+      "https://17813.live.streamtheworld.com/CBOFM_CBC_SC",
       "https://26733.live.streamtheworld.com/CBOFM_CBC_SC"
     ],
     "added": "2026-11-09",
     "where": "Canada",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1659,7 +1663,10 @@ window.STATIONS = [
       "https://live.leanstream.co/CHQRAM-MP3"
     ],
     "added": "2026-11-10",
-    "where": "Canada"
+    "where": "Canada",
+    "br": [
+      128
+    ]
   },
   {
     "id": "96-6-sky-abc-radio",
@@ -1734,8 +1741,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       48
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "kpub-npr-arizona",
@@ -1893,4 +1899,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

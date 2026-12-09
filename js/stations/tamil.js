@@ -85,8 +85,8 @@ window.STATIONS = [
     "name": "AIR Kodai FM",
     "category": "music",
     "streams": [
-      "https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8",
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8"
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8",
+      "https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8"
     ]
   },
   {
@@ -373,7 +373,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
     ],
     "br": [
-      80
+      79
     ]
   },
   {
@@ -804,7 +804,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      78
     ]
   },
   {
@@ -1843,4 +1843,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

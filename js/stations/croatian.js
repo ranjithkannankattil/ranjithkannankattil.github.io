@@ -1209,9 +1209,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1424,7 +1422,10 @@ window.STATIONS = [
     "streams": [
       "https://server4p.com/8010/stream/"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-svirajka",
@@ -1433,7 +1434,19 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/29c91ysennruv"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-mreznica",
+    "name": "Radio Mreznica",
+    "category": "music",
+    "streams": [
+      "https://stream3.dns69it.com/*.mp3"
+    ],
+    "added": "2026-12-09"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

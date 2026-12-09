@@ -208,9 +208,7 @@ window.STATIONS = [
     "streams": [
       "https://r1.cloudskep.com/radio/diesi/icecast.audio"
     ],
-    "br": [
-      56
-    ]
+    "offline": true
   },
   {
     "id": "99-1",
@@ -632,7 +630,9 @@ window.STATIONS = [
       "https://cast.streams.ovh:8008/;"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "rainbow-89-2",
@@ -1358,10 +1358,7 @@ window.STATIONS = [
     "streams": [
       "https://s15.myradiostream.com/:13980/listen.mp3"
     ],
-    "added": "2026-11-03",
-    "br": [
-      192
-    ]
+    "added": "2026-11-03"
   },
   {
     "id": "ert-pirgos-102-4",
@@ -1680,7 +1677,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1756,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

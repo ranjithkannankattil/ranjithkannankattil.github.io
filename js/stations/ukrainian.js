@@ -414,9 +414,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://cast.mediaonline.net.ua/prmfm320"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -474,7 +471,9 @@ window.STATIONS = [
       "https://globalic.stream:1810/stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "lounge-fm",
@@ -988,9 +987,7 @@ window.STATIONS = [
       "https://live.1tv.od.ua/radio/stream/icecast.audio"
     ],
     "added": "2026-10-29",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "fm-5",
@@ -1771,4 +1768,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

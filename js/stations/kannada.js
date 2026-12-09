@@ -295,7 +295,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/723ab703b250900f/723ab703b250900f.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-mysuru",
@@ -334,4 +335,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

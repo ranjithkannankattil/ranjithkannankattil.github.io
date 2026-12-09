@@ -20,9 +20,7 @@ window.STATIONS = [
     "streams": [
       "https://mmg.streamguys1.com/AsempaFM-mp3?key=23f81ad063fc94d769b3f56668d742562a0645bb7ba0f5633dbce7d73d151195adfd4a7b4b2afeeff7fb81cf4ef6e790&awparams=playerid%3ASGplayer%3B&amsparams=playerid%3ASGplayer%3Bskey%3A1609843961148%3B&aw_0_req.gdpr=true&us_privacy=1YNN"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "angel-fm",
@@ -66,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://sunny-radio-server.cloud-ip.cc/radio/sunnyradio?t=1782488511159"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "agoo-96-9-fm",
@@ -649,4 +645,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

@@ -97,9 +97,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.freepi.io:8200/stream"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "la-popu",
@@ -141,9 +139,7 @@ window.STATIONS = [
     "streams": [
       "https://18363.live.streamtheworld.com:443/XHDFMFMAAC.aac"
     ],
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "cumbias-inmortales-radio-monterrey-onlin",
@@ -163,7 +159,9 @@ window.STATIONS = [
     "streams": [
       "https://27593.live.streamtheworld.com/CARACOL_RADIOAAC_SC"
     ],
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "exa-fm",
@@ -238,7 +236,7 @@ window.STATIONS = [
     ],
     "br": [
       48,
-      48
+      0
     ]
   },
   {
@@ -481,11 +479,13 @@ window.STATIONS = [
     "name": "Los 40 Principales México",
     "category": "music",
     "streams": [
+      "https://17813.live.streamtheworld.com/LOS40_MEXICO_SC",
       "https://14843.live.streamtheworld.com/LOS40_MEXICO_SC"
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -508,9 +508,7 @@ window.STATIONS = [
       "https://18373.live.streamtheworld.com:443/XHSHFMAAC.aac"
     ],
     "added": "2026-10-22",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "1-oldies",
@@ -558,9 +556,7 @@ window.STATIONS = [
       "https://26383.live.streamtheworld.com/W_RADIOAAC_SC"
     ],
     "added": "2026-10-23",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "studio-92-92-5-fm-lima",
@@ -996,7 +992,7 @@ window.STATIONS = [
     "added": "2026-10-29",
     "br": [
       56,
-      56
+      0
     ]
   },
   {
@@ -1247,7 +1243,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1760,4 +1756,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

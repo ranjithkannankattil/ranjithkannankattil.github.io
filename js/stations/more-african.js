@@ -95,11 +95,13 @@ window.STATIONS = [
     "name": "Alefamusic",
     "category": "music",
     "streams": [
+      "https://listen.radioking.com/radio/20/stream/635",
       "https://www.radioking.com/play/alefamusic"
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -280,4 +282,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";

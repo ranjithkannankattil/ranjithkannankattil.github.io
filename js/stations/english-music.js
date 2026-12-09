@@ -13,7 +13,7 @@ window.STATIONS = [
     "where": "US",
     "br": [
       192,
-      0
+      320
     ]
   },
   {
@@ -59,7 +59,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast.walmradio.com:8443/jazz_opus"
     ],
-    "where": "US"
+    "where": "US",
+    "br": [
+      192
+    ]
   },
   {
     "id": "classic-fm",
@@ -300,7 +303,7 @@ window.STATIONS = [
     ],
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -508,7 +511,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -994,12 +997,14 @@ window.STATIONS = [
     "name": "CBC Music Pacific (Vancouver) MP3 Stream",
     "category": "jazz",
     "streams": [
+      "https://17813.live.streamtheworld.com/CBUFM_CBC_SC",
       "https://26733.live.streamtheworld.com/CBUFM_CBC_SC"
     ],
     "added": "2026-10-30",
     "where": "Canada",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1718,7 +1723,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1762,14 +1767,14 @@ window.STATIONS = [
     "name": "CBC Music Eastern (Toronto) MP3 Stream",
     "category": "jazz",
     "streams": [
-      "https://26373.live.streamtheworld.com/CBLFM_CBC_SC",
-      "https://22983.live.streamtheworld.com/CBLFM_CBC_SC"
+      "https://22983.live.streamtheworld.com/CBLFM_CBC_SC",
+      "https://26373.live.streamtheworld.com/CBLFM_CBC_SC"
     ],
     "added": "2026-11-06",
     "where": "Canada",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1885,4 +1890,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-08T11:52Z";
+window.STATIONS_CHECKED = "2026-12-09T00:53Z";
