@@ -199,8 +199,7 @@ window.STATIONS = [
     "akv": "Akashvani Devikulam",
     "exclude": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "airkozhikodefm",
@@ -259,8 +258,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "airkannur",
@@ -489,8 +487,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://a5.asurahosting.com:7450/radio.mp3"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "malayalamfmnz",
@@ -1539,4 +1536,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T00:53Z";
+window.STATIONS_CHECKED = "2026-12-09T05:47Z";

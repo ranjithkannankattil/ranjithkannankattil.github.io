@@ -152,16 +152,13 @@
     "luganda:foundation-of-truth-radio": 101,
     "malay:myfriends-station": 59,
     "malayalam:air-akashvani-malayalam": 9,
-    "malayalam:airdevikulam": 1,
     "malayalam:greenradio": 101,
     "malayalam:keralafm": 101,
     "malayalam:mazhavilfm": 101,
     "malayalam:menorahradio": 101,
-    "malayalam:myradio90fm": 1,
     "malayalam:njanmalayalibhakthi": 101,
     "malayalam:omrradio": 101,
     "malayalam:quranradiomalayalam": 101,
-    "malayalam:radio4u": 1,
     "malayalam:radioangelos": 101,
     "malayalam:radioayyappa": 101,
     "malayalam:radiocafe": 101,
@@ -1432,11 +1429,6 @@
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-06"
   },
-  "https://a5.asurahosting.com:7450/radio.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-09"
-  },
   "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/chunklist.m3u8": {
     "fails": 23,
     "last_reason": "playlist HTTP 404",
@@ -1516,11 +1508,6 @@
     "fails": 86,
     "last_reason": "HTTP 404, 16 bytes",
     "since": "2026-10-29"
-  },
-  "https://cast1.my-control-panel.com/proxy/myradio90fm/stream": {
-    "fails": 1,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-12-09"
   },
   "https://cast3.asurahosting.com/proxy/myfriend/stream": {
     "fails": 59,
@@ -2195,11 +2182,6 @@
   "https://radio.wavespb.com/live/e1afe27f9ccb5046/e1afe27f9ccb5046.m3u8": {
     "fails": 1,
     "last_reason": "segment HTTP 206, 143 bytes",
-    "since": "2026-12-09"
-  },
-  "https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
     "since": "2026-12-09"
   },
   "https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8": {
