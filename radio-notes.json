@@ -2,6 +2,17 @@
   "_help": "Messages shown inside the Radio Velvet app (version 2.3.5 and later), one per app start. Fields: id (unique; change it to show a note again), to (web = website app, play = Google Play app, all), times (how many times each person sees it), until (last day, yyyy-mm-dd, optional), title, text (blank line = new paragraph), button + link (optional; a link 'whatsapp:<message>' opens a WhatsApp chat with Ranjith with that message typed in), sayTimes (true adds 'This note is shown only N times').",
   "notes": [
     {
+      "id": "channel-2026-12-10",
+      "to": "all",
+      "times": 3,
+      "sayTimes": true,
+      "until": "2027-03-31",
+      "title": "Follow Radio Velvet on WhatsApp",
+      "text": "Radio Velvet now has a WhatsApp channel: new stations, the station of the week and festival specials.\n\nIt's a channel, so your phone number stays private. Only Radio Velvet posts, and you can react with emoji.",
+      "button": "Follow on WhatsApp",
+      "link": "https://whatsapp.com/channel/0029Vb9lJKUFsn0jlWhPSt3v"
+    },
+    {
       "id": "play-only-2026-12-04",
       "to": "web",
       "times": 5,
