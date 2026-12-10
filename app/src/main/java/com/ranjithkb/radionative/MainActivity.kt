@@ -958,6 +958,12 @@ fun InfoTab(languages: Int, update: Update?, onPage: (String) -> Unit = {}, onSi
                         "Radio Velvet: free radio from Kerala and around the world. https://ranjithkb.com/radio.html"), "Share Radio Velvet"))
                 } catch (e: Exception) { } }
         }
+        item {   // the Radio Velvet WhatsApp channel (his, 10 Dec 2026)
+            ActionButton(t("Follow on WhatsApp"), Icons.Outlined.Groups, Modifier.padding(top = 10.dp)) {
+                try { ctx.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW,
+                    android.net.Uri.parse("https://whatsapp.com/channel/0029Vb9lJKUFsn0jlWhPSt3v")))
+                } catch (e: Exception) { } }
+        }
         item {
             Group(t("About")) {
                 NavItem(t("What the app can do"), icon = Icons.Outlined.AutoAwesome) { about = "can" }
