@@ -42,5 +42,7 @@ elif mode == "reply":
     for rid, text in want.items():
         if have.get(rid, None) == text:
             print("already replied:", rid); continue
+        if rid not in have:   # older than the API's ~week window, or removed: Google can't find it any more
+            print("not returned by Google, skipped:", rid); continue
         rv.reply(packageName=PKG, reviewId=rid, body={"replyText": text[:350]}).execute()
         print("replied:", rid)
