@@ -18,7 +18,7 @@
   let col = null;              // current collection object
   let S = [], byId = {};       // its stations
   let cat = "all";
-  let view = "col";            // col: one language's stations | favs: favourites from every language
+  let view = "col";            // home | col: one language's stations | favs: favourites from every language | info
   let show = "all";            // all | live | down — set by the dashboard tiles
   let current = null, currentCol = null, hls = null, tryIndex = 0, failTimer = null;
 
@@ -37,7 +37,8 @@
   function initials(name) {
     const w = name.replace(/^(AIR|Radio|BBC)\s+/i, "").split(/[\s.\-–|:]+/).filter((x) => /[\p{L}\p{N}]/u.test(x));
     if (!w.length) return "♪";
-    const a = [...w[0]], b = w[1] ? [...w[1]] : [];
+    const letters = (x) => [...x].filter((ch) => /[\p{L}\p{N}]/u.test(ch));   // "(Lakshadweep)" gives L, not "("
+    const a = letters(w[0]), b = w[1] ? letters(w[1]) : [];
     return (b.length ? a[0] + b[0] : a.slice(0, 2).join("")).toUpperCase();
   }
 
@@ -524,7 +525,9 @@
     $("#favTools").hidden = v !== "favs";
     document.body.classList.toggle("fav-view", v === "favs");
     document.body.classList.toggle("info-view", v === "info");
+    document.body.classList.toggle("home-view", v === "home");
     $("#infoView").hidden = v !== "info";
+    $("#homeView").hidden = v !== "home";
     if (v !== "favs") document.body.classList.remove("fav-editing");
     renderTabs();
   }
@@ -534,6 +537,7 @@
     a.setAttribute("aria-selected", view === "col");
     f.setAttribute("aria-selected", view === "favs");
     $("#tabInfo").setAttribute("aria-selected", view === "info");
+    $("#tabHome").setAttribute("aria-selected", view === "home");
     $("#favN").textContent = favs.size;
     a.querySelector(".lang").textContent = col ? col.name : "";
   }
@@ -711,6 +715,111 @@
   $("#favEdit").onclick = () => { favEdit = !favEdit; renderFavs(); };
   $("#tabStations").onclick = () => { if (view !== "col") openCollection(col ? col.id : getDefault(), false); };
   $("#tabFavs").onclick = () => { if (view !== "favs") openFavs(true); };
+
+  // ---------------------------------------------------------- Home (like the app's Home tab; his choice "A", 10 Dec 2026)
+  // Continue listening, Top this week, Most loved, Moods & eras and New stations for one language, from the
+  // nightly station-stats.json (anonymous listening minutes, hearts, approved mood tags) and the station file.
+  let moods = null, homeMood = null;
+  const homeLang = () => (byCol[store.get("mr-home", "")] ? store.get("mr-home") : getDefault());
+  function loadMoods() {
+    if (!moods) moods = fetch("js/station-moods.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+    return moods;
+  }
+  function tagsOf(s, cId, m) {
+    const out = new Set((stats && stats.tags && stats.tags[`${cId}:${s.id}`]) || []);
+    for (const [t, re] of Object.entries(m.match || {})) { try { if (new RegExp(re, "i").test(s.name)) out.add(t); } catch { /* bad pattern */ } }
+    const c = m.categories && m.categories[s.category]; if (c) out.add(c);
+    return out;
+  }
+  const minsLabel = (m) => (m >= 120 ? `${Math.round(m / 60).toLocaleString("en-GB")} h this week` : m ? `${m} min this week` : "");
+  function homeRow(title, items, list, cId, sub) {
+    const sec = document.createElement("section"); sec.className = "hm-sec";
+    const h = document.createElement("h2"); h.className = "hm-h"; h.textContent = title; sec.append(h);
+    const row = document.createElement("div"); row.className = "hm-row";
+    items.forEach((s, i) => {
+      const b = document.createElement("button"); b.className = "hm-tile" + (isCur({ ...s, _c: cId }) ? " on" : "");
+      b.innerHTML = '<span class="hm-pic"></span><span class="hm-name"></span><span class="hm-sub"></span>';
+      b.querySelector(".hm-pic").textContent = initials(s.name);
+      if (sub === "rank") { const r = document.createElement("span"); r.className = "hm-rank"; r.textContent = i + 1; b.querySelector(".hm-pic").append(r); }
+      b.querySelector(".hm-name").textContent = s.name;
+      b.querySelector(".hm-sub").textContent = sub === "rank" ? minsLabel((stats.week || {})[`${cId}:${s.id}`] || 0)
+        : sub === "love" ? lovedLabel(hearts(`${cId}:${s.id}`)) : s.geo ? `Only plays in ${s.geo}` : "";
+      b.setAttribute("aria-label", `Play ${s.name}`);
+      b.onclick = () => play({ ...s, _c: cId }, list.map((x) => ({ ...x, _c: cId })), cId);
+      row.append(b);
+    });
+    sec.append(row);
+    return sec;
+  }
+  async function renderHome() {
+    const box = $("#homeView"); if (!box) return;
+    const cId = homeLang(), c = byCol[cId];
+    box.innerHTML = '<p class="hm-wait">Loading…</p>';
+    const [list, m] = await Promise.all([stationsOf(cId), loadMoods(), loadStats()]);
+    if (view !== "home" || homeLang() !== cId) return;
+    const live = (list || []).filter((s) => !s.hidden && !s.offline && s.streams && s.streams.length);
+    box.innerHTML = "";
+    // greeting and the language for Home
+    const top = document.createElement("div"); top.className = "hm-top";
+    const hr = new Date().getHours();
+    const hi = document.createElement("h2"); hi.className = "hm-hi";
+    hi.textContent = hr < 5 ? "Good night" : hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening";
+    const sel = document.createElement("select"); sel.className = "hm-lang"; sel.setAttribute("aria-label", "Language for Home");
+    for (const x of COLS) { const o = document.createElement("option"); o.value = x.id; o.textContent = x.name; o.selected = x.id === cId; sel.append(o); }
+    sel.onchange = () => { store.set("mr-home", sel.value); homeMood = null; renderHome(); };
+    top.append(hi, sel); box.append(top);
+    // continue listening: the last station you played, while it isn't playing
+    const last = (store.get("mr-played", []) || []).find((x) => byCol[x.c] && x.s && x.s.streams);
+    if (last && !(current && currentCol === last.c && current.id === last.s.id && !audio.paused)) {
+      const card = document.createElement("section"); card.className = "hm-cont";
+      card.innerHTML = '<span class="hm-pic"></span><span class="hm-ct"><span class="hm-k">Continue listening</span><span class="hm-cn"></span><span class="hm-cl"></span></span><button class="hm-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button>';
+      card.querySelector(".hm-pic").textContent = initials(last.s.name);
+      card.querySelector(".hm-cn").textContent = last.s.name;
+      card.querySelector(".hm-cl").textContent = byCol[last.c].name;
+      const pb = card.querySelector(".hm-play"); pb.setAttribute("aria-label", `Play ${last.s.name}`);
+      pb.onclick = () => { play({ ...last.s, _c: last.c }, [{ ...last.s, _c: last.c }], last.c); renderHome(); };
+      box.append(card);
+    }
+    if (!live.length) { const p = document.createElement("p"); p.className = "hm-wait"; p.textContent = "Couldn't load the stations. Try again in a moment."; box.append(p); return; }
+    const k = (s) => `${cId}:${s.id}`, wk = stats.week || {};
+    const heard = live.filter((s) => wk[k(s)] > 0).sort((a, b) => wk[k(b)] - wk[k(a)]).slice(0, 10);
+    if (heard.length) box.append(homeRow("Top this week", heard, heard, cId, "rank"));
+    const loved = live.filter((s) => hearts(k(s)) > 0).sort((a, b) => hearts(k(b)) - hearts(k(a))).slice(0, 10);
+    if (loved.length) box.append(homeRow("Most loved", loved, loved, cId, "love"));
+    // moods & eras: only the ones that have stations in this language
+    const tagged = live.map((s) => [s, tagsOf(s, cId, m)]);
+    const order = [...(m.eras || []), ...(m.moods || []), ...((m.styles || {})[cId] || (m.styles || {}).default || [])];
+    const have = order.filter((t, i) => order.indexOf(t) === i && tagged.some(([, ts]) => ts.has(t)));
+    if (have.length) {
+      const sec = document.createElement("section"); sec.className = "hm-sec";
+      sec.innerHTML = '<h2 class="hm-h">Moods &amp; eras</h2><div class="hm-moods"></div>';
+      const wrap = sec.querySelector(".hm-moods");
+      for (const t of have) {
+        const b = document.createElement("button"); b.className = "hm-mood"; b.textContent = t;
+        b.setAttribute("aria-pressed", homeMood === t);
+        b.onclick = () => { homeMood = homeMood === t ? null : t; renderHome(); };
+        wrap.append(b);
+      }
+      box.append(sec);
+      if (homeMood && have.includes(homeMood)) {
+        const pick = tagged.filter(([, ts]) => ts.has(homeMood)).map(([s]) => s).sort(byName).slice(0, 30);
+        box.append(homeRow(homeMood, pick, pick, cId));
+      }
+    }
+    const cut = new Date(Date.now() - 21 * 864e5).toISOString().slice(0, 10);
+    const fresh = live.filter((s) => s.added && s.added >= cut).sort((a, b) => (b.added > a.added ? 1 : -1)).slice(0, 12);
+    if (fresh.length) box.append(homeRow("New stations", fresh, fresh, cId));
+    const all = document.createElement("button"); all.className = "hm-all";
+    all.textContent = `All ${c.name} stations ›`;
+    all.onclick = () => openCollection(cId, true);
+    box.append(all);
+  }
+  function openHome() {
+    setView("home");
+    const url = new URL(location.href); url.searchParams.set("c", "home"); history.replaceState(null, "", url);
+    renderHome();
+  }
+  $("#tabHome").onclick = () => { if (view !== "home") openHome(); };
   // Info: your listening time, your account, the Android app and a few notes
   $("#tabInfo").onclick = () => {
     if (view === "info") return;
@@ -1449,11 +1558,13 @@
   // a shared link (?c=hindi) wins; otherwise open on the default language
   // a station link (?c=hindi&s=<id>) also shows that station ready to play
   const params = new URLSearchParams(location.search);
-  const want = params.get("c") || getDefault(), sid = params.get("s");
+  const want = params.get("c") || "home", sid = params.get("s");
   const startCol = (byCol[want] || (isPseudo(want) && !sid)) ? want : byCol[getDefault()] ? getDefault() : "malayalam";
+  // the page opens on Home (like the app) unless a link asks for a language, Favourites or Info
   const opening = openCollection(startCol, false);
   if (want === "favs" && !sid) opening.then(() => openFavs(false));
   if (want === "info" && !sid) opening.then(() => $("#tabInfo").click());
+  if (want === "home" && !sid) opening.then(() => openHome());
   if (sid) {
     opening.then(() => openStation(startCol, sid)).finally(() => {
       const url = new URL(location.href); url.searchParams.delete("s"); history.replaceState(null, "", url);

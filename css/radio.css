@@ -480,7 +480,7 @@ body[data-section="radio"] .sm-custom button{ height:44px; padding:0 1rem; borde
 }
 
 /* ---- Info tab (listening time, account, the app) ---- */
-.radio-tabs{ grid-template-columns:1fr 1fr 1fr; }
+.radio-tabs{ grid-template-columns:repeat(4, 1fr); }
 .radio-tabs .ii{ color:var(--accent); }
 .radio-tabs .rt[aria-selected="true"] .ii{ color:var(--paper); }
 body.info-view .radio-bar, body.info-view .recent-row, body.info-view .radio-stats, body.info-view nav.radio-chips,
@@ -778,3 +778,37 @@ body[data-rv-space="2"] .radio-card .hit{ min-height:78px; padding-top:1.2rem; p
 .bk-list li > input{ width:22px; height:22px; margin-top:.15rem; flex:none; }
 .bk-list .bk-t{ display:inline-block; font-size:.8rem; border:1px solid var(--line); border-radius:999px; padding:.05rem .55rem; margin:.15rem .2rem 0 0; }
 .bk-list .bk-g{ font-style:italic; color:var(--ink-soft); border-style:dashed; }
+
+/* ---- Home tab (his choice "A", 10 Dec 2026): rows of station tiles, like the app */
+body.home-view .radio-bar, body.home-view .recent-row, body.home-view .radio-stats, body.home-view nav.radio-chips,
+body.home-view .diamond-rule, body.home-view .col-head, body.home-view .radio-count, body.home-view .radio-grid,
+body.home-view .radio-empty, body.home-view .fav-tools{ display:none; }
+section.home-view{ margin-top:1.6rem; display:flex; flex-direction:column; gap:1.7rem; }
+section.home-view[hidden]{ display:none; }
+.hm-wait{ color:var(--ink-soft); font-style:italic; }
+.hm-top{ display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+.hm-hi{ margin:0; font-family:var(--f-display); font-weight:600; font-size:1.7rem; }
+body[data-section="radio"] .hm-lang{ min-height:44px; padding:0 .9rem; border:1px solid var(--ink); background:var(--paper); color:var(--ink); font:500 .95rem var(--f-display); }
+.hm-cont{ display:flex; align-items:center; gap:.9rem; padding:1rem; background:var(--accent); color:var(--paper); }
+.hm-cont .hm-pic{ width:54px; height:54px; flex:none; display:grid; place-items:center; background:var(--paper); color:var(--accent); font:700 1.1rem var(--f-display); }
+.hm-ct{ display:flex; flex-direction:column; min-width:0; flex:1; }
+.hm-k{ font:500 .62rem var(--f-mono); letter-spacing:.14em; text-transform:uppercase; opacity:.85; }
+.hm-cn{ font:600 1.1rem var(--f-display); margin-top:.15rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.hm-cl{ font-style:italic; font-size:.9rem; opacity:.85; }
+body[data-section="radio"] .hm-play{ width:50px; height:50px; flex:none; border-radius:50%; border:1.5px solid var(--paper); display:grid; place-items:center; color:var(--paper); }
+.hm-play svg{ width:18px; height:18px; fill:currentColor; }
+.hm-h{ margin:0 0 .65rem; font:600 .76rem var(--f-mono); letter-spacing:.14em; text-transform:uppercase; color:var(--accent); }
+.hm-row{ display:flex; gap:.75rem; overflow-x:auto; scroll-snap-type:x proximity; scrollbar-width:none; padding-bottom:2px; }
+.hm-row::-webkit-scrollbar{ display:none; }
+body[data-section="radio"] .hm-tile{ width:112px; flex:none; display:flex; flex-direction:column; align-items:flex-start; text-align:left; scroll-snap-align:start; }
+.hm-tile .hm-pic{ position:relative; width:112px; height:112px; display:grid; place-items:center; background:var(--accent-soft); color:var(--accent); font:700 1.6rem var(--f-display); }
+.hm-tile.on .hm-pic{ outline:3px solid var(--accent); outline-offset:-3px; }
+.hm-rank{ position:absolute; top:0; left:0; padding:.15rem .45rem; background:var(--ink); color:var(--paper); font:600 .72rem var(--f-mono); }
+.hm-name{ font:600 .92rem/1.25 var(--f-display); margin-top:.45rem; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.hm-sub{ font:400 .74rem var(--f-mono); color:var(--ink-soft); margin-top:.1rem; }
+.hm-sub:empty{ display:none; }
+.hm-moods{ display:flex; flex-wrap:wrap; gap:.5rem; }
+body[data-section="radio"] .hm-mood{ min-height:44px; padding:0 1rem; border:1px solid var(--ink); font:500 .92rem var(--f-display); color:var(--ink); }
+body[data-section="radio"] .hm-mood[aria-pressed="true"]{ background:var(--ink); color:var(--paper); }
+body[data-section="radio"] .hm-all{ align-self:flex-start; min-height:44px; font:400 1rem var(--f-body); color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
+@media (hover:hover){ body[data-section="radio"] .hm-tile:hover .hm-pic{ background:var(--accent); color:var(--paper); } }

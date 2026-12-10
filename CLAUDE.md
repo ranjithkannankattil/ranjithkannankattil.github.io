@@ -55,6 +55,7 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
 - ~6,500 stations in 70+ languages, one file per collection in `js/stations/`, list of collections in
   `js/collections.js`. Favourites are stored as `"<collection>:<station id>"` in `mr-favs2`, in his
   chosen order, and synced to Firestore when signed in (`js/radio-sync.js`).
+- **Home tab** (website, his choice "A" of the mock-ups, 10 Dec 2026): the page opens on Home (`?c=home`; a link with ?c=<language>, favs or info still opens that). `renderHome()` in radio.js: language picker (`mr-home`, else the default language), Continue listening (last of `mr-played`), Top this week (station-stats `week`), Most loved (`hearts`), Moods & eras (approved `tags` + `station-moods.json` name patterns/categories; tapping one shows its stations), New stations (`added` in the last 21 days). Square letter tiles, no logos (the logo file is for Android Auto only).
 - **Most heard / Top rated**: the page and the app add anonymous minutes per station per day to Firestore
   `listens/<day>/s/<collection:station>`; every night `station-stats.yml` runs `scripts/build_station_stats.py` (no Claude)
   and writes `js/station-stats.json` (this week's minutes, star averages). Both read that file; `sw.js` never caches it.
