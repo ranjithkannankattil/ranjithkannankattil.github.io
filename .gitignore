@@ -2,3 +2,4 @@ build/
 .gradle/
 *.keystore
 local.properties
+graphify-out/
