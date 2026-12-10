@@ -189,7 +189,6 @@
     "malayalam:radiomallu": 103,
     "malayalam:radiomangalam": 103,
     "malayalam:radionellika": 103,
-    "malayalam:radioneythal": 1,
     "malayalam:radioutsav": 70,
     "malayalam:radiovatakara": 103,
     "malayalam:ragamradio": 103,
@@ -2226,11 +2225,6 @@
     "fails": 4,
     "last_reason": "HTTP 502 error page",
     "since": "2026-12-08"
-  },
-  "https://s2.myradiostream.com/5538/listen.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 401 error page",
-    "since": "2026-12-10"
   },
   "https://s5.radioforge.com:7908/live?n=77357": {
     "fails": 1,
