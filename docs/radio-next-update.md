@@ -12,7 +12,7 @@
     phone's locale/timezone, never location); decide before building. Mock-ups first.
 - No user-written text anywhere (keeps Google Play's user-content rules and moderation off his plate).
 
-## Station count wording (his note, 8 Dec 2026: "to be updated in future")
+## Station count wording (his note, 8 Dec 2026) — website DONE 10 Dec 2026 (6,500+); still to do: app Info text and Play description
 After the ~200 All India Radio stations (8 Dec 2026) the list is about **6,500 stations in 73 lists** (shown, not hidden).
 The old figures still appear in: `index.html` ("5,000 stations", "70 languages"), `radio.html` (twice "70 languages"),
 `radio-faq.json` ("70 languages"), `js/nav.js` ("70+ languages"), the app's Info text (`MainActivity.kt` "70+ languages")

@@ -52,7 +52,7 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   after the name; the app shows it and offers a "TV channels" kind in its filter from 2.10. Mark new TV audio streams the same way.
 - `"keep": true` = he confirmed the station plays; the stream checks never mark it offline or hidden (Utsav Live Radio,
   whose only link is http). Stations with only http links play in the app (cleartext allowed) but are left off the https website.
-- ~5,300 stations in 70+ languages, one file per collection in `js/stations/`, list of collections in
+- ~6,500 stations in 70+ languages, one file per collection in `js/stations/`, list of collections in
   `js/collections.js`. Favourites are stored as `"<collection>:<station id>"` in `mr-favs2`, in his
   chosen order, and synced to Firestore when signed in (`js/radio-sync.js`).
 - **Most heard / Top rated**: the page and the app add anonymous minutes per station per day to Firestore
@@ -134,8 +134,8 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   station list never blank on a weak signal, no flash on language change, album art when casting, R8 shrinking. Google Play
   only: no APK any more (releases now tagged `radio-velvet-v…` so old APK apps don't offer a broken download; they get an
   in-app note pointing to Play). The uploader (play-uploader) may release to **production** since 4 Dec 2026, so every push to
-  `radio-native` now goes to production too (`PLAY_PRODUCTION=1`). **When 2.10 is approved**: merge branch `radio-web-2.10`
-  into main (Radio page without ratings, Most loved, FAQ updated).
+  `radio-native` now goes to production too (`PLAY_PRODUCTION=1`). 2.10.4 approved 10 Dec 2026; `radio-web-2.10` merged into main
+  the same day (Radio page without ratings, Most loved, FAQ updated).
 - **"Latest" GitHub release must stay `radio-app-v2.9.0`** (fixed 5 Dec 2026): downloaded apps 2.0–2.8 fetch
   `releases/latest/download/Radio.apk`; 2.9.0 then shows them the move-to-Play note. Play releases are created with
   `--latest=false` (build-native.yml, on radio-native-dev until the next release); "Mark a release as latest" workflow resets it.
