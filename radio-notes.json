@@ -2,17 +2,6 @@
   "_help": "Messages shown inside the Radio Velvet app (version 2.3.5 and later), one per app start. Fields: id (unique; change it to show a note again), to (web = website app, play = Google Play app, all), times (how many times each person sees it), until (last day, yyyy-mm-dd, optional), title, text (blank line = new paragraph), button + link (optional; a link 'whatsapp:<message>' opens a WhatsApp chat with Ranjith with that message typed in), sayTimes (true adds 'This note is shown only N times').",
   "notes": [
     {
-      "id": "community-2026-12-10",
-      "to": "all",
-      "times": 3,
-      "sayTimes": true,
-      "until": "2027-03-31",
-      "title": "Join the Radio Velvet community",
-      "text": "Radio Velvet now has a WhatsApp community: news about new stations, the station of the week, and groups to chat with other listeners.\n\nBe kind; no ads or forwards.",
-      "button": "Join on WhatsApp",
-      "link": "https://chat.whatsapp.com/CsTHTUSNooJLO0Bk5ojOXM"
-    },
-    {
       "id": "play-only-2026-12-04",
       "to": "web",
       "times": 5,
