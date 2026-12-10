@@ -816,11 +816,11 @@ class ScreensTest {
         rule.onAllNodesWithContentDescription("Rate 5 out of 5").assertCountEquals(0)
     }
 
-    // ---- Promo pictures for his Malayalam post about 2.10 (10 Dec 2026): the app in Malayalam, "Alliyilam Poovo" playing,
+    // ---- Promo pictures for his post about 2.10 (10 Dec 2026): the app in English (his choice), "Alliyilam Poovo" playing,
     // no Radio Mango anywhere. Phone frame as the Play pictures (1080 × 2160).
     private fun promoShot(name: String, dark: Boolean = false, look: String = "std", viz: String = "off", animated: Boolean = false,
                           body: @Composable () -> Unit) {
-        promo = true; Lang.code = "ml"; PlayerHint.gotIt(rule.activity)
+        promo = true; Lang.code = "en"; PlayerHint.gotIt(rule.activity)
         try { shot("promo-$name", dark, look = look, viz = viz, animated = animated, content = body) } finally { Lang.code = "en" }
     }
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo01() = promoShot("01-home") { homeWith(true) }
@@ -832,7 +832,7 @@ class ScreensTest {
         SimpleHome(now(true).apply { id = "st|" + sts[0].key }, null, sts.take(4), { _, _ -> }, {}, {}) }
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo07() {
         OwnStations.list(rule.activity).forEach { OwnStations.remove(rule.activity, it.id) }
-        OwnStations.add(rule.activity, "എന്റെ നാട്ടിലെ റേഡിയോ", "https://stream.example.org/live.mp3")
+        OwnStations.add(rule.activity, "My Village Radio", "https://stream.example.org/live.mp3")
         promoShot("07-own-station") { OwnStationsScreen({}) {} } }
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo08() = promoShot("08-home-dark", dark = true) { homeWith(true) }
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo09() = promoShot("09-valve-dark", dark = true, look = "valve", animated = true) { Player(true) }
