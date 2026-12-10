@@ -331,16 +331,16 @@
    "id": "most-heard-top-rated",
    "section": "Finding stations",
    "en": {
-    "q": "What are Most heard and Top rated?",
-    "a": "Most heard puts first the stations people have listened to most since Radio Velvet started counting. Top rated uses the stars listeners give. Both are worked out every night from anonymous totals; nothing about you is counted."
+    "q": "What are Most heard and Most loved?",
+    "a": "Most heard puts first the stations people have listened to most since Radio Velvet started counting. Most loved puts first the stations that are in the most listeners' favourites. Both are worked out every night from anonymous totals; nothing about you is counted."
    },
    "ml": {
-    "q": "'കൂടുതൽ കേട്ടത്', 'മികച്ച റേറ്റിങ്' എന്നിവ എന്താണ്?",
-    "a": "Radio Velvet എണ്ണാൻ തുടങ്ങിയത് മുതൽ ആളുകൾ ഏറ്റവും കൂടുതൽ കേട്ട നിലയങ്ങൾ 'കൂടുതൽ കേട്ടത്' ആദ്യം കാണിക്കും. 'മികച്ച റേറ്റിങ്' കേൾവിക്കാർ നൽകുന്ന നക്ഷത്രങ്ങൾ ഉപയോഗിക്കുന്നു. രണ്ടും എല്ലാ രാത്രിയും പേരില്ലാത്ത ആകെക്കണക്കുകളിൽ നിന്ന് കണക്കാക്കുന്നു; നിങ്ങളെക്കുറിച്ച് ഒന്നും എണ്ണുന്നില്ല."
+    "q": "'കൂടുതൽ കേട്ടത്', 'ഏറ്റവും ഇഷ്ടപ്പെട്ടവ' എന്നിവ എന്താണ്?",
+    "a": "Radio Velvet എണ്ണാൻ തുടങ്ങിയത് മുതൽ ആളുകൾ ഏറ്റവും കൂടുതൽ കേട്ട നിലയങ്ങൾ 'കൂടുതൽ കേട്ടത്' ആദ്യം കാണിക്കും. ഏറ്റവും കൂടുതൽ പേരുടെ പ്രിയപ്പെട്ടവയിലുള്ള നിലയങ്ങൾ 'ഏറ്റവും ഇഷ്ടപ്പെട്ടവ' ആദ്യം കാണിക്കും. രണ്ടും എല്ലാ രാത്രിയും പേരില്ലാത്ത ആകെക്കണക്കുകളിൽ നിന്ന് കണക്കാക്കുന്നു; നിങ്ങളെക്കുറിച്ച് ഒന്നും എണ്ണുന്നില്ല."
    },
    "hi": {
-    "q": "'सबसे ज़्यादा सुने' और 'सबसे अच्छी रेटिंग' क्या हैं?",
-    "a": "'सबसे ज़्यादा सुने' उन स्टेशनों को पहले रखता है जिन्हें Radio Velvet के गिनती शुरू करने के बाद से लोगों ने सबसे ज़्यादा सुना। 'सबसे अच्छी रेटिंग' श्रोताओं के दिए तारों से बनती है। दोनों हर रात बेनाम कुल आँकड़ों से निकाले जाते हैं; आपके बारे में कुछ नहीं गिना जाता।"
+    "q": "'सबसे ज़्यादा सुने' और 'सबसे पसंदीदा' क्या हैं?",
+    "a": "'सबसे ज़्यादा सुने' उन स्टेशनों को पहले रखता है जिन्हें Radio Velvet के गिनती शुरू करने के बाद से लोगों ने सबसे ज़्यादा सुना। 'सबसे पसंदीदा' उन स्टेशनों को पहले रखता है जो सबसे ज़्यादा श्रोताओं की पसंदीदा सूची में हैं। दोनों हर रात बेनाम कुल आँकड़ों से निकाले जाते हैं; आपके बारे में कुछ नहीं गिना जाता।"
    }
   },
   {
@@ -700,7 +700,7 @@
    "section": "Favourites and account",
    "en": {
     "q": "What is stored when I sign in?",
-    "a": "Your favourites list, your default language, the stars you give stations and your own listening time (so it adds up across your phones). Only you can see it."
+    "a": "Your favourites list, your default language and your own listening time (so it adds up across your phones). Only you can see it."
    },
    "ml": {
     "q": "സൈൻ ഇൻ ചെയ്യുമ്പോൾ എന്തൊക്കെ സൂക്ഷിക്കും?",
