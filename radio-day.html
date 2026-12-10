@@ -35,7 +35,7 @@ document.getElementById('share').onclick = async () => {
   const img = document.getElementById('poster').src;
   const text = '11 December, a day in Indian music. Listen free on Radio Velvet: https://ranjithkb.com/radio.html';
   try {
-    const blob = await (await fetch(img, { mode: 'cors' })).blob();
+    const blob = await (await fetch(img + '?share=1', { mode: 'cors', cache: 'no-store' })).blob();
     const file = new File([blob], 'radio-velvet-11-december.png', { type: 'image/png' });
     if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], text }); return; }
   } catch (e) { if (e && e.name === 'AbortError') return; }
