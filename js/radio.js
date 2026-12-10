@@ -943,7 +943,7 @@
   }
   window.RadioApp.share = () => current && shareStation(current, currentCol);
   window.RadioApp.now = () => current && { key: `${currentCol}:${current.id}`, name: current.name };
-  { const strip = $("#raStrip"); if (strip) strip.onclick = (e) => { e.preventDefault(); $("#tabInfo").click(); }; }
+  // the "Get it" strip at the top goes straight to Google Play (his report, 10 Dec 2026: it only opened Info)
   window.RadioApp.openStation = openStation;
 
   // ---------------------------------------------------------- player
