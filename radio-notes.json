@@ -2,6 +2,16 @@
   "_help": "Messages shown inside the Radio Velvet app (version 2.3.5 and later), one per app start. Fields: id (unique; change it to show a note again), to (web = website app, play = Google Play app, all), times (how many times each person sees it), until (last day, yyyy-mm-dd, optional), title, text (blank line = new paragraph), button + link (optional; a link 'whatsapp:<message>' opens a WhatsApp chat with Ranjith with that message typed in), sayTimes (true adds 'This note is shown only N times').",
   "notes": [
     {
+      "id": "day-2026-12-11",
+      "to": "all",
+      "times": 2,
+      "until": "2026-12-11",
+      "title": "11 December: a day in Indian music",
+      "text": "On 11 December we remember Subramania Bharati, born on this day in 1882, and Pandit Ravi Shankar, who left us on this day in 2012.\n\nShare the poster as your WhatsApp status.",
+      "button": "See and share the poster",
+      "link": "https://ranjithkb.com/radio-day.html"
+    },
+    {
       "id": "channel-2026-12-10",
       "to": "all",
       "times": 3,
