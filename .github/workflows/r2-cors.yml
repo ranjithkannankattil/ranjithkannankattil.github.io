@@ -1,0 +1,21 @@
+name: R2 CORS (one-off)
+# Lets pages on ranjithkb.com fetch images from media.ranjithkb.com (e.g. the Radio poster's Share button).
+# Run once by hand, then this file is removed.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cors:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set and show the CORS rule on ranjithkb-media
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+        run: |
+          echo '{"CORSRules":[{"AllowedOrigins":["https://ranjithkb.com","https://www.ranjithkb.com"],"AllowedMethods":["GET","HEAD"],"AllowedHeaders":["*"],"MaxAgeSeconds":86400}]}' > cors.json
+          aws s3api put-bucket-cors --bucket ranjithkb-media --cors-configuration file://cors.json --endpoint-url "$R2"
+          aws s3api get-bucket-cors --bucket ranjithkb-media --endpoint-url "$R2"
