@@ -37,7 +37,7 @@ def _updated():
 
 
 UPDATED = _updated()
-NAV_V = "24"
+NAV_V = "25"
 
 GROUPS = [
     ("m1", "M1", "Papers & money"),
@@ -117,7 +117,18 @@ FONTS = ("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;70
 esc = html.escape
 
 
-def head(title, desc, canonical, root):
+def card_url(key):
+    """Link-preview picture for a page: a section card drawn by scripts/build_cards.py (a city without
+    its own card there uses the Expat Life Saver one)."""
+    import build_cards
+    try:
+        name = build_cards.section_card_name(key)
+    except KeyError:
+        name = build_cards.section_card_name("expat")
+    return f"https://media.ranjithkb.com/sections/{name}"
+
+
+def head(title, desc, canonical, root, card="expat"):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -131,7 +142,10 @@ def head(title, desc, canonical, root):
 <meta property="og:title" content="{esc(title)} — Ranjith Kannankattil">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="https://ranjithkb.com/{canonical}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{card_url(card)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="icon" href="/assets/icons/site-32.png?v=3" sizes="32x32">
 <link rel="icon" href="/assets/icons/site.svg?v=3" type="image/svg+xml">
@@ -142,7 +156,7 @@ def head(title, desc, canonical, root):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="{FONTS}" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="{FONTS}"></noscript>
-<link rel="stylesheet" href="{root}css/style.css?v=17">
+<link rel="stylesheet" href="{root}css/style.css?v=19">
 <link rel="stylesheet" href="{root}css/expat.css?v={CSS_V}">
 </head>
 <body data-section="expat">
@@ -386,7 +400,7 @@ def build_topic(city, i):
     pager += (f'<a class="next" href="{next_t[0]}.html"><span>Next →</span><b>{esc(next_t[2])}</b></a>'
               if next_t else '<span></span>')
     pager += "</nav>"
-    page = head(f"{title} · Milan", blurb, f"expat/{city}/{tid}.html", "../../")
+    page = head(f"{title} · Milan", blurb, f"expat/{city}/{tid}.html", "../../", city)
     page += f"""  <div class="ex-bar">
     <nav class="ex-crumb" aria-label="Breadcrumb"><a href="../">Expat Life Saver</a><span>/</span><a href="./">Milan</a><span>/</span><em>{esc(short)}</em></nav>
     {topic_menu(tid)}
@@ -422,7 +436,7 @@ def build_city_hub(city, cname, sub, blurb):
             k = esc((title + " " + tblurb + " " + keys).lower())
             items.append(f'<a class="ex-card" href="{tid}.html" data-k="{k}"><b>{esc(title)}</b><span>{esc(tblurb)}</span></a>')
         cards.append(f'<section class="ex-group g{gid[1]}"><h2>{bullet(gid)}{esc(gname)}</h2><div class="ex-cards">{"".join(items)}</div></section>')
-    page = head(f"Living in {cname}", f"Expat guide to {cname}: {blurb}", f"expat/{city}/", "../../")
+    page = head(f"Living in {cname}", f"Expat guide to {cname}: {blurb}", f"expat/{city}/", "../../", city)
     page += f"""  <div class="ex-bar">
     <nav class="ex-crumb" aria-label="Breadcrumb"><a href="../">Expat Life Saver</a><span>/</span><em>{esc(cname)}</em></nav>
   </div>
@@ -463,7 +477,7 @@ def build_city_hub(city, cname, sub, blurb):
 
 def build_sources(city, cname):
     body = (SRC / city / "sources.html").read_text()
-    page = head(f"Sources · {cname}", f"Sources used for the {cname} expat guide.", f"expat/{city}/sources.html", "../../")
+    page = head(f"Sources · {cname}", f"Sources used for the {cname} expat guide.", f"expat/{city}/sources.html", "../../", city)
     page += f"""  <div class="ex-bar">
     <nav class="ex-crumb" aria-label="Breadcrumb"><a href="../">Expat Life Saver</a><span>/</span><a href="./">{esc(cname)}</a><span>/</span><em>Sources</em></nav>
     {topic_menu(None)}

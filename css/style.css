@@ -215,6 +215,14 @@ footer .diamond-mark{ color:var(--accent-text, var(--accent)); margin:0 .5rem; }
   text-transform:uppercase;
   border-bottom:1px solid currentColor;
 }
+/* the whole card is the tap target for its one link (the small "Read →" alone is too small for a thumb) */
+.practice:not(.workbench){ position:relative; cursor:pointer; }
+.practice:not(.workbench) > a:last-child::after{ content:""; position:absolute; inset:0; }
+.practice:not(.workbench) > a:last-child:focus-visible{ outline:none; }
+.practice:not(.workbench):has(> a:last-child:focus-visible){ outline:2px solid var(--accent-text, var(--accent)); outline-offset:-2px; }
+/* footer and "all tools" links: a taller tap area, same look */
+.foot-r a, footer .cheart a, .cheart-note a, .practice.workbench .wb-all{ padding-block:.75rem; }
+.foot-r a, .practice.workbench .wb-all{ margin-block:-.75rem; }
 @media (max-width:900px){
   .practice-grid{ grid-template-columns:1fr 1fr; }
 }
