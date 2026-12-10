@@ -746,7 +746,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -1700,9 +1700,7 @@ window.STATIONS = [
       "https://stream.lazaradio.com/live.mp3"
     ],
     "added": "2026-12-03",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "magyar-vandor-radio",
@@ -1725,7 +1723,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -1753,4 +1751,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

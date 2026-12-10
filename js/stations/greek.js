@@ -725,7 +725,9 @@ window.STATIONS = [
       "https://fresh.vanillaradio.com:8028/live"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "1st-greek-folk-flac-radio",
@@ -1077,9 +1079,7 @@ window.STATIONS = [
       "https://laikinota.gr/laikinota"
     ],
     "added": "2026-10-30",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "blue-space-107-2-fm-athens",
@@ -1358,7 +1358,10 @@ window.STATIONS = [
     "streams": [
       "https://s15.myradiostream.com/:13980/listen.mp3"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "ert-pirgos-102-4",
@@ -1677,7 +1680,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1753,4 +1756,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

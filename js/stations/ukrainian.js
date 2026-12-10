@@ -206,8 +206,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "24-breaking-live",
@@ -481,11 +480,13 @@ window.STATIONS = [
     "name": "Lounge FM",
     "category": "music",
     "streams": [
+      "https://cast.mediaonline.net.ua/chillout320",
       "https://cast.mediaonline.net.ua/loungefm320"
     ],
     "added": "2026-10-22",
     "br": [
-      320
+      320,
+      0
     ]
   },
   {
@@ -1768,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

@@ -104,7 +104,6 @@ window.STATIONS = [
     "streams": [
       "https://live.radioanisoara.ro:8080/stream"
     ],
-    "offline": true,
     "hidden": true
   },
   {
@@ -539,7 +538,10 @@ window.STATIONS = [
     "streams": [
       "https://asculta.muzicaok.de:8002/stream"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-liberty-muzica-romaneasca-bucurest",
@@ -902,7 +904,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radioplai.md/live"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-ai-nostri",
@@ -1615,10 +1620,7 @@ window.STATIONS = [
     "streams": [
       "https://radioendirect.net/stream/125928"
     ],
-    "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "radio-balkan-romania",
@@ -1753,4 +1755,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

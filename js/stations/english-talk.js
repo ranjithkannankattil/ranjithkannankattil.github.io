@@ -567,7 +567,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       48,
-      0
+      48
     ]
   },
   {
@@ -904,7 +904,10 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net:80/VOB929"
     ],
     "added": "2026-10-29",
-    "where": "Barbados"
+    "where": "Barbados",
+    "br": [
+      48
+    ]
   },
   {
     "id": "dublin-s-98fm",
@@ -1592,10 +1595,7 @@ window.STATIONS = [
       "https://stream.perspektiveausland.app/listen/fumba_town_radio/radio.mp3"
     ],
     "added": "2026-11-07",
-    "where": "United Republic Of Tanzania",
-    "br": [
-      128
-    ]
+    "where": "United Republic Of Tanzania"
   },
   {
     "id": "radio-tambrin-92-7-scarborough",
@@ -1605,7 +1605,10 @@ window.STATIONS = [
       "https://ice42.securenetsystems.net/TAMBRIN"
     ],
     "added": "2026-11-07",
-    "where": "Trinidad And Tobago"
+    "where": "Trinidad And Tobago",
+    "br": [
+      32
+    ]
   },
   {
     "id": "ghana-waves-radio",
@@ -1871,4 +1874,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

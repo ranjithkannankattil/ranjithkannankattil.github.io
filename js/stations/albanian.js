@@ -272,9 +272,7 @@ window.STATIONS = [
     "streams": [
       "https://play.primeradio.al/primeshqip"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radio-pendimi-live-kanali-1",
@@ -414,8 +412,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://onair.pulsefm.cloud/listen/pulsefm/pulsefm"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-ngjallja",
@@ -596,10 +593,7 @@ window.STATIONS = [
     "streams": [
       "https://play.4plusmedia.tv/radio.mp3"
     ],
-    "added": "2026-10-24",
-    "br": [
-      192
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "lefutur-radio",
@@ -878,4 +872,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

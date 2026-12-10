@@ -53,9 +53,7 @@ window.STATIONS = [
     "streams": [
       "https://centova.radioservers.biz/proxy/eastfmc1/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "my-radio-580-edmonton",
@@ -65,7 +63,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      69
+      74
     ]
   },
   {
@@ -96,6 +94,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice9.securenetsystems.net/CIRVFM"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -126,6 +127,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice24.securenetsystems.net/CKYE"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -134,6 +138,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -208,6 +215,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice66.securenetsystems.net/CIRF"
+    ],
+    "br": [
+      48
     ]
   },
   {
@@ -322,7 +332,10 @@ window.STATIONS = [
     "streams": [
       "https://ice24.securenetsystems.net/CKYE?playSessionID=FEC6C3A5-AAAF-839F-F4F9CC684849AEA6"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      32
+    ]
   },
   {
     "id": "live-gurbani-sri-darbar-sahib-sgpc",
@@ -466,4 +479,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

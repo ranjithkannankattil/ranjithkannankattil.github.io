@@ -366,6 +366,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://tx-2.retro-radio.dk/TX-2"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -467,9 +470,7 @@ window.STATIONS = [
       "https://sc.dansbandsradio.se/dbr64.aac"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "globus-guld-jul",
@@ -720,7 +721,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -756,7 +757,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -768,7 +769,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -900,7 +901,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -936,7 +937,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1020,7 +1021,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1089,7 +1090,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1197,7 +1198,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1209,7 +1210,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1221,7 +1222,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1233,7 +1234,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1255,7 +1256,10 @@ window.STATIONS = [
     "streams": [
       "https://usa2.fastcast4u.com/proxy/rolars00?mp=%2F1"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-kolding",
@@ -1264,7 +1268,10 @@ window.STATIONS = [
     "streams": [
       "https://s4.radio.co/sf3f766dec/listen"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      192
+    ]
   },
   {
     "id": "valentines-radio",
@@ -1273,7 +1280,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/RP18_premium_96.aac"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      95
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

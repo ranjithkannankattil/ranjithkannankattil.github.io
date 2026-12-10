@@ -112,7 +112,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      94
+      93
     ]
   },
   {
@@ -212,7 +212,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/464360d5ed44082b/464360d5ed44082b.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-tawang-arunachal",
@@ -221,8 +222,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/0ab7e5a9701ec9e2/0ab7e5a9701ec9e2.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-tezu-arunachal",
@@ -339,7 +339,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/0b169b8c30f2f151/0b169b8c30f2f151.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-bhuj-gujarati",
@@ -465,8 +466,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8469b942291df38f/8469b942291df38f.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-dhule-marathi",
@@ -511,8 +511,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/810a1db2ef684745/810a1db2ef684745.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-dharashiv-marathi",
@@ -584,7 +583,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/6878cc031c86befd/6878cc031c86befd.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-solapur-marathi",
@@ -611,7 +611,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/1b5f328e785c8cf2/1b5f328e785c8cf2.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-imphal-sangai-manipur",
@@ -746,7 +747,10 @@ window.STATIONS = [
     "streams": [
       "https://mangalorekonkansfm.com/konkanihymns"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      192
+    ]
   },
   {
     "id": "mangalore-konkans-fm-konkani-songs",
@@ -755,7 +759,10 @@ window.STATIONS = [
     "streams": [
       "https://mangalorekonkansfm.com/konkani"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

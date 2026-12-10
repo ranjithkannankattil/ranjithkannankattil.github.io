@@ -516,7 +516,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/la-1ere/mp3_128"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "chante-france",
@@ -675,7 +678,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/rsj/mp3_128"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      128
+    ]
   },
   {
     "id": "algerie-internationale",
@@ -732,7 +738,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/couleur3/aacp_96"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      96
+    ]
   },
   {
     "id": "nostalgie-best-of-70-80-90",
@@ -1242,7 +1251,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/srgssr/rsc_de/aac/96"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-contact",
@@ -1373,7 +1385,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1760,4 +1772,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

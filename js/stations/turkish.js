@@ -64,8 +64,8 @@ window.STATIONS = [
       "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
     ],
     "br": [
-      64,
-      64
+      63,
+      63
     ]
   },
   {
@@ -161,7 +161,7 @@ window.STATIONS = [
       "https://trt.radyotvonline.net/trthaber"
     ],
     "br": [
-      130
+      129
     ]
   },
   {
@@ -403,6 +403,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://my.radiolize.com/radio/8000/radio.mp3"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -493,8 +496,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "power-dance",
@@ -637,8 +639,7 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radyo-mezopotamya",
@@ -674,8 +675,7 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "dinamo-fm-legacy",
@@ -1015,7 +1015,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1062,9 +1062,7 @@ window.STATIONS = [
       "https://radyo.yayindakiler.com:4078/stream"
     ],
     "added": "2026-10-31",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "metropol-fm-berlin",
@@ -1246,8 +1244,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "bestefm",
@@ -1337,8 +1334,7 @@ window.STATIONS = [
     "added": "2026-11-04",
     "br": [
       106
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "gonul-fm-97-3",
@@ -1749,4 +1745,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

@@ -53,9 +53,7 @@ window.STATIONS = [
     "streams": [
       "https://radio4.pro-fhi.net/live/RadioMotoButemboBeni?1712401009868"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "juja-fm",
@@ -239,9 +237,7 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -836,10 +832,7 @@ window.STATIONS = [
     "streams": [
       "https://radios.solumedia.com/6432/stream"
     ],
-    "added": "2026-12-07",
-    "br": [
-      32
-    ]
+    "added": "2026-12-07"
   },
   {
     "id": "jambo-fm",
@@ -909,7 +902,9 @@ window.STATIONS = [
       "https://listen.openstream.co/5234/audio"
     ],
     "added": "2026-12-08",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "boona-fm",
@@ -919,9 +914,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/ndi9k9r4lp9uv"
     ],
     "added": "2026-12-08",
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "sulwe-fm",
@@ -966,7 +959,10 @@ window.STATIONS = [
     "streams": [
       "https://egesafm-atunwadigital.streamguys1.com/egesafm"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      66
+    ]
   },
   {
     "id": "radio-ngoma-90-7-fm",
@@ -975,7 +971,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/rb5umr1wu38uv"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
   },
   {
     "id": "innerman-fm-107-5",
@@ -984,7 +983,37 @@ window.STATIONS = [
     "streams": [
       "https://dc4.serverse.com/proxy/aqzyrakq/stream"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "uptown-radio",
+    "name": "Uptown Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/uf424zqfuuhvv"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "id": "mba-radio",
+    "name": "MBA Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/3k686ry0xwzuv"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "id": "mugambo-wa-mugikuyu-fm",
+    "name": "Mugambo Wa Mugikuyu FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/47e5brvztfeuv"
+    ],
+    "added": "2026-12-10"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

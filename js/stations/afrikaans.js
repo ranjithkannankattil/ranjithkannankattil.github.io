@@ -62,9 +62,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://c42.radioboss.fm:8073/stream"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -540,4 +537,4 @@ window.STATIONS = [
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

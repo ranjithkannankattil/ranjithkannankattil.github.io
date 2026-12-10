@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      192,
+      191,
       128
     ]
   },
@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      192
+      191
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      192
+      191
     ]
   },
   {
@@ -361,7 +361,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -393,9 +393,7 @@ window.STATIONS = [
     "streams": [
       "https://sc.dansbandsradio.se/dbr64.aac"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "nrk-folkemusikk",
@@ -1013,7 +1011,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-07",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1143,7 +1141,10 @@ window.STATIONS = [
     "streams": [
       "https://lyd.radioene.no/gdal.mp3"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
   },
   {
     "id": "p7-kristen-riksradio",
@@ -1152,7 +1153,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.p7.no/radio/8020/kristen_riksradio?1616927958="
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-toten",
@@ -1161,7 +1165,37 @@ window.STATIONS = [
     "streams": [
       "https://lyd.radioene.no/radiototen-mp3"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radiosignal",
+    "name": "RadioSignal",
+    "category": "music",
+    "streams": [
+      "https://streamer.radio.co/sd0ae56707/listen"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "id": "radio-vinyl",
+    "name": "Radio Vinyl",
+    "category": "music",
+    "streams": [
+      "https://live-bauerno.sharp-stream.com/vinyl_no_mp3"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "id": "scansat",
+    "name": "ScanSat",
+    "category": "music",
+    "streams": [
+      "https://stream.scansat.no/scansat_hq"
+    ],
+    "added": "2026-12-10"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

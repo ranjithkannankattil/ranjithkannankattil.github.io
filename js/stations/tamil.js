@@ -301,9 +301,7 @@ window.STATIONS = [
     "streams": [
       "https://centova.radioservers.biz/proxy/eastfmc1/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "air-puducherry-fm",
@@ -804,7 +802,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      79
     ]
   },
   {
@@ -1172,10 +1170,7 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f"
     ],
-    "added": "2026-11-01",
-    "br": [
-      48
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "kannadasan-radio",
@@ -1184,10 +1179,7 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/kavi?station=kaviyarasarradio"
     ],
-    "added": "2026-11-01",
-    "br": [
-      48
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "isaiyaruvi-fm",
@@ -1849,4 +1841,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

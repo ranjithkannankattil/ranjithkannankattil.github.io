@@ -27,9 +27,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream-ssl.arenastreaming.com:8000/jakarta"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -153,6 +150,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streaming.classynetradio.com:8000/classySD"
+    ],
+    "br": [
+      80
     ]
   },
   {
@@ -412,7 +412,9 @@ window.STATIONS = [
     "streams": [
       "https://server.radioimeldafm.co.id/radio/8040/gajahmadafm"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "rri-pro-1-sungailiat",
@@ -540,7 +542,10 @@ window.STATIONS = [
     "streams": [
       "https://server.radioimeldafm.co.id:8040/gajahmadafm"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      112
+    ]
   },
   {
     "id": "yaski-radio",
@@ -598,9 +603,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9622/stream"
     ],
     "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro1-banjarmasin",
@@ -634,7 +637,9 @@ window.STATIONS = [
       "https://eu1.fastcast4u.com/proxy/kiarafm?mp=/1"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "arif-channel",
@@ -866,7 +871,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -964,7 +969,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-30",
     "br": [
-      96
+      94
     ]
   },
   {
@@ -1140,7 +1145,6 @@ window.STATIONS = [
       "https://live.radioistara.com/listen/radioistara/radioistara"
     ],
     "added": "2026-11-02",
-    "offline": true,
     "hidden": true
   },
   {
@@ -1402,7 +1406,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.gjfm.my.id/listen/gjfm/siaran"
     ],
-    "added": "2026-11-05"
+    "added": "2026-11-05",
+    "br": [
+      80
+    ]
   },
   {
     "id": "radio-cmn",
@@ -1448,9 +1455,7 @@ window.STATIONS = [
       "https://radio.safasindo.com/listen/radio_safasindo/radio.mp3"
     ],
     "added": "2026-11-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro-3-palembang",
@@ -1612,10 +1617,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.itmi.or.id:8190/radio"
     ],
-    "added": "2026-11-08",
-    "br": [
-      48
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "harley-radio-show",
@@ -1673,7 +1675,9 @@ window.STATIONS = [
       "https://i.klikhost.com:9616/stream"
     ],
     "added": "2026-11-14",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "cybernet-fm-banjarmasin",
@@ -1724,4 +1728,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

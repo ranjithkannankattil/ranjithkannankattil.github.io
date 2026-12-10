@@ -558,9 +558,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -701,7 +699,11 @@ window.STATIONS = [
     "streams": [
       "https://webtvstream.bhtelecom.ba/radio_gorazde.m3u8"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      128
+    ],
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

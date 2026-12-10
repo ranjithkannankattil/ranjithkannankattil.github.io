@@ -97,7 +97,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.freepi.io:8200/stream"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "la-popu",
@@ -139,7 +141,9 @@ window.STATIONS = [
     "streams": [
       "https://18363.live.streamtheworld.com:443/XHDFMFMAAC.aac"
     ],
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "cumbias-inmortales-radio-monterrey-onlin",
@@ -212,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      67
+      66
     ]
   },
   {
@@ -236,7 +240,7 @@ window.STATIONS = [
     ],
     "br": [
       48,
-      0
+      48
     ]
   },
   {
@@ -378,9 +382,7 @@ window.STATIONS = [
     "streams": [
       "https://radio02.ferozo.com/proxy/ra01000409?mp=/stream"
     ],
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "la-ke-buena-ciudad-de-mexico-92-9-fm-xeq",
@@ -485,7 +487,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -508,7 +510,9 @@ window.STATIONS = [
       "https://18373.live.streamtheworld.com:443/XHSHFMAAC.aac"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "1-oldies",
@@ -556,7 +560,9 @@ window.STATIONS = [
       "https://26383.live.streamtheworld.com/W_RADIOAAC_SC"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "studio-92-92-5-fm-lima",
@@ -742,7 +748,10 @@ window.STATIONS = [
     "streams": [
       "https://ice42.securenetsystems.net/HRN"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      32
+    ]
   },
   {
     "id": "metro-95-1",
@@ -989,7 +998,7 @@ window.STATIONS = [
     "added": "2026-10-29",
     "br": [
       56,
-      0
+      56
     ]
   },
   {
@@ -1753,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

@@ -87,6 +87,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.pumpaj.info/listen/pumpaj_radio/radio.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -982,7 +985,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      112
+      170
     ]
   },
   {
@@ -1209,9 +1212,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1454,4 +1455,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

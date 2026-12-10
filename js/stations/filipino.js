@@ -101,9 +101,7 @@ window.STATIONS = [
     "streams": [
       "https://centova.radioservers.biz/proxy/eastfmc1/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "budots-fm-98-9",
@@ -291,7 +289,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      69
+      74
     ]
   },
   {
@@ -491,13 +489,11 @@ window.STATIONS = [
     "name": "Galactic Hearts Radio",
     "category": "devotional",
     "streams": [
-      "https://cloud.stream.tmghls.com/n778sd.mp3",
-      "https://ca.azura.linkodev.ch/listen/galactic_hearts_radio/jttcgalactichearts"
+      "https://cloud.stream.tmghls.com/n778sd.mp3"
     ],
     "added": "2026-10-23",
     "br": [
-      320,
-      0
+      320
     ]
   },
   {
@@ -957,10 +953,7 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8050/radio.mp3"
     ],
-    "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "guimaraskiss-fm",
@@ -969,10 +962,7 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8010/radio.mp3"
     ],
-    "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "radio-lvdl",
@@ -1018,9 +1008,7 @@ window.STATIONS = [
       "https://eu8.fastcast4u.com/proxy/jefyoduspo?mp=%2Fstream&type=.aac"
     ],
     "added": "2026-12-04",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "143-7-dream-love-fm",
@@ -1117,6 +1105,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-himbing",
+    "name": "Radio Himbing",
+    "category": "music",
+    "streams": [
+      "https://live.tambayan.app/himbing.mp3"
+    ],
+    "added": "2026-12-10"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

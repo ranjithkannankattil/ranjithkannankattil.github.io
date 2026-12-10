@@ -27,7 +27,7 @@ window.STATIONS = [
       128,
       192,
       24,
-      96
+      128
     ]
   },
   {
@@ -374,6 +374,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.srg-ssr.ch/m/drs3/mp3_128"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -534,7 +537,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      192
+      256
     ]
   },
   {
@@ -784,7 +787,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/drs4news/mp3_128"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-bob-classic-rock",
@@ -879,7 +885,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/drs3/aacp_96"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      104
+    ]
   },
   {
     "id": "mdr-aktuell",
@@ -948,7 +957,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/rsc_de/mp3_128"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      128
+    ]
   },
   {
     "id": "bremen-vier",
@@ -1388,7 +1400,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/rsj/mp3_128"
     ],
-    "added": "2026-11-04"
+    "added": "2026-11-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "chillout-piano-by-epic-piano",
@@ -1639,7 +1654,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -1775,4 +1790,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

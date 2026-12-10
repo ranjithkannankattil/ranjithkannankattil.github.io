@@ -395,9 +395,7 @@ window.STATIONS = [
     "streams": [
       "https://enacast.com/radioarenysdemunt/streams/HD"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-murta",
@@ -1434,7 +1432,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_LLEIDAAAC.m3u8"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
   },
   {
     "id": "onda-cero-vilanova",
@@ -1443,7 +1444,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_VILANOVAAAC.m3u8"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-nacional-islas-baleares",
@@ -1452,7 +1456,37 @@ window.STATIONS = [
     "streams": [
       "https://dispatcher.rndfnk.com/crtve/rne1/bal/mp3/high"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "bunker-klub-radio",
+    "name": "Bunker Klub Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.idelta.es/listen/digitalfm_dance/radio.mp3"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "id": "beteve-en-directe",
+    "name": "Betevé En Directe",
+    "category": "music",
+    "streams": [
+      "https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/0_qzjz9cja/format/applehttp/.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "id": "radio-vilafranca",
+    "name": "Ràdio Vilafranca",
+    "category": "music",
+    "streams": [
+      "https://radio.rtvvilafranca.cat/rtvvilafranca.mp3"
+    ],
+    "added": "2026-12-10"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

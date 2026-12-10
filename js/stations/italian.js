@@ -205,9 +205,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://rblive.it:8170/radio.mp3"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -328,6 +325,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.srg-ssr.ch/m/rsc_it/mp3_128"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -455,7 +455,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/rsj/mp3_128"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-volami-nel-cuore",
@@ -638,7 +641,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/srgssr/rsp/aac/96"
     ],
-    "added": "2026-10-25"
+    "added": "2026-10-25",
+    "br": [
+      88
+    ]
   },
   {
     "id": "mc2-cafe-del-mar-collection",
@@ -998,7 +1004,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/rsp/mp3_128"
     ],
-    "added": "2026-10-31"
+    "added": "2026-10-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "forever-90",
@@ -1068,7 +1077,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/srgssr/rsj/aac/96"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      88
+    ]
   },
   {
     "id": "lattemiele-marche-abruzzo",
@@ -1161,7 +1173,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/srgssr/rsc_de/aac/96"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "cafe-del-mar-collection",
@@ -1230,7 +1245,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.srg-ssr.ch/m/rsc_de/mp3_128"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "antenna-1-fm-107-1-roma",
@@ -1743,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

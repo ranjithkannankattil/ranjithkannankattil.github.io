@@ -67,9 +67,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://ice31.securenetsystems.net/RADIOKERAL"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -216,6 +213,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://ice42.securenetsystems.net/CR90?type=.mp3"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -275,9 +275,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://radio.helloradio.in/radio"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -331,9 +328,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.myradiostream.com/5538/listen.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radiomattoli",
@@ -514,7 +509,7 @@ window.STATIONS = [
       "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
     ],
     "br": [
-      151,
+      149,
       135
     ]
   },
@@ -524,9 +519,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://fm.ashrayafm90.com/ashrayafm"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -1116,6 +1108,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ice7.securenetsystems.net/AMENFM"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -1319,7 +1314,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -1503,7 +1498,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-14",
     "br": [
-      2520
+      2060
     ]
   },
   {
@@ -1535,4 +1530,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

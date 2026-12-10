@@ -286,8 +286,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/113d144f4ecf1dd5/113d144f4ecf1dd5.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-karwar",
@@ -341,7 +340,10 @@ window.STATIONS = [
     "streams": [
       "https://mangalorekonkansfm.com/kannada"
     ],
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

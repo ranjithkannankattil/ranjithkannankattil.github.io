@@ -61,7 +61,9 @@ window.STATIONS = [
     "streams": [
       "https://eu8.fastcast4u.com/proxy/usakufm?mp=/1"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "vicinity-95-3-fm",
@@ -80,9 +82,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://fm.imediaport.com/1radio"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -163,7 +162,9 @@ window.STATIONS = [
       "https://atunwadigital.streamguys1.com/yfm1025kumasi"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "ccc-worldwide-radio",
@@ -196,10 +197,7 @@ window.STATIONS = [
     "streams": [
       "https://fm.imediaport.com/voha"
     ],
-    "added": "2026-11-04",
-    "br": [
-      64
-    ]
+    "added": "2026-11-04"
   },
   {
     "id": "spiritflow-sounds-radio",
@@ -220,10 +218,7 @@ window.STATIONS = [
     "streams": [
       "https://fm.imediaport.com/okn"
     ],
-    "added": "2026-11-24",
-    "br": [
-      64
-    ]
+    "added": "2026-11-24"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

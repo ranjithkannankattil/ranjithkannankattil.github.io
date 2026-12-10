@@ -200,6 +200,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.pumpaj.info/listen/pumpaj_radio/radio.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -571,10 +574,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.tdiradio.com/radiolola.mp3"
     ],
-    "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "202",
@@ -742,10 +742,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.radiojat.rs/radiojat.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "radio-fruska-gora",
@@ -815,7 +812,9 @@ window.STATIONS = [
       "https://26343.live.streamtheworld.com/SAM10AAC060_SC"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "yu-novi-pazar",
@@ -1720,4 +1719,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

@@ -890,7 +890,10 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net:80/VOB929"
     ],
     "added": "2026-10-31",
-    "where": "Barbados"
+    "where": "Barbados",
+    "br": [
+      48
+    ]
   },
   {
     "id": "arirang-radio",
@@ -938,7 +941,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1482,10 +1485,7 @@ window.STATIONS = [
       "https://stream.perspektiveausland.app/listen/fumba_town_radio/radio.mp3"
     ],
     "added": "2026-11-08",
-    "where": "United Republic Of Tanzania",
-    "br": [
-      128
-    ]
+    "where": "United Republic Of Tanzania"
   },
   {
     "id": "99-5-dzyw-koolfm",
@@ -1610,7 +1610,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1848,12 +1848,14 @@ window.STATIONS = [
     "name": "KNKX",
     "category": "us",
     "streams": [
+      "https://knkx-live-a.edge.audiocdn.com/6284_128k?aw_0_1st_playerid=onlineRadioBox",
       "https://knkx-live-a.edge.audiocdn.com/6284_128k"
     ],
     "added": "2026-11-13",
     "where": "US",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1896,4 +1898,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";

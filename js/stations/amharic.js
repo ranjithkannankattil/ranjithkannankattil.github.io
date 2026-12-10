@@ -225,7 +225,9 @@ window.STATIONS = [
       "https://a2.asurahosting.com:6790/Ethiopia.mp3"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "ethio-fm",
@@ -247,7 +249,9 @@ window.STATIONS = [
       "https://a2.asurahosting.com:6790/eritrea.mp3"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "antenna-web-massaua",
@@ -262,4 +266,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-09T12:36Z";
+window.STATIONS_CHECKED = "2026-12-10T05:08Z";
