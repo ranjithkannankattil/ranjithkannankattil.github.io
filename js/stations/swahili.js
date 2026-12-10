@@ -53,7 +53,9 @@ window.STATIONS = [
     "streams": [
       "https://radio4.pro-fhi.net/live/RadioMotoButemboBeni?1712401009868"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "juja-fm",
@@ -237,7 +239,9 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -486,7 +490,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      32
+      128
     ]
   },
   {
@@ -821,9 +825,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/449xd1stlsqtv"
     ],
     "added": "2026-12-07",
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "sdn-radio",
@@ -914,7 +916,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/ndi9k9r4lp9uv"
     ],
     "added": "2026-12-08",
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "sulwe-fm",
@@ -995,7 +999,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/uf424zqfuuhvv"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      128
+    ]
   },
   {
     "id": "mba-radio",
@@ -1004,7 +1011,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/3k686ry0xwzuv"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      128
+    ]
   },
   {
     "id": "mugambo-wa-mugikuyu-fm",
@@ -1013,7 +1023,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/47e5brvztfeuv"
     ],
+    "added": "2026-12-10",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "gotchscape-radio",
+    "name": "Gotchscape Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/qgfdxg45by8uv"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "id": "tamu-fm",
+    "name": "Tamu FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/dcomssbgoumtv"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "id": "times-fm",
+    "name": "Times FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/3aorzyvpaymuv"
+    ],
     "added": "2026-12-10"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

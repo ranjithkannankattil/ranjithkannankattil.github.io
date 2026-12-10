@@ -1,269 +1,265 @@
 {
   "@station": {
-    "afrikaans:hope-fm": 4,
-    "akan:allos-fm": 2,
-    "akan:cape-fm": 39,
-    "akan:kastle-fm": 39,
-    "akan:neat-fm": 39,
-    "akan:peace-fm": 1,
-    "albanian:prime-shqip": 1,
-    "albanian:pulse-fm": 8,
-    "arabic:abdel-halim-hafez": 63,
-    "arabic:radio-helmna": 3,
-    "arabic:station-2": 74,
-    "azerbaijani:azerbaycan-radiosu-105-0-fm": 102,
-    "azerbaijani:kn-music-tv": 4,
-    "bosnian:jajce": 1,
-    "bosnian:radio-gorazde": 1,
+    "afrikaans:hope-fm": 5,
+    "afrikaans:lekker-fm": 1,
+    "afrikaans:ukhozi-fm": 1,
+    "akan:allos-fm": 3,
+    "akan:angel-fm": 1,
+    "akan:cape-fm": 40,
+    "akan:kastle-fm": 40,
+    "akan:neat-fm": 40,
+    "akan:peace-fm": 2,
+    "albanian:pulse-fm": 9,
+    "arabic:abdel-halim-hafez": 64,
+    "arabic:radio-helmna": 4,
+    "arabic:station-2": 75,
+    "azerbaijani:azerbaycan-radiosu-105-0-fm": 103,
+    "azerbaijani:kn-music-tv": 5,
+    "bengali:bangladesh-betar": 1,
+    "bulgarian:97-4-fm": 1,
+    "bulgarian:99-0-fm": 1,
+    "bulgarian:radio-1-1-0-ruse-88-9-fm": 1,
     "bulgarian:radio-balkanika": 2,
-    "cantonese:881": 74,
-    "cantonese:903": 74,
-    "cantonese:956": 3,
-    "cantonese:asia-fm-106-9": 2,
+    "bulgarian:veselina-retro": 1,
+    "cantonese:881": 75,
+    "cantonese:888": 1,
+    "cantonese:903": 75,
+    "cantonese:956": 4,
+    "cantonese:asia-fm-106-9": 3,
     "cantonese:star-radio": 4,
-    "cantonese:station": 2,
-    "cantonese:station-12": 4,
-    "cantonese:station-17": 2,
-    "cantonese:station-18": 4,
+    "cantonese:station": 3,
+    "cantonese:station-12": 5,
+    "cantonese:station-18": 5,
     "cantonese:station-19": 2,
-    "cantonese:station-20": 1,
-    "cantonese:station-21": 3,
-    "cantonese:station-22": 1,
-    "cantonese:station-29": 1,
+    "cantonese:station-21": 4,
+    "cantonese:station-22": 2,
+    "cantonese:station-29": 2,
     "cantonese:station-30": 3,
-    "cantonese:station-32": 1,
     "cantonese:station-33": 2,
-    "cantonese:station-35": 1,
-    "cantonese:station-36": 3,
+    "cantonese:station-35": 2,
     "cantonese:station-37": 2,
     "cantonese:station-38": 4,
-    "cantonese:station-39": 1,
-    "cantonese:station-4": 2,
-    "cantonese:station-40": 1,
-    "cantonese:station-41": 1,
+    "cantonese:station-39": 2,
+    "cantonese:station-4": 3,
+    "cantonese:station-40": 2,
+    "cantonese:station-41": 2,
     "cantonese:station-42": 1,
-    "cantonese:station-44": 4,
+    "cantonese:station-44": 5,
+    "cantonese:station-5": 1,
     "cantonese:station-7": 2,
-    "cantonese:station-8": 1,
-    "catalan:radio-arenys-de-munt": 1,
-    "chichewa:angoni-radio": 91,
-    "chichewa:mzati-radio": 9,
-    "chichewa:prof-k-online-radio": 9,
-    "chichewa:radio-alinafe": 1,
-    "chichewa:tuntufye-fm": 78,
-    "chichewa:voice-of-livingstonia": 1,
-    "chinese:101-fm101-7": 3,
-    "chinese:500": 5,
+    "chichewa:angoni-radio": 92,
+    "chichewa:mzati-radio": 10,
+    "chichewa:prof-k-online-radio": 10,
+    "chichewa:radio-alinafe": 2,
+    "chichewa:tuntufye-fm": 79,
+    "chinese:101-fm101-7": 4,
+    "chinese:500": 6,
     "chinese:971-fm97-1": 3,
     "chinese:asiafm": 1,
-    "chinese:asiafm-4": 2,
+    "chinese:asiafm-4": 3,
     "chinese:asiafm-6": 1,
     "chinese:asiafm-hdhttps": 1,
-    "chinese:fm-24": 3,
-    "chinese:fm103-7": 1,
     "chinese:fm89-9": 5,
     "chinese:fm891": 1,
     "chinese:fm90-9": 2,
     "chinese:fm93-4-am990": 2,
-    "chinese:fm94-7-2": 2,
-    "chinese:sdba-classics-94-7-shanghai": 3,
-    "chinese:station-13": 2,
-    "chinese:station-18": 3,
+    "chinese:sdba-classics-94-7-shanghai": 4,
+    "chinese:shanghai-fm-101-101": 1,
+    "chinese:station-13": 3,
+    "chinese:station-18": 4,
     "chinese:station-2": 2,
-    "chinese:station-22": 2,
-    "chinese:station-24": 4,
-    "chinese:station-26": 4,
-    "chinese:station-28": 3,
+    "chinese:station-21": 1,
+    "chinese:station-22": 3,
+    "chinese:station-26": 5,
+    "chinese:station-28": 4,
     "chinese:station-32": 1,
-    "chinese:station-33": 3,
+    "chinese:station-33": 4,
     "chinese:station-36": 2,
-    "chinese:station-4": 2,
+    "chinese:station-4": 3,
     "chinese:station-44": 1,
-    "chinese:station-45": 2,
+    "chinese:station-45": 3,
     "chinese:station-48": 4,
-    "chinese:station-5": 2,
-    "chinese:station-56": 1,
-    "chinese:station-6": 2,
-    "chinese:station-62": 4,
+    "chinese:station-5": 3,
+    "chinese:station-56": 2,
+    "chinese:station-6": 3,
+    "chinese:station-62": 5,
     "croatian:hrt-radio-dubrovnik": 4,
     "croatian:hrt-radio-zadar": 3,
     "croatian:hrvatski-radio-klasik": 4,
     "croatian:hrvatski-radio-pop-glazba": 4,
-    "croatian:jajce": 1,
-    "danish:dansbandsradio-se": 1,
-    "english-music:chaos-fm": 9,
-    "english-music:christian-rock-dot-net": 1,
-    "english-music:highway-country-radio": 16,
-    "english-news:bloomberg-am-new-york-ny": 32,
-    "english-talk:glow-99-1-fm-akure": 30,
-    "estonian:elmari-kuld": 98,
-    "estonian:raadio-remix": 25,
-    "estonian:rock-fm-metal": 94,
-    "estonian:sky-plus-dnb": 94,
-    "filipino:102-4-bhestfriend-fm": 2,
-    "filipino:cjrk-fm-102-7-east-fm-toronto-on": 1,
-    "filipino:dxbh-hope-radio-103-7mhz": 78,
-    "filipino:mux-sportsnet": 1,
-    "filipino:sayhifm": 49,
-    "finnish:radio-soho": 81,
-    "greek:87-6": 43,
-    "greek:laikinota": 1,
-    "greek:laikos-fm": 43,
-    "hebrew:paristelavivmusicwebradiostation": 8,
-    "hindi:aakashvani": 71,
+    "english-music:chaos-fm": 10,
+    "english-music:highway-country-radio": 17,
+    "english-news:afn-360-naples": 1,
+    "english-news:bloomberg-am-new-york-ny": 33,
+    "english-news:star-fm-95-5-cebu": 1,
+    "english-talk:afn-360-naples": 1,
+    "english-talk:cape-talk-567": 1,
+    "english-talk:glow-99-1-fm-akure": 31,
+    "estonian:elmari-kuld": 99,
+    "estonian:raadio-remix": 26,
+    "estonian:rock-fm-metal": 95,
+    "estonian:sky-plus-dnb": 95,
+    "filipino:dxbh-hope-radio-103-7mhz": 79,
+    "filipino:fmr-98-3-camiguin": 1,
+    "filipino:sayhifm": 50,
+    "filipino:star-fm-95-5-cebu": 1,
+    "finnish:radio-soho": 82,
+    "french:radio-caroline-la-radio-de-bretagne": 1,
+    "greek:87-6": 44,
+    "greek:89-5": 1,
+    "greek:laikos-fm": 44,
+    "hebrew:kan-gimel": 1,
+    "hebrew:paristelavivmusicwebradiostation": 9,
+    "hindi:aakashvani": 72,
     "hindi:air-bhopal": 22,
     "hindi:air-kozhikode-real-fm": 14,
-    "hindi:akashvani-alwar": 2,
-    "hindi:akashvani-chaibasa": 1,
-    "hindi:akashvani-jaisalmer": 1,
-    "hindi:akashvani-kanpur": 1,
-    "hindi:cjrk-fm-102-7-east-fm-toronto-on": 1,
+    "hindi:akashvani-chaibasa": 2,
     "hindi:fm-gold-mumbai": 69,
-    "hindi:fm-rainbow-kanpur": 1,
-    "hindi:indianlinkradio": 2,
-    "hindi:radio-olive-retro": 18,
-    "hindi:radioolive": 18,
-    "hindi:suno-sharda-90-8fm": 1,
-    "hindi:vividh-bharti-mumbai": 70,
-    "hindi:west-indian-vibes-radio": 18,
-    "hungarian:clubflashh-radio": 2,
-    "hungarian:laza-radio-live": 1,
-    "hungarian:nemzeti-sport-radio": 82,
-    "hungarian:oxygen-music-gyor": 24,
-    "indonesian:bimasakti-fm-kebumen": 1,
-    "indonesian:cosmopolitan-90-4-fm-jakarta": 103,
-    "indonesian:istara-fm-surabaya": 65,
-    "indonesian:radio-swara-semarang": 85,
-    "indonesian:safasindo-fm": 1,
-    "italian:radio-centrale-montorio-al-vomano": 7,
-    "italian:radio-romantic": 63,
-    "italian:rai-news-24": 72,
-    "italian:rmi-euro-disco": 25,
-    "japanese:lucky-fm": 46,
-    "japanese:soundlink": 5,
+    "hindi:indianlinkradio": 3,
+    "hindi:jaipur-radio": 1,
+    "hindi:radio-olive-retro": 19,
+    "hindi:radioolive": 19,
+    "hindi:vividh-bharti-mumbai": 71,
+    "hindi:west-indian-vibes-radio": 19,
+    "hungarian:clubflashh-radio": 3,
+    "hungarian:laza-radio-live": 2,
+    "hungarian:nemzeti-sport-radio": 83,
+    "hungarian:oxygen-music-gyor": 25,
+    "hungarian:radio-inside": 1,
+    "indonesian:cosmopolitan-90-4-fm-jakarta": 104,
+    "indonesian:istara-fm-surabaya": 66,
+    "indonesian:mettaswara-dangdut": 1,
+    "indonesian:mettaswara-slow-rock": 1,
+    "indonesian:onix-radio": 1,
+    "indonesian:radiks-fm-semarang": 1,
+    "indonesian:radio-swara-semarang": 86,
+    "indonesian:safasindo-fm": 2,
+    "indonesian:zenith-fm-salatiga": 1,
+    "italian:radio-centrale-montorio-al-vomano": 8,
+    "italian:radio-romantic": 64,
+    "italian:rai-news-24": 73,
+    "italian:rmi-euro-disco": 26,
+    "japanese:lucky-fm": 47,
     "japanese:wave-anime-radio": 4,
-    "kannada:radio-mirchi-bengaluru": 18,
-    "kazakh:station-3": 4,
+    "kannada:radio-mirchi-bengaluru": 19,
+    "kazakh:station-3": 5,
     "kazakh:station-4": 2,
-    "korean:cbs-fm": 1,
-    "korean:cjrk-fm-102-7-east-fm-toronto-on": 1,
-    "korean:cpbc": 15,
-    "korean:kbs": 66,
-    "korean:kbs-1r": 66,
-    "korean:kbs-1radio": 66,
-    "korean:kbs-classic-fm": 12,
-    "korean:kbs-cool-fm": 67,
-    "korean:mbc-fm": 45,
-    "korean:sbs-love-fm": 24,
-    "korean:sbs-power-fm": 24,
-    "korean:station-2": 3,
+    "korean:cbs-fm": 2,
+    "korean:cpbc": 16,
+    "korean:kbs": 67,
+    "korean:kbs-1r": 67,
+    "korean:kbs-1radio": 67,
+    "korean:kbs-classic-fm": 13,
+    "korean:kbs-cool-fm": 68,
+    "korean:mbc-fm": 46,
+    "korean:sbs-love-fm": 25,
+    "korean:sbs-power-fm": 25,
     "korean:station-3": 3,
-    "kurdish:radio-duhok-fm": 59,
-    "latvian:chillax": 1,
-    "latvian:chillax-fm": 1,
-    "latvian:ehr-darbam": 1,
-    "latvian:ehr-festivalu-hiti": 39,
-    "latvian:ehr-fresh": 1,
-    "latvian:ehr-gold": 1,
-    "latvian:ehr-ice-ice-party": 1,
-    "latvian:ehr-ideal-music": 1,
-    "latvian:ehr-party-service": 1,
-    "latvian:ehr-remixes": 1,
-    "latvian:ehr-rise-shine": 1,
-    "latvian:european-hit-radio-fitness": 48,
-    "luganda:foundation-of-truth-radio": 103,
-    "malay:myfriends-station": 61,
-    "malayalam:greenradio": 103,
-    "malayalam:keralafm": 103,
-    "malayalam:mazhavilfm": 103,
-    "malayalam:menorahradio": 103,
-    "malayalam:njanmalayalibhakthi": 103,
-    "malayalam:omrradio": 103,
-    "malayalam:quranradiomalayalam": 103,
-    "malayalam:radioangelos": 103,
-    "malayalam:radioayyappa": 103,
-    "malayalam:radiocafe": 103,
-    "malayalam:radiokerala": 48,
-    "malayalam:radiolalsalam": 103,
-    "malayalam:radiolemonbengaluru": 58,
-    "malayalam:radiomallu": 103,
-    "malayalam:radiomangalam": 103,
-    "malayalam:radionellika": 103,
+    "kurdish:halkn-sesi-radyo": 1,
+    "kurdish:radio-duhok-fm": 60,
+    "kurdish:trt-radyo-kurdi": 1,
+    "latvian:ehr-festivalu-hiti": 40,
+    "latvian:ehr-superhits-radio-superhits": 1,
+    "latvian:european-hit-radio-fitness": 49,
+    "latvian:latviesu-hiti-deju-hiti": 1,
+    "luganda:foundation-of-truth-radio": 104,
+    "malay:myfriends-station": 62,
+    "malayalam:air-akashvani-malayalam": 1,
+    "malayalam:greenradio": 104,
+    "malayalam:keralafm": 104,
+    "malayalam:mazhavilfm": 104,
+    "malayalam:menorahradio": 104,
+    "malayalam:njanmalayalibhakthi": 104,
+    "malayalam:omrradio": 104,
+    "malayalam:quranradiomalayalam": 104,
+    "malayalam:radioangelos": 104,
+    "malayalam:radioayyappa": 104,
+    "malayalam:radiocafe": 104,
+    "malayalam:radiokerala": 49,
+    "malayalam:radiolalsalam": 104,
+    "malayalam:radiolemonbengaluru": 59,
+    "malayalam:radiomallu": 104,
+    "malayalam:radiomangalam": 104,
+    "malayalam:radionellika": 104,
     "malayalam:radioutsav": 70,
-    "malayalam:radiovatakara": 103,
-    "malayalam:ragamradio": 103,
-    "malayalam:tcrliveradio": 101,
-    "malayalam:thaalamradio": 103,
-    "malayalam:tharangamradio": 103,
-    "more-indian:akashvani-ahwa-gujarati": 1,
-    "more-indian:akashvani-churachandpur-manipur": 1,
-    "more-indian:akashvani-pasighat-arunachal": 1,
-    "more-indian:akashvani-satara-marathi": 1,
-    "more-indian:fm-rainbow-mumbai-marathi": 69,
-    "nepali:butwal-fm": 12,
-    "nepali:cin-khabar": 29,
-    "nepali:radio-nepal": 8,
-    "norwegian:dansbandsradio-se": 1,
-    "persian:cjrk-fm-102-7-east-fm-toronto-on": 1,
-    "polish:radio-tango-uno": 1,
+    "malayalam:radiovatakara": 104,
+    "malayalam:ragamradio": 104,
+    "malayalam:tcrliveradio": 102,
+    "malayalam:thaalamradio": 104,
+    "malayalam:tharangamradio": 104,
+    "more-african:joy-radio-africa": 1,
+    "more-indian:fm-rainbow-mumbai-marathi": 70,
+    "nepali:butwal-fm": 13,
+    "nepali:cin-khabar": 30,
+    "nepali:radio-nepal": 9,
+    "polish:radio-tango-uno": 2,
     "portuguese-brazil:105-fm-sp": 32,
-    "portuguese-brazil:radio-am-news": 1,
     "portuguese-portugal:00-s-rfm": 4,
-    "portuguese-portugal:radio-clube-pacos-de-ferreira-101-8-fm": 24,
+    "portuguese-portugal:antena-1-acores-portugal": 1,
+    "portuguese-portugal:antena-1-madeira-portugal": 1,
+    "portuguese-portugal:antena-3": 1,
+    "portuguese-portugal:antena-3-madeira-portugal": 1,
+    "portuguese-portugal:radio-clube-pacos-de-ferreira-101-8-fm": 25,
+    "portuguese-portugal:rfm-oceano-pacifico": 1,
     "portuguese-portugal:rfm-toca-portugal": 4,
     "punjabi:air-punjabi": 31,
-    "punjabi:east-fm-102-7-toronto": 1,
-    "romanian:anisoara-radio": 20,
-    "romanian:radio-goldies": 4,
-    "romanian:radio-romantic": 63,
-    "romanian:radio-zu": 74,
-    "russian:dnb-fm": 2,
-    "russian:fm-qazaqstan": 8,
-    "russian:station-44": 1,
-    "serbian:radio-subotica-104-4": 72,
-    "slovak:tiche-radio": 84,
-    "south-african:hope-fm": 4,
-    "south-african:kingdom-sounds-radio": 2,
-    "spanish-latam:fm-soldados-87-5": 1,
-    "spanish-latam:love-fm-all-you-need-is-love": 55,
-    "spanish-latam:pura-gracia-radio-wrpg-db": 15,
-    "spanish-latam:radio-activa-89-7-fm-hermosillo-sonora": 55,
-    "spanish-spain:100-salsa": 46,
-    "spanish-spain:24h-rtve-television": 1,
+    "punjabi:live-gurbani-sri-darbar-sahib-sgpc": 1,
+    "punjabi:live-kirtan-sri-harmandir-sahib": 1,
+    "romanian:anisoara-radio": 21,
+    "romanian:radio-goldies": 5,
+    "romanian:radio-romantic": 64,
+    "romanian:radio-zu": 75,
+    "russian:dnb-fm": 3,
+    "russian:fm-qazaqstan": 9,
+    "serbian:radio-subotica-104-4": 73,
+    "slovak:tiche-radio": 85,
+    "south-african:hope-fm": 5,
+    "south-african:kingdom-sounds-radio": 3,
+    "south-african:ukhozi-fm": 1,
+    "spanish-latam:love-fm-all-you-need-is-love": 56,
+    "spanish-latam:pura-gracia-radio-wrpg-db": 16,
+    "spanish-latam:radio-activa-89-7-fm-hermosillo-sonora": 56,
+    "spanish-latam:radio-veronica": 1,
+    "spanish-spain:100-salsa": 47,
+    "spanish-spain:cadena-ser": 1,
     "spanish-spain:cadena-ser-radio-valencia": 4,
     "spanish-spain:radiole": 4,
-    "spanish-spain:rock-fm-espana-128": 58,
-    "swahili:104-1-favour-fm-gulu-104-1-fm": 1,
-    "swahili:boona-fm": 1,
-    "swahili:makie-max-radio": 2,
-    "swahili:radio-moto-butembo-beni": 1,
-    "swedish:106-7-rockklassiker": 61,
-    "swedish:dansbandsradio-se": 1,
-    "swedish:nrj-sweden": 61,
-    "swedish:svensk-folkmusik-akka-radio": 81,
-    "tamil:abctamil": 13,
-    "tamil:east-fm-102-7-toronto": 1,
-    "tamil:fm-gold-chennai": 25,
-    "tamil:fm-gold-tamil": 24,
+    "spanish-spain:rock-fm-espana-128": 59,
+    "swahili:makie-max-radio": 3,
+    "swahili:rubanda-tukore-fm": 1,
+    "swedish:106-7-rockklassiker": 62,
+    "swedish:nrj-sweden": 62,
+    "swedish:svensk-folkmusik-akka-radio": 82,
+    "tamil:abctamil": 14,
+    "tamil:fm-gold-chennai": 26,
+    "tamil:fm-gold-tamil": 25,
     "tamil:fmrainbowtamil": 23,
-    "tamil:radio-suno-tamil": 18,
-    "tamil:sstamilradio": 17,
-    "tamil:suryan-fm-chennai": 57,
-    "tamil:thaalam-radio": 38,
-    "tamil:vaigai-fm": 88,
-    "thai:mcot-loei-fm-100-00": 1,
-    "turkish:ada-fm-98-5": 26,
-    "turkish:ankara-universitesi-radyosu-radyo-ilef": 87,
-    "turkish:bizim-iller-radio": 1,
+    "tamil:radio-suno-tamil": 19,
+    "tamil:sstamilradio": 18,
+    "tamil:suryan-fm-chennai": 58,
+    "tamil:thaalam-radio": 39,
+    "tamil:vaigai-fm": 89,
+    "thai:mcot-loei-fm-100-00": 2,
+    "turkish:ada-fm-98-5": 27,
+    "turkish:ankara-universitesi-radyosu-radyo-ilef": 88,
+    "turkish:bizim-iller-radio": 2,
     "turkish:gol-radyo": 3,
-    "turkish:irvess": 59,
-    "turkish:slow-turk": 52,
-    "ukrainian:europa-plus": 1,
-    "ukrainian:station-2": 39,
-    "ukrainian:station-29": 5,
-    "urdu:power-radio-fm-99-islamabad": 63,
-    "urdu:radio-sangam": 17,
-    "yoruba-hausa:glow-99-1-fm-akure": 30
+    "turkish:irvess": 60,
+    "turkish:koroglu-fm": 1,
+    "turkish:pop-90-turkiye": 1,
+    "turkish:radiotedu-classic": 1,
+    "turkish:radiotedu-jazz": 1,
+    "turkish:radiotedu-lo-fi": 1,
+    "turkish:radiotedu-rock": 1,
+    "turkish:slow-turk": 53,
+    "turkish:trt-memleketim-fm": 1,
+    "turkish:trt-trabzon": 1,
+    "turkish:trt-tsr": 1,
+    "ukrainian:station-2": 40,
+    "ukrainian:station-29": 6,
+    "urdu:power-radio-fm-99-islamabad": 64,
+    "urdu:radio-sangam": 18,
+    "yoruba-hausa:glow-99-1-fm-akure": 31
   },
   "_tried": {
     "https://1.uicl.co.kr:8000/;": "2026-12-07",
@@ -737,6 +733,13 @@
     "https://liveradio.co.il:1040/": "2026-12-03",
     "https://loveradiobacolod.radioca.st:10092/stream": "2026-12-02",
     "https://lr3mp0.latvijasradio.lv:8004/;": "2026-12-05",
+    "https://ls-hw.qtfm.cn/live/1263.m3u8": "2026-12-10",
+    "https://ls-hw.qtfm.cn/live/1277.m3u8": "2026-12-10",
+    "https://ls-hw.qtfm.cn/live/1278.m3u8": "2026-12-10",
+    "https://ls-hw.qtfm.cn/live/1282.m3u8": "2026-12-10",
+    "https://ls-hw.qtfm.cn/live/1908/64k.m3u8": "2026-12-10",
+    "https://ls-hw.qtfm.cn/live/5037.m3u8": "2026-12-10",
+    "https://ls-hw.qtfm.cn/live/5061.m3u8": "2026-12-10",
     "https://ls.qingting.fm/live/1286.m3u8": "2026-12-06",
     "https://ls.qingting.fm/live/470.m3u8": "2026-12-05",
     "https://lyssna.fnf.nu:8080/fnf.mp3": "2026-12-08",
@@ -839,6 +842,7 @@
     "https://radiostreamone.mine.nu:18000/": "2026-12-02",
     "https://radiostreamone.mine.nu:18020/": "2026-11-27",
     "https://radiostreamone.mine.nu:19050/": "2026-12-04",
+    "https://radiostreamone.mine.nu:8010/": "2026-12-10",
     "https://radiostreamthree.mine.nu/18000": "2026-11-27",
     "https://radiostreamthree.mine.nu:18020/": "2026-12-02",
     "https://radiostreamtwo.mine.nu:9100/": "2026-12-10",
@@ -912,6 +916,7 @@
     "https://sg-icecast.eradioportal.com:8000/febc_dzas": "2026-12-04",
     "https://shoutcast.pondi.hr:8000/;": "2026-12-06",
     "https://shoutcast.pondi.hr:8005/;": "2026-11-25",
+    "https://shoutcast.pondi.hr:8005/Title1=Radio": "2026-12-10",
     "https://siaran.radioislam.my.id:11132/": "2026-11-20",
     "https://solid24.streamupsolutions.com:8005/stream": "2026-12-03",
     "https://sonic.brziserver.com/8002/stream": "2026-12-04",
@@ -1041,6 +1046,7 @@
     "https://streaming.enantena.com:8000/antenacaro128.mp3": "2026-12-06",
     "https://streaming.enantena.com:8000/radioabrera128.mp3": "2026-11-19",
     "https://streaming.enantena.com:8000/radiomarina128.mp3": "2026-12-08",
+    "https://streaming.enantena.com:8000/radiorubi128.mp3": "2026-12-10",
     "https://streaming.jusahost.com:9222/;stream.mp3": "2026-12-08",
     "https://streaming.radiomures.ro:8312/;stream.nsv&type=mp3": "2026-11-20",
     "https://streaming.radiomures.ro:8322/": "2026-11-25",
@@ -1086,6 +1092,7 @@
     "https://wr04-ice.stream.khz.se/wr04_mp3": "2026-12-05",
     "https://wr06-ice.stream.khz.se/wr06_mp3": "2026-12-06",
     "https://wr08-ice.stream.khz.se/wr08_mp3": "2026-12-06",
+    "https://wr10-ice.stream.khz.se/wr10_aac": "2026-12-10",
     "https://wr10-ice.stream.khz.se/wr10_mp3": "2026-12-06",
     "https://wr11-ice.stream.khz.se/wr11_mp3": "2026-12-05",
     "https://wr12-ice.stream.khz.se/wr12_mp3": "2026-12-06",
@@ -1108,6 +1115,7 @@
     "https://www.hamropatro.com/api/radio/stream/1754975810747": "2026-11-22",
     "https://www.hamropatro.com/api/radio/stream/1754975892132": "2026-12-08",
     "https://www.hamropatro.com/api/radio/stream/1754976086579": "2026-11-22",
+    "https://www.hamropatro.com/api/radio/stream/1755667163178": "2026-12-10",
     "https://www.hamropatro.com/api/radio/stream/1765183103366": "2026-11-21",
     "https://www.hamropatro.com/api/radio/stream/1771399074879": "2026-11-19",
     "https://www.hamropatro.com/api/radio/stream/1777266954225": "2026-12-08",
@@ -1143,6 +1151,7 @@
     "https://www.hamropatro.com/api/radio/stream/5092732051652608": "2026-12-05",
     "https://www.hamropatro.com/api/radio/stream/5096889982648320": "2026-12-09",
     "https://www.hamropatro.com/api/radio/stream/5098435466231808": "2026-12-08",
+    "https://www.hamropatro.com/api/radio/stream/5098565154111488": "2026-12-10",
     "https://www.hamropatro.com/api/radio/stream/5117028245438464": "2026-12-09",
     "https://www.hamropatro.com/api/radio/stream/5118707611205632": "2026-12-06",
     "https://www.hamropatro.com/api/radio/stream/5122105970524160": "2026-12-09",
@@ -1170,16 +1179,19 @@
     "https://www.hamropatro.com/api/radio/stream/5663048301805568": "2026-12-09",
     "https://www.hamropatro.com/api/radio/stream/5664612039000064": "2026-12-10",
     "https://www.hamropatro.com/api/radio/stream/5668801058177024": "2026-12-06",
+    "https://www.hamropatro.com/api/radio/stream/5676250880278528": "2026-12-10",
     "https://www.hamropatro.com/api/radio/stream/5676510457364480": "2026-11-20",
     "https://www.hamropatro.com/api/radio/stream/5685532208136192": "2026-12-05",
     "https://www.hamropatro.com/api/radio/stream/5686949836750848": "2026-11-20",
     "https://www.hamropatro.com/api/radio/stream/5695504950231040": "2026-11-20",
+    "https://www.hamropatro.com/api/radio/stream/5697008457220096": "2026-12-10",
     "https://www.hamropatro.com/api/radio/stream/5704214992912384": "2026-12-06",
     "https://www.hamropatro.com/api/radio/stream/5712961207271424": "2026-12-07",
     "https://www.hamropatro.com/api/radio/stream/5718242976858112": "2026-11-20",
     "https://www.hamropatro.com/api/radio/stream/5722620169289728": "2026-12-07",
     "https://www.hamropatro.com/api/radio/stream/5723814438633472": "2026-12-08",
     "https://www.hamropatro.com/api/radio/stream/5724460680216576": "2026-12-10",
+    "https://www.hamropatro.com/api/radio/stream/5729629102931968": "2026-12-10",
     "https://www.hamropatro.com/api/radio/stream/5731129271255040": "2026-12-08",
     "https://www.hamropatro.com/api/radio/stream/5744707193798656": "2026-11-20",
     "https://www.hamropatro.com/api/radio/stream/5753165192364032": "2026-12-09",
@@ -1187,6 +1199,7 @@
     "https://www.hamropatro.com/api/radio/stream/5761100687605760": "2026-12-06",
     "https://www.hamropatro.com/api/radio/stream/5762972326559744": "2026-12-07",
     "https://www.hamropatro.com/api/radio/stream/5782147784900608": "2026-11-20",
+    "https://www.hamropatro.com/api/radio/stream/592": "2026-12-10",
     "https://www.hamropatro.com/api/radio/stream/603": "2026-11-20",
     "https://www.hamropatro.com/api/radio/stream/604": "2026-11-19",
     "https://www.hamropatro.com/api/radio/stream/612": "2026-12-10",
@@ -1212,7 +1225,7 @@
     "https://zuglofm.netregator.hu:7812/zuglofm128.mp3": "2026-11-28"
   },
   "http://108.170.51.230:8010/stream": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "no answer to GitHub's servers",
     "since": "2026-10-20"
   },
@@ -1222,57 +1235,62 @@
     "since": "2026-10-20"
   },
   "http://radiomangalam.in:8000/stream": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "no answer to GitHub's servers",
     "since": "2026-10-20"
   },
   "http://radios.crabdance.com:8002/1": {
-    "fails": 57,
+    "fails": 58,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-13"
   },
   "http://radios.crabdance.com:8002/2": {
-    "fails": 57,
+    "fails": 58,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-13"
   },
   "http://radios.crabdance.com:8002/3": {
-    "fails": 57,
+    "fails": 58,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-13"
   },
-  "https://1603884249.rsc.cdn77.org/1603884249/index.m3u8": {
+  "https://1716664847.rsc.cdn77.org/1716664847/tracks-a1/mono.ts.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 206",
     "since": "2026-12-10"
   },
+  "https://19993.live.streamtheworld.com/VERONICA_SC": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
   "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTM3MDQ3NTl9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=brrU~fF0QpHradtCWr7M7yBhemDR4JUbH9kPPaZmTBaXCM2yvVDm7CQj6xuElI5jDRRMFxDKJnXTtbIcm5lE-RCjMIPWfb6-tD1TGEgSK-dj2~I-qfSldiUKhvFxnsX5gdyRQx6G~iGwfjG~6G2aHLlqKlW-JtNHLr09q3FKc2QPD9h9eNwWgrM02OlQHqKK5CluY0KCDSKRZ5t9kPlwhg4f4fsRCmTjPYwjwa49J3hVcGDubDqFOYHiHgkBUm-uFf~niqQDdx6GFkZ1X6dUyl0h4vvpqnHDTlqNqotYhHTJHNLD0PMfrn92HWy5lVP6AcGcd1YLk0uqx~-XZfZBwQ__": {
-    "fails": 76,
+    "fails": 77,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-03"
   },
   "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTQxMzc5NjV9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Z1SPqpRUd4kFiDaLk45PxR5i5uc3Y6dzIrJn~Ny2XIsZKOHMLJEA4uVCbrgDGPRiESX-LV5AkIKz8NknESFts5rfvLXaG7CZHyeGlx~SWbrGG~YtsUTLdWtqnrJil6DWav3iog6by8cjSRCtax8C9Ud2Hsk7N1Z51K2WyYOcHjZwBq1QFvxgjlR-gO~gU3jrNFeMN~9305lYzrxas9hFDCgy5XhZRAkyjocEcW7l1ImKC2OesvGnIGRfzREsl86Ph~cFuLSLL5Bj2iOaVIDwhZOk~guDhtBMHIbEMt4KRSs0u7~R4bIsK9erN-EgXdtzeGmZnNL6vHPOI9bN3b5GXA__": {
-    "fails": 66,
+    "fails": 67,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-08"
   },
   "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTU5MTUxOTJ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=FsQzS5zcMEWzYf~~Rym3xOKOJQ0pyriGNHyRHAJf2ilVwBIulzVGDznqXRGyNRO2hO32-sVXlIxDva0zOrageZVYRAU8LcYC4~4LPnwxT7Ec2zglRpHHIDB4XBYkv9QFfTGVnlUj0Mjz2HMM96lUaDLM7wlGac61betY3R7YlB1AzxhZO9pI3n7M1kLtFmh2asUvVUW5eFdU34CuxACJYvKPu720Uq1dBf2y2yRvbMFVAs3RTjJLrrTTgWnVMccdcn7vNOdDEZiFxFmJyCfU06doGeL2Tp~lKsEjSCoCD5nmYfmSM-2xtvveY762SvOWCBueH58ZgUiVUCHHkYTMlQ__": {
-    "fails": 21,
+    "fails": 22,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-29"
   },
   "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYzNTc5Njl9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=iX3RDzdoX1xN6iFbWxvc-ueX-cVolenmRenax33rkKhN1cLdUzxTnvE5QnykiWMZk321l8fNrgTrkTlvZvvmc4Y~P2UlWRN7oxvATsNVq4ZeieQIhsAjMpwIPA-SKX1hMF4e0jJGxCl3J2c4L778rq6bbxqg-A0Gk49svc50SH~0ju8pr2WMdz9HbXhsMGlz83LrcCpZBjvsPQ4C-oHLQuTABrxVyGMkLSb8wt0h1tZmIL5DkhJcLcXeFmxfckBPbEzrACr0LIOlIFqFi-0zBodBa0~VkYUCbip5TiW6uapuR5DpnCh8a0htS7ExSLX0dnAahRIHfkM~ULiEzo9exA__": {
-    "fails": 12,
+    "fails": 13,
     "last_reason": "playlist HTTP 403",
     "since": "2026-12-04"
   },
   "https://1radio-bora.gscdn.kbs.co.kr/1radio-bora-01/1radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xcmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMXJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5MzcxMzIwNn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=eDvDH75Q3QTu-J1j1tW17tGkLPSpFFGpFiUJAR~zTiWkjXE6GPnyYQVAvlfHBf2d8AeNsU0I-cCIC3jSRekiXEuB~iZgKOxSfBK0FDVtdnqNoWrr9vLOpAhjU51vINerSYfY0jcikHV~2at77yS4xNAQBsSb3gyWiRNn59rFNRUsH131rm3lUdegJNnKr3yv5v7Rt6hVH2hb~kNNs0D~rP5cdurNzftoPA6rB17Nn5h0GJQesefTqvIJh3h455QehRJ0pHUaMfKAb26AT0m1Ae7TyWExwFCvgOt8IhP9glRbRz7Qd5fTZYWRjJ-E8p5wbjRxV8ZwaBHk1s0HGNdAkg__": {
-    "fails": 76,
+    "fails": 77,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-03"
   },
   "https://1radio-bora.gscdn.kbs.co.kr/1radio-bora-01/1radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xcmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMXJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NDE0NjM5Mn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Ui7PH99GHvFk-9xkWhIwzGdzQVdbitKhTCw5uymNaSKcwufkjrDsPnFtjWhppgv7IxbWNxxsLB0Ks0ARvEUPAcQC3IKRaai3qRxl9uXJz6Bb7zN9052tmk7lop93d-HPZSPN5Ufe-zCvnAAGq7mufJWchYneRAlvRodOT58EOmlhLcqOinveEzAL6SNZEcYsxNVIZGadRP422BjfA7z~bf071TR2eMEgIfailRmLnhNvNT7hlWq0hDorP7yrDn55XqyZKhpucgGpmHRu16TB3BKDhYeU7twE38nz-nuMDp7as8db6f~FLr9SU2cuyqCJWaqq9HNP36LI~pTSnPc1GA__": {
-    "fails": 66,
+    "fails": 67,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-08"
   },
@@ -1281,8 +1299,43 @@
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-02"
   },
+  "https://23543.live.streamtheworld.com/OCEANPACIFICAAC.aac": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
+  "https://23603.live.streamtheworld.com/RFMAAC.aac": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
+  "https://23613.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
+  "https://23613.live.streamtheworld.com/POP90AAC_SC": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
+  "https://23613.live.streamtheworld.com/UKHOZIFMAAC.aac": {
+    "fails": 2,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
+  "https://23623.live.streamtheworld.com/AFNE_NAP_SC": {
+    "fails": 2,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
+  "https://23623.live.streamtheworld.com/SPLITAAC_SC": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
   "https://26343.live.streamtheworld.com:443/SAM05AAC459_SC": {
-    "fails": 15,
+    "fails": 16,
     "last_reason": "HTTP 404 error page",
     "since": "2026-12-02"
   },
@@ -1305,6 +1358,31 @@
     "fails": 4,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-02"
+  },
+  "https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC?dist=CapeTalkWeb&pname=TDSdk": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
+  "https://27873.live.streamtheworld.com/KAN_GIMMEL.mp3": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
+  "https://27913.live.streamtheworld.com/BG_RADIOAAC_H.aac": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
+  "https://27943.live.streamtheworld.com/EHR_SUPERHITS.mp3": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
+  "https://27953.live.streamtheworld.com/CADENASER_ALT1AAC.aac": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
   },
   "https://28503.live.streamtheworld.com/DUBROVNIKAAC_SC": {
     "fails": 4,
@@ -1331,53 +1409,68 @@
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-02"
   },
+  "https://28933.live.streamtheworld.com/LATVIESU_HITI_DEJU_HITIAAC.aac": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
+  "https://28933.live.streamtheworld.com/RADIO_1AAC_H.aac": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
+  "https://28933.live.streamtheworld.com/RADIO_VERONIKAAAC_H.aac": {
+    "fails": 1,
+    "last_reason": "HTTP 503 error page",
+    "since": "2026-12-10"
+  },
   "https://29314.live.streamtheworld.com/WBBRNYAAC_SC": {
-    "fails": 32,
+    "fails": 33,
     "last_reason": "HTTP 503 error page",
     "since": "2026-11-24"
   },
   "https://2fm-ad.gscdn.kbs.co.kr/2fm_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8yZm0tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTM2NTkxNjR9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=K971H~TYyRfroye4mfqpGrRI-oW1rXzrb30u6V9YbagzyvPPfWXg3RkyWzmrLQBZvn0vfc2DsXt0vL3XfkmO2OooAN4cl6UpAXybxYzYKj2CsAy~~BjCdQbDURZs-90p3zejrBX61BbutZkZYtKCUV1j8T2jzvbG8avxF0YYDotDL2CAoxb-M70XqafqkLHK9iT1RVoFbSKHI5N7Ng3Mc2c0ylhXB9Nit3YvkzNd25Ldtl3YBrOcdi2scWffTN4BiwUNpolCMZGcLLRUcbntjtBJK8dmodjbxU6EH3BGf2O2z~A2TRyRScg8yNnmsRDUQ2ahfGkZV~NTWi~LD6ciMw__": {
-    "fails": 77,
+    "fails": 78,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-03"
   },
   "https://2fm-ad.gscdn.kbs.co.kr/2fm_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8yZm0tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTQwOTIzOTR9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=C85jy7mKLZS7m5eb4hIXWKqN41hPtPovPwkvRrC-Hu~nMJWtm1xyUGKo06I7Clgc171a0JvPHdwbk58HMWlShYL36fcg0zCO9PwlkdqSneOZTLHH~QyZb0NTa219ZLoA~cGwjt8mD87BE7l8YaBPOh49lhXRJZ4-HheOjuZC584xyfj-XpwiZBz4iJ7peEp1BJD0Cpgo2F5GuWEIqz7l9Trqq7y2Xwnz7-FpiLXssWQtEFK~6SGNTx~WQp1cAK4O2~kulu21L2-TOI8mrgKAOw53ZggQhwqfwcLhWW5RELHFTJpKQ~XFB-cTJKbxpbIfRgf3u5nG1eGxG~StJylv2Q__": {
-    "fails": 67,
+    "fails": 68,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-08"
   },
   "https://2radio-bora.gscdn.kbs.co.kr/2radio-bora-01/2radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ycmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMnJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5MzY5NjM4MH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=kaVuof3zZ71CkFHyxNd69O~qD1fnpfDRs~UedNhkMf4po1l7V0ht7GNtefxszGX85Ym0DruadEBhM6EGZTAzqqGQzVGnOa5iAi20z4Wo--MHccI7DUygt6bl0BBzjXMQfW44scqPN1JMRlijjmFP7IZVyv8jA97pIbpBt-YkOH1PuIa1sJYwfrf8AgH7EDM6v~2TUPrYQs4KBg-gl8as7UQZ3OwMa45YjBKS0YlB76jU3J248HRQydYINIKGTp2dLOCzK5P8rf6drOvWbQQMfMhUEvl5Pr~C1Mf164A4yQqFb727DJWeWvw6MPjEd-EOFvo1KSV-slwKJO3ft0OHew__": {
-    "fails": 76,
+    "fails": 77,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-03"
   },
   "https://2radio-bora.gscdn.kbs.co.kr/2radio-bora-01/2radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ycmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMnJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NDEyOTU5Mn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=iuNprM-kmzIs3v44fdDDXSY9-tVxo~6G7MbzR8SLsrDIFi7goVjAqa4wRYp0FlhTojCapKDZlVouZIG2GWWP7A1bk-WnabZSe5UTCnHpIiK8rVLdbCBT9L3mlkZUpJqnn9Y7QpPfu6hZVrlD47zXgS6Kp28PCjNEGNCW30DQqbcpMt3fbd~P7SUn5kBg6zkFf8Bmf-0c0VxymxBppkAszbzFTBw9~20GwQpPErC8C531gwesQzcGRy-fUVOIjbYFlh4CqCgTMqGaIpiwf9bgwKDSaRWcDIsSW3DvYzlj6UHyaJ~BVrf2JGdroLuCkIdr6Dbf1MaV4-YVqBDrSyrnVQ__": {
-    "fails": 66,
+    "fails": 67,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-08"
   },
   "https://881903.fishtv.dpdns.org/proxy/881": {
-    "fails": 74,
+    "fails": 75,
     "last_reason": "HTTP 530 error page",
     "since": "2026-11-04"
   },
   "https://881903.fishtv.dpdns.org/proxy/903": {
-    "fails": 74,
+    "fails": 75,
     "last_reason": "HTTP 530 error page",
     "since": "2026-11-04"
   },
   "https://air.dnbfm.ru/listen/player/play": {
-    "fails": 2,
+    "fails": 3,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-09"
   },
   "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/chunklist.m3u8": {
-    "fails": 25,
+    "fails": 26,
     "last_reason": "playlist HTTP 404",
     "since": "2026-11-26"
   },
   "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8": {
-    "fails": 24,
+    "fails": 25,
     "last_reason": "playlist HTTP 404",
     "since": "2026-11-27"
   },
@@ -1412,72 +1505,72 @@
     "since": "2026-10-29"
   },
   "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio008/hlspbaudio008_Auto.m3u8": {
-    "fails": 69,
-    "last_reason": "segment HTTP 404, 196 bytes",
-    "since": "2026-10-29"
-  },
-  "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8": {
     "fails": 70,
     "last_reason": "segment HTTP 404, 196 bytes",
     "since": "2026-10-29"
   },
+  "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8": {
+    "fails": 71,
+    "last_reason": "segment HTTP 404, 196 bytes",
+    "since": "2026-10-29"
+  },
   "https://ams-pioneer02.dedicateware.com:2655/stream": {
-    "fails": 25,
+    "fails": 26,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-27"
   },
+  "https://atunwadigital.streamguys1.com/angelfm": {
+    "fails": 1,
+    "last_reason": "HTTP 502, 0 bytes",
+    "since": "2026-12-10"
+  },
   "https://atunwadigital.streamguys1.com/neatfm": {
-    "fails": 39,
+    "fails": 40,
     "last_reason": "HTTP 502, 0 bytes",
     "since": "2026-11-20"
   },
   "https://audio-edge-fvq45.ams.d.radiomast.io/3ccc1156-fcf8-4ba7-9a0c-28e3a465e1ae?listening-from-radio-garden=1607152226837": {
-    "fails": 71,
+    "fails": 72,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-06"
+  },
+  "https://audio-joyradioafricacom.bisericilive.com/joyradioafricacom.mp3": {
+    "fails": 1,
+    "last_reason": "HTTP 404 error page",
+    "since": "2026-12-10"
   },
   "https://c4.radioboss.fm:8547/autodj": {
     "fails": 1,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-10-20"
   },
-  "https://cast.mediaonline.net.ua/loungefm320": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-10"
-  },
   "https://cast1.my-control-panel.com/proxy/geethan3/stream": {
-    "fails": 88,
+    "fails": 89,
     "last_reason": "HTTP 404, 16 bytes",
     "since": "2026-10-29"
   },
   "https://cast3.asurahosting.com/proxy/myfriend/stream": {
-    "fails": 61,
+    "fails": 62,
     "last_reason": "HTTP 404, 16 bytes",
     "since": "2026-11-10"
   },
   "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTU3OTc3NTEsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJhODE3ZWIyZi04YjgzLTRmYjgtYTRmMi02ZjAwOWU4MGIyNmQiLCJpYXQiOjE3OTU3NTQ1NTF9.A7Apo9rfFPTqj9XDGGhwK-EG_7tvIxVIJQT5rDsWeOo": {
-    "fails": 24,
+    "fails": 25,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-27"
   },
   "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTYyMzA5NTMsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJjNDBmZjk2OC1kOWY1LTQ3OTEtYWM2ZS1mYTEyYzFlMDY1ZGYiLCJpYXQiOjE3OTYxODc3NTN9.Jis-7xaQ8qu7cqrGYBFit7FUzSnFox2j_Oxdsjd3JFU": {
-    "fails": 15,
+    "fails": 16,
     "last_reason": "playlist HTTP 403",
     "since": "2026-12-02"
   },
   "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8": {
-    "fails": 4,
+    "fails": 5,
     "last_reason": "playlist HTTP 403",
     "since": "2026-12-08"
   },
-  "https://centova.radioservers.biz/proxy/eastfmc1/stream": {
-    "fails": 6,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-10"
-  },
   "https://centova71.instainternet.com/proxy/tcrliveradio?mp=/stream": {
-    "fails": 115,
+    "fails": 116,
     "last_reason": "HTTP 404 error page",
     "since": "2026-10-20"
   },
@@ -1487,12 +1580,12 @@
     "since": "2026-12-08"
   },
   "https://chaosfm.com:8443/stream": {
-    "fails": 9,
+    "fails": 10,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-05"
   },
   "https://clubflashh.streammachine.co.uk/stream/clubflashh": {
-    "fails": 2,
+    "fails": 3,
     "last_reason": "HTTP 502 error page",
     "since": "2026-12-09"
   },
@@ -1501,50 +1594,45 @@
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-10-20"
   },
+  "https://d3hrxqn1tritdh.cloudfront.net/6ff13de7ea9b53d7/6ff13de7ea9b53d7.m3u8": {
+    "fails": 1,
+    "last_reason": "playlist HTTP 404",
+    "since": "2026-12-10"
+  },
+  "https://de3.amfmph.com/ssl/fmrcamiguin?mp=/live": {
+    "fails": 1,
+    "last_reason": "HTTP 502 error page",
+    "since": "2026-12-10"
+  },
   "https://derti.live24.gr/laikos876": {
-    "fails": 43,
+    "fails": 44,
     "last_reason": "HTTP 502, 0 bytes",
     "since": "2026-11-19"
   },
   "https://eco-live.mediacast.co.il/99fm_aac": {
-    "fails": 3,
+    "fails": 4,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-09"
   },
   "https://edge03.cdn.bitflip.ee:8888/NRJdnb": {
-    "fails": 94,
+    "fails": 95,
     "last_reason": "HTTP 404 error page",
     "since": "2026-10-26"
   },
   "https://edge04.cdn.bitflip.ee:8888/rckmetal": {
-    "fails": 94,
+    "fails": 95,
     "last_reason": "HTTP 404 error page",
     "since": "2026-10-26"
   },
-  "https://enacast.com/radioarenysdemunt/streams/HD": {
-    "fails": 1,
-    "last_reason": "HTTP 404 error page",
-    "since": "2026-12-10"
-  },
   "https://eu4.fastcast4u.com/proxy/makiemaxradio?mp=/1": {
-    "fails": 2,
+    "fails": 3,
     "last_reason": "HTTP 503, 57 bytes",
     "since": "2026-12-09"
   },
   "https://eu8.fastcast4u.com/proxy/ailevdcu?mp=/;": {
-    "fails": 13,
+    "fails": 14,
     "last_reason": "HTTP 502 error page",
     "since": "2026-12-04"
-  },
-  "https://eu8.fastcast4u.com/proxy/bhestfriendfm?mp=%2F1": {
-    "fails": 2,
-    "last_reason": "HTTP 502 error page",
-    "since": "2026-12-09"
-  },
-  "https://eu8.fastcast4u.com/proxy/jefyoduspo?mp=%2Fstream&type=.aac": {
-    "fails": 1,
-    "last_reason": "HTTP 502 error page",
-    "since": "2026-12-10"
   },
   "https://fm.saksoftlabs.com/radio.mp3": {
     "fails": 1,
@@ -1552,83 +1640,78 @@
     "since": "2026-10-20"
   },
   "https://gains.reviveradio.net/proxy/menorah?mp=/stream": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "HTTP 502 error page",
     "since": "2026-10-20"
   },
+  "https://halkinse.80.yayin.com.tr/;": {
+    "fails": 1,
+    "last_reason": "HTTP 403, 24 bytes",
+    "since": "2026-12-10"
+  },
   "https://host2.streamafrica.net/listen/mzati_radio/radio.mp3": {
-    "fails": 9,
+    "fails": 10,
     "last_reason": "HTTP 502 error page",
     "since": "2026-12-05"
   },
-  "https://howlingf-gecko.radioca.st/autodj": {
-    "fails": 5,
-    "last_reason": "HTTP 404 error page",
-    "since": "2026-12-07"
+  "https://i.klikhost.com:9616/stream": {
+    "fails": 1,
+    "last_reason": "HTTP 401, 0 bytes",
+    "since": "2026-12-10"
   },
-  "https://i.klikhost.com:9622/stream": {
+  "https://i.klikhost.com:9620/;": {
+    "fails": 1,
+    "last_reason": "HTTP 401, 0 bytes",
+    "since": "2026-12-10"
+  },
+  "https://i.klikhost.com:9620/stream": {
     "fails": 1,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-12-10"
   },
   "https://icast.connectmedia.hu/4656/mr11.aac": {
-    "fails": 82,
+    "fails": 83,
     "last_reason": "HTTP 404 error page",
     "since": "2026-11-01"
   },
   "https://indianlink1.radioca.st/;": {
-    "fails": 2,
+    "fails": 3,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-12-09"
   },
   "https://irvess.com/stream/irvess": {
-    "fails": 59,
+    "fails": 60,
     "last_reason": "HTTP 404 error page",
     "since": "2026-11-12"
   },
   "https://isb.power99.live/stream": {
-    "fails": 63,
+    "fails": 64,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-11-09"
   },
-  "https://knkx-live-a.edge.audiocdn.com/6284_128k": {
-    "fails": 1,
-    "last_reason": "HTTP 503, 0 bytes",
-    "since": "2026-12-10"
-  },
-  "https://laikinota.gr/laikinota": {
-    "fails": 1,
-    "last_reason": "HTTP 404, 405 bytes",
-    "since": "2026-12-10"
-  },
   "https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8": {
-    "fails": 1,
+    "fails": 2,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-10"
   },
   "https://le11.euddn.net/d15d071d4f73afad16807c29a8cfe7447ef9fb6dc8928de64be3300e8ca0f3ca5c5b547137da3e2640917468e13ac1d7701b052f6ec9a2a3e207246d31ad7e936db6e1331b35e581cf1c988b303c617e81caf69b44a4afdcaceb809a218d0a9dd4aec230d75e57587a911bdb0faaaaa126ba9f040b7014729c340e2ab241ccfc0af5a1112d14756b8f322bf7a153eace53f699eeebaffdff8ab7ca1c91e4b2505f8f7dee05e2d8150305addddea91bd3/elmarikuld.aac": {
-    "fails": 98,
+    "fails": 99,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-10-24"
   },
   "https://lhttp-hw.qtfm.cn/live/1282/64k.mp3": {
-    "fails": 4,
-    "last_reason": "HTTP 200, 0 bytes",
+    "fails": 5,
+    "last_reason": "HTTP 200, 12599 bytes",
     "since": "2026-12-06"
   },
-  "https://lhttp-hw.qtfm.cn/live/1283/64k.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 200, 13882 bytes",
-    "since": "2026-12-10"
-  },
   "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 200, 12288 bytes",
+    "fails": 2,
+    "last_reason": "HTTP 200, 2800 bytes",
     "since": "2026-12-09"
   },
   "https://lhttp-hw.qtfm.cn/live/15318689/64k.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 200, 0 bytes",
+    "fails": 2,
+    "last_reason": "HTTP 200, 4096 bytes",
     "since": "2026-12-10"
   },
   "https://lhttp-hw.qtfm.cn/live/20324/64k.mp3": {
@@ -1641,24 +1724,14 @@
     "last_reason": "HTTP 200, 2800 bytes",
     "since": "2026-12-07"
   },
-  "https://lhttp-hw.qtfm.cn/live/267/64k.mp3": {
-    "fails": 2,
-    "last_reason": "HTTP 200, 0 bytes",
-    "since": "2026-12-09"
-  },
   "https://lhttp-hw.qtfm.cn/live/270/64k.mp3": {
     "fails": 2,
     "last_reason": "HTTP 200, 2799 bytes",
     "since": "2026-12-09"
   },
-  "https://lhttp-hw.qtfm.cn/live/273/64k.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 200, 0 bytes",
-    "since": "2026-12-10"
-  },
   "https://lhttp-hw.qtfm.cn/live/274/64k.mp3": {
-    "fails": 3,
-    "last_reason": "HTTP 200, 1442 bytes",
+    "fails": 4,
+    "last_reason": "HTTP 200, 2800 bytes",
     "since": "2026-12-08"
   },
   "https://lhttp-hw.qtfm.cn/live/275/64k.mp3": {
@@ -1671,18 +1744,13 @@
     "last_reason": "HTTP 200, 2800 bytes",
     "since": "2026-12-09"
   },
-  "https://lhttp-hw.qtfm.cn/live/4917/64k.mp3": {
-    "fails": 3,
-    "last_reason": "HTTP 200, 15322 bytes",
-    "since": "2026-12-07"
-  },
   "https://lhttp-hw.qtfm.cn/live/5022062/64k.mp3": {
-    "fails": 3,
-    "last_reason": "HTTP 200, 0 bytes",
+    "fails": 4,
+    "last_reason": "HTTP 200, 4242 bytes",
     "since": "2026-12-07"
   },
   "https://lhttp-hw.qtfm.cn/live/5022107/64k.mp3": {
-    "fails": 4,
+    "fails": 6,
     "last_reason": "HTTP 200, 4096 bytes",
     "since": "2026-12-09"
   },
@@ -1692,43 +1760,43 @@
     "since": "2026-12-07"
   },
   "https://lhttp-hw.qtfm.cn/live/5037/64k.mp3": {
-    "fails": 3,
-    "last_reason": "HTTP 200, 12392 bytes",
+    "fails": 4,
+    "last_reason": "HTTP 200, 0 bytes",
     "since": "2026-12-07"
   },
   "https://lhttp-hw.qtfm.cn/live/5061/64k.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 200, 4241 bytes",
+    "fails": 2,
+    "last_reason": "HTTP 200, 0 bytes",
     "since": "2026-12-10"
   },
-  "https://lhttp.qingting.fm/live/1263/64k.mp3": {
-    "fails": 3,
-    "last_reason": "HTTP 200, 12599 bytes",
-    "since": "2026-12-08"
-  },
   "https://lhttp.qingting.fm/live/1277/64k.mp3": {
-    "fails": 4,
-    "last_reason": "HTTP 200, 4200 bytes",
+    "fails": 5,
+    "last_reason": "HTTP 200, 5496 bytes",
     "since": "2026-12-07"
   },
-  "https://lhttp.qingting.fm/live/15318668/64k.mp3": {
+  "https://lhttp.qingting.fm/live/1278/64k.mp3": {
     "fails": 1,
-    "last_reason": "HTTP 200, 0 bytes",
+    "last_reason": "HTTP 200, 4200 bytes",
+    "since": "2026-12-10"
+  },
+  "https://lhttp.qingting.fm/live/15318668/64k.mp3": {
+    "fails": 2,
+    "last_reason": "HTTP 200, 12600 bytes",
     "since": "2026-12-08"
   },
   "https://lhttp.qingting.fm/live/20071/64k.mp3": {
-    "fails": 4,
-    "last_reason": "HTTP 200, 9800 bytes",
+    "fails": 6,
+    "last_reason": "HTTP 200, 5600 bytes",
     "since": "2026-12-07"
   },
   "https://lhttp.qingting.fm/live/20192/64k.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 200, 0 bytes",
+    "fails": 2,
+    "last_reason": "HTTP 200, 15400 bytes",
     "since": "2026-12-09"
   },
   "https://lhttp.qingting.fm/live/20211602/64k.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 200, 4096 bytes",
+    "fails": 2,
+    "last_reason": "HTTP 200, 13730 bytes",
     "since": "2026-12-09"
   },
   "https://lhttp.qingting.fm/live/20211702/64k.mp3": {
@@ -1737,8 +1805,8 @@
     "since": "2026-12-10"
   },
   "https://lhttp.qingting.fm/live/20500088/64k.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 200, 4241 bytes",
+    "fails": 2,
+    "last_reason": "HTTP 200, 13730 bytes",
     "since": "2026-12-09"
   },
   "https://lhttp.qingting.fm/live/20701/64k.mp3": {
@@ -1747,28 +1815,33 @@
     "since": "2026-12-09"
   },
   "https://lhttp.qingting.fm/live/267/64k.mp3": {
-    "fails": 2,
-    "last_reason": "HTTP 200, 15131 bytes",
-    "since": "2026-12-08"
-  },
-  "https://lhttp.qingting.fm/live/267/64k.mp3?listening-from-radio-garden=1696445196": {
     "fails": 3,
     "last_reason": "HTTP 200, 0 bytes",
     "since": "2026-12-08"
   },
-  "https://lhttp.qingting.fm/live/270/64k.mp3": {
+  "https://lhttp.qingting.fm/live/267/64k.mp3?listening-from-radio-garden=1696445196": {
     "fails": 4,
-    "last_reason": "HTTP 200, 12495 bytes",
+    "last_reason": "HTTP 200, 8192 bytes",
+    "since": "2026-12-08"
+  },
+  "https://lhttp.qingting.fm/live/270/64k.mp3": {
+    "fails": 5,
+    "last_reason": "HTTP 200, 13882 bytes",
     "since": "2026-12-07"
   },
   "https://lhttp.qingting.fm/live/273/64k.mp3": {
+    "fails": 2,
+    "last_reason": "HTTP 200, 0 bytes",
+    "since": "2026-12-10"
+  },
+  "https://lhttp.qingting.fm/live/274/64k.mp3": {
     "fails": 1,
-    "last_reason": "HTTP 200, 2800 bytes",
+    "last_reason": "HTTP 200, 13937 bytes",
     "since": "2026-12-10"
   },
   "https://lhttp.qingting.fm/live/276/64k.mp3": {
-    "fails": 3,
-    "last_reason": "HTTP 200, 13731 bytes",
+    "fails": 4,
+    "last_reason": "HTTP 200, 2800 bytes",
     "since": "2026-12-08"
   },
   "https://lhttp.qingting.fm/live/336/64k.mp3": {
@@ -1787,13 +1860,13 @@
     "since": "2026-12-09"
   },
   "https://lhttp.qingting.fm/live/4848/64k.mp3": {
-    "fails": 4,
-    "last_reason": "HTTP 200, 15172 bytes",
+    "fails": 5,
+    "last_reason": "HTTP 200, 13730 bytes",
     "since": "2026-12-08"
   },
   "https://lhttp.qingting.fm/live/4915/64k.mp3": {
-    "fails": 2,
-    "last_reason": "HTTP 200, 13688 bytes",
+    "fails": 3,
+    "last_reason": "HTTP 200, 2800 bytes",
     "since": "2026-12-08"
   },
   "https://lhttp.qingting.fm/live/4955/64k.mp3": {
@@ -1801,24 +1874,14 @@
     "last_reason": "HTTP 200, 4096 bytes",
     "since": "2026-12-08"
   },
-  "https://lhttp.qingting.fm/live/5022144/64k.mp3": {
-    "fails": 3,
-    "last_reason": "HTTP 200, 2890 bytes",
-    "since": "2026-12-07"
-  },
   "https://lhttp.qingting.fm/live/5022692/64k.mp3": {
     "fails": 2,
     "last_reason": "HTTP 200, 0 bytes",
     "since": "2026-12-09"
   },
-  "https://lhttp.qtfm.cn/live/1254/64k.mp3": {
-    "fails": 2,
-    "last_reason": "HTTP 200, 1442 bytes",
-    "since": "2026-12-09"
-  },
   "https://lhttp.qtfm.cn/live/1260/64k.mp3": {
-    "fails": 3,
-    "last_reason": "HTTP 200, 4096 bytes",
+    "fails": 4,
+    "last_reason": "HTTP 200, 0 bytes",
     "since": "2026-12-08"
   },
   "https://lhttp.qtfm.cn/live/1262/64k.mp3": {
@@ -1832,8 +1895,8 @@
     "since": "2026-12-08"
   },
   "https://lhttp.qtfm.cn/live/15318317/64k.mp3": {
-    "fails": 2,
-    "last_reason": "HTTP 200, 1442 bytes",
+    "fails": 3,
+    "last_reason": "HTTP 200, 0 bytes",
     "since": "2026-12-08"
   },
   "https://lhttp.qtfm.cn/live/15318341/64k.mp3": {
@@ -1857,29 +1920,29 @@
     "since": "2026-12-09"
   },
   "https://lhttp.qtfm.cn/live/1908/64k.mp3": {
-    "fails": 4,
+    "fails": 5,
     "last_reason": "HTTP 200, 0 bytes",
     "since": "2026-12-07"
   },
   "https://lhttp.qtfm.cn/live/20500149/64k.mp3": {
-    "fails": 4,
-    "last_reason": "HTTP 200, 0 bytes",
+    "fails": 6,
+    "last_reason": "HTTP 200, 12599 bytes",
     "since": "2026-12-09"
   },
   "https://lhttp.qtfm.cn/live/20500150/64k.mp3": {
-    "fails": 4,
-    "last_reason": "HTTP 200, 4096 bytes",
+    "fails": 5,
+    "last_reason": "HTTP 200, 12288 bytes",
     "since": "2026-12-08"
   },
   "https://lhttp.qtfm.cn/live/20500172/64k.mp3": {
-    "fails": 2,
-    "last_reason": "HTTP 200, 13882 bytes",
+    "fails": 3,
+    "last_reason": "HTTP 200, 0 bytes",
     "since": "2026-12-09"
   },
-  "https://lhttp.qtfm.cn/live/20500187/64k.mp3": {
-    "fails": 4,
-    "last_reason": "HTTP 200, 6896 bytes",
-    "since": "2026-12-08"
+  "https://lhttp.qtfm.cn/live/20500182/64k.mp3": {
+    "fails": 1,
+    "last_reason": "HTTP 404 error page",
+    "since": "2026-12-10"
   },
   "https://lhttp.qtfm.cn/live/20500215/64k.mp3": {
     "fails": 1,
@@ -1892,8 +1955,8 @@
     "since": "2026-12-10"
   },
   "https://lhttp.qtfm.cn/live/339/64k.mp3": {
-    "fails": 3,
-    "last_reason": "HTTP 200, 4096 bytes",
+    "fails": 4,
+    "last_reason": "HTTP 200, 11034 bytes",
     "since": "2026-12-08"
   },
   "https://lhttp.qtfm.cn/live/471/64k.mp3": {
@@ -1907,367 +1970,342 @@
     "since": "2026-12-08"
   },
   "https://lhttp.qtfm.cn/live/4938/64k.mp3": {
-    "fails": 2,
-    "last_reason": "HTTP 200, 12600 bytes",
+    "fails": 3,
+    "last_reason": "HTTP 200, 12483 bytes",
     "since": "2026-12-09"
   },
   "https://lhttp.qtfm.cn/live/5022308/64k.mp3": {
-    "fails": 5,
-    "last_reason": "HTTP 200, 2800 bytes",
+    "fails": 6,
+    "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-07"
   },
-  "https://listen.christianrock.net/stream/11/": {
-    "fails": 1,
-    "last_reason": "HTTP 404 error page",
-    "since": "2026-12-10"
-  },
   "https://listen.radioking.com/radio/37085/stream/73406": {
-    "fails": 8,
+    "fails": 9,
     "last_reason": "HTTP 401, 26 bytes",
     "since": "2026-12-06"
   },
   "https://live.netradio.pro/listen/angoni/radio.mp3": {
-    "fails": 91,
+    "fails": 92,
     "last_reason": "HTTP 502 error page",
     "since": "2026-10-27"
   },
   "https://live.radioanisoara.ro:8080/stream": {
-    "fails": 20,
+    "fails": 21,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-26"
   },
   "https://live.radioistara.com/listen/radioistara/radioistara": {
-    "fails": 65,
+    "fails": 66,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-08"
   },
   "https://live.sarrit.com:8010/mazhavilfm": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "HTTP 404 error page",
     "since": "2026-10-20"
   },
   "https://live.sarrit.com:8070/radio.mp3": {
-    "fails": 58,
+    "fails": 59,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-12"
   },
+  "https://live.sgpc.net:8443/;nocache=889869": {
+    "fails": 1,
+    "last_reason": "HTTP 0, 0 bytes",
+    "since": "2026-12-10"
+  },
+  "https://live.sgpc.net:8443/;stream.mp3": {
+    "fails": 1,
+    "last_reason": "HTTP 0, 0 bytes",
+    "since": "2026-12-10"
+  },
   "https://live7digi.antenaplay.ro/radiozu/radiozu-48000.m3u8": {
-    "fails": 74,
+    "fails": 75,
     "last_reason": "playlist HTTP 0",
     "since": "2026-11-04"
   },
+  "https://loki.mental-media.gr:8038/index.html": {
+    "fails": 1,
+    "last_reason": "HTTP 0, 0 bytes",
+    "since": "2026-12-10"
+  },
   "https://luckyfm.duckdns.org:5000/stream": {
-    "fails": 46,
+    "fails": 47,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-17"
   },
   "https://mdstrm.com/audio/66a01759c5aa2b85d66b5933/live.m3u8": {
-    "fails": 55,
+    "fails": 56,
     "last_reason": "playlist HTTP 400",
     "since": "2026-11-14"
   },
   "https://mdstrm.com/audio/66ad14f0917845e9b7570bf2/live.m3u8": {
-    "fails": 55,
+    "fails": 56,
     "last_reason": "playlist HTTP 400",
     "since": "2026-11-14"
   },
   "https://mediaserv38.live-streams.nl:8107/stream": {
-    "fails": 81,
+    "fails": 82,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-01"
   },
   "https://mediaserv68.live-streams.nl:8067/stream": {
-    "fails": 17,
+    "fails": 18,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-12-01"
   },
+  "https://mettaswara.com:8700//slowrock": {
+    "fails": 1,
+    "last_reason": "HTTP 404 error page",
+    "since": "2026-12-10"
+  },
+  "https://mettaswara.com:8700/d4d": {
+    "fails": 1,
+    "last_reason": "HTTP 404 error page",
+    "since": "2026-12-10"
+  },
   "https://minisw.imbc.com/dsfm/_definst_/sfm.stream/playlist.m3u8?_lsu_sa_=64E1F515B3DD39F48D49D51B3F91F845A50235B5F40922623ED07Ca116813F96CCaF730F3DC2214C80793FA186bFA16366EDFB96805BA121B665FD1CA71F6B51539415FBACA311F4A80729A53AF1048CA6914FF7BE19FF3E13D0925748C307DD003B1B90C59F159D6854E59D759DDFEB": {
-    "fails": 57,
+    "fails": 58,
     "last_reason": "playlist HTTP 400",
     "since": "2026-11-13"
   },
   "https://minisw.imbc.com/dsfm/_definst_/sfm.stream/playlist.m3u8?_lsu_sa_=6D214F1AB3B937B4464655943BC1E840B5E13B45D4087229330032aE26CA3636C9a9C34834A2504DE05B33E151bE51B213B77F9FE26B279AB804A464475E9C92804C7BBCC4941D71EAAF8323309BFEDF247DAD862661548BD0BA2082A11AC1A06EFAFA0A98EE2762FCDE77E681910FA8": {
-    "fails": 45,
+    "fails": 46,
     "last_reason": "playlist HTTP 400",
     "since": "2026-11-18"
   },
   "https://netradio.live24.gr/laikos876": {
-    "fails": 43,
+    "fails": 44,
     "last_reason": "HTTP 502, 0 bytes",
     "since": "2026-11-19"
   },
   "https://noasrv.caster.fm:10001/live": {
-    "fails": 39,
+    "fails": 40,
     "last_reason": "HTTP 404 error page",
     "since": "2026-11-20"
   },
+  "https://nova-radio.neterra.tv/veselinaretro": {
+    "fails": 1,
+    "last_reason": "HTTP 0, 0 bytes",
+    "since": "2026-12-10"
+  },
   "https://onair.pulsefm.cloud/listen/pulsefm/pulsefm": {
-    "fails": 8,
+    "fails": 9,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-05"
   },
   "https://online-novodnistrovsk.pp.ua:8443/playHD": {
-    "fails": 5,
+    "fails": 6,
     "last_reason": "HTTP 404 error page",
     "since": "2026-12-08"
   },
   "https://oxygenmusic.hu:8443/oxygenmusic_gyor_hd": {
-    "fails": 24,
+    "fails": 25,
     "last_reason": "HTTP 404 error page",
     "since": "2026-11-27"
   },
   "https://peacefm-atunwadigital.streamguys1.com/peacefm?amsparams=playerid%3ASGplayer%3Bskey%3A1611468493100%3B&awparams=playerid%3ASGplayer%3Bplayerid%3ASGplayer%3Bplayerid%3ASGplayer%3B&us_privacy=1YNN&us_privacy=1YNN&us_privacy=1YNN": {
-    "fails": 1,
+    "fails": 2,
     "last_reason": "HTTP 502, 0 bytes",
     "since": "2026-12-10"
   },
-  "https://play.primeradio.al/primeshqip": {
-    "fails": 1,
-    "last_reason": "HTTP 404 error page",
-    "since": "2026-12-10"
-  },
   "https://play.radioking.io/sayhifm": {
-    "fails": 49,
+    "fails": 50,
     "last_reason": "HTTP 404, 0 bytes",
     "since": "2026-11-16"
   },
   "https://play.streamafrica.net/profkradio": {
-    "fails": 9,
+    "fails": 10,
     "last_reason": "HTTP 502 error page",
     "since": "2026-12-05"
   },
-  "https://play.streamafrica.net/vol": {
-    "fails": 1,
-    "last_reason": "HTTP 200, 9576 bytes",
-    "since": "2026-12-10"
-  },
   "https://playerservices.streamtheworld.com/api/livestream-redirect/OLIVE1063.mp3": {
-    "fails": 18,
+    "fails": 19,
     "last_reason": "HTTP 404 error page",
     "since": "2026-12-01"
   },
   "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_OLIVE_RETRO_S03_SC": {
-    "fails": 18,
+    "fails": 19,
     "last_reason": "HTTP 404 error page",
     "since": "2026-12-01"
   },
   "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_SUNO_MELODY_S06.mp3": {
-    "fails": 18,
+    "fails": 19,
     "last_reason": "HTTP 404 error page",
     "since": "2026-12-01"
   },
   "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_SUNO_TAMIL_S01.mp3": {
-    "fails": 18,
+    "fails": 19,
     "last_reason": "HTTP 404 error page",
     "since": "2026-12-01"
   },
-  "https://ptmirror3.passiontimes.hk/hls3/stream.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 403",
-    "since": "2026-12-10"
-  },
-  "https://pub0101.101.ru/stream/pro/aac/64/36": {
-    "fails": 1,
-    "last_reason": "HTTP 502 error page",
-    "since": "2026-12-10"
-  },
-  "https://puma.streemlion.com:2125/stream": {
-    "fails": 16,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-02"
-  },
-  "https://qurango.net/radio/mahmoud_khalil_alhussary_warsh": {
-    "fails": 74,
-    "last_reason": "HTTP 502 error page",
-    "since": "2026-11-04"
-  },
-  "https://r1.comcities.com/proxy/fotonline/stream": {
-    "fails": 103,
-    "last_reason": "HTTP 404, 16 bytes",
-    "since": "2026-10-22"
-  },
-  "https://radio.safasindo.com/listen/radio_safasindo/radio.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 404, 405 bytes",
-    "since": "2026-12-10"
-  },
-  "https://radio.wavespb.com/live/0b169b8c30f2f151/0b169b8c30f2f151.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-10"
-  },
-  "https://radio.wavespb.com/live/1b5f328e785c8cf2/1b5f328e785c8cf2.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-10"
-  },
-  "https://radio.wavespb.com/live/278ca8613f27411e/278ca8613f27411e.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-10"
-  },
-  "https://radio.wavespb.com/live/464360d5ed44082b/464360d5ed44082b.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-10"
-  },
-  "https://radio.wavespb.com/live/4b077b809c20f314/4b077b809c20f314.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-10"
-  },
-  "https://radio.wavespb.com/live/54f9c9d68de4282b/54f9c9d68de4282b.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-10"
-  },
-  "https://radio.wavespb.com/live/67a9516c2ccd3fd5/67a9516c2ccd3fd5.m3u8": {
-    "fails": 2,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-09"
-  },
-  "https://radio.wavespb.com/live/6878cc031c86befd/6878cc031c86befd.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-10"
-  },
-  "https://radio.wavespb.com/live/c0df5324304ad39e/c0df5324304ad39e.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-10"
-  },
-  "https://radio02.ferozo.com/proxy/ra01000409?mp=/stream": {
+  "https://pu.klikhost.com/proxy/onixradio/stream": {
     "fails": 1,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-12-10"
   },
-  "https://radio4.pro-fhi.net/live/RadioMotoButemboBeni?1712401009868": {
+  "https://puma.streemlion.com:2125/stream": {
+    "fails": 17,
+    "last_reason": "HTTP 0, 0 bytes",
+    "since": "2026-12-02"
+  },
+  "https://qurango.net/radio/mahmoud_khalil_alhussary_warsh": {
+    "fails": 75,
+    "last_reason": "HTTP 502 error page",
+    "since": "2026-11-04"
+  },
+  "https://r1.comcities.com/proxy/fotonline/stream": {
+    "fails": 104,
+    "last_reason": "HTTP 404, 16 bytes",
+    "since": "2026-10-22"
+  },
+  "https://radio-trtmemleketimfm.medya.trt.com.tr/master.m3u8": {
     "fails": 1,
-    "last_reason": "HTTP 503, 0 bytes",
+    "last_reason": "playlist HTTP 206",
+    "since": "2026-12-10"
+  },
+  "https://radio-trtradyo6.medya.trt.com.tr/master.m3u8": {
+    "fails": 1,
+    "last_reason": "playlist HTTP 206",
+    "since": "2026-12-10"
+  },
+  "https://radio-trttrabzon.medya.trt.com.tr/master.m3u8": {
+    "fails": 1,
+    "last_reason": "playlist HTTP 206",
+    "since": "2026-12-10"
+  },
+  "https://radio-trttsr.medya.trt.com.tr/master.m3u8": {
+    "fails": 1,
+    "last_reason": "playlist HTTP 206",
+    "since": "2026-12-10"
+  },
+  "https://radio.safasindo.com/listen/radio_safasindo/radio.mp3": {
+    "fails": 2,
+    "last_reason": "HTTP 404, 405 bytes",
+    "since": "2026-12-10"
+  },
+  "https://radio.wavespb.com/live/4b077b809c20f314/4b077b809c20f314.m3u8": {
+    "fails": 2,
+    "last_reason": "playlist HTTP 404",
     "since": "2026-12-10"
   },
   "https://radioalinafe.live/stream": {
+    "fails": 2,
+    "last_reason": "HTTP 404 error page",
+    "since": "2026-12-10"
+  },
+  "https://radiocaroline.ice.infomaniak.ch/radiocaroline-128.mp3": {
     "fails": 1,
     "last_reason": "HTTP 404 error page",
     "since": "2026-12-10"
   },
   "https://radiohelmna.com/stream/;": {
-    "fails": 3,
+    "fails": 4,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-12-09"
   },
   "https://radiohost.ifastekpanel.com/listen/kingdom/live": {
-    "fails": 2,
+    "fails": 3,
     "last_reason": "HTTP 404, 405 bytes",
     "since": "2026-12-09"
   },
   "https://radiohub.kz/s/retrofm/112/playlist.m3u8": {
-    "fails": 8,
+    "fails": 9,
     "last_reason": "playlist HTTP 403",
     "since": "2026-12-06"
   },
+  "https://radioinside.eu/live.mp3": {
+    "fails": 1,
+    "last_reason": "HTTP 404 error page",
+    "since": "2026-12-10"
+  },
   "https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTU3NzI1MzksInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNTdmMGM0NDUtYjE0ZC00ZDg0LTg5ZWMtNGQ1M2Q1MWY2NTZlIiwiaWF0IjoxNzk1NzI5MzM5fQ.A4ei2tKVL8QSYYzRL4gbJVkO5XpMEVMJcuvFw9hFG2o": {
-    "fails": 24,
+    "fails": 25,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-27"
   },
   "https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTUzNDA1NDUsInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiMmM3N2Y0OWQtMmMwNC00NzI0LWEyZDctZTI5NmY2ODU5MTI3IiwiaWF0IjoxNzk1Mjk3MzQ1fQ.ogrvyuex-WiDQftyUNWwTz8sjhhenmRKlTlA2f9P74g": {
-    "fails": 35,
+    "fails": 36,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-22"
   },
   "https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTU3Nzg0MTEsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjFlYmI1OWU4LTc0NzAtNDRjZC1iM2M5LTNhZTY2ZWM2MzRkYiIsImlhdCI6MTc5NTczNTIxMX0.TRpopKQtkN1DK5iu0Qb_OrPM5JdF-XHxXPkWVOyHWGY": {
-    "fails": 24,
+    "fails": 25,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-27"
   },
   "https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTUzNDY0MDksInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImM5MmZlOWUyLWYzMDMtNDRhZi1hNDU1LTJkMDc2MjQwNjkwNiIsImlhdCI6MTc5NTMwMzIwOX0.qr36tOzDSgZEZfGjKj41FLZbWUzEv2fM1LWXq3BbRJ8": {
-    "fails": 35,
+    "fails": 36,
     "last_reason": "playlist HTTP 403",
     "since": "2026-11-22"
   },
   "https://radiotangouno-online.pl/radio/8000/radio.mp3": {
-    "fails": 1,
+    "fails": 2,
     "last_reason": "HTTP 502 error page",
     "since": "2026-12-10"
   },
   "https://radyo.duhnet.tv/ak_dtvh_slowturk": {
-    "fails": 52,
+    "fails": 53,
     "last_reason": "HTTP 404 error page",
     "since": "2026-11-15"
   },
   "https://radyo.ilef.net/stream": {
-    "fails": 87,
+    "fails": 88,
     "last_reason": "HTTP 404 error page",
     "since": "2026-10-29"
   },
   "https://radyo.yayin.com.tr:6040/stream": {
-    "fails": 26,
+    "fails": 27,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-26"
   },
   "https://radyo.yayindakiler.com:4078/stream": {
-    "fails": 1,
+    "fails": 2,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-12-10"
   },
   "https://rockfm-cope.flumotion.com/chunks.m3u8": {
-    "fails": 58,
+    "fails": 59,
     "last_reason": "playlist HTTP 404",
     "since": "2026-11-12"
   },
   "https://s1.forstream.it:8070/radiocentrale.mp3": {
-    "fails": 7,
+    "fails": 8,
     "last_reason": "HTTP 404 error page",
     "since": "2026-12-06"
   },
   "https://s10.streamingcloud.online/stream/13664": {
-    "fails": 4,
+    "fails": 5,
     "last_reason": "HTTP 502 error page",
     "since": "2026-12-08"
   },
-  "https://s5.radioforge.com:7908/live?n=77357": {
-    "fails": 1,
-    "last_reason": "HTTP 503 error page",
-    "since": "2026-12-09"
-  },
   "https://s6.citrus3.com:8396/stream": {
-    "fails": 18,
+    "fails": 19,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-01"
   },
   "https://s7.voscast.com:9563/stream": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-10-20"
   },
-  "https://s8.iqstreaming.com:8034/stream": {
-    "fails": 2,
-    "last_reason": "HTTP 404 error page",
-    "since": "2026-12-10"
-  },
-  "https://sc.dansbandsradio.se/dbr64.aac": {
-    "fails": 3,
-    "last_reason": "HTTP 503 error page",
-    "since": "2026-12-10"
-  },
   "https://server.radioimeldafm.co.id/radio/8010/swarasemarang": {
-    "fails": 85,
+    "fails": 86,
     "last_reason": "HTTP 404 error page",
     "since": "2026-10-30"
   },
   "https://server03.quran-uni.com:7029/stream": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-10-20"
   },
   "https://servidor15-3.brlogic.com:7088/live?source=15118": {
-    "fails": 24,
+    "fails": 25,
     "last_reason": "HTTP 404 error page",
     "since": "2026-11-27"
   },
   "https://sohostream.djonline.fi:8008/radio": {
-    "fails": 81,
+    "fails": 82,
     "last_reason": "HTTP 404 error page",
     "since": "2026-10-31"
   },
@@ -2277,87 +2315,47 @@
     "since": "2026-10-22"
   },
   "https://stm01.streammaximum.com:8194/;": {
-    "fails": 46,
+    "fails": 47,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-17"
   },
-  "https://stm17.painelcast.com:7442/stream": {
-    "fails": 1,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-12-10"
-  },
   "https://str.yodacdn.net/radio_respublica/video.m3u8": {
-    "fails": 105,
+    "fails": 106,
     "last_reason": "segment HTTP 404, 10 bytes",
     "since": "2026-10-21"
   },
+  "https://stream-146.zeno.fm/60cb36c29heuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MGNiMzZjMjloZXV2IiwiaG9zdCI6InN0cmVhbS0xNDYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6ImJMWEdONUVnUWFpUG1ETU1EeUhYX2ciLCJpYXQiOjE3NDE0MzA4NjIsImV4cCI6MTc0MTQzMDkyMn0.4qElo5I_0GF5A3aE5mUfF6T44wqKi0drur2zii2Q0KA": {
+    "fails": 2,
+    "last_reason": "HTTP 503, 40 bytes",
+    "since": "2026-12-10"
+  },
   "https://stream-176.zeno.fm/mwam2yirv1pvv": {
-    "fails": 30,
+    "fails": 31,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-11-24"
   },
   "https://stream.dxbh.net/main_mp3": {
-    "fails": 78,
+    "fails": 79,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-02"
   },
-  "https://stream.ehrhiti.lv:8000/Stream_12.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-10"
-  },
   "https://stream.ehrhiti.lv:8000/Stream_14.aac": {
-    "fails": 48,
-    "last_reason": "HTTP 0, 0 bytes",
+    "fails": 49,
+    "last_reason": "HTTP 404 error page",
     "since": "2026-11-16"
   },
-  "https://stream.ehrhiti.lv:8000/Stream_23.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-10"
-  },
-  "https://stream.ehrhiti.lv:8000/Stream_25.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-10"
-  },
-  "https://stream.ehrhiti.lv:8000/Stream_32.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-10"
-  },
-  "https://stream.ehrhiti.lv:8000/Stream_36.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-10"
-  },
-  "https://stream.ehrhiti.lv:8000/Stream_64.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-10"
-  },
-  "https://stream.ehrhiti.lv:8000/Stream_67.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-10"
-  },
   "https://stream.ehrhiti.lv:8000/Stream_73.mp3": {
-    "fails": 39,
-    "last_reason": "HTTP 0, 0 bytes",
+    "fails": 40,
+    "last_reason": "HTTP 404 error page",
     "since": "2026-11-20"
   },
-  "https://stream.ehrhiti.lv:8000/Stream_78.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-10"
-  },
   "https://stream.hostbee.nl:5740/stream": {
-    "fails": 25,
+    "fails": 26,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-27"
   },
   "https://stream.lazaradio.com/live.mp3": {
-    "fails": 1,
+    "fails": 2,
     "last_reason": "HTTP 503 error page",
     "since": "2026-12-10"
   },
@@ -2372,117 +2370,162 @@
     "since": "2026-10-20"
   },
   "https://stream.radiojar.com/u7d8heq3bnzuv": {
-    "fails": 106,
+    "fails": 107,
     "last_reason": "HTTP 404, 0 bytes",
     "since": "2026-10-21"
   },
+  "https://stream.radiotedu.com/cazz": {
+    "fails": 1,
+    "last_reason": "HTTP 0, 0 bytes",
+    "since": "2026-12-10"
+  },
+  "https://stream.radiotedu.com/cazz-flac": {
+    "fails": 1,
+    "last_reason": "HTTP 0, 0 bytes",
+    "since": "2026-12-10"
+  },
+  "https://stream.radiotedu.com/classic": {
+    "fails": 1,
+    "last_reason": "HTTP 0, 0 bytes",
+    "since": "2026-12-10"
+  },
+  "https://stream.radiotedu.com/classic-flac": {
+    "fails": 1,
+    "last_reason": "HTTP 0, 0 bytes",
+    "since": "2026-12-10"
+  },
+  "https://stream.radiotedu.com/lofi": {
+    "fails": 1,
+    "last_reason": "HTTP 0, 0 bytes",
+    "since": "2026-12-10"
+  },
+  "https://stream.radiotedu.com/rock": {
+    "fails": 1,
+    "last_reason": "HTTP 0, 0 bytes",
+    "since": "2026-12-10"
+  },
   "https://stream.radiovexa.com/allos-fm.mp3": {
-    "fails": 2,
+    "fails": 3,
     "last_reason": "HTTP 200, 0 bytes",
     "since": "2026-12-09"
   },
   "https://stream.rcast.net/68750": {
-    "fails": 17,
+    "fails": 18,
     "last_reason": "HTTP 500 error page",
     "since": "2026-12-01"
   },
   "https://stream.ticheradio.sk/tiche.mp3": {
-    "fails": 84,
+    "fails": 85,
     "last_reason": "HTTP 502 error page",
     "since": "2026-10-31"
   },
-  "https://stream.zeno.fm/72k4a597rs8uv": {
-    "fails": 126,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-11-09"
-  },
-  "https://stream.zeno.fm/8a4eqkd0pnhvv": {
-    "fails": 63,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-11-09"
-  },
-  "https://stream.zeno.fm/9k5ku7bhb8zuv": {
-    "fails": 117,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-10-20"
-  },
-  "https://stream.zeno.fm/ekhjwjjj0a0vv": {
-    "fails": 78,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-11-02"
-  },
-  "https://stream.zeno.fm/evaq9ab4k0hvv": {
-    "fails": 39,
-    "last_reason": "HTTP 404, 0 bytes",
-    "since": "2026-11-20"
-  },
-  "https://stream.zeno.fm/f3nc8x3tywzuv": {
-    "fails": 117,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-10-20"
-  },
-  "https://stream.zeno.fm/gqmh0caknchvv": {
-    "fails": 117,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-10-20"
-  },
-  "https://stream.zeno.fm/mfn3gkbvty8uv": {
-    "fails": 117,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-10-20"
-  },
-  "https://stream.zeno.fm/mwam2yirv1pvv": {
-    "fails": 60,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-11-24"
-  },
-  "https://stream.zeno.fm/ndi9k9r4lp9uv": {
+  "https://stream.zeno.fm/449xd1stlsqtv": {
     "fails": 1,
     "last_reason": "HTTP 503, 40 bytes",
     "since": "2026-12-10"
   },
+  "https://stream.zeno.fm/60cb36c29heuv": {
+    "fails": 2,
+    "last_reason": "HTTP 503, 40 bytes",
+    "since": "2026-12-10"
+  },
+  "https://stream.zeno.fm/72k4a597rs8uv": {
+    "fails": 128,
+    "last_reason": "HTTP 401, 0 bytes",
+    "since": "2026-11-09"
+  },
+  "https://stream.zeno.fm/8a4eqkd0pnhvv": {
+    "fails": 64,
+    "last_reason": "HTTP 401, 0 bytes",
+    "since": "2026-11-09"
+  },
+  "https://stream.zeno.fm/8sn7cac604zuv": {
+    "fails": 1,
+    "last_reason": "HTTP 503, 40 bytes",
+    "since": "2026-12-10"
+  },
+  "https://stream.zeno.fm/9k5ku7bhb8zuv": {
+    "fails": 118,
+    "last_reason": "HTTP 401, 0 bytes",
+    "since": "2026-10-20"
+  },
+  "https://stream.zeno.fm/be5bqmk1k18uv": {
+    "fails": 1,
+    "last_reason": "HTTP 503, 40 bytes",
+    "since": "2026-12-10"
+  },
+  "https://stream.zeno.fm/ekhjwjjj0a0vv": {
+    "fails": 79,
+    "last_reason": "HTTP 401, 0 bytes",
+    "since": "2026-11-02"
+  },
+  "https://stream.zeno.fm/evaq9ab4k0hvv": {
+    "fails": 40,
+    "last_reason": "HTTP 404, 0 bytes",
+    "since": "2026-11-20"
+  },
+  "https://stream.zeno.fm/f3nc8x3tywzuv": {
+    "fails": 118,
+    "last_reason": "HTTP 401, 0 bytes",
+    "since": "2026-10-20"
+  },
+  "https://stream.zeno.fm/gqmh0caknchvv": {
+    "fails": 118,
+    "last_reason": "HTTP 401, 0 bytes",
+    "since": "2026-10-20"
+  },
+  "https://stream.zeno.fm/mfn3gkbvty8uv": {
+    "fails": 118,
+    "last_reason": "HTTP 401, 0 bytes",
+    "since": "2026-10-20"
+  },
+  "https://stream.zeno.fm/mwam2yirv1pvv": {
+    "fails": 62,
+    "last_reason": "HTTP 401, 0 bytes",
+    "since": "2026-11-24"
+  },
   "https://stream.zeno.fm/qpq7hygy77zuv": {
-    "fails": 39,
+    "fails": 40,
     "last_reason": "HTTP 404, 0 bytes",
     "since": "2026-11-20"
   },
   "https://stream.zeno.fm/rdcci38kky4vv": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-10-20"
   },
   "https://stream.zeno.fm/unwq3jdyhmbuv": {
-    "fails": 59,
+    "fails": 60,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-11-12"
   },
   "https://stream.zeno.fm/w9kku8utuy8uv": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-10-20"
   },
   "https://stream.zeno.fm/x2baeup395quv": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-10-20"
   },
   "https://stream.zeno.fm/xwlwqmiogncvv": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-10-20"
   },
   "https://stream1.radionepal.gov.np/live/": {
-    "fails": 8,
+    "fails": 9,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-06"
   },
-  "https://streamasiacdn.atc-labs.com/shardaradio.aac": {
+  "https://streamasiacdn.atc-labs.com/jaipurradio.aac": {
     "fails": 1,
     "last_reason": "HTTP 404 error page",
     "since": "2026-12-10"
   },
   "https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8": {
-    "fails": 72,
+    "fails": 73,
     "last_reason": "segment HTTP 404, 153 bytes",
     "since": "2026-11-05"
   },
@@ -2491,35 +2534,50 @@
     "last_reason": "HTTP 403 error page",
     "since": "2026-10-20"
   },
+  "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8": {
+    "fails": 1,
+    "last_reason": "playlist HTTP 206",
+    "since": "2026-12-10"
+  },
   "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8": {
-    "fails": 8,
+    "fails": 9,
     "last_reason": "playlist HTTP 206",
     "since": "2026-12-06"
   },
+  "https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8": {
+    "fails": 1,
+    "last_reason": "playlist HTTP 206",
+    "since": "2026-12-10"
+  },
+  "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8": {
+    "fails": 1,
+    "last_reason": "playlist HTTP 206",
+    "since": "2026-12-10"
+  },
+  "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8": {
+    "fails": 1,
+    "last_reason": "playlist HTTP 206",
+    "since": "2026-12-10"
+  },
+  "https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8": {
+    "fails": 1,
+    "last_reason": "playlist HTTP 206",
+    "since": "2026-12-10"
+  },
   "https://streaming.radiokerala.in/listen/radio_kerala/radio.mp3": {
-    "fails": 48,
+    "fails": 49,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-16"
   },
   "https://streaming.softnep.net:10994/;stream.nsv": {
-    "fails": 12,
+    "fails": 13,
     "last_reason": "HTTP 503 error page",
     "since": "2026-12-04"
   },
   "https://streaming.softnep.net:10996/;stream.nsv&type=mp3&volume=60": {
-    "fails": 29,
+    "fails": 30,
     "last_reason": "HTTP 503 error page",
     "since": "2026-11-25"
-  },
-  "https://streams.chillaxfm.lv/chillax": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-10"
-  },
-  "https://streams.chillaxfm.lv/chillaxfm": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-10"
   },
   "https://streams.radio.co/s4e89ff5bd/listen": {
     "fails": 4,
@@ -2527,68 +2585,63 @@
     "since": "2026-10-20"
   },
   "https://thaalam.out.airtime.pro/thaalam_b": {
-    "fails": 38,
+    "fails": 39,
     "last_reason": "HTTP 404 error page",
     "since": "2026-11-21"
   },
   "https://thaalam.tamilfmradios.com/live": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "HTTP 403, 2 bytes",
     "since": "2026-10-20"
   },
   "https://tx-bauerse.sharp-stream.com/http_live.php?i=nrj_instreamtest_se_mp3": {
-    "fails": 61,
+    "fails": 62,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-10"
   },
   "https://tx-bauerse.sharp-stream.com/http_live.php?ua=WEB&i=rockklassiker_instream_se_mp3": {
-    "fails": 61,
+    "fails": 62,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-10"
   },
-  "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream": {
-    "fails": 1,
-    "last_reason": "HTTP 200, 205 bytes",
-    "since": "2026-12-10"
-  },
   "https://usa10.fastcast4u.com:8110/;?type=http&nocache=3": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-10-20"
   },
   "https://usa14.fastcast4u.com/proxy/bobbygeo?mp=/;": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "HTTP 404, 16 bytes",
     "since": "2026-10-20"
   },
   "https://usa15.fastcast4u.com/proxy/radiomall/stream": {
-    "fails": 117,
+    "fails": 118,
     "last_reason": "HTTP 502 error page",
     "since": "2026-10-20"
   },
   "https://vojvodjanski.com/radiosubotica": {
-    "fails": 72,
+    "fails": 73,
     "last_reason": "HTTP 410 error page",
     "since": "2026-11-05"
-  },
-  "https://webtvstream.bhtelecom.ba/radio_gorazde.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-10"
   },
   "https://www.appradio.app:8010//live": {
     "fails": 32,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-11-08"
   },
+  "https://yayin.turkhosted.com:6068/stream?/;stream.mp3": {
+    "fails": 1,
+    "last_reason": "HTTP 401, 0 bytes",
+    "since": "2026-12-10"
+  },
+  "https://zas3.ndx.co.za:8002/stream": {
+    "fails": 1,
+    "last_reason": "HTTP 404 error page",
+    "since": "2026-12-10"
+  },
   "https://zas7.ndx.co.za:8020/stream": {
-    "fails": 8,
+    "fails": 10,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-08"
-  },
-  "https://ztnr.rtve.es/ztnr/1694255.m3u8": {
-    "fails": 1,
-    "last_reason": "segment HTTP 403, 0 bytes",
-    "since": "2026-12-10"
   }
 }

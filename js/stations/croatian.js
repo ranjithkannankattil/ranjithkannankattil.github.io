@@ -427,11 +427,13 @@ window.STATIONS = [
     "name": "HRT Radio Split",
     "category": "music",
     "streams": [
+      "https://25553.live.streamtheworld.com/SPLITAAC_SC",
       "https://23623.live.streamtheworld.com/SPLITAAC_SC"
     ],
     "added": "2026-10-24",
     "br": [
-      64
+      64,
+      0
     ]
   },
   {
@@ -853,7 +855,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -1212,7 +1214,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-deejay",
@@ -1455,4 +1459,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

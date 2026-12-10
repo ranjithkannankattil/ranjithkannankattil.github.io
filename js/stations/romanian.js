@@ -72,7 +72,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/EuropaFM_aac"
     ],
     "br": [
-      64
+      40
     ]
   },
   {
@@ -104,7 +104,8 @@ window.STATIONS = [
     "streams": [
       "https://live.radioanisoara.ro:8080/stream"
     ],
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "rockfm",
@@ -1620,7 +1621,10 @@ window.STATIONS = [
     "streams": [
       "https://radioendirect.net/stream/125928"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-balkan-romania",
@@ -1755,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

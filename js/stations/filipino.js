@@ -101,7 +101,9 @@ window.STATIONS = [
     "streams": [
       "https://centova.radioservers.biz/proxy/eastfmc1/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "budots-fm-98-9",
@@ -289,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      74
+      69
     ]
   },
   {
@@ -709,10 +711,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -783,7 +782,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -794,9 +793,7 @@ window.STATIONS = [
       "https://de3.amfmph.com/ssl/fmrcamiguin?mp=/live"
     ],
     "added": "2026-11-14",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-143",
@@ -896,7 +893,9 @@ window.STATIONS = [
       "https://eu8.fastcast4u.com/proxy/bhestfriendfm?mp=%2F1"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "104-7-ofw-heart-fm",
@@ -953,7 +952,10 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8050/radio.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "guimaraskiss-fm",
@@ -962,7 +964,10 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8010/radio.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-lvdl",
@@ -1008,7 +1013,9 @@ window.STATIONS = [
       "https://eu8.fastcast4u.com/proxy/jefyoduspo?mp=%2Fstream&type=.aac"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "143-7-dream-love-fm",
@@ -1113,7 +1120,10 @@ window.STATIONS = [
     "streams": [
       "https://live.tambayan.app/himbing.mp3"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

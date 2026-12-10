@@ -64,8 +64,8 @@ window.STATIONS = [
       "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
     ],
     "br": [
-      63,
-      63
+      64,
+      64
     ]
   },
   {
@@ -205,7 +205,7 @@ window.STATIONS = [
       "https://trt.radyotvonline.net/trt1"
     ],
     "br": [
-      129
+      130
     ]
   },
   {
@@ -304,7 +304,7 @@ window.STATIONS = [
       "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -326,10 +326,7 @@ window.STATIONS = [
       "https://stream.radiotedu.com/cazz-flac",
       "https://stream.radiotedu.com/cazz"
     ],
-    "br": [
-      320,
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radyo-ilahi",
@@ -446,9 +443,7 @@ window.STATIONS = [
       "https://23613.live.streamtheworld.com/POP90AAC_SC"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "bars-radyo-104-8",
@@ -496,7 +491,8 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "power-dance",
@@ -567,7 +563,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -639,7 +635,8 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radyo-mezopotamya",
@@ -675,7 +672,8 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "dinamo-fm-legacy",
@@ -697,9 +695,7 @@ window.STATIONS = [
       "https://stream.radiotedu.com/lofi"
     ],
     "added": "2026-10-26",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "canliradyo-tr-canl-radyo-mac-dinle",
@@ -847,9 +843,7 @@ window.STATIONS = [
       "https://yayin.turkhosted.com:6068/stream?/;stream.mp3"
     ],
     "added": "2026-10-28",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "mekke-fm",
@@ -1015,7 +1009,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1193,10 +1187,7 @@ window.STATIONS = [
       "https://stream.radiotedu.com/classic-flac"
     ],
     "added": "2026-11-02",
-    "br": [
-      320,
-      320
-    ]
+    "offline": true
   },
   {
     "id": "lp-roman-fm",
@@ -1389,11 +1380,13 @@ window.STATIONS = [
     "name": "JoyTürk Rock",
     "category": "music",
     "streams": [
+      "https://21633.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac?/;stream.mp3",
       "https://23613.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac"
     ],
     "added": "2026-11-04",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1692,9 +1685,7 @@ window.STATIONS = [
       "https://stream.radiotedu.com/rock"
     ],
     "added": "2026-11-09",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-turkish",
@@ -1745,4 +1736,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

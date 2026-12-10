@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      66
+      68
     ]
   },
   {
@@ -349,9 +349,7 @@ window.STATIONS = [
     "streams": [
       "https://19993.live.streamtheworld.com/VERONICA_SC"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "90s-dance-by-mix-iheart-radio-online-aci",
@@ -382,7 +380,9 @@ window.STATIONS = [
     "streams": [
       "https://radio02.ferozo.com/proxy/ra01000409?mp=/stream"
     ],
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "la-ke-buena-ciudad-de-mexico-92-9-fm-xeq",
@@ -738,7 +738,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -1762,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

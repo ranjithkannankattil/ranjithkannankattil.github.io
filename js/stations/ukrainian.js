@@ -206,6 +206,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -486,7 +489,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       320,
-      0
+      320
     ]
   },
   {
@@ -1430,7 +1433,10 @@ window.STATIONS = [
     "streams": [
       "https://ipradio.net:8443/radiosmak"
     ],
-    "added": "2026-11-07"
+    "added": "2026-11-07",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-druzi",
@@ -1769,4 +1775,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

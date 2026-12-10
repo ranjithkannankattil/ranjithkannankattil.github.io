@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      127
+      102
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      142
+      153
     ]
   },
   {
@@ -63,7 +63,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "replay-news",
@@ -152,7 +153,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      97
+      95
     ]
   },
   {
@@ -268,7 +269,9 @@ window.STATIONS = [
       "https://centova.radioservers.biz/proxy/eastfmc1/stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "mbc-fm4u",
@@ -352,7 +355,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1153
+      1156
     ]
   },
   {
@@ -365,7 +368,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1240
+      1257
     ]
   },
   {
@@ -378,7 +381,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1152
+      1148
     ]
   },
   {
@@ -390,7 +393,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      99
+      95
     ]
   },
   {
@@ -415,7 +418,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1148
+      1150
     ]
   },
   {
@@ -428,7 +431,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4419
+      4436
     ]
   },
   {
@@ -522,7 +525,10 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      64
+    ]
   },
   {
     "id": "gugakfm",
@@ -541,8 +547,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/20324/64k.mp3"
     ],
-    "added": "2026-10-27",
-    "offline": true
+    "added": "2026-10-27"
   },
   {
     "id": "gukak",
@@ -623,7 +628,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1142
+      1145
     ]
   },
   {
@@ -636,7 +641,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1150
+      1137
     ]
   },
   {
@@ -658,7 +663,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1154
+      1150
     ]
   },
   {
@@ -822,7 +827,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2253
+      2249
     ]
   },
   {
@@ -874,4 +879,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

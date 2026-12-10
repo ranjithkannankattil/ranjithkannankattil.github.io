@@ -77,7 +77,8 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "axa-rojava",
@@ -287,9 +288,7 @@ window.STATIONS = [
       "https://halkinse.80.yayin.com.tr/;"
     ],
     "added": "2026-11-16",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "babylon-fm",
@@ -364,4 +363,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

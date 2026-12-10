@@ -75,7 +75,9 @@ window.STATIONS = [
     "streams": [
       "https://streams.chillaxfm.lv/chillaxfm"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "lounge-private",
@@ -216,7 +218,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_67.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "european-hit-radio-superhits-hiphop-rnb",
@@ -236,7 +240,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_32.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "ehr-fresh",
@@ -245,7 +251,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_25.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "ehr-darbam",
@@ -254,7 +262,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_23.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "radio-liepaja",
@@ -271,7 +281,9 @@ window.STATIONS = [
     "streams": [
       "https://streams.chillaxfm.lv/chillax"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "latviesu-hiti-deju-hiti",
@@ -280,9 +292,7 @@ window.STATIONS = [
     "streams": [
       "https://28933.live.streamtheworld.com/LATVIESU_HITI_DEJU_HITIAAC.aac"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "latviesu-hiti-lido-garsu-hiti",
@@ -302,9 +312,7 @@ window.STATIONS = [
     "streams": [
       "https://27943.live.streamtheworld.com/EHR_SUPERHITS.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "european-hit-radio-superhits-gold",
@@ -506,7 +514,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_12.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "europa",
@@ -528,7 +538,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_78.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "your-city-padio",
@@ -574,7 +586,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_64.mp3"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "latvijas-radio-lr6-naba",
@@ -596,7 +610,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_36.mp3"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "ehr-festivalu-hiti",
@@ -718,4 +734,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

@@ -40,6 +40,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cdn-edge.iiptvcdn.com/radio_edge/45d4-d521-cbfc-d686-0123/playlist.m3u8"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -135,6 +138,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cdn-edge.iiptvcdn.com/live_event/smil:4f6e-aa34-2034-5492-c82d.smil/playlist.m3u8?null"
+    ],
+    "br": [
+      978
     ]
   },
   {
@@ -222,6 +228,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cdn-edge.iiptvcdn.com/live_event/smil:a834-75a7-a662-db55-5fa3.smil/playlist.m3u8?null"
+    ],
+    "br": [
+      978
     ]
   },
   {
@@ -250,6 +259,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cdn-edge.iiptvcdn.com/live_event/smil:98ff-027d-46aa-1a6a-8480.smil/playlist.m3u8?null"
+    ],
+    "br": [
+      978
     ]
   },
   {
@@ -270,6 +282,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8"
+    ],
+    "br": [
+      628
     ]
   },
   {
@@ -334,7 +349,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2431
+      2475
     ]
   },
   {
@@ -621,7 +636,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -853,4 +868,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

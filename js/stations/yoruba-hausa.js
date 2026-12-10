@@ -82,6 +82,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://fm.imediaport.com/1radio"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -197,7 +200,10 @@ window.STATIONS = [
     "streams": [
       "https://fm.imediaport.com/voha"
     ],
-    "added": "2026-11-04"
+    "added": "2026-11-04",
+    "br": [
+      64
+    ]
   },
   {
     "id": "spiritflow-sounds-radio",
@@ -218,7 +224,10 @@ window.STATIONS = [
     "streams": [
       "https://fm.imediaport.com/okn"
     ],
-    "added": "2026-11-24"
+    "added": "2026-11-24",
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

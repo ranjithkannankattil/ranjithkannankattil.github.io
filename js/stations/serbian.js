@@ -574,7 +574,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.tdiradio.com/radiolola.mp3"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      128
+    ]
   },
   {
     "id": "202",
@@ -742,7 +745,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.radiojat.rs/radiojat.mp3"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-fruska-gora",
@@ -1719,4 +1725,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

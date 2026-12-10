@@ -27,6 +27,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream-ssl.arenastreaming.com:8000/jakarta"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -69,9 +72,7 @@ window.STATIONS = [
     "streams": [
       "https://mettaswara.com:8700/d4d"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "delta-fm",
@@ -281,10 +282,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9620/;",
       "https://i.klikhost.com:9620/stream"
     ],
-    "br": [
-      64,
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-music-indonesia",
@@ -603,7 +601,9 @@ window.STATIONS = [
       "https://i.klikhost.com:9622/stream"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "rri-pro1-banjarmasin",
@@ -908,9 +908,7 @@ window.STATIONS = [
       "https://mettaswara.com:8700//slowrock"
     ],
     "added": "2026-10-29",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro-4-101-3-fm-tanjungpinang",
@@ -1145,7 +1143,8 @@ window.STATIONS = [
       "https://live.radioistara.com/listen/radioistara/radioistara"
     ],
     "added": "2026-11-02",
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "rri-pro-2-yogyakarta",
@@ -1490,7 +1489,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      43
+      44
     ]
   },
   {
@@ -1617,7 +1616,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.itmi.or.id:8190/radio"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "br": [
+      48
+    ]
   },
   {
     "id": "harley-radio-show",
@@ -1651,9 +1653,7 @@ window.STATIONS = [
       "https://pu.klikhost.com/proxy/onixradio/stream"
     ],
     "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "homebrew-radio",
@@ -1675,9 +1675,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9616/stream"
     ],
     "added": "2026-11-14",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "cybernet-fm-banjarmasin",
@@ -1728,4 +1726,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

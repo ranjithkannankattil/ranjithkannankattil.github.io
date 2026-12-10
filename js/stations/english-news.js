@@ -1485,7 +1485,10 @@ window.STATIONS = [
       "https://stream.perspektiveausland.app/listen/fumba_town_radio/radio.mp3"
     ],
     "added": "2026-11-08",
-    "where": "United Republic Of Tanzania"
+    "where": "United Republic Of Tanzania",
+    "br": [
+      128
+    ]
   },
   {
     "id": "99-5-dzyw-koolfm",
@@ -1582,7 +1585,7 @@ window.STATIONS = [
     "added": "2026-11-09",
     "where": "Uganda",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1648,9 +1651,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "where": "Italy",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "chqr-770-global-news-radio-calgary-ab",
@@ -1789,10 +1790,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "where": "The Philippines",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "info-radio-ghana",
@@ -1855,7 +1853,7 @@ window.STATIONS = [
     "where": "US",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1898,4 +1896,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

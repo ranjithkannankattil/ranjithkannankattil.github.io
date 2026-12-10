@@ -32,8 +32,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8"
     ],
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "all4masti",
@@ -53,7 +52,9 @@ window.STATIONS = [
     "streams": [
       "https://centova.radioservers.biz/proxy/eastfmc1/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "my-radio-580-edmonton",
@@ -63,7 +64,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      74
+      69
     ]
   },
   {
@@ -297,9 +298,7 @@ window.STATIONS = [
       "https://live.sgpc.net:8443/;nocache=889869"
     ],
     "added": "2026-10-22",
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "desi-world-radio",
@@ -345,9 +344,7 @@ window.STATIONS = [
       "https://live.sgpc.net:8443/;stream.mp3"
     ],
     "added": "2026-10-22",
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "jap-radio",
@@ -479,4 +476,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

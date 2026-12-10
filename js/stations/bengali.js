@@ -97,10 +97,12 @@ window.STATIONS = [
     "name": "Radio Bhumi",
     "category": "music",
     "streams": [
+      "https://stream-156.zeno.fm/be5bqmk1k18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJiZTVicW1rMWsxOHV2IiwiaG9zdCI6InN0cmVhbS0xNTYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjB1c0x1ZURGVEhTR0EwSDE1N2VBVmciLCJpYXQiOjE3MzU0NTM5MjQsImV4cCI6MTczNTQ1Mzk4NH0.vjlgqsHzQRt-_2T0LIHscJkAVHXd8hYV8Z6NDvvEWYk",
       "https://stream.zeno.fm/be5bqmk1k18uv"
     ],
     "br": [
-      192
+      192,
+      0
     ]
   },
   {
@@ -285,9 +287,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/8sn7cac604zuv"
     ],
     "added": "2026-12-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "hemel-music",
@@ -401,4 +401,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

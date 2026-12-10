@@ -98,10 +98,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio072/playlist.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      95
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "air-kolhapur",
@@ -110,10 +107,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      93
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "translation-of-the-quran-in-kashmiri",
@@ -212,8 +206,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/464360d5ed44082b/464360d5ed44082b.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-tawang-arunachal",
@@ -339,8 +332,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/0b169b8c30f2f151/0b169b8c30f2f151.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-bhuj-gujarati",
@@ -583,8 +575,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/6878cc031c86befd/6878cc031c86befd.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-solapur-marathi",
@@ -611,8 +602,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/1b5f328e785c8cf2/1b5f328e785c8cf2.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-imphal-sangai-manipur",
@@ -765,4 +755,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

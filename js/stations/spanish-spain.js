@@ -320,8 +320,7 @@ window.STATIONS = [
     ],
     "br": [
       1155
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "esradio-principal",
@@ -635,9 +634,7 @@ window.STATIONS = [
       "https://27953.live.streamtheworld.com/CADENASER_ALT1AAC.aac"
     ],
     "added": "2026-10-24",
-    "br": [
-      56
-    ]
+    "offline": true
   },
   {
     "id": "hits-1-ibiza",
@@ -1761,4 +1758,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

@@ -395,7 +395,9 @@ window.STATIONS = [
     "streams": [
       "https://enacast.com/radioarenysdemunt/streams/HD"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-murta",
@@ -1468,7 +1470,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.idelta.es/listen/digitalfm_dance/radio.mp3"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      192
+    ]
   },
   {
     "id": "beteve-en-directe",
@@ -1477,7 +1482,10 @@ window.STATIONS = [
     "streams": [
       "https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/0_qzjz9cja/format/applehttp/.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      196
+    ]
   },
   {
     "id": "radio-vilafranca",
@@ -1486,7 +1494,37 @@ window.STATIONS = [
     "streams": [
       "https://radio.rtvvilafranca.cat/rtvvilafranca.mp3"
     ],
+    "added": "2026-12-10",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "kick-fm",
+    "name": "Kick!fm",
+    "category": "music",
+    "streams": [
+      "https://icecast.kickfm.eu/mp3-high"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "id": "radio-voltrega",
+    "name": "Ràdio Voltregà",
+    "category": "music",
+    "streams": [
+      "https://streaming.radiovoltrega.com/directe"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "id": "ser-ebre",
+    "name": "SER Ebre",
+    "category": "music",
+    "streams": [
+      "https://cadenaserebre.streaming-pro.com:6021/stream"
+    ],
     "added": "2026-12-10"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

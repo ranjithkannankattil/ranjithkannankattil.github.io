@@ -53,12 +53,12 @@ window.STATIONS = [
     "name": "AIR Ananthapuri FM",
     "category": "air",
     "streams": [
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/chunklist.m3u8",
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/playlist.m3u8"
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/playlist.m3u8",
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/chunklist.m3u8"
     ],
     "br": [
-      0,
-      96
+      96,
+      0
     ]
   },
   {
@@ -67,6 +67,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://ice31.securenetsystems.net/RADIOKERAL"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -181,9 +184,6 @@ window.STATIONS = [
     "category": "air",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
-    ],
-    "br": [
-      94
     ]
   },
   {
@@ -275,6 +275,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://radio.helloradio.in/radio"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -327,6 +330,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://s2.myradiostream.com/5538/listen.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -508,7 +514,7 @@ window.STATIONS = [
       "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
     ],
     "br": [
-      149,
+      151,
       135
     ]
   },
@@ -518,6 +524,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://fm.ashrayafm90.com/ashrayafm"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -1003,9 +1012,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ice31.securenetsystems.net/DVN"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -1497,7 +1503,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-14",
     "br": [
-      2060
+      2900
     ]
   },
   {
@@ -1517,7 +1523,8 @@ window.STATIONS = [
     "streams": [
       "https://d3hrxqn1tritdh.cloudfront.net/6ff13de7ea9b53d7/6ff13de7ea9b53d7.m3u8"
     ],
-    "added": "2026-11-17"
+    "added": "2026-11-17",
+    "offline": true
   },
   {
     "id": "air-kavaratti-lakshadweep",
@@ -1529,4 +1536,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T09:39Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "badrock-hard-heavy",
@@ -339,9 +337,7 @@ window.STATIONS = [
     "streams": [
       "https://28933.live.streamtheworld.com/RADIO_1AAC_H.aac"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-net",
@@ -451,7 +447,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      256
+      320
     ]
   },
   {
@@ -558,9 +554,7 @@ window.STATIONS = [
       "https://28933.live.streamtheworld.com/RADIO_VERONIKAAAC_H.aac"
     ],
     "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "energy-100-5-fm",
@@ -852,9 +846,7 @@ window.STATIONS = [
       "https://27913.live.streamtheworld.com/BG_RADIOAAC_H.aac"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "98-6-fm",
@@ -874,7 +866,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      70
+      71
     ]
   },
   {
@@ -1379,4 +1371,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

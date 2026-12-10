@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      191,
+      192,
       128
     ]
   },
@@ -45,7 +45,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h"
     ],
     "br": [
-      158
+      159
     ]
   },
   {
@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      191
+      192
     ]
   },
   {
@@ -113,9 +113,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.rthits.no/rthits192"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -181,7 +178,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      63
+      64
     ]
   },
   {
@@ -250,7 +247,7 @@ window.STATIONS = [
       "https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7"
     ],
     "br": [
-      158,
+      159,
       192
     ]
   },
@@ -348,9 +345,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.radio3.no/Radio3Bodo48?rp_source=1&=&&___cb=322377588283394"
-    ],
-    "br": [
-      48
     ]
   },
   {
@@ -361,7 +355,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -383,7 +377,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h"
     ],
     "br": [
-      159
+      158
     ]
   },
   {
@@ -393,7 +387,9 @@ window.STATIONS = [
     "streams": [
       "https://sc.dansbandsradio.se/dbr64.aac"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "nrk-folkemusikk",
@@ -507,7 +503,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      159
+      158
     ]
   },
   {
@@ -555,7 +551,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-15",
     "br": [
-      158
+      159
     ]
   },
   {
@@ -829,10 +825,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.radio3.no/Radio3Bodo128"
     ],
-    "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "radio-3-16",
@@ -985,10 +978,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.radio3.no/radiotromso"
     ],
-    "added": "2026-12-06",
-    "br": [
-      192
-    ]
+    "added": "2026-12-06"
   },
   {
     "id": "radiostavanger",
@@ -1177,7 +1167,10 @@ window.STATIONS = [
     "streams": [
       "https://streamer.radio.co/sd0ae56707/listen"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-vinyl",
@@ -1186,7 +1179,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerno.sharp-stream.com/vinyl_no_mp3"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      128
+    ]
   },
   {
     "id": "scansat",
@@ -1195,7 +1191,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.scansat.no/scansat_hq"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      256
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

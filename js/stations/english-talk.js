@@ -282,7 +282,7 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1557,9 +1557,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "where": "South Africa",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "detour-talk",
@@ -1583,9 +1581,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "where": "Italy",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "fumba-town-radio",
@@ -1595,7 +1591,10 @@ window.STATIONS = [
       "https://stream.perspektiveausland.app/listen/fumba_town_radio/radio.mp3"
     ],
     "added": "2026-11-07",
-    "where": "United Republic Of Tanzania"
+    "where": "United Republic Of Tanzania",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-tambrin-92-7-scarborough",
@@ -1874,4 +1873,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

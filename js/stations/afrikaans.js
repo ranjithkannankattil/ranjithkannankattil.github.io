@@ -36,9 +36,7 @@ window.STATIONS = [
     "streams": [
       "https://zas3.ndx.co.za:8002/stream"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "rainbow-fm",
@@ -62,6 +60,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://c42.radioboss.fm:8073/stream"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -403,9 +404,7 @@ window.STATIONS = [
       "https://23613.live.streamtheworld.com/UKHOZIFMAAC.aac"
     ],
     "added": "2026-12-04",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "mbhashe-fm",
@@ -537,4 +536,4 @@ window.STATIONS = [
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

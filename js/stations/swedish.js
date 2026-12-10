@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      0
+      312
     ]
   },
   {
@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      280
+      128
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -160,7 +160,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      172
+      112
     ]
   },
   {
@@ -353,7 +353,9 @@ window.STATIONS = [
     "streams": [
       "https://sc.dansbandsradio.se/dbr64.aac"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "guldkanalen-malmo-lund",
@@ -429,7 +431,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      312
+      288
     ]
   },
   {
@@ -462,10 +464,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sfbf5f5b85/listen"
     ],
-    "added": "2026-10-22",
-    "br": [
-      192
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "bananradion",
@@ -521,7 +520,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      102
+      114
     ]
   },
   {
@@ -614,7 +613,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      192
+      160
     ]
   },
   {
@@ -1149,7 +1148,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.nsp.se/RaTbg_AAC_Hi"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-mnf",
@@ -1158,7 +1160,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.fnf.nu/gnf102.mp3"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

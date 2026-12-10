@@ -85,8 +85,8 @@ window.STATIONS = [
     "name": "AIR Kodai FM",
     "category": "music",
     "streams": [
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8",
-      "https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8"
+      "https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8",
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8"
     ]
   },
   {
@@ -108,7 +108,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/r2gn1pgm4qruv"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -301,7 +301,9 @@ window.STATIONS = [
     "streams": [
       "https://centova.radioservers.biz/proxy/eastfmc1/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "air-puducherry-fm",
@@ -369,9 +371,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
-    ],
-    "br": [
-      79
     ]
   },
   {
@@ -551,7 +550,6 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8"
     ],
     "added": "2026-10-23",
-    "offline": true,
     "hidden": true
   },
   {
@@ -1841,4 +1839,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

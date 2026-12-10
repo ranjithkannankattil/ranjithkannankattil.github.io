@@ -536,9 +536,7 @@ window.STATIONS = [
       "https://loki.mental-media.gr:8038/index.html"
     ],
     "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "station-5",
@@ -1079,7 +1077,9 @@ window.STATIONS = [
       "https://laikinota.gr/laikinota"
     ],
     "added": "2026-10-30",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "blue-space-107-2-fm-athens",
@@ -1756,4 +1756,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

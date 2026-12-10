@@ -354,8 +354,7 @@ window.STATIONS = [
     "hidden": true,
     "br": [
       32
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-mirchi-usa",
@@ -1247,7 +1246,9 @@ window.STATIONS = [
       "https://centova.radioservers.biz/proxy/eastfmc1/stream"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "himal-radio",
@@ -1281,7 +1282,9 @@ window.STATIONS = [
       "https://streamasiacdn.atc-labs.com/shardaradio.aac"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "redflow",
@@ -1348,8 +1351,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio083/playlist.m3u8"
     ],
-    "added": "2026-11-03",
-    "offline": true
+    "added": "2026-11-03"
   },
   {
     "id": "aural-radio",
@@ -1524,7 +1526,6 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio212/chunklist.m3u8"
     ],
     "added": "2026-11-05",
-    "offline": true,
     "hidden": true
   },
   {
@@ -1629,9 +1630,7 @@ window.STATIONS = [
       "https://streamasiacdn.atc-labs.com/jaipurradio.aac"
     ],
     "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "bollywood-vishal-shekhar",
@@ -1803,8 +1802,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/278ca8613f27411e/278ca8613f27411e.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "fm-rainbow-kanpur",
@@ -1813,8 +1811,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c0df5324304ad39e/c0df5324304ad39e.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-lucknow",
@@ -2319,8 +2316,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/67a9516c2ccd3fd5/67a9516c2ccd3fd5.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-banswara",
@@ -2383,8 +2379,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/54f9c9d68de4282b/54f9c9d68de4282b.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-jhalawar",
@@ -2537,10 +2532,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8"
     ],
-    "added": "2026-12-08",
-    "br": [
-      148
-    ]
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-kotputli",
@@ -2552,4 +2544,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

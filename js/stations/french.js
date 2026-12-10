@@ -1300,9 +1300,7 @@ window.STATIONS = [
       "https://radiocaroline.ice.infomaniak.ch/radiocaroline-128.mp3"
     ],
     "added": "2026-11-03",
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "cherie-fm-poitiers-dab",
@@ -1634,10 +1632,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.wa3.live/wa3.mp3"
     ],
-    "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "u-radio",
@@ -1772,4 +1767,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";

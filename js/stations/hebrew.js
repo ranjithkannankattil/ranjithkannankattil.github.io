@@ -32,9 +32,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streamer.mada.ps:8208/ajyal"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -66,9 +63,7 @@ window.STATIONS = [
     "streams": [
       "https://27873.live.streamtheworld.com/KAN_GIMMEL.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "galgalatz",
@@ -410,7 +405,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      148
+      146
     ]
   },
   {
@@ -620,7 +615,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      112
+      96
     ]
   },
   {
@@ -762,7 +757,10 @@ window.STATIONS = [
     "streams": [
       "https://radiokahollavan.com/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kol-galim",
@@ -1065,4 +1063,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T05:08Z";
+window.STATIONS_CHECKED = "2026-12-10T15:28Z";
