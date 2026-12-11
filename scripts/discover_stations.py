@@ -14,7 +14,7 @@ import re
 import json as _json
 from pathlib import Path as _Path
 # streams taken off on purpose (js/stations-removed.json, e.g. Radio Mango at Manorama's request): never added back
-REMOVED_URLS = {u for st in _json.loads((_Path(__file__).resolve().parent.parent / "js" / "stations-removed.json").read_text(encoding="utf-8"))["stations"].values() for u in st.get("streams", [])}
+REMOVED_URLS = {u for st in _json.loads((_Path(__file__).resolve().parent.parent / "js" / "stations-removed.json").read_text(encoding="utf-8"))["stations"].values() for u in st.get("streams", []) + st.get("neverAdd", [])}
 
 PER_RUN_TEST = 6      # new candidates tested per collection per run
 PER_RUN_ADD = 3       # at most this many added per collection per run
