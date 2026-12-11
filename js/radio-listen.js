@@ -35,7 +35,7 @@
 
   async function flushEveryone() {
     L = get(); const min = Math.floor((L.pending || 0) / 60000);
-    if (min < 5 || !KEY) return;
+    if (min < 10 || !KEY) return;
     const n = Math.min(30, min);
     try {
       const r = await fetch(`https://firestore.googleapis.com/v1/projects/ranjithkb-radio/databases/(default)/documents:commit?key=${KEY}`, {
@@ -45,12 +45,12 @@
       if (r.ok) { L = get(); L.pending = Math.max(0, (L.pending || 0) - n * 60000); put(L); }
     } catch { /* next time */ }
   }
-  // Anonymous minutes per station per day (UTC), for "Most heard". Sent once a station has 2+ whole minutes.
+  // Anonymous minutes per station per day (UTC), for "Most heard". Sent once a station has 10+ whole minutes (was 2; fewer database writes, 11 Dec 2026).
   async function flushStations(all) {
     L = get(); const sp = L.sp || {}; if (!KEY) return;
     const day = new Date().toISOString().slice(0, 10);
     const ready = Object.entries(sp).map(([k, ms]) => [k, Math.min(30, Math.floor(ms / 60000))])
-      .filter(([k, n]) => n >= (all ? 1 : 2) && /^[a-z0-9-]+:[^/]{1,100}$/i.test(k));
+      .filter(([k, n]) => n >= (all ? 1 : 10) && /^[a-z0-9-]+:[^/]{1,100}$/i.test(k));
     if (!ready.length) return;
     try {
       const r = await fetch(`https://firestore.googleapis.com/v1/projects/ranjithkb-radio/databases/(default)/documents:commit?key=${KEY}`, {
