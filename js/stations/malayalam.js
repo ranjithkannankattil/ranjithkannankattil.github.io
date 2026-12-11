@@ -1537,6 +1537,19 @@ window.STATIONS = [
       "https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8"
     ],
     "added": "2026-12-08"
+  },
+  {
+    "id": "zone-malayalam-radio",
+    "name": "Zone Malayalam Radio",
+    "category": "devotional",
+    "streams": [
+      "https://lovecareradio.radioca.st/stream"
+    ],
+    "added": "2026-12-11",
+    "where": "Kochi",
+    "br": [
+      128
+    ]
   }
 ];
 window.STATIONS_CHECKED = "2026-12-11T06:49Z";
