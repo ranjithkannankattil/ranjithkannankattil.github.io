@@ -743,7 +743,7 @@
       if (sub === "rank") { const r = document.createElement("span"); r.className = "hm-rank"; r.textContent = i + 1; b.querySelector(".hm-pic").append(r); }
       b.querySelector(".hm-name").textContent = s.name;
       b.querySelector(".hm-sub").textContent = sub === "rank" ? minsLabel((stats.week || {})[`${cId}:${s.id}`] || 0)
-        : sub === "love" ? lovedLabel(hearts(`${cId}:${s.id}`)) : s.geo ? `Only plays in ${s.geo}` : "";
+        : sub === "love" ? lovedLabel(hearts(`${cId}:${s.id}`)) : s.geo ? geoNote(s.geo) : "";
       b.setAttribute("aria-label", `Play ${s.name}`);
       b.onclick = () => play({ ...s, _c: cId }, list.map((x) => ({ ...x, _c: cId })), cId);
       row.append(b);
