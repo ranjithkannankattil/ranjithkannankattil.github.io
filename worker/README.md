@@ -46,3 +46,19 @@ Routes: `POST /newsletter/subscribe {email}` (sends the confirmation), `/newslet
 `POST /newsletter/send-test {email}` (this week's issue to one already-confirmed subscriber, at most every 10 minutes).
 Resend DNS records on ranjithkb.com: TXT `resend._domainkey`, CNAME `rsend` and `send` (DNS only), TXT `_dmarc`.
 Don't add Resend's MX record: the root MX records belong to Cloudflare Email Routing (hello@ranjithkb.com).
+
+# Listening now for Radio Velvet (velvet-live)
+
+`velvet-live.js` counts who is listening to which station right now, for the app and the Radio page.
+It replaced the Firestore query that used up the free database allowance (11 Dec 2026). Each listener
+sends only an anonymous id and the station, at most every 8 minutes; everyone reads one small total,
+cached for a minute. Free plan: 100,000 Worker requests a day; D1: 100,000 rows written and 5 million read a day.
+
+1. dash.cloudflare.com → **Storage & Databases** → **D1 SQL Database** → **Create** → name it `velvet-live`
+   (location: Western Europe) → **Create**. Nothing to type in it: the Worker makes its table.
+2. **Workers & Pages** → **Create** → **Create Worker** → name it `velvet-live` → **Deploy** → **Edit code** →
+   replace everything with the contents of `velvet-live.js` → **Deploy**.
+3. In the Worker: **Settings** → **Bindings** → **Add** → **D1 database** → Variable name `DB`, database
+   `velvet-live` → **Deploy**.
+4. Open `https://velvet-live.ranjeethkkb.workers.dev/counts`: it should answer `{"counts":{},...}`.
+   The Radio page already uses that address (js/radio-listen.js); the app uses it from 2.10.5.

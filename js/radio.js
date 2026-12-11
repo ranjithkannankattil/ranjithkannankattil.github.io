@@ -743,7 +743,7 @@
       if (sub === "rank") { const r = document.createElement("span"); r.className = "hm-rank"; r.textContent = i + 1; b.querySelector(".hm-pic").append(r); }
       b.querySelector(".hm-name").textContent = s.name;
       b.querySelector(".hm-sub").textContent = sub === "rank" ? minsLabel((stats.week || {})[`${cId}:${s.id}`] || 0)
-        : sub === "love" ? lovedLabel(hearts(`${cId}:${s.id}`)) : s.geo ? geoNote(s.geo) : "";
+        : sub === "love" ? lovedLabel(hearts(`${cId}:${s.id}`)) : typeof sub === "function" ? sub(s) : s.geo ? geoNote(s.geo) : "";
       b.setAttribute("aria-label", `Play ${s.name}`);
       b.onclick = () => play({ ...s, _c: cId }, list.map((x) => ({ ...x, _c: cId })), cId);
       row.append(b);
@@ -755,7 +755,8 @@
     const box = $("#homeView"); if (!box) return;
     const cId = homeLang(), c = byCol[cId];
     box.innerHTML = '<p class="hm-wait">Loading…</p>';
-    const [list, m] = await Promise.all([stationsOf(cId), loadMoods(), loadStats()]);
+    const [list, m, , nowOn] = await Promise.all([stationsOf(cId), loadMoods(), loadStats(),
+      window.RadioListen && window.RadioListen.live ? window.RadioListen.live() : {}]);
     if (view !== "home" || homeLang() !== cId) return;
     const live = (list || []).filter((s) => !s.hidden && !s.offline && s.streams && s.streams.length);
     box.innerHTML = "";
@@ -786,6 +787,10 @@
     if (heard.length) box.append(homeRow("Top this week", heard, heard, cId, "rank"));
     const loved = live.filter((s) => hearts(k(s)) > 0).sort((a, b) => hearts(k(b)) - hearts(k(a))).slice(0, 10);
     if (loved.length) box.append(homeRow("Most loved", loved, loved, cId, "love"));
+    // listening now: anonymous counts from the velvet-live Worker (the last 10 minutes)
+    const on = nowOn || {};
+    const hot = live.filter((s) => on[k(s)] > 0).sort((a, b) => on[k(b)] - on[k(a)]).slice(0, 10);
+    if (hot.length) box.append(homeRow("Listening now", hot, hot, cId, (s) => `${on[k(s)]} listening`));
     // moods & eras: only the ones that have stations in this language
     const tagged = live.map((s) => [s, tagsOf(s, cId, m)]);
     const order = [...(m.eras || []), ...(m.moods || []), ...((m.styles || {})[cId] || (m.styles || {}).default || [])];

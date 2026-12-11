@@ -6,6 +6,11 @@
 (() => {
   const audio = document.getElementById("audio");
   if (!audio) return;
+  // "Listening now": an anonymous id + the station, at most every 8 minutes, to the velvet-live Worker
+  // (worker/velvet-live.js, 11 Dec 2026). Nothing else is sent. text/plain avoids a CORS preflight.
+  const LIVE = "https://velvet-live.ranjeethkkb.workers.dev";
+  const STATION = /^[a-z0-9-]+:[^/~\s]{1,200}$/;
+  let beatKey = null, beatAt = 0, counts = null, countsAt = 0;
   const KEY = (window.FIREBASE_CONFIG || {}).apiKey || "";
   const STATS = "https://firestore.googleapis.com/v1/projects/ranjithkb-radio/databases/(default)/documents/stats/listening";
   const get = () => { try { return JSON.parse(localStorage.getItem("mr-listen")) || {}; } catch { return {}; } };
@@ -29,8 +34,27 @@
     put(L);
   }
   const now = () => (window.RadioApp && window.RadioApp.now) ? window.RadioApp.now() : null;
-  audio.addEventListener("playing", () => { add(); who = now(); mark = Date.now(); });
-  ["pause", "ended", "emptied", "error"].forEach((ev) => audio.addEventListener(ev, () => { add(); mark = 0; }));
+  function beat() {
+    if (!mark || !who || !STATION.test(who.key || "")) return;
+    const t = Date.now();
+    if (who.key === beatKey && t - beatAt < 8 * 60000) return;
+    beatKey = who.key; beatAt = t;
+    fetch(LIVE + "/beat", { method: "POST", headers: { "content-type": "text/plain" },
+      body: JSON.stringify({ id: get().device, key: who.key }) }).catch(() => { beatKey = null; });
+  }
+  function stopBeat() {
+    if (!beatKey) return; beatKey = null; beatAt = 0;
+    try { navigator.sendBeacon(LIVE + "/stop", JSON.stringify({ id: get().device })); } catch { /* fine */ }
+  }
+  async function live() {
+    if (counts && Date.now() - countsAt < 5 * 60000) return counts;
+    try { const r = await fetch(LIVE + "/counts"); if (r.ok) { counts = (await r.json()).counts || {}; countsAt = Date.now(); } }
+    catch { /* not reachable: no row */ }
+    return counts || {};
+  }
+  audio.addEventListener("playing", () => { add(); who = now(); mark = Date.now(); beat(); });
+  ["pause", "ended", "emptied", "error"].forEach((ev) => audio.addEventListener(ev, () => { add(); mark = 0; if (ev !== "emptied") stopBeat(); }));
+  window.addEventListener("pagehide", stopBeat);
   window.addEventListener("pagehide", add);
 
   async function flushEveryone() {
@@ -68,7 +92,7 @@
     window.dispatchEvent(new CustomEvent("radio:listen-save", { detail: { device: L.device,
       data: { total: L.total || 0, weekKey: weekKey(), week: L.weekKey === weekKey() ? L.week || 0 : 0, top } } }));
   }
-  setInterval(() => { if (mark) { add(); mark = Date.now(); } flushEveryone(); flushStations(false); }, 60000);
+  setInterval(() => { if (mark) { add(); mark = Date.now(); } flushEveryone(); flushStations(false); beat(); }, 60000);
   window.addEventListener("pagehide", () => flushStations(true));
   setInterval(save, 5 * 60000);
   window.addEventListener("radio:listen-account", (e) => { account = e.detail || {}; paint(); });
@@ -98,5 +122,5 @@
     }
     if (everyone) { $("lsAll").hidden = false; $("lsAll").textContent = `Listeners have enjoyed ${Math.floor(everyone / 60).toLocaleString()} hours of radio on Radio Velvet.`; }
   }
-  window.RadioListen = { paint, save };
+  window.RadioListen = { paint, save, live };
 })();
