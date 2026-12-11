@@ -36,17 +36,26 @@ def get(url):
         return json.loads(r.read())
 
 
-def views(title):
-    """Wikipedia reads over the last 12 months, to put the best-known first."""
-    end = dt.date.today().replace(day=1)
-    start = (end - dt.timedelta(days=365)).replace(day=1)
-    t = urllib.parse.quote(title.replace(" ", "_"), safe="")
-    try:
-        d = get(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{t}/monthly/"
-                f"{start:%Y%m%d}00/{end:%Y%m%d}00")
-        return sum(i["views"] for i in d.get("items", []))
-    except Exception:
-        return 0
+# Indian singers, composers and musicians born or who died on a day, from Wikidata (the facts behind Wikipedia).
+# Wikipedia's own "on this day" lists are too short (12 Dec: four Indians, none in music), so this asks Wikidata.
+OCCUPATIONS = ("wd:Q177220 wd:Q2643890 wd:Q36834 wd:Q639669 wd:Q822146 wd:Q753110 wd:Q855091 wd:Q1259917 wd:Q486748 "
+               "wd:Q1415090 wd:Q2865819 wd:Q16145150 wd:Q1198887 wd:Q3089940 wd:Q12800682 wd:Q55960555 wd:Q20669622")
+SPARQL = """SELECT ?p ?name ?desc ?b ?d ?sl ?ml WHERE {
+  VALUES ?occ { %s }  VALUES ?c { wd:Q668 wd:Q129286 wd:Q1775277 }
+  ?p wdt:P31 wd:Q5; wdt:P27 ?c; wdt:P106 ?occ .
+  { ?p p:P569/psv:P569 [ wikibase:timeValue ?b; wikibase:timePrecision 11 ] FILTER(MONTH(?b) = %d && DAY(?b) = %d) }
+  UNION
+  { ?p p:P570/psv:P570 [ wikibase:timeValue ?d; wikibase:timePrecision 11 ] FILTER(MONTH(?d) = %d && DAY(?d) = %d) }
+  ?p wikibase:sitelinks ?sl . FILTER(?sl >= 6)
+  ?p rdfs:label ?name . FILTER(LANG(?name) = "en")
+  OPTIONAL { ?p schema:description ?desc . FILTER(LANG(?desc) = "en") }
+  BIND(EXISTS { ?p wdt:P1412 wd:Q36236 } AS ?ml)
+}"""
+
+
+def wikidata(day):
+    q = SPARQL % (OCCUPATIONS, day.month, day.day, day.month, day.day)
+    return get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q))["results"]["bindings"]
 
 
 def role(desc):
@@ -58,33 +67,25 @@ def role(desc):
 
 
 def people(day):
-    found = []
-    for kind in ("births", "deaths"):
-        d = get(f"https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/{kind}/{day:%m}/{day:%d}")
-        if "--dry-run" in sys.argv:   # show what Wikipedia lists, to tune the filters
-            ind = [e for e in d.get(kind, []) if INDIAN.search(e.get("text", "") + " " + ((e.get("pages") or [{}])[0].get("description") or ""))]
-            print(f"  {kind}: {len(d.get(kind, []))} listed, {len(ind)} Indian:")
-            for e in ind: print("   ", e.get("year"), "|", e.get("text", "")[:90], "|", ((e.get("pages") or [{}])[0].get("description") or "")[:70])
-        for e in d.get(kind, []):
-            p = (e.get("pages") or [{}])[0]
-            desc = p.get("description") or ""
-            blob = f"{e.get('text', '')} {desc}"
-            if not (INDIAN.search(blob) and MUSIC.search(blob)) or (NOT.search(desc) and not MUSIC.search(desc)):
-                continue
-            name = (p.get("normalizedtitle") or p.get("title") or "").replace("_", " ")
-            name = re.sub(r"\s*\(.*?\)$", "", name).strip()
-            if not name or e.get("year") is None:
-                continue
-            found.append({"name": name, "title": p.get("title") or name, "kind": kind, "year": int(e["year"]),
-                          "role": role(desc), "first": bool(FIRST.search(blob + " " + (p.get("extract") or "")))})
-    seen, out = set(), []
-    for f in found:
-        if f["name"] not in seen:
-            seen.add(f["name"]); out.append(f)
-    for f in out:
-        f["views"] = views(f["title"])
-    out.sort(key=lambda f: (not f["first"], -f["views"]))
-    return out[:3]
+    out = {}
+    for r in wikidata(day):
+        v = lambda k: r.get(k, {}).get("value")
+        name = re.sub(r"\s*\(.*?\)$", "", v("name") or "").strip()
+        if not name:
+            continue
+        p = out.setdefault(v("p"), {"name": name, "role": role(v("desc")), "views": int(v("sl") or 0),
+                                     "first": v("ml") == "true" or bool(FIRST.search(v("desc") or "")), "ev": {}})
+        if v("b"): p["ev"]["births"] = int(v("b")[:4])
+        if v("d"): p["ev"]["deaths"] = int(v("d")[:4])
+    ps = []
+    for p in out.values():
+        kind = "births" if "births" in p["ev"] else "deaths"
+        ps.append({"name": p["name"], "role": p["role"], "kind": kind, "year": p["ev"][kind], "views": p["views"], "first": p["first"]})
+    if "--dry-run" in sys.argv:
+        for p in sorted(ps, key=lambda p: -p["views"])[:15]:
+            print(f"   {p['name']} | {p['role']} | {p['kind']} {p['year']} | {p['views']} wikis{' | Malayalam' if p['first'] else ''}")
+    ps.sort(key=lambda f: (not f["first"], -f["views"]))
+    return ps[:3]
 
 
 MARK = re.sub(r"<svg ", '<svg class="mark" aria-hidden="true" ', (ROOT / "assets/icons/radio-velvet-mark.svg").read_text(encoding="utf-8").strip(), count=1)
@@ -182,7 +183,7 @@ def main():
     if not dry and "--force" not in sys.argv and any(n.get("id") == f"day-{day}" for n in notes):
         print(f"{day}: already made"); return
     ps = people(day)
-    print(f"{day}: " + ("; ".join(f"{p['name']} ({p['role']}, {p['kind'][:-1]} {p['year']}, {p['views']} reads"
+    print(f"{day}: " + ("; ".join(f"{p['name']} ({p['role']}, {p['kind'][:-1]} {p['year']}, {p['views']} wikis"
                                     f"{', Malayalam' if p['first'] else ''})" for p in ps) or "nobody found"))
     if not ps:
         return
