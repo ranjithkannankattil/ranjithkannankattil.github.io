@@ -63,6 +63,12 @@ object OwnStations {
 
     /** True for a link that could be a stream (http or https web address). */
     fun looksLikeLink(s: String) = Regex("^https?://[^\\s/]+\\.[^\\s]+$", RegexOption.IGNORE_CASE).matches(s.trim())
+    /** What was pasted, cleaned: invisible marks dropped and only the first web link kept, so a link copied from a chat
+     *  (with a number before it, a second line after it, or a hidden direction mark) still goes in. His report, 11 Dec 2026. */
+    fun cleanLink(s: String): String {
+        val t = s.replace(Regex("[\\p{Cf}\\u00A0]"), " ")
+        return Regex("https?://[^\\s<>\"'`]+", RegexOption.IGNORE_CASE).find(t)?.value?.trimEnd('.', ',', ')', ';') ?: t.trim()
+    }
 }
 
 /** Settings → Favourites → Your own stations, and Favourites → + Add your own station. */
@@ -93,7 +99,7 @@ fun OwnStationsScreen(close: () -> Unit, changed: () -> Unit) {
             Column(Modifier.padding(16.dp)) {
                 OutlinedTextField(name, { name = it }, Modifier.fillMaxWidth(), label = { Text(t("Name")) }, singleLine = true)
                 Spacer(Modifier.height(10.dp))
-                OutlinedTextField(link, { link = it.trim(); msg = null }, Modifier.fillMaxWidth(), label = { Text(t("Stream link")) },
+                OutlinedTextField(link, { link = OwnStations.cleanLink(it); msg = null }, Modifier.fillMaxWidth(), label = { Text(t("Stream link")) },
                     placeholder = { Text("https://…") }, singleLine = true,
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
                     isError = link.isNotBlank() && !OwnStations.looksLikeLink(link))

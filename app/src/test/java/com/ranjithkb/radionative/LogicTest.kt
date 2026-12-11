@@ -897,4 +897,12 @@ class LogicTest {
         assertTrue("https://listen.openstream.co/4635/audio" in u)
         assertEquals(emptySet<String>(), Removed.parse("not json").first)
     }
+
+    @Test fun a_pasted_link_is_cleaned() {
+        val l = "https://listen.openstream.co/4635/audio"
+        assertEquals(l, OwnStations.cleanLink("\u200E" + l))
+        assertEquals(l, OwnStations.cleanLink("1. `" + l + "`\n2. https://other.example/x"))
+        assertEquals(l, OwnStations.cleanLink(" " + l + ". "))
+        assertTrue(OwnStations.looksLikeLink(OwnStations.cleanLink("\u200E" + l)))
+    }
 }
