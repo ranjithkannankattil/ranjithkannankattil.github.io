@@ -330,8 +330,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://s2.myradiostream.com/5538/listen.mp3"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radiomattoli",
@@ -1547,4 +1546,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-11T20:54Z";

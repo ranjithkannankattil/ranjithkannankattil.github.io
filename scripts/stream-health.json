@@ -185,7 +185,6 @@
     "malayalam:radiomallu": 106,
     "malayalam:radiomangalam": 106,
     "malayalam:radionellika": 106,
-    "malayalam:radioneythal": 1,
     "malayalam:radioutsav": 70,
     "malayalam:radiovatakara": 106,
     "malayalam:ragamradio": 106,
@@ -2273,11 +2272,6 @@
     "since": "2026-12-08"
   },
   "https://s2.myradiostream.com/5286/listen.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-11"
-  },
-  "https://s2.myradiostream.com/5538/listen.mp3": {
     "fails": 1,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-11"
