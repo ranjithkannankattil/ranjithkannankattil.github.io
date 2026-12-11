@@ -61,6 +61,10 @@ def people(day):
     found = []
     for kind in ("births", "deaths"):
         d = get(f"https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/{kind}/{day:%m}/{day:%d}")
+        if "--dry-run" in sys.argv:   # show what Wikipedia lists, to tune the filters
+            ind = [e for e in d.get(kind, []) if INDIAN.search(e.get("text", "") + " " + ((e.get("pages") or [{}])[0].get("description") or ""))]
+            print(f"  {kind}: {len(d.get(kind, []))} listed, {len(ind)} Indian:")
+            for e in ind: print("   ", e.get("year"), "|", e.get("text", "")[:90], "|", ((e.get("pages") or [{}])[0].get("description") or "")[:70])
         for e in d.get(kind, []):
             p = (e.get("pages") or [{}])[0]
             desc = p.get("description") or ""
