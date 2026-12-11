@@ -44,13 +44,14 @@ OCCUPATIONS = ("wd:Q177220 wd:Q2643890 wd:Q36834 wd:Q639669 wd:Q822146 wd:Q75311
 # asks, one occupation at a time, for every Indian musician known in 6+ Wikipedias with an exact birth or death date,
 # and files them by day in js/music-calendar.json. Each night then just reads that day.
 CAL = ROOT / "js" / "music-calendar.json"
-LIST = """SELECT ?p ?name ?desc ?sl ?b ?bp ?d ?dp ?ml WHERE {
+LIST = """SELECT ?p ?name ?desc ?sl ?b ?bp ?d ?dp ?ml ?en WHERE {
   ?p wdt:P106 wd:%s; wdt:P27 ?c . VALUES ?c { wd:Q668 wd:Q129286 wd:Q1775277 }
   ?p wikibase:sitelinks ?sl . FILTER(?sl >= 6)
   OPTIONAL { ?p p:P569/psv:P569 [ wikibase:timeValue ?b; wikibase:timePrecision ?bp ] }
   OPTIONAL { ?p p:P570/psv:P570 [ wikibase:timeValue ?d; wikibase:timePrecision ?dp ] }
   OPTIONAL { ?p rdfs:label ?name FILTER(LANG(?name) = "en") }
   OPTIONAL { ?p schema:description ?desc FILTER(LANG(?desc) = "en") }
+  OPTIONAL { ?en schema:about ?p; schema:isPartOf <https://en.wikipedia.org/> }
   BIND(EXISTS { ?p wdt:P1412 wd:Q36236 } AS ?ml)
 }"""
 
@@ -78,7 +79,7 @@ def build_calendar():
             name = re.sub(r"\s*\(.*?\)$", "", g("name") or "").strip()
             if not name or re.match(r"^Q\d+$", name):
                 continue
-            p = people_by_id.setdefault(g("p"), {"name": name, "role": role(g("desc")), "wikis": int(g("sl") or 0),
+            p = people_by_id.setdefault(g("p"), {"name": name, "role": role(g("desc")), "wikis": int(g("sl") or 0), "en": g("en"),
                                                   "ml": g("ml") == "true" or bool(FIRST.search(g("desc") or "")), "ev": {}})
             for k, kind in (("b", "births"), ("d", "deaths")):
                 if g(k) and g(k + "p") and int(g(k + "p")) >= 11 and not g(k).startswith("-"):
@@ -87,7 +88,7 @@ def build_calendar():
     for p in people_by_id.values():
         for kind, date in p["ev"].items():
             cal.setdefault(date[5:10], []).append({"name": p["name"], "role": p["role"], "kind": kind, "year": int(date[:4]),
-                                                    "wikis": p["wikis"], "ml": p["ml"]})
+                                                    "wikis": p["wikis"], "ml": p["ml"], "en": p.get("en")})
     if len(people_by_id) < 200:
         raise SystemExit(f"only {len(people_by_id)} people found; keeping the old calendar")
     for v in cal.values():
@@ -127,6 +128,27 @@ def people(day):
 MARK = re.sub(r"<svg ", '<svg class="mark" aria-hidden="true" ', (ROOT / "assets/icons/radio-velvet-mark.svg").read_text(encoding="utf-8").strip(), count=1)
 
 
+def sentence(p, limit=170):
+    """One or two plain sentences about the person, from the start of their English Wikipedia article (so nothing is
+    invented). Brackets (dates, other names) are dropped; kept under ~170 characters so three fit on a poster."""
+    if not p.get("en"):
+        return ""
+    title = urllib.parse.unquote(p["en"].rsplit("/wiki/", 1)[-1])
+    try:
+        t = get("https://en.wikipedia.org/api/rest_v1/page/summary/" + urllib.parse.quote(title, safe=""))["extract"]
+    except Exception:
+        return ""
+    t = re.sub(r"\s*\([^()]*(\([^()]*\)[^()]*)*\)", "", t)            # (born 12 Dec 1907 – ...), nested too
+    t = re.sub(r"\s+", " ", t).replace(" ,", ",").strip()
+    parts = re.split(r"(?<=[.!?])\s+(?=[A-Z])", t)
+    out = parts[0]
+    if len(parts) > 1 and len(out) + len(parts[1]) < limit:
+        out += " " + parts[1]
+    if len(out) > limit + 15:
+        out = out[:out.rfind(" ", 0, limit)].rstrip(",;:") + "…"
+    return out
+
+
 def poster_html(day, ps):
     words = {1: "one voice, one day", 2: "two voices, one day", 3: "three voices, one day"}[len(ps)]
     blocks = []
@@ -135,8 +157,10 @@ def poster_html(day, ps):
         if i:
             blocks.append('<div class="rule"></div>')
         blocks.append(f'<div class="who"><div class="name">{html.escape(p["name"])}</div>'
-                      f'<div class="meta">{html.escape(p["role"])} · {when}</div></div>')
-    size = {1: 104, 2: 88, 3: 76}[len(ps)]
+                      f'<div class="meta">{html.escape(p["role"])} · {when}</div>'
+                      + (f'<div class="line">{html.escape(p["line"])}</div>' if p.get("line") else "") + '</div>')
+    size = {1: 104, 2: 84, 3: 68}[len(ps)]
+    lsize = {1: 44, 2: 38, 3: 33}[len(ps)]
     return f"""<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -145,8 +169,10 @@ body{{margin:0;width:1080px;height:1920px;background:#f8f4ec;color:#2a1a1f;font-
 .top{{position:absolute;top:150px;width:100%;text-align:center;font:500 30px Poppins;letter-spacing:14px;color:#9a7838}}
 .date{{position:absolute;top:310px;width:100%;text-align:center;font:500 150px/1 'Cormorant Garamond',serif}}
 .sub{{position:absolute;top:490px;width:100%;text-align:center;font:italic 500 46px 'Cormorant Garamond',serif;color:#7a5a2e}}
-.list{{position:absolute;top:640px;bottom:300px;left:90px;right:90px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:56px}}
+.list{{position:absolute;top:600px;bottom:300px;left:90px;right:90px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:44px}}
 .rule{{width:90px;height:1px;background:#b08d4a}}
+.line{{margin:22px auto 0;max-width:820px;font:italic 500 {lsize}px/1.35 'Cormorant Garamond',serif;color:#5a3a22}}
+.credit{{position:absolute;bottom:96px;width:100%;text-align:center;font:400 20px Poppins;letter-spacing:2px;color:#b8a07a}}
 .who{{text-align:center}}
 .name{{font:500 {size}px/1.1 'Cormorant Garamond',serif}}
 .meta{{margin-top:22px;font:400 26px/1.6 Poppins;letter-spacing:5px;text-transform:uppercase;color:#9a7838}}
@@ -160,6 +186,7 @@ body{{margin:0;width:1080px;height:1920px;background:#f8f4ec;color:#2a1a1f;font-
 <div class="sub">{words}</div>
 <div class="list">{''.join(blocks)}</div>
 <div class="foot"><div class="brand">RADIO VELVET</div><div class="url">ranjithkb.com/radio</div></div>
+{'<div class="credit">Words from Wikipedia (CC BY-SA)</div>' if any(p.get("line") for p in ps) else ''}
 </body></html>"""
 
 
@@ -219,6 +246,8 @@ def main():
     if not dry and "--force" not in sys.argv and any(n.get("id") == f"day-{day}" for n in notes):
         print(f"{day}: already made"); return
     ps = people(day)
+    for p in ps:
+        p["line"] = sentence(p, {1: 230, 2: 170, 3: 125}[len(ps)])
     print(f"{day}: " + ("; ".join(f"{p['name']} ({p['role']}, {p['kind'][:-1]} {p['year']}, {p['views']} wikis"
                                     f"{', Malayalam' if p['first'] else ''})" for p in ps) or "nobody found"))
     if not ps:
