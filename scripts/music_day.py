@@ -112,11 +112,14 @@ def people(day):
         build_calendar()
     day_list = json.loads(CAL.read_text(encoding="utf-8"))["days"].get(f"{day:%m-%d}", [])
     if "--dry-run" in sys.argv:
-        for p in day_list[:15]:
+        for p in day_list[:25]:
             print(f"   {p['name']} | {p['role']} | {p['kind']} {p['year']} | {p['wikis']} wikis{' | Malayalam' if p['ml'] else ''}")
     seen, out = set(), []
     for p in day_list:
-        if p["name"] in seen: continue
+        # Wikidata lists anyone who ever sang (actors too) and British India's people (Pakistan's too): keep only those
+        # whose description is about music, and not Pakistani or Bangladeshi
+        if p["name"] in seen or not MUSIC.search(p["role"]) or re.search(r"Pakistani|Bangladeshi|Sri Lankan|Nepali", p["role"]):
+            continue
         seen.add(p["name"]); out.append({**p, "views": p["wikis"], "first": p["ml"]})
     return out[:3]
 
