@@ -276,7 +276,15 @@ class ResumeWatcher(private val ctx: Context, private val scope: CoroutineScope,
         const val LONG_MS = 5 * 60_000L
         fun shouldResume(enabled: Boolean, elapsed: Long, quietFor: Long, inCall: Boolean, userPaused: Boolean, hasItem: Boolean) =
             enabled && !userPaused && hasItem && !inCall && elapsed <= WINDOW_MS && quietFor >= QUIET_MS
+        /** A listener's report (11 Dec 2026, 2.10.4): he switched the car off and the radio carried on from the phone.
+         *  The car took the sound as it shut down, then its Bluetooth / Android Auto went away. Never come back on a
+         *  different speaker: if the sound was going to the car (or headphones) when it stopped and that's gone now, stay off. */
+        fun outputGone(carAtStop: Boolean, carNow: Boolean) = carAtStop && !carNow
     }
+    /** Is the sound going to a car, Bluetooth speaker / headphones, USB or hearing aid right now (not the phone's own speaker)? */
+    fun carOutput(): Boolean = runCatching {
+        am.getDevices(AudioManager.GET_DEVICES_OUTPUTS).any { it.type in PlaybackService.CAR_OUTPUTS }
+    }.getOrDefault(false) || CarNow.projection
 
     fun inCall() = am.mode == AudioManager.MODE_IN_CALL || am.mode == AudioManager.MODE_IN_COMMUNICATION || am.mode == AudioManager.MODE_RINGTONE
 
@@ -285,6 +293,7 @@ class ResumeWatcher(private val ctx: Context, private val scope: CoroutineScope,
         if (!Theme.prefs(ctx).getBoolean("resume", true)) return
         job?.cancel()
         val start = System.currentTimeMillis()
+        val carAtStop = carOutput()
         job = scope.launch {
             var quietSince = 0L; var busySince = 0L
             delay(1500)
@@ -296,6 +305,7 @@ class ResumeWatcher(private val ctx: Context, private val scope: CoroutineScope,
                 if (busy) { quietSince = 0L; if (busySince == 0L) busySince = now } else { busySince = 0L; if (quietSince == 0L) quietSince = now }
                 // another app playing for more than 5 minutes is the listener's choice (music, a film): don't come back over it later
                 if (busySince != 0L && now - busySince > LONG_MS) break
+                if (outputGone(carAtStop, carOutput())) { PlayLog.note(ctx, "not resuming: the car / Bluetooth it was playing on has gone"); break }
                 if (shouldResume(true, now - start, if (quietSince == 0L) 0 else now - quietSince, inCall(), false, p.mediaItemCount > 0)) {
                     PlayLog.who = "resume-after-other-app"; p.prepare(); p.play(); break
                 }

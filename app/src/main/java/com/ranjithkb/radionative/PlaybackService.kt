@@ -408,7 +408,7 @@ class PlaybackService : MediaLibraryService() {
     private val carObserver = androidx.lifecycle.Observer<Int> { type ->
         val proj = androidx.car.app.connection.CarConnection.CONNECTION_TYPE_PROJECTION
         if (carType == proj && type != proj) carGone("Android Auto disconnected")
-        carType = type
+        carType = type; CarNow.projection = type == proj
     }
     private val outputs = object : android.media.AudioDeviceCallback() {
         override fun onAudioDevicesRemoved(removed: Array<out android.media.AudioDeviceInfo>) {
@@ -418,7 +418,10 @@ class PlaybackService : MediaLibraryService() {
     }
     private fun carGone(why: String) {
         carGoneAt = android.os.SystemClock.elapsedRealtime(); carAutoDone = false   // next drive may start the last station again
-        if (ringing || !player.playWhenReady) { PlayLog.note(this, "$why: already paused"); return }
+        // The car often takes the sound as it shuts down (so the radio is "already paused" by then, waiting to come back once
+        // it's quiet). Forget that: with the car gone it would come back on the phone's speaker (listener's report, 11 Dec 2026).
+        if (!ringing) { resumer.cancel(); giveUpReconnect() }
+        if (ringing || !player.playWhenReady) { PlayLog.note(this, "$why: already paused, won't resume"); return }
         PlayLog.who = why; player.pause()
     }
     /** True for a play request that arrives in the first 10 s after the car / Bluetooth went away. */
@@ -858,3 +861,6 @@ object SoftReturn {
 object SwipeAway {
     fun keepPlaying(playing: Boolean, inCar: Boolean, casting: Boolean, alarm: Boolean) = playing && (inCar || casting || alarm)
 }
+
+/** Whether Android Auto is connected right now (set by the player's car watcher). */
+object CarNow { @Volatile var projection = false }

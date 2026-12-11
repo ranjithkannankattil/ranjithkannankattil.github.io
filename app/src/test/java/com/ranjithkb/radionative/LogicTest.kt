@@ -372,6 +372,10 @@ class LogicTest {
 
     // ---------------- resume after other apps
     @Test fun resume_rules() {
+        // a listener's car (11 Dec 2026): sound stopped while going to the car, the car is gone now: never resume on the phone
+        assertTrue("car gone", ResumeWatcher.outputGone(carAtStop = true, carNow = false))
+        assertFalse("still in the car", ResumeWatcher.outputGone(carAtStop = true, carNow = true))
+        assertFalse("was on the phone speaker", ResumeWatcher.outputGone(carAtStop = false, carNow = false))
         assertTrue(ResumeWatcher.shouldResume(true, 30_000, 5_000, false, false, true))
         assertFalse("setting off", ResumeWatcher.shouldResume(false, 30_000, 5_000, false, false, true))
         assertFalse("in a call", ResumeWatcher.shouldResume(true, 30_000, 5_000, true, false, true))
