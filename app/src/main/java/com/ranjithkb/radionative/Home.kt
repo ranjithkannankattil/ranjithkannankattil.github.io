@@ -159,13 +159,14 @@ object Hearts {
 
 /**
  * Listening now: while a station plays, one small record (live/<anonymous id> = station + time) is refreshed every
- * 4 minutes, or at once on a new station, and removed when it stops. "Listening now" counts records of the last 6 min.
+ * 8 minutes, or at once on a new station, and removed when it stops. "Listening now" counts records of the last 10 min (sent every 8, read every 10: 11 Dec 2026).
  */
 object Live {
     private var lastKey: String? = null
     private var lastAt = 0L
-    const val WINDOW_MS = 6 * 60_000L
-    const val EVERY_MS = 4 * 60_000L
+    const val WINDOW_MS = 10 * 60_000L   // his choice (11 Dec 2026): check every 10 min to stay inside the free database allowance
+    const val EVERY_MS = 8 * 60_000L
+    const val READ_MS = 10 * 60_000L
 
     /** True when it's time to send again (a new station, or 4 minutes since the last time). */
     internal fun due(key: String, now: Long, lastKey: String?, lastAt: Long) = key != lastKey || now - lastAt >= EVERY_MS
@@ -198,7 +199,7 @@ object Live {
 
     /** How many are listening to each station right now (read at most once a minute). */
     suspend fun counts(): Map<String, Int> = withContext(Dispatchers.IO) {
-        cache?.let { (at, m) -> if (System.currentTimeMillis() - at < 60_000) return@withContext m }
+        cache?.let { (at, m) -> if (System.currentTimeMillis() - at < READ_MS - 5_000) return@withContext m }
         try {
             val since = java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", java.util.Locale.US)
                 .apply { timeZone = java.util.TimeZone.getTimeZone("UTC") }.format(java.util.Date(System.currentTimeMillis() - WINDOW_MS))
@@ -276,7 +277,7 @@ fun LoveRow(stKey: String, isFav: Boolean, onFav: () -> Unit) {
     LaunchedEffect(stKey) {
         stats = Stats.get(ctx); lists = Moods.get(ctx)
         station = Repo.stations(ctx, stKey.substringBefore(':')).find { it.key == stKey }
-        while (true) { live = Live.counts()[stKey] ?: 0; kotlinx.coroutines.delay(120_000) }
+        while (true) { live = Live.counts()[stKey] ?: 0; kotlinx.coroutines.delay(Live.READ_MS) }
     }
     // tonight's count, with your own heart counted at once (the nightly count catches up)
     val base = stats?.hearts?.get(stKey) ?: 0
@@ -383,7 +384,7 @@ fun HomeTab(cols: List<Collection>, homeCol: String, stations: List<Station>, lo
     var lists by remember { mutableStateOf(Moods.mem ?: Moods.BUILT_IN) }
     var live by remember { mutableStateOf<Map<String, Int>>(emptyMap()) }
     LaunchedEffect(Unit) { lists = Moods.get(ctx) }
-    LaunchedEffect(Unit) { while (true) { live = Live.counts(); kotlinx.coroutines.delay(120_000) } }
+    LaunchedEffect(Unit) { while (true) { live = Live.counts(); kotlinx.coroutines.delay(Live.READ_MS) } }
     val langName = cols.find { it.id == homeCol }?.name ?: homeCol.replaceFirstChar { it.uppercase() }
     val hour = java.util.Calendar.getInstance().get(java.util.Calendar.HOUR_OF_DAY)
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(bottom = 20.dp).testTag("home"),
