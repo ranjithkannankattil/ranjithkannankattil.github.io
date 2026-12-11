@@ -1542,7 +1542,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming0103.sonicpanelradio.com/8248/stream"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      192
+    ]
   },
   {
     "id": "ajuntament-des-castell",
@@ -1551,7 +1554,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.recasound.es/proxy/escastell/stream"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      128
+    ]
   },
   {
     "id": "canal-4-radio",
@@ -1560,7 +1566,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.recasound.es/proxy/canal4radio/stream"
     ],
+    "added": "2026-12-11",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-5-catalunya",
+    "name": "Radio 5 Catalunya",
+    "category": "music",
+    "streams": [
+      "https://dispatcher.rndfnk.com/crtve/rne5/bcn/mp3/high"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "id": "radio-nacional-catalunya",
+    "name": "Radio Nacional Catalunya",
+    "category": "music",
+    "streams": [
+      "https://f121.rndfnk.com/star/crtve/rne1/cat/mp3/128/stream.mp3?cid=01GENZDZK4J83RJDJ5M3RK3CXJ&sid=3Mrpq0E7XRq5UAGdwHi9ogEMgcJ&token=UnsGdkpKkNKoN3keCzTzrwzMXVxikFMqJtR95hkK2c0&tvf=kvCWdRws7RhmMTIxLnJuZGZuay5jb20"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "id": "radio-sant-vicenc",
+    "name": "Ràdio Sant Vicenç",
+    "category": "music",
+    "streams": [
+      "https://streaming.enacast.com/stvicenc56.mp3"
+    ],
     "added": "2026-12-11"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

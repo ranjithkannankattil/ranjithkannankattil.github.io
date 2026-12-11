@@ -414,6 +414,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://cast.mediaonline.net.ua/prmfm320"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -748,10 +751,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.dobreff.com/ukraine.mp3"
     ],
-    "added": "2026-10-26",
-    "br": [
-      192
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "mj-play-fm",
@@ -1000,7 +1000,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.zfm.com.ua:8443/zfm"
     ],
-    "added": "2026-10-30"
+    "added": "2026-10-30",
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-18",
@@ -1394,7 +1397,9 @@ window.STATIONS = [
       "https://online-novodnistrovsk.pp.ua:8443/playHD"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-30",
@@ -1769,4 +1774,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

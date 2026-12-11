@@ -47,7 +47,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -84,7 +84,7 @@ window.STATIONS = [
       "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3"
     ],
     "br": [
-      96,
+      95,
       128,
       128
     ]
@@ -220,7 +220,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      95
+      96
     ]
   },
   {
@@ -298,7 +298,9 @@ window.STATIONS = [
     "streams": [
       "https://classic.nl/streams/?s=main"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "538-top-50",
@@ -405,6 +407,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://hardcorepower.beheerstream.nl/8012/stream"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -482,7 +487,9 @@ window.STATIONS = [
       "https://classic.nl/streams/?s=opera"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "real-hardstyle-radio",
@@ -601,7 +608,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -706,7 +713,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1454,7 +1461,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1562,7 +1569,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1782,4 +1789,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

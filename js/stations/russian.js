@@ -206,9 +206,7 @@ window.STATIONS = [
     "streams": [
       "https://chanson.hostingradio.ru:8041/chanson-uncensored256.mp3"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "anon-fm",
@@ -290,6 +288,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://azura-cast.radiokansk.ru/listen/radiokansk/live"
+    ],
+    "br": [
+      256
     ]
   },
   {
@@ -596,9 +597,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/52"
     ],
     "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "95-6-fm",
@@ -621,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      256
     ]
   },
   {
@@ -678,7 +677,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -746,9 +745,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-ultra",
@@ -842,9 +839,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "russian-chinese-music-radio",
@@ -1160,7 +1155,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.astv.ru/stream.mp3"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "fm-5",
@@ -1227,9 +1225,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/161"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "station-36",
@@ -1540,9 +1536,7 @@ window.STATIONS = [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
     "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "89-1fm",
@@ -1690,4 +1684,4 @@ window.STATIONS = [
     "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

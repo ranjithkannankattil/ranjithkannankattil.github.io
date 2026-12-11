@@ -244,6 +244,33 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "radio",
+    "name": "සක්නද Radio",
+    "category": "news",
+    "streams": [
+      "https://radio-station.widhura.lk/listen/saknada-radio/radio.mp3"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "id": "sangu-naatham",
+    "name": "சங்கு நாதம் - Sangu Naatham",
+    "category": "music",
+    "streams": [
+      "https://radio-station.widhura.lk/listen/sangu-naatham/radio.mp3"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "id": "e7th-fm",
+    "name": "E7th FM",
+    "category": "news",
+    "streams": [
+      "https://radio-station.widhura.lk/listen/e7th-fm/radio.mp3"
+    ],
+    "added": "2026-12-11"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

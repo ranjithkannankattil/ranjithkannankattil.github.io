@@ -437,7 +437,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.damasradio.fm/radio"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-manarat",
@@ -672,7 +674,9 @@ window.STATIONS = [
       "https://radio.garden/api/ara/content/listen/TBbZ87vu/channel.mp3"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "chaine-1",
@@ -767,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      96
     ]
   },
   {
@@ -1173,7 +1177,9 @@ window.STATIONS = [
       "https://expressfm.ice.infomaniak.ch/expressfm-64.mp3"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "ghardaia",
@@ -1680,7 +1686,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.wa3.live/wa3.mp3"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "omniradio-sheikh-mahmoud-khalil-al-hussa",
@@ -1755,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

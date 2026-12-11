@@ -552,9 +552,7 @@ window.STATIONS = [
       "https://pc.costa-server.info.pl:11020/listen/costas_ambient_radio/radio.mp3"
     ],
     "added": "2026-10-24",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radioparty-pl-vocal-trance",
@@ -1233,7 +1231,9 @@ window.STATIONS = [
       "https://radiotangouno-online.pl/radio/8000/radio.mp3"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "meloradio-opole",
@@ -1761,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

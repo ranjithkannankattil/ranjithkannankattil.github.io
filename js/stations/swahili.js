@@ -490,7 +490,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      32
+      128
     ]
   },
   {
@@ -1072,7 +1072,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/1iyvqiofnrxtv"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      128
+    ]
   },
   {
     "id": "80svibe",
@@ -1081,7 +1084,10 @@ window.STATIONS = [
     "streams": [
       "https://s28.myradiostream.com/29338/listen.mp3"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      192
+    ]
   },
   {
     "id": "93-3-kfm",
@@ -1090,7 +1096,37 @@ window.STATIONS = [
     "streams": [
       "https://worldradio.online/proxy/?q=http%3A%2F%2Fradio.kfm.co.ug%3A8000%2Fstream&plugin_id=13399&site_id=13513928"
     ],
+    "added": "2026-12-11",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "voria-fm",
+    "name": "Voria FM",
+    "category": "devotional",
+    "streams": [
+      "https://radio.bravecode.net/listen/voriafm/radio.mp3"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "id": "city-fm",
+    "name": "City FM",
+    "category": "music",
+    "streams": [
+      "https://ins3.radiolize.com/radio/8160/radio.mp3"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "id": "sibuka-fm",
+    "name": "Sibuka FM",
+    "category": "music",
+    "streams": [
+      "https://cast1.my-control-panel.com/proxy/sibukafm/sibuka"
+    ],
     "added": "2026-12-11"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

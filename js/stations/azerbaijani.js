@@ -105,9 +105,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.myradiostream.com/5286/listen.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "azerbaycan-radiosu-105-0-fm",
@@ -118,7 +116,8 @@ window.STATIONS = [
     ],
     "br": [
       220
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "kn-music-tv",
@@ -217,7 +216,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      3830
+      4150
     ]
   },
   {
@@ -230,7 +229,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2125
+      2632
     ]
   },
   {
@@ -411,4 +410,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

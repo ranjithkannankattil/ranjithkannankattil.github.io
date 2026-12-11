@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://cc.vmakerhost.com/proxy/karachi?mp=/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-pakistan-world-service",
@@ -151,9 +149,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice8.securenetsystems.net/SGTRADIO"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -263,7 +258,10 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      32
+    ]
   },
   {
     "id": "all4masti",
@@ -332,10 +330,7 @@ window.STATIONS = [
     "streams": [
       "https://ice24.securenetsystems.net/CKYE"
     ],
-    "added": "2026-10-23",
-    "br": [
-      32
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "radio-mirpur",
@@ -357,7 +352,8 @@ window.STATIONS = [
       "https://mediaserv68.live-streams.nl:8067/stream"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "power-radio-fm-99-islamabad",
@@ -389,10 +385,7 @@ window.STATIONS = [
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
     ],
-    "added": "2026-11-13",
-    "br": [
-      32
-    ]
+    "added": "2026-11-13"
   },
   {
     "id": "friendchatzone-radio",
@@ -602,7 +595,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

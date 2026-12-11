@@ -986,9 +986,7 @@ window.STATIONS = [
       "https://radioimotski.radioca.st/stream"
     ],
     "added": "2026-11-12",
-    "br": [
-      112
-    ]
+    "offline": true
   },
   {
     "id": "antena-love",
@@ -1214,7 +1212,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-deejay",
@@ -1452,9 +1452,7 @@ window.STATIONS = [
       "https://stream3.dns69it.com/*.mp3"
     ],
     "added": "2026-12-09",
-    "br": [
-      128
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

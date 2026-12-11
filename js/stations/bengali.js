@@ -287,9 +287,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/8sn7cac604zuv"
     ],
     "added": "2026-12-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "hemel-music",
@@ -403,4 +401,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

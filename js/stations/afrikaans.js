@@ -461,7 +461,9 @@ window.STATIONS = [
       "https://zas3.ndx.co.za:8016/stream"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "bay-fm",
@@ -534,6 +536,15 @@ window.STATIONS = [
       "https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8"
     ],
     "added": "2026-12-06"
+  },
+  {
+    "id": "awr-afrikaans-internet-radio",
+    "name": "AWR Afrikaans Internet Radio",
+    "category": "devotional",
+    "streams": [
+      "https://uslradio.net/8042/stream"
+    ],
+    "added": "2026-12-11"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

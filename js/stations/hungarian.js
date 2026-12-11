@@ -316,6 +316,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://sonic.xservere.net/8064/stream"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -743,7 +746,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      256
+      320
     ]
   },
   {
@@ -1750,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

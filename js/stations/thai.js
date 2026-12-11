@@ -349,7 +349,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2421
+      2409
     ]
   },
   {
@@ -395,9 +395,7 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -791,9 +789,7 @@ window.STATIONS = [
       "https://rsas.bkk.fm/spot"
     ],
     "added": "2026-12-06",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "jakkajee-radio-station",
@@ -868,4 +864,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

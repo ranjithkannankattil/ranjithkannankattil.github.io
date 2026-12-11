@@ -1063,7 +1063,9 @@ window.STATIONS = [
       "https://expressfm.ice.infomaniak.ch/expressfm-64.mp3"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "monte-carlo",
@@ -1632,7 +1634,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.wa3.live/wa3.mp3"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "u-radio",
@@ -1767,4 +1772,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

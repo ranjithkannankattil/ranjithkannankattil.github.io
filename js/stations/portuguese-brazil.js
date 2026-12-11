@@ -449,9 +449,7 @@ window.STATIONS = [
       "https://24503.live.streamtheworld.com/JBFMAAC_SC"
     ],
     "added": "2026-10-22",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "radio-jb-fm-99-9",
@@ -809,9 +807,7 @@ window.STATIONS = [
       "https://8214.brasilstream.com.br/stream"
     ],
     "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "98-rock",
@@ -1766,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

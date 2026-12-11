@@ -256,6 +256,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -359,7 +362,9 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8"
     ],
-    "hidden": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "air-tuticorin",
@@ -367,6 +372,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
+    ],
+    "br": [
+      79
     ]
   },
   {
@@ -547,8 +555,9 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8"
     ],
     "added": "2026-10-23",
-    "hidden": true,
-    "offline": true
+    "br": [
+      78
+    ]
   },
   {
     "id": "mellisai-fm",
@@ -796,7 +805,10 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      78
+    ]
   },
   {
     "id": "oli-968",
@@ -939,7 +951,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1468,9 +1480,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/chunklist.m3u8"
     ],
-    "added": "2026-11-05",
-    "offline": true,
-    "hidden": true
+    "added": "2026-11-05"
   },
   {
     "id": "sweety-fm",
@@ -1552,7 +1562,8 @@ window.STATIONS = [
       "https://stream.rcast.net/68750"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "thiruneriya-thamizhosai",
@@ -1834,4 +1845,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

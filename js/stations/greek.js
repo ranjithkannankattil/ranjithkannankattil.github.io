@@ -956,10 +956,7 @@ window.STATIONS = [
     "streams": [
       "https://n05.radiojar.com/ztqh29c8ktuvv?rj-ttl=5&rj-tok=AAABjW_eWdoAP4LPpPaNlupsMA"
     ],
-    "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "corfu-dee-jay-97-5",
@@ -1347,9 +1344,7 @@ window.STATIONS = [
       "https://stream.crete.ovh:8443/1"
     ],
     "added": "2026-11-03",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "d-code-96-2",
@@ -1680,7 +1675,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      320
     ]
   },
   {
@@ -1738,7 +1733,10 @@ window.STATIONS = [
     "streams": [
       "https://sh.onweb.gr/8410/;"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "alpha-98-9",
@@ -1753,4 +1751,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

@@ -351,7 +351,11 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio007/hlspbaudio007_Auto.m3u8"
     ],
-    "hidden": true
+    "hidden": true,
+    "br": [
+      32
+    ],
+    "offline": true
   },
   {
     "id": "radio-mirchi-usa",
@@ -500,7 +504,11 @@ window.STATIONS = [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8"
     ],
     "added": "2026-10-22",
-    "hidden": true
+    "hidden": true,
+    "br": [
+      32
+    ],
+    "offline": true
   },
   {
     "id": "sandesh-radio",
@@ -653,7 +661,10 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      32
+    ]
   },
   {
     "id": "ar-radio",
@@ -914,10 +925,7 @@ window.STATIONS = [
     "streams": [
       "https://ice6.securenetsystems.net/INTRADIO?type=.mp3"
     ],
-    "added": "2026-10-28",
-    "br": [
-      32
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "hits-fm-91-2",
@@ -928,7 +936,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      64
+      48
     ]
   },
   {
@@ -1754,10 +1762,7 @@ window.STATIONS = [
     "streams": [
       "https://ice66.securenetsystems.net/TAJ"
     ],
-    "added": "2026-11-09",
-    "br": [
-      32
-    ]
+    "added": "2026-11-09"
   },
   {
     "id": "hindvani-fm",
@@ -1961,7 +1966,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/db4a912ff7882d9d/db4a912ff7882d9d.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-ambikapur",
@@ -2096,8 +2102,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/42c7dca503e95fec/42c7dca503e95fec.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-chaibasa",
@@ -2286,7 +2291,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/f1fadabe736fb80d/f1fadabe736fb80d.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-sagar",
@@ -2484,7 +2490,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/7427fdb9d3f69c5d/7427fdb9d3f69c5d.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-bareilly",
@@ -2544,4 +2551,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

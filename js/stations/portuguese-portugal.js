@@ -38,7 +38,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -95,7 +95,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -128,7 +128,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      168
+      172
     ]
   },
   {
@@ -161,7 +161,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -232,7 +232,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -254,7 +254,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -277,8 +277,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      187,
-      187
+      186,
+      186
     ],
     "offline": true
   },
@@ -312,7 +312,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      179
+      177
     ]
   },
   {
@@ -435,7 +435,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -470,8 +470,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      169
-    ]
+      176
+    ],
+    "offline": true
   },
   {
     "id": "antena-1-acores-portugal",
@@ -482,8 +483,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      182
-    ]
+      178
+    ],
+    "offline": true
   },
   {
     "id": "radio-festival-madeira-98-4-fm",
@@ -563,7 +565,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      179
+      165
     ]
   },
   {
@@ -719,7 +721,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -766,7 +768,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -778,7 +780,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -847,7 +849,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -871,7 +873,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -907,7 +909,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1059,11 +1061,13 @@ window.STATIONS = [
     "name": "Batida FM",
     "category": "music",
     "streams": [
+      "https://stream-icy.bauermedia.pt/batidafm.aac",
       "https://stream-icy.rayo.pt/batidafm.mp3?direct=true"
     ],
     "added": "2026-10-31",
     "br": [
-      128
+      127,
+      0
     ]
   },
   {
@@ -1243,7 +1247,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1353,7 +1357,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      320
+      192
     ]
   },
   {
@@ -1449,9 +1453,8 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      166
-    ],
-    "offline": true
+      170
+    ]
   },
   {
     "id": "radio-viseu",
@@ -1600,7 +1603,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      191
+      167
     ]
   },
   {
@@ -1647,7 +1650,9 @@ window.STATIONS = [
       "https://centova.radio.com.pt/proxy/037?mp=/stream"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radiofutura-pt",
@@ -1770,4 +1775,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

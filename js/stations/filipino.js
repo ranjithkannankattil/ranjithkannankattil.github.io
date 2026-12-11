@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      69
+      74
     ]
   },
   {
@@ -337,7 +337,7 @@ window.STATIONS = [
     ],
     "br": [
       32,
-      64
+      0
     ]
   },
   {
@@ -458,9 +458,7 @@ window.STATIONS = [
       "https://us1.amfmph.com/ssl/rmniloilo?mp=/stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      24
-    ]
+    "offline": true
   },
   {
     "id": "palawan-wave-fm",
@@ -495,7 +493,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -567,10 +565,7 @@ window.STATIONS = [
     "streams": [
       "https://makatistream.brigadanews.ph/"
     ],
-    "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "radio-maria-philippines",
@@ -711,10 +706,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -1131,4 +1123,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

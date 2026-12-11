@@ -343,7 +343,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      320
+    ]
   },
   {
     "id": "npr-24-hour-program-stream",
@@ -628,9 +631,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "where": "Ghana",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rokit-radio-comedy-gold",
@@ -717,7 +718,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "where": "UK",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -901,10 +902,7 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net:80/VOB929"
     ],
     "added": "2026-10-29",
-    "where": "Barbados",
-    "br": [
-      48
-    ]
+    "where": "Barbados"
   },
   {
     "id": "dublin-s-98fm",
@@ -1601,10 +1599,7 @@ window.STATIONS = [
       "https://ice42.securenetsystems.net/TAMBRIN"
     ],
     "added": "2026-11-07",
-    "where": "Trinidad And Tobago",
-    "br": [
-      32
-    ]
+    "where": "Trinidad And Tobago"
   },
   {
     "id": "ghana-waves-radio",
@@ -1870,4 +1865,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

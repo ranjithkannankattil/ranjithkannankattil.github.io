@@ -21,7 +21,7 @@ window.STATIONS = [
       "https://usa15.fastcast4u.com/proxy/hitsfm912?mp=/1"
     ],
     "br": [
-      64
+      48
     ]
   },
   {
@@ -128,7 +128,9 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10994/;stream.nsv"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-thaha-sanchar",
@@ -137,9 +139,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10988/;stream.nsv&type=mp3"
     ],
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "napho-radio-fm-88-25",
@@ -257,4 +257,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

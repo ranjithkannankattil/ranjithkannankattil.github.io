@@ -8,6 +8,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://radio.globalexport.ee/stream.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -197,9 +200,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.relaxfm.ee/instrumental"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "hits-show-radio-est",
@@ -403,9 +404,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.relaxfm.ee/cafe"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "chat-raadio",
@@ -714,4 +713,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";

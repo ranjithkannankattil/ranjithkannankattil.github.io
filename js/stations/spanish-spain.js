@@ -159,7 +159,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -320,8 +320,7 @@ window.STATIONS = [
     ],
     "br": [
       1155
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "esradio-principal",
@@ -634,8 +633,7 @@ window.STATIONS = [
     "streams": [
       "https://27953.live.streamtheworld.com/CADENASER_ALT1AAC.aac"
     ],
-    "added": "2026-10-24",
-    "offline": true
+    "added": "2026-10-24"
   },
   {
     "id": "hits-1-ibiza",
@@ -1006,7 +1004,7 @@ window.STATIONS = [
     "added": "2026-10-29",
     "br": [
       96,
-      0
+      56
     ]
   },
   {
@@ -1316,7 +1314,9 @@ window.STATIONS = [
       "https://flucast10-o-cloud.flumotion.com/cope/rockfm.aac"
     ],
     "added": "2026-11-03",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "ibiza-deep-house",
@@ -1411,7 +1411,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      128
+      320
     ]
   },
   {
@@ -1446,7 +1446,9 @@ window.STATIONS = [
       "https://libertaddigital-radio-live4.flumotion.com/libertaddigital/ld-live4-med.aac"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      56
+    ]
   },
   {
     "id": "copesal",
@@ -1608,7 +1610,9 @@ window.STATIONS = [
       "https://ice04.fluidstream.net/openlab.mp3"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "delicious-beach-formentera-lounge-radio",
@@ -1755,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T06:49Z";
+window.STATIONS_CHECKED = "2026-12-11T16:25Z";
