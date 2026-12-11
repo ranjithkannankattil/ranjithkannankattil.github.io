@@ -1,0 +1,229 @@
+### Cinema build
+```
+anteo.spaziocinema: 20 V.O. films; V.O. shows by day [0, 18, 19, 15, 10, 12, 0]; 34 dubbed
+citylife.spaziocinema: 11 V.O. films; V.O. shows by day [0, 4, 5, 4, 5, 5, 4]; 28 dubbed
+ariosto.spaziocinema: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 8 dubbed
+arlecchino.cinetecadimilano: 58 V.O. films; V.O. shows by day [0, 6, 5, 5, 5, 5, 2]; 8 dubbed
+mic.cinetecadimilano: 10 V.O. films; V.O. shows by day [0, 0, 1, 0, 0, 0, 1]; 16 dubbed
+capitol.spaziocinema: 2 V.O. films; V.O. shows by day [0, 0, 1, 3, 1, 0, 0]; 21 dubbed
+cinema.barberini: 11 V.O. films; V.O. shows by day [0, 26, 24, 17, 2, 26, 16]; 12 dubbed
+quattrofontane.ccroma: 12 V.O. films; V.O. shows by day [0, 6, 9, 6, 1, 3, 3]; 7 dubbed
+giuliocesare.ccroma: 13 V.O. films; V.O. shows by day [0, 6, 9, 7, 2, 6, 7]; 19 dubbed
+roma.andromeda: 1 V.O. films; V.O. shows by day [0, 1, 1, 1, 1, 0, 0]; 22 dubbed
+lux.cdr: 6 V.O. films; V.O. shows by day [0, 3, 4, 3, 2, 10, 6]; 25 dubbed
+nazionale.cctorino: 2 V.O. films; V.O. shows by day [0, 0, 1, 0, 0, 0, 0]; 6 dubbed
+arlecchino.popupcinema: 5 V.O. films; V.O. shows by day [0, 2, 4, 3, 3, 3, 0]; 2 dubbed
+medica.popupcinema: 3 V.O. films; V.O. shows by day [0, 1, 2, 1, 2, 2, 2]; 6 dubbed
+odeon.ccb: 7 V.O. films; V.O. shows by day [0, 0, 3, 1, 2, 2, 0]; 12 dubbed
+rialto.ccb: 2 V.O. films; V.O. shows by day [0, 0, 2, 2, 2, 2, 0]; 2 dubbed
+roma.ccb: 1 V.O. films; V.O. shows by day [0, 0, 1, 1, 1, 1, 0]; 1 dubbed
+europa.ccb: 1 V.O. films; V.O. shows by day [0, 0, 0, 1, 0, 0, 0]; 1 dubbed
+lumiere.cinetecabologna: 4 V.O. films; V.O. shows by day [0, 6, 6, 4, 4, 7, 0]; 1 dubbed
+flora.ccroma: 11 V.O. films; V.O. shows by day [0, 4, 4, 5, 1, 0, 0]; 6 dubbed
+casacinema: 8 V.O. films; V.O. shows by day [0, 16, 15, 8, 3, 4, 0]; 4 dubbed
+corallo.ccgenova: 1 V.O. films; V.O. shows by day [0, 0, 1, 0, 0, 0, 0]; 6 dubbed
+city.ccgenova: 2 V.O. films; V.O. shows by day [0, 0, 2, 1, 1, 0, 0]; 3 dubbed
+carignano.ccgenova: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 5 dubbed
+ariston.ccgenova: 1 V.O. films; V.O. shows by day [0, 0, 1, 0, 0, 0, 0]; 2 dubbed
+lab80: 2 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 10 dubbed
+alcione: 0 V.O. film-days
+Milano: 17 films (10 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 14 films (9 English)
+    2026-12-13: 17 films (10 English)
+    2026-12-14: 15 films (9 English)
+    2026-12-15: 11 films (7 English)
+    2026-12-16: 10 films (7 English)
+    2026-12-17: 5 films (3 English)
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 0 links
+    -- L'affaire Marie-Claire [French via cinema] syn poster · 0 links
+    -- Le corset [Original language via country] syn poster · 0 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+    EN Club Kid [English via cinema] syn poster imdb · 0 links
+    EN November 1963 [English via cinema] syn poster ott · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster · 0 links
+    -- Majo no Takkyuubin [Japanese via wikidata] syn poster · 0 links
+    -- Fjord [Norwegian / English via cinema] syn poster imdb ott · 0 links
+    EN Hexed [English via cinema] syn poster · 0 links
+    EN Dune [English via cinema] syn poster imdb stream ott · 0 links
+    -- Låt den rätte komma in [Swedish via wikidata] syn poster · 0 links
+    EN Kramer vs. Kramer [English via tmdb] syn poster imdb · 0 links
+    EN Palestine 36 [English via tmdb] syn poster imdb ott · 0 links
+    -- Le chant des forêts [French via wikidata] syn poster · 0 links
+    EN Piercing [English via wikidata] syn poster · 0 links
+    -- Ben'Imana [French via tmdb] syn poster imdb · 0 links
+Roma: 27 films (14 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 13 films (10 English)
+    2026-12-13: 15 films (12 English)
+    2026-12-14: 14 films (11 English)
+    2026-12-15: 4 films (4 English)
+    2026-12-16: 8 films (6 English)
+    2026-12-17: 6 films (4 English)
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 0 links
+    -- L'affaire Marie-Claire [French via cinema] syn poster · 0 links
+    -- Le corset [Original language via country] syn poster · 0 links
+    -- Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht [Original language via country] syn poster · 0 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+    EN Club Kid [English via cinema] syn poster imdb · 0 links
+    -- 8-ban deguchi [Japanese via cinema] syn poster imdb ott · 0 links
+    EN Behemoth! [English via cinema] syn poster stream · 0 links
+    EN November 1963 [English via cinema] syn poster ott · 0 links
+    EN Focker In-Law [English via cinema] syn poster · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster · 0 links
+    -- El Ser Querido [Spanish via cinema] syn poster · 0 links
+    EN Fjord [English / Norwegian via cinema] syn poster imdb ott · 0 links
+    -- Look Back [Japanese via cinema] syn poster imdb · 0 links
+    -- La Gradiva [French via cinema] syn poster imdb · 0 links
+    -- Parallel Tales [French via cinema] syn poster imdb · 0 links
+    -- Qui Brille Au Combat [French via cinema] syn poster · 0 links
+    EN Dune [English via cinema] syn poster imdb stream ott · 0 links
+    EN Rocky [English via cinema] syn poster imdb stream · 0 links
+    EN Sunset Boulevard [English via tmdb] syn poster imdb · 0 links
+    EN The Third Man [English via tmdb] syn poster imdb stream ott · 0 links
+    EN The Big Heat [English via tmdb] syn poster imdb · 0 links
+    -- Un giorno senza donne [Original language via country] syn poster · 0 links
+    -- Lásky jedné plavovlávsky [Original language via country] syn poster · 0 links
+    EN Faces [English via tmdb] syn poster imdb stream · 0 links
+    -- Assassin(s) [French via tmdb] syn poster imdb stream · 0 links
+    -- Radio Praga - Le onde della libertà [Czech / Russian via wikidata] syn poster · 0 links
+Torino: 9 films (6 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 0 films (0 English)
+    2026-12-13: 1 films (1 English)
+    2026-12-14: 0 films (0 English)
+    2026-12-15: 0 films (0 English)
+    2026-12-16: 0 films (0 English)
+    2026-12-17: 0 films (0 English)
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 0 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+    EN Club Kid [English via cinema] syn poster imdb · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster · 0 links
+    EN The Rivals of Amziah King [English via cinema] syn poster imdb ott · 0 links
+    -- Qui Brille Au Combat [French via cinema] syn poster · 0 links
+    EN Dune [English via cinema] syn poster imdb stream ott · 0 links
+    -- Czlowiek z marmuru [Polish via wikidata] syn poster · 0 links
+    -- Radio Praga - Le onde della libertà [Czech / Russian via wikidata] syn poster · 0 links
+Bologna: 2 films (2 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 5 films (3 English)
+    2026-12-13: 9 films (6 English)
+    2026-12-14: 8 films (7 English)
+    2026-12-15: 8 films (6 English)
+    2026-12-16: 10 films (6 English)
+    2026-12-17: 1 films (1 English)
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+    EN Club Kid [English via cinema] syn poster imdb · 0 links
+Firenze: 8 films (5 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 4 films (2 English)
+    2026-12-13: 4 films (2 English)
+    2026-12-14: 4 films (2 English)
+    2026-12-15: 1 films (1 English)
+    2026-12-16: 0 films (0 English)
+    2026-12-17: 0 films (0 English)
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 0 links
+    -- L'affaire Marie-Claire [French via cinema] syn poster · 0 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+    EN Club Kid [English via cinema] syn poster imdb · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster · 0 links
+    EN Fjord [English / Norwegian via cinema] syn poster imdb ott · 0 links
+    -- Parallel Tales [French via cinema] syn poster imdb · 0 links
+    -- Ingeborg Bachmann - Reise in die Wüste [German via tmdb] syn poster imdb · 0 links
+Napoli: 6 films (3 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 6 films (3 English)
+    2026-12-13: 6 films (3 English)
+    2026-12-14: 6 films (3 English)
+    2026-12-15: 3 films (2 English)
+    2026-12-16: 3 films (3 English)
+    2026-12-17: 0 films (0 English)
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 0 links
+    -- L'affaire Marie-Claire [French via cinema] syn poster · 0 links
+    EN Club Kid [English via cinema] syn poster imdb · 0 links
+    -- 8-ban deguchi [Japanese via cinema] syn poster imdb ott · 0 links
+    EN Butterfly Jam [English via cinema] syn poster imdb · 0 links
+    -- Ingeborg Bachmann - Jemand, Der Einmal Ich War [German via cinema] syn poster · 0 links
+Genova: 1 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 0 films (0 English)
+    2026-12-13: 4 films (2 English)
+    2026-12-14: 1 films (1 English)
+    2026-12-15: 1 films (1 English)
+    2026-12-16: 0 films (0 English)
+    2026-12-17: 0 films (0 English)
+    -- After Life - Qual è il tuo Ricordo più Bello? [Japanese via tmdb] syn poster imdb · 0 links
+Venezia: 2 films (1 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 0 films (0 English)
+    2026-12-13: 0 films (0 English)
+    2026-12-14: 0 films (0 English)
+    2026-12-15: 0 films (0 English)
+    2026-12-16: 0 films (0 English)
+    2026-12-17: 0 films (0 English)
+    -- L'affaire Marie-Claire [French via cinema] syn poster · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster · 0 links
+Padova: 1 films (1 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 0 films (0 English)
+    2026-12-13: 0 films (0 English)
+    2026-12-14: 0 films (0 English)
+    2026-12-15: 0 films (0 English)
+    2026-12-16: 0 films (0 English)
+    2026-12-17: 0 films (0 English)
+    EN Dune [English via cinema] syn poster imdb stream ott · 0 links
+Verona: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 0 films (0 English)
+    2026-12-13: 0 films (0 English)
+    2026-12-14: 0 films (0 English)
+    2026-12-15: 0 films (0 English)
+    2026-12-16: 0 films (0 English)
+    2026-12-17: 0 films (0 English)
+Bergamo: 2 films (1 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 0 films (0 English)
+    2026-12-13: 0 films (0 English)
+    2026-12-14: 0 films (0 English)
+    2026-12-15: 0 films (0 English)
+    2026-12-16: 0 films (0 English)
+    2026-12-17: 0 films (0 English)
+    -- El Ser Querido [Spanish via cinema] syn poster · 0 links
+    EN The North [English via tmdb] syn poster imdb · 0 links
+Brescia: 1 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 0 films (0 English)
+    2026-12-13: 0 films (0 English)
+    2026-12-14: 0 films (0 English)
+    2026-12-15: 0 films (0 English)
+    2026-12-16: 0 films (0 English)
+    2026-12-17: 0 films (0 English)
+    -- Ai no Corrida - L'Empire des sens [Japanese / French / English via cinema] syn poster · 0 links
+Monza: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 0 films (0 English)
+    2026-12-13: 1 films (1 English)
+    2026-12-14: 2 films (2 English)
+    2026-12-15: 1 films (1 English)
+    2026-12-16: 0 films (0 English)
+    2026-12-17: 0 films (0 English)
+Pisa: 1 films (1 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 0 films (0 English)
+    2026-12-13: 0 films (0 English)
+    2026-12-14: 0 films (0 English)
+    2026-12-15: 0 films (0 English)
+    2026-12-16: 0 films (0 English)
+    2026-12-17: 0 films (0 English)
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+Trieste: 2 films (2 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-12: 0 films (0 English)
+    2026-12-13: 0 films (0 English)
+    2026-12-14: 0 films (0 English)
+    2026-12-15: 0 films (0 English)
+    2026-12-16: 0 films (0 English)
+    2026-12-17: 0 films (0 English)
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 0 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+```
