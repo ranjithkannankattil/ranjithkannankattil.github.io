@@ -612,9 +612,7 @@ window.STATIONS = [
       "https://lb-hls.cdn.bg/2032/fls/Vidin.stream/playlist.m3u8"
     ],
     "added": "2026-10-25",
-    "br": [
-      141
-    ]
+    "offline": true
   },
   {
     "id": "radio-bella",
@@ -624,9 +622,7 @@ window.STATIONS = [
       "https://online.radiobella.com/listen/radio.bella/radio.mp3"
     ],
     "added": "2026-10-25",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "bulgaria-on-air-103-9-fm",
@@ -1371,4 +1367,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

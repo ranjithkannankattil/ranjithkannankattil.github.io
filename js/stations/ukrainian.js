@@ -414,9 +414,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://cast.mediaonline.net.ua/prmfm320"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -1003,10 +1000,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.zfm.com.ua:8443/zfm"
     ],
-    "added": "2026-10-30",
-    "br": [
-      320
-    ]
+    "added": "2026-10-30"
   },
   {
     "id": "station-18",
@@ -1775,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

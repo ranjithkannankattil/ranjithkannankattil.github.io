@@ -341,7 +341,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiovexa.com/allos-fm.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "pentradio-107-9-fm-takoradi",
@@ -472,9 +474,7 @@ window.STATIONS = [
       "https://stream.streamgenial.stream/cxxs2usduv8uv"
     ],
     "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "fruitful-radio",
@@ -645,4 +645,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

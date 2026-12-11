@@ -396,7 +396,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      95
+      97
     ]
   },
   {
@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      982
+      1242
     ]
   },
   {
@@ -452,7 +452,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1453
+      1376
     ]
   },
   {
@@ -592,9 +592,7 @@ window.STATIONS = [
       "https://ianewsja.ice.infomaniak.ch/ianewsja-128.mp3"
     ],
     "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "doujinstyle-radio",
@@ -886,9 +884,7 @@ window.STATIONS = [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
     "added": "2026-10-29",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radio-gambaru",
@@ -1236,6 +1232,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "yatsushiro-radio",
+    "name": "ヤツシロラジヲ - Yatsushiro Radio",
+    "category": "music",
+    "streams": [
+      "https://a13.asurahosting.com/listen/yatsushiro_radio/radio.mp3"
+    ],
+    "added": "2026-12-11"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

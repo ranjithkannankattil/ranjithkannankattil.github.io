@@ -1506,7 +1506,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast.kickfm.eu/mp3-high"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-voltrega",
@@ -1515,7 +1518,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.radiovoltrega.com/directe"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      88
+    ]
   },
   {
     "id": "ser-ebre",
@@ -1524,7 +1530,37 @@ window.STATIONS = [
     "streams": [
       "https://cadenaserebre.streaming-pro.com:6021/stream"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "actuality-fm",
+    "name": "Actuality FM",
+    "category": "music",
+    "streams": [
+      "https://streaming0103.sonicpanelradio.com/8248/stream"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "id": "ajuntament-des-castell",
+    "name": "Ajuntament des Castell",
+    "category": "music",
+    "streams": [
+      "https://stream.recasound.es/proxy/escastell/stream"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "id": "canal-4-radio",
+    "name": "Canal 4 Ràdio",
+    "category": "music",
+    "streams": [
+      "https://stream.recasound.es/proxy/canal4radio/stream"
+    ],
+    "added": "2026-12-11"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

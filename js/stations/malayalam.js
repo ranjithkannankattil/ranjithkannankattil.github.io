@@ -53,12 +53,12 @@ window.STATIONS = [
     "name": "AIR Ananthapuri FM",
     "category": "air",
     "streams": [
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/playlist.m3u8",
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/chunklist.m3u8"
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/chunklist.m3u8",
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/playlist.m3u8"
     ],
     "br": [
-      96,
-      0
+      0,
+      96
     ]
   },
   {
@@ -82,7 +82,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -184,6 +184,9 @@ window.STATIONS = [
     "category": "air",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
+    ],
+    "br": [
+      95
     ]
   },
   {
@@ -1012,6 +1015,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ice31.securenetsystems.net/DVN"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -1293,10 +1299,7 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "anbu-fm-malayalam",
@@ -1536,4 +1539,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

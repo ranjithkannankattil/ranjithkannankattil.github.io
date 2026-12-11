@@ -72,7 +72,9 @@ window.STATIONS = [
     "streams": [
       "https://mettaswara.com:8700/d4d"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "delta-fm",
@@ -119,9 +121,7 @@ window.STATIONS = [
     "streams": [
       "https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro2.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "sb-fm-tembang-kenangan",
@@ -193,9 +193,7 @@ window.STATIONS = [
     "streams": [
       "https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro1.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "pas-fm-jakarta",
@@ -282,7 +280,10 @@ window.STATIONS = [
       "https://i.klikhost.com:9620/;",
       "https://i.klikhost.com:9620/stream"
     ],
-    "offline": true
+    "br": [
+      64,
+      64
+    ]
   },
   {
     "id": "radio-music-indonesia",
@@ -292,7 +293,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/wvq442iwm6ztv"
     ],
     "br": [
-      96
+      112
     ]
   },
   {
@@ -685,9 +686,7 @@ window.STATIONS = [
       "https://streaming.shoutcast.com/synchronizeradio"
     ],
     "added": "2026-10-25",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-suara-al-iman-846-am-surabaya",
@@ -871,7 +870,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -908,7 +907,9 @@ window.STATIONS = [
       "https://mettaswara.com:8700//slowrock"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "rri-pro-4-101-3-fm-tanjungpinang",
@@ -918,9 +919,7 @@ window.STATIONS = [
       "https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro4.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "jiz-89-5-fm",
@@ -1383,7 +1382,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -1525,7 +1524,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      94
     ]
   },
   {
@@ -1641,9 +1640,7 @@ window.STATIONS = [
       "https://s2.free-shoutcast.com/stream/18096"
     ],
     "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "onix-radio",
@@ -1675,7 +1672,9 @@ window.STATIONS = [
       "https://i.klikhost.com:9616/stream"
     ],
     "added": "2026-11-14",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "cybernet-fm-banjarmasin",
@@ -1684,10 +1683,7 @@ window.STATIONS = [
     "streams": [
       "https://cybernet.web.id/studio/stream.php"
     ],
-    "added": "2026-11-22",
-    "br": [
-      128
-    ]
+    "added": "2026-11-22"
   },
   {
     "id": "radio-kita-tasikmalaya",
@@ -1721,9 +1717,7 @@ window.STATIONS = [
       "https://stream.radioalikhwan.com/listen/delta_fm_makassar/hd"
     ],
     "added": "2026-11-25",
-    "br": [
-      32
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

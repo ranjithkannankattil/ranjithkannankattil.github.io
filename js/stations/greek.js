@@ -1738,10 +1738,7 @@ window.STATIONS = [
     "streams": [
       "https://sh.onweb.gr/8410/;"
     ],
-    "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "alpha-98-9",
@@ -1756,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

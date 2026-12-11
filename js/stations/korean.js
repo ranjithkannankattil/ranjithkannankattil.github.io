@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      102
+      126
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      153
+      150
     ]
   },
   {
@@ -153,7 +153,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      95
+      97
     ]
   },
   {
@@ -280,10 +280,7 @@ window.STATIONS = [
     "streams": [
       "https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8"
     ],
-    "added": "2026-10-23",
-    "br": [
-      37
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "mbc-fm",
@@ -340,10 +337,7 @@ window.STATIONS = [
     "streams": [
       "https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8"
     ],
-    "added": "2026-10-23",
-    "br": [
-      37
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "ebs-tv-kids",
@@ -355,7 +349,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1156
+      1154
     ]
   },
   {
@@ -368,7 +362,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1257
+      1255
     ]
   },
   {
@@ -381,7 +375,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1148
+      1149
     ]
   },
   {
@@ -393,7 +387,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      95
+      100
     ]
   },
   {
@@ -418,7 +412,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1150
+      1138
     ]
   },
   {
@@ -431,7 +425,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4436
+      4439
     ]
   },
   {
@@ -503,7 +497,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      624
+      614
     ]
   },
   {
@@ -525,10 +519,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
-    "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "gugakfm",
@@ -641,7 +632,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1137
+      1133
     ]
   },
   {
@@ -663,7 +654,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1150
+      1156
     ]
   },
   {
@@ -827,7 +818,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2249
+      2234
     ]
   },
   {
@@ -879,4 +870,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

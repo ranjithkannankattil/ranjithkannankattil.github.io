@@ -320,7 +320,8 @@ window.STATIONS = [
     ],
     "br": [
       1155
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "esradio-principal",
@@ -999,11 +1000,13 @@ window.STATIONS = [
     "name": "Cope Zaragoza",
     "category": "music",
     "streams": [
+      "https://wecast-bl01.flumotion.com/copesedes/zaragoza.mp3",
       "https://zaragoza-copesedes-rrcast.flumotion.com/copesedes/zaragoza-low.mp3"
     ],
     "added": "2026-10-29",
     "br": [
-      56
+      96,
+      0
     ]
   },
   {
@@ -1313,9 +1316,7 @@ window.STATIONS = [
       "https://flucast10-o-cloud.flumotion.com/cope/rockfm.aac"
     ],
     "added": "2026-11-03",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "ibiza-deep-house",
@@ -1445,9 +1446,7 @@ window.STATIONS = [
       "https://libertaddigital-radio-live4.flumotion.com/libertaddigital/ld-live4-med.aac"
     ],
     "added": "2026-11-05",
-    "br": [
-      56
-    ]
+    "offline": true
   },
   {
     "id": "copesal",
@@ -1609,9 +1608,7 @@ window.STATIONS = [
       "https://ice04.fluidstream.net/openlab.mp3"
     ],
     "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "delicious-beach-formentera-lounge-radio",
@@ -1758,4 +1755,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

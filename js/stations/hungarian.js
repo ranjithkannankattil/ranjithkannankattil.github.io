@@ -316,9 +316,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://sonic.xservere.net/8064/stream"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -746,7 +743,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -865,7 +862,9 @@ window.STATIONS = [
       "https://radioinside.eu/live.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "manna-fm-98-6",
@@ -1698,7 +1697,9 @@ window.STATIONS = [
       "https://stream.lazaradio.com/live.mp3"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "magyar-vandor-radio",
@@ -1749,4 +1750,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

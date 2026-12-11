@@ -194,9 +194,7 @@ window.STATIONS = [
       "https://streaming.softnep.net:10982/stream.nsv&type=mp3&volume=10"
     ],
     "added": "2026-12-02",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-rodhi",
@@ -259,4 +257,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

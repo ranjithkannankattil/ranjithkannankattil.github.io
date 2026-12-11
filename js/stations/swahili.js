@@ -490,7 +490,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      128
+      32
     ]
   },
   {
@@ -834,7 +834,10 @@ window.STATIONS = [
     "streams": [
       "https://radios.solumedia.com/6432/stream"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      32
+    ]
   },
   {
     "id": "jambo-fm",
@@ -988,9 +991,7 @@ window.STATIONS = [
       "https://dc4.serverse.com/proxy/aqzyrakq/stream"
     ],
     "added": "2026-12-09",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "uptown-radio",
@@ -1035,7 +1036,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/qgfdxg45by8uv"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      128
+    ]
   },
   {
     "id": "tamu-fm",
@@ -1044,7 +1048,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/dcomssbgoumtv"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      128
+    ]
   },
   {
     "id": "times-fm",
@@ -1053,7 +1060,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/3aorzyvpaymuv"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "vos-fm-radio",
+    "name": "Vos FM Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/1iyvqiofnrxtv"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "id": "80svibe",
+    "name": "80sVibe",
+    "category": "music",
+    "streams": [
+      "https://s28.myradiostream.com/29338/listen.mp3"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "id": "93-3-kfm",
+    "name": "93.3 KFM",
+    "category": "music",
+    "streams": [
+      "https://worldradio.online/proxy/?q=http%3A%2F%2Fradio.kfm.co.ug%3A8000%2Fstream&plugin_id=13399&site_id=13513928"
+    ],
+    "added": "2026-12-11"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

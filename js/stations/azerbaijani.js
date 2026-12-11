@@ -116,11 +116,9 @@ window.STATIONS = [
     "streams": [
       "https://str.yodacdn.net/radio_respublica/video.m3u8"
     ],
-    "hidden": true,
     "br": [
       220
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "kn-music-tv",
@@ -219,7 +217,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4140
+      3830
     ]
   },
   {
@@ -232,7 +230,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2014
+      2125
     ]
   },
   {
@@ -413,4 +411,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

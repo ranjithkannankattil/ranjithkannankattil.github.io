@@ -399,6 +399,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streammp3.retro-radio.dk/retro-mp3"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -756,7 +759,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -768,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -828,7 +831,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -900,7 +903,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -936,7 +939,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -984,7 +987,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1020,7 +1023,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1068,7 +1071,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1089,7 +1092,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1209,7 +1212,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1233,7 +1236,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1281,8 +1284,17 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
+  },
+  {
+    "id": "de-strste-filmklassikere",
+    "name": "De Største Filmklassikere",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/RP20_premium_96.aac"
+    ],
+    "added": "2026-12-11"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

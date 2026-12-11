@@ -142,6 +142,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://servidor28.brlogic.com:8032/live"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -470,9 +473,7 @@ window.STATIONS = [
       "https://usa11.fastcast4u.com/proxy/radiomotel?mp=/stream3#.mp3"
     ],
     "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "99-5-fm-goiania-go",
@@ -1765,4 +1766,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

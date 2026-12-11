@@ -306,7 +306,7 @@ window.STATIONS = [
       "https://radio9.plathong.net/7076"
     ],
     "br": [
-      320
+      448
     ]
   },
   {
@@ -349,7 +349,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2475
+      2421
     ]
   },
   {
@@ -636,7 +636,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -868,4 +868,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

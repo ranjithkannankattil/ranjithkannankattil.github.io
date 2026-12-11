@@ -434,10 +434,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      320
-    ]
+    "where": "US"
   },
   {
     "id": "walm-2",
@@ -511,7 +508,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1017,7 +1014,7 @@ window.STATIONS = [
     "added": "2026-10-30",
     "where": "US",
     "br": [
-      128
+      120
     ]
   },
   {
@@ -1139,7 +1136,7 @@ window.STATIONS = [
     "added": "2026-11-01",
     "where": "Australia",
     "br": [
-      95
+      97
     ]
   },
   {
@@ -1804,9 +1801,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "where": "Canada",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "the-jazz-groove-west",
@@ -1891,7 +1886,7 @@ window.STATIONS = [
     "added": "2026-11-07",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1908,4 +1903,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

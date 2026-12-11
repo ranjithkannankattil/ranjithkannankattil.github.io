@@ -351,10 +351,7 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio007/hlspbaudio007_Auto.m3u8"
     ],
-    "hidden": true,
-    "br": [
-      32
-    ]
+    "hidden": true
   },
   {
     "id": "radio-mirchi-usa",
@@ -503,11 +500,7 @@ window.STATIONS = [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8"
     ],
     "added": "2026-10-22",
-    "hidden": true,
-    "br": [
-      32
-    ],
-    "offline": true
+    "hidden": true
   },
   {
     "id": "sandesh-radio",
@@ -660,10 +653,7 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-24",
-    "br": [
-      32
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "ar-radio",
@@ -1153,7 +1143,8 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/OLIVE1063.mp3"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "bollywood-workout",
@@ -1351,7 +1342,8 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio083/playlist.m3u8"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "offline": true
   },
   {
     "id": "aural-radio",
@@ -1526,7 +1518,8 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio212/chunklist.m3u8"
     ],
     "added": "2026-11-05",
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "retrobollywood",
@@ -1584,7 +1577,8 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_OLIVE_RETRO_S03_SC"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-terna-90-4-fm",
@@ -1630,7 +1624,9 @@ window.STATIONS = [
       "https://streamasiacdn.atc-labs.com/jaipurradio.aac"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "bollywood-vishal-shekhar",
@@ -1652,7 +1648,8 @@ window.STATIONS = [
       "https://s6.citrus3.com:8396/stream"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "translation-of-the-quran-in-hindi",
@@ -2099,7 +2096,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/42c7dca503e95fec/42c7dca503e95fec.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-chaibasa",
@@ -2108,8 +2106,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/4b077b809c20f314/4b077b809c20f314.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-daltonganj",
@@ -2532,7 +2529,10 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      148
+    ]
   },
   {
     "id": "akashvani-kotputli",
@@ -2544,4 +2544,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";

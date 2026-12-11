@@ -29,8 +29,8 @@ window.STATIONS = [
     "name": "AIR Punjabi",
     "category": "news",
     "streams": [
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8",
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8"
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8",
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8"
     ],
     "hidden": true
   },
@@ -298,7 +298,9 @@ window.STATIONS = [
       "https://live.sgpc.net:8443/;nocache=889869"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "desi-world-radio",
@@ -344,7 +346,9 @@ window.STATIONS = [
       "https://live.sgpc.net:8443/;stream.mp3"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "jap-radio",
@@ -476,4 +480,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-10T15:28Z";
+window.STATIONS_CHECKED = "2026-12-11T06:49Z";
