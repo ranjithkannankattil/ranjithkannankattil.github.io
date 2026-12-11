@@ -1073,6 +1073,24 @@ window.STATIONS = [
     ]
   },
   {
+    "id": "clyde-1",
+    "name": "Clyde 1",
+    "category": "pop",
+    "streams": [
+      "https://stream.apollo.audio/cl1/hi/aac/?direct=true",
+      "https://stream.apollo.audio/cl1/hi/mp3/?direct=true",
+      "https://stream.apollo.audio/cl1/low/aac/?direct=true"
+    ],
+    "added": "2026-12-11",
+    "where": "Glasgow, Scotland",
+    "geo": "GB",
+    "br": [
+      48,
+      128,
+      32
+    ]
+  },
+  {
     "id": "hard-rock-halloween",
     "name": "Hard Rock Halloween",
     "category": "rock",
