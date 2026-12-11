@@ -40,22 +40,53 @@ def get(url):
 # Wikipedia's own "on this day" lists are too short (12 Dec: four Indians, none in music), so this asks Wikidata.
 OCCUPATIONS = ("wd:Q177220 wd:Q2643890 wd:Q36834 wd:Q639669 wd:Q822146 wd:Q753110 wd:Q855091 wd:Q1259917 wd:Q486748 "
                "wd:Q1415090 wd:Q2865819 wd:Q16145150 wd:Q1198887 wd:Q3089940 wd:Q12800682 wd:Q55960555 wd:Q20669622")
-SPARQL = """SELECT ?p ?name ?desc ?b ?d ?sl ?ml WHERE {
-  VALUES ?occ { %s }  VALUES ?c { wd:Q668 wd:Q129286 wd:Q1775277 }
-  ?p wdt:P31 wd:Q5; wdt:P27 ?c; wdt:P106 ?occ .
-  { ?p p:P569/psv:P569 [ wikibase:timeValue ?b; wikibase:timePrecision 11 ] FILTER(MONTH(?b) = %d && DAY(?b) = %d) }
-  UNION
-  { ?p p:P570/psv:P570 [ wikibase:timeValue ?d; wikibase:timePrecision 11 ] FILTER(MONTH(?d) = %d && DAY(?d) = %d) }
-  ?p wikibase:sitelinks ?sl . FILTER(?sl >= 6)
-  ?p rdfs:label ?name . FILTER(LANG(?name) = "en")
-  OPTIONAL { ?p schema:description ?desc . FILTER(LANG(?desc) = "en") }
+# Two quick questions instead of one slow one (the single query timed out): first who has a birth or death on this day
+# among Indian musicians (plain dates, fast), then names, descriptions and date precision for just those.
+FIND = """SELECT DISTINCT ?p ?b ?d WHERE {
+  VALUES ?occ { %s }
+  ?p wdt:P106 ?occ; wdt:P27 ?c . VALUES ?c { wd:Q668 wd:Q129286 wd:Q1775277 }
+  { ?p wdt:P569 ?b FILTER(MONTH(?b) = %d && DAY(?b) = %d) } UNION { ?p wdt:P570 ?d FILTER(MONTH(?d) = %d && DAY(?d) = %d) }
+}"""
+DETAIL = """SELECT ?p ?name ?desc ?sl ?bp ?dp ?ml WHERE {
+  VALUES ?p { %s }
+  ?p wikibase:sitelinks ?sl .
+  OPTIONAL { ?p rdfs:label ?name FILTER(LANG(?name) = "en") }
+  OPTIONAL { ?p schema:description ?desc FILTER(LANG(?desc) = "en") }
+  OPTIONAL { ?p p:P569/psv:P569/wikibase:timePrecision ?bp }
+  OPTIONAL { ?p p:P570/psv:P570/wikibase:timePrecision ?dp }
   BIND(EXISTS { ?p wdt:P1412 wd:Q36236 } AS ?ml)
 }"""
 
 
+def sparql(q):
+    url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90) as r:
+                return json.loads(r.read())["results"]["bindings"]
+        except Exception as e:
+            print("  Wikidata busy, trying again:", e)
+    raise SystemExit("Wikidata didn't answer; no poster today")
+
+
 def wikidata(day):
-    q = SPARQL % (OCCUPATIONS, day.month, day.day, day.month, day.day)
-    return get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q))["results"]["bindings"]
+    found = sparql(FIND % (OCCUPATIONS, day.month, day.day, day.month, day.day))
+    ids = sorted({r["p"]["value"].rsplit("/", 1)[1] for r in found})
+    if not ids:
+        return []
+    detail = {r["p"]["value"]: r for r in sparql(DETAIL % " ".join("wd:" + i for i in ids))}
+    rows = []
+    for r in found:
+        d = detail.get(r["p"]["value"], {})
+        g = lambda k: d.get(k, {}).get("value")
+        if int(g("sl") or 0) < 6:
+            continue                                    # only people known in several Wikipedias
+        kind = "b" if "b" in r else "d"
+        if g(kind + "p") and int(g(kind + "p")) < 11:
+            continue                                    # the date is only a year or month: not "this day"
+        rows.append({"p": r["p"], kind: r[kind], "name": d.get("name", {}), "desc": d.get("desc", {}),
+                     "sl": d.get("sl", {}), "ml": d.get("ml", {})})
+    return rows
 
 
 def role(desc):
