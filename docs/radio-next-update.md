@@ -402,3 +402,16 @@ Everything above: star tab, soft pill, tour, several alarms, safety net, and the
   Devanagari font. Station and song names stay as they are. App only: the website stays English-only.
   Word list with his choices: docs/radio-malayalam-words.md (Station = നിലയം, Font = ഫോണ്ട്).
   He reviews the Malayalam wording, and someone fluent checks the Hindi, before release. Not started; build when he says.
+
+## Fixes from a listener's report, 11 Dec 2026 (on 2.10.4) — code on `radio-native-dev`, NOT built or tested (his "don't build it, add to the plan")
+- **Car switched off, radio carried on from the phone** (commit 9e4a782). As the car shuts down it takes the sound first, which
+  pauses the radio as "another app took the sound" and arms the come-back-when-quiet helper (`ResumeWatcher.lostForGood`);
+  then the car's Bluetooth / Android Auto goes, but `carGone()` returned early ("already paused") without cancelling it, so
+  it played on the phone speaker. Fix: `carGone()` always cancels the helper; the helper never resumes if the sound was going
+  to a car / Bluetooth device that has gone (`ResumeWatcher.outputGone`, LogicTest). Ask for his play log to confirm.
+- **"Couldn't send" when saving moods & eras** (commit a3b865e). Not proven: tags used the signed-in session (`Ratings.who`),
+  hearts use the anonymous id and do arrive. Fix: tags use `Ratings.anon`; a failure is written to the play log and shows its
+  HTTP code. Also check the Firestore rules in the console were published on/after 4 Dec 2026.
+- Radio Mango: his call the same day — still off the list, but listeners may add its link themselves with + (done on the
+  site: its links moved from `streams` to `neverAdd` in js/stations-removed.json; no app update needed).
+- Build, run the emulator suite and release only when he says.
