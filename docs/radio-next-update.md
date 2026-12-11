@@ -420,3 +420,8 @@ Everything above: star tab, soft pill, tour, several alarms, safety net, and the
 - **Pasted stream link refused** (his report 11 Dec 2026, Radio Mango's link copied from a chat: box red, "Check and add" grey).
   The box accepted only a clean link; a hidden mark or extra text around it failed. Fix on branch `radio-next-fixes`
   (`OwnStations.cleanLink`, LogicTest): keeps the first web link from whatever is pasted. Merge into `radio-native-dev` for the next update.
+- **Free database allowance ran out** (11 Dec 2026, evening: Firestore answered 429 to every read). Hid "Listening now"
+  and stopped mood tags being saved; resets 09:00 Italy. His choice: check every 10 min. On `radio-next-fixes`
+  (not built): listening now read every 10 min (was 2), each phone's beat every 8 (was 4), minutes sent in 10-minute
+  batches (was 2 / 5). Website already does the 10-minute batches (radio-listen.js v3). Upgrading Firebase to Blaze
+  (pay-as-you-go, with a budget alert) is his call.
