@@ -408,7 +408,9 @@ Everything above: star tab, soft pill, tour, several alarms, safety net, and the
   pauses the radio as "another app took the sound" and arms the come-back-when-quiet helper (`ResumeWatcher.lostForGood`);
   then the car's Bluetooth / Android Auto goes, but `carGone()` returned early ("already paused") without cancelling it, so
   it played on the phone speaker. Fix: `carGone()` always cancels the helper; the helper never resumes if the sound was going
-  to a car / Bluetooth device that has gone (`ResumeWatcher.outputGone`, LogicTest). Ask for his play log to confirm.
+  to a car / Bluetooth device that has gone (`ResumeWatcher.outputGone`, LogicTest). **Confirmed by the listener's play log**
+  (11 Dec 05:54:30 "stopped (another app took the sound)" + "Android Auto disconnected: already paused", 05:54:36 "play by
+  resume-after-other-app", 05:54:40 he paused it from his Vivo music widget). Both guards would have stopped that 05:54:36 play.
 - **"Couldn't send" when saving moods & eras** (commit a3b865e). Not proven: tags used the signed-in session (`Ratings.who`),
   hearts use the anonymous id and do arrive. Fix: tags use `Ratings.anon`; a failure is written to the play log and shows its
   HTTP code. Also check the Firestore rules in the console were published on/after 4 Dec 2026.
