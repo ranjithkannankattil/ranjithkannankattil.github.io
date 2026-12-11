@@ -128,25 +128,38 @@ def people(day):
 MARK = re.sub(r"<svg ", '<svg class="mark" aria-hidden="true" ', (ROOT / "assets/icons/radio-velvet-mark.svg").read_text(encoding="utf-8").strip(), count=1)
 
 
+FACT = re.compile(r"\b(first|award|awarded|Padma|Bharat Ratna|National Film|Filmfare|honou?red|Grammy|record(ed)?|over [\d,]+|"
+                  r"more than [\d,]+|[\d,]{3,} songs|best[- ]known|known as|regarded|pioneer|legend|youngest|only|popular for|"
+                  r"introduced|founded|composed (the|music for))\b", re.I)
+
+
 def sentence(p, limit=170):
-    """One or two plain sentences about the person, from the start of their English Wikipedia article (so nothing is
-    invented). Brackets (dates, other names) are dropped; kept under ~170 characters so three fit on a poster."""
+    """Who they were and one interesting fact, word for word from the introduction of their English Wikipedia article
+    (so nothing is invented): the first sentence, then the intro's sentence that best looks like a fact (an award, a
+    first, a record, how many songs). Brackets (dates, other names) are dropped. One sentence each when three share a day."""
     if not p.get("en"):
         return ""
     title = urllib.parse.unquote(p["en"].rsplit("/wiki/", 1)[-1])
     try:
-        t = get("https://en.wikipedia.org/api/rest_v1/page/summary/" + urllib.parse.quote(title, safe=""))["extract"]
+        d = get("https://en.wikipedia.org/w/api.php?format=json&action=query&prop=extracts&exintro=1&explaintext=1&redirects=1"
+                "&titles=" + urllib.parse.quote(title))
+        t = next(iter(d["query"]["pages"].values())).get("extract", "")
     except Exception:
         return ""
     t = re.sub(r"\s*\([^()]*(\([^()]*\)[^()]*)*\)", "", t)            # (born 12 Dec 1907 – ...), nested too
     t = re.sub(r"\s+", " ", t).replace(" ,", ",").strip()
-    parts = re.split(r"(?<=[.!?])\s+(?=[A-Z])", t)
-    out = parts[0]
-    if len(parts) > 1 and len(out) + len(parts[1]) < limit:
-        out += " " + parts[1]
-    if len(out) > limit + 15:
-        out = out[:out.rfind(" ", 0, limit)].rstrip(",;:") + "…"
-    return out
+    parts = [x for x in re.split(r"(?<=[.!?])\s+(?=[A-Z])", t) if 20 < len(x) < 260]
+    if not parts:
+        return ""
+    who, rest = parts[0], parts[1:]
+    facts = sorted((x for x in rest if FACT.search(x)), key=lambda x: (-len(FACT.findall(x)), len(x)))
+    fact = facts[0] if facts else (rest[0] if rest else "")
+
+    def cut(x, n):
+        return x if len(x) <= n + 15 else x[:x.rfind(" ", 0, n)].rstrip(",;:") + "…"
+    if limit < 150:                                    # three people: the fact alone (it names them), else who they were
+        return cut(fact if fact and len(fact) < 200 else who, limit)
+    return cut(who, limit // 2 + 20) + (" " + cut(fact, limit) if fact else "")
 
 
 def poster_html(day, ps):
@@ -247,7 +260,8 @@ def main():
         print(f"{day}: already made"); return
     ps = people(day)
     for p in ps:
-        p["line"] = sentence(p, {1: 230, 2: 170, 3: 125}[len(ps)])
+        p["line"] = sentence(p, {1: 300, 2: 200, 3: 130}[len(ps)])
+        print(f"  {p['name']}: {p['line']}")
     print(f"{day}: " + ("; ".join(f"{p['name']} ({p['role']}, {p['kind'][:-1]} {p['year']}, {p['views']} wikis"
                                     f"{', Malayalam' if p['first'] else ''})" for p in ps) or "nobody found"))
     if not ps:
