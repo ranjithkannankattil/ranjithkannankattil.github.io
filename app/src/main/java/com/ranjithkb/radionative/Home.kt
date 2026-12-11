@@ -234,7 +234,7 @@ object TagSuggest {
         val own = other.trim().take(30)
         if (tags.isEmpty() && own.isEmpty()) return@withContext t("Tick at least one, or write one.")
         try {
-            val (uid, tok) = Ratings.who(ctx)
+            val (uid, tok) = Ratings.anon(ctx)   // the phone's own anonymous id, like hearts: a signed-in session that can't refresh no longer stops it
             val fields = JSONObject().put("uid", JSONObject().put("stringValue", uid))
                 .put("key", JSONObject().put("stringValue", Shared.docKey(stationKey)))
                 .put("tags", JSONObject().put("arrayValue", JSONObject().put("values",
@@ -250,8 +250,12 @@ object TagSuggest {
             Shared.commit(tok, writes)
             null
         } catch (e: Exception) {
-            if (e.message?.contains("403") == true) t("Please wait a few seconds and try again.")
-            else t("Couldn't send. Check the internet and try again.")
+            // A listener on 2.10.4 (11 Dec 2026) only ever saw "Couldn't send": note what really happened in the play log
+            // (Info → hold the version line) and show the error's code, so the next report says why.
+            PlayLog.note(ctx, "tag not sent: " + (e.message ?: e.javaClass.simpleName).take(160))
+            val code = Regex("HTTP (\\d{3})").find(e.message ?: "")?.groupValues?.get(1)
+            if (code == "403") t("Please wait a few seconds and try again.")
+            else t("Couldn't send. Check the internet and try again.") + (code?.let { " ($it)" } ?: "")
         }
     }
 }
