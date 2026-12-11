@@ -417,3 +417,6 @@ Everything above: star tab, soft pill, tour, several alarms, safety net, and the
 - Radio Mango: his call the same day — still off the list, but listeners may add its link themselves with + (done on the
   site: its links moved from `streams` to `neverAdd` in js/stations-removed.json; no app update needed).
 - Build, run the emulator suite and release only when he says.
+- **Pasted stream link refused** (his report 11 Dec 2026, Radio Mango's link copied from a chat: box red, "Check and add" grey).
+  The box accepted only a clean link; a hidden mark or extra text around it failed. Fix on branch `radio-next-fixes`
+  (`OwnStations.cleanLink`, LogicTest): keeps the first web link from whatever is pasted. Merge into `radio-native-dev` for the next update.
