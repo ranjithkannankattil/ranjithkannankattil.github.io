@@ -61,6 +61,10 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   rebuilt monthly from Wikidata; only those described as musicians, not Pakistani etc.; Malayalam first), poster 1080×1920 on R2
   `radio/days/<date>.png`, `radio-day.html` share page, in-app note `day-<date>` (twice, that day). Days with nobody are skipped.
   Try a day without publishing: run the workflow with mode `try`.
+- **Listening now** (11 Dec 2026): Cloudflare Worker `velvet-live` (worker/velvet-live.js, free plan, D1 database `velvet-live`
+  bound as DB; set up from his dashboard that day) at https://velvet-live.ranjeethkkb.workers.dev: POST /beat {id,key}, POST /stop {id},
+  GET /counts (last 10 min, cached 1 min). The Radio page uses it now; the app from 2.10.5 (until then the app still reads Firestore,
+  whose free daily allowance ran out on 11 Dec). Never go back to a per-listener Firestore query.
 - **Most heard / Top rated**: the page and the app add anonymous minutes per station per day to Firestore
   `listens/<day>/s/<collection:station>`; every night `station-stats.yml` runs `scripts/build_station_stats.py` (no Claude)
   and writes `js/station-stats.json` (this week's minutes, star averages). Both read that file; `sw.js` never caches it.
