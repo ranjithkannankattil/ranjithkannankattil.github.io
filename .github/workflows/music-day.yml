@@ -1,0 +1,64 @@
+name: A day in Indian music
+
+# The daily Radio Velvet poster (scripts/music_day.py): Wikipedia's "on this day" births and deaths of Indian singers,
+# composers and musicians -> poster on R2 (radio/days/<date>.png), radio-day.html and the day's in-app note.
+# Runs just after midnight in India; a second run an hour later in case GitHub skips the first. No Claude.
+on:
+  schedule:
+    - cron: "40 18 * * *"
+    - cron: "40 19 * * *"
+  workflow_dispatch:
+    inputs:
+      date: { description: "Day (YYYY-MM-DD), empty = today in India", required: false, default: "" }
+      mode: { description: "publish, or try (poster only, kept as a download)", required: false, default: "publish" }
+
+permissions:
+  contents: write
+
+concurrency:
+  group: music-day
+  cancel-in-progress: false
+
+jobs:
+  poster:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install the poster renderer
+        run: pip install -q playwright && python -m playwright install --with-deps chromium
+      - name: Make the day's poster
+        run: |
+          flags=""
+          [ "${{ github.event.inputs.mode }}" = "try" ] && flags="--dry-run"
+          [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.mode }}" != "try" ] && flags="--force"
+          python3 scripts/music_day.py ${{ github.event.inputs.date }} $flags
+      - name: Keep the poster as a download (try)
+        if: github.event.inputs.mode == 'try'
+        uses: actions/upload-artifact@v4
+        with: { name: poster, path: media-incoming/radio/days/, if-no-files-found: ignore }
+      - name: Upload the poster to R2
+        if: github.event.inputs.mode != 'try'
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+        run: |
+          shopt -s nullglob
+          for f in media-incoming/radio/days/*.png; do
+            aws s3 cp "$f" "s3://ranjithkb-media/${f#media-incoming/}" --endpoint-url "$R2" \
+              --content-type image/png --cache-control "public, max-age=86400" --only-show-errors
+            echo "uploaded $f"
+          done
+          rm -rf media-incoming
+      - name: Publish the share page and the in-app note
+        if: github.event.inputs.mode != 'try'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add radio-day.html radio-notes.json
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -q -m "Radio: today's poster, a day in Indian music"
+          git pull -q --rebase && git push -q
