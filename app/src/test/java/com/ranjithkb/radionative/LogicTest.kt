@@ -809,6 +809,7 @@ class LogicTest {
         val a = JSONArray("""[{"document":{"fields":{"key":{"stringValue":"malayalam~radiomango"}}}},
             {"document":{"fields":{"key":{"stringValue":"malayalam~radiomango"}}}},{"document":{"fields":{"key":{"stringValue":"hindi~x"}}}},{"readTime":"x"}]""")
         assertEquals(mapOf("malayalam:radiomango" to 2, "hindi:x" to 1), Live.parseCounts(a))
+        assertEquals(mapOf("malayalam:kjyesudas" to 3), Live.parseLive(JSONObject("""{"malayalam:kjyesudas":3,"hindi:x":0,"bad":2}""")))
         assertTrue("a new station is sent at once", Live.due("b", 1000, "a", 900))
         assertFalse("the same station not again within 8 minutes", Live.due("a", 400_000, "a", 0))
         assertTrue("…and again after 8", Live.due("a", Live.EVERY_MS, "a", 0))
