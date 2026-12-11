@@ -40,20 +40,17 @@ def get(url):
 # Wikipedia's own "on this day" lists are too short (12 Dec: four Indians, none in music), so this asks Wikidata.
 OCCUPATIONS = ("wd:Q177220 wd:Q2643890 wd:Q36834 wd:Q639669 wd:Q822146 wd:Q753110 wd:Q855091 wd:Q1259917 wd:Q486748 "
                "wd:Q1415090 wd:Q2865819 wd:Q16145150 wd:Q1198887 wd:Q3089940 wd:Q12800682 wd:Q55960555 wd:Q20669622")
-# Two quick questions instead of one slow one (the single query timed out): first who has a birth or death on this day
-# among Indian musicians (plain dates, fast), then names, descriptions and date precision for just those.
-FIND = """SELECT DISTINCT ?p ?b ?d WHERE {
-  VALUES ?occ { %s }
-  ?p wdt:P106 ?occ; wdt:P27 ?c . VALUES ?c { wd:Q668 wd:Q129286 wd:Q1775277 }
-  { ?p wdt:P569 ?b FILTER(MONTH(?b) = %d && DAY(?b) = %d) } UNION { ?p wdt:P570 ?d FILTER(MONTH(?d) = %d && DAY(?d) = %d) }
-}"""
-DETAIL = """SELECT ?p ?name ?desc ?sl ?bp ?dp ?ml WHERE {
-  VALUES ?p { %s }
-  ?p wikibase:sitelinks ?sl .
+# Wikidata can't search by day and month quickly (a "who was born on 12 Dec" question times out), so once a month the job
+# asks, one occupation at a time, for every Indian musician known in 6+ Wikipedias with an exact birth or death date,
+# and files them by day in js/music-calendar.json. Each night then just reads that day.
+CAL = ROOT / "js" / "music-calendar.json"
+LIST = """SELECT ?p ?name ?desc ?sl ?b ?bp ?d ?dp ?ml WHERE {
+  ?p wdt:P106 wd:%s; wdt:P27 ?c . VALUES ?c { wd:Q668 wd:Q129286 wd:Q1775277 }
+  ?p wikibase:sitelinks ?sl . FILTER(?sl >= 6)
+  OPTIONAL { ?p p:P569/psv:P569 [ wikibase:timeValue ?b; wikibase:timePrecision ?bp ] }
+  OPTIONAL { ?p p:P570/psv:P570 [ wikibase:timeValue ?d; wikibase:timePrecision ?dp ] }
   OPTIONAL { ?p rdfs:label ?name FILTER(LANG(?name) = "en") }
   OPTIONAL { ?p schema:description ?desc FILTER(LANG(?desc) = "en") }
-  OPTIONAL { ?p p:P569/psv:P569/wikibase:timePrecision ?bp }
-  OPTIONAL { ?p p:P570/psv:P570/wikibase:timePrecision ?dp }
   BIND(EXISTS { ?p wdt:P1412 wd:Q36236 } AS ?ml)
 }"""
 
@@ -66,27 +63,39 @@ def sparql(q):
                 return json.loads(r.read())["results"]["bindings"]
         except Exception as e:
             print("  Wikidata busy, trying again:", e)
-    raise SystemExit("Wikidata didn't answer; no poster today")
+    return None
 
 
-def wikidata(day):
-    found = sparql(FIND % (OCCUPATIONS, day.month, day.day, day.month, day.day))
-    ids = sorted({r["p"]["value"].rsplit("/", 1)[1] for r in found})
-    if not ids:
-        return []
-    detail = {r["p"]["value"]: r for r in sparql(DETAIL % " ".join("wd:" + i for i in ids))}
-    rows = []
-    for r in found:
-        d = detail.get(r["p"]["value"], {})
-        g = lambda k: d.get(k, {}).get("value")
-        if int(g("sl") or 0) < 6:
-            continue                                    # only people known in several Wikipedias
-        kind = "b" if "b" in r else "d"
-        if g(kind + "p") and int(g(kind + "p")) < 11:
-            continue                                    # the date is only a year or month: not "this day"
-        rows.append({"p": r["p"], kind: r[kind], "name": d.get("name", {}), "desc": d.get("desc", {}),
-                     "sl": d.get("sl", {}), "ml": d.get("ml", {})})
-    return rows
+def build_calendar():
+    people_by_id = {}
+    for occ in OCCUPATIONS.split():
+        rows = sparql(LIST % occ.split(":")[1])
+        if rows is None:
+            print("  skipped", occ); continue
+        print(f"  {occ}: {len(rows)} rows")
+        for r in rows:
+            g = lambda k: r.get(k, {}).get("value")
+            name = re.sub(r"\s*\(.*?\)$", "", g("name") or "").strip()
+            if not name or re.match(r"^Q\d+$", name):
+                continue
+            p = people_by_id.setdefault(g("p"), {"name": name, "role": role(g("desc")), "wikis": int(g("sl") or 0),
+                                                  "ml": g("ml") == "true" or bool(FIRST.search(g("desc") or "")), "ev": {}})
+            for k, kind in (("b", "births"), ("d", "deaths")):
+                if g(k) and g(k + "p") and int(g(k + "p")) >= 11 and not g(k).startswith("-"):
+                    p["ev"][kind] = g(k)[:10]
+    cal = {}
+    for p in people_by_id.values():
+        for kind, date in p["ev"].items():
+            cal.setdefault(date[5:10], []).append({"name": p["name"], "role": p["role"], "kind": kind, "year": int(date[:4]),
+                                                    "wikis": p["wikis"], "ml": p["ml"]})
+    if len(people_by_id) < 200:
+        raise SystemExit(f"only {len(people_by_id)} people found; keeping the old calendar")
+    for v in cal.values():
+        v.sort(key=lambda x: (not x["ml"], -x["wikis"]))
+    CAL.write_text(json.dumps({"_about": "Indian singers, composers and musicians by day (MM-DD), from Wikidata; "
+                               "rebuilt monthly by scripts/music_day.py --calendar", "built": str(dt.date.today()),
+                               "days": dict(sorted(cal.items()))}, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+    print(f"calendar: {len(people_by_id)} people, {len(cal)} days")
 
 
 def role(desc):
@@ -98,25 +107,18 @@ def role(desc):
 
 
 def people(day):
-    out = {}
-    for r in wikidata(day):
-        v = lambda k: r.get(k, {}).get("value")
-        name = re.sub(r"\s*\(.*?\)$", "", v("name") or "").strip()
-        if not name:
-            continue
-        p = out.setdefault(v("p"), {"name": name, "role": role(v("desc")), "views": int(v("sl") or 0),
-                                     "first": v("ml") == "true" or bool(FIRST.search(v("desc") or "")), "ev": {}})
-        if v("b"): p["ev"]["births"] = int(v("b")[:4])
-        if v("d"): p["ev"]["deaths"] = int(v("d")[:4])
-    ps = []
-    for p in out.values():
-        kind = "births" if "births" in p["ev"] else "deaths"
-        ps.append({"name": p["name"], "role": p["role"], "kind": kind, "year": p["ev"][kind], "views": p["views"], "first": p["first"]})
+    if not CAL.exists() or "--calendar" in sys.argv or \
+            (dt.date.today() - dt.date.fromisoformat(json.loads(CAL.read_text(encoding="utf-8"))["built"])).days > 30:
+        build_calendar()
+    day_list = json.loads(CAL.read_text(encoding="utf-8"))["days"].get(f"{day:%m-%d}", [])
     if "--dry-run" in sys.argv:
-        for p in sorted(ps, key=lambda p: -p["views"])[:15]:
-            print(f"   {p['name']} | {p['role']} | {p['kind']} {p['year']} | {p['views']} wikis{' | Malayalam' if p['first'] else ''}")
-    ps.sort(key=lambda f: (not f["first"], -f["views"]))
-    return ps[:3]
+        for p in day_list[:15]:
+            print(f"   {p['name']} | {p['role']} | {p['kind']} {p['year']} | {p['wikis']} wikis{' | Malayalam' if p['ml'] else ''}")
+    seen, out = set(), []
+    for p in day_list:
+        if p["name"] in seen: continue
+        seen.add(p["name"]); out.append({**p, "views": p["wikis"], "first": p["ml"]})
+    return out[:3]
 
 
 MARK = re.sub(r"<svg ", '<svg class="mark" aria-hidden="true" ', (ROOT / "assets/icons/radio-velvet-mark.svg").read_text(encoding="utf-8").strip(), count=1)
