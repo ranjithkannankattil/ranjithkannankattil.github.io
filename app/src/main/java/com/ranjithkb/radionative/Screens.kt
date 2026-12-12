@@ -912,16 +912,18 @@ fun CommentsScreen(stKey: String, stationName: String, close: () -> Unit) {
 fun RecentStrip(items: List<Recent.Item>, nowKey: String?, onPlay: (Recent.Item) -> Unit) {
     if (items.isEmpty()) return
     // wide, short screens (phone sideways, car stereos): one slim row of names, so the favourites below stay visible
-    if (androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp < 480) {
+    if (androidx.compose.ui.platform.LocalConfiguration.current.let { MainLayout.rail(it.screenWidthDp, it.screenHeightDp) || it.screenHeightDp < 480 }) {
         androidx.compose.foundation.lazy.LazyRow(Modifier.padding(top = 8.dp), contentPadding = PaddingValues(horizontal = Pad),
             horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
             item { Label(t("Recently played"), Soft, 9) }
             items(items.size, key = { items[it].station.key }) { i ->
                 val it0 = items[i]; val on = it0.station.key == nowKey
                 Box(Modifier.heightIn(min = 44.dp).clip(RoundedCornerShape(22.dp)).background(if (on) AccentSoft else Paper2)
-                    .clickable(onClickLabel = "Play ${it0.station.name}") { onPlay(it0) }.padding(horizontal = 14.dp),
+                    .clickable(onClickLabel = "Play ${it0.station.name}") { onPlay(it0) }.padding(start = 8.dp, end = 14.dp),
                     contentAlignment = Alignment.Center) {
-                    Text(it0.station.name, fontSize = 14.sp, color = if (on) AccentText else Title, maxLines = 1)
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        StationLogo(it0.station.key, 30, it0.station.name)
+                        Text(it0.station.name, fontSize = 14.sp, color = if (on) AccentText else Title, maxLines = 1) }
                 }
             }
         }
@@ -935,7 +937,7 @@ fun RecentStrip(items: List<Recent.Item>, nowKey: String?, onPlay: (Recent.Item)
                 Column(Modifier.width(96.dp).clickable(onClickLabel = "Play ${it0.station.name}") { onPlay(it0) }) {
                     Box(Modifier.size(96.dp).background(Paper2).border(if (on) 1.dp else 0.dp, if (on) GoldC else Color.Transparent),
                         contentAlignment = Alignment.Center) {
-                        Icon(androidx.compose.ui.res.painterResource(R.drawable.ic_logo_mark), null, Modifier.size(40.dp), tint = if (on) AccentText else Title)
+                        Box(Modifier.padding(start = 12.dp)) { StationLogo(it0.station.key, 72, it0.station.name) }      // the station's own logo, as on Home (2.11)
                     }
                     Text(it0.station.name, fontSize = 13.sp, color = Title, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 6.dp))
                     Text(if (on) "Now" else Recent.whenLabel(it0.at), fontSize = 11.sp, color = Soft, maxLines = 1)

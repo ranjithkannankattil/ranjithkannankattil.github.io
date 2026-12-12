@@ -95,6 +95,7 @@ fun TvApp(c: MediaController?) {
     var favs by remember { mutableStateOf(Favs(ctx).all()) }
     var player by remember { mutableStateOf(false) }
     var lastCard by remember { mutableStateOf<String?>(null) }    // row id + station key the remote was on
+    val places = androidx.compose.runtime.saveable.rememberSaveableStateHolder()      // how far down and along each list was (2.11)
     var screen by rememberSaveable { mutableStateOf(TV_STATIONS) }      // Stations · Favourites · Settings · Info (2.10.2)
     LaunchedEffect(Unit) { cols = Repo.collections(ctx) }
     fun langOf(s: Station) = cols.find { it.id == s.col }?.name ?: ""
@@ -124,8 +125,8 @@ fun TvApp(c: MediaController?) {
                     else Station(key.substringAfter(':'), ex.getString("station") ?: "", "", streams, col = key.substringBefore(':'))
                 })?.let { Favs(ctx).toggle(it); favs = Favs(ctx).all() }
             })
-        } else TvHome(cols, favs, now, lastCard, onFocusCard = { lastCard = it }, onOpenPlayer = { player = true },
-            screen = screen, onScreen = { screen = it }, onFavsChanged = { favs = Favs(ctx).all() }) { list, s -> play(list, s) }
+        } else places.SaveableStateProvider("home") { TvHome(cols, favs, now, lastCard, onFocusCard = { lastCard = it }, onOpenPlayer = { player = true },
+            screen = screen, onScreen = { screen = it }, onFavsChanged = { favs = Favs(ctx).all() }) { list, s -> play(list, s) } }
     }
 }
 
@@ -142,7 +143,10 @@ fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, lastCard:
     LaunchedEffect(Unit) { runCatching {
         input.requestInputMode(androidx.compose.ui.input.InputMode.Keyboard) } }
     val rows = remember(cols, favs.isNotEmpty()) { tvRows(cols, favs.isNotEmpty()) }
-    val rowMemory = remember { androidx.compose.runtime.mutableStateMapOf<String, String>() }   // row id -> station key
+    val rowMemory = rememberSaveable(saver = androidx.compose.runtime.saveable.Saver<androidx.compose.runtime.snapshots.SnapshotStateMap<String, String>, HashMap<String, String>>(
+        save = { HashMap(it) }, restore = { androidx.compose.runtime.mutableStateMapOf<String, String>().apply { putAll(it) } })) {
+        androidx.compose.runtime.mutableStateMapOf<String, String>() }   // row id -> station key
+    val places = androidx.compose.runtime.saveable.rememberSaveableStateHolder()      // each page keeps its place (2.11)
     Column(Modifier.fillMaxSize().padding(start = 34.dp, top = 28.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(start = 14.dp, end = 48.dp)) {
             Icon(painterResource(R.drawable.ic_logo_mark), null, Modifier.size(40.dp), tint = GoldC)
@@ -158,11 +162,11 @@ fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, lastCard:
             if (now.id != null) TvChip((if (now.playing) "▶  " else "❚❚  ") + (now.md.extras?.getString("station") ?: now.md.station ?: ""), onClick = onOpenPlayer)
         }
         when (screen) {
-            TV_FAVS -> TvFavourites(favs, now) { s -> play(favs, s) }
+            TV_FAVS -> places.SaveableStateProvider(TV_FAVS) { TvFavourites(favs, now) { s -> play(favs, s) } }
             TV_SETTINGS -> TvSettings(onFavsChanged)
             TV_INFO -> TvInfo(cols.size, favs.size)
         }
-        if (screen == TV_STATIONS) LazyColumn(Modifier.fillMaxSize().padding(top = 18.dp), contentPadding = PaddingValues(bottom = 60.dp),
+        if (screen == TV_STATIONS) places.SaveableStateProvider(TV_STATIONS) { LazyColumn(Modifier.fillMaxSize().padding(top = 18.dp), contentPadding = PaddingValues(bottom = 60.dp),
             verticalArrangement = Arrangement.spacedBy(22.dp)) {
             items(rows, key = { it.id }) { r ->
                 var list by remember(r.id) { mutableStateOf<List<Station>?>(null) }
@@ -195,7 +199,7 @@ fun TvHome(cols: List<Collection>, favs: List<Station>, now: NowState, lastCard:
                     }
                 }
             }
-        }
+        } }
     }
 }
 
@@ -259,6 +263,11 @@ fun TvPlayer(now: NowState, c: MediaController?, isFav: Boolean, onFav: () -> Un
                 TvButton("⏭", t("Next station")) { c?.seekToNext() }
                 TvButton(if (isFav) "♥" else "♡", if (isFav) t("Remove from favourites") else t("Add to favourites"), onClick = onFav)
             }
+            // press to step through the sound presets
+            val ctx = LocalContext.current
+            var preset by remember { mutableStateOf(TvSound.current(ctx)) }
+            Box(Modifier.padding(top = 22.dp)) {
+                TvChip(t("Equaliser") + ": " + t(preset)) { preset = TvSound.next(preset); TvSound.pick(ctx, preset) } }
         }
     }
 }
@@ -282,6 +291,8 @@ val TV_PAGES = listOf(TV_STATIONS to "Stations", TV_FAVS to "Favourites", TV_SET
 @Composable
 fun TvFavourites(favs: List<Station>, now: NowState, play: (Station) -> Unit) {
     val first = remember { FocusRequester() }
+    var last by rememberSaveable { mutableStateOf<String?>(null) }      // the tile the remote was on, for coming back from the player
+    val start = remember(favs) { last?.takeIf { k -> favs.any { it.key == k } } ?: favs.firstOrNull()?.key }
     Column(Modifier.fillMaxSize().padding(start = 14.dp, top = 26.dp, end = 48.dp)) {
         Text(t("Favourites"), fontSize = 30.sp, color = Title, fontWeight = FontWeight.Medium)
         if (favs.isEmpty())
@@ -293,11 +304,20 @@ fun TvFavourites(favs: List<Station>, now: NowState, play: (Station) -> Unit) {
             items(favs.size, key = { favs[it].key }) { i ->
                 val s = favs[i]
                 TvCard(s, t("Favourites"), playing = now.id == "st|${s.key}",
-                    mod = (if (i == 0) Modifier.focusRequester(first) else Modifier).fillMaxWidth()) { play(s) }
+                    mod = (if (s.key == start) Modifier.focusRequester(first) else Modifier).fillMaxWidth()
+                        .onFocusChanged { if (it.isFocused) last = s.key }) { play(s) }
             }
         }
     }
     LaunchedEffect(favs.isNotEmpty()) { if (favs.isNotEmpty()) runCatching { first.requestFocus() } }
+}
+
+/** The equaliser on a TV: one press per preset, no sliders (2.11). "Normal" leaves the sound untouched. */
+object TvSound {
+    fun current(ctx: android.content.Context) = if (Eq.on(ctx)) Eq.preset(ctx) else "Normal"
+    fun pick(ctx: android.content.Context, preset: String) = Eq.save(ctx, preset != "Normal", preset, Eq.PRESETS.getValue(preset).copyOf())
+    /** The next preset round the list. Pure. */
+    fun next(preset: String): String = Eq.PRESETS.keys.toList().let { l -> l[(l.indexOf(preset) + 1) % l.size] }
 }
 
 /** One setting on the TV: its name, then its choices as big buttons; the chosen one is outlined in gold. */
@@ -331,6 +351,8 @@ fun TvSettings(onChanged: () -> Unit = {}) {
         TvSetting(t("Sleep timer"), if (sleepLeft > 0) t("The radio stops in about %d min").replace("%d", sleepLeft.toString()) else null,
             listOf("0" to t("Off"), "15" to "15 min", "30" to "30 min", "60" to "1 h", "90" to "1 h 30"),
             if (SleepTimer.at == 0L) "0" else "") { m -> if (m == "0") SleepTimer.off() else SleepTimer.set(m.toInt()) }
+        var preset by remember { mutableStateOf(TvSound.current(ctx)) }
+        TvSetting(t("Equaliser"), null, Eq.PRESETS.keys.map { it to t(it) }, preset) { preset = it; TvSound.pick(ctx, it) }
         TvSetting(t("Even volume"), t("Quiet and loud stations play at about the same level"),
             listOf("on" to t("On"), "off" to t("Off")), if (even) "on" else "off") {
             even = it == "on"; Theme.prefs(ctx).edit().putBoolean("evenVolume", even).apply(); EvenVolume.on = even; onChanged()

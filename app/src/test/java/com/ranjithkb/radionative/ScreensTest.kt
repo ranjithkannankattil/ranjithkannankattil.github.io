@@ -217,6 +217,51 @@ class ScreensTest {
         assertTrue("the remote starts on the first station", rule.onAllNodes(androidx.compose.ui.test.isFocused()).fetchSemanticsNodes().isNotEmpty())
     }
 
+    // 2.11: Back from the player returns to the same station, far down and far along
+    @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv07_back_keeps_your_place() {
+        val many = (1..12).map { Collection("c$it", "Language $it", "", "", emptyList()) }
+        fun list(id: String) = (1..20).map { Station("s$it", "$id station $it", "", listOf("x"), id) }
+        val player = mutableStateOf(false); var last: String? = null
+        rule.setContent { val places = androidx.compose.runtime.saveable.rememberSaveableStateHolder()
+            if (!player.value) places.SaveableStateProvider("home") { TvHome(many, emptyList(), now(true), last, { last = it }, {}, load = { list(it) }) { _, _ -> } } }
+        rule.waitForIdle()
+        fun key(k: android.view.KeyEvent.() -> Unit = {}, code: Int) { rule.activity.dispatchKeyEvent(android.view.KeyEvent(0, code))
+            rule.activity.dispatchKeyEvent(android.view.KeyEvent(1, code)); rule.waitForIdle() }
+        repeat(8) { key(code = android.view.KeyEvent.KEYCODE_DPAD_DOWN) }; repeat(9) { key(code = android.view.KeyEvent.KEYCODE_DPAD_RIGHT) }
+        val before = last
+        assertTrue("moved far from the start: $before", before != null && before.startsWith("c") && before.endsWith("s10"))
+        player.value = true; rule.waitForIdle(); player.value = false; rule.waitForIdle()
+        assertEquals(before, last)
+        rule.onNode(androidx.compose.ui.test.isFocused()).assertExists()
+            .assertContentDescriptionContains(before!!.substringBefore('|') + " station 10")
+    }
+    @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun tv08_sound_presets() {
+        Eq.save(rule.activity, false, "Normal", IntArray(5))
+        shot("tv08-player-sound", true) { Box(Modifier.fillMaxSize().background(Paper)) { TvPlayer(now(true), null, isFav = true) {} } }
+        rule.onNodeWithText("Equaliser: Normal").performClick(); rule.waitForIdle()
+        rule.onNodeWithText("Equaliser: Voice & news").assertExists(); assertTrue(Eq.on(rule.activity))
+        Eq.save(rule.activity, false, "Normal", IntArray(5))
+    }
+    // 2.11: car stereos. What plays stands at the right, so Favourites keeps its full height
+    @Composable private fun Car(w: Int) = Row(Modifier.fillMaxSize()) { SideRail(1, 12) {}
+        Column(Modifier.weight(1f)) { Header(onSearch = {}, onAddOwn = {})
+            FavsTab(sts, now(true), langOf = { "Malayalam" }, onPlay = {}, recent = sts.drop(3).map { Recent.Item(it, "Malayalam", 1L) }, onRecent = {},
+                onChanged = {}, favs = Favs(rule.activity), onPicks = {}, onAddOwn = {}) }
+        NowPanel(now(true), null, true, {}, {}, MainLayout.sideWidth(w)) {} }
+    private fun car(name: String, w: Int) {
+        shot(name, false) { Car(w) }
+        rule.onNodeWithText("Home FM").assertIsDisplayed(); rule.onNodeWithTag("now-panel").assertIsDisplayed()
+        rule.onNodeWithContentDescription("Next station").assertIsDisplayed(); rule.onNodeWithContentDescription("Pause").assertIsDisplayed()
+    }
+    @Test @Config(qualifiers = "w1280dp-h720dp-land-mdpi") fun car01_1280x720() = car("car01-1280x720", 1280)
+    @Test @Config(qualifiers = "w1024dp-h600dp-land-mdpi") fun car02_1024x600() = car("car02-1024x600", 1024)
+    @Test @Config(qualifiers = "w800dp-h480dp-land-mdpi") fun car03_800x480() = car("car03-800x480", 800)
+    @Test @Config(qualifiers = "w915dp-h412dp-land-xxhdpi") fun car04_phone_landscape() = car("car04-phone-landscape", 915)
+    @Test fun ded01_player_with_dedicate() {
+        var n = 0
+        shot("ded01-player-dedicate", false) { PlayerContent(now(true), null, "Malayalam", CastUi(true, false), {}, {}, {}, {}, {}, {}, true, {}, { n++ }) {} }
+        rule.onNodeWithText("DEDICATE").performScrollTo().performClick(); assertEquals(1, n)
+    }
     @Test fun v01_pill_light() = shot("v01-pill-light", false) { Stations(true) }
     @Test fun v02_pill_dark() = shot("v02-pill-dark", true) { Stations(true) }
     @Test fun v03_pill_favourites_dark_rosewood() = shot("v03-pill-favs-rosewood-dark", true, theme = "rosewood") { Stations(true, tab = 1) }
@@ -758,25 +803,52 @@ class ScreensTest {
     private val wCols = listOf(Collection("malayalam", "Malayalam", "മലയാളം", "", emptyList()), Collection("tamil", "Tamil", "தமிழ்", "", emptyList()),
         Collection("hindi", "Hindi", "हिन्दी", "", emptyList()), Collection("english-news", "English news", "", "", emptyList()))
     @Test fun w01_welcome_language() {
-        shot("w01-welcome-language", false) { WelcomeFlow(wCols, "malayalam", true, {}) { _, _, _ -> } }
+        shot("w01-welcome-language", false) { WelcomeFlow(wCols, emptyList(), true) { _, _, _ -> } }
         rule.onNodeWithText("Choose your language").assertExists()
         rule.onNodeWithText("ഭാഷ തിരഞ്ഞെടുക്കുക").assertExists(); rule.onNodeWithText("भाषा चुनें").assertExists()
         rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
-        rule.onNodeWithText("Which language do you listen in?").assertExists()
+        rule.onNodeWithText("Which languages do you listen in?").assertExists()
     }
     @Test fun w02_welcome_radio_new_install_starts_on_the_1970s() {
         var got: Pair<String, String>? = null
-        rule.setContent { WelcomeFlow(wCols, "malayalam", true, {}) { c, l, _ -> got = c to l } }
-        repeat(3) { rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle() }     // language, stations, Full
+        rule.setContent { WelcomeFlow(wCols, emptyList(), true) { c, l, _ -> got = c.joinToString(",") to l } }
+        rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
+        rule.onNodeWithTag("welcome-next").assertIsNotEnabled()                  // nothing ticked yet: at least one language
+        listOf("tamil", "malayalam", "hindi", "hindi").forEach { rule.onNodeWithTag("lang-$it").performScrollTo().performClick(); rule.waitForIdle() }
+        rule.onNodeWithText("2 of 7 picked").assertExists()
+        repeat(2) { rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle() }     // languages, Full
         rule.onNodeWithText("Pick your radio").assertExists()
         rule.onNodeWithTag("look-receiver").assertIsSelected()
         rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
-        assertEquals("malayalam" to "receiver", got)
+        assertEquals("tamil,malayalam" to "receiver", got)
+    }
+    // 2.11: up to 7 languages, then no more can be ticked
+    @Test fun w06_up_to_seven_languages() {
+        val many = listOf("Malayalam", "Tamil", "Hindi", "Telugu", "Kannada", "Arabic", "Bengali", "Punjabi", "French")
+            .map { Collection(it.lowercase(), it, "", "", emptyList()) }
+        shot("w06-welcome-seven", false) { WelcomeFlow(many, many.take(7).map { it.id }, false) { _, _, _ -> } }
+        rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
+        capture("w06-welcome-seven")
+        rule.onNodeWithText("7 of 7 picked").assertExists()
+        rule.onNodeWithTag("more-langs").performScrollTo().performClick(); rule.waitForIdle()
+        rule.onNodeWithTag("lang-french").performScrollTo().assertIsNotEnabled()
+        rule.onNodeWithTag("lang-tamil").performScrollTo().performClick(); rule.waitForIdle()
+        rule.onNodeWithTag("lang-french").performScrollTo().assertIsEnabled()
+    }
+    @Test fun r15e_home_mine_and_all_chips() {
+        var got = ""
+        val two = listOf(Collection("malayalam", "Malayalam", "", "", emptyList()), Collection("tamil", "Tamil", "", "", emptyList()))
+        shot("r15e-home-mine", false) { HomeTab(two, MYLANGS, homeSts, false, stats, emptyList(), false, {}, { _, _ -> }, {}, {}, "malayalam", { got = it }) }
+        rule.onNodeWithTag("scope-mine").assertIsSelected(); rule.onNodeWithTag("scope-lang").assertIsNotSelected()
+        rule.onNodeWithText("Browse stations in all your languages ›").assertExists()
+        rule.onNodeWithTag("scope-all").performClick(); assertEquals(ALL, got)
     }
     @Test fun w05_choosing_simple_skips_the_radio_looks() {
         var got: Triple<String, String, Boolean>? = null
-        rule.setContent { WelcomeFlow(wCols, "malayalam", true, {}) { c, l, simple -> got = Triple(c, l, simple) } }
-        repeat(2) { rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle() }
+        rule.setContent { WelcomeFlow(wCols, emptyList(), true) { c, l, simple -> got = Triple(c.first(), l, simple) } }
+        rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
+        rule.onNodeWithTag("lang-malayalam").performScrollTo().performClick(); rule.waitForIdle()
+        rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
         rule.onNodeWithTag("mode-simple").performClick(); rule.waitForIdle()
         rule.onNodeWithText("Start listening").assertExists()                 // no radio step in Simple mode
         rule.onNodeWithTag("welcome-next").performClick(); rule.waitForIdle()
@@ -788,7 +860,9 @@ class ScreensTest {
         shot("s01-simple-home", false) { SimpleHome(now(false, false).apply { id = "st|" + simpleSts[0].key }, null, simpleSts, { _, _ -> }, {}, {}) }   // paused: the meters rest
         rule.onNodeWithTag("simple-play").assertExists(); rule.onNodeWithText("Softer", substring = true).assertExists()
         rule.onNodeWithTag("simple-radio").assertExists()                       // the 1970s receiver with its VU meters
-        rule.onAllNodesWithTag("simple-row").assertCountEquals(4)
+        // only the rows on screen exist (the list is lazy): scroll through all of them
+        simpleSts.forEachIndexed { i, s -> rule.onNode(hasScrollToNodeAction()).performScrollToNode(hasTestTag("simple-row") and hasText(s.name))
+            rule.onNode(hasTestTag("simple-row") and hasText(s.name)).assertExists("station ${i + 1}") }
     }
     @Test fun s02_simple_pick() = shot("s02-simple-pick", false) { SimplePick(wCols, "malayalam", sts.take(2), emptyMap()) {} }
     @Test fun s03_simple_settings_has_the_way_back() {
@@ -827,7 +901,7 @@ class ScreensTest {
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo02() = promoShot("02-player-bars", viz = "bars", animated = true) { Player(true) }
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo03() = promoShot("03-receiver-1970s", look = "receiver", animated = true) { Player(true) }
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo04() = promoShot("04-radio-look-sheet") { LookSheet {} }
-    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo05() = promoShot("05-welcome-language") { WelcomeFlow(wCols, "malayalam", true, {}) { _, _, _ -> } }
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo05() = promoShot("05-welcome-language") { WelcomeFlow(wCols, emptyList(), true) { _, _, _ -> } }
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo06() = promoShot("06-simple-mode", animated = true) {
         SimpleHome(now(true).apply { id = "st|" + sts[0].key }, null, sts.take(4), { _, _ -> }, {}, {}) }
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo07() {

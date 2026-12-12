@@ -413,6 +413,61 @@ fun MiniPlayer(now: NowState, c: androidx.media3.session.MediaController?, isFav
     }
 }
 
+/** How the main screen is laid out on wide screens (a phone on its side, car stereos, tablets on their side). Pure. */
+object MainLayout {
+    /** Tabs on a rail at the left instead of along the bottom. */
+    fun rail(w: Int, h: Int) = w > h && (h < 500 || w >= 840)
+    /** What's playing stands at the right of the lists instead of taking height from them (2.11: in the car, Favourites
+     *  couldn't be reached while a station played). */
+    fun side(w: Int, h: Int) = rail(w, h) && w >= 700
+    fun sideWidth(w: Int) = (w * 0.27f).coerceIn(210f, 340f)
+}
+
+/** What's playing, standing at the right on wide screens: cover, station, song, big controls. Tap the cover for the big player. */
+@Composable
+fun NowPanel(now: NowState, c: androidx.media3.session.MediaController?, isFav: Boolean, onFav: () -> Unit, onClose: () -> Unit,
+             width: Float, open: () -> Unit) {
+    val station = now.md.station?.toString() ?: ""
+    val song = now.md.title?.toString() ?: ""
+    val hasSong = song.isNotBlank() && song != station
+    val artist = (now.md.artist?.toString() ?: "").split(" · ").filter { it != station }.joinToString(" · ")
+    val key = now.id?.takeIf { "st|" in it }?.substringAfterLast("st|")
+    Box(Modifier.width(width.dp).fillMaxHeight().background(BarBg).statusBarsPadding().navigationBarsPadding().testTag("now-panel")) {
+        BoxWithConstraints(Modifier.fillMaxSize().padding(horizontal = 14.dp, vertical = 10.dp)) {
+            val art = minOf(maxWidth.value - 20f, maxHeight.value - 210f, 220f)
+            Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).heightIn(min = maxHeight), verticalArrangement = Arrangement.SpaceEvenly,
+                horizontalAlignment = Alignment.CenterHorizontally) {
+                Column(Modifier.fillMaxWidth().clickable(onClickLabel = t("Open the player"), onClick = open), horizontalAlignment = Alignment.CenterHorizontally) {
+                    val cover = artBitmap(now.md.artworkUri?.toString()?.takeUnless(CarArt::isStationArt))
+                    if (art >= 56f) {
+                        if (cover != null) Image(cover.asImageBitmap(), null, Modifier.size(art.dp).clip(RoundedCornerShape(12.dp)), contentScale = ContentScale.Crop)
+                        else Box(Modifier.padding(start = 12.dp)) { StationLogo(key ?: "", art.toInt(), station) }
+                    }
+                    Text(station, fontSize = 15.sp, color = BarGold, fontWeight = FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis,
+                        textAlign = TextAlign.Center, modifier = Modifier.padding(top = 10.dp))
+                    Text(if (hasSong) song else now.error ?: if (now.buffering) t("Connecting…") else t("Live radio"), fontSize = 17.sp, color = BarInk,
+                        maxLines = 1, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 2.dp))
+                    if (hasSong && artist.isNotBlank()) Text(artist, fontSize = 13.sp, color = BarSoft, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                }
+                Row(Modifier.padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    IconButton({ c?.prevStation() }, Modifier.size(56.dp)) { LineIcon(R.drawable.ln_prev, "Previous station", 26, BarInk) }
+                    Box(Modifier.size(64.dp).clip(CircleShape).border(1.5.dp, BarGold, CircleShape)
+                        .clickable(onClickLabel = if (now.playing) "Pause" else "Play") {
+                            c?.let { if (it.isPlaying) it.pause() else { it.prepare(); it.play() } } }, contentAlignment = Alignment.Center) {
+                        LineIcon(if (now.playing) R.drawable.ln_pause else R.drawable.ln_play, if (now.playing) "Pause" else "Play", 24, BarGold) }
+                    IconButton({ c?.nextStation() }, Modifier.size(56.dp)) { LineIcon(R.drawable.ln_next, "Next station", 26, BarInk) }
+                }
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                    IconButton(onFav, Modifier.size(52.dp)) { LineIcon(if (isFav) R.drawable.ln_heart_fill else R.drawable.ln_heart,
+                        if (isFav) "Remove $station from favourites" else "Add $station to favourites", 24, if (isFav) BarGold else BarInk) }
+                    if (!now.playing && !now.buffering) IconButton(onClose, Modifier.size(52.dp)) {
+                        LineIcon(R.drawable.ln_close, "Stop and close the player", 18, BarInk.copy(alpha = 0.8f)) }
+                }
+            }
+        }
+    }
+}
+
 /** STATIONS · FAVOURITES · YOU, with fine-line icons. */
 @Composable
 fun BottomNav(tab: Int, favCount: Int, go: (Int) -> Unit) {
@@ -469,7 +524,7 @@ fun SideRail(tab: Int, favCount: Int, go: (Int) -> Unit) {
 fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, language: String, cast: CastUi,
                   onCast: () -> Unit, onShare: () -> Unit, onSpotify: (() -> Unit)?, onSleep: () -> Unit,
                   onCloseAll: () -> Unit, collapse: () -> Unit, isFav: Boolean = false, onFav: (() -> Unit)? = null,
-                  rating: @Composable () -> Unit) {
+                  onDedicate: (() -> Unit)? = null, rating: @Composable () -> Unit) {
     val station = now.md.station?.toString() ?: ""
     val song = now.md.title?.toString() ?: ""
     val hasSong = song.isNotBlank() && song != station
@@ -639,9 +694,10 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                             .clickable(enabled = enabled, onClickLabel = label, onClick = onClick).alpha(if (enabled) 1f else 0.35f),
                             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
                             LineIcon(icon, null, 20, tint)
-                            Label(label, Title, 9, Modifier.padding(top = 7.dp))
+                            Label(label, Title, if (onDedicate != null && cast.available) 8 else 9, Modifier.padding(top = 7.dp))
                         }
                     Cell("Share", true, true, onShare, R.drawable.ln_share)
+                    if (onDedicate != null) Cell(t("Dedicate"), true, false, onDedicate, R.drawable.ln_gift)
                     Cell("Spotify", onSpotify != null, false, { onSpotify?.invoke() }, R.drawable.ln_spotify)
                     val sleepOn = SleepTimer.at > 0
                     Cell(if (sleepOn) sleepLeft() else "Sleep", true, false, onSleep, R.drawable.ln_sleep, if (sleepOn) GoldC else Title)

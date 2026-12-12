@@ -174,6 +174,17 @@ fun drawSongCard(ctx: Context, song: String, artist: String, station: String, ar
 fun stationLink(stationKey: String) =
     "https://ranjithkb.com/radio.html?c=${stationKey.substringBefore(':')}&s=${Uri.encode(stationKey.substringAfter(':'))}"
 
+/** What a dedication says (2.11). Pure. */
+fun dedicateText(song: String?, artist: String, station: String, link: String): String =
+    if (song != null) "For you: $song${if (artist.isNotBlank()) " by $artist" else ""}, playing now on $station\n$link"
+    else "For you: $station, live now on Radio Velvet\n$link"
+
+/** Dedicate (2.11): opens WhatsApp with the message ready; the listener picks who gets it and sends it themselves. */
+fun dedicate(ctx: Context, text: String) {
+    val wa = Intent(Intent.ACTION_VIEW, Uri.parse("https://wa.me/?text=" + Uri.encode(text))).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    runCatching { ctx.startActivity(wa) }.onFailure { shareTextOnly(ctx, text) }
+}
+
 fun shareTextOnly(ctx: Context, text: String) {
     ctx.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text), "Share")
         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))

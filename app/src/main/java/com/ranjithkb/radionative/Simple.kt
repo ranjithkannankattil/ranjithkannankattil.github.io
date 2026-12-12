@@ -47,7 +47,12 @@ object Simple {
     /** The stations a new Simple listener starts with: their favourites, else the language's most listened this week. Pure. */
     fun starting(favs: List<Station>, language: List<Station>, week: Map<String, Int>, n: Int = 4): List<Station> =
         if (favs.isNotEmpty()) favs.take(8)
-        else language.filter { !it.offline }.sortedByDescending { week[it.key] ?: 0 }.take(n)
+        else {
+            // several languages (2.11): the best of each in turn, so none is left out
+            val each = language.filter { !it.offline }.groupBy { it.col }.values.map { l -> l.sortedByDescending { week[it.key] ?: 0 } }
+            val most = maxOf(n, each.size)
+            (0 until most).flatMap { i -> each.mapNotNull { it.getOrNull(i) } }.take(most)
+        }
     /** Most listened first, then the list's own order (for the pick screen). Pure. */
     fun byListening(list: List<Station>, week: Map<String, Int>) =
         list.filter { !it.offline }.withIndex().sortedWith(compareBy({ -(week[it.value.key] ?: 0) }, { it.index })).map { it.value }
@@ -64,12 +69,12 @@ private fun BigButton(text: String, mod: Modifier = Modifier, filled: Boolean = 
 /** The whole Simple app. [play] starts a station from a list (next/previous go through the same list). */
 @Composable
 fun SimpleApp(cols: List<Collection>, now: NowState, c: MediaController?, week: Map<String, Int>, homeCol: String,
-              play: (List<Station>, Station) -> Unit, onFull: () -> Unit) {
+              play: (List<Station>, Station) -> Unit, langs: List<String> = listOf(homeCol), onFull: () -> Unit) {
     val ctx = LocalContext.current
     var page by rememberSaveable { mutableStateOf("home") }
     var mine by remember { mutableStateOf(Simple.stations(ctx)) }
     LaunchedEffect(Unit) {
-        if (mine == null) mine = Simple.starting(Favs(ctx).all(), Repo.stations(ctx, homeCol), week).also { Simple.save(ctx, it) }
+        if (mine == null) mine = Simple.starting(Favs(ctx).all(), langs.flatMap { Repo.stations(ctx, it) }, week).also { Simple.save(ctx, it) }
     }
     androidx.activity.compose.BackHandler(page != "home") { page = "home" }
     Box(Modifier.fillMaxSize().background(Paper).statusBarsPadding().navigationBarsPadding().testTag("simple")) {

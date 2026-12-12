@@ -265,10 +265,11 @@ fun App(c: MediaController?) {
     // languages pinned to the row, in the listener's own order (always shown)
     // Malayalam is pinned for you at the start (2.10); it can be unpinned or moved like any other language
     var pinned by remember { mutableStateOf((prefs.getString("pinned", null) ?: "malayalam").split(',').filter { it.isNotBlank() }) }
+    val myLangs = pinned.filter { id -> cols.isEmpty() || cols.any { it.id == id } }.take(Welcome.MAX)      // "Mine" (2.11)
     fun savePins(l: List<String>) { pinned = l; prefs.edit().putString("pinned", l.joinToString(",")).apply() }
     fun saveRecent(l: List<String>) { recent = l; prefs.edit().putString("recent", l.joinToString(",")).apply() }
     LaunchedEffect(colId) {
-        if (colId != PICKS && colId != ALL) saveRecent((listOf(colId) + recent.filter { it != colId }).take(5))
+        if (colId != PICKS && colId != ALL && colId != MYLANGS) saveRecent((listOf(colId) + recent.filter { it != colId }).take(5))
     }
     var pillMenu by remember { mutableStateOf<Collection?>(null) }
     var arrangePins by remember { mutableStateOf(false) }
@@ -287,12 +288,14 @@ fun App(c: MediaController?) {
     // a kind to open on Stations after Home's "See all" / a mood, once that language's list has loaded
     var pendingCat by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(reload) { if (cols.isEmpty()) cols = Repo.collections(ctx) }
-    LaunchedEffect(colId, reload) {
+    LaunchedEffect(colId, reload, if (colId == MYLANGS) myLangs else null) {
         loading = true; if (reload == 0) cat = "all"; prefs.edit().putString("col", colId).apply()
-        stations = when (colId) { PICKS -> Repo.picks(ctx); ALL -> Repo.allStations(ctx, cols.ifEmpty { Repo.collections(ctx) }); else -> Repo.stations(ctx, colId) }; loading = false
+        stations = when (colId) { PICKS -> Repo.picks(ctx); ALL -> Repo.allStations(ctx, cols.ifEmpty { Repo.collections(ctx) })
+            MYLANGS -> Repo.several(ctx, myLangs); else -> Repo.stations(ctx, colId) }; loading = false
         pendingCat?.let { cat = it; pendingCat = null }
         // show the saved copy at once, then fetch today's list (stations are added, fixed and removed every day)
-        if (colId != PICKS && colId != ALL) { val id = colId; val fresh = Repo.stations(ctx, id, fresh = true)
+        if (colId != PICKS && colId != ALL) { val id = colId
+            val fresh = if (id == MYLANGS) Repo.several(ctx, myLangs, fresh = true) else Repo.stations(ctx, id, fresh = true)
             if (id == colId && fresh.isNotEmpty() && fresh != stations) stations = fresh }
         else if (colId == PICKS) { val fresh = Repo.picks(ctx, fresh = true); if (colId == PICKS && fresh.isNotEmpty()) stations = fresh }
     }
@@ -302,7 +305,7 @@ fun App(c: MediaController?) {
             kotlinx.coroutines.delay(if (reload < 3) 8_000L else 30_000L); reload++
         }
     }
-    val col = when (colId) { PICKS -> PICKS_COL; ALL -> ALL_COL; else -> cols.find { it.id == colId } }
+    val col = when (colId) { PICKS -> PICKS_COL; ALL -> ALL_COL; MYLANGS -> MYLANGS_COL; else -> cols.find { it.id == colId } }
     fun langOf(s: Station) = if (s.col == MINE) t("Yours") else cols.find { it.id == s.col }?.name ?: ""
     SideEffect { NowControl.toggle = { c?.let { if (it.isPlaying) it.pause() else it.play() } } }
     fun play(list: List<Station>, s: Station) {
@@ -314,14 +317,20 @@ fun App(c: MediaController?) {
 
     fun go(t: Int) { tab = t; prefs.edit().putInt("tab", t).apply() }
     // Home's own language (the rows), its stations, and a kind to open on Stations after "See all" / a mood
-    var homeCol by remember { mutableStateOf(prefs.getString("homeCol", null) ?: colId.takeIf { it != PICKS && it != ALL } ?: "malayalam") }
+    var homeCol by remember { mutableStateOf(prefs.getString("homeCol", null) ?: colId.takeIf { it != PICKS && it != ALL && it != MYLANGS } ?: "malayalam") }
+    // the one language on Home's third chip, also while Mine or All is chosen
+    var homeLang by remember { mutableStateOf(prefs.getString("homeLang", null) ?: homeCol.takeIf { it != MYLANGS && it != ALL } ?: pinned.firstOrNull() ?: "malayalam") }
     var homeStations by remember { mutableStateOf<List<Station>>(emptyList()) }
     var homeLoading by remember { mutableStateOf(true) }
     var pickHome by remember { mutableStateOf(false) }
-    LaunchedEffect(homeCol, reload) {
-        prefs.edit().putString("homeCol", homeCol).apply()
-        homeLoading = true; homeStations = Repo.stations(ctx, homeCol); homeLoading = false
-        Repo.stations(ctx, homeCol, fresh = true).takeIf { it.isNotEmpty() && it != homeStations }?.let { homeStations = it }
+    LaunchedEffect(homeCol, reload, if (homeCol == MYLANGS) myLangs else null, homeCol == ALL && cols.isEmpty()) {
+        if (homeCol != MYLANGS && homeCol != ALL) homeLang = homeCol
+        prefs.edit().putString("homeCol", homeCol).putString("homeLang", homeLang).apply()
+        homeLoading = true
+        homeStations = when (homeCol) { ALL -> Repo.allStations(ctx, cols.ifEmpty { Repo.collections(ctx) }); MYLANGS -> Repo.several(ctx, myLangs)
+            else -> Repo.stations(ctx, homeCol) }
+        homeLoading = false
+        if (homeCol != ALL) (if (homeCol == MYLANGS) Repo.several(ctx, myLangs, fresh = true) else Repo.stations(ctx, homeCol, fresh = true)).takeIf { it.isNotEmpty() && it != homeStations }?.let { homeStations = it }
     }
     var moods by remember { mutableStateOf(Moods.mem ?: Moods.BUILT_IN) }
     LaunchedEffect(Unit) { moods = Moods.get(ctx) }
@@ -366,7 +375,6 @@ fun App(c: MediaController?) {
     // the one-time welcome (language, then the radio): new installs, and everyone once after 2.10.2
     val newInstall = remember { !prefs.contains("col") && !prefs.contains("homeCol") }
     var welcome by remember { mutableStateOf(Welcome.shouldShow(ctx)) }
-    var welcomeLang by remember { mutableStateOf<((String) -> Unit)?>(null) }
     // first-time tour (fresh installs only; Info → Quick tour replays it)
     var tourStep by remember { mutableIntStateOf(if (Tour.shouldShow(ctx)) 0 else -1) }
     fun endTour() { tourStep = -1; Tour.done(ctx) }
@@ -389,7 +397,8 @@ fun App(c: MediaController?) {
     }
     // wide, short screens (phone on its side, car stereos): tabs move to a rail on the left so the lists keep their height
     val conf = androidx.compose.ui.platform.LocalConfiguration.current
-    val rail = conf.screenWidthDp > conf.screenHeightDp && conf.screenHeightDp < 500
+    val rail = MainLayout.rail(conf.screenWidthDp, conf.screenHeightDp)
+    val side = MainLayout.side(conf.screenWidthDp, conf.screenHeightDp)
     // edge to edge (Android 15+ always draws under the bars): on its side, the navigation buttons and the camera notch
     // sit at the left or right, so the whole screen keeps clear of them there (Play Console note, Dec 2026)
     Row(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))) {
@@ -408,8 +417,11 @@ fun App(c: MediaController?) {
         Box(Modifier.weight(1f)) {
             if (tab == HOME) HomeTab(cols, homeCol, homeStations, homeLoading, stats, recentPlayed, now.playing || now.buffering, onPickLang = { pickHome = true },
                 onPlay = { l, s -> play(l, s) }, onRecent = { r -> play(recentPlayed.map { it.station }, r.station) },
+                oneLang = homeLang,
+                // Mine with a single language: show the languages, to pin more
+                onScope = { if (it == MYLANGS && myLangs.size < 2) pickHome = true else homeCol = it },
                 onBrowse = { target ->
-                    // "See all" / a mood: open Stations on Home's language, in that order or kind
+                    // "See all" / a mood: open Stations on Home's language (or Mine, or All), in that order or kind
                     when (target) {
                         "heard", "loved" -> { sort = target; prefs.edit().putString("sort", target).apply() }
                     }
@@ -445,6 +457,7 @@ fun App(c: MediaController?) {
                         exit = androidx.compose.animation.shrinkVertically() + androidx.compose.animation.fadeOut()) {
                     Column {
                     val tabs = listOf(LangTab(PICKS, t("Velvet Selection"), star = true)) +
+                        (if (colId == MYLANGS) listOf(LangTab(MYLANGS, t("Your languages"))) else emptyList()) +
                         // pinned languages, then the one you're on if it isn't pinned (it shows a pin to keep it)
                         (pinned + listOf(colId).filter { it !in pinned }).mapNotNull { id -> cols.find { it.id == id } }.map { LangTab(it.id, it.name, it.id in pinned, pinnable = true) } +
                         (if (colId == ALL) listOf(LangTab(ALL, t("Every station"))) else emptyList()) +
@@ -480,7 +493,7 @@ fun App(c: MediaController?) {
                     Box(Modifier.fillMaxSize()) {
                         LazyColumn(state = stState, contentPadding = PaddingValues(bottom = 16.dp)) {
                             items(shown, key = { it.key }) { s ->
-                                val base = if (colId == PICKS || colId == ALL) langOf(s) else col?.cats?.find { it.first == s.category }?.second ?: ""
+                                val base = if (colId == PICKS || colId == ALL || colId == MYLANGS) langOf(s) else col?.cats?.find { it.first == s.category }?.second ?: ""
                                 val sub = when {
                                     curSort == "heard" -> listOf(Stats.heardLabel(stats?.total?.get(s.key)), base).filter { it.isNotBlank() }.joinToString(" · ")
                                     curSort == "loved" -> listOf(Stats.lovedLabel(stats?.hearts?.get(s.key)), base).filter { it.isNotBlank() }.joinToString(" · ")
@@ -519,14 +532,20 @@ fun App(c: MediaController?) {
                 }
             }
         }
-        if (now.id != null) {
+        if (now.id != null && !side) {
             val key = now.id?.removePrefix("st|")
-            Box(Modifier.tourTarget("player")) {
+            // on a rail screen nothing below the bar keeps it clear of the navigation buttons
+            Box(Modifier.tourTarget("player").then(if (rail) Modifier.background(BarBg).navigationBarsPadding() else Modifier)) {
                 MiniPlayer(now, c, isFav = favList.any { it.key == key }, onFav = { toggleFavKey(key) }, onClose = { closeAll() },
                     cast = cast, onCast = { Cast.open(ctx, Theme.dark) }, onSleep = { barSleep = true }) { full = true } }
-        } else Tour.targets.remove("player")
+        } else if (now.id == null) Tour.targets.remove("player")
         if (!rail) Box(Modifier.tourTarget("nav")) { BottomNav(tab, favList.size, ::go) }
+        else if (side || now.id == null) Spacer(Modifier.navigationBarsPadding())
     }
+    if (side && now.id != null) { val key = now.id?.removePrefix("st|")
+        Box(Modifier.tourTarget("player")) {
+            NowPanel(now, c, isFav = favList.any { it.key == key }, onFav = { toggleFavKey(key) }, onClose = { closeAll() },
+                width = MainLayout.sideWidth(conf.screenWidthDp)) { full = true } } }
     }
     pillMenu?.let { c ->
         val isPin = c.id in pinned; val i = pinned.indexOf(c.id)
@@ -549,7 +568,9 @@ fun App(c: MediaController?) {
             } },
             confirmButton = { TextButton({ done() }) { Text(t("Cancel")) } })
     }
-    if (pickHome) LanguageDialog(cols.filter { it.id != PICKS }, homeCol, { if (it != PICKS && it != ALL) homeCol = it; pickHome = false }) { pickHome = false }
+    if (pickHome) LanguageDialog(cols.filter { it.id != PICKS }, homeLang, { if (it != PICKS && it != ALL) homeCol = it; pickHome = false },
+        pinned = pinned, onPin = { id -> savePins(if (id in pinned) pinned - id else pinned + id) }, onArrange = { pickHome = false; arrangePins = true }) {
+        pickHome = false }
     if (arrangePins) ArrangePins(pinned.mapNotNull { id -> cols.find { it.id == id } }, onSave = { savePins(it) }) { arrangePins = false }
     if (pickLang) LanguageDialog(cols, colId, { if (it == PICKS && colId != PICKS) lastCol = colId; colId = it; go(0); pickLang = false },
         pinned = pinned, onPin = { id -> savePins(if (id in pinned) pinned - id else pinned + id) }, onArrange = { pickLang = false; arrangePins = true }) { pickLang = false }
@@ -585,13 +606,13 @@ fun App(c: MediaController?) {
         }
     }
     if (welcome) {
-        WelcomeFlow(cols, homeCol, newInstall, onMoreLanguages = { welcomeLang = it }) { col, look, simple ->
-            colId = col; homeCol = col; Theme.look = if (simple) "receiver" else look; Theme.simple = simple
+        WelcomeFlow(cols, pinned, newInstall) { picks, look, simple ->
+            savePins(Welcome.pins(newInstall, picks, pinned))
+            colId = picks.first(); homeLang = picks.first(); homeCol = if (picks.size > 1) MYLANGS else picks.first(); Theme.look = if (simple) "receiver" else look; Theme.simple = simple
             if (simple) Theme.text = maxOf(Theme.text, 1)
             Theme.save(ctx); Welcome.done(ctx); welcome = false; go(HOME)
             if (simple) Tour.done(ctx)              // the tour explains the full app; Simple mode needs none
         }
-        welcomeLang?.let { pick -> LanguageDialog(cols.filter { it.id != PICKS && it.id != ALL }, homeCol, { pick(it); welcomeLang = null }) { welcomeLang = null } }
     }
     // the new version has downloaded in the background: one tap restarts into it (2.10.3)
     var laterUpdate by remember { mutableStateOf(false) }
@@ -607,7 +628,7 @@ fun App(c: MediaController?) {
         }
     }
     // Simple mode: one big-button screen over everything (the player service, car and alarms carry on as usual)
-    if (!welcome && Theme.simple) SimpleApp(cols, now, c, stats?.week ?: emptyMap(), homeCol, ::play) { Theme.simple = false; Theme.save(ctx) }
+    if (!welcome && Theme.simple) SimpleApp(cols, now, c, stats?.week ?: emptyMap(), homeLang, ::play, myLangs.ifEmpty { listOf(homeLang) }) { Theme.simple = false; Theme.save(ctx) }
     if (!welcome && !Theme.simple && tourStep >= 0 && page == null && !search && !full) {
         LaunchedEffect(Unit) { if (tab != 0) go(0) }
         TourOverlay(tourStep, onStep = { tourStep = it }, onEnd = ::endTour)
@@ -624,7 +645,7 @@ fun App(c: MediaController?) {
             voice = r.data?.getStringArrayListExtra(android.speech.RecognizerIntent.EXTRA_RESULTS)?.firstOrNull() }
         androidx.activity.compose.BackHandler { search = false }
         Box(Modifier.fillMaxSize()) {
-            SearchContent(all, if (colId == PICKS || colId == ALL) "" else col?.name ?: "", ::langOf, favKeys, now.id, now.playing,
+            SearchContent(all, if (colId == PICKS || colId == ALL || colId == MYLANGS) "" else col?.name ?: "", ::langOf, favKeys, now.id, now.playing,
                 onPlay = { _, s, _ -> play((all ?: emptyList()).filter { it.col == s.col }, s); search = false },
                 onFav = { favs.toggle(it); refreshFavs() },
                 onPicks = { if (colId != PICKS) lastCol = colId; colId = PICKS; go(0); search = false },
@@ -887,7 +908,10 @@ fun FullPlayer(now: NowState, c: MediaController?, cast: CastUi, onCloseAll: () 
     Box(Modifier.fillMaxSize()) {
         PlayerContent(now, c, now.md.extras?.getString("lang") ?: "", cast, onCast = { Cast.open(ctx, Theme.dark) },
             onShare = { share = true }, onSpotify = if (hasSong) ({ scope.launch { openInSpotify(ctx, song, artist) } }) else null,
-            onSleep = { sleep = true }, onCloseAll = onCloseAll, collapse = close, isFav = isFav, onFav = onFav) {
+            onSleep = { sleep = true }, onCloseAll = onCloseAll, collapse = close, isFav = isFav, onFav = onFav, onDedicate = {
+                val key = now.id?.removePrefix("st|")
+                val link = key?.takeIf { !it.startsWith("$MINE:") }?.let { stationLink(it) } ?: "https://ranjithkb.com/radio.html"
+                dedicate(ctx, dedicateText(if (hasSong) song else null, artist, station, link)) }) {
             // 2.10: hearts, listening now and moods & eras instead of star ratings (his choice, 4 Dec 2026)
             now.id?.removePrefix("st|")?.let { k -> if (k.contains(':')) LoveRow(k, isFav, onFav ?: {}) }
         }
@@ -1098,6 +1122,9 @@ fun LangPill(label: String, selected: Boolean, pinned: Boolean, onClick: () -> U
 }
 
 const val ALL = "all"
+/** Home's "Mine" chip: all the listener's pinned languages together (not [MINE], their own added stations). */
+const val MYLANGS = "_mylangs"
+val MYLANGS_COL = Collection(MYLANGS, "Your languages", "", "", emptyList())
 val ALL_COL = Collection(ALL, "Every station", "", "", emptyList())
 
 /** Time left on the sleep timer, e.g. "25 min" or "1 h 05 min"; ticks while shown. */

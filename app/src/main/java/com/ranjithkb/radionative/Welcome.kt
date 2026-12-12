@@ -1,5 +1,7 @@
 package com.ranjithkb.radionative
 
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.ui.draw.alpha
 import android.content.Context
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -44,6 +46,17 @@ object Welcome {
     fun done(ctx: Context) = p(ctx).edit().putInt("seen", VERSION).apply()
     /** The look a listener starts on: the 1970s receiver on a new install, otherwise the one they have. Pure. */
     fun startLook(newInstall: Boolean, current: String) = if (newInstall) "receiver" else current
+    /** How many languages can be picked (2.11, his choice). */
+    const val MAX = 7
+    /** Tap a language: off if it was on, on if there's room. The order of tapping is kept: the first is the main one. Pure. */
+    fun toggle(picks: List<String>, id: String): List<String> =
+        if (id in picks) picks - id else if (picks.size < MAX) picks + id else picks
+    /** What's ticked when the question opens: the pinned languages; on a new install the app's language, nothing for English. Pure. */
+    fun startPicks(newInstall: Boolean, pinned: List<String>, appLang: String): List<String> =
+        if (!newInstall) pinned.take(MAX) else when (appLang) { "ml" -> listOf("malayalam"); "hi" -> listOf("hindi"); else -> emptyList() }
+    /** The pinned row after the welcome: the picks first, then pins that weren't on offer here. Pure. */
+    fun pins(newInstall: Boolean, picks: List<String>, before: List<String>): List<String> =
+        (picks + if (newInstall) emptyList() else before.drop(MAX)).distinct()
     /** The languages offered as big buttons: the current one, then the site's first ones (Malayalam first). Pure. */
     fun offered(cols: List<Collection>, current: String, n: Int = 5): List<Collection> {
         val list = cols.filter { it.id != PICKS && it.id != ALL }
@@ -53,11 +66,12 @@ object Welcome {
 }
 
 @Composable
-private fun BigChoice(title: String, sub: String?, selected: Boolean, mod: Modifier = Modifier, onClick: () -> Unit) {
+private fun BigChoice(title: String, sub: String?, selected: Boolean, mod: Modifier = Modifier, many: Boolean = false, enabled: Boolean = true, onClick: () -> Unit) {
     Row(mod.fillMaxWidth().heightIn(min = 64.dp).clip(RoundedCornerShape(16.dp))
         .background(if (selected) AccentSoft else Paper2)
         .border(if (selected) 2.dp else 1.dp, if (selected) AccentText else Line, RoundedCornerShape(16.dp))
-        .clickable(role = Role.RadioButton, onClick = onClick).semantics { this.selected = selected }
+        .clickable(enabled = enabled, role = if (many) Role.Checkbox else Role.RadioButton, onClick = onClick).semantics { this.selected = selected }
+        .alpha(if (enabled) 1f else 0.4f)
         .padding(horizontal = 18.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text(title, fontSize = 21.sp, color = Title)
@@ -114,13 +128,16 @@ fun LookTiles(selected: String, suggested: String? = null, columns: Int = 2, onP
     }
 }
 
-/** The welcome: language, then the radio. [onDone] gets the chosen station language and look. */
+/** The welcome: languages (up to 7 since 2.11), then the radio. [onDone] gets the chosen station languages, main one first, and the look. */
 @Composable
-fun WelcomeFlow(cols: List<Collection>, currentCol: String, newInstall: Boolean, onMoreLanguages: (onPick: (String) -> Unit) -> Unit,
-                onDone: (col: String, look: String, simple: Boolean) -> Unit) {
+fun WelcomeFlow(cols: List<Collection>, pinned: List<String>, newInstall: Boolean,
+                onDone: (picks: List<String>, look: String, simple: Boolean) -> Unit) {
     val ctx = LocalContext.current
     var step by rememberSaveable { mutableIntStateOf(0) }
-    var col by rememberSaveable { mutableStateOf(currentCol) }
+    var picked by rememberSaveable { mutableStateOf<ArrayList<String>?>(null) }       // null until a language is tapped
+    val picks: List<String> = picked ?: Welcome.startPicks(newInstall, pinned, Lang.code)
+    var more by rememberSaveable { mutableStateOf(false) }
+    var find by rememberSaveable { mutableStateOf("") }
     var look by rememberSaveable { mutableStateOf(Welcome.startLook(newInstall, Theme.look)) }
     var simple by rememberSaveable { mutableStateOf(Theme.simple) }
     val last = if (simple) 2 else 3          // Simple mode has no radio looks to pick
@@ -141,16 +158,26 @@ fun WelcomeFlow(cols: List<Collection>, currentCol: String, newInstall: Boolean,
                     }
                 }
             } else if (step == 1) {
-                Text(t("Which language do you listen in?"), fontSize = 30.sp, lineHeight = 35.sp, fontWeight = FontWeight.Light, color = Title,
+                Text(t("Which languages do you listen in?"), fontSize = 30.sp, lineHeight = 35.sp, fontWeight = FontWeight.Light, color = Title,
                     textAlign = TextAlign.Center, modifier = Modifier.padding(top = 10.dp))
-                Text(t("We'll open on these stations. You can change it any time."), fontSize = 16.sp, color = Soft,
+                Text(t("Pick up to 7. Home mixes their stations, and you can change them any time."), fontSize = 16.sp, color = Soft,
                     textAlign = TextAlign.Center, modifier = Modifier.padding(top = 6.dp))
                 Column(Modifier.padding(top = 22.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Welcome.offered(cols, col).forEach { c ->
-                        BigChoice(c.native.ifBlank { c.name }, if (c.native.isNotBlank() && c.native != c.name) c.name else null, c.id == col) { col = c.id }
+                    // the list stays in one order while you tap, so nothing jumps under your finger
+                    val first = remember(cols) { Welcome.offered(cols, pinned.firstOrNull() ?: "malayalam") }
+                    val rest = cols.filter { c -> c.id != PICKS && c.id != ALL && first.none { it.id == c.id } }
+                    @Composable fun Choice(c: Collection) = BigChoice(c.native.ifBlank { c.name }, if (c.native.isNotBlank() && c.native != c.name) c.name else null,
+                        c.id in picks, Modifier.testTag("lang-${c.id}"), many = true, enabled = c.id in picks || picks.size < Welcome.MAX) {
+                        picked = ArrayList(Welcome.toggle(picks, c.id)) }
+                    first.forEach { Choice(it) }
+                    if (!more) {
+                        rest.filter { it.id in picks }.forEach { Choice(it) }
+                        Text(t("More languages") + " ▾", fontSize = 17.sp, color = AccentText, modifier = Modifier.align(Alignment.CenterHorizontally)
+                            .heightIn(min = 48.dp).clickable { more = true }.testTag("more-langs").padding(12.dp))
+                    } else {
+                        OutlinedTextField(find, { find = it }, Modifier.fillMaxWidth(), placeholder = { Text(t("Find a language")) }, singleLine = true)
+                        rest.filter { find.isBlank() || it.name.contains(find.trim(), true) || it.native.contains(find.trim(), true) }.forEach { Choice(it) }
                     }
-                    Text(t("More languages") + " ▾", fontSize = 17.sp, color = AccentText, modifier = Modifier.align(Alignment.CenterHorizontally)
-                        .heightIn(min = 48.dp).clickable { onMoreLanguages { col = it } }.padding(12.dp))
                 }
             } else if (step == 2) {
                 Text(t("How would you like the radio?"), fontSize = 30.sp, lineHeight = 35.sp, fontWeight = FontWeight.Light, color = Title,
@@ -174,8 +201,11 @@ fun WelcomeFlow(cols: List<Collection>, currentCol: String, newInstall: Boolean,
                     textAlign = TextAlign.Center, modifier = Modifier.padding(top = 14.dp))
             }
         }
-        Box(Modifier.fillMaxWidth().heightIn(min = 58.dp).clip(RoundedCornerShape(29.dp)).background(AccentText)
-            .clickable { if (step < last) step += 1 else onDone(col, look, simple) }.testTag("welcome-next"), contentAlignment = Alignment.Center) {
+        val ready = step != 1 || picks.isNotEmpty()
+        if (step == 1) Text(if (picks.isEmpty()) t("Tap at least one language") else t("%d of 7 picked").replace("%d", picks.size.toString()),
+            fontSize = 15.sp, color = Soft, modifier = Modifier.align(Alignment.CenterHorizontally).padding(vertical = 8.dp).testTag("picked-count"))
+        Box(Modifier.fillMaxWidth().heightIn(min = 58.dp).clip(RoundedCornerShape(29.dp)).background(AccentText.copy(alpha = if (ready) 1f else 0.4f))
+            .clickable(enabled = ready) { if (step < last) step += 1 else onDone(picks, look, simple) }.testTag("welcome-next"), contentAlignment = Alignment.Center) {
             Text(if (step < last) t("Next") else t("Start listening"), color = Color.White, fontSize = 19.sp)
         }
         if (step > 0) Text(t("Back"), fontSize = 16.sp, color = Soft, modifier = Modifier.align(Alignment.CenterHorizontally)

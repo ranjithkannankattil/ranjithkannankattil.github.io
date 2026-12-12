@@ -1,5 +1,6 @@
 package com.ranjithkb.radionative
 
+import androidx.compose.ui.semantics.selected
 import android.content.Context
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -385,25 +386,40 @@ internal fun topWeek(list: List<Station>, d: Stats.Data?) =
 internal fun mostLoved(list: List<Station>, d: Stats.Data?) =
     list.filter { !it.offline && (d?.hearts?.get(it.key) ?: 0) > 0 }.sortedByDescending { d?.hearts?.get(it.key) ?: 0 }
 
+/** A tiny chip at the top of Home: Mine, All, or one language. The chosen one is filled. */
+@Composable
+private fun ScopeChip(text: String, on: Boolean, label: String, mod: Modifier = Modifier, onClick: () -> Unit) =
+    Box(mod.heightIn(min = 44.dp).clickable(onClickLabel = label, onClick = onClick).semantics { contentDescription = label; selected = on },
+        contentAlignment = Alignment.Center) {
+        Box(Modifier.clip(RoundedCornerShape(16.dp)).background(if (on) AccentText else androidx.compose.ui.graphics.Color.Transparent)
+            .border(1.dp, if (on) AccentText else Line, RoundedCornerShape(16.dp)).padding(horizontal = 12.dp, vertical = 6.dp)) {
+            Text(text, fontSize = 13.sp, maxLines = 1, color = if (!on) Title else if (Palettes.luma(AccentText) < 0.5f) androidx.compose.ui.graphics.Color.White else Paper) }
+    }
+
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun HomeTab(cols: List<Collection>, homeCol: String, stations: List<Station>, loading: Boolean, stats: Stats.Data?,
             recent: List<Recent.Item>, playing: Boolean = false, onPickLang: () -> Unit, onPlay: (List<Station>, Station) -> Unit,
-            onRecent: (Recent.Item) -> Unit, onBrowse: (cat: String) -> Unit) {
+            onRecent: (Recent.Item) -> Unit, onBrowse: (cat: String) -> Unit, oneLang: String = homeCol, onScope: (String) -> Unit = {}) {
     val ctx = LocalContext.current
     var lists by remember { mutableStateOf(Moods.mem ?: Moods.BUILT_IN) }
     var live by remember { mutableStateOf<Map<String, Int>>(emptyMap()) }
     LaunchedEffect(Unit) { lists = Moods.get(ctx) }
     LaunchedEffect(Unit) { while (true) { live = Live.counts(); kotlinx.coroutines.delay(Live.READ_MS) } }
-    val langName = cols.find { it.id == homeCol }?.name ?: homeCol.replaceFirstChar { it.uppercase() }
+    val langName = cols.find { it.id == oneLang }?.name ?: oneLang.replaceFirstChar { it.uppercase() }
     val hour = java.util.Calendar.getInstance().get(java.util.Calendar.HOUR_OF_DAY)
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(bottom = 20.dp).testTag("home"),
         verticalArrangement = Arrangement.spacedBy(24.dp)) {
-        Row(Modifier.fillMaxWidth().padding(start = 20.dp, end = 16.dp, top = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        // the greeting, then Mine · All · one language at the right (2.11); on a narrow phone they go on the line below
+        FlowRow(Modifier.fillMaxWidth().padding(start = 20.dp, end = 16.dp, top = 10.dp), horizontalArrangement = Arrangement.SpaceBetween,
+            verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text(t(when (hour) { in 5..11 -> "Good morning"; in 12..16 -> "Good afternoon"; else -> "Good evening" }),
-                Modifier.weight(1f), fontSize = 28.sp, fontWeight = FontWeight.Light, color = Title)
-            OutlinedButton(onPickLang, Modifier.heightIn(min = 44.dp).semantics { contentDescription = "Language for Home: $langName. Change" }) {
-                Text(langName, color = Title, fontSize = 14.sp, maxLines = 1); Text("  ▾", color = Soft, fontSize = 12.sp) }
+                fontSize = 28.sp, fontWeight = FontWeight.Light, color = Title)
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                ScopeChip(t("Mine"), homeCol == MYLANGS, t("All your languages"), Modifier.testTag("scope-mine")) { onScope(MYLANGS) }
+                ScopeChip(t("All"), homeCol == ALL, t("Every language in the world"), Modifier.testTag("scope-all")) { onScope(ALL) }
+                ScopeChip("$langName ▾", homeCol != MYLANGS && homeCol != ALL, "Language for Home: $langName. Change", Modifier.testTag("scope-lang"), onPickLang)
+            }
         }
         // only while nothing plays: once a station is on, the bar at the bottom shows it (fixed 2.10.1)
         if (!playing) recent.firstOrNull()?.let { r ->
@@ -442,7 +458,8 @@ fun HomeTab(cols: List<Collection>, homeCol: String, stations: List<Station>, lo
         if (fresh.isNotEmpty()) HomeRow(t("New stations"), null) {
             fresh.forEach { s -> Tile(s, t("Added") + " " + shortDate(s.added), gold = true) { onPlay(fresh, s) } } }
         OutlinedButton({ onBrowse("all") }, Modifier.padding(horizontal = 16.dp).fillMaxWidth().heightIn(min = 52.dp)) {
-            Text(t("Browse all %s stations").replace("%s", langName) + " ›", color = AccentText, fontSize = 15.sp) }
+            Text(when (homeCol) { MYLANGS -> t("Browse stations in all your languages"); ALL -> t("Browse every station")
+                else -> t("Browse all %s stations").replace("%s", langName) } + " ›", color = AccentText, fontSize = 15.sp) }
     }
 }
 

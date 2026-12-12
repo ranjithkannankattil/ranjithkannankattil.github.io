@@ -886,6 +886,35 @@ class LogicTest {
         assertEquals(listOf("malayalam", "tamil", "hindi", "telugu", "kannada"), Welcome.offered(cols, "malayalam").map { it.id })
         assertEquals(listOf("arabic", "malayalam", "tamil", "hindi", "telugu"), Welcome.offered(cols, "arabic").map { it.id })
     }
+    @Test fun dedication_text() {
+        assertEquals("For you: Karunamaya by K. S. Chithra, playing now on Radio Malabar\nhttps://x", dedicateText("Karunamaya", "K. S. Chithra", "Radio Malabar", "https://x"))
+        assertEquals("For you: Radio Malabar, live now on Radio Velvet\nhttps://x", dedicateText(null, "", "Radio Malabar", "https://x"))
+    }
+    @Test fun wide_screens_show_the_player_beside_the_lists() {
+        assertTrue(MainLayout.side(1280, 720)); assertTrue(MainLayout.side(1024, 600)); assertTrue(MainLayout.side(800, 480))
+        assertTrue(MainLayout.rail(640, 360)); assertFalse(MainLayout.side(640, 360))            // a small phone on its side
+        assertFalse(MainLayout.rail(390, 844)); assertFalse(MainLayout.rail(800, 1280))          // phones and tablets upright
+    }
+    @Test fun tv_sound_steps_round_the_presets() {
+        var p = "Normal"; repeat(Eq.PRESETS.size) { p = TvSound.next(p) }; assertEquals("Normal", p)
+        assertEquals("Normal", TvSound.next("Custom"))
+    }
+    // 2.11: up to 7 languages
+    @Test fun welcome_up_to_seven_languages_become_the_pins() {
+        val seven = (1..7).map { "l$it" }
+        assertEquals(seven, Welcome.toggle(seven, "l8")); assertEquals(seven - "l3", Welcome.toggle(seven, "l3"))
+        assertEquals(listOf("l1", "l2"), Welcome.toggle(listOf("l1"), "l2"))
+        assertEquals(emptyList<String>(), Welcome.startPicks(true, listOf("malayalam"), "en"))
+        assertEquals(listOf("hindi"), Welcome.startPicks(true, listOf("malayalam"), "hi"))
+        assertEquals(listOf("tamil", "hindi"), Welcome.startPicks(false, listOf("tamil", "hindi"), "ml"))
+        assertEquals(listOf("tamil"), Welcome.pins(true, listOf("tamil"), listOf("malayalam")))
+        assertEquals(listOf("tamil", "l8"), Welcome.pins(false, listOf("tamil"), seven + "l8"))
+    }
+    @Test fun simple_mode_starts_with_the_best_of_each_language() {
+        fun s(id: String, col: String) = Station(id, id, "", listOf("https://$id"), col = col)
+        val l = listOf(s("a", "malayalam"), s("b", "malayalam"), s("c", "malayalam"), s("d", "tamil"), s("e", "tamil"))
+        assertEquals(listOf("b", "d", "a", "e"), Simple.starting(emptyList(), l, mapOf("malayalam:b" to 9, "malayalam:a" to 5)).map { it.id })
+    }
     @Test fun player_hint_says_what_really_changes_the_station() {
         assertTrue(PlayerHint.text("receiver").contains("Tuning knob"))
         assertTrue(PlayerHint.text("std").contains("Next station"))

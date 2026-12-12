@@ -121,6 +121,10 @@ object Repo {
     /** True when a station list is saved on the phone (so it can open without the network). */
     fun hasSaved(ctx: Context, col: String) = File(ctx.cacheDir, "st-$col.js").exists()
 
+    /** Several languages as one list (Home → Mine, 2.11), in the listener's own order. */
+    suspend fun several(ctx: Context, ids: List<String>, fresh: Boolean = false): List<Station> =
+        ids.flatMap { stations(ctx, it, fresh = fresh) }.distinctBy { it.key }
+
     suspend fun collections(ctx: Context, fresh: Boolean = false): List<Collection> {
         val js = cached(ctx, "collections.js", "$SITE/js/collections.js?d=${System.currentTimeMillis() / 3600_000}", fresh) ?: return emptyList()
         val a = arrayIn(js, "RADIO_COLLECTIONS")
