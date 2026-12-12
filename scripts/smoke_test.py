@@ -48,6 +48,16 @@ def state():
     return int(m.group(1)) if m else None
 
 
+def screen(note):
+    """What is on screen, as text, plus a picture in the results (to tell a test slip from an app fault)."""
+    ns = nodes()
+    print(f"--- screen ({note}):")
+    for t, d, b in ns:
+        if t or d:
+            print(f"   {t!r} {d!r} {b}")
+    sh(f"adb exec-out screencap -p > /tmp/smoke-{note.replace(' ', '-')}.png")
+
+
 def wait(what, cond, secs):
     end = time.time() + secs
     while time.time() < end:
@@ -55,6 +65,7 @@ def wait(what, cond, secs):
             print("ok:", what); return
         time.sleep(2)
     crash_check()
+    screen("failed")
     sys.exit(f"FAILED: {what} (waited {secs} s)")
 
 
@@ -94,6 +105,14 @@ def has_rows():
     global heart
     heart = [b for t, d, b in nodes() if re.match(r"(Add|Remove) .+ (to|from) favourites", d)]
     return bool(heart)
+screen("after welcome")
+# the app opens on Home; the full list with hearts is on Stations
+if not has_rows():
+    for _ in range(5):
+        tab = [b for t, d, b in nodes() if t.lower() == "stations" or d.lower() == "stations"]
+        if tab:
+            tap(tab[-1]); time.sleep(3); break
+        time.sleep(1)
 wait("the station list shows stations", has_rows, 60)
 
 # tap the row (left of its heart) to play
