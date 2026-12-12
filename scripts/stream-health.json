@@ -168,7 +168,6 @@
     "latvian:latviesu-hiti-deju-hiti": 3,
     "luganda:foundation-of-truth-radio": 106,
     "malay:myfriends-station": 64,
-    "malayalam:air-kavaratti-lakshadweep": 1,
     "malayalam:greenradio": 106,
     "malayalam:keralafm": 106,
     "malayalam:mazhavilfm": 106,
@@ -2192,11 +2191,6 @@
     "since": "2026-12-11"
   },
   "https://radio.wavespb.com/live/f1fadabe736fb80d/f1fadabe736fb80d.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-11"
-  },
-  "https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-11"

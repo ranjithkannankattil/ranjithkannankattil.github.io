@@ -1529,8 +1529,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "zone-malayalam-radio",
@@ -1546,4 +1545,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T20:54Z";
+window.STATIONS_CHECKED = "2026-12-12T00:54Z";
