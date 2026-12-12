@@ -448,3 +448,15 @@ Everything above: star tab, soft pill, tour, several alarms, safety net, and the
   (.m3u8) links on renderers that can't play HLS, and "Only plays in …" stations may fail there; pick the station's
   plain MP3/AAC link first. Song names still come from the app's own ICY reading. Android 16+ may ask for a
   "devices on your local network" permission. Mock-up first, then build when he says.
+
+## Android TV — a tester's feedback (voice note, 12 Dec 2026)
+Plays fine on his TV; "clear, good quality", simple and uncomplicated. Three asks:
+- **Lighter colours on TV.** The always-dark TV look didn't suit him ("maybe personal"). He'd like a lighter theme:
+  orange-yellow with black, or blue with white. Plan: let the TV use the app's colour themes (light + dark), with a
+  TV Settings choice; keep text contrast high for viewing from a sofa.
+- **Back loses the place in the list.** Pick a station in Malayalam (he added Ahalya FM to favourites), press Back,
+  and the list starts again from the top, so he scrolls all the way down again. Plan: Back returns focus to the same
+  station and scroll position (remember the focused row/item per list).
+- **Equaliser on TV.** TVs feed home theatres (5.1, his 12-inch subwoofer), so presets such as Normal, Pop, Classical,
+  Bass boost would help; a simple preset menu is enough, sliders not needed. Plan: Android's Equalizer presets on the
+  player's audio session (the phone already has bass/mid/treble on the era knobs), shown in TV Settings and on the player.
