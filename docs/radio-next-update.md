@@ -1,6 +1,11 @@
 # Radio Velvet: plan for the next update
 
 ## Listeners' community (his yes, 9 Dec 2026: options 1 and 2; no open chat or comments)
+- **DONE 10 Dec 2026: WhatsApp Channel** https://whatsapp.com/channel/0029Vb9lJKUFsn0jlWhPSt3v (he can't look after a chat, so the Community he made first was
+  taken down from the app note and site the same day; its chat groups set to admins-only). In-app note `channel-2026-12-10`,
+  a box on the Radio page, and a "Follow on WhatsApp" button in the app's You/Info tab (next app release). Still to build:
+  a **Dedicate** button on the player that opens WhatsApp with "For you: <song> by <artist>, playing now on <station> + link",
+  sent to the listener's own chats (no group to run).
 - **Radio Velvet WhatsApp Channel** (he creates it; only he posts, listeners react): new stations, station of the week,
   festival specials. Once it exists: an in-app note (`radio-notes.json`) and a line in the app's Info + the Radio page
   pointing to it. Channel link is public, so it may go on the site (it's not his number).
@@ -18,6 +23,37 @@ The old figures still appear in: `index.html` ("5,000 stations", "70 languages")
 `radio-faq.json` ("70 languages"), `js/nav.js` ("70+ languages"), the app's Info text (`MainActivity.kt` "70+ languages")
 and the Google Play description (read it with the "Play store screenshots" workflow → read). Update them together, with
 one rounded figure (e.g. "6,500+ stations"), next time the website or the app is updated — not before he says.
+
+## Player fixes found by tracing the code (10 Dec 2026, his yes: next app update) — not yet tested in the app
+- **Removed stations can still play from an alarm.** The "never plays" check (`Removed.isRemoved`) is only in
+  `onAddMediaItems` (`PlaybackService.kt` ~752), which runs when the phone or Android Auto asks to play. An alarm plays
+  inside the service (`ring()` / `nextCandidate()` call `setMediaItem` directly), and `Removed.refresh()` (`Data.kt` ~265)
+  cleans Favourites, Recent and Simple but not saved alarms. Fix: filter with `Removed.isRemoved` in `itemOf()` (alarm
+  station + picked backup) and in `savedQueue()` (the restored queue may also skip the check — not confirmed).
+- **Data saver can't pick the lightest link for an alarm station.** `Alarm.stationJson()` (`Alarm.kt` ~93) saves no
+  bitrates, so `toItem()` can't reorder its streams. Fix: add `.put("br", JSONArray(st.br))` there and read it back in
+  `itemOf()`. (A restored queue also keeps the order from when it was first played, if Data saver is switched on later.)
+- **Tidy-up (optional):** a station is rebuilt by hand from its key in five places (Community.kt ~235, TvActivity.kt ~124,
+  PlaybackService.kt ~336 and ~438, Alarm), each losing bitrates, the TV tag, the "Only plays in…" note and the date added.
+  One shared helper (or always saving the full `toJson`) would end that.
+- Tests in `LogicTest`: an alarm for a removed station never plays it; an alarm station keeps its bitrates.
+
+## Welcome: choose more than one music language (his ask, 10 Dec 2026) — not built yet
+- Step 2 of the welcome ("Which language do you listen in?", `WelcomeFlow` in `Welcome.kt`) lets you tick **several**
+  station languages instead of one: big buttons become tick-able, "More languages ▾" adds to the ticks, and a Continue
+  button appears once at least one is ticked. Their current language is ticked already, so one tap keeps today's choice.
+- What the picks do: they become the **pinned languages** in the Stations row, in the order tapped; the first one is the
+  language the app opens on (Home's language picker and Stations). Simple mode shows stations from all of them.
+- Existing pins are kept (the picks are added in front), and they can still be changed later in the Languages sheet.
+- To decide with him: a limit (e.g. up to 5?), and whether Home's rows mix the languages or keep the first one. Mock-up first.
+- Tests: screen test for ticking two languages and Continue; LogicTest that the picks become pins in order.
+
+## Home: an "All" choice on the language chip (his ask, 10 Dec 2026) — not built yet
+- The language chip at the top right of Home gets an **All** option: Home's rows (Top this week, Most loved, Listening
+  now, New stations…) then show stations from every language instead of one. The choice is remembered.
+- **Two tiny chips** (his idea, 10 Dec 2026) next to the language chip: **Mine** = all of your preferred (picked /
+  pinned) languages together; **All** = every language worldwide. Malayalam "എന്റെ" / "എല്ലാം", Hindi "मेरी" / "सभी".
+  Optional small icon to tell them apart at a glance: ♡ or pin for Mine, globe for All. Mock-up first.
 
 ## Next update after 2.10.1 — his ideas, 5 Dec 2026 (mainly to help older listeners, who won't go into Settings)
 - **Choose the language on first launch**: a first screen on fresh installs AND, once, for everyone on the first launch after
