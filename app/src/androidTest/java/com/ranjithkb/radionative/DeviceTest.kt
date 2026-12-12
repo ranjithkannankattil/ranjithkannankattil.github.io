@@ -640,12 +640,13 @@ class DeviceTest {
         kotlinx.coroutines.runBlocking {
             Live.beat(ctx, key)
             var n = 0
-            for (i in 0 until 10) { n = Live.countsFresh()[key] ?: 0; if (n > 0) break; Thread.sleep(1500) }
+            // the Worker keeps its counts for 60 s, so a change can take over a minute to show
+            for (i in 0 until 60) { n = Live.countsFresh()[key] ?: 0; if (n > 0) break; Thread.sleep(1500) }
             log("listening now for the test station: $n")
             assertTrue("this phone counts as listening", n >= 1)
             Live.stop(ctx)
             var gone = false
-            for (i in 0 until 10) { gone = (Live.countsFresh()[key] ?: 0) == 0; if (gone) break; Thread.sleep(1500) }
+            for (i in 0 until 60) { gone = (Live.countsFresh()[key] ?: 0) == 0; if (gone) break; Thread.sleep(1500) }
             assertTrue("stopping takes it away", gone)
             assertTrue("a heart is saved", Hearts.setChecked(ctx, key, true))
             assertTrue("and taken back", Hearts.setChecked(ctx, key, false))

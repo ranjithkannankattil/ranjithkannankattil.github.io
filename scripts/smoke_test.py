@@ -72,8 +72,8 @@ sh("adb shell settings put system accelerometer_rotation 0; adb shell settings p
 sh(f"adb shell am start -W -n {PKG}/com.ranjithkb.radionative.MainActivity", check=True)
 time.sleep(8)
 
-# the one-time welcome (2.10.2): Next, then Start listening (Malayalam and the 1970s radio are already chosen)
-for label in ("next", "next", "next", "start listening"):
+# the one-time welcome: since 2.11 an English phone starts with no language ticked, so tap Malayalam before its Next
+for label in ("next", "malayalam", "next", "next", "start listening"):
     for _ in range(10):
         hit = [b for t, d, b in nodes() if t.lower() == label]
         if hit:
