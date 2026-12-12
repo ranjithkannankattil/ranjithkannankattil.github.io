@@ -550,7 +550,6 @@ class PlaybackService : MediaLibraryService() {
 
     /** "Artist - Song" from the stream: show it, and look up the cover. */
     private fun nowPlaying(raw: String) {
-        val i = player.currentMediaItemIndex
         val item = player.currentMediaItem ?: return
         val station = item.mediaMetadata.extras?.getString("station") ?: item.mediaMetadata.station?.toString() ?: ""
         val parts = raw.split(" - ", limit = 2).map { it.trim() }
@@ -567,7 +566,12 @@ class PlaybackService : MediaLibraryService() {
                 .setArtist(listOf(artist, station).filter { it.isNotBlank() }.joinToString(" · "))
                 // the song's cover when found, else the station's picture for the car
                 .setArtworkUri(art?.let(Uri::parse) ?: CarArt.uriFor(item.mediaId.removePrefix("st|"), station)).build()
-            player.replaceMediaItem(i, cur.buildUpon().setMediaMetadata(md).build())
+            // the index at the time of the song can be stale by the time the cover arrives (the station list was
+            // replaced meanwhile): crashed 2.10.4 for 3 listeners on 11 Dec 2026 (ArrayIndexOutOfBounds in Media3)
+            val now = player.currentMediaItemIndex
+            if (now < 0 || now >= player.mediaItemCount) return
+            try { player.replaceMediaItem(now, cur.buildUpon().setMediaMetadata(md).build()) }
+            catch (e: Exception) { PlayLog.note(this, "song info not updated: ${e.javaClass.simpleName}") }
         }
         // Android Auto showed the station picture and then the cover a moment later (a flicker on every song).
         // Wait up to 1.5 s for the cover and set the picture once; only if it's slow does the station picture go
