@@ -1525,7 +1525,7 @@ window.STATIONS = [
     "name": "AIR Akashvani Malayalam",
     "category": "air",
     "streams": [
-      "https://d3hrxqn1tritdh.cloudfront.net/6ff13de7ea9b53d7/6ff13de7ea9b53d7.m3u8"
+      "https://radio.wavespb.com/live/6ff13de7ea9b53d7/6ff13de7ea9b53d7.m3u8"
     ],
     "added": "2026-11-17"
   },

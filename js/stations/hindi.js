@@ -1170,17 +1170,6 @@ window.STATIONS = [
     ]
   },
   {
-    "id": "aakashvani",
-    "name": "Aakashvani",
-    "category": "music",
-    "streams": [
-      "https://audio-edge-fvq45.ams.d.radiomast.io/3ccc1156-fcf8-4ba7-9a0c-28e3a465e1ae?listening-from-radio-garden=1607152226837"
-    ],
-    "added": "2026-11-01",
-    "offline": true,
-    "hidden": true
-  },
-  {
     "id": "bollywood-2000-s-radio",
     "name": "Bollywood 2000's Radio",
     "category": "music",

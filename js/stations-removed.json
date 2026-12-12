@@ -1,19 +1,22 @@
 {
- "_about": "Stations taken off Radio Velvet on purpose (e.g. the broadcaster's request). Discovery and the stream checks never add them back ('neverAdd'); the app drops the station from favourites (from 2.10.4). Links listed under 'streams' are also refused by the app's player; he chose (11 Dec 2026) to let listeners add Radio Mango's link themselves with +, so its links moved to 'neverAdd'.",
- "stations": {
-  "malayalam:radiomango": {
-   "name": "Radio Mango",
-   "removed": "2026-12-07",
-   "why": "Radio Mango (Manorama) allows its feed only with written permission; paused until they give it.",
-   "neverAdd": [
-    "https://listen.openstream.co/4635/audio",
-    "https://ais-edge105-live365-dal02.cdnstream.com/a50671",
-    "https://ais-edge51-live365-dal02.cdnstream.com/a50671",
-    "https://eu10.fastcast4u.com/clubfmuae",
-    "https://listen.openstream.co/4626/audio",
-    "https://sp14.instainternet.com/8050/stream",
-    "https://stream.aiir.com/dbv0rxpwp6ytv"
-   ]
-  }
- }
+  "_about": "Stations taken off Radio Velvet on purpose (e.g. the broadcaster's request). Discovery and the stream checks never add them back ('neverAdd'); the app drops the station from favourites (from 2.10.4). Links listed under 'streams' are also refused by the app's player; he chose (11 Dec 2026) to let listeners add Radio Mango's link themselves with +, so its links moved to 'neverAdd'.",
+  "stations": {
+    "malayalam:radiomango": {
+      "name": "Radio Mango",
+      "removed": "2026-12-07",
+      "why": "Radio Mango (Manorama) allows its feed only with written permission; paused until they give it.",
+      "neverAdd": [
+        "https://listen.openstream.co/4635/audio",
+        "https://ais-edge105-live365-dal02.cdnstream.com/a50671",
+        "https://ais-edge51-live365-dal02.cdnstream.com/a50671",
+        "https://eu10.fastcast4u.com/clubfmuae",
+        "https://listen.openstream.co/4626/audio",
+        "https://sp14.instainternet.com/8050/stream",
+        "https://stream.aiir.com/dbv0rxpwp6ytv"
+      ]
+    }
+  },
+  "neverAdd": [
+    "https://audio-edge-fvq45.ams.d.radiomast.io/3ccc1156-fcf8-4ba7-9a0c-28e3a465e1ae?listening-from-radio-garden=1607152226837"
+  ]
 }
