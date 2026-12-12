@@ -1543,6 +1543,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "azevision-radio",
+    "name": "azevision Radio",
+    "category": "online",
+    "streams": [
+      "https://a5.asurahosting.com:8340/radio.mp3"
+    ],
+    "added": "2026-12-12"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-12T00:54Z";
