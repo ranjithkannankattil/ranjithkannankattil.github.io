@@ -1,0 +1,13 @@
+12-12 12:57:18.660  5206  5297 I TestRunner: started: t33_old_saved_list_opens_at_once(com.ranjithkb.radionative.DeviceTest)
+12-12 12:57:18.664  5206  5206 I MediaController: Init 3853b26 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 12:57:18.668  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:57:18.685  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2946, buffered position=21552, speed=0.0, updated=576162, actions=7339703, custom actions=[], active item id=0, error=null}
+12-12 12:57:18.685  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:57:20.826   892   892 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 12:57:21.652  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2946, buffered position=25752, speed=0.0, updated=579235, actions=7339703, custom actions=[], active item id=0, error=null}
+12-12 12:57:21.653  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:57:21.653  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2946, buffered position=25752, speed=0.0, updated=579235, actions=7339703, custom actions=[], active item id=0, error=null}
+12-12 12:57:21.653  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:57:21.681  5206  5206 I MediaController: Release 3853b26 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-12 12:57:21.681  5206  5206 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-12 12:57:21.685  5206  5297 I TestRunner: finished: t33_old_saved_list_opens_at_once(com.ranjithkb.radionative.DeviceTest)

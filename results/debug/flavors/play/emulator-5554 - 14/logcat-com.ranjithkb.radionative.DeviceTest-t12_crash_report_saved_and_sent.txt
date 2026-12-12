@@ -1,0 +1,59 @@
+12-12 12:52:21.236  5206  5297 I TestRunner: started: t12_crash_report_saved_and_sent(com.ranjithkb.radionative.DeviceTest)
+12-12 12:52:21.240  5206  5206 I MediaController: Init 2543c2 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 12:52:21.254   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:52:21.263   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:52:21.265   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:52:21.265   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:52:21.265   892   892 W ConstraintSet: id unknown icon
+12-12 12:52:21.265   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:52:21.265   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:52:21.265   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:52:21.265   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:52:21.265   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:52:21.266   892   892 W ConstraintSet: id unknown settings
+12-12 12:52:21.266   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:52:21.266   892   892 W ConstraintSet: id unknown cancel
+12-12 12:52:21.284   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:52:21.285   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:52:21.285   892   892 W ConstraintSet: id unknown icon
+12-12 12:52:21.285   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:52:21.285   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:52:21.285   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:52:21.286   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:52:21.286   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:52:21.286   892   892 W ConstraintSet: id unknown settings
+12-12 12:52:21.286   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:52:21.286   892   892 W ConstraintSet: id unknown cancel
+12-12 12:52:21.312  5206  5297 I VELVET-ALARM: crash: IllegalStateException: TEST crash from the automated device check — please delete · at com.ranjithkb.radionative.DeviceTest.t12_crash_report_saved_and_sent(DeviceTest.kt:426)
+12-12 12:52:21.322   336  7237 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-12 12:52:21.323   336  7238 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 12:52:21.323   336  7239 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 12:52:21.352   336  7239 I resolv  : res_nsend: used send_dg 176 terrno: 0
+12-12 12:52:21.353   336  7239 I resolv  : doQuery: rcode=0, ancount=8, return value=176
+12-12 12:52:21.358   336  7238 I resolv  : res_nsend: used send_dg 272 terrno: 0
+12-12 12:52:21.358   336  7238 I resolv  : doQuery: rcode=0, ancount=8, return value=272
+12-12 12:52:21.360  5206  5414 D TrafficStats: tagSocket(190) with statsTag=0xffffffff, statsUid=-1
+12-12 12:52:21.453   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:52:21.456   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:52:21.457   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:52:21.457   892   892 W ConstraintSet: id unknown icon
+12-12 12:52:21.457   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:52:21.458   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:52:21.458   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:52:21.458   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:52:21.459   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:52:21.459   892   892 W ConstraintSet: id unknown settings
+12-12 12:52:21.460   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:52:21.460   892   892 W ConstraintSet: id unknown cancel
+12-12 12:52:21.915   336  7240 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-12 12:52:21.915   336  7242 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 12:52:21.915   336  7241 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 12:52:21.942   336  7242 I resolv  : res_nsend: used send_dg 58 terrno: 0
+12-12 12:52:21.942   336  7242 I resolv  : doQuery: rcode=0, ancount=1, return value=58
+12-12 12:52:21.945   336  7241 I resolv  : res_nsend: used send_dg 70 terrno: 0
+12-12 12:52:21.945   336  7241 I resolv  : doQuery: rcode=0, ancount=1, return value=70
+12-12 12:52:21.947  5206  5414 D TrafficStats: tagSocket(173) with statsTag=0xffffffff, statsUid=-1
+12-12 12:52:22.486  5206  5206 I MediaController: Release 5bbf16a [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-12 12:52:22.823  5206  5206 I MediaController: Release 2543c2 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-12 12:52:22.824  5206  5206 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-12 12:52:22.827  5206  5297 I TestRunner: finished: t12_crash_report_saved_and_sent(com.ranjithkb.radionative.DeviceTest)

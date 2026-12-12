@@ -1,0 +1,26 @@
+12-12 12:56:56.758  5206  5297 I TestRunner: started: t31_car_favourites_follow_tiles_setting(com.ranjithkb.radionative.DeviceTest)
+12-12 12:56:56.761   892   892 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@effbf3c
+12-12 12:56:56.764  5206  5206 I MediaController: Init 387e83b [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 12:56:56.773   526  1660 W InputManager-JNI: Input channel object 'b08e106 Toast (client)' was disposed without first being removed with the input manager!
+12-12 12:56:56.979   526  1660 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10193 pid=0
+12-12 12:56:56.983   526  1660 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10193 => denied (3760 us)
+12-12 12:56:56.984   526  1660 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10193 pid=0
+12-12 12:56:56.985   526  1660 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10193 => denied (791 us)
+12-12 12:56:56.987  6450  6529 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-12 12:56:56.987  6450  6529 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-12 12:56:56.992   526  1660 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10193 pid=0
+12-12 12:56:56.993   526  1660 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10193 => denied (1180 us)
+12-12 12:56:57.026   526  1620 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-12 12:56:57.029  1174  2222 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=14, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@5fdad34
+12-12 12:56:57.036  1592  1592 I GsaVoiceInteractionSrv: Handling ACTION_START_HOTWORD
+12-12 12:56:57.039  1592  2331 I GsaVoiceInteractionSrv: disregardVoiceMatch: false
+12-12 12:56:57.041  3576  3576 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-12 12:56:57.042  1592  2331 I GsaVoiceInteractionSrv: Cannot start hotword, hotword has been explicitly disabled.
+12-12 12:56:57.047  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:56:57.048  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:56:57.048  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:56:57.048  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:56:57.048  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:56:57.196  5206  5206 I MediaController: Release 387e83b [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-12 12:56:57.196  5206  5206 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-12 12:56:57.233  5206  5297 I TestRunner: finished: t31_car_favourites_follow_tiles_setting(com.ranjithkb.radionative.DeviceTest)

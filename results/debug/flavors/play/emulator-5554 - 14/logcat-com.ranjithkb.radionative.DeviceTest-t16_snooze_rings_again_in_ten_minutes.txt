@@ -1,0 +1,1262 @@
+12-12 12:52:56.775  5206  5297 I TestRunner: started: t16_snooze_rings_again_in_ten_minutes(com.ranjithkb.radionative.DeviceTest)
+12-12 12:52:56.779  5206  5206 I MediaController: Init 53e34f2 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 12:52:56.782   892  1034 V WallpaperService: Setting wallpaper dimming: 0
+12-12 12:52:56.799   892   892 D Tonal   : Tonal Palette - index: 4. Main color: ff343e65
+12-12 12:52:56.799   892   892 D Tonal   : Colors: ff0b0c16, ff141627, ff1d2138, ff272d4c, ff343e65, ff41477e, ff4e5597, ff8184a4, ff898cc3, ff9e9ecd, ffb7b6d9, ffd9d7eb, ffefeef7
+12-12 12:52:56.799   892   892 D Tonal   : Gradients:
+12-12 12:52:56.799   892   892 D Tonal   : 	Normal GradientColors(ff343e65, ff343e65)
+12-12 12:52:56.799   892   892 D Tonal   : 	Dark GradientColors(ff272d4c, ff272d4c)
+12-12 12:52:56.799   892   892 D Tonal   : 	Extra dark: GradientColors(ff1d2138, ff1d2138)
+12-12 12:52:56.800  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:52:56.800  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:52:56.800  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:52:56.800  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:52:56.802  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:52:56.811   892   892 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-12 12:52:56.812   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:52:56.814  5206  5206 I VELVET-ALARM: fired 8
+12-12 12:52:56.821   892  1034 V WallpaperService: Setting wallpaper dimming: 0
+12-12 12:52:56.832   892   892 D Tonal   : Tonal Palette - index: 4. Main color: ff343e65
+12-12 12:52:56.832   892   892 D Tonal   : Colors: ff0b0c16, ff141627, ff1d2138, ff272d4c, ff343e65, ff41477e, ff4e5597, ff8184a4, ff898cc3, ff9e9ecd, ffb7b6d9, ffd9d7eb, ffefeef7
+12-12 12:52:56.833   892   892 D Tonal   : Gradients:
+12-12 12:52:56.833   892   892 D Tonal   : 	Normal GradientColors(ff343e65, ff343e65)
+12-12 12:52:56.833   892   892 D Tonal   : 	Dark GradientColors(ff272d4c, ff272d4c)
+12-12 12:52:56.833   892   892 D Tonal   : 	Extra dark: GradientColors(ff1d2138, ff1d2138)
+12-12 12:52:56.836  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:52:56.836  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:52:56.836  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:52:56.836  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:52:56.838  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:52:56.844   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:52:56.847   892   892 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-12 12:52:56.851   892  1034 V WallpaperService: Setting wallpaper dimming: 0
+12-12 12:52:56.858  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:52:56.858  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:52:56.859  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:52:56.859  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:52:56.863  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:52:56.863  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:52:56.863  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:52:56.863  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:52:56.864  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:52:56.865   892   892 D Tonal   : Tonal Palette - index: 4. Main color: ff343e65
+12-12 12:52:56.865   892   892 D Tonal   : Colors: ff0b0c16, ff141627, ff1d2138, ff272d4c, ff343e65, ff41477e, ff4e5597, ff8184a4, ff898cc3, ff9e9ecd, ffb7b6d9, ffd9d7eb, ffefeef7
+12-12 12:52:56.865   892   892 D Tonal   : Gradients:
+12-12 12:52:56.865   892   892 D Tonal   : 	Normal GradientColors(ff343e65, ff343e65)
+12-12 12:52:56.865   892   892 D Tonal   : 	Dark GradientColors(ff272d4c, ff272d4c)
+12-12 12:52:56.865   892   892 D Tonal   : 	Extra dark: GradientColors(ff1d2138, ff1d2138)
+12-12 12:52:56.868   892   947 E OpenGLRenderer: Unable to match the desired swap behavior.
+12-12 12:52:56.878  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=314460, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:52:56.878  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:52:56.878  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=314460, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:52:56.878  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:52:56.886   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:52:56.921  5206  5206 I VELVET-ALARM: ring 8: st|english-news:deadtest, 0 backups
+12-12 12:52:56.929  5206  5206 I VELVET-PLAY: player volume 0.60 · even volume on 0.0 dB
+12-12 12:52:56.953   892   892 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-12 12:52:56.957  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 12:52:56.957  5206  7319 D TrafficStats: tagSocket(156) with statsTag=0xffffffff, statsUid=-1
+12-12 12:52:56.958  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:52:56.960  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 12:52:56.961  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:52:56.964  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=314542, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:52:56.964  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:52:56.964  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=314542, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:52:56.964  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:52:56.969  5206  7319 D TrafficStats: tagSocket(156) with statsTag=0xffffffff, statsUid=-1
+12-12 12:52:56.973  5206  5206 I VELVET-PLAY: play by app
+12-12 12:52:56.977   526   613 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-12 12:52:56.981   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:52:56.988   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:52:56.990  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=314556, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:52:56.992   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:52:56.992  6450  6450 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-12 12:52:56.992  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:52:56.992  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=314556, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:52:56.992  6450  6450 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-12 12:52:56.992  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:52:56.993  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=314562, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:52:56.994  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 12:52:56.994   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:52:56.994   892   892 W ConstraintSet: id unknown icon
+12-12 12:52:56.994   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:52:56.995   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:52:56.995   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:52:56.995   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:52:56.995   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:52:56.995  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 12:52:56.995  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=314562, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:52:56.995   892   892 W ConstraintSet: id unknown settings
+12-12 12:52:56.995   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:52:56.996   892   892 W ConstraintSet: id unknown cancel
+12-12 12:52:56.996  6450  6450 D AvrcpTargetJni: sendMediaUpdateNative
+12-12 12:52:56.997  6450  6450 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-12 12:52:56.997  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=314562, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:52:56.998  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 12:52:56.998  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 12:52:56.998  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=314562, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:52:56.998  6450  6450 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-12 12:52:56.998  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 12:52:56.998  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 12:52:56.998  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 12:52:56.998  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-12 12:52:56.999  6450  6450 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-12 12:52:56.999  6450  6450 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-12 12:52:56.999  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 12:52:56.999  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 12:52:56.999  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 12:52:56.999  6450  6450 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-12 12:52:56.999  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 12:52:57.000  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 12:52:57.000  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 12:52:57.000  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 12:52:57.000  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 12:52:57.012   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:52:57.012   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:52:57.012   892   892 W ConstraintSet: id unknown icon
+12-12 12:52:57.013   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:52:57.013   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:52:57.013   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:52:57.013   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:52:57.013   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:52:57.013   892   892 W ConstraintSet: id unknown settings
+12-12 12:52:57.017   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:52:57.017   892   892 W ConstraintSet: id unknown cancel
+12-12 12:52:57.074  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:52:57.079  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:52:57.098  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:52:57.098  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:52:57.104  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:52:57.104  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:52:57.126  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 12:52:57.127  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:52:57.128  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 12:52:57.128  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:52:57.139   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:52:57.154   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:52:57.154   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:52:57.154   892   892 W ConstraintSet: id unknown icon
+12-12 12:52:57.154   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:52:57.155   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:52:57.155   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:52:57.155   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:52:57.155   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:52:57.155   892   892 W ConstraintSet: id unknown settings
+12-12 12:52:57.155   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:52:57.155   892   892 W ConstraintSet: id unknown cancel
+12-12 12:52:57.202   892   946 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 12:52:57.212   892   946 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 12:52:57.227   892   946 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 12:52:57.236   892   892 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-12 12:52:57.241   892   892 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-12 12:52:57.241   892   892 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-12 12:52:57.242   892   892 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-12 12:52:57.325   892   903 I ndroid.systemui: NativeAlloc concurrent copying GC freed 653479(19MB) AllocSpace objects, 19(924KB) LOS objects, 50% free, 20MB/40MB, paused 110us,40us total 111.205ms
+12-12 12:52:57.326  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:52:57.326  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:52:57.350  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:52:57.350  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:52:57.617   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:52:57.642   892   892 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@11d8c0
+12-12 12:52:57.643   892   892 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@c23f9f9
+12-12 12:52:57.649   892   892 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-12 12:52:57.649   892   892 D DLObserver: onDockEvent mDockState = 0
+12-12 12:52:57.650   892   892 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-12 12:52:57.650   892   892 D DLObserver: onDockEvent mDockState = 0
+12-12 12:52:57.654   892   892 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@1117d3e
+12-12 12:52:57.654   892   892 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@48f679f
+12-12 12:52:57.654   892   892 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@69bc0ec
+12-12 12:52:57.680   892   947 D EGL_emulation: app_time_stats: avg=126.46ms min=20.84ms max=250.54ms count=9
+12-12 12:52:57.690   892   892 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@9242f4a
+12-12 12:52:57.691   892   892 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-12 12:52:57.691   892   892 D DLObserver: onDockEvent mDockState = 0
+12-12 12:52:57.691   892   892 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-12 12:52:57.691   892   892 D DLObserver: onDockEvent mDockState = 0
+12-12 12:52:57.731   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:52:57.742   892   892 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-12 12:52:57.742   892   892 D DLObserver: onDockEvent mDockState = 0
+12-12 12:52:57.744   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:52:57.744   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:52:57.744   892   892 W ConstraintSet: id unknown icon
+12-12 12:52:57.744   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:52:57.744   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:52:57.744   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:52:57.744   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:52:57.744   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:52:57.744   892   892 W ConstraintSet: id unknown settings
+12-12 12:52:57.744   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:52:57.744   892   892 W ConstraintSet: id unknown cancel
+12-12 12:52:57.753   892   892 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-12 12:52:57.753   892   892 D DLObserver: onDockEvent mDockState = 0
+12-12 12:52:57.757   892   946 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-12 12:52:57.831   892   946 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-12 12:52:57.918   892   946 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-12 12:52:58.016  5206  7319 D TrafficStats: tagSocket(248) with statsTag=0xffffffff, statsUid=-1
+12-12 12:52:58.041   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:52:58.042   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:52:58.042   892   892 W ConstraintSet: id unknown icon
+12-12 12:52:58.042   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:52:58.042   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:52:58.042   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:52:58.042   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:52:58.043   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:52:58.043   892   892 W ConstraintSet: id unknown settings
+12-12 12:52:58.043   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:52:58.043   892   892 W ConstraintSet: id unknown cancel
+12-12 12:52:58.052   892   946 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-12 12:52:58.053   892   946 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-12 12:52:58.136   892   946 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-12 12:52:59.470  6859  7322 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 12:52:59.471  6859  7322 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 12:52:59.472  6859  7322 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 12:52:59.473  6859  7322 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 12:52:59.475  6859  7322 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 12:52:59.475  6859  7322 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 12:52:59.476  6859  7322 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 12:52:59.477  6859  7322 I NamespaceManager: Package rkpd name not found! Using module version.
+12-12 12:52:59.478  6859  7322 I NamespaceManager: Package android.companion name not found! Using module version.
+12-12 12:52:59.479  6859  7322 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-12 12:52:59.480  6859  7322 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-12 12:52:59.484  6859  7322 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-12 12:52:59.484  6859  7322 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-12 12:52:59.484  6859  7322 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-12 12:52:59.485  6859  7322 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-12 12:52:59.485  6859  7322 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-12 12:52:59.485  6859  7322 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-12 12:52:59.485  6859  7322 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-12 12:52:59.486  6859  7322 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-12 12:52:59.486  6859  7322 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-12 12:52:59.486  6859  7322 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-12 12:52:59.487  6863  7326 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-12 12:52:59.499  1580  1773 I MediaProvider: Changed PhotoPickerGetContentActivity component state to STATE_ENABLED ( 1 )
+12-12 12:52:59.503  1580  1773 I MediaProvider: Changed PhotoPickerUserSelectActivity component state to STATE_ENABLED ( 1 )
+12-12 12:52:59.505  1580  1773 I TranscodeHelper: Empty transcode compat stale
+12-12 12:52:59.510  1580  1773 I TranscodeHelper: Parsed 0 packages from resource
+12-12 12:52:59.512  1580  1773 I TranscodeHelper: Parsed 8 packages from device config
+12-12 12:52:59.513  1580  1773 I MediaApplication: PhotoPickerSettingsActivity is now disabled.
+12-12 12:52:59.517  6863  7326 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-12 12:52:59.529  6863  7326 I GmsDebugLogger: [73] 1801
+12-12 12:52:59.531  6863  7326 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-12 12:52:59.532  6863  7326 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-12 12:52:59.540  6863  7326 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-12 12:52:59.540  6863  7326 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-12 12:52:59.544   342  5595 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 3664384
+12-12 12:52:59.545  6863  7325 W Vision  : Request for optional module download of ocr failed. Request again.
+12-12 12:52:59.546  6863  7325 W Vision  : Would have logged:
+12-12 12:52:59.546  6863  7325 W Vision  : # dsae@37884fe7
+12-12 12:52:59.546  6863  7325 I Vision  : Schedule retrying download ocr at 317130 with backoff 80 seconds
+12-12 12:52:59.566  6859  7322 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-12 12:52:59.579  6859  7322 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-12 12:52:59.580  6859  7322 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-12 12:52:59.581  6859  7322 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 12:52:59.581  6859  7322 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-12 12:52:59.582  6859  7322 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-12 12:52:59.582  6859  7322 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-12 12:52:59.583  6859  7322 I NamespaceManager: Package 1 name not found! Using module version.
+12-12 12:52:59.583  6859  7322 I NamespaceManager: Package rkpd name not found! Using module version.
+12-12 12:52:59.583  6859  7322 I NamespaceManager: Package android.companion name not found! Using module version.
+12-12 12:52:59.583  6859  7322 I NamespaceManager: Package com.google.android.aicore name not found! Using module version.
+12-12 12:52:59.584  6859  7322 I NamespaceManager: Package com.google.android.apps.agentunderstander name not found! Using module version.
+12-12 12:52:59.584  6859  7322 I NamespaceManager: Package com.google.android.audioproxy name not found! Using module version.
+12-12 12:52:59.584  6859  7322 I NamespaceManager: Package com.google.android.apps.pixel.psi name not found! Using module version.
+12-12 12:52:59.584  6859  7322 I NamespaceManager: Package com.google.android.apps.safetycore name not found! Using module version.
+12-12 12:52:59.585  6859  7322 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-12 12:52:59.585  6859  7322 I NamespaceManager: Package com.google.android.profiling name not found! Using module version.
+12-12 12:52:59.585  6859  7322 I NamespaceManager: Package com.google.android.bt name not found! Using module version.
+12-12 12:52:59.585  6859  7322 I NamespaceManager: Package com.google.android.nfcservices name not found! Using module version.
+12-12 12:52:59.585  6859  7322 I NamespaceManager: Package com.google.android.webapp name not found! Using module version.
+12-12 12:52:59.585  6859  7322 I NamespaceManager: Package com.google.android.telephonycore name not found! Using module version.
+12-12 12:52:59.585  6859  7322 I NamespaceManager: Package com.google.android.uprobestats name not found! Using module version.
+12-12 12:52:59.652  1070  5805 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 1073; state: ENABLED
+12-12 12:52:59.858   135   135 I lowmemorykiller: lmkd data connection established
+12-12 12:52:59.883  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=317465, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:52:59.885  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:52:59.885  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=317465, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:52:59.885  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:52:59.893   135   135 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-12 12:52:59.893   135   135 I lowmemorykiller: Properties reinitilized
+12-12 12:52:59.893  7335  7335 I lowmemorykiller: lmkd updated properties successfully
+12-12 12:52:59.893   135   135 I lowmemorykiller: lmkd data connection dropped
+12-12 12:52:59.893   135   135 I lowmemorykiller: closing lmkd data connection
+12-12 12:52:59.896   526   526 W ServiceConnector.Impl: mayInterruptIfRunning not supported - ignoring
+12-12 12:52:59.897  1534  3312 I AiAiAutofill: Disconnected AiAiAugmentedAutofillService.
+12-12 12:52:59.897  1534  1534 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=false
+12-12 12:52:59.898  1534  3312 I AiAiAutofill: Connected AiAiAugmentedAutofillService.
+12-12 12:52:59.965  1534  1989 I AiAiNowPlaying: Now Playing config changed. Refreshing FA controller
+12-12 12:52:59.982  1534  1989 I ModelReloader: Cancelled all jobs.
+12-12 12:52:59.982  1534  1989 I AmbientMusicServiceMana: Unloading model 9f6ad62a-1f0b-11e7-87c5-40a8f03d3f15
+12-12 12:52:59.982  1534  1989 I SoundTriggerManagerComp: Unloading model 9f6ad62a-1f0b-11e7-87c5-40a8f03d3f15
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: oxe: java.lang.reflect.InvocationTargetException
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at oxf.c(PG:3)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at onp.v(PG:2)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at onp.e(PG:10)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at onn.a(PG:2)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at hdv.a(PG:55)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at jou.f(PG:3)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at jfz.e(Unknown Source:6)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at byg.a(PG:2)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at jed.run(PG:39)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at oek.execute(Unknown Source:0)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at jgo.onPropertiesChanged(PG:3)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at android.provider.DeviceConfig.lambda$handleChange$0(DeviceConfig.java:1466)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at android.provider.DeviceConfig$$ExternalSyntheticLambda0.run(Unknown Source:4)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:307)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at dgq.run(PG:67)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: Caused by: java.lang.reflect.InvocationTargetException
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at java.lang.reflect.Method.invoke(Native Method)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at oxf.c(PG:2)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	... 19 more
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: Caused by: java.lang.IllegalStateException: No underlying SoundTriggerModule available
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	at android.media.soundtrigger.SoundTriggerManager.deleteModel(SoundTriggerManager.java:264)
+12-12 12:52:59.984  1534  1989 E AmbientMusicServiceMana: 	... 21 more
+12-12 12:52:59.987  1534  2616 I AiAiEcho: Settings changed for uri: content://settings/secure/now_playing_enabled
+12-12 12:52:59.988  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:52:59.988  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:52:59.988  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:52:59.988  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:52:59.989  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:52:59.989  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:52:59.989  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:52:59.989  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:52:59.989  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:52:59.992  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:52:59.992   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:53:00.021  5206  7319 D TrafficStats: tagSocket(248) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:00.026   892   947 D EGL_emulation: app_time_stats: avg=260.04ms min=62.02ms max=1551.05ms count=10
+12-12 12:53:00.080  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:53:00.080  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:53:00.080  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:53:00.080  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:53:00.080  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:53:00.081   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:53:00.276  1534  2616 I AiAiEcho: Settings changed for uri: content://settings/secure/show_qr_code_scanner_setting
+12-12 12:53:00.277  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:53:00.277  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:53:00.277  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:53:00.277  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:53:00.277  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:53:00.281  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:53:00.281  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:53:00.281  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:53:00.283  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:53:00.285   892   892 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+12-12 12:53:00.286  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:53:00.303   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:53:00.310  6859  7322 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-12 12:53:00.357  5373  5933 I BugleRcsEngine: [80] bscf.run: delay time out, reset attempts 3 and process SIM event
+12-12 12:53:00.359  5373  5933 W BugleRcsEngine: [80] bscd.a: (Sim): process intent: android.intent.action.SIM_STATE_CHANGED
+12-12 12:53:00.385  5373  5933 I BugleRcsEngine: [80] bscd.o: (Sim): Processing an intent
+12-12 12:53:00.386  5373  5933 I BugleRcsEngine: [80] bscd.z: (Sim): SIM state LOADED
+12-12 12:53:00.426  4817  5369 I BugleRcsEngine: [68] bscf.run: delay time out, reset attempts 3 and process SIM event
+12-12 12:53:00.427  4817  5369 W BugleRcsEngine: [68] bscd.a: (Sim): process intent: android.intent.action.SIM_STATE_CHANGED
+12-12 12:53:00.432  5373  5933 I BugleRcsEngine: [80] bscd.z: (Sim): SIM changed: false. current id: redacted-pii:sim_id[chars:20,last3:897]; stored id: redacted-pii:sim_id[chars:20,last3:897]; isFiDevice: false; subId: 1; slotIndex: 0
+12-12 12:53:00.433  4817  5369 I BugleRcsEngine: [68] bscd.o: (Sim): Processing an intent
+12-12 12:53:00.434  4817  5369 I BugleRcsEngine: [68] bscd.z: (Sim): SIM state LOADED
+12-12 12:53:00.435  5373  5933 I BugleRcsEngine: [80] bscd.S: (Sim): Skipping writing to Msisdn because this is not main bugle process.
+12-12 12:53:00.437  5373  5933 I BugleRcsEngine: [80] bscd.z: (Sim): Updated SIM info: currentSimId: redacted-pii:sim_id[chars:20,last3:897]; imsi: redacted-pii:imsi[chars:15]; rawMsisdn: redacted-pii:phone_number[chars:12,last2:67]; formattedMsisdn: redacted-pii:phone_number[chars:0,last2:]; mccmnc: redacted-pii:sim_operator[chars:6]; gid1: redacted-pii:sim_gid[chars:0]; isFiDevice: false; subId: 1; slotIndex: 0
+12-12 12:53:00.438  5373  5933 I BugleRcsEngine: [80] bscd.I: (Sim): Broadcasting Intent { act=com.google.android.ims.SIM_LOADED (has extras) }
+12-12 12:53:00.439  4817  5369 I BugleRcsEngine: [68] bscd.z: (Sim): SIM changed: false. current id: redacted-pii:sim_id[chars:20,last3:897]; stored id: redacted-pii:sim_id[chars:20,last3:897]; isFiDevice: false; subId: 1; slotIndex: 0
+12-12 12:53:00.443  4817  5369 I BugleRcsEngine: [68] bscd.z: (Sim): Skipping writing subId because this is main bugle process.
+12-12 12:53:00.444  4817  5369 I BugleRcsEngine: [68] bscd.z: (Sim): Updated SIM info: currentSimId: redacted-pii:sim_id[chars:20,last3:897]; imsi: redacted-pii:imsi[chars:15]; rawMsisdn: redacted-pii:phone_number[chars:12,last2:67]; formattedMsisdn: redacted-pii:phone_number[chars:0,last2:]; mccmnc: redacted-pii:sim_operator[chars:6]; gid1: redacted-pii:sim_gid[chars:0]; isFiDevice: false; subId: 1; slotIndex: 0
+12-12 12:53:00.445  4817  5369 I BugleRcsEngine: [68] bscd.I: (Sim): Broadcasting Intent { act=com.google.android.ims.SIM_LOADED (has extras) }
+12-12 12:53:00.451  4817  4817 I Bugle   : SimChangeReceiver: action: com.google.android.ims.SIM_LOADED
+12-12 12:53:00.489  4817  4945 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityAsync, hint: NO_HINT
+12-12 12:53:00.491  4817  4945 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: updateAvailabilityAsync: scheduling updateRcsAvailability call, hint: NO_HINT, enableWelcomePopupWithoutGoogleTos: false, reshowSuccessPopup: false
+12-12 12:53:00.497  4817  4817 W BugleRcsEngine: [2] bpxk.i: Unable to send RCS extension log
+12-12 12:53:00.504  4817  6342 W BugleRcsEngine: [110] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-12 12:53:00.505  4817  6342 I BugleRcsEngine: [110] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.509  4817  6342 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-12 12:53:00.510  4817  6342 I BugleRcsEngine: [110] brox.b: Using config server URL from bqas
+12-12 12:53:00.513   892   892 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-12 12:53:00.526  4817  6342 I BugleRcsEngine: [110] brnl.h: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.528  4817  6342 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability subscription{id:1}, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-12 12:53:00.528  4817  6342 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: updateRcsAvailability, currentAvailability: 9, newAvailability: 10, hint: NO_HINT
+12-12 12:53:00.529  4817  7339 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailability is RCS is disabled due to SIM absent, simId hash = -8387881539458932146, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-12 12:53:00.532  4817  7339 I BugleRcsEngine: [116] brle.i: RcsProvisioningManager: Receive onRcsAvailabilityUpdate, SIM = redacted-pii:sim_id[chars:20,last3:897], availability = RcsAvailability{mAvailability=CARRIER_SETUP_PENDING (Carrier RCS is not set up)}
+12-12 12:53:00.535  4817  4923 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: onCsLibPhenotypeUpdated
+12-12 12:53:00.546   526   526 D BluetoothDeviceConfigChangeTracker: shouldRestartWhenPropertiesUpdated: INIT_gd_hal_snoop_logger_filtering='true',scan_timeout_millis='300000',location_denylist_name='',audio_policy_hf_enabled='true',INIT_gd_hal_snoop_logger_socket='true',location_denylist_advertising_data='⊈0016AAFE40/00FFFFFFF0,⊆0016AAFE/00FFFFFF,⊆00FF4C0002/00FFFFFFFF',le_audio_enabled_by_default='false',location_denylist_mac='',audio_policy_ag_enabled='true'
+12-12 12:53:00.546   526   526 D BluetoothDeviceConfigListener: All properties unchanged, skipping restart
+12-12 12:53:00.572  4817  4923 I BugleRcsProvisioning: RcsProvisioningTrigger: onCsLibPhenotypeUpdated, enableProvisioningTaskInBugle = true
+12-12 12:53:00.574  4817  4955 I BugleTransport: onRcsAvailabilityUpdate: kicking off updateActiveTransport for simId:redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.574   526   526 E DeviceConfig: Parsing int failed for location_mode
+12-12 12:53:00.574  4817  4923 I BugleRcsProvisioning: RcsProvisioningTrigger: updateRcsAvailability : hint = CSLIB_PHENOTYPE_UPDATE
+12-12 12:53:00.576  4817  7341 W BugleAction: Null config in BugleSharedPrefs
+12-12 12:53:00.576  4817  7341 W BugleAction: Failed to get msisdn from Bugle
+12-12 12:53:00.577  4817  4955 I BugleRcsEngine: [55] brku.a: RcsProvisioningManager: AvailabilityObserver.onUpdate : Notify RcsAvailabilityListener bbob@cbddfd9 onRcsAvailabilityUpdate, SIM = redacted-pii:sim_id[chars:20,last3:897], availability = 10
+12-12 12:53:00.577  4817  7340 I BugleTransport: isChatAvailable: RcsAvailability is CARRIER_SETUP_PENDING (Carrier RCS is not set up)
+12-12 12:53:00.578  4817  7341 W BugleAction: Failed to get msisdn from RcsProfileService
+12-12 12:53:00.580  4817  7341 W BugleAction: cksi: Jibe SDK Service not available. Is the Jibe SDK service running? Did you call connect() and wait for the notification before calling an API function?
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at cksa.b(PG:2)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at com.google.android.rcs.client.profile.RcsProfileService.g(PG:1)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at com.google.android.rcs.client.profile.RcsProfileService.getMsisdn(PG:3)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at awsw.aj(PG:17)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at awsw.z(PG:2)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at aule.k(PG:1)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at aulc.call(Unknown Source:2)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at cnsg.a(PG:1)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at cnpm.a(PG:3)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at ctfv.a(PG:1)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at ctet.run(PG:4)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at ctfx.run(PG:1)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at bxfd.run(PG:1)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at bxef.run(PG:2)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 12:53:00.580  4817  7341 W BugleAction: 	at bxfj.run(PG:5)
+12-12 12:53:00.581  4817  4923 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityAsync, hint: CSLIB_PHENOTYPE_UPDATE
+12-12 12:53:00.585  4817  4923 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: swapAvailabilityUpdater, provisioningTaskInBugle: true, activeRcsAvailabilityUpdater: awuh
+12-12 12:53:00.586  4817  7339 I BugleRcsEngine: [116] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.586  4817  4923 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: updateAvailabilityAsync: scheduling updateRcsAvailability call, hint: CSLIB_PHENOTYPE_UPDATE, enableWelcomePopupWithoutGoogleTos: false, reshowSuccessPopup: false
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: Bugle: SubscriptionMetadataUtils get: unexpected subId = -2, replacing with -1
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: cpwb: FULL
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at bdsy.h(PG:6)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at bdvp.a(PG:1)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at bgit.<init>(PG:1)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at bgiu.a(PG:1)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at awsw.ai(PG:3)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at awsw.aj(PG:25)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at awsw.z(PG:2)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at aule.k(PG:1)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at aulc.call(Unknown Source:2)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at cnsg.a(PG:1)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at cnpm.a(PG:3)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at ctfv.a(PG:1)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at ctet.run(PG:4)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at ctfx.run(PG:1)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at bxfd.run(PG:1)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at bxef.run(PG:2)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 12:53:00.587  4817  7341 W SubscriptionMetadataUti: 	at bxfj.run(PG:5)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: Bugle: SubscriptionMetadataUtils get: unexpected subId = -2, replacing with -1
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: cpwb: FULL
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at bdsy.h(PG:6)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at bgit.<init>(PG:2)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at bgiu.a(PG:1)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at awsw.ai(PG:3)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at awsw.aj(PG:25)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at awsw.z(PG:2)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at aule.k(PG:1)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at aulc.call(Unknown Source:2)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at cnsg.a(PG:1)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at cnpm.a(PG:3)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at ctfv.a(PG:1)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at ctet.run(PG:4)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at ctfx.run(PG:1)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at bxfd.run(PG:1)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at bxef.run(PG:2)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 12:53:00.588  4817  7341 W SubscriptionMetadataUti: 	at bxfj.run(PG:5)
+12-12 12:53:00.588  4817  4923 I BugleRcsProvisioning: scheduleProvisioning using legacy code path
+12-12 12:53:00.589  4817  4923 W BugleRcsEngine: [41] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-12 12:53:00.589  4817  4923 I BugleRcsProvisioning: RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-12 12:53:00.589  4817  7339 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : isPreviousDisabled = true, isCurrentDisabled = false, config[simId:redacted-pii:sim_id[chars:20,last3:897]] = [Type: 0, Version: 0, Validity: 0, Last updated: 0, Remaining validity: 0, Reconfiguration requested: false, Messaging technology: SIMPLE_IM, rcsVolteSingleRegistration: false], hasToken: false, isValidAndUpdated: false
+12-12 12:53:00.590  4817  4964 W BugleRcsEngine: [60] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-12 12:53:00.592  4817  4964 I BugleRcsEngine: [60] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.594  4817  4923 I BugleRcsEngine: [41] bptz.run: SystemBindingManager: SystemBinding enabled: true
+12-12 12:53:00.595   336  7343 I resolv  : GetAddrInfoHandler::run: {105 786537 105 983145 10132 0}
+12-12 12:53:00.595   336  7344 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 12:53:00.596  4817  4955 W BugleRcsEngine: [55] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.596   336  7345 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: Bugle: SubscriptionMetadataUtils get: unexpected subId = -2, replacing with -1
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: cpwb: FULL
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at bdsy.h(PG:6)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at awsw.ai(PG:18)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at awsw.aj(PG:25)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at awsw.z(PG:2)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at aule.k(PG:1)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at aulc.call(Unknown Source:2)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at cnsg.a(PG:1)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at cnpm.a(PG:3)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at ctfv.a(PG:1)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at ctet.run(PG:4)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at ctfx.run(PG:1)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at bxfd.run(PG:1)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at bxef.run(PG:2)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 12:53:00.596  4817  7341 W SubscriptionMetadataUti: 	at bxfj.run(PG:5)
+12-12 12:53:00.597  4817  7340 W BugleRcsEngine: [117] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-12 12:53:00.597  4817  7339 I BugleRcsProvisioning: RcsProvisioningTrigger: Schedule KEEP provision when trigger configuration not valid
+12-12 12:53:00.597  4817  7340 I BugleRcsEngine: [117] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.601  4817  7341 I Bugle   : SubscriptionUtilsAsOfLMR1: getActiveSubscriptionInfo(): empty sub info for subscription{id:-1}
+12-12 12:53:00.602  4817  7341 I Bugle   : SubscriptionUtilsAsOfLMR1: getActiveSubscriptionInfo(): empty sub info for subscription{id:-1}
+12-12 12:53:00.603  4817  7341 W Bugle   : SubscriptionUtilsAsOfLMR1: getSelfRawNumber: subInfo is null for subscription{id:-1}
+12-12 12:53:00.603  4817  7339 I BugleRcsProvisioning: scheduleProvisioning using legacy code path
+12-12 12:53:00.603  4817  4923 I BugleRcsEngine: [41] bpua.b: System Binding updated
+12-12 12:53:00.603  4817  6342 W BugleRcsEngine: [110] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.604  4817  7339 W BugleRcsEngine: [116] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-12 12:53:00.604  4817  7339 I BugleRcsProvisioning: RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-12 12:53:00.605  4817  7346 W BugleRcsEngine: [120] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-12 12:53:00.606  4817  7340 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-12 12:53:00.607  4817  7340 I BugleRcsEngine: [117] brox.b: Using config server URL from bqas
+12-12 12:53:00.607  4817  7340 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability subscription{id:1}, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-12 12:53:00.607  4817  7340 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: updateRcsAvailability, currentAvailability: 10, newAvailability: 10, hint: CSLIB_PHENOTYPE_UPDATE
+12-12 12:53:00.607  4817  7341 W BugleAction: No default number, returning empty msisdn
+12-12 12:53:00.608  4817  7346 I BugleRcsEngine: [120] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.609  4817  4955 I BugleTransport: updateActiveTransport: refreshing chat transport
+12-12 12:53:00.612  4817  4955 I BugleTransport: RCS Configuration is empty. Enabled transport is Dual Reg [CONTEXT ratelimit_period="5 SECONDS" ]
+12-12 12:53:00.614   526   543 D ConnectivityService: requestNetwork for uid/pid:10132/4817 activeRequest: null callbackRequest: 167 [NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-12 12:53:00.618   526   813 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-12 12:53:00.618   336  7344 I resolv  : res_nsend: used send_dg 279 terrno: 0
+12-12 12:53:00.618   336  7344 I resolv  : doQuery: rcode=0, ancount=8, return value=279
+12-12 12:53:00.618   526   813 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-12 12:53:00.619   526   813 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-12 12:53:00.619   526   813 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=168, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-12 12:53:00.620   526   822 D ConnectivityService: NetReassign [168 : null → 105] [c 1] [a 2] [i 3]
+12-12 12:53:00.622  4817  4955 I BugleTransport: refreshChatTransport: isChatAvailable: false, enabledTransport: 1, configuration: <empty>
+12-12 12:53:00.622  4817  4964 I BugleRcsEngine: [60] zzo.l: Scheduled provisioning task with 0 seconds delay, KEEP policy, trigger is CSLIB_PHENOTYPE_UPDATE, workerId is 35b3d0c4-5da5-4763-b5d5-b805f68cf1e1
+12-12 12:53:00.623  4817  7339 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailability is Carrier RCS is not set up, simId hash = -8387881539458932146, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-12 12:53:00.623  4817  7346 I BugleRcsEngine: [120] zzo.l: Scheduled provisioning task with 0 seconds delay, KEEP policy, trigger is UNDEFINED_TRIGGER_EVENT, workerId is d3eb6f36-dba0-47d1-b90e-7b116813b0e6
+12-12 12:53:00.625  4817  4964 I RcsClientLib: Connecting RcsEngineLifecycleService
+12-12 12:53:00.626  4817  4964 W RcsClientLib: No CS.apk RCS service found. Is RCS running in Bugle?
+12-12 12:53:00.627   336  7345 I resolv  : res_nsend: used send_dg 183 terrno: 0
+12-12 12:53:00.627   336  7345 I resolv  : doQuery: rcode=0, ancount=8, return value=183
+12-12 12:53:00.637  4817  4964 I RcsClientLib: shouldUseCarrierServicesJibeService: false, CarrierServices rcs service found: false
+12-12 12:53:00.643  4817  7346 I RcsClientLib: com.google.android.rcs.client.lifecycle.RcsEngineLifecycleService connected
+12-12 12:53:00.643  4817  4945 D MddListenableWorkerFactory: createWorker for class: com.google.android.apps.messaging.rcsprovisioning.RcsProvisioningListenableWorker
+12-12 12:53:00.645  5373  5941 I BugleRcsEngine: [82] RcsEngineImpl.triggerStopRcsStack: RcsEngineImpl[DUAL_REG]:[9bd8496b-6cb9]: triggerStopRcsStack for msisdn:redacted-pii:phone_number[chars:0,last2:]
+12-12 12:53:00.671  4817  4817 I BugleRcsWorker: [seqId=0][workId=35b3d0c4-5da5-4763-b5d5-b805f68cf1e1] RCS provisioning task has started
+12-12 12:53:00.674  5373  5934 I BugleRcsEngine: [81] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[9bd8496b-6cb9]>Handler: handleMessage processing message:[STOP_RCS_STACK] with [non-null]:RcsEngineImpl reference
+12-12 12:53:00.675  5373  5934 I BugleRcsEngine: [81] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[9bd8496b-6cb9]>Handler: RCS engine STOP RCS stack
+12-12 12:53:00.675  5373  5934 W BugleRcsEngine: [81] RcsEngineImpl.e: RcsEngineImpl[DUAL_REG]:[9bd8496b-6cb9]: imsModule is null, shutdown not required
+12-12 12:53:00.675  5373  5934 I BugleRcsEngine: [81] RcsEngineImpl.stopRcsStackInternal: RcsEngineImpl[DUAL_REG]:[9bd8496b-6cb9]: skipping imsModule.stop
+12-12 12:53:00.676  5373  5934 I BugleRcsEngine: [81] brqh.handleMessage: RcsEngineImpl[DUAL_REG]:[9bd8496b-6cb9]>Handler: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference
+12-12 12:53:00.676  4817  4967 I RcsClientLib: Disconnecting RcsEngineLifecycleService
+12-12 12:53:00.678  5373  5934 I BugleRcsEngine: [81] brnl.h: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.682  4817  7346 I BugleRcsWorker: [seqId=0][workId=35b3d0c4-5da5-4763-b5d5-b805f68cf1e1] Starting StateMachine, trigger is CSLIB_PHENOTYPE_UPDATE
+12-12 12:53:00.682  4817  7346 I BugleRcsEngine: [120] brfq.d: (PEv2-SM-Bugle-238675749): start PEv2, trigger is CSLIB_PHENOTYPE_UPDATE, workerId is 35b3d0c4-5da5-4763-b5d5-b805f68cf1e1 [null]
+12-12 12:53:00.683  4817  7346 I BugleRcsEngine: [120] broo.g: Created new RcsProvisioningProtoDataStorage for sim redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.684  4817  7346 I BugleRcsEngine: [120] brnl.h: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.685  4817  7346 I BugleRcsEngine: [120] brfq.d: (PEv2-SM-Bugle-238675749): start [null]
+12-12 12:53:00.685  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Enter EnabledState [null]
+12-12 12:53:00.687  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.689  4817  7347 I BugleRcsEngine: [121] brds.c: Sending ProvisioningEvent to Bugle [Send Provisioning Session ID (18)], redacted-pii:[chars:97]
+12-12 12:53:00.690  4817  7347 I BugleRcsEngine: [121] bsgz.b: EngineBroadcaster: Broadcasting provisioning intent com.google.android.ims.provisioning.engine.provisioningEventAction to Bugle with extras redacted-pii:[chars:255] from source PROVISIONING_EVENT
+12-12 12:53:00.697  4817  4964 I BugleRcsProvisioning: RcsProvisioningEventReceiver: Received ProvisioningEvent: Send Provisioning Session ID
+12-12 12:53:00.698  4817  4967 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.receiver.RcsProvisioningEventReceiver@1f89552
+12-12 12:53:00.700  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Start a new provisioning session [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.702  4817  7347 I BugleRcsEngine: [121] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.703  4817  7347 I BugleRcsEngine: [121] brjv.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-12 12:53:00.703  4817  7347 I BugleRcsEngine: [121] brnl.C: Bugle is default SMS app: true
+12-12 12:53:00.704  4817  7347 I BugleRcsEngine: [121] brjv.b: Bugle has minimum required RCS permissions: true
+12-12 12:53:00.705  4817  7347 I BugleRcsEngine: [121] brnl.B: Rcs is enabled from user settings: true
+12-12 12:53:00.705  4817  7347 I BugleRcsEngine: [121] brox.b: Using config server URL from bqas
+12-12 12:53:00.706  4817  7347 I BugleRcsEngine: [121] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.707  4817  7347 I BugleRcsEngine: [121] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.708  4817  7347 I BugleRcsEngine: [121] brjv.b: Config state is not ACCEPTED, provisioning still in progress
+12-12 12:53:00.708  4817  7347 I BugleRcsEngine: [121] brjv.b: RcsAvailabilityManager: Updating Rcs Availability to CARRIER_SETUP_PENDING (Carrier RCS is not set up), sim id changed: true
+12-12 12:53:00.709  4817  7347 I BugleRcsEngine: [121] brox.b: Using config server URL from bqas
+12-12 12:53:00.710  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.710  4817  7347 I BugleRcsEngine: [121] brds.c: Sending ProvisioningEvent to Bugle [Availability updated (12)], redacted-pii:[chars:145]
+12-12 12:53:00.711  4817  7347 I BugleRcsEngine: [121] bsgz.b: EngineBroadcaster: Broadcasting provisioning intent com.google.android.ims.provisioning.engine.provisioningEventAction to Bugle with extras redacted-pii:[chars:303] from source PROVISIONING_EVENT
+12-12 12:53:00.712  4817  7347 I BugleRcsEngine: [121] brjv.b: Sending ProvisioningEvent Internal [Availability updated (12)], redacted-pii:[chars:145]
+12-12 12:53:00.713  4817  7346 I BugleRcsProvisioning: RcsProvisioningEventReceiver: Received ProvisioningEvent: Availability updated
+12-12 12:53:00.714  4817  7346 I BugleRcsProvisioning: RcsProvisioningEventReceiver: Bugle receives rcs availability update to: 10
+12-12 12:53:00.716  5373  5434 W BugleRcsEngine: [52] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.721  5373  5434 I BugleRcsEngine: [52] brga.s: ProvisioningEngineManager: onCsLibPhenotypeUpdated, provisioningTaskInBugleEnabled = true, currentProvisioningStrategy = brka
+12-12 12:53:00.721  5373  5434 I BugleRcsEngine: [52] brga.s: ProvisioningEngineManager: onCsLibPhenotypeUpdated, provisioningTaskInBugleEnabled = true, currentProvisioningStrategy = brka
+12-12 12:53:00.722  5373  5434 I BugleRcsEngine: [52] brga.s: ProvisioningEngineManager: onCsLibPhenotypeUpdated, provisioningTaskInBugleEnabled = true, currentProvisioningStrategy = brka
+12-12 12:53:00.723  4817  7347 I BugleRcsEngine: [121] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.724  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): transitionViaMessage, srcState=EnabledState, destState = CheckPreconditionsState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.725  4817  7347 I BugleRcsEngine: [121] brds.c: Sending ProvisioningEvent to Bugle [Update provisioning status (11)], redacted-pii:[chars:85]
+12-12 12:53:00.725  4817  7347 I BugleRcsEngine: [121] bsgz.b: EngineBroadcaster: Broadcasting provisioning intent com.google.android.ims.provisioning.engine.provisioningEventAction to Bugle with extras redacted-pii:[chars:243] from source PROVISIONING_EVENT
+12-12 12:53:00.726  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): EnabledState: Transition to check preconditions [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.726  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): transitionTo: destState=CheckPreconditionsState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.727  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): onTransitionRequested EnabledState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.727  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Enter CheckPreconditionsState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.730  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.731  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Battery optimization is not required. [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.732  4817  7347 I BugleRcsEngine: [121] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.732  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): transitionViaMessage, srcState=CheckPreconditionsState, destState = ReadyState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.732  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): CheckPreconditionsState: Transition to ready [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.732  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): transitionTo: destState=ReadyState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.733  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): onTransitionRequested CheckPreconditionsState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.733  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Exit CheckPreconditionsState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.733  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Exit EnabledState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.734  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.734  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Enter InProgressState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.736  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.737  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Enter ReadyState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.738  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.740  4817  4817 W BugleRcsEngine: [2] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-12 12:53:00.740  4817  7347 I BugleRcsEngine: [121] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.741  4817  4817 I BugleRcsEngine: [2] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.742  4817  4817 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-12 12:53:00.742  4817  4817 I BugleRcsEngine: [2] brox.b: Using config server URL from bqas
+12-12 12:53:00.742  4817  4817 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability subscription{id:1}, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-12 12:53:00.742  4817  4817 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: updateRcsAvailability, currentAvailability: 10, newAvailability: 10, hint: NO_HINT
+12-12 12:53:00.743  4817  4967 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.receiver.RcsProvisioningEventReceiver@4b8655f
+12-12 12:53:00.745  4817  7341 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailability is Carrier RCS is not set up, simId hash = -8387881539458932146, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-12 12:53:00.747  4817  7339 I BugleRcsProvisioning: RcsProvisioningEventReceiver: Received ProvisioningEvent: Update provisioning status
+12-12 12:53:00.749  4817  4952 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.receiver.RcsProvisioningEventReceiver@d33a157
+12-12 12:53:00.750  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): transitionViaMessage, srcState=ReadyState, destState = RequestWithImsiState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.750  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): ReadyState: Transition to request with imsi [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.751  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): transitionTo: destState=RequestWithImsiState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.751  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): onTransitionRequested ReadyState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.751  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Exit ReadyState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.752  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.752  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Enter RequestWithImsiState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.754  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.754  4817  7347 I BugleRcsEngine: [121] brnl.A: ProvisioningConsent from user settings: false
+12-12 12:53:00.755  4817  4923 W BugleRcsEngine: [41] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.756  4817  7347 I BugleRcsEngine: [121] brox.b: Using config server URL from bqas
+12-12 12:53:00.757  4817  7347 I BugleRcsEngine: [121] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.758  4817  7347 I BugleRcsEngine: [121] brnl.A: ProvisioningConsent from user settings: false
+12-12 12:53:00.759  4817  7347 I BugleRcsEngine: [121] brnl.A: ProvisioningConsent from user settings: false
+12-12 12:53:00.762  4817  7347 I BugleRcsEngine: [121] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.763  4817  7347 W BugleRcsEngine: [121] brfq.e: (PEv2-SM-Bugle-238675749): Could not retrieve MSISDN from configuration. Configuration is empty. [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.763  4817  7347 W BugleRcsEngine: [121] brfq.e: (PEv2-SM-Bugle-238675749): Skipping adding Tachyon identity key to request. Null/empty RCS msisdn from configuration for sim ID: 89860318640220133897. [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.763  4817  7347 I BugleRcsEngine: [121] brnl.A: ProvisioningConsent from user settings: false
+12-12 12:53:00.765  4817  4923 W BugleRcsEngine: [41] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.773  4817  4923 W BugleRcsEngine: [41] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.816   892   892 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 12:53:00.838   336  7354 I resolv  : GetAddrInfoHandler::run: {105 786537 105 983145 10128 0}
+12-12 12:53:00.839  4240  5073 D TrafficStats: tagSocket(81) with statsTag=0x1809, statsUid=-1
+12-12 12:53:00.849  4240  5073 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-12 12:53:00.849  4240  5073 W libc    : Access denied finding property "service.adb.tls.port"
+12-12 12:53:00.845  4240  4240 W binder:4240_5: type=1400 audit(0.0:201): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 12:53:00.849  4240  4240 W binder:4240_5: type=1400 audit(0.0:202): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 12:53:00.861  4817  7347 E BugleRcsEngine: [121] brfg.a: DroidGuardLogger: Could not create DroidGuard token creation event
+12-12 12:53:00.862  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): RequestWithImsiState: event Send config request [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.862  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): InProgressState: event Send config request [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:00.863  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.864  4817  7355 W BugleRcsEngine: [123] bpxc.w: Unable to send diagnostic log
+12-12 12:53:00.865   336  7356 I resolv  : GetAddrInfoHandler::run: {105 786537 105 983145 10132 0}
+12-12 12:53:00.866   336  7357 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 12:53:00.866   336  7358 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 12:53:00.899   336  7358 I resolv  : res_nsend: used send_dg 64 terrno: 0
+12-12 12:53:00.900   336  7357 I resolv  : res_nsend: used send_dg 76 terrno: 0
+12-12 12:53:00.900   336  7357 I resolv  : doQuery: rcode=0, ancount=1, return value=76
+12-12 12:53:00.900   336  7358 I resolv  : doQuery: rcode=0, ancount=1, return value=64
+12-12 12:53:00.902  4817  7355 D TrafficStats: tagSocket(122) with statsTag=0x12d1, statsUid=-1
+12-12 12:53:00.910  4817  5516 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@48d2ed4
+12-12 12:53:00.923  4817  7341 I BugleRcsProvisioning: RcsProvisioningTrigger: onMobileConfigurationUpdated
+12-12 12:53:00.924  4817  7341 I BugleRcsProvisioning: RcsProvisioningTrigger: updateRcsAvailability : hint = MOBILE_CONFIGURATION_UPDATE
+12-12 12:53:00.925  4817  7341 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityAsync, hint: MOBILE_CONFIGURATION_UPDATE
+12-12 12:53:00.925  4817  7341 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: updateAvailabilityAsync: scheduling updateRcsAvailability call, hint: MOBILE_CONFIGURATION_UPDATE, enableWelcomePopupWithoutGoogleTos: false, reshowSuccessPopup: false
+12-12 12:53:00.927  4817  4955 W BugleRcsEngine: [55] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-12 12:53:00.928  4817  4955 I BugleRcsEngine: [55] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.929  4817  7341 I BugleRcsProvisioning: scheduleProvisioning using legacy code path
+12-12 12:53:00.930  4817  4955 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-12 12:53:00.930  4817  4955 I BugleRcsEngine: [55] brox.b: Using config server URL from bqas
+12-12 12:53:00.931  4817  4955 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability subscription{id:1}, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-12 12:53:00.931  4817  4955 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: updateRcsAvailability, currentAvailability: 10, newAvailability: 10, hint: MOBILE_CONFIGURATION_UPDATE
+12-12 12:53:00.932  4817  7339 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailability is Carrier RCS is not set up, simId hash = -8387881539458932146, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-12 12:53:00.932  4817  4945 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=51c9fba4-ac4f-49a8-947e-794f839c9672, tags={ com.google.android.libraries.communications.mobileconfiguration.sync.SyncWorker, SYNC } ]
+12-12 12:53:00.933  4817  7341 W BugleRcsEngine: [118] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-12 12:53:00.934  4817  7341 I BugleRcsProvisioning: RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-12 12:53:00.935  4817  4945 I WM-WorkerWrapper: Setting status to enqueued for 83367a7d-123b-4f0b-9b26-fec072a56a7c
+12-12 12:53:00.936  4817  4967 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.mobileconfiguration.receiver.BugleMobileConfigurationBroadcastReceiver@6c918e9
+12-12 12:53:00.939  4817  4955 W BugleRcsEngine: [55] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-12 12:53:00.942  4817  4955 I BugleRcsEngine: [55] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:00.943  4817  4955 I BugleRcsEngine: [55] zzo.l: Scheduled provisioning task with 0 seconds delay, KEEP policy, trigger is MOBILE_CONFIGURATION_UPDATE, workerId is caaf87b7-6858-4089-ba88-9a6419dc7922
+12-12 12:53:01.433   474  7315 D BufferPoolAccessor2.0: bufferpool2 0x7fa8de45da98 : 0(0 size) total buffers - 0(0 size) used buffers - 39/47 (recycle/alloc) - 8/92 (fetch/transfer)
+12-12 12:53:01.434   474  7315 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-12 12:53:01.434   479   894 D BufferPoolAccessor2.0: bufferpool2 0x77e743144ce8 : 0(0 size) total buffers - 0(0 size) used buffers - 41/44 (recycle/alloc) - 3/43 (fetch/transfer)
+12-12 12:53:01.434   479   894 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-12 12:53:01.500  4817  7355 W BugleRcsEngine: [123] bpxc.w: Unable to send diagnostic log
+12-12 12:53:01.500  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): RequestWithImsiState: event HTTP Response [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.502  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): InProgressState: event HTTP Response [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.502  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:01.503  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): RequestWithImsiState: event HTTP 503 (Unavailable) [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.503  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): InProgressState: event HTTP 503 (Unavailable) [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.503  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Connection unavailable. Retry in 3083 seconds [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.503  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): transitionTo: destState=ReplayRequestState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.504  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): onTransitionRequested RequestWithImsiState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.504  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Exit RequestWithImsiState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.504  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:01.504  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Exit InProgressState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.505  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:01.505  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Enter ReplayRequestState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.507  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:01.507  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): ReplayRequestState: event Retry after [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.507  4817  4924 W BugleRcsEngine: [42] bpxc.w: Unable to send diagnostic log
+12-12 12:53:01.509  4817  7347 I BugleRcsWorker: [seqId=0][workId=35b3d0c4-5da5-4763-b5d5-b805f68cf1e1] Provisioning Engine entered ReplayRequestState, request will be re-attempted in 3083
+12-12 12:53:01.510  4817  4945 W BugleRcsEngine: [48] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-12 12:53:01.510  4817  7347 I BugleRcsWorker: [seqId=0][workId=35b3d0c4-5da5-4763-b5d5-b805f68cf1e1] finish provisioning task with result Success {mOutputData=Data {}}
+12-12 12:53:01.510  4817  7347 I BugleRcsWorker: [seqId=0][workId=35b3d0c4-5da5-4763-b5d5-b805f68cf1e1] RCS provisioning task has finished with result Success {mOutputData=Data {}}
+12-12 12:53:01.512  4817  7341 I BugleRcsEngine: [118] brfq.d: (PEv2-SM-Bugle-238675749): quit [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.512  4817  7339 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=54251b7a-edd1-4d17-b56d-955235c37bd3, tags={ com.google.android.apps.messaging.rcsprovisioning.RcsProvisioningListenableWorker, provisioning } ]
+12-12 12:53:01.513  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): transitionTo: destState=bqjk [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.513  4817  7347 I BugleRcsEngine: [121] brfq.d: (PEv2-SM-Bugle-238675749): Exit ReplayRequestState [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.514  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:01.514  4817  7347 W BugleRcsEngine: [121] brfq.e: (PEv2-SM-Bugle-238675749): onQuitting [4dcdb213-20d2-47b8-9f0f-877919952d85]
+12-12 12:53:01.514  4817  7347 I BugleRcsEngine: [121] brjv.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-12 12:53:01.515  4817  4945 I BugleRcsEngine: [48] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:01.516  4817  7347 I BugleRcsEngine: [121] brnl.C: Bugle is default SMS app: true
+12-12 12:53:01.516  4817  7347 I BugleRcsEngine: [121] brjv.b: Bugle has minimum required RCS permissions: true
+12-12 12:53:01.516  4817  7347 I BugleRcsEngine: [121] brnl.B: Rcs is enabled from user settings: true
+12-12 12:53:01.517  4817  7347 I BugleRcsEngine: [121] brox.b: Using config server URL from bqas
+12-12 12:53:01.517  4817  7347 I BugleRcsEngine: [121] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:01.518  4817  7347 I BugleRcsEngine: [121] brnl.e: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897]
+12-12 12:53:01.527  4817  7347 I BugleRcsEngine: [121] brjv.b: Config state is not ACCEPTED, provisioning still in progress
+12-12 12:53:01.528  4817  7347 I BugleRcsEngine: [121] brjv.b: RcsAvailabilityManager: Rcs Availability still CARRIER_SETUP_PENDING (Carrier RCS is not set up)
+12-12 12:53:01.528  4817  4945 I BugleRcsEngine: [48] zzo.l: Scheduled provisioning task with 3083 seconds delay, APPEND policy, trigger is STATE_MACHINE_REPLAY, workerId is 711fa894-b6d9-42bc-943b-8a88fa436a7e
+12-12 12:53:01.529  4817  7347 W BugleRcsEngine: [121] bpxc.w: Unable to send diagnostic log
+12-12 12:53:02.887  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=320470, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:02.887  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:02.887  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=320470, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:02.887  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:02.937   892   892 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-12 12:53:02.960   892   947 D EGL_emulation: app_time_stats: avg=977.69ms min=71.30ms max=2658.97ms count=3
+12-12 12:53:02.987   892   947 D EGL_emulation: app_time_stats: avg=2653.79ms min=233.89ms max=5073.68ms count=2
+12-12 12:53:03.012   892   892 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-12 12:53:03.066  5206  7319 D TrafficStats: tagSocket(248) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:03.073   892   946 D ControlsListingControllerImpl: Unsubscribing callback
+12-12 12:53:03.075   892   892 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@11d8c0
+12-12 12:53:03.076   892   892 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@c23f9f9
+12-12 12:53:03.076   892   946 D ControlsListingControllerImpl: Unsubscribing callback
+12-12 12:53:03.076   892   892 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@1117d3e
+12-12 12:53:03.080   892   892 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@48f679f
+12-12 12:53:03.081   892   892 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@69bc0ec
+12-12 12:53:03.082   892   892 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@9242f4a
+12-12 12:53:03.082   892   946 D ControlsListingControllerImpl: Unsubscribing callback
+12-12 12:53:03.517   892   892 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-12 12:53:05.735   336   363 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.11ms>
+12-12 12:53:05.735   336   363 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.02ms>
+12-12 12:53:05.736   336   363 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.03ms>
+12-12 12:53:05.736   336   363 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.03ms>
+12-12 12:53:05.889  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=323472, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:05.889  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:05.890  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=323472, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:05.890  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:06.968  5206  5206 I VELVET-ALARM: 10 s: not on air yet (connecting)
+12-12 12:53:07.073  5206  7319 D TrafficStats: tagSocket(248) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:08.891  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=326474, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:08.892  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:08.892  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=326474, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:08.893  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:09.526   892   892 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-12 12:53:10.817   892   892 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 12:53:11.894  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=329477, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:11.894  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:11.895  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=329477, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:11.896  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:12.077  5206  7319 D TrafficStats: tagSocket(248) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:14.896  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=332479, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:14.896  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:14.897  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=332479, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:14.897  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:16.999  5206  5206 I VELVET-ALARM: 20 s: not on air yet (connecting)
+12-12 12:53:17.006  1580  3596 D MediaProvider: Filtering owner package names took 1 ms
+12-12 12:53:17.008  1580  3596 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/alarms/Alarm_Classic.ogg)
+12-12 12:53:17.009  1580  3596 I MediaProvider: Open with lower FS for /product/media/audio/alarms/Alarm_Classic.ogg. Uid: 10192
+12-12 12:53:17.011   474   474 D NuPlayerDriver: NuPlayerDriver(0x7faace458c50) created, clientPid(5206)
+12-12 12:53:17.012   137   137 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-12 12:53:17.012   474   474 D MediaPlayerService: OMX service is not available
+12-12 12:53:17.016   474  7367 D GenericSource: FileSource remote
+12-12 12:53:17.019  5206  5206 D Ringtone: Successfully created local player
+12-12 12:53:17.019   474   474 D NuPlayerDriver: reset(0x7faace458c50) at state 4
+12-12 12:53:17.020   474  7366 D NuPlayerDriver: notifyResetComplete(0x7faace458c50)
+12-12 12:53:17.020   474   474 D NuPlayerDriver: reset(0x7faace458c50) at state 0
+12-12 12:53:17.021  5206  5206 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-12 12:53:17.021  5206  5206 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-12 12:53:17.021  5206  5206 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-12 12:53:17.021  5206  5206 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-12 12:53:17.025  1580  3596 D MediaProvider: Filtering owner package names took 0 ms
+12-12 12:53:17.026  1580  3596 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/alarms/Alarm_Classic.ogg)
+12-12 12:53:17.027  1580  3596 I MediaProvider: Open with lower FS for /product/media/audio/alarms/Alarm_Classic.ogg. Uid: 10192
+12-12 12:53:17.029   474   474 D NuPlayerDriver: NuPlayerDriver(0x7faace458710) created, clientPid(5206)
+12-12 12:53:17.029   137   137 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-12 12:53:17.030   474   474 D MediaPlayerService: OMX service is not available
+12-12 12:53:17.032   474  7371 D GenericSource: FileSource remote
+12-12 12:53:17.035  5206  5206 D Ringtone: Successfully created local player
+12-12 12:53:17.036   526   655 D FlashNotifController: alarm state changed: true
+12-12 12:53:17.037   526   655 D FlashNotifController: requestStartFlashNotification
+12-12 12:53:17.037   526   655 I FlashNotifController: startFlashNotification: type=2, tag=alarm
+12-12 12:53:17.037   526   655 D FlashNotifController: Flash notification is disabled
+12-12 12:53:17.038   474  7370 I GenericSource: start
+12-12 12:53:17.041   474  7375 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-12 12:53:17.042  5206  5206 I VELVET-ALARM: tone
+12-12 12:53:17.045   474  7375 I CCodec  : setting up 'default' as default (vendor) store
+12-12 12:53:17.047   474  7375 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-12 12:53:17.047   474  7375 D CCodecConfig: read media type: audio/vorbis
+12-12 12:53:17.048  5206  5206 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-12 12:53:17.048  5206  5206 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-12 12:53:17.049   474  7375 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-12 12:53:17.049   474  7375 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-12 12:53:17.050   474  7375 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-12 12:53:17.050   474  7375 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-12 12:53:17.051   474  7375 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-12 12:53:17.051   474  7375 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-12 12:53:17.051   474  7375 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-12 12:53:17.052   474  7375 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-12 12:53:17.052   474  7375 D CCodecConfig: c2 config diff is Dict {
+12-12 12:53:17.052   474  7375 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-12 12:53:17.052   474  7375 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-12 12:53:17.052   474  7375 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-12 12:53:17.052   474  7375 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-12 12:53:17.052   474  7375 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-12 12:53:17.052   474  7375 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-12 12:53:17.052   474  7375 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-12 12:53:17.052   474  7375 D CCodecConfig: }
+12-12 12:53:17.057   474  7375 D MediaCodec: flushMediametrics
+12-12 12:53:17.057   474  7375 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-12 12:53:17.057  5206  5206 I MediaController: Init 74f7e7f [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 12:53:17.058   474  7375 D CCodecConfig: no c2 equivalents for durationUs
+12-12 12:53:17.058   474  7375 D CCodecConfig: no c2 equivalents for csd-1
+12-12 12:53:17.058   474  7375 D CCodecConfig: no c2 equivalents for flags
+12-12 12:53:17.058   474  7375 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 256000
+12-12 12:53:17.058   474  7375 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+12-12 12:53:17.058   474  7375 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+12-12 12:53:17.059   474  7375 W Codec2Client: query -- param skipped: index = 1107298332.
+12-12 12:53:17.059   474  7375 D CCodec  : encoding statistics level = 0
+12-12 12:53:17.060   474  7375 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-12 12:53:17.060   474  7375 D CCodec  :   int32_t bitrate = 256000
+12-12 12:53:17.060   474  7375 D CCodec  :   int32_t channel-count = 2
+12-12 12:53:17.060   474  7375 D CCodec  :   int32_t max-input-size = 32768
+12-12 12:53:17.060   474  7375 D CCodec  :   string mime = "audio/vorbis"
+12-12 12:53:17.060   474  7375 D CCodec  :   int32_t sample-rate = 44100
+12-12 12:53:17.060   474  7375 D CCodec  : }
+12-12 12:53:17.060   474  7375 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-12 12:53:17.060   474  7375 D CCodec  :   int32_t channel-count = 2
+12-12 12:53:17.060   474  7375 D CCodec  :   string mime = "audio/raw"
+12-12 12:53:17.060   474  7375 D CCodec  :   int32_t sample-rate = 44100
+12-12 12:53:17.060   474  7375 D CCodec  :   int32_t channel-mask = 3
+12-12 12:53:17.060   474  7375 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-12 12:53:17.060   474  7375 D CCodec  : }
+12-12 12:53:17.060   474  7375 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-12 12:53:17.062   474   474 D NuPlayerDriver: reset(0x7faace458710) at state 5
+12-12 12:53:17.065   474  7375 I MediaCodec: MediaCodec will operate in async mode
+12-12 12:53:17.065   474  7374 D MediaCodec: keep callback message for reclaim
+12-12 12:53:17.065   474  7375 W Codec2Client: query -- param skipped: index = 1342179345.
+12-12 12:53:17.065   474  7375 W Codec2Client: query -- param skipped: index = 2415921170.
+12-12 12:53:17.066   474  7375 D CCodecBufferChannel: [c2.android.vorbis.decoder#419] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+12-12 12:53:17.066   479   948 D BufferPoolAccessor2.0: bufferpool2 0x77e743144ce8 : 0(0 size) total buffers - 0(0 size) used buffers - 41/44 (recycle/alloc) - 3/43 (fetch/transfer)
+12-12 12:53:17.066   479   948 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x77e743144ce8 cached: 0/0M, 0/0% in use; allocs: 44, 93% recycled; transfers: 43, 93% unfetched
+12-12 12:53:17.067   479  1052 D BufferPoolAccessor2.0: bufferpool2 0x77e743140788 : 0(0 size) total buffers - 0(0 size) used buffers - 1266/1280 (recycle/alloc) - 17/1280 (fetch/transfer)
+12-12 12:53:17.067   474  7302 D BufferPoolAccessor2.0: bufferpool2 0x7fa8de45da98 : 0(0 size) total buffers - 0(0 size) used buffers - 39/47 (recycle/alloc) - 8/92 (fetch/transfer)
+12-12 12:53:17.067   474  7302 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7fa8de45da98 cached: 0/0M, 0/0% in use; allocs: 47, 83% recycled; transfers: 92, 91% unfetched
+12-12 12:53:17.067  5206  5590 D BufferPoolAccessor2.0: bufferpool2 0x7a9960c7e328 : 4(32768 size) total buffers - 4(32768 size) used buffers - 1324/1340 (recycle/alloc) - 46/2560 (fetch/transfer)
+12-12 12:53:17.067   474  7375 I CCodecBufferChannel: [c2.android.vorbis.decoder#419] Created output block pool with allocatorID 16 => poolID 34 - OK
+12-12 12:53:17.068   474  7375 D CCodecBufferChannel: [c2.android.vorbis.decoder#419] Configured output block pool ids 34 => OK
+12-12 12:53:17.075   892   947 D EGL_emulation: app_time_stats: avg=14088.01ms min=14088.01ms max=14088.01ms count=1
+12-12 12:53:17.076   479  1052 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-12 12:53:17.077   474  7375 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-12 12:53:17.078   479   495 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x77e74313e288 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+12-12 12:53:17.084   474  7370 D NuPlayerDriver: notifyResetComplete(0x7faace458710)
+12-12 12:53:17.088  5206  7319 D TrafficStats: tagSocket(132) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:17.094   474   474 D NuPlayerDriver: reset(0x7faace458710) at state 0
+12-12 12:53:17.095   474  7375 D MediaCodec: flushMediametrics
+12-12 12:53:17.096  5206  5206 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-12 12:53:17.099  5206  5206 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-12 12:53:17.099  5206  5206 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-12 12:53:17.100  5206  5206 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-12 12:53:17.100  5206  5206 I VELVET-ALARM: stopped
+12-12 12:53:17.101   526   655 D FlashNotifController: alarm state changed: false
+12-12 12:53:17.101   526   655 I FlashNotifController: stopFlashNotification: tag=alarm
+12-12 12:53:17.105  5206  5206 I VELVET-PLAY: pause by app
+12-12 12:53:17.110   526  1068 I WifiService: releaseWifiLock uid=10192
+12-12 12:53:17.117  5206  5206 I VELVET-PLAY: player volume 1.00 · even volume on 0.0 dB
+12-12 12:53:17.118  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=334700, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.120  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 12:53:17.121  5206  5206 I MediaController: Release 74f7e7f [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-12 12:53:17.124  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 12:53:17.125  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=334700, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.125  6450  6450 D AvrcpTargetJni: sendMediaUpdateNative
+12-12 12:53:17.126  6450  6450 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-12 12:53:17.128  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=334700, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.130  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 12:53:17.133  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 12:53:17.133  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=334700, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.134  6450  6450 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-12 12:53:17.134  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 12:53:17.134  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 12:53:17.134  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 12:53:17.134  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-12 12:53:17.135  6450  6450 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-12 12:53:17.135  6450  6450 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-12 12:53:17.137  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 12:53:17.138  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 12:53:17.138  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 12:53:17.138  6450  6450 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-12 12:53:17.138  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 12:53:17.138  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 12:53:17.138  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 12:53:17.138  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 12:53:17.138  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 12:53:17.156  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:53:17.156  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:53:17.303  5206  5206 I VELVET-ALARM: fired 8 (snooze)
+12-12 12:53:17.319  5206  5206 I VELVET-ALARM: ring 8: st|english-news:deadtest, 0 backups
+12-12 12:53:17.321  5206  5206 I VELVET-PLAY: player volume 0.60 · even volume on 0.0 dB
+12-12 12:53:17.325  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 12:53:17.326  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:17.327  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 12:53:17.327  5206  7379 D TrafficStats: tagSocket(115) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:17.327  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:17.330  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=334913, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.330  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:17.331  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=334913, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.331  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:17.335  5206  7379 D TrafficStats: tagSocket(115) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:17.336  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=334920, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.337  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:17.337  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=334920, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.338  5206  5206 I VELVET-PLAY: play by app
+12-12 12:53:17.338  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:17.340   526   960 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-12 12:53:17.342  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=334926, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.343  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 12:53:17.344  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 12:53:17.344  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=334926, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.344  6450  6450 D AvrcpTargetJni: sendMediaUpdateNative
+12-12 12:53:17.345  6450  6450 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-12 12:53:17.345  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=334926, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.346  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 12:53:17.347  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 12:53:17.347  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=334926, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.349  6450  6450 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-12 12:53:17.349  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 12:53:17.349  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 12:53:17.350  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 12:53:17.350  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-12 12:53:17.351  6450  6450 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-12 12:53:17.352  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:53:17.353  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:53:17.356  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:53:17.356  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:53:17.358  6450  6450 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-12 12:53:17.359  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 12:53:17.359  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 12:53:17.360  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 12:53:17.360  6450  6450 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-12 12:53:17.360  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 12:53:17.369  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 12:53:17.369  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 12:53:17.370  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 12:53:17.370  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 12:53:17.370  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 12:53:17.371  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:17.371  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 12:53:17.371  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:17.375   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:53:17.391   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:53:17.415   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:53:17.416   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:53:17.417   892   892 W ConstraintSet: id unknown icon
+12-12 12:53:17.417   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:53:17.417   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:53:17.417   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:53:17.417   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:53:17.418   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:53:17.418   892   892 W ConstraintSet: id unknown settings
+12-12 12:53:17.418   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:53:17.418   892   892 W ConstraintSet: id unknown cancel
+12-12 12:53:17.430   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:53:17.431   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:53:17.431   892   892 W ConstraintSet: id unknown icon
+12-12 12:53:17.431   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:53:17.431   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:53:17.431   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:53:17.431   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:53:17.432   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:53:17.432   892   892 W ConstraintSet: id unknown settings
+12-12 12:53:17.432   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:53:17.432   892   892 W ConstraintSet: id unknown cancel
+12-12 12:53:17.513  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:53:17.513  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:53:17.519  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:53:17.519  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:53:17.520  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:53:17.520  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:53:17.572  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:53:17.572  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:53:17.579   892   946 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 12:53:17.589   892   946 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 12:53:17.591  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:53:17.591  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:53:17.604   892   946 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-12 12:53:17.607   892   892 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-12 12:53:17.614   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:53:17.621   892   892 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-12 12:53:17.621   892   892 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-12 12:53:17.624   892   892 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-12 12:53:17.644   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:53:17.856   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:53:17.856   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:53:17.856   892   892 W ConstraintSet: id unknown icon
+12-12 12:53:17.857   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:53:17.857   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:53:17.858   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:53:17.858   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:53:17.858   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:53:17.859   892   892 W ConstraintSet: id unknown settings
+12-12 12:53:17.859   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:53:17.859   892   892 W ConstraintSet: id unknown cancel
+12-12 12:53:17.872   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:53:17.874   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:53:17.874   892   892 W ConstraintSet: id unknown icon
+12-12 12:53:17.874   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:53:17.874   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:53:17.874   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:53:17.874   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:53:17.875   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:53:17.875   892   892 W ConstraintSet: id unknown settings
+12-12 12:53:17.875   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:53:17.875   892   892 W ConstraintSet: id unknown cancel
+12-12 12:53:17.897  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=335480, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.905  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:17.905  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=335480, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:17.905  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:18.071   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:53:18.178   892   947 D EGL_emulation: app_time_stats: avg=137.82ms min=20.23ms max=288.59ms count=8
+12-12 12:53:18.186   892   892 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@bc25d6e
+12-12 12:53:18.187   892   892 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@b4d7c0f
+12-12 12:53:18.191   892   892 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-12 12:53:18.201   892   892 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-12 12:53:18.216   892   892 D DLObserver: onDockEvent mDockState = 0
+12-12 12:53:18.217   892   892 D DLObserver: onDockEvent mDockState = 0
+12-12 12:53:18.220   892   892 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@e64949c
+12-12 12:53:18.221   892   892 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@2c2fea5
+12-12 12:53:18.224   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 12:53:18.224   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 12:53:18.224   892   892 W ConstraintSet: id unknown icon
+12-12 12:53:18.224   892   892 W ConstraintSet: id unknown media_seamless
+12-12 12:53:18.225   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 12:53:18.225   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 12:53:18.225   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 12:53:18.225   892   892 W ConstraintSet: id unknown remove_text
+12-12 12:53:18.225   892   892 W ConstraintSet: id unknown settings
+12-12 12:53:18.225   892   892 W ConstraintSet: id unknown dismiss
+12-12 12:53:18.225   892   892 W ConstraintSet: id unknown cancel
+12-12 12:53:18.230   892   892 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-12 12:53:18.230   892   892 D DLObserver: onDockEvent mDockState = 0
+12-12 12:53:18.231   892   892 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-12 12:53:18.231   892   892 D DLObserver: onDockEvent mDockState = 0
+12-12 12:53:18.231   892   892 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@434db34
+12-12 12:53:18.231   892   892 D DLObserver: add listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@3835d5d
+12-12 12:53:18.344  5206  7379 D TrafficStats: tagSocket(138) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:18.470   892   946 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-12 12:53:18.473   892   892 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-12 12:53:18.474   892   892 D DLObserver: onDockEvent mDockState = 0
+12-12 12:53:18.474   892   892 D BiometricsRepositoryImpl: currentUser authFlags changed, new value: AuthenticationFlags(userId=0, flag=0)
+12-12 12:53:18.477   892   892 D DLObserver: onDockEvent mDockState = 0
+12-12 12:53:18.484   892   946 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-12 12:53:18.687   892   946 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-12 12:53:18.688   892   946 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-12 12:53:18.703   892   946 E QuickAccessWalletKeyguardQuickAffordanceConfig: Wallet card retrieval error, message: "null"
+12-12 12:53:18.704   892   946 D ControlsListingControllerImpl: Subscribing callback, service count: 0
+12-12 12:53:20.350  5206  7379 D TrafficStats: tagSocket(138) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:20.831   892   947 D EGL_emulation: app_time_stats: avg=2652.30ms min=2652.30ms max=2652.30ms count=1
+12-12 12:53:20.832   892   892 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 12:53:20.854   892   947 D EGL_emulation: app_time_stats: avg=367.03ms min=69.68ms max=2145.80ms count=8
+12-12 12:53:20.911  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=338490, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:20.911  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:20.912  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=338490, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:20.912  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:22.067   474  7315 D BufferPoolAccessor2.0: bufferpool2 0x7fa8de4592e8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
+12-12 12:53:22.067   474  7315 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-12 12:53:22.069  5206  5589 D BufferPoolAccessor2.0: bufferpool2 0x7a9960c7e328 : 4(32768 size) total buffers - 4(32768 size) used buffers - 1324/1340 (recycle/alloc) - 46/2560 (fetch/transfer)
+12-12 12:53:22.069  5206  5589 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-12 12:53:22.069   479   894 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 0
+12-12 12:53:23.067   474  7315 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-12 12:53:23.311   892   892 W TouchableRegionManager: onHeadsUpPinnedModeChanged
+12-12 12:53:23.330   892   947 D EGL_emulation: app_time_stats: avg=2476.22ms min=2476.22ms max=2476.22ms count=1
+12-12 12:53:23.352   892   947 D EGL_emulation: app_time_stats: avg=2521.62ms min=2521.62ms max=2521.62ms count=1
+12-12 12:53:23.359  5206  7379 D TrafficStats: tagSocket(138) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:23.388   892   892 D CentralSurfaces: Received new disable state: enaihbcrso.qingr (unchanged)
+12-12 12:53:23.444   892   946 D ControlsListingControllerImpl: Unsubscribing callback
+12-12 12:53:23.451   892   892 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@bc25d6e
+12-12 12:53:23.452   892   892 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@b4d7c0f
+12-12 12:53:23.455   892   946 D ControlsListingControllerImpl: Unsubscribing callback
+12-12 12:53:23.456   892   892 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@e64949c
+12-12 12:53:23.457   892   892 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@2c2fea5
+12-12 12:53:23.462   892   892 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@434db34
+12-12 12:53:23.463   892   892 D DLObserver: remove listener: com.android.systemui.dock.DockManagerExtensionsKt$retrieveIsDocked$1$callback$1@3835d5d
+12-12 12:53:23.465   892   946 D ControlsListingControllerImpl: Unsubscribing callback
+12-12 12:53:23.913  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=341496, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:23.913  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:23.913  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=341496, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:23.914  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:24.550   892   892 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-12 12:53:26.915  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=344498, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:26.915  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:26.915  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=344498, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:26.915  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:27.369  5206  7379 D TrafficStats: tagSocket(138) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:27.411  5206  5206 I VELVET-ALARM: 10 s: not on air yet (connecting)
+12-12 12:53:27.554   892   892 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-12 12:53:29.917  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=347500, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:29.917  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:29.918  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=347500, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:29.918  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:30.559   892   892 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-12 12:53:30.818   892   892 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 12:53:32.373  5206  7379 D TrafficStats: tagSocket(138) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:32.920  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=350503, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:32.921  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:32.922  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=350503, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:32.922  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:35.650  4817  4924 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-12 12:53:35.924  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=353506, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:35.924  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:35.924  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=353506, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:35.924  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 12:53:36.568   892   892 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-12 12:53:37.378  5206  7379 D TrafficStats: tagSocket(138) with statsTag=0xffffffff, statsUid=-1
+12-12 12:53:37.436  5206  5206 I VELVET-ALARM: 20 s: not on air yet (connecting)
+12-12 12:53:37.443  1580  3596 D MediaProvider: Filtering owner package names took 0 ms
+12-12 12:53:37.445  1580  3596 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/alarms/Alarm_Classic.ogg)
+12-12 12:53:37.446  1580  3596 I MediaProvider: Open with lower FS for /product/media/audio/alarms/Alarm_Classic.ogg. Uid: 10192
+12-12 12:53:37.448   474   474 D NuPlayerDriver: NuPlayerDriver(0x7faace458c50) created, clientPid(5206)
+12-12 12:53:37.448   137   137 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-12 12:53:37.448   474   474 D MediaPlayerService: OMX service is not available
+12-12 12:53:37.452   474  7384 D GenericSource: FileSource remote
+12-12 12:53:37.456  5206  5206 D Ringtone: Successfully created local player
+12-12 12:53:37.456   474   474 D NuPlayerDriver: reset(0x7faace458c50) at state 4
+12-12 12:53:37.457   474  7383 D NuPlayerDriver: notifyResetComplete(0x7faace458c50)
+12-12 12:53:37.457   474   474 D NuPlayerDriver: reset(0x7faace458c50) at state 0
+12-12 12:53:37.458  5206  5206 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-12 12:53:37.458  5206  5206 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-12 12:53:37.458  5206  5206 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-12 12:53:37.460  5206  5206 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-12 12:53:37.463  1580  3596 D MediaProvider: Filtering owner package names took 0 ms
+12-12 12:53:37.465  1580  3596 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/alarms/Alarm_Classic.ogg)
+12-12 12:53:37.465  1580  3596 I MediaProvider: Open with lower FS for /product/media/audio/alarms/Alarm_Classic.ogg. Uid: 10192
+12-12 12:53:37.467   474   474 D NuPlayerDriver: NuPlayerDriver(0x7faace45cb50) created, clientPid(5206)
+12-12 12:53:37.468   137   137 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+12-12 12:53:37.468   474   474 D MediaPlayerService: OMX service is not available
+12-12 12:53:37.471   474  7388 D GenericSource: FileSource remote
+12-12 12:53:37.475  5206  5206 D Ringtone: Successfully created local player
+12-12 12:53:37.476   526   655 D FlashNotifController: alarm state changed: true
+12-12 12:53:37.477   526   655 D FlashNotifController: requestStartFlashNotification
+12-12 12:53:37.477   526   655 I FlashNotifController: startFlashNotification: type=2, tag=alarm
+12-12 12:53:37.477   526   655 D FlashNotifController: Flash notification is disabled
+12-12 12:53:37.477   474  7387 I GenericSource: start
+12-12 12:53:37.479   474  7392 D CCodec  : allocate(c2.android.vorbis.decoder)
+12-12 12:53:37.480   474  7392 I CCodec  : setting up 'default' as default (vendor) store
+12-12 12:53:37.482   474  7392 I CCodec  : Created component [c2.android.vorbis.decoder]
+12-12 12:53:37.482   474  7392 D CCodecConfig: read media type: audio/vorbis
+12-12 12:53:37.483   474  7392 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-12 12:53:37.484  5206  5206 I VELVET-ALARM: tone
+12-12 12:53:37.484   474  7392 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-12 12:53:37.485   474  7392 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-12 12:53:37.485   474  7392 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-12 12:53:37.485   474  7392 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-12 12:53:37.485   474  7392 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-12 12:53:37.485   474  7392 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-12 12:53:37.486   474  7392 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-12 12:53:37.486   474  7392 D CCodecConfig: c2 config diff is Dict {
+12-12 12:53:37.486   474  7392 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+12-12 12:53:37.486   474  7392 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+12-12 12:53:37.486   474  7392 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-12 12:53:37.486   474  7392 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+12-12 12:53:37.486   474  7392 D CCodecConfig:   string output.media-type.value = "audio/raw"
+12-12 12:53:37.486   474  7392 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+12-12 12:53:37.486   474  7392 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+12-12 12:53:37.486   474  7392 D CCodecConfig: }
+12-12 12:53:37.487   474  7392 D MediaCodec: flushMediametrics
+12-12 12:53:37.487   474  7392 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-12 12:53:37.487   474  7392 D CCodecConfig: no c2 equivalents for durationUs
+12-12 12:53:37.487   474  7392 D CCodecConfig: no c2 equivalents for csd-1
+12-12 12:53:37.487   474  7392 D CCodecConfig: no c2 equivalents for flags
+12-12 12:53:37.487   474  7392 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 256000
+12-12 12:53:37.487   474  7392 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+12-12 12:53:37.487   474  7392 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+12-12 12:53:37.488   474  7392 W Codec2Client: query -- param skipped: index = 1107298332.
+12-12 12:53:37.488   474  7392 D CCodec  : encoding statistics level = 0
+12-12 12:53:37.488   474  7392 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-12 12:53:37.488   474  7392 D CCodec  :   int32_t bitrate = 256000
+12-12 12:53:37.488   474  7392 D CCodec  :   int32_t channel-count = 2
+12-12 12:53:37.488   474  7392 D CCodec  :   int32_t max-input-size = 32768
+12-12 12:53:37.488   474  7392 D CCodec  :   string mime = "audio/vorbis"
+12-12 12:53:37.488   474  7392 D CCodec  :   int32_t sample-rate = 44100
+12-12 12:53:37.488   474  7392 D CCodec  : }
+12-12 12:53:37.488   474  7392 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-12 12:53:37.488   474  7392 D CCodec  :   int32_t channel-count = 2
+12-12 12:53:37.488   474  7392 D CCodec  :   string mime = "audio/raw"
+12-12 12:53:37.488   474  7392 D CCodec  :   int32_t sample-rate = 44100
+12-12 12:53:37.488   474  7392 D CCodec  :   int32_t channel-mask = 3
+12-12 12:53:37.488   474  7392 D CCodec  :   int32_t android._config-pcm-encoding = 2
+12-12 12:53:37.488   474  7392 D CCodec  : }
+12-12 12:53:37.488   474  7392 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-12 12:53:37.488   474  7392 I MediaCodec: MediaCodec will operate in async mode
+12-12 12:53:37.488   474  7391 D MediaCodec: keep callback message for reclaim
+12-12 12:53:37.489   474  7392 W Codec2Client: query -- param skipped: index = 1342179345.
+12-12 12:53:37.489   474  7392 W Codec2Client: query -- param skipped: index = 2415921170.
+12-12 12:53:37.490   474  7392 D CCodecBufferChannel: [c2.android.vorbis.decoder#541] Created input block pool with allocatorID 16 => poolID 19 - OK (0)
+12-12 12:53:37.490   479  1052 D BufferPoolAccessor2.0: bufferpool2 0x77e743140788 : 0(0 size) total buffers - 0(0 size) used buffers - 1266/1280 (recycle/alloc) - 17/1280 (fetch/transfer)
+12-12 12:53:37.490   474  7305 D BufferPoolAccessor2.0: bufferpool2 0x7fa8de4592e8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
+12-12 12:53:37.491   474  7305 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7fa8de4592e8 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 4, 50% unfetched
+12-12 12:53:37.491   474  7392 I CCodecBufferChannel: [c2.android.vorbis.decoder#541] Created output block pool with allocatorID 16 => poolID 35 - OK
+12-12 12:53:37.491   474  7392 D CCodecBufferChannel: [c2.android.vorbis.decoder#541] Configured output block pool ids 35 => OK
+12-12 12:53:37.492   479  7393 D SimpleC2Component: Using output block pool with poolID 35 => got 35 - 0
+12-12 12:53:37.497   398   398 D AudioFlinger: Client defaulted notificationFrames to 11488 for frameCount 22977
+12-12 12:53:37.498   398   398 D AF::TrackHandle: OpPlayAudio: track:71 usage:4 not muted
+12-12 12:53:37.502   398   398 D audioserver: FGS Logger Transaction failed
+12-12 12:53:37.502   398   398 D audioserver: -129
+12-12 12:53:37.503   474  7390 D AudioTrack: getTimestamp_l(31): device stall time corrected using current time 355087414569
+12-12 12:53:37.505  5206  5206 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-12 12:53:37.516  5206  5206 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-12 12:53:37.570   398   506 D AudioFlinger: mixer(0x7dd3267af930) throttle end: throttle time(33)
+12-12 12:53:37.644  5206  5206 I MediaController: Init cfdd62 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 12:53:37.649   474  2741 D NuPlayerDriver: reset(0x7faace45cb50) at state 5
+12-12 12:53:37.670   892   947 D EGL_emulation: app_time_stats: avg=14316.26ms min=14316.26ms max=14316.26ms count=1
+12-12 12:53:37.671   474  7392 D CCodecBuffers: [c2.android.vorbis.decoder#541:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
+12-12 12:53:37.671   474  7392 D CCodecBuffers: [c2.android.vorbis.decoder#541:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 1
+12-12 12:53:37.671   474  7392 D CCodecBuffers: [c2.android.vorbis.decoder#541:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 2
+12-12 12:53:37.672   474  7392 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-12 12:53:37.673   479  1052 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-12 12:53:37.673   479  1052 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-12 12:53:37.674   474  7391 D MediaCodec: flushMediametrics
+12-12 12:53:37.674   474  7387 D NuPlayerDriver: notifyResetComplete(0x7faace45cb50)
+12-12 12:53:37.675   474  2741 D NuPlayerDriver: reset(0x7faace45cb50) at state 0
+12-12 12:53:37.675   474  2741 D AudioTrack: stop(31): called with 0 frames delivered
+12-12 12:53:37.676  5206  5206 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-12 12:53:37.676  5206  5206 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-12 12:53:37.677  5206  5206 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-12 12:53:37.677  5206  5206 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-12 12:53:37.678  5206  5206 I VELVET-ALARM: stopped
+12-12 12:53:37.684   526   655 D FlashNotifController: alarm state changed: false
+12-12 12:53:37.685   526   655 I FlashNotifController: stopFlashNotification: tag=alarm
+12-12 12:53:37.693  5206  5206 I VELVET-PLAY: pause by app
+12-12 12:53:37.704   526   960 I WifiService: releaseWifiLock uid=10192
+12-12 12:53:37.709  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=355292, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:37.711  5206  5206 I VELVET-PLAY: player volume 1.00 · even volume on 0.0 dB
+12-12 12:53:37.712  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 12:53:37.712  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 12:53:37.712  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=355292, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:37.712  6450  6450 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-12 12:53:37.712  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 12:53:37.712  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 12:53:37.712  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 12:53:37.712  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-12 12:53:37.715  6450  6450 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-12 12:53:37.715  6450  6450 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-12 12:53:37.715  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 12:53:37.717  5206  5206 I MediaController: Release cfdd62 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-12 12:53:37.717  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 12:53:37.717  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 12:53:37.717  6450  6450 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-12 12:53:37.717  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 12:53:37.717  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 12:53:37.717  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 12:53:37.717  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 12:53:37.717  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 12:53:37.718  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=355292, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:37.721  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 12:53:37.728  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 12:53:37.728  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=355292, actions=7339671, custom actions=[], active item id=0, error=null}
+12-12 12:53:37.728  6450  6450 D AvrcpTargetJni: sendMediaUpdateNative
+12-12 12:53:37.728  6450  6450 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-12 12:53:37.742  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:53:37.743  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:53:37.797   398   506 D audioserver: FGS Logger Transaction failed
+12-12 12:53:37.798   398   506 D audioserver: -129
+12-12 12:53:37.812   398   506 D audioserver: FGS Logger Transaction failed
+12-12 12:53:37.812   398   506 D audioserver: -129
+12-12 12:53:37.897  5206  5206 I MediaController: Release 53e34f2 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-12 12:53:37.897  5206  5206 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-12 12:53:37.900  5206  5297 I TestRunner: finished: t16_snooze_rings_again_in_ten_minutes(com.ranjithkb.radionative.DeviceTest)

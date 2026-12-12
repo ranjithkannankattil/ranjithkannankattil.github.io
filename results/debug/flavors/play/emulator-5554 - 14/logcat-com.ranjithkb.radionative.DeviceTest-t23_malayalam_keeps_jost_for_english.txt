@@ -1,0 +1,6 @@
+12-12 12:55:01.636  5206  5297 I TestRunner: started: t23_malayalam_keeps_jost_for_english(com.ranjithkb.radionative.DeviceTest)
+12-12 12:55:01.639  5206  5206 I MediaController: Init 2421307 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 12:55:01.663  5206  5297 I VELVET-TEST: mixed Jost + Manjari font built: true (Android 34)
+12-12 12:55:01.665  5206  5206 I MediaController: Release 2421307 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-12 12:55:01.665  5206  5206 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-12 12:55:01.667  5206  5297 I TestRunner: finished: t23_malayalam_keeps_jost_for_english(com.ranjithkb.radionative.DeviceTest)

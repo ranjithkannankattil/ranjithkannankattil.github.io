@@ -1,0 +1,1428 @@
+12-12 12:50:16.471  5206  5297 I TestRunner: started: t02_car_pictures_open(com.ranjithkb.radionative.DeviceTest)
+12-12 12:50:16.475  5206  5206 I SessionManager: End session for com.ranjithkb.radio
+12-12 12:50:16.475  5206  5206 I MediaSessionImpl: Release 8efa7c2 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-12 12:50:16.477  5206  5206 I MediaController: Release 5dc1b6e [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-12 12:50:16.477  1098  1098 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-12 12:50:16.478  1098  1098 D AvrcpTargetJni: sendPlayerSettingsNative
+12-12 12:50:16.478  1098  1098 I bt_stack: [INFO:avrcp_service.cc(551)] virtual void bluetooth::avrcp::AvrcpService::SendPlayerSettingsChanged(std::vector<PlayerAttribute>, std::vector<uint8_t>)
+12-12 12:50:16.478  1098  1098 I bt_stack: [INFO:avrcp_service.cc(565)] attribute=PlayerAttribute::REPEAT : value=PlayerRepeatValue::OFF
+12-12 12:50:16.478  1098  1098 I bt_stack: attribute=PlayerAttribute::SHUFFLE : value=PlayerShuffleValue::OFF
+12-12 12:50:16.478  1098  1098 I bt_stack:
+12-12 12:50:16.479  1098  1098 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-12 12:50:16.480  5206  5206 I ExoPlayerImpl: Release 70577e0 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-12 12:50:16.491  3543  3549 I .gms.persistent: Background young concurrent copying GC freed 254569(12MB) AllocSpace objects, 11(432KB) LOS objects, 46% free, 14MB/27MB, paused 133us,27us total 338.457ms
+12-12 12:50:16.527  5206  5206 I MediaController: Init f479f2c [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 12:50:16.568  5206  5206 I ExoPlayerImpl: Init fd4d78a [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 12:50:16.587  4240  5451 W SystemServiceRegistry: No service published for: persistent_data_block
+12-12 12:50:16.598  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.apps.wellbeing.
+12-12 12:50:16.599  1534  2590 I AiAiEcho: AppIndexer Package:[com.google.android.apps.wellbeing] UserProfile:[0] Enabled:[true].
+12-12 12:50:16.599  1534  2590 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.apps.wellbeing], userId:[0], reason:[package is updated.].
+12-12 12:50:16.654   899  1096 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-12 12:50:16.662   899  1096 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-12 12:50:16.662   899  1096 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-12 12:50:16.667  5206  5206 I MediaSessionImpl: Init d4956ad [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 12:50:16.669   899  1096 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-12 12:50:16.702  1098  1098 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-12 12:50:16.702  1098  1098 D AvrcpTargetJni: sendPlayerSettingsNative
+12-12 12:50:16.702  1098  1098 I bt_stack: [INFO:avrcp_service.cc(551)] virtual void bluetooth::avrcp::AvrcpService::SendPlayerSettingsChanged(std::vector<PlayerAttribute>, std::vector<uint8_t>)
+12-12 12:50:16.702  1098  1098 I bt_stack: [INFO:avrcp_service.cc(565)] attribute=PlayerAttribute::REPEAT : value=PlayerRepeatValue::OFF
+12-12 12:50:16.702  1098  1098 I bt_stack: attribute=PlayerAttribute::SHUFFLE : value=PlayerShuffleValue::OFF
+12-12 12:50:16.702  1098  1098 I bt_stack:
+12-12 12:50:16.702  1098  1098 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+12-12 12:50:16.705  3543  5040 W DroidguardProvider: droidguard took a lot of time : 2075 millis [CONTEXT service_id=257 ]
+12-12 12:50:16.726  1098  1098 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-12 12:50:16.727  1098  1098 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+12-12 12:50:16.727  1098  1098 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-12 12:50:16.729  1098  1098 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+12-12 12:50:16.757  5206  5206 W CarApp.Conn: Null response from content provider when checking connection to the car, treating as disconnected
+12-12 12:50:16.761  3543  5040 E enyj    : *~*~*~ Previous channel {0} was not shutdown properly!!! ~*~*~*
+12-12 12:50:16.761  3543  5040 E enyj    :     Make sure to call shutdown()/shutdownNow() and wait until awaitTermination() returns true.
+12-12 12:50:16.761  3543  5040 E enyj    : java.lang.RuntimeException: ManagedChannel allocation site
+12-12 12:50:16.761  3543  5040 E enyj    : 	at enyi.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at enyj.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at enyh.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at enqe.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at abxw.H(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at abxw.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at apld.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):74)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at abxe.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 12:50:16.761  3543  5040 E enyj    : 	at java.lang.Thread.run(Thread.java:1012)
+12-12 12:50:16.769  5206  5206 I MediaController: Init 1a373a [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 12:50:16.770   336  5504 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10128 0}
+12-12 12:50:16.777   336  5505 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 12:50:16.777   336  5505 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x755d8572c7d0
+12-12 12:50:16.777   336  5505 I resolv  : doQuery: rcode=0, ancount=8, return value=273
+12-12 12:50:16.777   336  5506 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 12:50:16.778   336  5506 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x755d25724090
+12-12 12:50:16.778   336  5506 I resolv  : doQuery: rcode=0, ancount=8, return value=177
+12-12 12:50:16.779  3543  4811 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:1 exec_start_elapsed_seconds: 153 [CONTEXT service_id=218 ]
+12-12 12:50:16.788  1951  5317 D DownloadManager: [1] Finished with status SUCCESS
+12-12 12:50:16.820  3543  4597 D TrafficStats: tagSocket(140) with statsTag=0x30008100, statsUid=-1
+12-12 12:50:16.841  4240  4261 D TrafficStats: tagSocket(127) with statsTag=0x1809, statsUid=-1
+12-12 12:50:16.851  3543  4597 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-12 12:50:16.855  4240  4261 D TrafficStats: tagSocket(127) with statsTag=0x1809, statsUid=-1
+12-12 12:50:16.856  3543  4597 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 12:50:16.859  3731  3911 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-12 12:50:16.860  4240  4261 D TrafficStats: tagSocket(127) with statsTag=0x1809, statsUid=-1
+12-12 12:50:16.866  3543  4597 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 12:50:16.936  3576  3895 I BlobLobber: Handling download id 1 (blob brain_en_us_201705_arm32_release_signed)
+12-12 12:50:16.953   892   947 D EGL_emulation: app_time_stats: avg=3303.39ms min=3303.39ms max=3303.39ms count=1
+12-12 12:50:16.992  4240  4261 W SystemServiceRegistry: No service published for: persistent_data_block
+12-12 12:50:16.993  4240  4240 W binder:4240_1: type=1400 audit(0.0:179): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 12:50:17.011  4240  4261 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-12 12:50:17.009  4240  4240 W binder:4240_1: type=1400 audit(0.0:180): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 12:50:17.021  4240  4261 W libc    : Access denied finding property "service.adb.tls.port"
+12-12 12:50:17.083  4240  4707 D TrafficStats: tagSocket(123) with statsTag=0x1809, statsUid=-1
+12-12 12:50:17.084  4240  4707 D TrafficStats: tagSocket(123) with statsTag=0x1809, statsUid=-1
+12-12 12:50:17.086  4240  4707 D TrafficStats: tagSocket(123) with statsTag=0x1809, statsUid=-1
+12-12 12:50:17.093  3731  4134 I Checkin : [AndroidCheckinProtoModule] Checkin reason type: 8 attempt count: 1.
+12-12 12:50:17.094  4240  4707 W SystemServiceRegistry: No service published for: persistent_data_block
+12-12 12:50:17.103  4240  4257 I id.gms.unstable: CollectorTransition concurrent copying GC freed 36495(2083KB) AllocSpace objects, 16(928KB) LOS objects, 49% free, 3956KB/7912KB, paused 22us,16us total 100.923ms
+12-12 12:50:17.108   526   560 W system_server: Long monitor contention with owner binder:526_1F (2955) at int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, long, java.lang.String, boolean, int, java.lang.String, android.app.IApplicationThread, java.lang.String, int)(ActivityManagerService.java:13404) waiters=0 in boolean com.android.server.am.BroadcastQueueModernImpl.lambda$new$0(android.os.Message) for 107ms
+12-12 12:50:17.123  1951  1977 V DownloadManager: Deleting /storage/emulated/0/Android/data/com.google.android.googlequicksearchbox/files/pending_blobs/brain_en_us_201705_arm32_release_signed via provider delete
+12-12 12:50:17.125  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.android.camera2.
+12-12 12:50:17.126  1534  2722 I AiAiEcho: AppIndexer Package:[com.android.camera2] UserProfile:[0] Enabled:[true].
+12-12 12:50:17.127  1534  2722 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.android.camera2], userId:[0], reason:[package is updated.].
+12-12 12:50:17.151  1580  3596 I MediaProvider: Scanned external_primary due to REASON_DEMAND, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+12-12 12:50:17.162  3731  4750 I GCM-GMS : Got GMS registration
+12-12 12:50:17.170   892   903 W ndroid.systemui: Suspending all threads took: 90.959ms
+12-12 12:50:17.198  4502  5148 W AllowlistedPackageIdentifiers: Is debuggable: false
+12-12 12:50:17.202   899  1096 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-12 12:50:17.204   899  1096 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-12 12:50:17.210   899  1096 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-12 12:50:17.213   899  1096 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-12 12:50:17.247   892   903 I ndroid.systemui: Background young concurrent copying GC freed 490489(22MB) AllocSpace objects, 0(0B) LOS objects, 54% free, 17MB/38MB, paused 29us,91.062ms total 230.922ms
+12-12 12:50:17.269  3543  3969 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:1 result: 1 elapsed_millis: 1225 uptime_millis: 1225 exec_start_elapsed_seconds: 153 [CONTEXT service_id=218 ]
+12-12 12:50:17.272  3543  4597 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-12 12:50:17.272  3543  4597 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 12:50:17.272  3543  4597 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 12:50:17.417  4240  4707 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-12 12:50:17.421  4240  4707 W libc    : Access denied finding property "service.adb.tls.port"
+12-12 12:50:17.413  4240  4240 W binder:4240_4: type=1400 audit(0.0:181): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 12:50:17.413  4240  4240 W binder:4240_4: type=1400 audit(0.0:182): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 12:50:17.460  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.devicelockcontroller.
+12-12 12:50:17.460  1534  2804 I AiAiEcho: AppIndexer Package:[com.google.android.devicelockcontroller] UserProfile:[0] Enabled:[true].
+12-12 12:50:17.460  1534  2804 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.devicelockcontroller], userId:[0], reason:[package is updated.].
+12-12 12:50:17.462  4817  4945 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-12 12:50:17.463  4817  4945 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-12 12:50:17.485  4817  4945 I DynamiteModule: Considering local module com.google.android.gms.cronet_dynamite:0 and remote module com.google.android.gms.cronet_dynamite:2411
+12-12 12:50:17.489  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.android.intentresolver.
+12-12 12:50:17.490  1534  2805 I AiAiEcho: AppIndexer Package:[com.android.intentresolver] UserProfile:[0] Enabled:[true].
+12-12 12:50:17.490  1534  2805 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.android.intentresolver], userId:[0], reason:[package is updated.].
+12-12 12:50:17.492  4817  4945 I DynamiteModule: Selected remote version of com.google.android.gms.cronet_dynamite, version >= 2411
+12-12 12:50:17.492  4817  4945 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+12-12 12:50:17.527  4817  4945 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
+12-12 12:50:17.527  4817  4945 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
+12-12 12:50:17.551  4817  4945 D nativeloader: Configuring clns-11 for other apk . target_sdk_version=34, uses_libraries=ALL, library_path=/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk!/lib/x86_64:/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+12-12 12:50:17.555  4817  4945 I cr_CronetLibraryLoader: Cronet version: 113.0.5672.51, arch: x86_64
+12-12 12:50:17.562   526   560 I ActivityManager: Test idle failed due to 17252ce 3543:com.google.android.gms.persistent/u0a128 runnable at -307ms because CONTAINS_MANIFEST
+12-12 12:50:17.570  4817  4945 I BugleNetwork: Creating gRPC Managed channel with Cronet: instantmessaging-pa.googleapis.com:443
+12-12 12:50:17.576  3576  3634 I ModelDnldProcssHelpr: #handleDownloadComplete, downloadId=1
+12-12 12:50:17.580  3576  3634 E ModelDnldProcssHelpr: pending download info for pending_hotword_model_download_info is null
+12-12 12:50:17.580  3576  3634 E ModelDnldProcssHelpr: pending download info for pending_xgoogle_hotword_model_download_info is null
+12-12 12:50:17.581   526  2265 D ConnectivityService: requestNetwork for uid/pid:10132/4817 activeRequest: null callbackRequest: 139 [NetworkRequest [ REQUEST id=140, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-12 12:50:17.588  3731  3911 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-12 12:50:17.594   526   813 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=140, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-12 12:50:17.595   526   813 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=140, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-12 12:50:17.595   526   813 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=140, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-12 12:50:17.603   526   813 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=140, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]
+12-12 12:50:17.603   526   822 D ConnectivityService: NetReassign [140 : null → 100] [c 0] [a 0] [i 9]
+12-12 12:50:17.605   526   822 D ConnectivityService: NetReassign [no changes] [c 0] [a 1] [i 1]
+12-12 12:50:17.614   336  5522 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10132 0}
+12-12 12:50:17.615  3576  3632 E DownloadManagerWrapper: Can't find downloadId=1
+12-12 12:50:17.619  3543  3969 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService started execution. cause:5 exec_start_elapsed_seconds: 155 [CONTEXT service_id=218 ]
+12-12 12:50:17.623   336  5523 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 12:50:17.623   336  5524 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 12:50:17.645   336  5523 I resolv  : res_nsend: used send_dg 276 terrno: 0
+12-12 12:50:17.645   336  5523 I resolv  : doQuery: rcode=0, ancount=8, return value=276
+12-12 12:50:17.658   336  5524 I resolv  : res_nsend: used send_dg 180 terrno: 0
+12-12 12:50:17.658   336  5524 I resolv  : doQuery: rcode=0, ancount=8, return value=180
+12-12 12:50:17.676  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837916
+12-12 12:50:17.677  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837985
+12-12 12:50:17.678  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838179
+12-12 12:50:17.679  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837907
+12-12 12:50:17.679  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838300
+12-12 12:50:17.680  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838299
+12-12 12:50:17.680   526  2955 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-12 12:50:17.683  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838322
+12-12 12:50:17.683  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838089
+12-12 12:50:17.684  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837972
+12-12 12:50:17.685   526   526 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-12 12:50:17.687  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838186
+12-12 12:50:17.690   526   542 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-12 12:50:17.690  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837941
+12-12 12:50:17.692   526   612 I RemoteProvisionSysSvc: Fetching key 10128 for client 262630632
+12-12 12:50:17.693  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838032
+12-12 12:50:17.693   526   612 I RegistrationProxy: getKeyAsync operation started with callback 15220481
+12-12 12:50:17.693  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838049
+12-12 12:50:17.693  4273  4375 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10128, callback: 121409256
+12-12 12:50:17.694  4273  4375 I RkpdRegistrationBinder: Key successfully assigned to client
+12-12 12:50:17.694  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837940
+12-12 12:50:17.694  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837993
+12-12 12:50:17.694   526   526 I RemoteProvisionSysSvc: Successfully fetched key for client 262630632
+12-12 12:50:17.695  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837988
+12-12 12:50:17.695  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837994
+12-12 12:50:17.695  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130837905
+12-12 12:50:17.720  4502  5148 W CursorConverter: Cannot get icon, pkg/id :com.android.settings/2130838115
+12-12 12:50:17.734  3543  3543 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.tapandpay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-12 12:50:17.744  3576  3743 I A       : Refusing EXCLUSIVE task 75, it is already pending. Try again in 271 seconds.
+12-12 12:50:17.769  3576  3820 W SearchServiceCore: Abort, client detached.
+12-12 12:50:17.769  3576  3820 W SearchServiceCore: Abort, client detached.
+12-12 12:50:17.769  3576  3820 W SearchServiceCore: Abort, client detached.
+12-12 12:50:17.769  3576  3820 W SearchServiceCore: Abort, client detached.
+12-12 12:50:17.772  4817  4952 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@3b42bdd
+12-12 12:50:17.773  4817  4952 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@3b42bdd
+12-12 12:50:17.777  4817  4967 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@3b42bdd
+12-12 12:50:17.790  3543  3543 I GCoreUlr: GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+12-12 12:50:17.790   336  5526 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10128 0}
+12-12 12:50:17.799   336  5528 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 12:50:17.801   336  5528 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x755d25726030
+12-12 12:50:17.801   336  5527 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 12:50:17.802   336  5527 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x755d8572a4d0
+12-12 12:50:17.802   336  5527 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+12-12 12:50:17.803   336  5528 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+12-12 12:50:17.808  1115  5507 D SlicesDatabaseHelper: Created databases
+12-12 12:50:17.811  1115  5507 D SlicesDatabaseHelper: Created databases
+12-12 12:50:17.817  1115  5507 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController
+12-12 12:50:17.825  1115  5507 D RTTSettingsCtr: init controller
+12-12 12:50:17.828  1115  5507 W LocalMediaManager: BluetoothAdapter is null or muting expected device not exist
+12-12 12:50:17.833  1115  5507 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-12 12:50:17.833  1115  5507 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: Get slice data from XML failed
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.credentials.CredentialManagerPreferenceController
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:143)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	... 19 more
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1115_6,5,main] that has not called Looper.prepare()
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at android.os.Handler.<init>(Handler.java:227)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at android.os.Handler.<init>(Handler.java:129)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	at com.android.settings.applications.credentials.CredentialManagerPreferenceController.<init>(CredentialManagerPreferenceController.java:105)
+12-12 12:50:17.847  1115  5507 W SliceDataConverter: 	... 22 more
+12-12 12:50:17.847  1115  5507 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-12 12:50:17.866  1115  5507 E ScreenResolutionController: No support
+12-12 12:50:17.866  1115  5507 D RefreshRatePrefCtr: DEFAULT_REFRESH_RATE : 60.0 mPeakRefreshRate : 60.0
+12-12 12:50:17.870  3731  5530 I Authzen : [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: Get slice data from XML failed
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at java.lang.Class.classForName(Native Method)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:536)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:467)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:139)
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	... 19 more
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-12 12:50:17.871  1115  5507 W SliceDataConverter: 	... 23 more
+12-12 12:50:17.871  1115  5507 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-12 12:50:17.877  1115  5507 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: Could not parse manufactured year from serial.
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.parseInt(Integer.java:797)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at java.lang.Integer.valueOf(Integer.java:1128)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.google.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProviderGoogleImpl.getManufacturedYear(HardwareInfoFeatureProviderGoogleImpl.kt:22)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.deviceinfo.hardwareinfo.ManufacturedYearPreferenceController.<init>(ManufacturedYearPreferenceController.kt:26)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:143)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 12:50:17.882  1115  5507 E HardwareInfoFeatureProviderImpl: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:17.910  3731  4134 D TrafficStats: tagSocket(88) with statsTag=0x30000408, statsUid=-1
+12-12 12:50:17.922  1115  5507 D CustomizableLockScreenUtils: is_custom_lock_screen_quick_affordances_feature_enabled=1
+12-12 12:50:17.940  3731  5110 E MDM     : [193] aywf.a: No Google accounts; deferring server state update.
+12-12 12:50:17.957  1115  5507 D CustomizableLockScreenUtils: is_custom_lock_screen_quick_affordances_feature_enabled=1
+12-12 12:50:17.960   899  1096 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-12 12:50:17.961  3543  4811 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService finished executing. cause:5 result: 1 elapsed_millis: 456 uptime_millis: 456 exec_start_elapsed_seconds: 155 [CONTEXT service_id=218 ]
+12-12 12:50:17.964   899  1096 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-12 12:50:17.964   899  1096 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-12 12:50:17.965   899  1096 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-12 12:50:17.973  1115  5507 D CustomizableLockScreenUtils: is_custom_lock_screen_quick_affordances_feature_enabled=1
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: Get slice data from XML failed
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.telephony.CallsDefaultSubscriptionController.<init> [class android.content.Context, class java.lang.String]
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at java.lang.Class.getConstructor0(Class.java:3325)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at java.lang.Class.getConstructor(Class.java:2485)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:141)
+12-12 12:50:17.976  1115  5507 W SliceDataConverter: 	... 19 more
+12-12 12:50:17.976  1115  5507 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: Get slice data from XML failed
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.<init> [class android.content.Context, class java.lang.String]
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at java.lang.Class.getConstructor0(Class.java:3325)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at java.lang.Class.getConstructor(Class.java:2485)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:141)
+12-12 12:50:17.980  1115  5507 W SliceDataConverter: 	... 19 more
+12-12 12:50:17.981  1115  5507 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-12 12:50:17.993  1115  5507 I ActiveUnlockStatusUtils: authority not set
+12-12 12:50:17.993  1115  5507 I ActiveUnlockStatusUtils: authority not set
+12-12 12:50:17.993  1115  5507 I ActiveUnlockStatusUtils: authority not set
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: Get slice data from XML failed
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.NetworkProviderSimsCategoryController
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.NetworkProviderSimsCategoryController.<init> [class android.content.Context, class java.lang.String]
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at java.lang.Class.getConstructor0(Class.java:3325)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at java.lang.Class.getConstructor(Class.java:2485)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:141)
+12-12 12:50:17.993  1115  5507 W SliceDataConverter: 	... 19 more
+12-12 12:50:17.993  1115  5507 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-12 12:50:17.994  1115  5507 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-12 12:50:17.995  1115  5507 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-12 12:50:17.997  1115  5507 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-12 12:50:17.959  3731  4134 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-12 12:50:18.003  3731  4134 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 12:50:18.003  3731  4134 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 12:50:18.007  1115  5507 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-12 12:50:18.007  1115  5507 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: Get slice data from XML failed
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.accessibility.VibrationMainSwitchPreferenceController
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:143)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	... 19 more
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1115_6,5,main] that has not called Looper.prepare()
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at android.os.Handler.<init>(Handler.java:227)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at android.os.Handler.<init>(Handler.java:194)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	at com.android.settings.accessibility.VibrationMainSwitchPreferenceController.<init>(VibrationMainSwitchPreferenceController.java:52)
+12-12 12:50:18.009  1115  5507 W SliceDataConverter: 	... 22 more
+12-12 12:50:18.009  1115  5507 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-12 12:50:18.009   336  5533 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-12 12:50:18.011   336  5534 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: No service published for: ethernet
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:166)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$139.createService(SystemServiceRegistry.java:1872)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:1971)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1645)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2212)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:934)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.content.Context.getSystemService(Context.java:4420)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at com.android.settings.network.EthernetTetherPreferenceController.<init>(EthernetTetherPreferenceController.java:48)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:143)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 12:50:18.017  1115  5507 E SystemServiceRegistry: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:18.018   336  5535 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: Get slice data from XML failed
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at java.lang.Class.classForName(Native Method)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:536)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:467)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:139)
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	... 19 more
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-12 12:50:18.025  1115  5507 W SliceDataConverter: 	... 23 more
+12-12 12:50:18.025  1115  5507 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-12 12:50:18.028  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.android.nfc.
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: Get slice data from XML failed
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.telephony.CallsDefaultSubscriptionController.<init> [class android.content.Context, class java.lang.String]
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at java.lang.Class.getConstructor0(Class.java:3325)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at java.lang.Class.getConstructor(Class.java:2485)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:141)
+12-12 12:50:18.030  1115  5507 W SliceDataConverter: 	... 19 more
+12-12 12:50:18.030  1115  5507 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-12 12:50:18.033  1534  2590 I AiAiEcho: AppIndexer Package:[com.android.nfc] UserProfile:[0] Enabled:[false].
+12-12 12:50:18.044   336  5534 I resolv  : res_nsend: used send_dg 93 terrno: 0
+12-12 12:50:18.044   336  5534 I resolv  : doQuery: rcode=0, ancount=2, return value=93
+12-12 12:50:18.056   336  5535 I resolv  : res_nsend: used send_dg 69 terrno: 0
+12-12 12:50:18.056   336  5535 I resolv  : doQuery: rcode=0, ancount=2, return value=69
+12-12 12:50:18.057  5206  5297 D TrafficStats: tagSocket(93) with statsTag=0xffffffff, statsUid=-1
+12-12 12:50:18.069  1174  1230 D ModelWriter: removing items from db . Reason: [removed because the corresponding package or component is removed. mOp=2 removedPackages=[com.android.nfc] removedComponents=[]]
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: Get slice data from XML failed
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:146)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceBuilderUtils.getPreferenceController(SliceBuilderUtils.java:354)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromXML(SliceDataConverter.java:204)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceDataFromProvider(SliceDataConverter.java:149)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SliceDataConverter.getSliceData(SliceDataConverter.java:119)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.getSliceData(SlicesIndexer.java:94)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesIndexer.indexSliceData(SlicesIndexer.java:75)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesFeatureProviderImpl.indexSliceData(SlicesFeatureProviderImpl.java:63)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.verifyIndexing(SlicesDatabaseAccessor.java:194)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceUris(SlicesDatabaseAccessor.java:96)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at com.android.settings.slices.SettingsSliceProvider.onGetSliceDescendants(SettingsSliceProvider.java:337)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.onGetSliceDescendants(SliceProviderWrapperContainer.java:166)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.handleGetDescendants(SliceProvider.java:425)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at android.app.slice.SliceProvider.call(SliceProvider.java:406)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at androidx.slice.compat.SliceProviderWrapperContainer$SliceProviderWrapper.call(SliceProviderWrapperContainer.java:123)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider.call(ContentProvider.java:2679)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:628)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:307)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at java.lang.Class.classForName(Native Method)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:536)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at java.lang.Class.forName(Class.java:467)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	at com.android.settings.core.BasePreferenceController.createInstance(BasePreferenceController.java:139)
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	... 19 more
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-12 12:50:18.074  1115  5507 W SliceDataConverter: 	... 23 more
+12-12 12:50:18.075  1115  5507 W ElapsedTimeUtils: getElapsedTime: sSuwFinishedTimeStamp is null
+12-12 12:50:18.114  1174  1871 D EGL_emulation: app_time_stats: avg=1530.04ms min=17.37ms max=3042.72ms count=2
+12-12 12:50:18.118  4817  5516 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@2d130df
+12-12 12:50:18.176  4817  5442 I Bugle   : VerifiedSmsEnabledCheckerImpl: VSMS is disabled via Phenotype flag.
+12-12 12:50:18.186  1115  5507 W SliceData: Highlight menu key res is empty: com.android.settings.accessibility.AccessibilitySlicePreferenceController
+12-12 12:50:18.186  1115  5507 W SliceData: Highlight menu key res is empty: com.android.settings.accessibility.AccessibilitySlicePreferenceController
+12-12 12:50:18.192  1115  5507 D SlicesIndexer: Indexing slices database took: 382
+12-12 12:50:18.201  4817  4946 I Bugle   : VerifiedSmsStartupTask: Checking if Verified SMS tasks should be enqueued. feature supported: false, feature enabled: false, eligible / has registered key: false, C11N: false
+12-12 12:50:18.201  4817  4946 I Bugle   : VerifiedSmsStartupTask: Not enqueuing VSMS periodic task, VSMS is disabled or not supported.
+12-12 12:50:18.201  4817  4967 I Bugle   : VerifiedSmsStartupTask: Not calling C11N to get phone numbers.
+12-12 12:50:18.204  1115  5507 D SettingsSliceProvider: Allowlisting 13 uris to 3 pkgs.
+12-12 12:50:18.267  1115  5507 D SlicesIndexer: Slices already indexed - returning.
+12-12 12:50:18.268  1115  5507 D SettingsSliceProvider: Allowlisting 5 uris to 3 pkgs.
+12-12 12:50:18.278  3731  4134 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-12 12:50:18.281  1115  5507 D SettingsSliceProvider: onBindSlice start: content://com.android.settings.slices/action/os_firmware_version
+12-12 12:50:18.284  3731  4134 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 12:50:18.285  3731  4134 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 12:50:18.290  1115  3283 D SlicesIndexer: Slices already indexed - returning.
+12-12 12:50:18.290  1115  3283 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController
+12-12 12:50:18.291  1115  5507 V SettingsSliceProvider: onBindSlice end
+12-12 12:50:18.293  1115  3283 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/os_firmware_version) in: 4
+12-12 12:50:18.295  1115  4753 D SlicesIndexer: Slices already indexed - returning.
+12-12 12:50:18.295  1115  4753 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/media_volume
+12-12 12:50:18.296  1115  4753 D SliceBroadcastRelay: Registering Uri for broadcast relay: content://com.android.settings.slices/action/volume_slices
+12-12 12:50:18.298  1115  3283 D SlicesIndexer: Slices already indexed - returning.
+12-12 12:50:18.299  1115  3283 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/call_volume
+12-12 12:50:18.301  1115  1115 D SettingsSliceProvider: Starting background worker for: content://com.android.settings.slices/action/media_volume
+12-12 12:50:18.301  1115  1115 D SliceBackgroundWorker: create instance: class com.android.settings.media.MediaOutputIndicatorWorker
+12-12 12:50:18.302  1115  4753 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/media_volume) in: 7
+12-12 12:50:18.303  1115  3283 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/call_volume) in: 5
+12-12 12:50:18.305  1115  4753 W LocalMediaManager: BluetoothAdapter is null or muting expected device not exist
+12-12 12:50:18.307  3543  4811 W .gms.persistent: Long monitor contention with owner netscheduler-queue-handler (4775) at void bytb.o(int)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4) waiters=0 in void bytb.u(byps, int) for 222ms
+12-12 12:50:18.308  1115  3283 D SlicesIndexer: Slices already indexed - returning.
+12-12 12:50:18.309  1115  3283 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/separate_ring_volume
+12-12 12:50:18.310  1115  3283 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/separate_ring_volume) in: 2
+12-12 12:50:18.312  3543  3543 I GCoreUlr: Unbound from all signal providers.
+12-12 12:50:18.313  3543  3543 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-12 12:50:18.318  1115  4753 D SlicesIndexer: Slices already indexed - returning.
+12-12 12:50:18.319  1115  4753 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/notification_volume
+12-12 12:50:18.319  1115  4753 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/notification_volume) in: 1
+12-12 12:50:18.328  1115  3283 D SlicesIndexer: Slices already indexed - returning.
+12-12 12:50:18.329  1115  3283 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/alarm_volume
+12-12 12:50:18.330  1115  3283 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/alarm_volume) in: 2
+12-12 12:50:18.334  1115  4753 D SlicesIndexer: Slices already indexed - returning.
+12-12 12:50:18.334  3543  4811 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService started execution. cause:5 exec_start_elapsed_seconds: 155 [CONTEXT service_id=218 ]
+12-12 12:50:18.335  1115  4753 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-12 12:50:18.335  1115  4753 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/hardware_info_device_model) in: 1
+12-12 12:50:18.339  1115  3283 D SlicesIndexer: Slices already indexed - returning.
+12-12 12:50:18.341  1115  3283 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/screen_magnification_gestures_preference_screen) in: 2
+12-12 12:50:18.341  1115  4753 D SlicesIndexer: Slices already indexed - returning.
+12-12 12:50:18.342  1115  4753 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/gesture_double_tap_power) in: 1
+12-12 12:50:18.345  1115  5507 D SubscriptionUtil: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-16749196 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: null access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: null access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: null access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: null access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT]]
+12-12 12:50:18.349  1115  5507 D SubscriptionUtil: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-16749196 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: null access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: null access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: null access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: null access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT]]
+12-12 12:50:18.350  1115  5507 D SubscriptionUtil: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-16749196 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: null access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: null access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: null access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: null access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT]]
+12-12 12:50:18.351  1115  5507 D SubscriptionUtil: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-16749196 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: null access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: null access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: null access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: null access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT]]
+12-12 12:50:18.404  3731  3911 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-12 12:50:18.409  1115  5507 D WifiCallingSliceHelper: Wifi calling is either not provisioned or not enabled by Platform
+12-12 12:50:18.415  1115  3283 D SlicesIndexer: Slices already indexed - returning.
+12-12 12:50:18.416  1115  3283 D SettingsSliceProvider: Built slice (content://android.settings.slices/action/battery_saver) in: 1
+12-12 12:50:18.418  1115  4753 D SlicesIndexer: Slices already indexed - returning.
+12-12 12:50:18.422  1115  4753 D SettingsSliceProvider: Built slice (content://android.settings.slices/action/airplane_mode) in: 4
+12-12 12:50:18.433  1115  5507 D WifiSlice: calling uid name : com.google.android.settings.intelligence
+12-12 12:50:18.482   899  1096 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-12 12:50:18.484   899  1096 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-12 12:50:18.484   899  1096 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-12 12:50:18.485   899  1096 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-12 12:50:18.544   336  5541 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10128 0}
+12-12 12:50:18.545  4240  5451 D TrafficStats: tagSocket(113) with statsTag=0x1809, statsUid=-1
+12-12 12:50:18.547  4240  5451 D TrafficStats: tagSocket(113) with statsTag=0x1809, statsUid=-1
+12-12 12:50:18.549  4240  5451 D TrafficStats: tagSocket(113) with statsTag=0x1809, statsUid=-1
+12-12 12:50:18.557  4240  5451 W SystemServiceRegistry: No service published for: persistent_data_block
+12-12 12:50:18.615   526   538 I system_server: Background young concurrent copying GC freed 640627(21MB) AllocSpace objects, 26(520KB) LOS objects, 39% free, 32MB/52MB, paused 43us,225us total 231.808ms
+12-12 12:50:18.668   526  2265 D ConnectivityService: requestNetwork for uid/pid:10130/3173 activeRequest: null callbackRequest: 142 [NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10130 RequestorUid: 10130 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-12 12:50:18.673   526   822 D ConnectivityService: NetReassign [143 : null → 100] [c 0] [a 2] [i 2]
+12-12 12:50:18.673   526   813 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10130 RequestorUid: 10130 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-12 12:50:18.673   526   813 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10130 RequestorUid: 10130 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-12 12:50:18.673   526   813 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10130 RequestorUid: 10130 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-12 12:50:18.673   526   813 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10130 RequestorUid: 10130 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-12 12:50:18.721  3731  4134 I CheckinResponseProcess: From server: 1501 gservices [full] [CONTEXT service_id=130 ]
+12-12 12:50:18.726  3173  3173 I DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.startWork:66 starting work
+12-12 12:50:18.726  3731  3911 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-12 12:50:18.732  3173  3297 I DialerCountryCodeProvider: com.android.dialer.businessvoice.verifiedcall.impl.i18n.CountryCodeProvider.getSimCountryCodeInternal:85 returning Redacted-2-chars
+12-12 12:50:18.733  3173  3277 I DialerCachedVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.CachedVerifiedNumberProvider.refreshConstellationInfo:190 Retrieving constellation info and refreshing the cache.
+12-12 12:50:18.765  4240  4240 W binder:4240_7: type=1400 audit(0.0:183): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 12:50:18.776  4240  5451 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-12 12:50:18.773  4240  4240 W binder:4240_7: type=1400 audit(0.0:184): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 12:50:18.784  4240  5451 W libc    : Access denied finding property "service.adb.tls.port"
+12-12 12:50:18.802  1619  4977 D GservicesProvider: Update with URI content://com.google.android.gsf.gservices/main
+12-12 12:50:18.820  3173  3297 W DialerVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.VerifiedNumberProvider.lambda$getConstellationResponse$1:155 Failed to get constellation token.
+12-12 12:50:18.820  3173  3297 W DialerVerifiedNumberProvider: nkq: 5005:
+12-12 12:50:18.820  3173  3297 W DialerVerifiedNumberProvider: 	at nov.au(PG:1)
+12-12 12:50:18.820  3173  3297 W DialerVerifiedNumberProvider: 	at nnf.g(PG:2)
+12-12 12:50:18.820  3173  3297 W DialerVerifiedNumberProvider: 	at npo.a(Unknown Source:2)
+12-12 12:50:18.820  3173  3297 W DialerVerifiedNumberProvider: 	at npy.dm(PG:9)
+12-12 12:50:18.820  3173  3297 W DialerVerifiedNumberProvider: 	at ncz.onTransact(PG:4)
+12-12 12:50:18.820  3173  3297 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-12 12:50:18.820  3173  3297 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:18.828  3173  3297 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5005
+12-12 12:50:18.832  3173  3273 I WM-WorkerWrapper: Worker result RETRY for Work [ id=7bfacd7d-e74d-4fe1-8680-778d58fb1f5c, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker } ]
+12-12 12:50:18.952   892   903 I ndroid.systemui: Background young concurrent copying GC freed 482827(22MB) AllocSpace objects, 0(0B) LOS objects, 55% free, 16MB/38MB, paused 6.385ms,26us total 73.604ms
+12-12 12:50:18.966  4316  4360 I ogle.android.gm: Background concurrent copying GC freed 49839(3207KB) AllocSpace objects, 23(588KB) LOS objects, 49% free, 3811KB/7622KB, paused 51us,20us total 258.292ms
+12-12 12:50:18.970  3731  3911 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-12 12:50:19.008  3731  3911 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-12 12:50:19.046  3731  3911 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+12-12 12:50:19.073  1534  5355 I AiAiEcho: Settings changed for uri: content://settings/secure/autofill_user_data_max_category_count
+12-12 12:50:19.077  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.077  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.077  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.078  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.079  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.079  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.079  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.079  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.079  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.080  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.084  1534  5355 I AiAiEcho: Settings changed for uri: content://settings/secure/config_update_certificate
+12-12 12:50:19.085  1534  5355 I AiAiEcho: Settings changed for uri: content://settings/secure/print_service_search_uri
+12-12 12:50:19.085  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.085  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.085  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.086  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.086  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.086  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.086  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.086  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.086  1534  5355 I AiAiEcho: Settings changed for uri: content://settings/secure/autofill_service_search_uri
+12-12 12:50:19.087  1534  5355 I AiAiEcho: Settings changed for uri: content://settings/secure/facelock_detection_threshold
+12-12 12:50:19.087  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.087  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.087  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.087  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.087  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.087  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.087  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.088  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.088  1534  5355 I AiAiEcho: Settings changed for uri: content://settings/secure/pubkey_blacklist
+12-12 12:50:19.089  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.089  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.090  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.090  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.090  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.090  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.090  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.090  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.090  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.090  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.090  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.091  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.091  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.091  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.091  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.091  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.091  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.091  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.091  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.091  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.092  1534  5355 I AiAiEcho: Settings changed for uri: content://settings/secure/serial_blacklist
+12-12 12:50:19.093   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.093  1534  5355 I AiAiEcho: Settings changed for uri: content://settings/secure/facelock_liveliness_recognition_threshold
+12-12 12:50:19.093  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.094  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.094  1534  1598 I AiAiEcho: Settings changed for uri: content://settings/secure/autofill_field_classification
+12-12 12:50:19.095  1534  1598 I AiAiEcho: Settings changed for uri: content://settings/secure/dropbox:data_app_crash
+12-12 12:50:19.095  1534  1598 I AiAiEcho: Settings changed for uri: content://settings/secure/lockscreen.options
+12-12 12:50:19.096  1534  1598 I AiAiEcho: Settings changed for uri: content://settings/secure/ssl_session_cache
+12-12 12:50:19.096  1534  1598 I AiAiEcho: Settings changed for uri: content://settings/secure/dropbox:data_app_wtf
+12-12 12:50:19.096  1534  1598 I AiAiEcho: Settings changed for uri: content://settings/secure/send_action_app_error
+12-12 12:50:19.097   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.097   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.097  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.098  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.098  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.098  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.098  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.098  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.098  1534  1598 I AiAiEcho: Settings changed for uri: content://settings/secure/dropbox:data_app_anr
+12-12 12:50:19.099  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.099   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.099  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.099  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.099  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.099  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.100  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.100  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.100  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.100  1534  1598 I AiAiEcho: Settings changed for uri: content://settings/secure/facelock_max_center_movement
+12-12 12:50:19.100  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.100  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.100  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.100  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.102  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.102  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.102  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.103  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.104  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.104  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.104  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.105  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.106  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.106  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.106  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.106  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.107  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.107  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.107  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.107  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.108  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.108  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.108  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.108  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.108  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.108  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.108  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.108  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.109  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.109  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.109  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.109  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.112   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.117  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.118  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.118  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.118  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.119  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.120  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.120  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.120  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.120  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.120  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.120  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.121  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.121  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.122  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.122  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.122  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.124  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.124  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.124  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.126  5373  5409 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10132; state: ENABLED
+12-12 12:50:19.126  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.129  1619  4977 I GservicesProvider: main update completed
+12-12 12:50:19.130  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.130  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.130  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.130  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.133  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.133  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.133  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.133  5373  5458 W BugleRcsEngine: [63] bpxc.w: Unable to send diagnostic log
+12-12 12:50:19.133  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.162  3731  5489 I GmsModuleFndr: Beginning GMS chimera module scan
+12-12 12:50:19.168  3731  5489 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature antifingerprinting is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature appsearch_dynamite_impl is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature brella_dynamite is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature cameraconnectivity_impl is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature dck_management is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature easyunlock is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature enterprise is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature enterprise_zt_mp_complete is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature fast_pair is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature game_platform is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature games is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature growth_upgradeparty is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature tflite_dynamite is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature homegraph is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature magictether is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature maps_core is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature payse is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature play_cloud_search is disabled.
+12-12 12:50:19.191  3731  5489 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-12 12:50:19.192  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.192  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.192  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.192  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.192  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.193  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.193  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.193  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.193  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.193  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.194  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.195  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.195  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.195  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.196  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.197   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.197  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:50:19.197  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:50:19.197  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:50:19.197  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:50:19.198  3731  5489 I ModuleSetMgr: Download of container feature tflite_delegate_edgetpu is disabled.
+12-12 12:50:19.198  3731  5489 I ModuleSetMgr: Download of container feature tflite_delegate_test is disabled.
+12-12 12:50:19.198  3731  5489 I ModuleSetMgr: Download of container feature tflite_gpu_dynamite is disabled.
+12-12 12:50:19.198  3731  5489 I ModuleSetMgr: Download of container feature userstatus_impl is disabled.
+12-12 12:50:19.198  3731  5489 I ModuleSetMgr: Download of container feature usonia_iam is disabled.
+12-12 12:50:19.198  3731  5489 I ModuleSetMgr: Download of container feature vision.face is disabled.
+12-12 12:50:19.198  3731  5489 I ModuleSetMgr: Download of container feature vision.ica is disabled.
+12-12 12:50:19.198  3731  5489 I ModuleSetMgr: Download of container feature vision.ocr is disabled.
+12-12 12:50:19.198  3543  5307 I Herrevad: [294] aqwl.a: updateListenState
+12-12 12:50:19.199  3543  4797 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Updating password complexity components state.
+12-12 12:50:19.199  3543  4797 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-12 12:50:19.199  3543  4797 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-12 12:50:19.200  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.201  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.202  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.202  3731  5489 I ModuleSetMgr: Pending container module APKs: []
+12-12 12:50:19.202  3731  5489 I ModuleSetMgr: Pending non-container module APKs: []
+12-12 12:50:19.213  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.218  3731  4134 I Checkin : [CheckinRequestProcessor] Default Task : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+12-12 12:50:19.219  5373  5434 D BugleRcsEngine: log_saver already enabled
+12-12 12:50:19.219  5373  5461 I BugleRcsEngine: [66] EventHubProxy.subscribe: Adding event listener brml@64f585b for category 8 with key 105863259 for hub ENGINE
+12-12 12:50:19.225  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.226  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.228  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.229  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.234  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.243  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.244  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.246   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.246   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.246   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.246   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.246   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.247  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.255  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.260  4817  4817 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_FixupMessageStatusOnStartupAction elapsedRealTime: 156844 currentTimeMillis: 1797079819260
+12-12 12:50:19.260  4817  4817 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_ProcessPendingMessagesAction elapsedRealTime: 156844 currentTimeMillis: 1797079819260
+12-12 12:50:19.264  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.266  4817  5442 I BugleDataModel: FixupMessageStatusOnStartupAction: sendFailedCnt: 0, downloadFailedCnt: 0, partsProcessingFailedCnt: 0
+12-12 12:50:19.272   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.272   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.274  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.277  3731  4134 I Checkin : [CheckinOperation] Checkin Operation finished with result: SUCCESS finish time: 156861.
+12-12 12:50:19.280  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.283  4817  5442 I BugleDataModel: PendingMessagesProcessor: process from FixupMessageStatusOnStartupAction due to connectivity changed with delay 0 with queues:
+12-12 12:50:19.285  4817  5442 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel sms_send
+12-12 12:50:19.285  4817  5442 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel mms_send
+12-12 12:50:19.285  4817  5442 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel mms_download
+12-12 12:50:19.285  4817  5442 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel rcs_send
+12-12 12:50:19.285  4817  5442 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel rcs_ft_upload
+12-12 12:50:19.285  4817  5442 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel rcs_ft_download
+12-12 12:50:19.285  4817  5442 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel cloud_sync_send
+12-12 12:50:19.285  4817  5442 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel cloud_sync_attachment_download
+12-12 12:50:19.288  4817  5442 I BugleDataModel: PendingMessagesProcessor: process from ProcessPendingMessagesAction due to scheduled processing with delay 0 with queues:
+12-12 12:50:19.290  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.303   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.304  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 12:50:19.310  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:50:19.318   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.331  3731  5110 I AccountSeedingPrefetchI: AccountSeedingPrefetchInit intent operation started. [CONTEXT service_id=42 ]
+12-12 12:50:19.353  4817  4817 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 156937 currentTimeMillis: 1797079819353
+12-12 12:50:19.353  4817  5442 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_BACKGROUND_QUEUED_GenericWorkerQueueAction elapsedRealTime: 156937 currentTimeMillis: 1797079819353
+12-12 12:50:19.357  4817  4945 I BugleJobs: GenericWorkerQueueAction: Work found
+12-12 12:50:19.363   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:50:19.395  3731  5110 I SyncIntentOperation: Handling the intent: Intent { act=com.google.gservices.intent.action.GSERVICES_CHANGED flg=0x1000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-12 12:50:19.397  3731  5488 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] Initializing auth_folsom
+12-12 12:50:19.398   336   363 I netd    : tetherGetStats() -> {[]} <0.51ms>
+12-12 12:50:19.403  3731  5488 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.FolsomPublicKeyUpdateService is already enabled. Ignore.
+12-12 12:50:19.404  3731  5488 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+12-12 12:50:19.405   526  1068 V RecoverableKeyStoreMgr: Not updating secret types - same as old value.
+12-12 12:50:19.407   336   363 I netd    : bandwidthSetGlobalAlert(2097152) <0.09ms>
+12-12 12:50:19.410  3731  5488 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] Setting vault handle
+12-12 12:50:19.411   526  1068 V RecoverableKeyStoreMgr: Not updating server params - same as old value.
+12-12 12:50:19.413   526  1068 I RecoverySnapshotLstnrs: Registered listener for agent with uid 10128
+12-12 12:50:19.415  3731  5488 I RecoverableKeyStoreGms: [EnrollmentManager] Returning certificates list from cache [CONTEXT service_id=172 ]
+12-12 12:50:19.415  5206  5297 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10192; state: ENABLED
+12-12 12:50:19.422  3731  4124 I MobileDataHub: Scheduling periodic tasks
+12-12 12:50:19.425  3731  4124 W MobileDataHub: [Service] appsupload-periodic periodic task disabled
+12-12 12:50:19.431  3731  5312 I MS_Utils: version of com.google.android.apps.maps = 1066937505
+12-12 12:50:19.432  3731  5312 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-12 12:50:19.442   526  1068 I RecoverableKeyStoreMgr: The cert file serial number is the same, so skip updating.
+12-12 12:50:19.455  3731  5312 W PrereqChecker: No rear-facing camera detected.
+12-12 12:50:19.456  3731  5312 I OcrModelUpStIntentOp: Downloading text recognizer
+12-12 12:50:19.458  3731  5488 I RecoverableKeyStoreGms: [EnrollmentManager] Recovery service is initialized. [CONTEXT service_id=172 ]
+12-12 12:50:19.471  3731  5312 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=com.google.gservices.intent.action.GSERVICES_CHANGED flg=0x1000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: Error reading snapshot for 10128 from disk
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10128.xml: open failed: ENOENT (No such file or directory)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at com.android.server.locksettings.recoverablekeystore.storage.RecoverySnapshotStorage.readFromDisk(RecoverySnapshotStorage.java:152)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at com.android.server.locksettings.recoverablekeystore.storage.RecoverySnapshotStorage.get(RecoverySnapshotStorage.java:104)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at com.android.server.locksettings.recoverablekeystore.RecoverableKeyStoreManager.getKeyChainSnapshot(RecoverableKeyStoreManager.java:369)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at com.android.server.locksettings.LockSettingsService.getKeyChainSnapshot(LockSettingsService.java:2494)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at com.android.internal.widget.ILockSettings$Stub.onTransact(ILockSettings.java:838)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at libcore.io.Linux.open(Native Method)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-12 12:50:19.474   526  1068 E RecoverySnapshotStorage: 	... 8 more
+12-12 12:50:19.479   526  1068 W PlatformKeyManager: Platform generation ID was 0 but no entry was present in AndroidKeyStore. Generating fresh key.
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.generateKey(RecoveryController.java:569)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at qiw.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at qiw.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):15)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at qfw.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):68)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at com.google.android.gms.auth.folsom.operation.GserviceChangeIntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at com.android.internal.widget.ILockSettings$Stub$Proxy.generateKey(ILockSettings.java:1679)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.generateKey(RecoveryController.java:556)
+12-12 12:50:19.488  3731  5488 W RecoverableKeyStoreGms: 	... 12 more
+12-12 12:50:19.497  3731  5274 I GmsModuleFndr: Beginning GMS chimera module scan
+12-12 12:50:19.508  3731  5274 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-12 12:50:19.512  3731  5274 I ModuleSetMgr: Download of container feature antifingerprinting is disabled.
+12-12 12:50:19.512  3731  5274 I ModuleSetMgr: Download of container feature appsearch_dynamite_impl is disabled.
+12-12 12:50:19.512  3731  5274 I ModuleSetMgr: Download of container feature brella_dynamite is disabled.
+12-12 12:50:19.512  3731  5274 I ModuleSetMgr: Download of container feature cameraconnectivity_impl is disabled.
+12-12 12:50:19.513  3731  5274 I ModuleSetMgr: Download of container feature dck_management is disabled.
+12-12 12:50:19.513  3731  5274 I ModuleSetMgr: Download of container feature easyunlock is disabled.
+12-12 12:50:19.516  3731  5274 I ModuleSetMgr: Download of container feature enterprise is disabled.
+12-12 12:50:19.516  3731  5274 I ModuleSetMgr: Download of container feature enterprise_zt_mp_complete is disabled.
+12-12 12:50:19.516  3731  5274 I ModuleSetMgr: Download of container feature fast_pair is disabled.
+12-12 12:50:19.517  3731  5274 I ModuleSetMgr: Download of container feature game_platform is disabled.
+12-12 12:50:19.517  3731  5274 I ModuleSetMgr: Download of container feature games is disabled.
+12-12 12:50:19.517  3731  5274 I ModuleSetMgr: Download of container feature growth_upgradeparty is disabled.
+12-12 12:50:19.517  3731  5274 I ModuleSetMgr: Download of container feature tflite_dynamite is disabled.
+12-12 12:50:19.517  3731  5274 I ModuleSetMgr: Download of container feature homegraph is disabled.
+12-12 12:50:19.517  3731  5274 I ModuleSetMgr: Download of container feature magictether is disabled.
+12-12 12:50:19.517  3731  5274 I ModuleSetMgr: Download of container feature maps_core is disabled.
+12-12 12:50:19.518  3731  5274 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+12-12 12:50:19.518  3731  5274 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+12-12 12:50:19.518  3731  5274 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-12 12:50:19.518  3731  5274 I ModuleSetMgr: Download of container feature payse is disabled.
+12-12 12:50:19.518  3731  5274 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-12 12:50:19.518  3731  5274 I ModuleSetMgr: Download of container feature play_cloud_search is disabled.
+12-12 12:50:19.518  3731  5274 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-12 12:50:19.518  3731  5274 I ModuleSetMgr: Download of container feature tflite_delegate_edgetpu is disabled.
+12-12 12:50:19.518  3731  5274 I ModuleSetMgr: Download of container feature tflite_delegate_test is disabled.
+12-12 12:50:19.519  3731  5274 I ModuleSetMgr: Download of container feature tflite_gpu_dynamite is disabled.
+12-12 12:50:19.519  3731  5274 I ModuleSetMgr: Download of container feature userstatus_impl is disabled.
+12-12 12:50:19.519  3731  5274 I ModuleSetMgr: Download of container feature usonia_iam is disabled.
+12-12 12:50:19.519  3731  5274 I ModuleSetMgr: Download of container feature vision.face is disabled.
+12-12 12:50:19.519  3731  5274 I ModuleSetMgr: Download of container feature vision.ica is disabled.
+12-12 12:50:19.519  3731  5274 I ModuleSetMgr: Download of container feature vision.ocr is disabled.
+12-12 12:50:19.525  3731  5274 I ModuleSetMgr: Pending container module APKs: []
+12-12 12:50:19.525  3731  5274 I ModuleSetMgr: Pending non-container module APKs: []
+12-12 12:50:19.557  1619  1640 I ocess.gservices: Background concurrent copying GC freed 69747(2456KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 3258KB/6516KB, paused 330us,9us total 102.721ms
+12-12 12:50:19.566  3731  5489 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 2.
+12-12 12:50:19.572  3731  4124 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+12-12 12:50:19.574  3731  4124 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+12-12 12:50:19.600  3731  3911 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-12 12:50:19.602  3731  3911 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:19.604  3543  4811 W .gms.persistent: Long monitor contention with owner netscheduler-queue-handler (4775) at void bytb.o(int)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4) waiters=0 in int bytb.r(byps) for 222ms
+12-12 12:50:19.607  3731  3761 I gle.android.gms: Background concurrent copying GC freed 144309(7582KB) AllocSpace objects, 104(5560KB) LOS objects, 49% free, 19MB/38MB, paused 913us,18us total 553.941ms
+12-12 12:50:19.623  3731  3911 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:19.630  4817  5442 I BugleJobs: GenericWorkerQueueAction: Rescheduling immediately to continue processing since we didn't yet reach the end.
+12-12 12:50:19.632  4817  4923 I BugleRcsProvisioning: RcsProvisioningTrigger: onGservicesUpdated
+12-12 12:50:19.632  4817  4923 I BugleRcsProvisioning: RcsProvisioningTrigger: updateRcsAvailability : hint = GSERVICE_UPDATE
+12-12 12:50:19.634  4817  5440 W BugleRcsEngine: [89] bpxc.w: Unable to send diagnostic log
+12-12 12:50:19.637  4817  4945 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_RESPONSE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 157221 currentTimeMillis: 1797079819637
+12-12 12:50:19.642  4817  4923 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityAsync, hint: GSERVICE_UPDATE
+12-12 12:50:19.642  4817  4923 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: updateAvailabilityAsync: scheduling updateRcsAvailability call, hint: GSERVICE_UPDATE, enableWelcomePopupWithoutGoogleTos: false, reshowSuccessPopup: false
+12-12 12:50:19.645  4817  4945 W BugleRcsEngine: [48] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-12 12:50:19.649  4817  4945 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-12 12:50:19.649  4817  4945 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: updateRcsAvailability, currentAvailability: 2, newAvailability: 2, hint: GSERVICE_UPDATE
+12-12 12:50:19.650  4817  4944 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to RCS is disabled for this carrier by Google, lastAvailability is RCS is disabled for this carrier by Google, simId hash = -8387881539458932146, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-12 12:50:19.653  4817  4960 D BugleRcsEngine: log_saver already enabled
+12-12 12:50:19.657  3731  3911 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: The extras of the task (com.google.android.gms.ocr.service.ModelCleanUpTaskService:type_[2]) are not valid to be persisted so that the task is not persisted [CONTEXT service_id=218 ]
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: 	at awaz.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: 	at byui.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):44)
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: 	at bytb.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: 	at bytb.u(:com.google.android.gms@231818047@23.18.18 (190800-535401451):20)
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: 	at bytb.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: 	at byot.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-12 12:50:19.661  3543  4811 W NetworkScheduler: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 12:50:19.668  3543  5443 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction com.google.gservices.intent.action.GSERVICES_CHANGED
+12-12 12:50:19.676  3543  4811 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService finished executing. cause:5 result: 1 elapsed_millis: 1378 uptime_millis: 1378 exec_start_elapsed_seconds: 155 [CONTEXT service_id=218 ]
+12-12 12:50:19.679  3731  3911 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-12 12:50:19.686  3731  3911 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-12 12:50:19.689   526  2956 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-12 12:50:19.692   526   526 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-12 12:50:19.698   526  2956 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-12 12:50:19.700   526  2956 I RemoteProvisionSysSvc: Fetching key 10128 for client 213703763
+12-12 12:50:19.700   526  2956 I RegistrationProxy: getKeyAsync operation started with callback 45959568
+12-12 12:50:19.700  4273  4375 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10128, callback: 84906471
+12-12 12:50:19.700  4273  4375 I RkpdRegistrationBinder: Key successfully assigned to client
+12-12 12:50:19.700   526   526 I RemoteProvisionSysSvc: Successfully fetched key for client 213703763
+12-12 12:50:19.705  3731  3911 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-12 12:50:19.735  3543  5443 I GCoreUlr: WorldUpdater:com.google.gservices.intent.action.GSERVICES_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-12 12:50:19.739  3543  5443 I GCoreUlr: Unbound from all signal providers.
+12-12 12:50:19.769  3543  3543 I GCoreUlr: Unbound from all signal providers.
+12-12 12:50:19.769  3543  3543 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-12 12:50:19.870  3543  4811 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-12 12:50:19.887  3543  5443 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 86 uptime_millis: 86 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-12 12:50:19.906  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.googlequicksearchbox.
+12-12 12:50:19.907  1534  2722 I AiAiEcho: AppIndexer Package:[com.google.android.googlequicksearchbox] UserProfile:[0] Enabled:[true].
+12-12 12:50:19.908  1534  2722 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.googlequicksearchbox], userId:[0], reason:[package is updated.].
+12-12 12:50:19.944  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-12 12:50:19.946  1534  2590 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-12 12:50:19.947  1534  2590 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-12 12:50:19.958   526   559 E system_server: No package ID 7f found for resource ID 0x7f08060c.
+12-12 12:50:19.958   526   559 E system_server: No package ID 7f found for resource ID 0x7f15043b.
+12-12 12:50:19.975  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gm.
+12-12 12:50:19.976  1534  2805 I AiAiEcho: AppIndexer Package:[com.google.android.gm] UserProfile:[0] Enabled:[true].
+12-12 12:50:19.977  1534  2805 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gm], userId:[0], reason:[package is updated.].
+12-12 12:50:19.979   526   559 E system_server: No package ID 7f found for resource ID 0x7f08060c.
+12-12 12:50:19.980   526   559 E system_server: No package ID 7f found for resource ID 0x7f15043b.
+12-12 12:50:19.987  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gm.
+12-12 12:50:19.988  1534  2804 I AiAiEcho: AppIndexer Package:[com.google.android.gm] UserProfile:[0] Enabled:[true].
+12-12 12:50:19.988  1534  2804 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gm], userId:[0], reason:[package is updated.].
+12-12 12:50:20.014  3731  4749 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-12 12:50:20.018  3543  4811 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService started execution. cause:5 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-12 12:50:20.029  4240  4240 W binder:4240_1: type=1400 audit(0.0:185): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 12:50:20.034  4240  4261 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-12 12:50:20.040  4240  4261 W libc    : Access denied finding property "service.adb.tls.port"
+12-12 12:50:20.033  4240  4240 W binder:4240_1: type=1400 audit(0.0:186): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-12 12:50:20.056  3731  4749 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-12 12:50:20.072  1174  1871 D EGL_emulation: app_time_stats: avg=1957.84ms min=1957.84ms max=1957.84ms count=1
+12-12 12:50:20.144  3731  4749 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-12 12:50:20.156  3731  4749 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-12 12:50:20.156  3731  4749 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:20.218  4240  4261 D TrafficStats: tagSocket(113) with statsTag=0x1809, statsUid=-1
+12-12 12:50:20.250  4240  4261 D TrafficStats: tagSocket(113) with statsTag=0x1809, statsUid=-1
+12-12 12:50:20.258  4240  4261 D TrafficStats: tagSocket(113) with statsTag=0x1809, statsUid=-1
+12-12 12:50:20.295   526   559 E system_server: No package ID 7f found for resource ID 0x7f08060c.
+12-12 12:50:20.296   526   559 E system_server: No package ID 7f found for resource ID 0x7f15043b.
+12-12 12:50:20.300  3543  3543 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.instantapps.START pkg=com.google.android.gms }
+12-12 12:50:20.327  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gm.
+12-12 12:50:20.328  1534  2722 I AiAiEcho: AppIndexer Package:[com.google.android.gm] UserProfile:[0] Enabled:[true].
+12-12 12:50:20.328  1534  2722 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gm], userId:[0], reason:[package is updated.].
+12-12 12:50:20.371  3731  4749 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:20.371  3731  4749 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-12 12:50:20.372  3731  4749 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-12 12:50:20.425  3731  4749 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-12 12:50:20.427  3731  4749 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-12 12:50:20.440  3543  4811 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService finished executing. cause:5 result: 1 elapsed_millis: 474 uptime_millis: 474 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-12 12:50:20.506  3731  3731 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdh.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-12 12:50:20.508  3731  3731 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdh.service.listener.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-12 12:50:20.584  3731  3731 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-12 12:50:20.599  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.rkpdapp.
+12-12 12:50:20.600  1534  2805 I AiAiEcho: AppIndexer Package:[com.google.android.rkpdapp] UserProfile:[0] Enabled:[true].
+12-12 12:50:20.600  1534  2805 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.rkpdapp], userId:[0], reason:[package is updated.].
+12-12 12:50:20.612  3731  4749 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:20.631  4240  4261 W SystemServiceRegistry: No service published for: persistent_data_block
+12-12 12:50:20.657  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-12 12:50:20.658  1534  2590 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-12 12:50:20.659  1534  2590 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-12 12:50:20.686  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.projection.gearhead.
+12-12 12:50:20.687  1534  2804 I AiAiEcho: AppIndexer Package:[com.google.android.projection.gearhead] UserProfile:[0] Enabled:[true].
+12-12 12:50:20.688  1534  2804 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.projection.gearhead], userId:[0], reason:[package is updated.].
+12-12 12:50:20.706  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.rkpdapp.
+12-12 12:50:20.707  1534  2590 I AiAiEcho: AppIndexer Package:[com.google.android.rkpdapp] UserProfile:[0] Enabled:[true].
+12-12 12:50:20.707  1534  2590 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.rkpdapp], userId:[0], reason:[package is updated.].
+12-12 12:50:20.724  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-12 12:50:20.725  1534  2805 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-12 12:50:20.725  1534  2805 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-12 12:50:20.737  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.settings.intelligence.
+12-12 12:50:20.738  1534  2722 I AiAiEcho: AppIndexer Package:[com.google.android.settings.intelligence] UserProfile:[0] Enabled:[true].
+12-12 12:50:20.738  1534  2722 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.settings.intelligence], userId:[0], reason:[package is updated.].
+12-12 12:50:20.753  3731  3912 W gle.android.gms: Long monitor contention with owner lowpool[15] (4749) at dlqv acea.h(java.util.concurrent.Callable, long, java.util.concurrent.TimeUnit)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7) waiters=0 in void acdz.run() for 113ms
+12-12 12:50:20.758  3731  4749 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:20.766  3731  4749 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:20.818  3731  4749 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:20.821   892   903 I ndroid.systemui: Background young concurrent copying GC freed 479537(21MB) AllocSpace objects, 0(0B) LOS objects, 54% free, 17MB/38MB, paused 29us,38us total 131.249ms
+12-12 12:50:20.834   892   892 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 12:50:20.834   474   518 D mediaserver: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-12 12:50:20.835   474   518 D mediaserver: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+12-12 12:50:20.847  3731  4749 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:20.951  5373  5559 V ClearcutMetricXmitter: Transmission is done.
+12-12 12:50:20.961  3731  4749 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:20.970  3731  4749 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:20.971  3731  4749 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:20.980  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-12 12:50:20.981  1534  2804 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-12 12:50:20.982  1534  2804 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-12 12:50:21.003   892   947 D EGL_emulation: app_time_stats: avg=4050.18ms min=4050.18ms max=4050.18ms count=1
+12-12 12:50:21.030   526   559 E system_server: No package ID 7f found for resource ID 0x7f08060c.
+12-12 12:50:21.036   526   559 E system_server: No package ID 7f found for resource ID 0x7f15043b.
+12-12 12:50:21.053  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gm.
+12-12 12:50:21.054  1534  2590 I AiAiEcho: AppIndexer Package:[com.google.android.gm] UserProfile:[0] Enabled:[true].
+12-12 12:50:21.056  1534  2590 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gm], userId:[0], reason:[package is updated.].
+12-12 12:50:21.064  3543  4282 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 12:50:21.074  3543  4282 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 12:50:21.117  1174  1871 D EGL_emulation: app_time_stats: avg=208.91ms min=50.57ms max=678.32ms count=5
+12-12 12:50:21.118  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-12 12:50:21.119  1534  2805 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-12 12:50:21.119  1534  2805 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-12 12:50:21.161  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:21.162  3543  3777 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 12:50:21.193  3543  3777 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 12:50:21.203  3543  3777 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 12:50:21.224  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:21.225  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.settings.intelligence.
+12-12 12:50:21.226  1534  2722 I AiAiEcho: AppIndexer Package:[com.google.android.settings.intelligence] UserProfile:[0] Enabled:[true].
+12-12 12:50:21.226  1534  2722 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.settings.intelligence], userId:[0], reason:[package is updated.].
+12-12 12:50:21.265  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.apps.wellbeing.
+12-12 12:50:21.266  1534  2804 I AiAiEcho: AppIndexer Package:[com.google.android.apps.wellbeing] UserProfile:[0] Enabled:[true].
+12-12 12:50:21.266  1534  2804 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.apps.wellbeing], userId:[0], reason:[package is updated.].
+12-12 12:50:21.277   526   559 E system_server: No package ID 7f found for resource ID 0x7f08060c.
+12-12 12:50:21.278   526   559 E system_server: No package ID 7f found for resource ID 0x7f15043b.
+12-12 12:50:21.279  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-12 12:50:21.284  1534  2590 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-12 12:50:21.284  1534  2590 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-12 12:50:21.289  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gm.
+12-12 12:50:21.290  1534  2804 I AiAiEcho: AppIndexer Package:[com.google.android.gm] UserProfile:[0] Enabled:[true].
+12-12 12:50:21.290  1534  2804 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gm], userId:[0], reason:[package is updated.].
+12-12 12:50:21.299  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.apps.wellbeing.
+12-12 12:50:21.301  1534  2722 I AiAiEcho: AppIndexer Package:[com.google.android.apps.wellbeing] UserProfile:[0] Enabled:[true].
+12-12 12:50:21.301  1534  2722 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.apps.wellbeing], userId:[0], reason:[package is updated.].
+12-12 12:50:21.374  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:21.376  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-12 12:50:21.378  1534  2805 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-12 12:50:21.378  1534  2805 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-12 12:50:21.386  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:21.389  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:21.390  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:21.397   526   559 E system_server: No package ID 7f found for resource ID 0x7f0202f5.
+12-12 12:50:21.398   526   559 E system_server: No package ID 7f found for resource ID 0x7f041721.
+12-12 12:50:21.398   526   559 E system_server: No package ID 7f found for resource ID 0x7f0202f4.
+12-12 12:50:21.398   526   559 E system_server: No package ID 7f found for resource ID 0x7f040768.
+12-12 12:50:21.398   526   559 E system_server: No package ID 7f found for resource ID 0x7f0202f3.
+12-12 12:50:21.399   526   559 E system_server: No package ID 7f found for resource ID 0x7f040f6f.
+12-12 12:50:21.401  3543  5048 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-12 12:50:21.410  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.android.settings.
+12-12 12:50:21.411  1534  2590 I AiAiEcho: AppIndexer Package:[com.android.settings] UserProfile:[0] Enabled:[true].
+12-12 12:50:21.411  1534  2590 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.android.settings], userId:[0], reason:[package is updated.].
+12-12 12:50:21.522   526   559 E system_server: No package ID 7f found for resource ID 0x7f08038b.
+12-12 12:50:21.522   526   559 E system_server: No package ID 7f found for resource ID 0x7f150be5.
+12-12 12:50:21.522   526   559 E system_server: No package ID 7f found for resource ID 0x7f150be5.
+12-12 12:50:21.522   526   559 E system_server: No package ID 7f found for resource ID 0x7f150be4.
+12-12 12:50:21.543  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:21.544  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:21.558  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.apps.messaging.
+12-12 12:50:21.559  1534  2804 I AiAiEcho: AppIndexer Package:[com.google.android.apps.messaging] UserProfile:[0] Enabled:[true].
+12-12 12:50:21.560  1534  2804 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.apps.messaging], userId:[0], reason:[package is updated.].
+12-12 12:50:21.610  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:21.624  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:21.634  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-12 12:50:21.638  1534  2722 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-12 12:50:21.639  1534  2722 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-12 12:50:21.724  1534  1534 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.ranjithkb.radio], userId:[0], reason:[package is added.].
+12-12 12:50:21.750  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-12 12:50:21.752  1534  2804 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-12 12:50:21.752  1534  2804 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-12 12:50:21.769  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:21.770  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:21.776  1534  1534 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.ranjithkb.radio.test], userId:[0], reason:[package is added.].
+12-12 12:50:21.848  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:21.856  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:21.976  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:21.984   526   538 I system_server: Background young concurrent copying GC freed 699692(19MB) AllocSpace objects, 33(916KB) LOS objects, 28% free, 37MB/52MB, paused 19.242ms,224us total 364.440ms
+12-12 12:50:22.024  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:22.052  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:22.053  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.ranjithkb.radio.
+12-12 12:50:22.054  1534  2805 I AiAiEcho: AppIndexer Package:[com.ranjithkb.radio] UserProfile:[0] Enabled:[true].
+12-12 12:50:22.054  1534  2805 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.ranjithkb.radio], userId:[0], reason:[package is updated.].
+12-12 12:50:22.063  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:22.064  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:22.070  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:22.075  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:22.078   336   363 I netd    : tetherGetStats() -> {[]} <11.33ms>
+12-12 12:50:22.093  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:22.115   336   363 I netd    : bandwidthSetGlobalAlert(2097152) <0.10ms>
+12-12 12:50:22.121   336   363 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.75ms>
+12-12 12:50:22.123   336   363 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.62ms>
+12-12 12:50:22.133  1534  1923 I AiAiEcho: EchoSearch: WidgetFetcherImpl is initialized with [30] widgets [reason=package added for userId: 0]
+12-12 12:50:22.140  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:22.142  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:22.162  1174  1871 D EGL_emulation: app_time_stats: avg=149.15ms min=16.92ms max=296.77ms count=7
+12-12 12:50:22.163  1534  1923 I AiAiEcho: EchoSearch: WidgetFetcherImpl is initialized with [30] widgets [reason=package added for userId: 0]
+12-12 12:50:22.197  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.googlequicksearchbox.
+12-12 12:50:22.199  1534  2804 I AiAiEcho: AppIndexer Package:[com.google.android.googlequicksearchbox] UserProfile:[0] Enabled:[true].
+12-12 12:50:22.200  1534  2804 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.googlequicksearchbox], userId:[0], reason:[package is updated.].
+12-12 12:50:22.247   526   647 E ReportEncoder: No watchlist hash
+12-12 12:50:22.300  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.ranjithkb.radio.test.
+12-12 12:50:22.302  1534  2590 I AiAiEcho: AppIndexer Package:[com.ranjithkb.radio.test] UserProfile:[0] Enabled:[true].
+12-12 12:50:22.302  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:22.302  1534  2590 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.ranjithkb.radio.test], userId:[0], reason:[package is updated.].
+12-12 12:50:22.310  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-12 12:50:22.311  1534  2722 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-12 12:50:22.312  1534  2722 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-12 12:50:22.326   892   947 D EGL_emulation: app_time_stats: avg=1322.57ms min=1322.57ms max=1322.57ms count=1
+12-12 12:50:22.346  3543  3543 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-12 12:50:22.346  3543  3543 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-12 12:50:22.372  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-12 12:50:22.375  1534  2805 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-12 12:50:22.375  1534  2805 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-12 12:50:22.404   526   559 E system_server: No package ID 7f found for resource ID 0x7f0806ce.
+12-12 12:50:22.405   526   559 E system_server: No package ID 7f found for resource ID 0x7f140b31.
+12-12 12:50:22.406   526   559 E system_server: No package ID 7f found for resource ID 0x7f0806cc.
+12-12 12:50:22.407   526   559 E system_server: No package ID 7f found for resource ID 0x7f140af3.
+12-12 12:50:22.407   526   559 E system_server: No package ID 7f found for resource ID 0x7f0806d0.
+12-12 12:50:22.407   526   559 E system_server: No package ID 7f found for resource ID 0x7f140c3f.
+12-12 12:50:22.407   526   559 E system_server: No package ID 7f found for resource ID 0x7f0806ca.
+12-12 12:50:22.407   526   559 E system_server: No package ID 7f found for resource ID 0x7f140422.
+12-12 12:50:22.425   526   559 E system_server: No package ID 7f found for resource ID 0x7f08038b.
+12-12 12:50:22.425   526   559 E system_server: No package ID 7f found for resource ID 0x7f150be5.
+12-12 12:50:22.425   526   559 E system_server: No package ID 7f found for resource ID 0x7f150be5.
+12-12 12:50:22.425   526   559 E system_server: No package ID 7f found for resource ID 0x7f150be4.
+12-12 12:50:22.427  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.youtube.
+12-12 12:50:22.428  1534  2804 I AiAiEcho: AppIndexer Package:[com.google.android.youtube] UserProfile:[0] Enabled:[true].
+12-12 12:50:22.428  1534  2804 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.youtube], userId:[0], reason:[package is updated.].
+12-12 12:50:22.434  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.apps.messaging.
+12-12 12:50:22.436  1534  2590 I AiAiEcho: AppIndexer Package:[com.google.android.apps.messaging] UserProfile:[0] Enabled:[true].
+12-12 12:50:22.437  1534  2590 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.apps.messaging], userId:[0], reason:[package is updated.].
+12-12 12:50:22.442   336  5564 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10128 0}
+12-12 12:50:22.444  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.android.vending.
+12-12 12:50:22.447  1534  2804 I AiAiEcho: AppIndexer Package:[com.android.vending] UserProfile:[0] Enabled:[true].
+12-12 12:50:22.447  1534  2804 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.android.vending], userId:[0], reason:[package is updated.].
+12-12 12:50:22.456   526   559 E system_server: No package ID 7f found for resource ID 0x7f080577.
+12-12 12:50:22.456   526   559 E system_server: No package ID 7f found for resource ID 0x7f140ba2.
+12-12 12:50:22.456   526   559 E system_server: No package ID 7f found for resource ID 0x7f080606.
+12-12 12:50:22.456   526   559 E system_server: No package ID 7f found for resource ID 0x7f141fd7.
+12-12 12:50:22.457   336  5566 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 12:50:22.457   336  5565 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 12:50:22.466   336  5566 I resolv  : res_nsend: used send_dg 79 terrno: 0
+12-12 12:50:22.467   336  5566 I resolv  : doQuery: rcode=0, ancount=2, return value=79
+12-12 12:50:22.468  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.apps.maps.
+12-12 12:50:22.469  1534  2805 I AiAiEcho: AppIndexer Package:[com.google.android.apps.maps] UserProfile:[0] Enabled:[true].
+12-12 12:50:22.469  1534  2805 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.apps.maps], userId:[0], reason:[package is updated.].
+12-12 12:50:22.485  1534  1534 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-12 12:50:22.486  1534  2722 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-12 12:50:22.486  1534  2722 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-12 12:50:22.496   336  5565 I resolv  : res_nsend: used send_dg 91 terrno: 0
+12-12 12:50:22.496   336  5565 I resolv  : doQuery: rcode=0, ancount=2, return value=91
+12-12 12:50:22.498  3543  4811 D TrafficStats: tagSocket(-1) with statsTag=0x30000407, statsUid=-1
+12-12 12:50:22.498  3543  4811 I TrafficStats: tagSocketFd(-1, 805307399, -1) failed with errno-9
+12-12 12:50:22.507  3543  4811 D TrafficStats: tagSocket(266) with statsTag=0x30000407, statsUid=-1
+12-12 12:50:22.523  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:22.569   526   560 I ActivityManager: Test idle failed due to da92ec2 3173:com.google.android.dialer/u0a130 runnable at -19s550ms because CONTAINS_MANIFEST
+12-12 12:50:22.577   892   903 I ndroid.systemui: Background young concurrent copying GC freed 471514(21MB) AllocSpace objects, 1(20KB) LOS objects, 54% free, 17MB/38MB, paused 460us,41us total 113.682ms
+12-12 12:50:22.589  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:22.602  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:22.604  3543  3543 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-12 12:50:22.605  3543  3543 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.INTERNAL_IDENTITY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-12 12:50:22.717  3731  4151 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:22.786  3731  4151 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:22.902  3731  4195 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:22.903  3731  4195 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:22.923   336   363 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.11ms>
+12-12 12:50:22.924   336   363 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.06ms>
+12-12 12:50:22.924   336   363 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.07ms>
+12-12 12:50:22.925   336   363 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.06ms>
+12-12 12:50:22.934  3543  3899 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_HB_ALARM type: 2 triggerAtMillis: 690518]
+12-12 12:50:23.012  3731  4195 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:23.026  3731  4195 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:23.038  3731  4195 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-12 12:50:23.043  3731  4195 I Icing   : Indexing done com.google.android.gms-apps
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: Failed to apply ContentProviderOperation(type=insert uri=content://media/internal/file values={instance_id=null, compilation=null, disc_number=null, duration=10170, is_ringtone=1, album_artist=null, resolution=null, orientation=null, artist=<unknown>, author=null, height=null, is_drm=0, is_audiobook=0, date_modified=1720722121, writer=null, composer=null, _modifier=3, is_recording=0, datetaken=null, mime_type=audio/ogg, is_notification=0, bitrate=192000, cd_track_number=null, xmp=[], year=null, _data=/product/media/audio/ringtones/Perseus.ogg, _size=236343, album=ringtones, genre=null, is_alarm=0, title=Perseus, track=null, width=null, is_music=0, document_id=null, is_podcast=0, capture_framerate=null, num_tracks=1, original_document_id=null, media_type=2} exceptionAllowed)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.util.DatabaseUtils.executeInsert(DatabaseUtils.java:456)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:611)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.lambda$insert$1(SQLiteQueryBuilder.java:575)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.$r8$lambda$z6PmNgi8nEawad46M5nyYc14aRM(SQLiteQueryBuilder.java:0)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder$$ExternalSyntheticLambda4.apply(R8$$SyntheticClass:0)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:574)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$20(MediaProvider.java:4846)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.$r8$lambda$A8_bSAcDGkyGiCcvRo57xoMQkf8(MediaProvider.java:0)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider$$ExternalSyntheticLambda39.apply(R8$$SyntheticClass:0)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertAllowingUpsert(MediaProvider.java:4836)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:4818)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:5287)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:4980)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:375)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2653)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:5339)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2644)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2246)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:938)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.maybeApplyPending(ModernMediaScanner.java:928)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:834)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:319)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2670)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:435)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.runInternal(ModernMediaScanner.java:398)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:387)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:246)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1939)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:204)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:172)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:95)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:396)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:387)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: Failed to apply ContentProviderOperation(type=insert uri=content://media/internal/file values={instance_id=null, compilation=null, disc_number=null, duration=3498, is_ringtone=1, album_artist=null, resolution=null, orientation=null, artist=<unknown>, author=null, height=null, is_drm=0, is_audiobook=0, date_modified=1720722121, writer=null, composer=null, _modifier=3, is_recording=0, datetaken=null, mime_type=audio/ogg, is_notification=0, bitrate=80000, cd_track_number=null, xmp=[], year=null, _data=/product/media/audio/ringtones/CanisMajor.ogg, _size=31133, album=ringtones, genre=null, is_alarm=0, title=Canis Major, track=null, width=null, is_music=0, document_id=null, is_podcast=0, capture_framerate=null, num_tracks=1, original_document_id=null, media_type=2} exceptionAllowed)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.util.DatabaseUtils.executeInsert(DatabaseUtils.java:456)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:611)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.lambda$insert$1(SQLiteQueryBuilder.java:575)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.$r8$lambda$z6PmNgi8nEawad46M5nyYc14aRM(SQLiteQueryBuilder.java:0)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder$$ExternalSyntheticLambda4.apply(R8$$SyntheticClass:0)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:574)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$20(MediaProvider.java:4846)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.$r8$lambda$A8_bSAcDGkyGiCcvRo57xoMQkf8(MediaProvider.java:0)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider$$ExternalSyntheticLambda39.apply(R8$$SyntheticClass:0)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertAllowingUpsert(MediaProvider.java:4836)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:4818)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:5287)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:4980)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:375)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2653)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:5339)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2644)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2246)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:938)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.maybeApplyPending(ModernMediaScanner.java:928)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:834)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:319)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2670)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:435)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.runInternal(ModernMediaScanner.java:398)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:387)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:246)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1939)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:204)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:172)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:95)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:396)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:387)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-12 12:50:23.106  1580  2173 W ModernMediaScanner: 	at java.lang.Thread.run(Thread.java:1012)
+12-12 12:50:23.183  5206  5297 I VELVET-TEST: car pictures: 11 logos, 29 badges in the first 40 Malayalam stations
+12-12 12:50:23.184  5206  5206 I MediaController: Release f479f2c [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-12 12:50:23.185  5206  5206 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-12 12:50:23.188  5206  5297 I TestRunner: finished: t02_car_pictures_open(com.ranjithkb.radionative.DeviceTest)

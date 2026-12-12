@@ -1,0 +1,24 @@
+12-12 12:53:37.902  5206  5297 I TestRunner: started: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)
+12-12 12:53:37.904  5206  5206 I MediaController: Init 6c1bedc [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 12:53:37.952  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:53:37.952  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:53:37.959  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 12:53:37.959  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 12:53:37.974   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 12:53:37.976  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:53:37.976  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:53:37.976  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:53:37.976  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:53:37.977  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:53:37.986   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:53:37.989  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 12:53:37.989  1534  1780 I AiAiEcho: EchoTargets:
+12-12 12:53:37.989  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 12:53:37.990  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 12:53:37.990  5206  5297 I VELVET-TEST: next alarm: want Soon Sat Dec 12 15:10:00 UTC 2026, Android has Sat Dec 12 15:10:00 UTC 2026
+12-12 12:53:37.994  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-12 12:53:38.014   892   892 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-12 12:53:38.041   892  1034 V WallpaperService: Setting wallpaper dimming: 0
+12-12 12:53:38.054  5206  5206 I MediaController: Release 6c1bedc [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-12 12:53:38.054  5206  5206 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-12 12:53:38.057  5206  5297 I TestRunner: finished: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)

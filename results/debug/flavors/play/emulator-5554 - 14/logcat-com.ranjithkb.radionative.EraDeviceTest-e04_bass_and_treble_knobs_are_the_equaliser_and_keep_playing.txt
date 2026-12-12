@@ -1,0 +1,471 @@
+12-12 13:00:17.468  5206  5297 I TestRunner: started: e04_bass_and_treble_knobs_are_the_equaliser_and_keep_playing(com.ranjithkb.radionative.EraDeviceTest)
+12-12 13:00:17.505  5206  5297 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@be161ea]
+12-12 13:00:17.521  5206  5297 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-12 13:00:17.547  1174  1174 D SearchTargetUtil:  query= size=15
+12-12 13:00:17.548  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=student discovers new snake species,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=student discovers new snake species searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: f4394e08-5342-4c39-aaae-11ca67d56182
+12-12 13:00:17.548  1174  1174 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/png;base64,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,suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=true,is_personal=false,suggest_raw_text=san francisco 49ers,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=San Francisco 49ers searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 21ddcee4-5c7d-4af0-9e3c-9e828c78402c
+12-12 13:00:17.549  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=new android auto update,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=new android auto update searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: f4596458-9907-4bac-b298-5742737543f2
+12-12 13:00:17.549  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=new endgame zone world warcraft,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=new endgame zone world warcraft searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 40afeb6e-d679-43fc-b0e3-ccdc9201a5d7
+12-12 13:00:17.549  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=butter chicken chalupa,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=butter chicken chalupa searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: d5339000-51f0-4c01-b036-4dff686ae0dd
+12-12 13:00:17.550  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nasa voyager 1,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=nasa voyager 1 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: f5e2ee84-72a9-4ccd-bdc7-dafbf8b7dc54
+12-12 13:00:17.550  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=h1b wage levels,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=h1b wage levels searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: cd18c69d-fedc-4f09-a0e4-67e8b64cb231
+12-12 13:00:17.550  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=today wordle hints,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=today wordle hints searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: aeda820f-08e6-43b2-9ff5-30fc85bd3f67
+12-12 13:00:17.550  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=iowa hawkeyes wrestling,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=iowa hawkeyes wrestling searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 64683f6d-4c2a-403d-aedb-a0244d181947
+12-12 13:00:17.550  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=wwe wrestlepalooza matches,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=wwe wrestlepalooza matches searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 2588bb6b-eb3b-40be-a134-227607ec8a51
+12-12 13:00:17.550  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=volvo cars critical situation meeting,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=volvo cars critical situation meeting searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 99890a54-e4c1-408b-884b-ad37beb73ac2
+12-12 13:00:17.550  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=snow storm weather forecast,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=snow storm weather forecast searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: d104be6c-c5e5-4100-9ca5-59ce17e7dfd3
+12-12 13:00:17.554  1174  1174 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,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
+12-12 13:00:17.555  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=physicist builds quantum guitar,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=physicist builds quantum guitar searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: af8f623c-d051-49ff-8869-462e497f6935
+12-12 13:00:17.555  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=elephant newborn visit keepers,group_id=web545282,response_id=4b874c99-f023-42e3-9da7-b462e7836231,support_query_builder=false,} searchAction=elephant newborn visit keepers searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 7c77b2bb-1418-484a-81c5-5af8314d123d
+12-12 13:00:17.583   892   943 D SplashScreenView: Build android.window.SplashScreenView{d77c249 V.E...... ......ID 0,0-0,0}
+12-12 13:00:17.583   892   943 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 13:00:17.583   892   943 D SplashScreenView: Branding: view: android.view.View{6a6274e G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 13:00:17.652   892   947 D EGL_emulation: app_time_stats: avg=272.55ms min=71.97ms max=540.76ms count=5
+12-12 13:00:17.735  5206  5206 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@3ca628e in: PRE_ON_CREATE
+12-12 13:00:17.736  5206  5206 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-12 13:00:17.758  5206  5206 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@3ca628e in: CREATED
+12-12 13:00:17.774  1592  1592 I GsaVoiceInteractionSrv: Handling ACTION_STOP_HOTWORD
+12-12 13:00:17.793  5206  5206 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=androidx.activity.ComponentActivity@3ca628e
+12-12 13:00:17.795  5206  5206 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@3ca628e in: STARTED
+12-12 13:00:17.795  5206  5206 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=androidx.activity.ComponentActivity@3ca628e
+12-12 13:00:17.823  5206  5206 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@3ca628e in: RESUMED
+12-12 13:00:17.823  5206  5206 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=androidx.activity.ComponentActivity@3ca628e
+12-12 13:00:17.829  1592  2256 E HwDetectorWithState: a: 3
+12-12 13:00:18.079   892   947 D EGL_emulation: app_time_stats: avg=1181.82ms min=1181.82ms max=1181.82ms count=1
+12-12 13:00:18.133   526   546 W ziparchive: Unable to open '/data/app/~~LKNZ-NBF935-ISbTQ6qLvQ==/com.ranjithkb.radio-VHKZJeEEzEH19jDyCA2wXg==/base.dm': No such file or directory
+12-12 13:00:18.150   526   546 I ActivityTaskManager: Displayed com.ranjithkb.radio/androidx.activity.ComponentActivity for user 0: +565ms
+12-12 13:00:18.205  5206  5297 W SurfaceComposerClient: Sync transaction timed out waiting for commit callback.
+12-12 13:00:18.218  7822  7822 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@a0da1bb
+12-12 13:00:18.254   526   543 I ImeTracker: com.ranjithkb.radio:eafabbf1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 13:00:18.254   526   543 I ImeTracker: com.ranjithkb.radio:eafabbf1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 13:00:18.255  3602  3602 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 13:00:18.255  6859  8031 I DiscoveryManager: Filter criteria(CC1AD845) scannerFlags(0)
+12-12 13:00:18.261  3602  3602 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 13:00:18.261  3602  3602 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.ranjithkb.radio fieldId=0 fieldName=null extras=null}, false)
+12-12 13:00:18.261  3602  3602 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 13:00:18.261  3602  3602 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 13:00:18.298  5206  5206 I MediaController: Init 3e534bb [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-12 13:00:18.308   526   543 W InputManager-JNI: Input channel object '7b8b672 com.ranjithkb.radio.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-12 13:00:18.315  6859  8031 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-12 13:00:18.365  6859  6859 I CastMediaRouteProvider: Published 0 routes
+12-12 13:00:18.366  6859  8031 W GuestModeDeviceProber: setFilterCriteria
+12-12 13:00:18.366  6859  8031 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-12 13:00:18.516  1174  2222 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 13:00:18.517  1174  2320 I IPCThreadState: oneway function results for code 2 on binder at 0x7a9ae0c94700 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 13:00:18.538   892   942 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@713a05
+12-12 13:00:18.548  6859  8031 D TrafficStats: tagSocket(80) with statsTag=0x30000900, statsUid=-1
+12-12 13:00:18.551   526   822 D ConnectivityService: NetReassign [no changes] [c 0] [a 1] [i 1]
+12-12 13:00:18.570  1174  1226 I ImeTracker: com.google.android.apps.nexuslauncher:eacb9e78: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 13:00:18.571  1174  1226 I ImeTracker: com.google.android.apps.nexuslauncher:eacb9e78: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-12 13:00:18.614   526  2956 W InputManager-JNI: Input channel object '4b82c39 Splash Screen com.ranjithkb.radio (client)' was disposed without first being removed with the input manager!
+12-12 13:00:18.620   526  2956 I WifiService: acquireMulticastLock uid=10128
+12-12 13:00:18.622  1070  6467 D IpClient.wlan0: set max DTIM multiplier to 1
+12-12 13:00:18.623   526   813 E WifiStaIfaceAidlImpl: installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 13:00:18.625   526   813 E WifiStaIfaceAidlImpl: setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 13:00:18.674  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 13:00:18.676  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:18.690  5206  8270 D CCodecBuffers: [c2.android.mp3.decoder#68:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
+12-12 13:00:18.690  5206  8270 D CCodecBuffers: [c2.android.mp3.decoder#68:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 1
+12-12 13:00:18.690  5206  8270 D CCodecBuffers: [c2.android.mp3.decoder#68:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 2
+12-12 13:00:18.693  5206  5569 D MediaCodec: keep callback message for reclaim
+12-12 13:00:18.706  5206  8270 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-12 13:00:18.729  5206  8270 W Codec2Client: query -- param skipped: index = 1342179345.
+12-12 13:00:18.729  5206  8270 W Codec2Client: query -- param skipped: index = 2415921170.
+12-12 13:00:18.734  6450  6450 W AudioMediaPlayerWrapper: onMetadataChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:18.734  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=756232, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:18.734  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:18.735  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 13:00:18.739  5206  5206 I VELVET-PLAY: play by com.ranjithkb.radio
+12-12 13:00:18.740   398   414 D audioserver: FGS Logger Transaction failed
+12-12 13:00:18.740   398   414 D audioserver: -129
+12-12 13:00:18.742  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:18.754   526  2954 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-12 13:00:18.755  6450  6450 W AudioMediaPlayerWrapper: onMetadataChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:18.756  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=756232, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:18.756  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:18.756  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=756315, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:18.756  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:18.757  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=756315, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:18.757  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:18.757  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=756317, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:18.761  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:18.761  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=756317, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:18.761  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:18.767  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=756347, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:18.772  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 13:00:18.775  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 13:00:18.775   336  8299 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-12 13:00:18.776  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=756347, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:18.777   336  8301 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 13:00:18.777   336  8301 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x755d4572bff0
+12-12 13:00:18.777   336  8301 I resolv  : doQuery: rcode=0, ancount=2, return value=78
+12-12 13:00:18.778  6450  6450 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-12 13:00:18.778  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 13:00:18.778  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 13:00:18.778  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 13:00:18.778  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-12 13:00:18.778  6450  6450 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-12 13:00:18.778  6450  6450 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-12 13:00:18.779  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 13:00:18.779  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 13:00:18.779  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 13:00:18.779  6450  6450 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-12 13:00:18.779  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 13:00:18.779  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 13:00:18.779  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 13:00:18.779  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 13:00:18.779  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 13:00:18.779  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=756347, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:18.782  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 13:00:18.783   336  8300 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 13:00:18.784   336  8300 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x755c35727550
+12-12 13:00:18.784   336  8300 I resolv  : doQuery: rcode=0, ancount=1, return value=143
+12-12 13:00:18.785  5206  8298 D TrafficStats: tagSocket(106) with statsTag=0xffffffff, statsUid=-1
+12-12 13:00:18.792  5206  5589 D BufferPoolAccessor2.0: bufferpool2 0x7a9960ccdd58 : 0(0 size) total buffers - 0(0 size) used buffers - 34/40 (recycle/alloc) - 5/30 (fetch/transfer)
+12-12 13:00:18.792  5206  5589 D BufferPoolAccessor2.0: evictor expired: 3, evicted: 1
+12-12 13:00:18.794  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 13:00:18.795  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=756347, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:18.795  6450  6450 D AvrcpTargetJni: sendMediaUpdateNative
+12-12 13:00:18.795  6450  6450 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-12 13:00:18.801   336  8302 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-12 13:00:18.805   336  8304 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 13:00:18.806   336  8304 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x755c35724a90
+12-12 13:00:18.806   336  8303 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 13:00:18.806   336  8304 I resolv  : doQuery: rcode=0, ancount=2, return value=85
+12-12 13:00:18.806   336  8303 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x755c35723f50
+12-12 13:00:18.806   336  8303 I resolv  : doQuery: rcode=0, ancount=2, return value=109
+12-12 13:00:18.807  5206  7983 D TrafficStats: tagSocket(203) with statsTag=0xffffffff, statsUid=-1
+12-12 13:00:18.818  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 13:00:18.823  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:18.824  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 13:00:18.829  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:18.874   892   903 I ndroid.systemui: NativeAlloc concurrent copying GC freed 480438(10MB) AllocSpace objects, 14(728KB) LOS objects, 50% free, 20MB/40MB, paused 27us,24us total 191.173ms
+12-12 13:00:18.888   526   538 I system_server: NativeAlloc concurrent copying GC freed 283895(10MB) AllocSpace objects, 8(160KB) LOS objects, 47% free, 26MB/50MB, paused 37us,87us total 698.493ms
+12-12 13:00:18.999  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 13:00:18.999  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 13:00:19.016   892   947 D EGL_emulation: app_time_stats: avg=333.50ms min=80.44ms max=558.23ms count=4
+12-12 13:00:19.021   479   894 D BufferPoolAccessor2.0: bufferpool2 0x77e743149248 : 0(0 size) total buffers - 0(0 size) used buffers - 22/26 (recycle/alloc) - 4/26 (fetch/transfer)
+12-12 13:00:19.021   479   894 D BufferPoolAccessor2.0: evictor expired: 3, evicted: 1
+12-12 13:00:19.036  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 13:00:19.036  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 13:00:19.054   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 13:00:19.060   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 13:00:19.060   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 13:00:19.060   892   892 W ConstraintSet: id unknown icon
+12-12 13:00:19.060   892   892 W ConstraintSet: id unknown media_seamless
+12-12 13:00:19.060   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 13:00:19.060   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 13:00:19.060   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 13:00:19.060   892   892 W ConstraintSet: id unknown remove_text
+12-12 13:00:19.060   892   892 W ConstraintSet: id unknown settings
+12-12 13:00:19.060   892   892 W ConstraintSet: id unknown dismiss
+12-12 13:00:19.060   892   892 W ConstraintSet: id unknown cancel
+12-12 13:00:19.253   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 13:00:19.255   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 13:00:19.255   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 13:00:19.255   892   892 W ConstraintSet: id unknown icon
+12-12 13:00:19.255   892   892 W ConstraintSet: id unknown media_seamless
+12-12 13:00:19.255   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 13:00:19.255   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 13:00:19.255   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 13:00:19.255   892   892 W ConstraintSet: id unknown remove_text
+12-12 13:00:19.255   892   892 W ConstraintSet: id unknown settings
+12-12 13:00:19.255   892   892 W ConstraintSet: id unknown dismiss
+12-12 13:00:19.255   892   892 W ConstraintSet: id unknown cancel
+12-12 13:00:19.500  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=757083, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:19.500  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:19.501  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=757083, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:19.501  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:19.525   342  5595 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 8796480
+12-12 13:00:20.448  5206  5569 D MediaCodec: keep callback message for reclaim
+12-12 13:00:20.449  5206  8270 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-12 13:00:20.449  5206  8270 W Codec2Client: query -- param skipped: index = 1342179345.
+12-12 13:00:20.449  5206  8270 W Codec2Client: query -- param skipped: index = 2415921170.
+12-12 13:00:20.463   398   414 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+12-12 13:00:20.464   398   414 D AudioFlinger: Client defaulted notificationFrames to 8024 for frameCount 16048
+12-12 13:00:20.467  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 13:00:20.474   398   414 D AF::TrackHandle: OpPlayAudio: track:101 usage:1 not muted
+12-12 13:00:20.479  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:20.483  6450  6450 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-12 13:00:20.485   398   414 D audioserver: FGS Logger Transaction failed
+12-12 13:00:20.485   398   414 D audioserver: -129
+12-12 13:00:20.490  6450  6450 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:20.491  6450  6450 W AudioMediaPlayerWrapper: onMetadataChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:20.493  6450  6450 W AudioMediaPlayerWrapper: onMetadataChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:20.500  5206  5206 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-12 13:00:20.501  5206  5206 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-12 13:00:20.501  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=5407, speed=1.0, updated=758082, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:20.504   892   892 D MediaDataManager: State updated outside of notification
+12-12 13:00:20.505  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 13:00:20.508   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 13:00:20.508   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 13:00:20.508   892   892 W ConstraintSet: id unknown icon
+12-12 13:00:20.508   892   892 W ConstraintSet: id unknown media_seamless
+12-12 13:00:20.508   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 13:00:20.509   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 13:00:20.509   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 13:00:20.509   892   892 W ConstraintSet: id unknown remove_text
+12-12 13:00:20.509   892   892 W ConstraintSet: id unknown settings
+12-12 13:00:20.509   892   892 W ConstraintSet: id unknown dismiss
+12-12 13:00:20.510   892   892 W ConstraintSet: id unknown cancel
+12-12 13:00:20.515  5206  7983 D TrafficStats: tagSocket(195) with statsTag=0xffffffff, statsUid=-1
+12-12 13:00:20.518  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 13:00:20.518  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=17, buffered position=5407, speed=1.0, updated=758100, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:20.518  6450  6450 D AvrcpTargetJni: sendMediaUpdateNative
+12-12 13:00:20.518  6450  6450 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-12 13:00:20.518  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=5407, speed=1.0, updated=758083, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:20.518  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:20.518  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=5407, speed=1.0, updated=758082, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:20.521  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 13:00:20.527  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 13:00:20.528  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=23, buffered position=5407, speed=1.0, updated=758106, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:20.530  6450  6450 D MediaControlGattService: updatePlayerState: playbackState= PLAYING
+12-12 13:00:20.530  5206  5206 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 13:00:20.531  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 13:00:20.531  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 13:00:20.532  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 13:00:20.532  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-12 13:00:20.533  6450  6450 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-12 13:00:20.533  6450  6450 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-12 13:00:20.534  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 13:00:20.535  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 13:00:20.535  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 13:00:20.535  6450  6450 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-12 13:00:20.535  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 13:00:20.536  6450  6450 D MediaControlGattService: updateMediaStateChar
+12-12 13:00:20.536  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 13:00:20.536  6450  6450 D MediaControlGattService: updateMediaStateChar setting to state= 1
+12-12 13:00:20.539  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 13:00:20.539  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 13:00:20.539  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 13:00:20.539  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 13:00:20.540  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=5407, speed=1.0, updated=758083, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:20.540  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:20.579   398   506 D AudioFlinger: mixer(0x7dd3267af930) throttle end: throttle time(18)
+12-12 13:00:20.675  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 13:00:20.675  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 13:00:20.687   892   947 D EGL_emulation: app_time_stats: avg=557.04ms min=51.90ms max=1421.14ms count=3
+12-12 13:00:20.693   398   506 D AudioFlinger: mixer(0x7dd3267af930) throttle end: throttle time(12)
+12-12 13:00:20.711  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 13:00:20.711  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 13:00:20.717  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 13:00:20.718  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 13:00:20.799   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 13:00:20.833   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 13:00:20.835   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 13:00:20.835   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 13:00:20.836   892   892 W ConstraintSet: id unknown icon
+12-12 13:00:20.836   892   892 W ConstraintSet: id unknown media_seamless
+12-12 13:00:20.836   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 13:00:20.836   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 13:00:20.836   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 13:00:20.836   892   892 W ConstraintSet: id unknown remove_text
+12-12 13:00:20.836   892   892 W ConstraintSet: id unknown settings
+12-12 13:00:20.837   892   892 W ConstraintSet: id unknown dismiss
+12-12 13:00:20.837   892   892 W ConstraintSet: id unknown cancel
+12-12 13:00:20.847   892   892 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-12 13:00:20.847   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 13:00:20.848   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 13:00:20.848   892   892 W ConstraintSet: id unknown icon
+12-12 13:00:20.848   892   892 W ConstraintSet: id unknown media_seamless
+12-12 13:00:20.848   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 13:00:20.848   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 13:00:20.848   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 13:00:20.849   892   892 W ConstraintSet: id unknown remove_text
+12-12 13:00:20.849   892   892 W ConstraintSet: id unknown settings
+12-12 13:00:20.849   892   892 W ConstraintSet: id unknown dismiss
+12-12 13:00:20.849   892   892 W ConstraintSet: id unknown cancel
+12-12 13:00:20.960   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 13:00:20.975   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 13:00:20.986   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 13:00:20.986   892   892 W ConstraintSet: id unknown icon
+12-12 13:00:20.987   892   892 W ConstraintSet: id unknown media_seamless
+12-12 13:00:20.987   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 13:00:20.987   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 13:00:20.987   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 13:00:20.987   892   892 W ConstraintSet: id unknown remove_text
+12-12 13:00:20.989   892   892 W ConstraintSet: id unknown settings
+12-12 13:00:20.989   892   892 W ConstraintSet: id unknown dismiss
+12-12 13:00:20.990   892   892 W ConstraintSet: id unknown cancel
+12-12 13:00:20.996  5206  8270 D BufferPoolAccessor2.0: bufferpool2 0x7a9960cf3698 : 5(40960 size) total buffers - 1(8192 size) used buffers - 79/84 (recycle/alloc) - 13/152 (fetch/transfer)
+12-12 13:00:21.000   479  8271 D BufferPoolAccessor2.0: bufferpool2 0x77e74314be38 : 4(18432 size) total buffers - 1(4608 size) used buffers - 73/77 (recycle/alloc) - 6/76 (fetch/transfer)
+12-12 13:00:21.021   479   894 D BufferPoolAccessor2.0: bufferpool2 0x77e743148da8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/4 (recycle/alloc) - 4/4 (fetch/transfer)
+12-12 13:00:21.021   479   894 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-12 13:00:21.053  5206  5297 I VELVET-TEST: equaliser from knobs: [6, 0, 0, 0, -6] (Custom)
+12-12 13:00:21.256  6859  8243 W AdaptiveDiscoveryWorker: Exiting Adaptive Discovery. Current NetworkInfo is NULL.
+12-12 13:00:21.794  5206  5589 D BufferPoolAccessor2.0: bufferpool2 0x7a9960ceb518 : 0(0 size) total buffers - 0(0 size) used buffers - 13/18 (recycle/alloc) - 4/8 (fetch/transfer)
+12-12 13:00:21.794  5206  5589 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-12 13:00:22.555  5206  5206 I MediaController: Release 3e534bb [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-12 13:00:22.556  5206  5206 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-12 13:00:22.559   526   944 I WifiService: releaseWifiLock uid=10192
+12-12 13:00:22.562  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=1993, buffered position=31973, speed=0.0, updated=760145, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:22.564   892   892 D MediaDataManager: State updated outside of notification
+12-12 13:00:22.565  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 13:00:22.566   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 13:00:22.566   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 13:00:22.566   892   892 W ConstraintSet: id unknown icon
+12-12 13:00:22.566   892   892 W ConstraintSet: id unknown media_seamless
+12-12 13:00:22.566   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 13:00:22.566   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 13:00:22.566   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 13:00:22.566   892   892 W ConstraintSet: id unknown remove_text
+12-12 13:00:22.566   892   892 W ConstraintSet: id unknown settings
+12-12 13:00:22.566   892   892 W ConstraintSet: id unknown dismiss
+12-12 13:00:22.566   892   892 W ConstraintSet: id unknown cancel
+12-12 13:00:22.570  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 13:00:22.571  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=1993, buffered position=31973, speed=0.0, updated=760145, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:22.571  6450  6450 D AvrcpTargetJni: sendMediaUpdateNative
+12-12 13:00:22.571  6450  6450 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-12 13:00:22.572  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=1993, buffered position=31973, speed=0.0, updated=760145, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:22.574  6450  6450 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-12 13:00:22.577  6450  6450 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-12 13:00:22.578  6450  6450 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=1993, buffered position=31973, speed=0.0, updated=760145, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:22.579  6450  6450 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-12 13:00:22.580  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 13:00:22.580  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 13:00:22.581  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-12 13:00:22.581  6450  6450 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-12 13:00:22.582  6450  6450 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-12 13:00:22.582  6450  6450 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-12 13:00:22.583  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 13:00:22.584  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 13:00:22.586  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 13:00:22.587  6450  6450 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-12 13:00:22.587  6450  6450 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-12 13:00:22.587  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 13:00:22.588  6450  6450 D MediaControlGattService: updateMediaStateChar
+12-12 13:00:22.588  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 13:00:22.588  6450  6450 D MediaControlGattService: updateMediaStateChar setting to state= 2
+12-12 13:00:22.599  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 13:00:22.599  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 13:00:22.602   336  8319 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-12 13:00:22.603   336  8321 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-12 13:00:22.603   336  8321 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x755c35724a90
+12-12 13:00:22.603   336  8321 I resolv  : doQuery: rcode=0, ancount=2, return value=85
+12-12 13:00:22.604   336  8320 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-12 13:00:22.604   336  8320 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x755c35723f50
+12-12 13:00:22.605   336  8320 I resolv  : doQuery: rcode=0, ancount=2, return value=109
+12-12 13:00:22.606  6450  6450 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-12 13:00:22.606  5206  7983 D TrafficStats: tagSocket(228) with statsTag=0xffffffff, statsUid=-1
+12-12 13:00:22.606  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 13:00:22.606  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 13:00:22.606  6450  6450 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-12 13:00:22.617  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=1993, buffered position=31973, speed=0.0, updated=760160, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:22.617  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:22.617  6450  6450 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=1993, buffered position=31973, speed=0.0, updated=760160, actions=7339703, custom actions=[], active item id=2, error=null}
+12-12 13:00:22.617  6450  6450 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-12 13:00:22.618   892   943 D SplashScreenView: Build android.window.SplashScreenView{fb63401 V.E...... ......ID 0,0-0,0}
+12-12 13:00:22.618   892   943 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 13:00:22.618   892   943 D SplashScreenView: Branding: view: android.view.View{e32a2a6 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 13:00:22.627   402   402 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 13:00:22.628   892   947 D EGL_emulation: app_time_stats: avg=485.10ms min=39.21ms max=1670.28ms count=4
+12-12 13:00:22.633  5206  5206 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@3ca628e in: PAUSED
+12-12 13:00:22.633  5206  5206 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=androidx.activity.ComponentActivity@3ca628e
+12-12 13:00:22.738   398   506 D audioserver: FGS Logger Transaction failed
+12-12 13:00:22.738   398   506 D audioserver: -129
+12-12 13:00:22.813  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 13:00:22.818  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 13:00:22.825  1534  1940 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-12 13:00:22.825  1534  1940 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-12 13:00:22.885   342  7150 E EffectDP: mState is not DYNAMICS_PROCESSING_STATE_ACTIVE. Current mState 1
+12-12 13:00:22.927  7822  7842 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-12 13:00:22.951   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 13:00:22.964  6859  7678 I DiscoveryManager: Filter criteria(null) scannerFlags(0)
+12-12 13:00:22.968  6859  7678 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-12 13:00:22.969  6859  7678 W GuestModeDeviceProber: setFilterCriteria
+12-12 13:00:22.969  6859  7678 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-12 13:00:22.969  6859  7678 W DatabaseProcessor: processLocalDevices: failed to get the network info with non-null networkId.
+12-12 13:00:22.969  6859  6859 I CastMediaRouteProvider: Published 0 routes
+12-12 13:00:22.973   892   947 D EGL_emulation: app_time_stats: avg=1631.12ms min=180.37ms max=4262.89ms count=3
+12-12 13:00:22.973   526  2525 I WifiService: releaseMulticastLock uid=10128
+12-12 13:00:22.975  1070  6467 D IpClient.wlan0: set max DTIM multiplier to 2
+12-12 13:00:22.977   526   813 E WifiStaIfaceAidlImpl: installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 13:00:22.984   526   813 E WifiStaIfaceAidlImpl: setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-12 13:00:22.987  6450  6529 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-12 13:00:22.987  6450  6529 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-12 13:00:22.988  5206  5206 W GlobalMediaRouter: Ignoring invalid provider descriptor: null
+12-12 13:00:22.994   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 13:00:22.996   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 13:00:22.998   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 13:00:22.999   892   892 W ConstraintSet: id unknown icon
+12-12 13:00:22.999   892   892 W ConstraintSet: id unknown media_seamless
+12-12 13:00:22.999   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 13:00:22.999   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 13:00:22.999   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 13:00:23.000   892   892 W ConstraintSet: id unknown remove_text
+12-12 13:00:23.000   892   892 W ConstraintSet: id unknown settings
+12-12 13:00:23.000   892   892 W ConstraintSet: id unknown dismiss
+12-12 13:00:23.000   892   892 W ConstraintSet: id unknown cancel
+12-12 13:00:23.015   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 13:00:23.016   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 13:00:23.017   892   892 W ConstraintSet: id unknown icon
+12-12 13:00:23.017   892   892 W ConstraintSet: id unknown media_seamless
+12-12 13:00:23.018   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 13:00:23.019   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 13:00:23.019   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 13:00:23.020   892   892 W ConstraintSet: id unknown remove_text
+12-12 13:00:23.020   892   892 W ConstraintSet: id unknown settings
+12-12 13:00:23.020   892   892 W ConstraintSet: id unknown dismiss
+12-12 13:00:23.020   892   892 W ConstraintSet: id unknown cancel
+12-12 13:00:23.157   526   546 W ziparchive: Unable to open '/data/app/~~aLrOSOH7114U3GaK98w3kA==/com.ranjithkb.radio.test-ggttCCr_vPd7thXkWVTFNQ==/base.dm': No such file or directory
+12-12 13:00:23.158   526   546 I ActivityTaskManager: Displayed com.ranjithkb.radio.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +555ms
+12-12 13:00:23.194   892   942 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@f4dba00
+12-12 13:00:23.195   402   402 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 13:00:23.201   526  2525 I ImeTracker: com.ranjithkb.radio.test:a89129ba: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 13:00:23.201   526  2525 I ImeTracker: com.ranjithkb.radio.test:a89129ba: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 13:00:23.203   526   944 W InputManager-JNI: Input channel object '349f1ee Splash Screen com.ranjithkb.radio.test (client)' was disposed without first being removed with the input manager!
+12-12 13:00:23.207  3602  3602 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 13:00:23.209  3602  3602 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 13:00:23.209  3602  3602 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.ranjithkb.radio.test fieldId=0 fieldName=null extras=null}, false)
+12-12 13:00:23.210  3602  3602 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 13:00:23.219  3602  3602 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 13:00:23.231  5206  5206 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@3ca628e in: STOPPED
+12-12 13:00:23.232  5206  5206 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=androidx.activity.ComponentActivity@3ca628e
+12-12 13:00:23.235  6450  6529 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-12 13:00:23.235  6450  6529 D BtGatt.ScanManager: uid 10128 isForeground true scanMode -1
+12-12 13:00:23.272  1592  1592 I GsaVoiceInteractionSrv: Handling ACTION_START_HOTWORD
+12-12 13:00:23.272  1592  2145 I GsaVoiceInteractionSrv: disregardVoiceMatch: false
+12-12 13:00:23.272  1592  2145 I GsaVoiceInteractionSrv: Cannot start hotword, hotword has been explicitly disabled.
+12-12 13:00:23.328   892   946 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-12 13:00:23.356   526  1620 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-12 13:00:23.357  1174  2222 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=50, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@86c9826
+12-12 13:00:23.381  5206  5206 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@3ca628e in: DESTROYED
+12-12 13:00:23.382  5206  5206 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-12 13:00:23.382  5206  5206 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@b507ff9
+12-12 13:00:23.399  3576  3576 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-12 13:00:23.456   892   892 W ConstraintSet: id unknown center_vertical_guideline
+12-12 13:00:23.467   892   892 W ConstraintSet: id unknown action_button_guideline
+12-12 13:00:23.468   892   892 W ConstraintSet: id unknown icon
+12-12 13:00:23.473   526   960 W InputManager-JNI: Input channel object 'acb70c4 com.ranjithkb.radio/androidx.activity.ComponentActivity (client)' was disposed without first being removed with the input manager!
+12-12 13:00:23.475   892   892 W ConstraintSet: id unknown media_seamless
+12-12 13:00:23.475   892   892 W ConstraintSet: id unknown media_action_barrier_start
+12-12 13:00:23.475   892   892 W ConstraintSet: id unknown media_action_barrier_end
+12-12 13:00:23.475   892   892 W ConstraintSet: id unknown media_action_barrier_top
+12-12 13:00:23.475   892   892 W ConstraintSet: id unknown remove_text
+12-12 13:00:23.475   892   892 W ConstraintSet: id unknown settings
+12-12 13:00:23.475   892   892 W ConstraintSet: id unknown dismiss
+12-12 13:00:23.475   892   892 W ConstraintSet: id unknown cancel
+12-12 13:00:23.477  1534  1780 I AiAiEcho: Predicting[0]:
+12-12 13:00:23.477  1534  1780 I AiAiEcho: EchoTargets:
+12-12 13:00:23.477  1534  1780 I AiAiEcho: Filtered by AiAi flag check:
+12-12 13:00:23.477  1534  1780 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-12 13:00:23.477  1534  1780 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-12 13:00:23.499   892   903 I ndroid.systemui: NativeAlloc concurrent copying GC freed 562576(11MB) AllocSpace objects, 19(956KB) LOS objects, 49% free, 20MB/41MB, paused 39us,52us total 401.591ms
+12-12 13:00:23.510  1174  1174 D SearchTargetUtil:  query= size=15
+12-12 13:00:23.512  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=student discovers new snake species,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=student discovers new snake species searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: a26d5e6c-0137-4d63-af3d-1135c84f1312
+12-12 13:00:23.512  1174  1174 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/png;base64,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,suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=true,is_personal=false,suggest_raw_text=san francisco 49ers,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=San Francisco 49ers searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 6e7a0558-7194-444c-8787-b60dcbfd159e
+12-12 13:00:23.512  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=new android auto update,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=new android auto update searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: a1a8fcda-4ba5-458e-8d19-a0ed21ea1ba5
+12-12 13:00:23.512  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=new endgame zone world warcraft,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=new endgame zone world warcraft searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 00714ac5-e22e-466b-902f-1e1a153750a8
+12-12 13:00:23.514  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=butter chicken chalupa,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=butter chicken chalupa searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 0430e0da-c32e-4aea-a36c-8d115ec37edf
+12-12 13:00:23.514  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nasa voyager 1,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=nasa voyager 1 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 5bd04500-37a4-4e9b-89dc-f4307b9605b7
+12-12 13:00:23.514  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=h1b wage levels,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=h1b wage levels searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: b97d37fd-dc3f-4053-8017-dcc344a4c807
+12-12 13:00:23.514  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=today wordle hints,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=today wordle hints searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: fced2b2d-3678-4bc2-9a78-d4214c0aba5b
+12-12 13:00:23.514  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=iowa hawkeyes wrestling,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=iowa hawkeyes wrestling searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: af82b301-dc9c-4b01-8730-1e343dd67317
+12-12 13:00:23.514  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=wwe wrestlepalooza matches,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=wwe wrestlepalooza matches searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: acf0c367-caa2-4078-a702-c3357ab315ae
+12-12 13:00:23.517  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=volvo cars critical situation meeting,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=volvo cars critical situation meeting searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 8fb8bf4b-eb10-48b8-b42f-3360aa07f7ea
+12-12 13:00:23.517  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=snow storm weather forecast,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=snow storm weather forecast searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: b5958adc-d55a-4b9c-9bf1-60c95feb6182
+12-12 13:00:23.518  1174  1174 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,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
+12-12 13:00:23.518  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=physicist builds quantum guitar,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=physicist builds quantum guitar searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: e97a3c33-e8f8-4abb-a328-fd6140542335
+12-12 13:00:23.518  1174  1174 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=elephant newborn visit keepers,group_id=web545282,response_id=295e664e-0dbc-4938-89c2-e83bca0ab7fb,support_query_builder=false,} searchAction=elephant newborn visit keepers searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 61e725a4-3a92-4bdb-a0b8-17c1ae40c0a7
+12-12 13:00:23.552  5206  5297 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@be161ea]
+12-12 13:00:23.588  5206  5297 I TestRunner: finished: e04_bass_and_treble_knobs_are_the_equaliser_and_keep_playing(com.ranjithkb.radionative.EraDeviceTest)
