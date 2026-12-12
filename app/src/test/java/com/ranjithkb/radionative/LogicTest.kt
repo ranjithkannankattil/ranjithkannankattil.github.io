@@ -57,6 +57,24 @@ class LogicTest {
         val n = Alarm.next(cal(2026, 11, 14, 7, 0), 7, 0, emptySet())   // exactly now counts as passed
         assertEquals(15, n.get(Calendar.DAY_OF_MONTH))
     }
+    // 2.11: an alarm or the last-played list never brings back a station taken off Radio Velvet, and keeps the bitrates
+    @Test fun alarm_never_rings_a_removed_station_and_keeps_bitrates() {
+        val ctx = RuntimeEnvironment.getApplication(); val p = ctx.getSharedPreferences("removed", android.content.Context.MODE_PRIVATE)
+        val gone = Station("radiomango", "Radio Mango", "fm", listOf("https://a/1"), "malayalam", br = listOf(64))
+        val ok = Station("homefm", "Home FM", "fm", listOf("https://b/1", "https://b/2"), "malayalam", br = listOf(128, 48))
+        try {
+            p.edit().putStringSet("keys", setOf("malayalam:radiomango")).putStringSet("urls", setOf("https://a/1")).apply(); Removed.load(ctx)
+            assertNull(rememberedStation(Alarm.stationJson(gone, "Malayalam")))
+            assertNull(rememberedStation(Alarm.stationJson(gone.copy(id = "other"), "Malayalam")))       // same stream, another name
+            val back = rememberedStation(Alarm.stationJson(ok, "Malayalam"))!!
+            assertEquals("malayalam:homefm", back.key); assertEquals(listOf(128, 48), back.br); assertEquals(ok.streams, back.streams)
+            assertNotNull(rememberedStation(Alarm.stationJson(ok, "").apply { remove("br") }))             // alarms saved before 2.11
+            fun q(s: Station) = JSONObject().put("id", "st|" + s.key).put("name", s.name).put("lang", "Malayalam").put("streams", JSONArray(s.streams))
+            val (left, at) = rememberedQueue(JSONArray(listOf(q(gone), q(ok), q(ok.copy(id = "clubfm")))), 2)
+            assertEquals(listOf("malayalam:homefm", "malayalam:clubfm"), left.map { it.first.key }); assertEquals(1, at)
+            assertEquals(0, rememberedQueue(JSONArray(listOf(q(gone))), 0).second)
+        } finally { p.edit().clear().apply(); Removed.load(ctx) }
+    }
     @Test fun alarm_weekdays_skip_weekend() {   // Saturday morning, Mon–Fri → Monday 16 Nov
         val n = Alarm.next(cal(2026, 11, 14, 6, 0), 7, 0, (2..6).toSet())
         assertEquals(16, n.get(Calendar.DAY_OF_MONTH)); assertEquals(Calendar.MONDAY, n.get(Calendar.DAY_OF_WEEK))

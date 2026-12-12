@@ -50,6 +50,24 @@ fun Station.toItem(language: String): MediaItem {
 }
 
 /**
+ * A station remembered in an alarm or in the last-played list; null when it has no streams or has since been taken off
+ * Radio Velvet (2.11: an old alarm kept ringing a removed station). Keeps the bitrates, so Data saver works. Pure.
+ */
+internal fun rememberedStation(o: org.json.JSONObject): Station? = runCatching {
+    val key = o.getString("id").removePrefix("st|")
+    val col = if (o.has("col")) o.getString("col") else key.substringBefore(':')
+    val s = Station.fromJson(org.json.JSONObject(o.toString()).put("id", if (o.has("col")) key else key.substringAfter(':')), col)
+    s.takeIf { it.streams.isNotEmpty() && !Removed.isRemoved(it.key) && it.streams.none { u -> Removed.isRemoved(null, u) } }
+}.getOrNull()
+
+/** The last-played list without removed stations, and where to start: the same station, or the nearest one left. Pure. */
+internal fun rememberedQueue(arr: org.json.JSONArray, at: Int): Pair<List<Pair<Station, String>>, Int> {
+    val all = (0 until arr.length()).map { i -> arr.getJSONObject(i).let { o -> rememberedStation(o)?.to(o.optString("lang")) } }
+    val left = all.filterNotNull()
+    return left to all.take(at.coerceAtLeast(0)).count { it != null }.coerceIn(0, (left.size - 1).coerceAtLeast(0))
+}
+
+/**
  * Plays in the background as a media app: notification, lock screen, headphones, Bluetooth,
  * Android Auto. Phone calls: Android's audio focus pauses for the call and resumes after it.
  */
@@ -331,13 +349,9 @@ class PlaybackService : MediaLibraryService() {
     }
     private fun savedQueue(): MediaSession.MediaItemsWithStartPosition? = try {
         val arr = org.json.JSONArray(qp().getString("items", null) ?: return null)
-        val list = (0 until arr.length()).map { i -> val o = arr.getJSONObject(i)
-            val streams = o.getJSONArray("streams").let { a -> (0 until a.length()).map { a.getString(it) } }
-            Station(o.getString("id").removePrefix("st|").substringAfter(':'), o.getString("name"), "", streams,
-                    col = o.getString("id").removePrefix("st|").substringBefore(':'))
-                .toItem(o.optString("lang")) }
-        if (list.isEmpty()) null
-        else MediaSession.MediaItemsWithStartPosition(list, qp().getInt("at", 0).coerceIn(0, list.size - 1), C.TIME_UNSET)
+        val (left, at) = rememberedQueue(arr, qp().getInt("at", 0))
+        if (left.isEmpty()) null
+        else MediaSession.MediaItemsWithStartPosition(left.map { (s, lang) -> s.toItem(lang) }, at, C.TIME_UNSET)
     } catch (e: Exception) { null }
 
     /** Move playback between the phone and a Cast device, keeping the list and the station. */
@@ -435,17 +449,14 @@ class PlaybackService : MediaLibraryService() {
     private var candidateAt = 0L
     private val candidates = ArrayDeque<MediaItem>()
 
-    private fun itemOf(o: org.json.JSONObject?): MediaItem? = o?.let { runCatching {
-        val streams = it.getJSONArray("streams").let { a -> (0 until a.length()).map { a.getString(it) } }
-        if (streams.isEmpty()) null
-        else Station(it.getString("id"), it.getString("name"), "", streams, col = it.getString("col")).toItem(it.optString("lang")) }.getOrNull() }
+    private fun itemOf(o: org.json.JSONObject?): MediaItem? = o?.let { rememberedStation(it)?.toItem(it.optString("lang")) }
 
     /** Who to try after the alarm's station: pure order rules, testable. */
     private fun backups(backup: String, primaryKey: String?): List<MediaItem> {
         if (backup == "tone") return emptyList()
         val picked = if (backup != "auto") itemOf(runCatching { org.json.JSONObject(backup) }.getOrNull()) else null
-        val favs = Favs(this).all().map { it.toItem("") }
-        val recent = Recent.all(this).map { it.station.toItem(it.lang) }
+        val favs = Favs(this).all().filter { !Removed.isRemoved(it.key) }.map { it.toItem("") }
+        val recent = Recent.all(this).filter { !Removed.isRemoved(it.station.key) }.map { it.station.toItem(it.lang) }
         val l = (listOfNotNull(picked) + favs + recent).distinctBy { it.mediaId }.filter { it.mediaId != primaryKey }
         return l.take(6)
     }
@@ -461,8 +472,9 @@ class PlaybackService : MediaLibraryService() {
                 .apply { acquire(Alarm.RING_MAX_MS + 6 * 60_000L) }        // never longer than the alarm can ring
         }
         val p = session.player
-        val primary = itemOf(args.getString("station")?.let { runCatching { org.json.JSONObject(it) }.getOrNull() })
-            ?: savedQueue()?.let { q -> q.mediaItems.getOrNull(q.startIndex) }
+        // a chosen station that has been taken off Radio Velvet: straight to the backups, never to it (2.11)
+        val chosen = args.getString("station")?.let { runCatching { org.json.JSONObject(it) }.getOrNull() }
+        val primary = if (chosen != null) itemOf(chosen) else savedQueue()?.let { q -> q.mediaItems.getOrNull(q.startIndex) }
         candidates.clear()
         val backup = args.getString("backup") ?: "auto"
         candidates.addAll(backups(backup, primary?.mediaId))

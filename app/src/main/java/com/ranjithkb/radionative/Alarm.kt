@@ -91,7 +91,7 @@ object Alarm {
     fun remove(ctx: Context, id: Int) { write(ctx, all(ctx).filter { it.id != id }); cancelOne(ctx, id); schedule(ctx) }
 
     fun stationJson(st: Station, lang: String): JSONObject = JSONObject().put("id", st.id).put("col", st.col).put("name", st.name)
-        .put("lang", lang).put("streams", JSONArray(st.streams))
+        .put("lang", lang).put("streams", JSONArray(st.streams)).put("br", JSONArray(st.br))
 
     // ------------------------------------------------------------ times
 
