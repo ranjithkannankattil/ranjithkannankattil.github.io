@@ -431,6 +431,10 @@ Everything above: star tab, soft pill, tour, several alarms, safety net, and the
   (Home · Stations · Favourites · You) sits under the car's dock, and Favourites shows only the Recently played row:
   the list is pushed off screen. Plan: on wide + short screens use a side navigation rail instead of the bottom bar,
   respect system bar insets, and make Recently played smaller there. Test on a 1280×720 / 1024×600 landscape emulator.
+- His words: "to see Favourites I have to stop playback in landscape": while something plays, the mini player bar
+  takes the last bit of height, so on a landscape car screen no favourite fits under Recently played. Fix with the
+  same change: in landscape put the mini player beside the list (or in the side rail), hide/shrink Recently played,
+  and let the Favourites list scroll under it. Check with a station playing, not only when stopped.
 - Recently played tiles show the Velvet mark instead of station logos (Home already shows logos) — use the same logo lookup.
 
 ## Idea: play on network streamers (UPnP/DLNA), his ask 12 Dec 2026
