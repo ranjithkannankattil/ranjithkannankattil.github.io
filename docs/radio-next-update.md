@@ -43,10 +43,11 @@ one rounded figure (e.g. "6,500+ stations"), next time the website or the app is
   station languages instead of one: big buttons become tick-able, "More languages ▾" adds to the ticks, and a Continue
   button appears once at least one is ticked. Their current language is ticked already, so one tap keeps today's choice.
 - What the picks do: they become the **pinned languages** in the Stations row, in the order tapped; the first one is the
-  language the app opens on (Home's language picker and Stations). Simple mode shows stations from all of them.
+  language the Stations tab opens on. Simple mode shows stations from all of them.
 - Existing pins are kept (the picks are added in front), and they can still be changed later in the Languages sheet.
 - **Up to 7 languages** (his call, 12 Dec 2026): show "3 of 7" as they tick; at 7 the rest grey out until one is unticked.
-- To decide with him: whether Home's rows mix the languages or keep the first one. Mock-up first.
+- **Home's rows mix all the picked languages** (his call, 12 Dec 2026). That is the same as the **Mine** chip below, so Mine
+  is what Home opens on when more than one is picked; the language chip still narrows Home to one. Mock-up first.
 - Tests: screen test for ticking two languages and Continue; LogicTest that the picks become pins in order and an 8th is refused.
 
 ## Home: an "All" choice on the language chip (his ask, 10 Dec 2026) — not built yet
