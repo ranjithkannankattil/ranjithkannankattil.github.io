@@ -425,3 +425,22 @@ Everything above: star tab, soft pill, tour, several alarms, safety net, and the
   (not built): listening now read every 10 min (was 2), each phone's beat every 8 (was 4), minutes sent in 10-minute
   batches (was 2 / 5). Website already does the 10-minute batches (radio-listen.js v3). Upgrading Firebase to Blaze
   (pay-as-you-go, with a budget alert) is his call.
+
+## From his car screen (12 Dec 2026, photo of an Android head unit)
+- On the head unit (wide, short landscape screen with its own app dock along the bottom) the app's bottom bar
+  (Home · Stations · Favourites · You) sits under the car's dock, and Favourites shows only the Recently played row:
+  the list is pushed off screen. Plan: on wide + short screens use a side navigation rail instead of the bottom bar,
+  respect system bar insets, and make Recently played smaller there. Test on a 1280×720 / 1024×600 landscape emulator.
+- Recently played tiles show the Velvet mark instead of station logos (Home already shows logos) — use the same logo lookup.
+
+## Idea: play on network streamers (UPnP/DLNA), his ask 12 Dec 2026
+- Goal: send the station to a streamer on the same Wi-Fi (e.g. WiiM Pro), which then plays the stream itself.
+- First check: WiiM Pro also has Google Cast, so it may already show in the app's Cast button (the app casts since 2.10).
+- DLNA plan: discover renderers with SSDP (M-SEARCH for MediaRenderer:1, needs a Wi-Fi multicast lock), read each
+  device's description, then AVTransport SetAVTransportURI (stream URL + DIDL-Lite title/logo) → Play / Stop, and
+  RenderingControl SetVolume for the volume knob. Small hand-written client (no big library), shown in the same
+  "Play on…" sheet as Cast; the player switches to a remote mode like casting.
+- Limits to tell him: the streamer fetches the station's link itself, so stations that block outside players, HLS
+  (.m3u8) links on renderers that can't play HLS, and "Only plays in …" stations may fail there; pick the station's
+  plain MP3/AAC link first. Song names still come from the app's own ICY reading. Android 16+ may ask for a
+  "devices on your local network" permission. Mock-up first, then build when he says.
