@@ -1,5 +1,13 @@
 # Radio Velvet: plan for the next update
 
+## Next release is 2.11 (his call, 12 Dec 2026): fixes and new features together, no 2.10.5
+- **Coded, not tested:** everything on `radio-next-fixes` (crash when song info arrives late, car switched off, listening now
+  through velvet-live, moods & eras sending, pasted links) and the "Follow on WhatsApp" button (local `radio-native`, not pushed).
+- **To code:** the alarm fixes below.
+- **Proposed features, he confirms which:** up to 7 languages + Mine / All chips, Dedicate button, car-screen layout,
+  Android TV requests (lighter theme, Back keeps the place, equaliser presets), network streamers (DLNA). Mock-ups first.
+- Pushing `radio-native` sends the build to Google Play production: raise `APP_VERSION` to 2.11.0 and push only when he says.
+
 ## Listeners' community (his yes, 9 Dec 2026: options 1 and 2; no open chat or comments)
 - **DONE 10 Dec 2026: WhatsApp Channel** https://whatsapp.com/channel/0029Vb9lJKUFsn0jlWhPSt3v (he can't look after a chat, so the Community he made first was
   taken down from the app note and site the same day; its chat groups set to admins-only). In-app note `channel-2026-12-10`,
