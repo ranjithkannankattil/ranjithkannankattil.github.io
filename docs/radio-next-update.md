@@ -4,8 +4,8 @@
 - **Coded, not tested:** everything on `radio-next-fixes` (crash when song info arrives late, car switched off, listening now
   through velvet-live, moods & eras sending, pasted links) and the "Follow on WhatsApp" button (local `radio-native`, not pushed).
 - **To code:** the alarm fixes below.
-- **Proposed features, he confirms which:** up to 7 languages + Mine / All chips, Dedicate button, car-screen layout,
-  Android TV requests (lighter theme, Back keeps the place, equaliser presets), network streamers (DLNA). Mock-ups first.
+- **Features (his go-ahead, 12 Dec 2026):** up to 7 languages + Mine / All chips, Dedicate button, car-screen layout,
+  Android TV: Back keeps the place and equaliser presets. Later (2.12): lighter TV theme. Network streamers dropped.
 - Pushing `radio-native` sends the build to Google Play production: raise `APP_VERSION` to 2.11.0 and push only when he says.
 
 ## Listeners' community (his yes, 9 Dec 2026: options 1 and 2; no open chat or comments)
@@ -301,7 +301,6 @@ His reason: the app looks like one long list; in Settings you can't tell what is
   translations), the share card drawn from the current player look, browse by country. Spotify-in-car
   focus bug: recorded only, he said don't solve now.
 
-
 **Status 14 Nov:** everything below except the tip jar / Buy Me a Coffee (19, 22) is built: website live, app in the Dev build (2.5.0-dev) waiting for his test before Play.
 
 Collected from Ranjith and testers. Build when he says "go".
@@ -482,18 +481,6 @@ Everything above: star tab, soft pill, tour, several alarms, safety net, and the
   same change: in landscape put the mini player beside the list (or in the side rail), hide/shrink Recently played,
   and let the Favourites list scroll under it. Check with a station playing, not only when stopped.
 - Recently played tiles show the Velvet mark instead of station logos (Home already shows logos) — use the same logo lookup.
-
-## Idea: play on network streamers (UPnP/DLNA), his ask 12 Dec 2026
-- Goal: send the station to a streamer on the same Wi-Fi (e.g. WiiM Pro), which then plays the stream itself.
-- First check: WiiM Pro also has Google Cast, so it may already show in the app's Cast button (the app casts since 2.10).
-- DLNA plan: discover renderers with SSDP (M-SEARCH for MediaRenderer:1, needs a Wi-Fi multicast lock), read each
-  device's description, then AVTransport SetAVTransportURI (stream URL + DIDL-Lite title/logo) → Play / Stop, and
-  RenderingControl SetVolume for the volume knob. Small hand-written client (no big library), shown in the same
-  "Play on…" sheet as Cast; the player switches to a remote mode like casting.
-- Limits to tell him: the streamer fetches the station's link itself, so stations that block outside players, HLS
-  (.m3u8) links on renderers that can't play HLS, and "Only plays in …" stations may fail there; pick the station's
-  plain MP3/AAC link first. Song names still come from the app's own ICY reading. Android 16+ may ask for a
-  "devices on your local network" permission. Mock-up first, then build when he says.
 
 ## Android TV — a tester's feedback (voice note, 12 Dec 2026)
 Plays fine on his TV; "clear, good quality", simple and uncomplicated. Three asks:
