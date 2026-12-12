@@ -91,10 +91,10 @@ for label in ("next", "malayalam", "next", "next", "start listening"):
             tap(hit[0]); time.sleep(3); break
         time.sleep(1)
 
-# the first-launch tour: "No thanks"
-for _ in range(5):
+# the first-launch tour ("No thanks") and any in-app note from the site, e.g. the daily music poster ("Not now")
+for _ in range(6):
     ns = nodes()
-    skip = [b for t, d, b in ns if t.lower() in ("no thanks", "skip")]
+    skip = [b for t, d, b in ns if t.lower() in ("no thanks", "skip", "not now", "later", "close")]
     if not skip:
         break
     tap(skip[0]); time.sleep(2)
