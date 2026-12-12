@@ -105,7 +105,9 @@ window.STATIONS = [
     "streams": [
       "https://s2.myradiostream.com/5286/listen.mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "azerbaycan-radiosu-105-0-fm",
@@ -115,9 +117,8 @@ window.STATIONS = [
       "https://str.yodacdn.net/radio_respublica/video.m3u8"
     ],
     "br": [
-      220
-    ],
-    "offline": true
+      210
+    ]
   },
   {
     "id": "kn-music-tv",
@@ -216,7 +217,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4150
+      3990
     ]
   },
   {
@@ -229,7 +230,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2632
+      2030
     ]
   },
   {
@@ -408,6 +409,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "azrbaycan-beynlxalq-radiosu",
+    "name": "Azərbaycan Beynəlxalq Radiosu",
+    "category": "music",
+    "streams": [
+      "https://str.yodacdn.net/azertv/tracks-v3a1/mono.ts.m3u8"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

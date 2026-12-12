@@ -394,9 +394,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/chillout320"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "station-2",
@@ -483,13 +481,13 @@ window.STATIONS = [
     "name": "Lounge FM",
     "category": "music",
     "streams": [
-      "https://cast.mediaonline.net.ua/chillout320",
-      "https://cast.mediaonline.net.ua/loungefm320"
+      "https://cast.mediaonline.net.ua/loungefm320",
+      "https://cast.mediaonline.net.ua/chillout320"
     ],
     "added": "2026-10-22",
     "br": [
       320,
-      320
+      0
     ]
   },
   {
@@ -751,7 +749,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.dobreff.com/ukraine.mp3"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      192
+    ]
   },
   {
     "id": "mj-play-fm",
@@ -1194,7 +1195,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      240
+      256
     ]
   },
   {
@@ -1397,9 +1398,7 @@ window.STATIONS = [
       "https://online-novodnistrovsk.pp.ua:8443/playHD"
     ],
     "added": "2026-11-05",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "station-30",
@@ -1774,4 +1773,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

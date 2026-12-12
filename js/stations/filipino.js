@@ -434,9 +434,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://n0d.radiojar.com/yus0r2bghd3vv?rj-ttl=5&rj-tok=AAABlJu7jsUAmyVUk6qFVdTweA"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -458,7 +455,9 @@ window.STATIONS = [
       "https://us1.amfmph.com/ssl/rmniloilo?mp=/stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      24
+    ]
   },
   {
     "id": "palawan-wave-fm",
@@ -565,7 +564,10 @@ window.STATIONS = [
     "streams": [
       "https://makatistream.brigadanews.ph/"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-maria-philippines",
@@ -706,7 +708,10 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      96,
+      96
+    ]
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -799,10 +804,7 @@ window.STATIONS = [
     "streams": [
       "https://3-144-96-209.sslip.io/radio143.mp3"
     ],
-    "added": "2026-11-28",
-    "br": [
-      128
-    ]
+    "added": "2026-11-28"
   },
   {
     "id": "budots-box",
@@ -835,10 +837,7 @@ window.STATIONS = [
     "streams": [
       "https://3-144-96-209.sslip.io/ofw.mp3"
     ],
-    "added": "2026-11-29",
-    "br": [
-      128
-    ]
+    "added": "2026-11-29"
   },
   {
     "id": "paskong-pinoy-radio",
@@ -1123,4 +1122,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

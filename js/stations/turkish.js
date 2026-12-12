@@ -373,7 +373,8 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "dinamo-fm-locodyno",
@@ -446,7 +447,9 @@ window.STATIONS = [
       "https://23613.live.streamtheworld.com/POP90AAC_SC"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "bars-radyo-104-8",
@@ -494,7 +497,8 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "power-dance",
@@ -565,7 +569,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -600,7 +604,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -660,7 +664,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      320
     ]
   },
   {
@@ -673,7 +677,8 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "dinamo-fm-legacy",
@@ -927,9 +932,7 @@ window.STATIONS = [
       "https://edge1.radyotvonline.net/shoutcast/play/radyogol"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "mirac-fm",
@@ -1240,7 +1243,8 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "bestefm",
@@ -1391,7 +1395,7 @@ window.STATIONS = [
     "added": "2026-11-04",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1743,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

@@ -216,6 +216,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://ice42.securenetsystems.net/CR90?type=.mp3"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -275,9 +278,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://radio.helloradio.in/radio"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -330,6 +330,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://s2.myradiostream.com/5538/listen.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -511,7 +514,7 @@ window.STATIONS = [
       "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
     ],
     "br": [
-      150,
+      151,
       135
     ]
   },
@@ -1113,6 +1116,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ice7.securenetsystems.net/AMENFM"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -1488,7 +1494,8 @@ window.STATIONS = [
     "added": "2026-11-14",
     "br": [
       691
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "kairaly-tv",
@@ -1500,7 +1507,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-14",
     "br": [
-      2900
+      2530
     ]
   },
   {
@@ -1554,4 +1561,4 @@ window.STATIONS = [
     "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T00:54Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

@@ -308,9 +308,7 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC"
     ],
     "added": "2026-12-03",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "maccfm-my",
@@ -397,4 +395,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

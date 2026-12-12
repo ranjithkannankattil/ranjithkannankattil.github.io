@@ -385,11 +385,13 @@ window.STATIONS = [
     "name": "Sud Radio",
     "category": "news",
     "streams": [
+      "https://ice.creacast.com/sudradio_aac",
       "https://ice.creacast.com/sudradio"
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1192,9 +1194,7 @@ window.STATIONS = [
       "https://a2.asurahosting.com:6100/radio.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "setif",
@@ -1772,4 +1772,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

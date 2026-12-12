@@ -625,9 +625,7 @@ window.STATIONS = [
       "https://streaming.enacast.com/radiolaseu128.mp3"
     ],
     "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-santvi-107-4fm",
@@ -1578,7 +1576,10 @@ window.STATIONS = [
     "streams": [
       "https://dispatcher.rndfnk.com/crtve/rne5/bcn/mp3/high"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-nacional-catalunya",
@@ -1587,7 +1588,10 @@ window.STATIONS = [
     "streams": [
       "https://f121.rndfnk.com/star/crtve/rne1/cat/mp3/128/stream.mp3?cid=01GENZDZK4J83RJDJ5M3RK3CXJ&sid=3Mrpq0E7XRq5UAGdwHi9ogEMgcJ&token=UnsGdkpKkNKoN3keCzTzrwzMXVxikFMqJtR95hkK2c0&tvf=kvCWdRws7RhmMTIxLnJuZGZuay5jb20"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-sant-vicenc",
@@ -1596,7 +1600,37 @@ window.STATIONS = [
     "streams": [
       "https://streaming.enacast.com/stvicenc56.mp3"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "amb2-fm",
+    "name": "amb2 FM",
+    "category": "music",
+    "streams": [
+      "https://frilab.wlan.cat/amb2fm"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "id": "onda-cero-tarrragona",
+    "name": "Onda Cero Tarrragona",
+    "category": "music",
+    "streams": [
+      "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_TARRAGONAAAC.m3u8"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "id": "una-cosa-radio",
+    "name": "Una Cosa Ràdio",
+    "category": "music",
+    "streams": [
+      "https://stream-176.surfernetwork.com/v27tywkbwp8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2Mjd0eXdrYndwOHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlZBVnFhd2VhU1F1dUxkTi1CWFJpeHciLCJpYXQiOjE3OTcwMjU5NzYsImV4cCI6MTc5NzAyNjAzNn0.AD3qXYfcxRxtZ92IYUlX8eztWUh4uiVTlUA6FGf49TQ"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

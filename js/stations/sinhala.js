@@ -8,6 +8,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://a3.asurahosting.com/listen/ranfm/radio.mp3"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -230,7 +233,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-19",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -252,7 +255,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-station.widhura.lk/listen/saknada-radio/radio.mp3"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      128
+    ]
   },
   {
     "id": "sangu-naatham",
@@ -261,7 +267,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-station.widhura.lk/listen/sangu-naatham/radio.mp3"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      64
+    ]
   },
   {
     "id": "e7th-fm",
@@ -270,7 +279,37 @@ window.STATIONS = [
     "streams": [
       "https://radio-station.widhura.lk/listen/e7th-fm/radio.mp3"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "prince-fm",
+    "name": "Prince FM",
+    "category": "music",
+    "streams": [
+      "https://radio-station.widhura.lk/listen/prince-fm/radio.mp3"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "id": "radio-udugama",
+    "name": "Radio Udugama",
+    "category": "music",
+    "streams": [
+      "https://radio-station.widhura.lk/listen/radio-udugama/radio.mp3"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "id": "dhamsak-radio",
+    "name": "DhamSak Radio",
+    "category": "devotional",
+    "streams": [
+      "https://radio-station.widhura.lk/listen/dhamsak-radio/radio.mp3"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

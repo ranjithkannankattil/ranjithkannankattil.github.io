@@ -32,6 +32,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streamer.mada.ps:8208/ajyal"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -63,7 +66,9 @@ window.STATIONS = [
     "streams": [
       "https://27873.live.streamtheworld.com/KAN_GIMMEL.mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "galgalatz",
@@ -174,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      112
+      80
     ]
   },
   {
@@ -405,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      147
+      148
     ]
   },
   {
@@ -565,7 +570,10 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      32
+    ]
   },
   {
     "id": "kol-radio",
@@ -708,7 +716,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      96
+      24
     ]
   },
   {
@@ -1060,4 +1068,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

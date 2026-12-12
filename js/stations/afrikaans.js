@@ -174,6 +174,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://edge.iono.fm/xice/46_medium.aac"
+    ],
+    "br": [
+      224
     ]
   },
   {
@@ -333,9 +336,7 @@ window.STATIONS = [
       "https://zas3.ndx.co.za:8056/stream"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "good-news-community",
@@ -406,7 +407,9 @@ window.STATIONS = [
       "https://23613.live.streamtheworld.com/UKHOZIFMAAC.aac"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "mbhashe-fm",
@@ -544,7 +547,10 @@ window.STATIONS = [
     "streams": [
       "https://uslradio.net/8042/stream"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

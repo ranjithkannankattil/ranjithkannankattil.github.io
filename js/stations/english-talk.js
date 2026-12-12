@@ -282,7 +282,7 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -631,7 +631,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "where": "Ghana",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rokit-radio-comedy-gold",
@@ -902,7 +904,10 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net:80/VOB929"
     ],
     "added": "2026-10-29",
-    "where": "Barbados"
+    "where": "Barbados",
+    "br": [
+      48
+    ]
   },
   {
     "id": "dublin-s-98fm",
@@ -1429,7 +1434,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "Qatar",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -1492,7 +1497,10 @@ window.STATIONS = [
       "https://105fm.espiv.net/listen/105fm/stream.mp3"
     ],
     "added": "2026-11-06",
-    "where": "Greece"
+    "where": "Greece",
+    "br": [
+      320
+    ]
   },
   {
     "id": "702-abc-sydney",
@@ -1552,7 +1560,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "where": "South Africa",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "detour-talk",
@@ -1576,7 +1586,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "where": "Italy",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "fumba-town-radio",
@@ -1599,7 +1611,10 @@ window.STATIONS = [
       "https://ice42.securenetsystems.net/TAMBRIN"
     ],
     "added": "2026-11-07",
-    "where": "Trinidad And Tobago"
+    "where": "Trinidad And Tobago",
+    "br": [
+      32
+    ]
   },
   {
     "id": "ghana-waves-radio",
@@ -1865,4 +1880,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

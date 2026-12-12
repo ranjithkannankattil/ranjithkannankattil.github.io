@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -329,12 +329,13 @@ window.STATIONS = [
     "name": "Bloomberg AM New York, NY",
     "category": "us",
     "streams": [
-      "https://29314.live.streamtheworld.com/WBBRNYAAC_SC"
+      "https://18003.live.streamtheworld.com/WBBRNYAAC_SC"
     ],
     "added": "2026-10-22",
     "where": "US",
-    "offline": true,
-    "hidden": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "3aw-melbourne-693-am",
@@ -793,7 +794,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-30",
     "where": "Ghana",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "bbc-radio-london",
@@ -888,7 +891,10 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net:80/VOB929"
     ],
     "added": "2026-10-31",
-    "where": "Barbados"
+    "where": "Barbados",
+    "br": [
+      48
+    ]
   },
   {
     "id": "arirang-radio",
@@ -1208,7 +1214,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "Qatar",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -1646,7 +1652,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "where": "Italy",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "chqr-770-global-news-radio-calgary-ab",
@@ -1695,7 +1703,10 @@ window.STATIONS = [
       "https://105fm.espiv.net/listen/105fm/stream.mp3"
     ],
     "added": "2026-11-10",
-    "where": "Greece"
+    "where": "Greece",
+    "br": [
+      320
+    ]
   },
   {
     "id": "pordeus-fm",
@@ -1733,7 +1744,7 @@ window.STATIONS = [
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1785,7 +1796,10 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "where": "The Philippines",
-    "offline": true
+    "br": [
+      96,
+      96
+    ]
   },
   {
     "id": "info-radio-ghana",
@@ -1891,4 +1905,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

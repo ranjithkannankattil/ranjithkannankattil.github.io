@@ -43,7 +43,10 @@ window.STATIONS = [
       "https://mmg.streamguys1.com/NhyiraFM-mp3?key=63d8990dfe4438ae984fd70d2d2b4bd31c842c474987bd810ac0e8e0fd62e8cf2015661105cced63ccfdca89a8422ab1",
       "https://mmg.streamguys1.com/NhyiraFM-mp3?key=b37c365ed033b3e65a85fc860f6611ee8562838eeb6e0489764968a4153d826217219cfacc395f2cc2389573fb59870a&awparams=playerid%3ASGplayer%3B&amsparams=playerid%3ASGplayer%3Bskey%3A1609844395217%3B&aw_0_req.gdpr=true&us_privacy=1YNN"
     ],
-    "offline": true
+    "br": [
+      128,
+      128
+    ]
   },
   {
     "id": "ghana-music-radio",
@@ -274,7 +277,9 @@ window.STATIONS = [
     "streams": [
       "https://mmg.streamguys1.com/LuvFM-mp3?key=64c68f3397eadf448520da5c47847f30b48defff1ca52821a9d5817e516774af24fe51fe4829d41ccf1b4b9d0eca1eec&awparams=playerid%3ASGplayer%3B&amsparams=playerid%3ASGplayer%3Bskey%3A1609844133655%3B&aw_0_req.gdpr=true&us_privacy=1YNN"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "obrempon-fm",
@@ -471,9 +476,7 @@ window.STATIONS = [
       "https://stream.streamgenial.stream/cxxs2usduv8uv"
     ],
     "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "fruitful-radio",
@@ -644,4 +647,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

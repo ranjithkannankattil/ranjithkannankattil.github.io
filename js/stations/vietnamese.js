@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      73
+      201
     ]
   },
   {
@@ -182,10 +182,7 @@ window.STATIONS = [
     "streams": [
       "https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/stream.mp3"
     ],
-    "added": "2026-12-02",
-    "br": [
-      192
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "vovgt-tp-ho-chi-minh",
@@ -195,6 +192,15 @@ window.STATIONS = [
       "https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/chunklist_w1213978008.m3u8"
     ],
     "added": "2026-12-02"
+  },
+  {
+    "id": "ariane-web-radio",
+    "name": "Ariane Web Radio",
+    "category": "music",
+    "streams": [
+      "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

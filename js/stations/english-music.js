@@ -1017,7 +1017,7 @@ window.STATIONS = [
     "added": "2026-10-30",
     "where": "US",
     "br": [
-      120
+      128
     ]
   },
   {
@@ -1139,7 +1139,7 @@ window.STATIONS = [
     "added": "2026-11-01",
     "where": "Australia",
     "br": [
-      95
+      97
     ]
   },
   {
@@ -1371,7 +1371,8 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "added": "2026-11-02",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-country-live-new-york",
@@ -1741,7 +1742,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1906,4 +1907,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

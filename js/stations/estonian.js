@@ -200,7 +200,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.relaxfm.ee/instrumental"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "hits-show-radio-est",
@@ -404,7 +406,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.relaxfm.ee/cafe"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "chat-raadio",
@@ -713,4 +717,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

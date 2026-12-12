@@ -232,9 +232,7 @@ window.STATIONS = [
     "streams": [
       "https://wecast09-h-cloud.flumotion.com/copesedes/cartagena.mp3"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "rne-r1-madrid",
@@ -1411,7 +1409,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1458,9 +1456,7 @@ window.STATIONS = [
       "https://salamanca-copesedes-rrcast.flumotion.com/copesedes/salamanca-low.mp3"
     ],
     "added": "2026-11-05",
-    "br": [
-      56
-    ]
+    "offline": true
   },
   {
     "id": "esradio-granada",
@@ -1759,4 +1755,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

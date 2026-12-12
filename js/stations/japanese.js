@@ -21,7 +21,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/japancitypop"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -384,9 +384,7 @@ window.STATIONS = [
     "streams": [
       "https://aska.ru-hoster.com:8093/mikuparu"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "sbs-popasia",
@@ -396,7 +394,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      95
+      97
     ]
   },
   {
@@ -440,7 +438,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1274
+      1045
     ]
   },
   {
@@ -452,7 +450,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1403
+      1484
     ]
   },
   {
@@ -886,9 +884,7 @@ window.STATIONS = [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
     "added": "2026-10-29",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radio-gambaru",
@@ -1248,6 +1244,24 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "noeko-radio-24-7-vocaloid-hits",
+    "name": "Noeko Radio 24/7 Vocaloid Hits",
+    "category": "music",
+    "streams": [
+      "https://radio.noeko.media/stream.mp3"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "id": "ariane-web-radio",
+    "name": "Ariane Web Radio",
+    "category": "music",
+    "streams": [
+      "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

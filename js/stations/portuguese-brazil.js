@@ -449,7 +449,9 @@ window.STATIONS = [
       "https://24503.live.streamtheworld.com/JBFMAAC_SC"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "radio-jb-fm-99-9",
@@ -471,7 +473,9 @@ window.STATIONS = [
       "https://usa11.fastcast4u.com/proxy/radiomotel?mp=/stream3#.mp3"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "99-5-fm-goiania-go",
@@ -686,7 +690,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -1013,9 +1017,7 @@ window.STATIONS = [
       "https://cloud1.cdnseguro.com:2190/;"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-roberto-carlos",
@@ -1762,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

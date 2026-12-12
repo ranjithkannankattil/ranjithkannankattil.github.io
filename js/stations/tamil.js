@@ -108,7 +108,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/r2gn1pgm4qruv"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -363,7 +363,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8"
     ],
     "br": [
-      80
+      78
     ]
   },
   {
@@ -556,7 +556,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      78
+      80
     ]
   },
   {
@@ -568,7 +568,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -807,7 +807,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      78
+      79
     ]
   },
   {
@@ -951,7 +951,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1845,4 +1845,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

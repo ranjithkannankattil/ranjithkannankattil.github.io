@@ -239,9 +239,7 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -490,7 +488,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      128
+      32
     ]
   },
   {
@@ -1108,7 +1106,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.bravecode.net/listen/voriafm/radio.mp3"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      192
+    ]
   },
   {
     "id": "city-fm",
@@ -1117,7 +1118,10 @@ window.STATIONS = [
     "streams": [
       "https://ins3.radiolize.com/radio/8160/radio.mp3"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      64
+    ]
   },
   {
     "id": "sibuka-fm",
@@ -1126,7 +1130,37 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/sibukafm/sibuka"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "mikwekwe-fm",
+    "name": "Mikwekwe FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/1fzvaa26p98uv"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "id": "cambridge-radio",
+    "name": "Cambridge Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/4gwr8bpxuchvv"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "id": "radio-safina",
+    "name": "Radio Safina",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/4c0bs2crua0uv"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

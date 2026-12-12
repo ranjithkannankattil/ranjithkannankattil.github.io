@@ -228,7 +228,9 @@ window.STATIONS = [
       "https://23613.live.streamtheworld.com/UKHOZIFMAAC.aac"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "mbhashe-fm",
@@ -360,4 +362,4 @@ window.STATIONS = [
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

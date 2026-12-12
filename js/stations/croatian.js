@@ -433,7 +433,7 @@ window.STATIONS = [
     "added": "2026-10-24",
     "br": [
       64,
-      0
+      64
     ]
   },
   {
@@ -986,7 +986,9 @@ window.STATIONS = [
       "https://radioimotski.radioca.st/stream"
     ],
     "added": "2026-11-12",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "antena-love",
@@ -1455,4 +1457,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

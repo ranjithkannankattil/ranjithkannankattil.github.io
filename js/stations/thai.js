@@ -327,7 +327,10 @@ window.STATIONS = [
     "streams": [
       "https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8"
     ],
-    "offline": true
+    "offline": true,
+    "br": [
+      250
+    ]
   },
   {
     "id": "requestradio-string-alt",
@@ -349,7 +352,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2409
+      2472
     ]
   },
   {
@@ -395,7 +398,9 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -789,7 +794,9 @@ window.STATIONS = [
       "https://rsas.bkk.fm/spot"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "jakkajee-radio-station",
@@ -862,6 +869,15 @@ window.STATIONS = [
     "br": [
       500
     ]
+  },
+  {
+    "id": "ariane-web-radio",
+    "name": "Ariane Web Radio",
+    "category": "music",
+    "streams": [
+      "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";

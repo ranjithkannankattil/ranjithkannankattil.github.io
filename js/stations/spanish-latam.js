@@ -349,7 +349,9 @@ window.STATIONS = [
     "streams": [
       "https://19993.live.streamtheworld.com/VERONICA_SC"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "90s-dance-by-mix-iheart-radio-online-aci",
@@ -738,7 +740,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -748,7 +750,10 @@ window.STATIONS = [
     "streams": [
       "https://ice42.securenetsystems.net/HRN"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      32
+    ]
   },
   {
     "id": "metro-95-1",
@@ -770,7 +775,9 @@ window.STATIONS = [
       "https://24503.live.streamtheworld.com/ASPENAAC.aac"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "urbana-play-104-3-10-2026",
@@ -1525,7 +1532,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      448
+      128
     ]
   },
   {
@@ -1668,9 +1675,7 @@ window.STATIONS = [
       "https://s7.yesstreaming.net:8040/stream?1655753305283"
     ],
     "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rosate-con-bachata",
@@ -1757,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-11T16:25Z";
+window.STATIONS_CHECKED = "2026-12-12T07:19Z";
