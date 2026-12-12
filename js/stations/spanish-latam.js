@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      66
+      67
     ]
   },
   {
@@ -951,7 +951,8 @@ window.STATIONS = [
       "https://26343.live.streamtheworld.com:443/SAM05AAC459_SC"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "exa-fm-101-7-guatemala",
@@ -1236,9 +1237,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/5t45zksv7mruv"
     ],
     "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "la-kalle",
@@ -1379,11 +1378,13 @@ window.STATIONS = [
     "name": "Radio Campesina Cubana",
     "category": "music",
     "streams": [
+      "https://radiocampesinacubana.stream.laut.fm/radiocampesinacubana?uuid=e35cf505-319f-2baf-6346-1bbec7589bc8&t302=2026-12-02_09-53-24",
       "https://radiocampesinacubana.stream.laut.fm/radiocampesinacubana?uuid=8b1edfba-38e5-c401-17c0-ed80dff25234&t302=2026-11-01_23-25-05"
     ],
     "added": "2026-11-04",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1675,7 +1676,9 @@ window.STATIONS = [
       "https://s7.yesstreaming.net:8040/stream?1655753305283"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rosate-con-bachata",
@@ -1762,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

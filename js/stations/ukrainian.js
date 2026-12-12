@@ -394,7 +394,9 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/chillout320"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-2",
@@ -487,7 +489,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       320,
-      0
+      320
     ]
   },
   {
@@ -870,9 +872,7 @@ window.STATIONS = [
       "https://sv5.golosmira.com/radio/8020/rgm.mp3"
     ],
     "added": "2026-10-28",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-social-net-ua",
@@ -1621,11 +1621,13 @@ window.STATIONS = [
     "name": "HITS 80s",
     "category": "music",
     "streams": [
+      "https://c2.auracast.net:8048/stream",
       "https://stream.laut.fm/hits_80s"
     ],
     "added": "2026-12-02",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1773,4 +1775,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

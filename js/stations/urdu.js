@@ -261,10 +261,7 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "all4masti",
@@ -369,8 +366,9 @@ window.STATIONS = [
       "https://isb.power99.live/stream"
     ],
     "added": "2026-10-27",
-    "offline": true,
-    "hidden": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-urdu",
@@ -607,4 +605,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

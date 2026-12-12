@@ -228,6 +228,15 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "netfirms-radio-live",
+    "name": "Netfirms Radio Live",
+    "category": "devotional",
+    "streams": [
+      "https://stream.zeno.fm/varmm92p7x8uv"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

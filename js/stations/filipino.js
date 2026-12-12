@@ -337,7 +337,7 @@ window.STATIONS = [
     ],
     "br": [
       32,
-      0
+      64
     ]
   },
   {
@@ -434,6 +434,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://n0d.radiojar.com/yus0r2bghd3vv?rj-ttl=5&rj-tok=AAABlJu7jsUAmyVUk6qFVdTweA"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -613,7 +616,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -708,10 +711,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -1122,4 +1122,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

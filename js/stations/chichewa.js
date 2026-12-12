@@ -234,9 +234,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/vol"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "kasupe-radio",
@@ -472,7 +470,9 @@ window.STATIONS = [
       "https://radioalinafe.live/stream"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "love-fm",
@@ -547,4 +547,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

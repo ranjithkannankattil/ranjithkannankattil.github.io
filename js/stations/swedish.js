@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      0
+      312
     ]
   },
   {
@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      128
+      280
     ]
   },
   {
@@ -160,7 +160,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      112
+      172
     ]
   },
   {
@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      88
+      98
     ]
   },
   {
@@ -311,6 +311,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
+    ],
+    "br": [
+      164
     ]
   },
   {
@@ -398,7 +401,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      128
+      32
     ]
   },
   {
@@ -431,7 +434,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      312
+      288
     ]
   },
   {
@@ -523,7 +526,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      102
+      114
     ]
   },
   {
@@ -616,7 +619,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -864,9 +867,7 @@ window.STATIONS = [
       "https://leonfmlive.stream.laut.fm/leonfmlive"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "polarlicht",
@@ -876,9 +877,7 @@ window.STATIONS = [
       "https://polarlicht.stream.laut.fm/polarlicht"
     ],
     "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "popradio-stockholm",
@@ -1167,6 +1166,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "sveriges-radio-p4-jonkoping",
+    "name": "Sveriges Radio P4 Jönköping",
+    "category": "music",
+    "streams": [
+      "https://live1.sr.se/p4jkpg-mp3-96"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

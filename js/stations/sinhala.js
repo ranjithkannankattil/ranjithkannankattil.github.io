@@ -8,9 +8,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://a3.asurahosting.com/listen/ranfm/radio.mp3"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -291,7 +288,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-station.widhura.lk/listen/prince-fm/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-udugama",
@@ -300,7 +300,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-station.widhura.lk/listen/radio-udugama/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      64
+    ]
   },
   {
     "id": "dhamsak-radio",
@@ -309,7 +312,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-station.widhura.lk/listen/dhamsak-radio/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

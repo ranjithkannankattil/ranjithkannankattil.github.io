@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      63
+      64
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      192
+      191
     ]
   },
   {
@@ -1010,7 +1010,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-07",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1206,4 +1206,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

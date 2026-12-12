@@ -32,9 +32,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streamer.mada.ps:8208/ajyal"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -179,7 +176,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      80
+      96
     ]
   },
   {
@@ -410,7 +407,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      148
+      144
     ]
   },
   {
@@ -1068,4 +1065,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

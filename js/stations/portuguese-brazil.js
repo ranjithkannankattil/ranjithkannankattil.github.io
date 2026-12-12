@@ -724,10 +724,7 @@ window.STATIONS = [
     "streams": [
       "https://s05.w3bserver.com:20025/;"
     ],
-    "added": "2026-10-25",
-    "br": [
-      64
-    ]
+    "added": "2026-10-25"
   },
   {
     "id": "radio-bandeirantes-90-9-fm",
@@ -1017,7 +1014,9 @@ window.STATIONS = [
       "https://cloud1.cdnseguro.com:2190/;"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-roberto-carlos",
@@ -1145,7 +1144,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -1764,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

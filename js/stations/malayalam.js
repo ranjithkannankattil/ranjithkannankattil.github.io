@@ -184,9 +184,6 @@ window.STATIONS = [
     "category": "air",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
-    ],
-    "br": [
-      94
     ]
   },
   {
@@ -278,6 +275,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://radio.helloradio.in/radio"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -832,9 +832,7 @@ window.STATIONS = [
     "streams": [
       "https://freestream.hu:8340/radiome"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "thaalamradio",
@@ -1296,10 +1294,7 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "anbu-fm-malayalam",
@@ -1332,10 +1327,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      94
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "aural-oldies",
@@ -1558,7 +1550,10 @@ window.STATIONS = [
     "streams": [
       "https://a5.asurahosting.com:8340/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

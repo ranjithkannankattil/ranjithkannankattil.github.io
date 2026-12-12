@@ -280,6 +280,15 @@ window.STATIONS = [
     "br": [
       96
     ]
+  },
+  {
+    "id": "radio-soafy-103-fm",
+    "name": "Radio SOAFY 103 FM",
+    "category": "music",
+    "streams": [
+      "https://play.radioking.io/radio-soafy"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

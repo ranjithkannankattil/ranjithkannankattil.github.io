@@ -415,7 +415,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -861,9 +861,7 @@ window.STATIONS = [
       "https://italo-disco.stream.laut.fm/italo-disco"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "venice-classic-radio",
@@ -1082,7 +1080,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1764,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

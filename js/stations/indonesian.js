@@ -272,9 +272,7 @@ window.STATIONS = [
     "streams": [
       "https://i.klikhost.com:9154/stream"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radiks-fm-semarang",
@@ -392,9 +390,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://i.klikhost.com/9604/stream.aac"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -438,9 +433,7 @@ window.STATIONS = [
       "https://moshhead-blackmetal.stream.laut.fm/moshhead-blackmetal"
     ],
     "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "alternatif-radio-jakarta",
@@ -771,9 +764,7 @@ window.STATIONS = [
       "https://az2.radioislam.my.id:8150/;stream.nsv"
     ],
     "added": "2026-10-27",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "hard-rock-fm",
@@ -1388,7 +1379,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -1648,7 +1639,9 @@ window.STATIONS = [
       "https://s2.free-shoutcast.com/stream/18096"
     ],
     "added": "2026-11-12",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "onix-radio",
@@ -1682,9 +1675,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9616/stream"
     ],
     "added": "2026-11-14",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "cybernet-fm-banjarmasin",
@@ -1735,4 +1726,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

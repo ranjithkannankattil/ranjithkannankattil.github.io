@@ -219,9 +219,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://rollfm.online/"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -751,6 +748,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "radio-316",
+    "name": "Radio 316",
+    "category": "devotional",
+    "streams": [
+      "https://live.radio316.fi/listen/radio316/radio.mp3"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

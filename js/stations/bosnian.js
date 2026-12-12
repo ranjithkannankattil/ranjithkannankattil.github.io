@@ -464,7 +464,8 @@ window.STATIONS = [
     "added": "2026-10-26",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-konjic",
@@ -707,4 +708,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

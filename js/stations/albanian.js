@@ -705,9 +705,7 @@ window.STATIONS = [
       "https://streams.radiomast.io/346318d3-5312-4a69-8f80-64d75640fd35"
     ],
     "added": "2026-11-13",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-helix-104-4-fm",
@@ -878,4 +876,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

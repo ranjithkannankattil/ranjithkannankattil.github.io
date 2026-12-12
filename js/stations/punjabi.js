@@ -29,11 +29,10 @@ window.STATIONS = [
     "name": "AIR Punjabi",
     "category": "news",
     "streams": [
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8",
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8"
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8",
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8"
     ],
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "all4masti",
@@ -481,4 +480,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

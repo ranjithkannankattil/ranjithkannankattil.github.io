@@ -322,6 +322,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "mibl-persian",
+    "name": "MIBL Persian",
+    "category": "music",
+    "streams": [
+      "https://www.miblradio.com.au/mibl3"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

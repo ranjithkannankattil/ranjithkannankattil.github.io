@@ -174,9 +174,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://edge.iono.fm/xice/46_medium.aac"
-    ],
-    "br": [
-      224
     ]
   },
   {
@@ -197,9 +194,7 @@ window.STATIONS = [
     "streams": [
       "https://faithofgodseedchurch.stream.laut.fm/faithofgodseedchurch"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "worcester-fm1",
@@ -420,7 +415,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -553,4 +548,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

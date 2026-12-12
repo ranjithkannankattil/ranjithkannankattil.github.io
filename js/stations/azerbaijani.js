@@ -118,7 +118,8 @@ window.STATIONS = [
     ],
     "br": [
       210
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "kn-music-tv",
@@ -217,7 +218,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      3990
+      4480
     ]
   },
   {
@@ -229,9 +230,7 @@ window.STATIONS = [
       "https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8"
     ],
     "added": "2026-10-25",
-    "br": [
-      2030
-    ]
+    "offline": true
   },
   {
     "id": "106-3-fm-az",
@@ -420,4 +419,4 @@ window.STATIONS = [
     "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

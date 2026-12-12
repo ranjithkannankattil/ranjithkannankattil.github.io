@@ -100,7 +100,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/yetzdv442k8uv"
     ],
     "br": [
-      80
+      128
     ]
   },
   {
@@ -1454,7 +1454,9 @@ window.STATIONS = [
       "https://stream3.dns69it.com/*.mp3"
     ],
     "added": "2026-12-09",
-    "offline": true
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

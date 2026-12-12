@@ -283,9 +283,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.21.sk/detskeradio-192.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -426,9 +423,7 @@ window.STATIONS = [
     "streams": [
       "https://hitradioslovakia.stream.laut.fm/hitradioslovakia"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "top-radio",
@@ -912,4 +907,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

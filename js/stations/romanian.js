@@ -104,7 +104,8 @@ window.STATIONS = [
     "streams": [
       "https://live.radioanisoara.ro:8080/stream"
     ],
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "rockfm",
@@ -136,7 +137,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -343,6 +344,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio-romantic.ro/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -1615,7 +1619,10 @@ window.STATIONS = [
     "streams": [
       "https://radioendirect.net/stream/125928"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-balkan-romania",
@@ -1750,4 +1757,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

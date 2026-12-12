@@ -85,9 +85,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streams.radioskonto.lv:8443/lounge-private"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -118,9 +115,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-70-80-90"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -129,9 +123,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://streams.radiotev.lv:8443/lv"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -163,7 +154,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.loungefm.lv:8443/lounge"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-tev-dance",
@@ -171,9 +164,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streams.radiotev.lv:8443/dance"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -193,8 +183,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-juniors"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-skonto-chill",
@@ -202,8 +191,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streams.radioskonto.lv:8443/chill"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "ehr-ice-ice-party",
@@ -212,7 +200,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_67.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "european-hit-radio-superhits-hiphop-rnb",
@@ -232,7 +222,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_32.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "ehr-fresh",
@@ -241,7 +233,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_25.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "ehr-darbam",
@@ -250,7 +244,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_23.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "radio-liepaja",
@@ -504,7 +500,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_12.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "europa",
@@ -526,7 +524,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_78.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "your-city-padio",
@@ -572,7 +572,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_64.mp3"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "latvijas-radio-lr6-naba",
@@ -594,7 +596,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_36.mp3"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "ehr-festivalu-hiti",
@@ -650,10 +654,7 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-hiti"
     ],
-    "added": "2026-10-25",
-    "br": [
-      192
-    ]
+    "added": "2026-10-25"
   },
   {
     "id": "omh-our-music-history-since-1980",
@@ -716,4 +717,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

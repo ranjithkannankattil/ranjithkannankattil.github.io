@@ -239,7 +239,9 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -488,7 +490,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      32
+      128
     ]
   },
   {
@@ -823,7 +825,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/449xd1stlsqtv"
     ],
     "added": "2026-12-07",
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "sdn-radio",
@@ -1142,7 +1146,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/1fzvaa26p98uv"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      128
+    ]
   },
   {
     "id": "cambridge-radio",
@@ -1151,7 +1158,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/4gwr8bpxuchvv"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      48
+    ]
   },
   {
     "id": "radio-safina",
@@ -1160,7 +1170,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/4c0bs2crua0uv"
     ],
+    "added": "2026-12-12",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "tff-radio",
+    "name": "TFF Radio",
+    "category": "music",
+    "streams": [
+      "https://edge.mixlr.com/channel/ofrkn"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "id": "mwananchi-radio-maua",
+    "name": "Mwananchi Radio Maua",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/uhsiqpfczaquv"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "id": "galaxy-fm",
+    "name": "Galaxy FM",
+    "category": "music",
+    "streams": [
+      "https://galaxyfm-atunwadigital.streamguys1.com/galaxyfm"
+    ],
     "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

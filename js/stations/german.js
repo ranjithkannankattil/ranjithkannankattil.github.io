@@ -9,9 +9,7 @@ window.STATIONS = [
     "streams": [
       "https://mangoradio.stream.laut.fm/mangoradio"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "deutschlandfunk-dlf",
@@ -25,7 +23,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      256,
+      192,
       24,
       128
     ]
@@ -1103,7 +1101,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      192
+      320
     ]
   },
   {
@@ -1689,9 +1687,7 @@ window.STATIONS = [
       "https://moshhead-blackmetal.stream.laut.fm/moshhead-blackmetal"
     ],
     "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "hr4",
@@ -1790,4 +1786,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

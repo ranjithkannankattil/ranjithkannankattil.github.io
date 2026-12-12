@@ -400,8 +400,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c84f390b94a07703/c84f390b94a07703.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      133
+      139
     ]
   },
   {
@@ -63,6 +63,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -152,7 +155,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      97
+      95
     ]
   },
   {
@@ -173,9 +176,7 @@ window.STATIONS = [
     "streams": [
       "https://juka-kpop.stream.laut.fm/juka-kpop?t302=2021-04-01_09-03-35&uuid=6aa06ca0-9a01-407d-91af-155d24c5c405"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "voice-of-chongro",
@@ -350,7 +351,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1152
+      1143
     ]
   },
   {
@@ -363,7 +364,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1267
+      1305
     ]
   },
   {
@@ -376,7 +377,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1145
+      1150
     ]
   },
   {
@@ -388,7 +389,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      99
+      98
     ]
   },
   {
@@ -426,8 +427,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4462
-    ]
+      4432
+    ],
+    "offline": true
   },
   {
     "id": "96-kool-fm",
@@ -520,7 +522,8 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "offline": true
   },
   {
     "id": "gugakfm",
@@ -539,8 +542,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/20324/64k.mp3"
     ],
-    "added": "2026-10-27",
-    "offline": true
+    "added": "2026-10-27"
   },
   {
     "id": "gukak",
@@ -618,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1130
+      1111
     ]
   },
   {
@@ -631,7 +633,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1148
+      1151
     ]
   },
   {
@@ -653,7 +655,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1151
+      1159
     ]
   },
   {
@@ -719,9 +721,7 @@ window.STATIONS = [
       "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwNjI1NDMsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIzYTgwNGFmOC1kMjk4LTRiZWYtYTJkNi01MTA1N2E1Yjg5MmIiLCJpYXQiOjE3OTcwMTkzNDN9.Dre47jYCqWMiK---KV3Jap9qIemuSnKQOZKOIZA6yTM"
     ],
     "added": "2026-11-01",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-korean",
@@ -816,7 +816,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2222
+      2401
     ]
   },
   {
@@ -884,7 +884,10 @@ window.STATIONS = [
     "streams": [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

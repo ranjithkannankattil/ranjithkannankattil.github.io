@@ -118,9 +118,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
-    ],
-    "br": [
-      94
     ]
   },
   {
@@ -504,11 +501,7 @@ window.STATIONS = [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8"
     ],
     "added": "2026-10-22",
-    "hidden": true,
-    "br": [
-      32
-    ],
-    "offline": true
+    "hidden": true
   },
   {
     "id": "sandesh-radio",
@@ -661,10 +654,7 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-24",
-    "br": [
-      32
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "ar-radio",
@@ -1518,8 +1508,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio212/chunklist.m3u8"
     ],
     "added": "2026-11-05",
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "retrobollywood",
@@ -1625,7 +1614,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1755,7 +1744,9 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net/TAJ"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "hindvani-fm",
@@ -2542,4 +2533,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

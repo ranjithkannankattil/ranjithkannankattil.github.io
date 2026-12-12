@@ -108,7 +108,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/8s5u5tpdtwzuv"
     ],
     "br": [
-      96
+      80
     ]
   },
   {
@@ -294,7 +294,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/0tpy1h0kxtzuv"
     ],
     "br": [
-      80
+      192
     ]
   },
   {
@@ -416,7 +416,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/u1wbm3k7gxquv"
     ],
     "br": [
-      96
+      192
     ]
   },
   {
@@ -616,10 +616,7 @@ window.STATIONS = [
     "streams": [
       "https://streamer.mada.ps:8208/ajyal"
     ],
-    "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "zitouna-zitouna-fm",
@@ -774,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -799,7 +796,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -1132,7 +1129,9 @@ window.STATIONS = [
       "https://medradio.ice.infomaniak.ch/medradio-128.mp3"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "almunir-radio-tripoli",
@@ -1765,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

@@ -394,7 +394,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      97
+      95
     ]
   },
   {
@@ -438,7 +438,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1045
+      2230
     ]
   },
   {
@@ -450,7 +450,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1484
+      1411
     ]
   },
   {
@@ -767,9 +767,7 @@ window.STATIONS = [
       "https://kawaii-music.stream.laut.fm/kawaii-music"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "gensokyo-radio",
@@ -884,7 +882,9 @@ window.STATIONS = [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-gambaru",
@@ -1252,7 +1252,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.noeko.media/stream.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      192
+    ]
   },
   {
     "id": "ariane-web-radio",
@@ -1261,7 +1264,10 @@ window.STATIONS = [
     "streams": [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

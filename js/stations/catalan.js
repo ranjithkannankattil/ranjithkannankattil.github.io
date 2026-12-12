@@ -625,7 +625,9 @@ window.STATIONS = [
       "https://streaming.enacast.com/radiolaseu128.mp3"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-santvi-107-4fm",
@@ -1265,9 +1267,7 @@ window.STATIONS = [
       "https://ssl.nexuscast.com:8077/stream"
     ],
     "added": "2026-12-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "u-radio",
@@ -1612,7 +1612,10 @@ window.STATIONS = [
     "streams": [
       "https://frilab.wlan.cat/amb2fm"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      96
+    ]
   },
   {
     "id": "onda-cero-tarrragona",
@@ -1621,7 +1624,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_TARRAGONAAAC.m3u8"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      128
+    ]
   },
   {
     "id": "una-cosa-radio",
@@ -1630,7 +1636,37 @@ window.STATIONS = [
     "streams": [
       "https://stream-176.surfernetwork.com/v27tywkbwp8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2Mjd0eXdrYndwOHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlZBVnFhd2VhU1F1dUxkTi1CWFJpeHciLCJpYXQiOjE3OTcwMjU5NzYsImV4cCI6MTc5NzAyNjAzNn0.AD3qXYfcxRxtZ92IYUlX8eztWUh4uiVTlUA6FGf49TQ"
     ],
+    "added": "2026-12-12",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-terrassa",
+    "name": "Ràdio Terrassa",
+    "category": "music",
+    "streams": [
+      "https://control.streaming-pro.com:8002/stream"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "id": "ser-penedes-garraf",
+    "name": "SER Penedès-Garraf",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_PENEDES_GARRAF.mp3"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "id": "ser-tarragona",
+    "name": "SER Tarragona",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_TARRAGONA.mp3"
+    ],
     "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";

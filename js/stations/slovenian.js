@@ -520,6 +520,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "primorski-val",
+    "name": "Primorski val",
+    "category": "music",
+    "streams": [
+      "https://altair.streamerr.co/stream/primorskival"
+    ],
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T07:19Z";
+window.STATIONS_CHECKED = "2026-12-12T15:41Z";
