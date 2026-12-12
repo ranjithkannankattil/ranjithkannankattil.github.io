@@ -38,6 +38,8 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   `git fetch` + rebase before pushing, and never hand-edit generated files mid-run.
 - Commit messages: plain English, say what changed for a visitor and why.
 - Explain things to him in plain words; he isn't a developer and often works from his phone.
+- **Posters** (Radio Velvet milestones, daily music poster, promo cards): always the light theme (cream background,
+  plum text, gold accents), his standing choice of 12 Dec 2026.
 
 ## Radio (radio.html, js/radio.js, js/stations/*.js)
 - The page is branded **Radio Velvet** like the app: section accent is the app's plum (#6B2D5C), the
