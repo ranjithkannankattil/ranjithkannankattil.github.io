@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>11 December · A day in Indian music · Radio Velvet</title>
-<meta property="og:title" content="11 December · A day in Indian music">
-<meta property="og:description" content="Subramania Bharati and Pandit Ravi Shankar. Listen free on Radio Velvet.">
-<meta property="og:image" content="https://media.ranjithkb.com/radio/days/2026-12-11.png">
+<title>12 December · A day in Indian music · Radio Velvet</title>
+<meta property="og:title" content="12 December · A day in Indian music">
+<meta property="og:description" content="Khemchand Prakash. Listen free on Radio Velvet.">
+<meta property="og:image" content="https://media.ranjithkb.com/radio/days/2026-12-12.png">
 <link rel="icon" href="assets/icons/radio-velvet-192.png">
 <style>
   :root{ --velvet:#3a0d1c; --gold:#d8b36a; --cream:#f7efe1; }
@@ -23,8 +23,8 @@
 </style>
 </head>
 <body>
-  <img class="poster" id="poster" src="https://media.ranjithkb.com/radio/days/2026-12-11.png"
-       alt="11 December, a day in Indian music. A verse by Subramania Bharati (born 1882): Your shining eyes, Kannamma, are they the sun and the moon? And Pandit Ravi Shankar, sitar, remembered 2012. Radio Velvet.">
+  <img class="poster" id="poster" src="https://media.ranjithkb.com/radio/days/2026-12-12.png"
+       alt="12 December, a day in Indian music. Khemchand Prakash, composer, born 1907. Radio Velvet.">
   <div class="btns">
     <button id="share">Share as your status</button>
     <a class="btn" href="https://ranjithkb.com/radio.html">Listen on Radio Velvet</a>
@@ -33,10 +33,10 @@
 <script>
 document.getElementById('share').onclick = async () => {
   const img = document.getElementById('poster').src;
-  const text = '11 December, a day in Indian music. Listen free on Radio Velvet: https://ranjithkb.com/radio.html';
+  const text = '12 December, a day in Indian music. Listen free on Radio Velvet: https://ranjithkb.com/radio.html';
   try {
     const blob = await (await fetch(img + '?share=1', { mode: 'cors', cache: 'no-store' })).blob();
-    const file = new File([blob], 'radio-velvet-11-december.png', { type: 'image/png' });
+    const file = new File([blob], 'radio-velvet-12-december.png', { type: 'image/png' });
     if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], text }); return; }
   } catch (e) { if (e && e.name === 'AbortError') return; }
   try { await navigator.share({ title: document.title, text, url: location.href }); }
