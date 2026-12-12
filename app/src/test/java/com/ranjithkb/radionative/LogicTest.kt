@@ -303,7 +303,7 @@ class LogicTest {
     @Test fun listens_ready_rules() {
         val sp = JSONObject().put("malayalam:a", 119_999).put("malayalam:b", 120_000).put("malayalam:c", 45 * 60_000L)
             .put("bad key", 600_000).put("x/y:z", 600_000)
-        assertEquals(listOf("malayalam:b" to 2, "malayalam:c" to 30), Listen.readyStations(sp, false).sortedBy { it.first })
+        assertEquals(listOf("malayalam:c" to 30), Listen.readyStations(sp, false).sortedBy { it.first })  // 10+ minutes unless stopping
         assertEquals(listOf("malayalam:a" to 1, "malayalam:b" to 2, "malayalam:c" to 30), Listen.readyStations(sp, true).sortedBy { it.first })
     }
     @Test fun listens_key_matches_firestore_rule() {
@@ -372,6 +372,10 @@ class LogicTest {
 
     // ---------------- resume after other apps
     @Test fun resume_rules() {
+        // a listener's car (11 Dec 2026): sound stopped while going to the car, the car is gone now: never resume on the phone
+        assertTrue("car gone", ResumeWatcher.outputGone(carAtStop = true, carNow = false))
+        assertFalse("still in the car", ResumeWatcher.outputGone(carAtStop = true, carNow = true))
+        assertFalse("was on the phone speaker", ResumeWatcher.outputGone(carAtStop = false, carNow = false))
         assertTrue(ResumeWatcher.shouldResume(true, 30_000, 5_000, false, false, true))
         assertFalse("setting off", ResumeWatcher.shouldResume(false, 30_000, 5_000, false, false, true))
         assertFalse("in a call", ResumeWatcher.shouldResume(true, 30_000, 5_000, true, false, true))
@@ -805,9 +809,10 @@ class LogicTest {
         val a = JSONArray("""[{"document":{"fields":{"key":{"stringValue":"malayalam~radiomango"}}}},
             {"document":{"fields":{"key":{"stringValue":"malayalam~radiomango"}}}},{"document":{"fields":{"key":{"stringValue":"hindi~x"}}}},{"readTime":"x"}]""")
         assertEquals(mapOf("malayalam:radiomango" to 2, "hindi:x" to 1), Live.parseCounts(a))
+        assertEquals(mapOf("malayalam:kjyesudas" to 3), Live.parseLive(JSONObject("""{"malayalam:kjyesudas":3,"hindi:x":0,"bad":2}""")))
         assertTrue("a new station is sent at once", Live.due("b", 1000, "a", 900))
-        assertFalse("the same station not again within 4 minutes", Live.due("a", 200_000, "a", 0))
-        assertTrue("…and again after 4", Live.due("a", Live.EVERY_MS, "a", 0))
+        assertFalse("the same station not again within 8 minutes", Live.due("a", 400_000, "a", 0))
+        assertTrue("…and again after 8", Live.due("a", Live.EVERY_MS, "a", 0))
         assertEquals("", Hearts.label(0)); assertEquals("♥ 12", Hearts.label(12))
     }
 
@@ -892,5 +897,13 @@ class LogicTest {
         assertEquals(setOf("malayalam:radiomango"), k)
         assertTrue("https://listen.openstream.co/4635/audio" in u)
         assertEquals(emptySet<String>(), Removed.parse("not json").first)
+    }
+
+    @Test fun a_pasted_link_is_cleaned() {
+        val l = "https://listen.openstream.co/4635/audio"
+        assertEquals(l, OwnStations.cleanLink("\u200E" + l))
+        assertEquals(l, OwnStations.cleanLink("1. `" + l + "`\n2. https://other.example/x"))
+        assertEquals(l, OwnStations.cleanLink(" " + l + ". "))
+        assertTrue(OwnStations.looksLikeLink(OwnStations.cleanLink("\u200E" + l)))
     }
 }

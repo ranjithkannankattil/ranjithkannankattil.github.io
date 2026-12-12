@@ -39,7 +39,9 @@ import java.io.File
 class ScreensTest {
     @get:Rule val rule = createAndroidComposeRule<androidx.activity.ComponentActivity>()
 
-    private val sts = listOf(
+    private var promo = false     // promo shots: no Radio Mango (paused at Manorama's request, 7 Dec 2026), a different song
+    private val sts get() = if (promo) allSts.filter { it.id != "radiomango" } else allSts
+    private val allSts = listOf(
         Station("radiomalabar", "Radio Malabar", "online", listOf("x"), "malayalam"),
         Station("radiomango", "Radio Mango", "fm", listOf("x"), "malayalam"),
         Station("homefm", "Home FM", "fm", listOf("x"), "malayalam"),
@@ -51,12 +53,12 @@ class ScreensTest {
         Station("radiolemon", "Radio Lemon UK", "online", listOf("x"), "malayalam"),
         Station("akashvanikochi", "AIR Kochi FM", "air", listOf("x"), "malayalam"))
     // the real catalogue size, so the search screen reads "Search all 5,3xx stations"
-    private val every = sts + (1..5310).map { Station("s$it", "Station $it", "online", listOf("x"), "other") }
+    private val every = allSts + (1..5310).map { Station("s$it", "Station $it", "online", listOf("x"), "other") }
 
     private fun now(playing: Boolean = true, song: Boolean = true) = NowState(null).apply {
         this.playing = playing; id = "st|malayalam:radiomalabar"
-        md = MediaMetadata.Builder().setStation("Radio Malabar").setTitle(if (song) "Karunamaya" else "Radio Malabar")
-            .setArtist(if (song) "K. S. Chithra · Radio Malabar" else "Malayalam")
+        md = MediaMetadata.Builder().setStation("Radio Malabar").setTitle(if (!song) "Radio Malabar" else if (promo) "Alliyilam Poovo" else "Karunamaya")
+            .setArtist(if (!song) "Malayalam" else if (promo) "Mangalam Nerunnu · Radio Malabar" else "K. S. Chithra · Radio Malabar")
             .setExtras(android.os.Bundle().apply { putString("lang", "Malayalam") }).build()
     }
 
@@ -694,7 +696,7 @@ class ScreensTest {
         rule.onNodeWithText("Try again").performClick(); assertTrue("Try again reloads", n == 1) }
 
     // ---- 2.10 (his choices, 4 Dec 2026): Home tab, hearts instead of stars, moods & eras
-    private val homeSts = sts.mapIndexed { i, st -> if (i < 3) st.copy(added = "2026-11-2$i") else st }
+    private val homeSts get() = sts.mapIndexed { i, st -> if (i < 3) st.copy(added = "2026-11-2$i") else st }
     @Composable private fun Home() = Column(Modifier.fillMaxSize()) {
         Header(onSearch = {}, onAddOwn = {})
         Box(Modifier.weight(1f)) {
@@ -813,4 +815,27 @@ class ScreensTest {
         rule.onNodeWithTag("tag-open").assertExists()
         rule.onAllNodesWithContentDescription("Rate 5 out of 5").assertCountEquals(0)
     }
+
+    // ---- Promo pictures for his post about 2.10 (10 Dec 2026): the app in English (his choice), "Alliyilam Poovo" playing,
+    // no Radio Mango anywhere. Phone frame as the Play pictures (1080 × 2160).
+    private fun promoShot(name: String, dark: Boolean = false, look: String = "std", viz: String = "off", animated: Boolean = false,
+                          body: @Composable () -> Unit) {
+        promo = true; Lang.code = "en"; PlayerHint.gotIt(rule.activity)
+        try { shot("promo-$name", dark, look = look, viz = viz, animated = animated, content = body) } finally { Lang.code = "en" }
+    }
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo01() = promoShot("01-home") { homeWith(true) }
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo02() = promoShot("02-player-bars", viz = "bars", animated = true) { Player(true) }
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo03() = promoShot("03-receiver-1970s", look = "receiver", animated = true) { Player(true) }
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo04() = promoShot("04-radio-look-sheet") { LookSheet {} }
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo05() = promoShot("05-welcome-language") { WelcomeFlow(wCols, "malayalam", true, {}) { _, _, _ -> } }
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo06() = promoShot("06-simple-mode", animated = true) {
+        SimpleHome(now(true).apply { id = "st|" + sts[0].key }, null, sts.take(4), { _, _ -> }, {}, {}) }
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo07() {
+        OwnStations.list(rule.activity).forEach { OwnStations.remove(rule.activity, it.id) }
+        OwnStations.add(rule.activity, "My Village Radio", "https://stream.example.org/live.mp3")
+        promoShot("07-own-station") { OwnStationsScreen({}) {} } }
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo08() = promoShot("08-home-dark", dark = true) { homeWith(true) }
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo09() = promoShot("09-valve-dark", dark = true, look = "valve", animated = true) { Player(true) }
+    @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun promo10() = promoShot("10-tv", dark = true) { Tv() }
+    @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo11() = promoShot("11-tags-hearts") { TagSheet("malayalam:radiomalabar", "Radio Malabar", "malayalam", listOf("80s", "Retro")) {} }
 }

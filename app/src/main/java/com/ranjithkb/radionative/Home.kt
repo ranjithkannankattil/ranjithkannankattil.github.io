@@ -159,63 +159,74 @@ object Hearts {
 
 /**
  * Listening now: while a station plays, one small record (live/<anonymous id> = station + time) is refreshed every
- * 4 minutes, or at once on a new station, and removed when it stops. "Listening now" counts records of the last 6 min.
+ * 8 minutes, or at once on a new station, and removed when it stops. "Listening now" counts records of the last 10 min (sent every 8, read every 10: 11 Dec 2026).
  */
 object Live {
     private var lastKey: String? = null
     private var lastAt = 0L
-    const val WINDOW_MS = 6 * 60_000L
-    const val EVERY_MS = 4 * 60_000L
+    const val WINDOW_MS = 10 * 60_000L   // his choice (11 Dec 2026): check every 10 min to stay inside the free database allowance
+    const val EVERY_MS = 8 * 60_000L
+    const val READ_MS = 10 * 60_000L
 
-    /** True when it's time to send again (a new station, or 4 minutes since the last time). */
+    /** True when it's time to send again (a new station, or 8 minutes since the last time). */
     internal fun due(key: String, now: Long, lastKey: String?, lastAt: Long) = key != lastKey || now - lastAt >= EVERY_MS
+
+    /** The velvet-live Cloudflare Worker (worker/velvet-live.js on the website repo), which replaced the Firestore
+     *  query on 11 Dec 2026: that query used up the free database allowance. */
+    const val LIVE = "https://velvet-live.ranjeethkkb.workers.dev"
+
+    /** An anonymous id kept on this phone just for "listening now" (no sign-in needed). */
+    private fun id(ctx: Context): String {
+        val p = ctx.getSharedPreferences("live", Context.MODE_PRIVATE)
+        return p.getString("id", null) ?: ("a" + java.util.UUID.randomUUID().toString().replace("-", "").take(20)).also {
+            p.edit().putString("id", it).apply() }
+    }
+
+    private fun post(path: String, body: JSONObject) {
+        val c = URL("$LIVE$path").openConnection() as HttpURLConnection
+        c.requestMethod = "POST"; c.connectTimeout = 8000; c.readTimeout = 10000; c.doOutput = true
+        c.setRequestProperty("Content-Type", "application/json")
+        c.outputStream.use { it.write(body.toString().toByteArray()) }
+        val code = c.responseCode; c.disconnect()
+        if (code !in 200..299) throw java.io.IOException("HTTP $code")
+    }
 
     suspend fun beat(ctx: Context, stationKey: String) = withContext(Dispatchers.IO) {
         val now = System.currentTimeMillis()
         if (!due(stationKey, now, lastKey, lastAt)) return@withContext
         try {
-            val (uid, tok) = Ratings.anon(ctx)
-            Shared.commit(tok, JSONArray().put(JSONObject().put("update", JSONObject().put("name", "${Shared.BASE}/live/$uid")
-                .put("fields", JSONObject().put("key", JSONObject().put("stringValue", Shared.docKey(stationKey)))))
-                .put("updateTransforms", Shared.stamp("ts"))))
+            post("/beat", JSONObject().put("id", id(ctx)).put("key", stationKey))
             lastKey = stationKey; lastAt = now
         } catch (e: Exception) { android.util.Log.w("VELVET-LIVE", "not sent: ${e.message}") }
     }
 
     suspend fun stop(ctx: Context) = withContext(Dispatchers.IO) {
         if (lastKey == null) return@withContext
-        try {
-            val (uid, tok) = Ratings.anon(ctx)
-            Shared.commit(tok, JSONArray().put(JSONObject().put("delete", "${Shared.BASE}/live/$uid")))
-        } catch (e: Exception) { }
+        try { post("/stop", JSONObject().put("id", id(ctx))) } catch (e: Exception) { }
         lastKey = null; lastAt = 0
     }
 
     @Volatile private var cache: Pair<Long, Map<String, Int>>? = null
 
-    /** The same without the one-minute memory (checks). */
+    /** The same without the memory (checks). */
     internal suspend fun countsFresh(): Map<String, Int> { cache = null; return counts() }
 
-    /** How many are listening to each station right now (read at most once a minute). */
+    /** How many are listening to each station right now (read at most every 10 minutes). */
     suspend fun counts(): Map<String, Int> = withContext(Dispatchers.IO) {
-        cache?.let { (at, m) -> if (System.currentTimeMillis() - at < 60_000) return@withContext m }
+        cache?.let { (at, m) -> if (System.currentTimeMillis() - at < READ_MS - 5_000) return@withContext m }
         try {
-            val since = java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", java.util.Locale.US)
-                .apply { timeZone = java.util.TimeZone.getTimeZone("UTC") }.format(java.util.Date(System.currentTimeMillis() - WINDOW_MS))
-            val q = JSONObject().put("structuredQuery", JSONObject()
-                .put("from", JSONArray().put(JSONObject().put("collectionId", "live")))
-                .put("where", JSONObject().put("fieldFilter", JSONObject().put("field", JSONObject().put("fieldPath", "ts"))
-                    .put("op", "GREATER_THAN").put("value", JSONObject().put("timestampValue", since))))
-                .put("limit", 300))
-            val c = URL("${Account.DOCS}:runQuery?key=${Account.KEY}").openConnection() as HttpURLConnection
-            c.requestMethod = "POST"; c.connectTimeout = 8000; c.readTimeout = 10000; c.doOutput = true
-            c.setRequestProperty("Content-Type", "application/json"); c.setRequestProperty("Referer", "https://ranjithkb.com/")
-            c.outputStream.use { it.write(q.toString().toByteArray()) }
-            val a = JSONArray(c.inputStream.bufferedReader().use { it.readText() })
-            parseCounts(a).also { cache = System.currentTimeMillis() to it }
+            val c = URL("$LIVE/counts").openConnection() as HttpURLConnection
+            c.connectTimeout = 8000; c.readTimeout = 10000
+            val o = JSONObject(c.inputStream.bufferedReader().use { it.readText() }).optJSONObject("counts") ?: JSONObject()
+            parseLive(o).also { cache = System.currentTimeMillis() to it }
         } catch (e: Exception) { cache?.second ?: emptyMap() }
     }
 
+    /** Pure: {"malayalam:kjyesudas": 3, ...} from the Worker. */
+    internal fun parseLive(o: JSONObject): Map<String, Int> =
+        o.keys().asSequence().mapNotNull { k -> o.optInt(k, 0).takeIf { it > 0 && k.contains(':') }?.let { k to it } }.toMap()
+
+    /** Pure: the old Firestore query's answer (kept for its test). */
     internal fun parseCounts(a: JSONArray): Map<String, Int> {
         val out = HashMap<String, Int>()
         for (i in 0 until a.length()) {
@@ -234,7 +245,7 @@ object TagSuggest {
         val own = other.trim().take(30)
         if (tags.isEmpty() && own.isEmpty()) return@withContext t("Tick at least one, or write one.")
         try {
-            val (uid, tok) = Ratings.who(ctx)
+            val (uid, tok) = Ratings.anon(ctx)   // the phone's own anonymous id, like hearts: a signed-in session that can't refresh no longer stops it
             val fields = JSONObject().put("uid", JSONObject().put("stringValue", uid))
                 .put("key", JSONObject().put("stringValue", Shared.docKey(stationKey)))
                 .put("tags", JSONObject().put("arrayValue", JSONObject().put("values",
@@ -250,8 +261,12 @@ object TagSuggest {
             Shared.commit(tok, writes)
             null
         } catch (e: Exception) {
-            if (e.message?.contains("403") == true) t("Please wait a few seconds and try again.")
-            else t("Couldn't send. Check the internet and try again.")
+            // A listener on 2.10.4 (11 Dec 2026) only ever saw "Couldn't send": note what really happened in the play log
+            // (Info → hold the version line) and show the error's code, so the next report says why.
+            PlayLog.note(ctx, "tag not sent: " + (e.message ?: e.javaClass.simpleName).take(160))
+            val code = Regex("HTTP (\\d{3})").find(e.message ?: "")?.groupValues?.get(1)
+            if (code == "403") t("Please wait a few seconds and try again.")
+            else t("Couldn't send. Check the internet and try again.") + (code?.let { " ($it)" } ?: "")
         }
     }
 }
@@ -272,7 +287,7 @@ fun LoveRow(stKey: String, isFav: Boolean, onFav: () -> Unit) {
     LaunchedEffect(stKey) {
         stats = Stats.get(ctx); lists = Moods.get(ctx)
         station = Repo.stations(ctx, stKey.substringBefore(':')).find { it.key == stKey }
-        while (true) { live = Live.counts()[stKey] ?: 0; kotlinx.coroutines.delay(120_000) }
+        while (true) { live = Live.counts()[stKey] ?: 0; kotlinx.coroutines.delay(Live.READ_MS) }
     }
     // tonight's count, with your own heart counted at once (the nightly count catches up)
     val base = stats?.hearts?.get(stKey) ?: 0
@@ -379,7 +394,7 @@ fun HomeTab(cols: List<Collection>, homeCol: String, stations: List<Station>, lo
     var lists by remember { mutableStateOf(Moods.mem ?: Moods.BUILT_IN) }
     var live by remember { mutableStateOf<Map<String, Int>>(emptyMap()) }
     LaunchedEffect(Unit) { lists = Moods.get(ctx) }
-    LaunchedEffect(Unit) { while (true) { live = Live.counts(); kotlinx.coroutines.delay(120_000) } }
+    LaunchedEffect(Unit) { while (true) { live = Live.counts(); kotlinx.coroutines.delay(Live.READ_MS) } }
     val langName = cols.find { it.id == homeCol }?.name ?: homeCol.replaceFirstChar { it.uppercase() }
     val hour = java.util.Calendar.getInstance().get(java.util.Calendar.HOUR_OF_DAY)
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(bottom = 20.dp).testTag("home"),

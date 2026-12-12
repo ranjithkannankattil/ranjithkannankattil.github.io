@@ -408,7 +408,7 @@ class PlaybackService : MediaLibraryService() {
     private val carObserver = androidx.lifecycle.Observer<Int> { type ->
         val proj = androidx.car.app.connection.CarConnection.CONNECTION_TYPE_PROJECTION
         if (carType == proj && type != proj) carGone("Android Auto disconnected")
-        carType = type
+        carType = type; CarNow.projection = type == proj
     }
     private val outputs = object : android.media.AudioDeviceCallback() {
         override fun onAudioDevicesRemoved(removed: Array<out android.media.AudioDeviceInfo>) {
@@ -418,7 +418,10 @@ class PlaybackService : MediaLibraryService() {
     }
     private fun carGone(why: String) {
         carGoneAt = android.os.SystemClock.elapsedRealtime(); carAutoDone = false   // next drive may start the last station again
-        if (ringing || !player.playWhenReady) { PlayLog.note(this, "$why: already paused"); return }
+        // The car often takes the sound as it shuts down (so the radio is "already paused" by then, waiting to come back once
+        // it's quiet). Forget that: with the car gone it would come back on the phone's speaker (listener's report, 11 Dec 2026).
+        if (!ringing) { resumer.cancel(); giveUpReconnect() }
+        if (ringing || !player.playWhenReady) { PlayLog.note(this, "$why: already paused, won't resume"); return }
         PlayLog.who = why; player.pause()
     }
     /** True for a play request that arrives in the first 10 s after the car / Bluetooth went away. */
@@ -547,7 +550,6 @@ class PlaybackService : MediaLibraryService() {
 
     /** "Artist - Song" from the stream: show it, and look up the cover. */
     private fun nowPlaying(raw: String) {
-        val i = player.currentMediaItemIndex
         val item = player.currentMediaItem ?: return
         val station = item.mediaMetadata.extras?.getString("station") ?: item.mediaMetadata.station?.toString() ?: ""
         val parts = raw.split(" - ", limit = 2).map { it.trim() }
@@ -564,7 +566,12 @@ class PlaybackService : MediaLibraryService() {
                 .setArtist(listOf(artist, station).filter { it.isNotBlank() }.joinToString(" · "))
                 // the song's cover when found, else the station's picture for the car
                 .setArtworkUri(art?.let(Uri::parse) ?: CarArt.uriFor(item.mediaId.removePrefix("st|"), station)).build()
-            player.replaceMediaItem(i, cur.buildUpon().setMediaMetadata(md).build())
+            // the index at the time of the song can be stale by the time the cover arrives (the station list was
+            // replaced meanwhile): crashed 2.10.4 for 3 listeners on 11 Dec 2026 (ArrayIndexOutOfBounds in Media3)
+            val now = player.currentMediaItemIndex
+            if (now < 0 || now >= player.mediaItemCount) return
+            try { player.replaceMediaItem(now, cur.buildUpon().setMediaMetadata(md).build()) }
+            catch (e: Exception) { PlayLog.note(this, "song info not updated: ${e.javaClass.simpleName}") }
         }
         // Android Auto showed the station picture and then the cover a moment later (a flicker on every song).
         // Wait up to 1.5 s for the cover and set the picture once; only if it's slow does the station picture go
@@ -858,3 +865,6 @@ object SoftReturn {
 object SwipeAway {
     fun keepPlaying(playing: Boolean, inCar: Boolean, casting: Boolean, alarm: Boolean) = playing && (inCar || casting || alarm)
 }
+
+/** Whether Android Auto is connected right now (set by the player's car watcher). */
+object CarNow { @Volatile var projection = false }

@@ -120,10 +120,10 @@ object Listen {
     // ---- everyone's total (anonymous)
     private const val STATS = "projects/ranjithkb-radio/databases/(default)/documents/stats/listening"
 
-    /** Stations whose whole minutes are ready to send: 2+ minutes (1+ when [all]), at most 30 at a time. */
+    /** Stations whose whole minutes are ready to send: 10+ minutes (was 2; fewer database writes, 11 Dec 2026) (1+ when [all]), at most 30 at a time. */
     internal fun readyStations(sp: JSONObject, all: Boolean): List<Pair<String, Int>> =
         sp.keys().asSequence().map { it to (sp.optLong(it) / 60_000).toInt().coerceAtMost(30) }
-            .filter { (k, n) -> n >= (if (all) 1 else 2) && STATION_KEY.matches(k) }.toList()
+            .filter { (k, n) -> n >= (if (all) 1 else 10) && STATION_KEY.matches(k) }.toList()
     internal val STATION_KEY = Regex("^[A-Za-z0-9-]+:[^/]{1,100}$")
 
     /** Send per-station minutes to listens/<today, UTC>/s/<collection:station> (one request for all of them). */
@@ -154,7 +154,7 @@ object Listen {
     private suspend fun flushGlobal(ctx: Context) = withContext(Dispatchers.IO) {
         flushStations(ctx)
         val pr = p(ctx); val min = (pr.getLong("pending", 0) / 60_000).toInt()
-        if (min < 5) return@withContext
+        if (min < 10) return@withContext
         val n = min.coerceAtMost(30)
         try {
             val inc = JSONObject().put("fieldPath", "minutes").put("increment", JSONObject().put("integerValue", n.toString()))
