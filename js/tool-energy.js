@@ -93,6 +93,16 @@
       <p class="en-legend"><span class="sw a"></span>FID taken (building or running) <span class="sw b"></span>Pre-FID (not yet sanctioned)${years.some((y) => y.c != null) ? '<span class="en-sig"> · Σ = running total</span>' : ''}${years.some((y) => y.k === 'TBC') ? ' · TBC = year not stated' : ''}</p>`;
   }
   const tile = (label, value, unit, src) => `<div class="en-tile"><div class="en-tile-l">${esc(label)}</div><div class="en-tile-v">${value}<small>${unit ? ' ' + esc(unit) : ''}</small></div>${src ? `<div class="en-tile-s">${cite(src)}</div>` : ''}</div>`;
+  const WORLD_SEC = { lng: ['lng'], flng: ['lng'], fpso: ['fpso'], oil: ['oil'], shale: ['shale'], coal: ['coal'], power: ['power'], dc: ['dc'] };
+  function world(id, title) {
+    const secs = id === 'overview' ? null : WORLD_SEC[id];
+    const list = (D.outlook.world || []).filter((w) => !secs || secs.includes(w.sec));
+    if (!list.length) return '';
+    const noted = list.filter((w) => w.note);
+    return `<section class="en-world"><h3>${esc(title || 'The world today')}</h3>
+      <div class="en-tiles">${list.map((w) => tile(w.label, esc(w.value), w.unit, w.src)).join('')}</div>
+      ${noted.length ? `<ul class="en-notes">${noted.map((w) => `<li><b>${esc(w.label)}:</b> ${esc(w.note)}</li>`).join('')}</ul>` : ''}</section>`;
+  }
   const notes = (list) => `<ul class="en-notes">${list.map((n) => `<li>${esc(n.text)} ${cite(n.src)}</li>`).join('')}</ul>`;
 
   /* ---------------- project dashboards ---------------- */
@@ -159,6 +169,8 @@
 
     VIEW.innerHTML = `
       <h2 class="en-h2">${esc(c.title)}</h2>
+      ${world(id)}
+      <h3 class="en-h3">Projects</h3>
       <div class="en-filters">
         <label class="en-q"><span>Search</span><input type="search" data-f="q" value="${esc(f.q || '')}" placeholder="Project, company, yard…" autocomplete="off"></label>
         ${c.dims.map((d) => `<label><span>${DIMS[d].label}</span><select data-f="${d}">${options(d)}</select></label>`).join('')}
@@ -226,6 +238,8 @@
     const yrs = byYear(lng, 'mtpa').filter((y) => y.k === 'TBC' || (y.k >= 2025 && y.k <= 2031));
     VIEW.innerHTML = `
       <h2 class="en-h2">At a glance</h2>
+      ${world('overview', 'The world today — capacity and output')}
+      <h3 class="en-h3">Projects and outlook</h3>
       <div class="en-tiles">
         ${tile('LNG capacity being built or commissioned', fmt(building), 'Mtpa', ['iea_lng'])}
         ${tile('LNG capacity still before FID (tracked)', fmt(preFid), 'Mtpa')}
@@ -271,7 +285,8 @@
     const kbd = groupBy(D.fpso.filter((r) => r.kbd), 'country', 'kbd');
     VIEW.innerHTML = `
       <h2 class="en-h2">Oil — how much reaches the market each year</h2>
-      <div class="en-tiles">${o.series.map((s) => tile(`${s.year} ${s.kind}`, fmt(s.mbd, 2), 'mb/d')).join('')}</div>
+      ${world('oil')}
+      <div class="en-tiles">${o.series.map((s) => tile(`EIA all liquids ${s.year} (${s.kind})`, fmt(s.mbd, 2), "mb/d")).join('')}</div>
       <div class="en-grid2">
         <section class="en-card"><div class="en-card-h"><h3>World liquids supply, billion barrels a year</h3></div>
           ${hbars(items, 'bn bbl', null)}
@@ -288,6 +303,7 @@
     const s = D.outlook.shale;
     VIEW.innerHTML = `
       <h2 class="en-h2">Shale and tight oil</h2>
+      ${world('shale')}
       <div class="en-tiles">${s.tiles.map((t) => tile(t.label, t.value, t.unit, t.src)).join('')}</div>
       <section class="en-card"><div class="en-card-h"><h3>Tight oil by play, million barrels a day</h3></div>
         ${hbars(s.plays.map((p) => ({ k: `${p.name} — ${p.when}`, v: p.mbd })), 'mb/d', null)}
@@ -298,6 +314,7 @@
     const c = D.outlook.coal;
     VIEW.innerHTML = `
       <h2 class="en-h2">Coal</h2>
+      ${world('coal')}
       <div class="en-tiles">${c.demand.map((d) => tile(`Demand ${d.year} (${d.kind})`, fmt(d.bt, 2), 'bn t', c.src)).join('')}</div>
       <section class="en-card"><div class="en-card-h"><h3>World coal demand, billion tonnes</h3></div>
         ${hbars(c.demand.map((d) => ({ k: `${d.year} ${d.kind}`, v: d.bt })), 'bn t', null)}
@@ -309,6 +326,7 @@
     const e = D.outlook.electricity;
     VIEW.innerHTML = `
       <h2 class="en-h2">Electricity — all sources, ${e.year}</h2>
+      ${world('power')}
       <div class="en-tiles">
         ${tile('World generation (derived)', fmt(e.total_twh, 0), 'TWh', ['ember_ger'])}
         ${tile('Renewables', '33.8', '%', ['ember_ger'])}
@@ -343,6 +361,7 @@
     o.shale.tiles.forEach((n) => mark(n.src, 'Shale')); o.shale.plays.forEach((n) => mark(n.src, 'Shale'));
     mark(o.coal.src, 'Coal'); o.coal.notes.forEach((n) => mark(n.src, 'Coal'));
     o.electricity.mix.forEach((n) => mark(n.src, 'Electricity')); o.electricity.notes.forEach((n) => mark(n.src, 'Electricity'));
+    (o.world || []).forEach((n) => mark(n.src, 'World today'));
     o.dc.series.forEach((n) => mark(n.src, 'Data centres')); o.dc.notes.forEach((n) => mark(n.src, 'Data centres'));
     const st = (id) => STATUS && STATUS.sources && STATUS.sources[id];
     VIEW.innerHTML = `

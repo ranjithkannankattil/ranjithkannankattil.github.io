@@ -148,3 +148,8 @@ body[data-section="productivity"] .en-table th button:hover{ color:var(--accent)
   .en-col-k, .en-col-v{ font-size:.58rem; }
 }
 .en-small a.en-cite{ border-bottom:0; }
+.en-world{ margin-top:1rem; padding:1rem 1.1rem; border:1px solid var(--accent); background:var(--accent-soft); }
+.en-world h3, .en-h3{ font-family:var(--f-display); font-weight:600; font-size:1.05rem; margin:0; }
+.en-h3{ margin-top:1.6rem; }
+.en-world .en-tiles{ margin-top:.7rem; }
+.en-world .en-notes{ font-size:.84rem; }

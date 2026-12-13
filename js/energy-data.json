@@ -401,6 +401,71 @@
    "t": "IEEE Spectrum — What will it take to build the world's largest data centre (Hyperion)",
    "u": "https://spectrum.ieee.org/amp/5gw-data-center-2676577917",
    "d": "2026"
+  },
+  "igu_wlr26": {
+   "t": "IGU — World LNG Report 2026, press release",
+   "u": "https://igu.org/press-releases/world-lng-report-2026",
+   "d": "2026-07-07"
+  },
+  "igu_wlr26_03": {
+   "t": "IGU — 2026 World LNG Report graphs: liquefaction capacity",
+   "u": "https://igu.org/advocacy/graphics-data/2026-world-lng-report-03",
+   "d": "2026-07-07"
+  },
+  "ogj_igu": {
+   "t": "OGJ — Global LNG trade hits record 437 Mt in 2025 (IGU)",
+   "u": "https://www.ogj.com/general-interest/economics-markets/news/55392446/global-lng-trade-hits-record-in-2025-as-2026-tests-market-resilience",
+   "d": "2026-07"
+  },
+  "ier_ei26": {
+   "t": "IER — Energy Institute Statistical Review 2026: oil production and consumption 2025",
+   "u": "https://www.instituteforenergyresearch.org/?p=107910",
+   "d": "2026-07"
+  },
+  "oilprice_ei26": {
+   "t": "OilPrice — Statistical Review 2026: crude and condensate 85.8 mb/d",
+   "u": "https://oilprice.com/Energy/Energy-General/The-Undisputed-Global-Oil-Superpower.html",
+   "d": "2026-07"
+  },
+  "bs_refining": {
+   "t": "BusinessStats — World refining capacity end-2025 (Energy Institute data)",
+   "u": "https://businesstats.com/?p=640",
+   "d": "2026-11-06"
+  },
+  "oe_intelatus": {
+   "t": "OE Digital — Floating production outlook (Intelatus database, Oct 2026)",
+   "u": "https://www.oedigital.com/news/544447-floating-production-outlook-pipeline-looks-huge-but-not-all-projects-are-created-equal",
+   "d": "2026-11-18"
+  },
+  "irena_rcs26": {
+   "t": "Anadolu — IRENA Renewable Capacity Statistics 2026: 5,149 GW",
+   "u": "https://www.aa.com.tr/en/energy/renewable/global-renewable-capacity-up-155-with-record-growth-irena-says/56030",
+   "d": "2026-04-01"
+  },
+  "reg_irena": {
+   "t": "The Register — Renewables reached 49.4% of global capacity in 2025 (IRENA)",
+   "u": "https://www.theregister.com/offbeat/2026/04/01/renewables-hit-494-of-global-electricity-capacity-in-2025/5229341",
+   "d": "2026-04-01"
+  },
+  "pvmag_irena": {
+   "t": "pv magazine — 511 GW of solar added in 2025; about 2.4 TW in total (IRENA)",
+   "u": "https://www.pv-magazine.com/2026/04/02/global-solar-additions-reached-record-511-gw-in-2025-says-irena",
+   "d": "2026-04-02"
+  },
+  "gc_gem": {
+   "t": "GreenCalculus — Global Coal Plant Tracker July 2026: 2,226 GW operating",
+   "u": "https://greencalculus.com/standards/global-energy-monitor/",
+   "d": "2026-11"
+  },
+  "gem_bb26": {
+   "t": "Global Energy Monitor — Boom and Bust Coal 2026",
+   "u": "https://globalenergymonitor.org/research/boom-and-bust-coal-2026",
+   "d": "2026-05"
+  },
+  "jll_dc26": {
+   "t": "JLL — 2026 Global Data Center Outlook",
+   "u": "https://www.jll.com/en-us/insights/market-outlook/global-data-centers",
+   "d": "2026"
   }
  },
  "lng": [
@@ -1999,6 +2064,233 @@
      ]
     }
    ]
-  }
+  },
+  "world": [
+   {
+    "sec": "lng",
+    "label": "World LNG liquefaction capacity, end-2025",
+    "value": "524.5",
+    "unit": "Mtpa",
+    "src": [
+     "igu_wlr26",
+     "igu_wlr26_03"
+    ],
+    "note": "30.1 Mtpa was added in 2025. Not all of it can run now: Ras Laffan Trains 4 and 6 (17% of Qatar's output) are under repair to 2029."
+   },
+   {
+    "sec": "lng",
+    "label": "LNG traded in 2025",
+    "value": "437",
+    "unit": "Mt",
+    "src": [
+     "ogj_igu"
+    ]
+   },
+   {
+    "sec": "lng",
+    "label": "LNG import (regasification) capacity, end-2025",
+    "value": "1,113.5",
+    "unit": "Mtpa",
+    "src": [
+     "igu_wlr26"
+    ]
+   },
+   {
+    "sec": "lng",
+    "label": "Liquefaction capacity expected by 2030 (existing + building)",
+    "value": "700+",
+    "unit": "Mtpa",
+    "src": [
+     "ogj_igu"
+    ]
+   },
+   {
+    "sec": "oil",
+    "label": "World oil production 2025 (crude + NGLs)",
+    "value": "100.6",
+    "unit": "mb/d",
+    "src": [
+     "ier_ei26"
+    ],
+    "note": "Energy Institute definition. EIA's 'all liquids', which adds biofuels and other liquids, is higher (see below)."
+   },
+   {
+    "sec": "oil",
+    "label": "World crude + condensate 2025",
+    "value": "85.8",
+    "unit": "mb/d",
+    "src": [
+     "oilprice_ei26"
+    ]
+   },
+   {
+    "sec": "oil",
+    "label": "World oil consumption 2025",
+    "value": "103",
+    "unit": "mb/d",
+    "src": [
+     "ier_ei26"
+    ]
+   },
+   {
+    "sec": "oil",
+    "label": "World refining capacity, end-2025",
+    "value": "103.8",
+    "unit": "mb/d",
+    "src": [
+     "bs_refining"
+    ],
+    "note": "Refineries actually ran 83.1 mb/d (80% use)."
+   },
+   {
+    "sec": "fpso",
+    "label": "Floating units tracked worldwide (all types and stages)",
+    "value": "711",
+    "unit": "units",
+    "src": [
+     "oe_intelatus"
+    ],
+    "note": "Intelatus database, Oct 2026. Counts of FPSOs 'in operation' differ between sources, so none is shown here."
+   },
+   {
+    "sec": "fpso",
+    "label": "Floating units planned or on order, first output 2026-2035",
+    "value": "232",
+    "unit": "units",
+    "src": [
+     "oe_intelatus"
+    ]
+   },
+   {
+    "sec": "fpso",
+    "label": "…of which FPSOs",
+    "value": "108",
+    "unit": "units",
+    "src": [
+     "oe_intelatus"
+    ]
+   },
+   {
+    "sec": "shale",
+    "label": "US crude oil production 2025",
+    "value": "13.6",
+    "unit": "mb/d",
+    "src": [
+     "eia_us25"
+    ]
+   },
+   {
+    "sec": "shale",
+    "label": "US tight oil 2024",
+    "value": "8.90",
+    "unit": "mb/d",
+    "src": [
+     "eia_10b"
+    ]
+   },
+   {
+    "sec": "coal",
+    "label": "World coal production 2025",
+    "value": "9.1",
+    "unit": "bn t",
+    "src": [
+     "iea_coal_ov"
+    ]
+   },
+   {
+    "sec": "coal",
+    "label": "Coal power capacity operating (July 2026)",
+    "value": "2,226",
+    "unit": "GW",
+    "src": [
+     "gc_gem"
+    ],
+    "note": "In 74 countries; 260 GW more under construction, 78% of it in China."
+   },
+   {
+    "sec": "coal",
+    "label": "New coal power commissioned in China, 2025",
+    "value": "78.1",
+    "unit": "GW",
+    "src": [
+     "gem_bb26"
+    ]
+   },
+   {
+    "sec": "power",
+    "label": "World renewable power capacity, end-2025",
+    "value": "5,149",
+    "unit": "GW",
+    "src": [
+     "irena_rcs26"
+    ]
+   },
+   {
+    "sec": "power",
+    "label": "Renewables' share of all installed capacity",
+    "value": "49.4",
+    "unit": "%",
+    "src": [
+     "reg_irena"
+    ]
+   },
+   {
+    "sec": "power",
+    "label": "World total installed power capacity (derived)",
+    "value": "≈10,400",
+    "unit": "GW",
+    "src": [
+     "irena_rcs26",
+     "reg_irena"
+    ],
+    "note": "Worked out here: 5,149 GW ÷ 49.4%."
+   },
+   {
+    "sec": "power",
+    "label": "Solar capacity, end-2025",
+    "value": "≈2,400",
+    "unit": "GW",
+    "src": [
+     "pvmag_irena"
+    ]
+   },
+   {
+    "sec": "power",
+    "label": "World generation 2025 (derived)",
+    "value": "31,746",
+    "unit": "TWh",
+    "src": [
+     "ember_ger"
+    ]
+   },
+   {
+    "sec": "dc",
+    "label": "World data-centre capacity, 2025 (derived)",
+    "value": "≈103",
+    "unit": "GW",
+    "src": [
+     "jll_dc26"
+    ],
+    "note": "Worked out here from JLL: 200 GW by 2030 after adding 97 GW from 2025."
+   },
+   {
+    "sec": "dc",
+    "label": "Data-centre capacity expected by 2030",
+    "value": "200",
+    "unit": "GW",
+    "src": [
+     "jll_dc26"
+    ]
+   },
+   {
+    "sec": "dc",
+    "label": "Data-centre electricity use 2025",
+    "value": "485",
+    "unit": "TWh",
+    "src": [
+     "iea_ai26"
+    ]
+   }
+  ]
  }
 }
