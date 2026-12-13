@@ -1,0 +1,47 @@
+name: Energy dashboard weekly check
+
+# Every Sunday: re-reads every source of the energy projects monitor
+# (productivity/energy.html), flags pages that changed, and lets Gemini (free key,
+# no Claude) propose newer project news. A change is saved only when the page Gemini
+# names is read here and quotes the new fact. See scripts/check_energy_sources.py.
+on:
+  schedule:
+    - cron: "41 5 * * 0"
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Only show what would change (yes/no)"
+        required: false
+        default: "no"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: energy-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check sources and look for updates
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          DRY: ${{ inputs.dry }}
+        run: |
+          if [ "$DRY" = "yes" ]; then python3 scripts/check_energy_sources.py --dry
+          else python3 scripts/check_energy_sources.py; fi
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add js/energy-data.json js/energy-status.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Energy dashboard: weekly source check $(date -u '+%F')"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done

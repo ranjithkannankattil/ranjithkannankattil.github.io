@@ -86,6 +86,15 @@ window.TOOLS = [
     keys: 'unit convert conversion lng mtpa mmscfd bbl barrel psi bar api gravity mmbtu energy flow pressure temperature'
   },
   {
+    id: 'energy', group: 'eng',
+    name: 'Global energy projects monitor',
+    short: 'Energy',
+    href: 'energy.html',
+    blurb: 'LNG, floating LNG, FPSO, oil, shale, coal, electricity and data-centre dashboards from public sources. Owners, contractors, yards, FID, stage and start-up, filter and drill down by any of them; every figure linked to its source.',
+    meta: 'LNG · FLNG · FPSO · Oil · Power · Data centres',
+    keys: 'energy lng flng fpso oil gas shale coal electricity power data centre center project tracker fid epc contractor yard mtpa supply outlook dashboard'
+  },
+  {
     id: 'map', group: 'lang',
     name: 'Map colourer',
     short: 'Map',

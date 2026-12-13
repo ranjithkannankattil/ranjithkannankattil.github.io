@@ -53,6 +53,8 @@ SECTIONS = [
      "UK, Schengen, US, India, China and more, with print sheets for any paper.", "#5C4D7D", None),
     ("units", ["productivity/units.html"], "Productivity · Units", "Oil & gas unit converter",
      "MTPA to MMscfd, barrels to m³, psig to bara, °API to density, MMBtu to MWh.", "#5C4D7D", None),
+    ("energy", ["productivity/energy.html"], "Workbench · Energy projects monitor", "Global energy projects monitor",
+     "LNG, FLNG, FPSO, oil, coal, power and data-centre dashboards from public sources.", "#5C4D7D", None),
     ("map", ["productivity/map.html"], "Productivity · Map colourer", "Map colourer",
      "Colour countries on a globe, or the states and provinces of any country, in your own colours.", "#5C4D7D", None),
     ("scholarships", ["productivity/scholarships.html"], "Workbench · Scholarship finder", "Scholarship finder for Indian students",

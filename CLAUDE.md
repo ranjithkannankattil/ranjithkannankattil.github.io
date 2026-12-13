@@ -232,6 +232,17 @@ free keys have no Google Search, tiny daily limits, and free page readers get bl
 Workbench and sitemap; `productivity/internships.html` is a short noindex note. The code is in git history
 (last full version: commit 3ed989b). Don't rebuild it unless he asks.
 
+## Energy projects monitor (productivity/energy.html, js/tool-energy.js, js/energy-data.json)
+His ask of 13 Dec 2026: LNG, FLNG, FPSO, oil, shale, coal, electricity and data-centre dashboards from public
+information only, drill-down by country / owner / contractor / yard / stage, every figure linked to its source,
+and the "based on public information, use at your own risk" note everywhere (top box, every panel, CSV).
+Data lives in `js/energy-data.json` (`sources` registry + `lng`, `fpso`, `datacentres`, `outlook`); rows cite
+source ids in `src`. Fields not in a source stay empty ("Not in sources"), never guessed. Derived numbers are
+labelled "derived". Every Sunday `check-energy-sources.yml` runs `scripts/check_energy_sources.py` (no Claude):
+re-reads all sources into `js/energy-status.json` (403/429 = not read, only 404/410 = broken), and Gemini
+(free key) proposes newer project news; a change is saved only if the page it names, read from GitHub,
+contains the exact quote with the new year. `sw.js` never caches `/js/energy-*`.
+
 ## Adding a Workbench tool
 See "Adding a productivity tool" in README.md (registry in `js/tools.js`, page in `productivity/`,
 `js/tool-<id>.js` + `css/tool-<id>.css`, nav entry, link-preview card, sitemap).

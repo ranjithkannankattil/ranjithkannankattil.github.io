@@ -11,6 +11,7 @@
     { id: "pdf", label: "PDF toolkit", desc: "Merge, split, sign, OCR", href: "productivity/pdf.html" },
     { id: "passport", label: "Passport photo maker", desc: "Visa photos and print sheets", href: "productivity/passport.html" },
     { id: "units", label: "Oil & gas units", desc: "LNG, gas, oil and energy", href: "productivity/units.html" },
+    { id: "energy", label: "Energy projects monitor", desc: "LNG, FPSO, oil, power dashboards", href: "productivity/energy.html" },
     { id: "map", label: "Map colourer", desc: "Colour countries and regions", href: "productivity/map.html" },
     { id: "keyboard", label: "Malayalam keyboard", desc: "Malayalam typing on iPhone", href: "productivity/keyboard.html" },
     { id: "scholarships", label: "Scholarship finder", desc: "Study abroad funding for Indians", href: "productivity/scholarships.html" },

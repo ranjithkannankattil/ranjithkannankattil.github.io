@@ -1,0 +1,2004 @@
+{
+ "updated": "2026-12-13",
+ "note": "Built only from public information. Every row links to the pages it came from. Figures are as those pages state them on the date they were read.",
+ "sources": {
+  "iea_lng": {
+   "t": "IEA — Global LNG Capacity Tracker (updated 7 Dec 2026)",
+   "u": "https://www.iea.org/data-and-statistics/data-tools/global-lng-capacity-tracker",
+   "d": "2026-12-07"
+  },
+  "iea_ggsr": {
+   "t": "IEA — Global Gas Security Review 2026 (incl. Gas Market Report Q4-2026)",
+   "u": "https://www.iea.org/reports/global-gas-security-review-2026",
+   "d": "2026-11-03"
+  },
+  "iea_ggsr_news": {
+   "t": "IEA — Low storage buffers in Europe could prolong gas tightness into 2027",
+   "u": "https://www.iea.org/news/low-storage-buffers-in-europe-could-prolong-global-gas-market-tightness-well-into-2027",
+   "d": "2026-11-03"
+  },
+  "iea_gmr_q3": {
+   "t": "IEA — Gas Market Report Q3-2026, executive summary",
+   "u": "https://www.iea.org/reports/gas-market-report-q3-2026/executive-summary",
+   "d": "2026-07"
+  },
+  "iea_gas2025": {
+   "t": "IEA — Gas 2025, executive summary (LNG wave to 2030)",
+   "u": "https://www.iea.org/reports/gas-2025/executive-summary",
+   "d": "2025-10"
+  },
+  "eia_gp": {
+   "t": "EIA — Golden Pass, the 9th US LNG export terminal, ships first cargo",
+   "u": "https://www.eia.gov/todayinenergy/detail.php?id=67564",
+   "d": "2026-04"
+  },
+  "eia_us27": {
+   "t": "EIA — US natural gas exports to grow nearly 30% by 2027",
+   "u": "https://www.eia.gov/todayinenergy/detail.php?id=67484",
+   "d": "2026-04"
+  },
+  "enr_gp": {
+   "t": "ENR — Zachry exits Golden Pass; McDermott and Chiyoda take over",
+   "u": "https://enr.com/articles/59015-zachry-exits-big-texas-lng-project-in-deal-with-exxon-qatar-energy",
+   "d": "2024-08"
+  },
+  "gasworld_nfe": {
+   "t": "gasworld — Qatar pushes North Field East start-up to mid-2027",
+   "u": "https://www.gasworld.com/story/qatar-pushes-north-field-east-lng-start-up-to-mid-2027/2265789.article/",
+   "d": "2026-12-05"
+  },
+  "enerdata_nfe": {
+   "t": "Enerdata — QatarEnergy plans NFE start by mid-2027; Ras Laffan trains 4 and 6 repairs",
+   "u": "https://www.enerdata.net/publications/daily-energy-news/qatarenergy-plans-start-north-field-east-lng-production-mid-2027.html",
+   "d": "2026-12-05"
+  },
+  "meed_nfe": {
+   "t": "MEED — QatarEnergy eyes North Field East start-up in H1 2027",
+   "u": "https://www.meed.com/qatarenergy-eyes-north-field-east-lng-start-up-in-h1-2027",
+   "d": "2026-12"
+  },
+  "ten_nfs": {
+   "t": "Technip Energies — major LNG contract for North Field South",
+   "u": "https://ten.com/en/media/press-releases/technip-energies-awarded-major-lng-contract-north-field-south-project",
+   "d": "2023-05"
+  },
+  "ten_nfw": {
+   "t": "Technip Energies (Euronext) — North Field West EPCC contract",
+   "u": "https://live.euronext.com/en/products/equities/company-news/2026-02-25-technip-energies-awarded-major-lng-contract-north-field",
+   "d": "2026-02-25"
+  },
+  "wo_ruwais": {
+   "t": "World Oil — Technip Energies-led JV wins $5.5bn Ruwais LNG EPC",
+   "u": "https://worldoil.com/news/2024/6/13/technip-energies-led-joint-venture-secures-5-5-billion-epc-contract-to-develop-adnoc-s-ruwais-lng-project",
+   "d": "2024-06-13"
+  },
+  "xom_rov": {
+   "t": "ExxonMobil — Mozambique selects EPC contractor for Rovuma LNG",
+   "u": "https://corporate.exxonmobil.com/locations/mozambique/mozambique-newsroom/exxonmobil-in-mozambique-selects-epc-contractor-for-rovuma-lng-project",
+   "d": "2026-08-10"
+  },
+  "jpt_rov": {
+   "t": "JPT — Saipem, McDermott and partners advance Rovuma LNG",
+   "u": "https://jpt.spe.org/saipem-mcdermott-and-partners-advance-mozambiques-rovuma-lng-development",
+   "d": "2026-08"
+  },
+  "enerdata_rov": {
+   "t": "Enerdata — Exxon and partners award contracts for 18.6 Mt/yr Rovuma LNG",
+   "u": "https://www.enerdata.net/publications/daily-energy-news/exxon-and-partners-award-contracts-186-mtyear-rovuma-lng-mozambique.html",
+   "d": "2026-08-17"
+  },
+  "wo_mozlng": {
+   "t": "World Oil — Mozambique LNG restarts onshore and offshore activities",
+   "u": "https://worldoil.com/news/2026/1/29/mozambique-lng-restarts-onshore-offshore-activities-after-force-majeure-lift",
+   "d": "2026-01-29"
+  },
+  "he_mozlng": {
+   "t": "Hydrocarbon Engineering — Saipem's share of the Mozambique LNG contract (CCS JV)",
+   "u": "https://www.hydrocarbonengineering.com/tanks-terminals/06062019/saipem-announces-its-share-of-the-contract-for-the-mozambique-lng-project",
+   "d": "2019-06"
+  },
+  "ms_nlng": {
+   "t": "MarketScreener — Saipem, Daewoo and Chiyoda (SCD JV) win Nigeria LNG Train 7",
+   "u": "https://ca.marketscreener.com/quote/stock/SAIPEM-S-P-A-34973305/news/Saipem-in-Joint-Venture-with-Daewoo-E-C-Co-Ltd-and-Chiyoda-Corporation-Wins-Contract-for-Nigeria-L-33871273/",
+   "d": "2020-05"
+  },
+  "cd_ccl3": {
+   "t": "Construction Dive — Bechtel reaches substantial completion of Corpus Christi Stage 3",
+   "u": "https://www.constructiondive.com/news/bechtel-substantial-completion-texas-lng-project/829715/",
+   "d": "2026-09"
+  },
+  "enr_ccl89": {
+   "t": "ENR — Bechtel will build two more Corpus Christi LNG midscale trains",
+   "u": "https://www.enr.com/articles/61008-enr-2025-top-500-sourcebook-bechtel-will-build-two-corpus-christi-lng-units",
+   "d": "2025-06"
+  },
+  "cd_sabine": {
+   "t": "Construction Dive — Bechtel's $4.69bn Sabine Pass expansion contract",
+   "u": "https://www.constructiondive.com/news/bechtel-sabine-pass-lng-expansion-louisiana/822049/",
+   "d": "2026-05"
+  },
+  "enr_rg": {
+   "t": "ENR — Bechtel gets construction go-ahead for Rio Grande LNG",
+   "u": "https://enr.com/articles/56797-bechtel-gets-construction-ok-for-12b-rio-grande-lng-project",
+   "d": "2023-07"
+  },
+  "bechtel_pa2": {
+   "t": "Bechtel — EPC contract for Port Arthur LNG Phase 2",
+   "u": "https://www.bechtel.com/press-releases/sempra-infrastructure-announces-epc-contract-with-bechtel-for-port-arthur-lng-phase-2/",
+   "d": "2024-07"
+  },
+  "enr_ll": {
+   "t": "ENR — Woodside and Bechtel sign revised deal for Louisiana LNG",
+   "u": "https://enr.com/articles/60038-australian-firm-bechtel-sign-revised-deal-to-build-three-train-us-lng-project",
+   "d": "2024-12"
+  },
+  "pgj_woodside": {
+   "t": "P&GJ — Scarborough on track for Q4 2026; Louisiana LNG targets 2029",
+   "u": "https://pgjonline.com/news/2026/january/woodside-scarborough-lng-on-track-for-q4-2026-louisiana-lng-targets-2029",
+   "d": "2026-01"
+  },
+  "lngind_cw": {
+   "t": "LNG Industry — Technip Energies gets full notice to proceed on Commonwealth LNG",
+   "u": "https://www.lngindustry.com/liquid-natural-gas/18052026/technip-energies-receives-full-notice-to-proceed-on-major-epc-contract-with-commonwealth-lng/",
+   "d": "2026-05-18"
+  },
+  "argus_pre": {
+   "t": "Argus — Next US LNG FIDs would add supply in 2030-31",
+   "u": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2814719-next-us-lng-fids-would-add-supply-in-2030-31",
+   "d": "2026-04"
+  },
+  "rbn_delfin": {
+   "t": "RBN Energy — Delfin floating LNG joins Gulf Coast FIDs",
+   "u": "https://rbnenergy.com/daily-posts/blog/delfin-floating-lng-joins-growing-list-gulf-coast-projects-reaching-fid",
+   "d": "2026-06"
+  },
+  "om_delfin": {
+   "t": "Offshore — Delfin awards $2.9bn FLNG contract to Samsung Heavy Industries",
+   "u": "https://www.offshore-mag.com/regional-reports/us-gulf-of-mexico/news/55381800/delfin-midstream-awards-29-billion-flng-construction-contract-to-samsung-heavy-industries",
+   "d": "2026-06"
+  },
+  "ogj_cedar": {
+   "t": "OGJ — Cedar LNG signs Samsung and Black & Veatch for its FLNG",
+   "u": "https://www.ogj.com/pipelines-transportation/lng/article/14303328/cedar-lng-signs-samsung-black-veatch-to-perform-epc-work",
+   "d": "2023"
+  },
+  "pm_lngc2": {
+   "t": "Prime Minister of Canada — LNG Canada Phase 2 decision",
+   "u": "https://www.pm.gc.ca/en/news/news-releases/2026/09/29/prime-minister-carney-welcomes-lng-canada-phase-2-second-largest",
+   "d": "2026-09-29"
+  },
+  "torys_ksi": {
+   "t": "Torys — Canada's LNG opportunity (Ksi Lisims 12 Mtpa, referred to MPO)",
+   "u": "https://www.torys.com/our-latest-thinking/torys-quarterly/q2-2026/canadas-lng-opportunity",
+   "d": "2026-Q2"
+  },
+  "inp_coral": {
+   "t": "INP Mozambique — Coral North FLNG hull launched at Samsung, Geoje",
+   "u": "https://www.inp.gov.mz/en/16-01-2026-projecto-coral-norte-flng-assinala-novo-marco-com-o-lancamento-do-casco-da-unidade-flutuante/",
+   "d": "2026-01-16"
+  },
+  "rigzone_te": {
+   "t": "Rigzone — Technip Energies, JGC and Samsung contract for Coral North; NFW award",
+   "u": "https://www.rigzone.com/news/technip_energies_adds_to_spate_of_deals_with_1b_contract-25-feb-2026-183070-article/",
+   "d": "2026-02-25"
+  },
+  "om_sesa": {
+   "t": "Offshore — Southern Energy and Golar sign charters for two FLNG vessels (MKII at CIMC Raffles)",
+   "u": "https://www.offshore-mag.com/vessels/news/55289476/golar-lng-argentine-consortium-golar-sign-charter-agreements-for-two-flng-vessels",
+   "d": "2025-05"
+  },
+  "jpt_hilli": {
+   "t": "JPT — Golar taps Seatrium for Hilli Episeyo FLNG upgrade",
+   "u": "https://jpt.spe.org/golar-taps-seatrium-for-flng-upgrade-work",
+   "d": "2025"
+  },
+  "om_arg": {
+   "t": "Offshore — Preparations under way for Argentina's first two FLNG installations",
+   "u": "https://www.offshore-mag.com/vessels/article/55379313/preparations-underway-for-argentinas-first-two-flng-installations",
+   "d": "2026"
+  },
+  "ml_arg": {
+   "t": "Marine Link — Argentina's 30 Mtpa LNG ambition (Wison built Eni's Congo FLNG 2)",
+   "u": "https://www.marinelink.com/news/argentinas-mmtpa-lng-ambition-feasible-529012",
+   "d": "2025-08"
+  },
+  "gmi_flng": {
+   "t": "GMI — FLNG market note (Wison, Genting FLNG contract)",
+   "u": "https://www.gminsights.com/industry-analysis/floating-liquefied-natural-gas-flng-market",
+   "d": "2026-08"
+  },
+  "ea_pluto": {
+   "t": "Energy Aspects — Pluto LNG Train 2 commissioning",
+   "u": "https://www.energyaspects.com/resources/insights/pluto-lng-train-2-satellite-commissioning",
+   "d": "2026"
+  },
+  "oe_scarb": {
+   "t": "Offshore Energy — Scarborough 96% complete; Pluto Train 1 modules from Thailand",
+   "u": "https://www.offshore-energy.biz/?p=795092",
+   "d": "2026-04"
+  },
+  "argus_scarb": {
+   "t": "Argus — Scarborough set for first gas in 2H 2026 (FPU from China)",
+   "u": "https://www.argusmedia.com/news-and-insights/latest-market-news/2774899-australia-s-woodside-set-for-scarborough-gas-in-2h-2026",
+   "d": "2026"
+  },
+  "poten": {
+   "t": "Poten & Partners — US project finance bonanza (2026 FID hopefuls incl. Papua LNG)",
+   "u": "https://www.poten.com/products/lng-finance-in-world-markets/us-project-finance-bonanza-continues",
+   "d": "2026-09"
+  },
+  "sbm_q3": {
+   "t": "SBM Offshore — Third Quarter 2026 trading update",
+   "u": "https://www.globenewswire.com/news-release/2026/11/12/3401220/0/en/sbm-offshore-third-quarter-2026-trading-update.html",
+   "d": "2026-11-12"
+  },
+  "om_sbm16": {
+   "t": "Offshore — SBM sees 16 FPSO opportunities (Longtail FEED)",
+   "u": "https://www.offshore-mag.com/field-development/news/55418982/sbm-offshore-sbm-offshore-sees-16-fpso-opportunities-as-demand-grows-for-larger-more-complex-projects",
+   "d": "2026-11"
+  },
+  "oe_uaru": {
+   "t": "Offshore Energy — MODEC's FPSO Errea Wittu reaches Guyana",
+   "u": "https://www.offshore-energy.biz/modecs-fpso-reaches-guyana-as-exxonmobils-fifth-oil-project-nears-start-up/",
+   "d": "2026-08"
+  },
+  "om_hh": {
+   "t": "Offshore — MODEC confirmed as Hammerhead FPSO supplier",
+   "u": "https://www.offshore-mag.com/vessels/news/55320197/modec-modec-confirmed-as-hammerhead-fpso-supplier",
+   "d": "2025-09-30"
+  },
+  "oilnow_modec": {
+   "t": "OilNOW — MODEC H1: Hammerhead 150,000 b/d from 2029; Gato do Mato 2028",
+   "u": "https://oilnow.gy/?p=87341",
+   "d": "2025-08"
+  },
+  "om_gato": {
+   "t": "Offshore — Gato do Mato FPSO hull section (SHI-ME Yokosuka) heads for China",
+   "u": "https://www.offshore-mag.com/vessels/news/55388691/gato-do-mato-fpso-hull-section-heads-for-china",
+   "d": "2026-07"
+  },
+  "wo_p80": {
+   "t": "World Oil — Petrobras' P-80 FPSO arrives at Búzios",
+   "u": "https://www.worldoil.com/news/2026/12/11/petrobras-225-000-bpd-p-80-fpso-arrives-at-buzios-field/",
+   "d": "2026-12-11"
+  },
+  "ogj_p80": {
+   "t": "OGJ — P-80 and P-82 finishing integration at Seatrium, Singapore",
+   "u": "https://www.ogj.com/general-interest/news/55401562/petrobras-readies-for-two-more-fpsos-to-sail-away-to-buzios-field",
+   "d": "2026-08"
+  },
+  "yf_p79": {
+   "t": "Offshore Technology (Yahoo) — Petrobras starts output at Búzios 8 via P-79",
+   "u": "https://finance.yahoo.com/sectors/energy/articles/petrobras-starts-oil-output-b-092811938.html",
+   "d": "2026-05"
+  },
+  "ot_p78": {
+   "t": "Offshore Technology — P-78 starts Búzios 6 (Jan 2026)",
+   "u": "https://www.offshore-technology.com/?p=301285",
+   "d": "2026"
+  },
+  "om_kaminho": {
+   "t": "Offshore — Kaminho FID; Saipem to supply and operate the FPSO",
+   "u": "https://www.offshore-mag.com/regional-reports/africa/article/55041654/totalenergies-totalenergies-launches-kaminho-oil-project-offshore-angola-saipem-to-supply-operate-fpso",
+   "d": "2024-05-21"
+  },
+  "oe_kaminho": {
+   "t": "Offshore Energy — FPSO Kaminho conversion starts in Nantong, China",
+   "u": "https://www.offshore-energy.biz/all-electric-fpso-for-totalenergies-angolan-project-starts-taking-shape-in-china/",
+   "d": "2025"
+  },
+  "om_venus": {
+   "t": "Offshore — Top 5 projects to watch (Venus FPSO, Namibia)",
+   "u": "https://www.offshore-mag.com/field-development/article/55364023/top-5-projects-to-watch-operators-advance-field-development-plans",
+   "d": "2026-03-14"
+  },
+  "star_agogo": {
+   "t": "The Star — Yinson: FPSO Agogo carbon capture running (Mar 2026)",
+   "u": "https://www.thestar.com.my/business/business-news/2026/04/27/yinson-holdings-eyes-global-fpso-leadershipin-energy-transition",
+   "d": "2026-04-27"
+  },
+  "barchart_bac": {
+   "t": "Barchart — Bacalhau start-up (Equinor, Oct 2025) and non-OPEC growth",
+   "u": "https://www.barchart.com/story/news/36993651/global-upstream-capex-set-to-fall-again-in-2026-amid-low-oil-prices",
+   "d": "2025"
+  },
+  "spg_2026": {
+   "t": "S&P Global — Biggest crude projects set to come online in 2026 (Uganda)",
+   "u": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/010526-commodities-2026-africa-south-america-hold-biggest-crude-projects-set-to-come-online-in-2026",
+   "d": "2026-01-05"
+  },
+  "eia_steo": {
+   "t": "EIA — Short-Term Energy Outlook",
+   "u": "https://www.eia.gov/outlooks/steo/",
+   "d": "2026-12-08"
+  },
+  "rigzone_dec": {
+   "t": "Rigzone — EIA December STEO: 2026 production 101.88 mb/d",
+   "u": "https://www.rigzone.com/news/eia_further_reduces_2026_oil_crunch_forecast-09-dec-2026-185269-article/",
+   "d": "2026-12-09"
+  },
+  "engine_dec": {
+   "t": "ENGINE — EIA: 2027 liquids production 108.18 mb/d",
+   "u": "https://www.engine.online/news/eia-keeps-oil-price-forecasts-for-2027-steady-8541",
+   "d": "2026-12-09"
+  },
+  "dmf_dec": {
+   "t": "Reuters via D-MarketForces — EIA: supply falls 4.6 mb/d in 2026, rises 6.3 mb/d in 2027",
+   "u": "https://dmarketforces.com/u-s-energy-agency-cuts-oil-price-forecasts-on-supply-outlook/",
+   "d": "2026-12-10"
+  },
+  "ogj_eia_nov": {
+   "t": "OGJ — EIA: Middle East shut-ins and recovery path",
+   "u": "https://www.ogj.com/general-interest/economics-markets/news/55418180/eia-sees-brent-near-100-bbl-through-yearend-2026-as-middle-east-supply-constraints-persist",
+   "d": "2026-11"
+  },
+  "eia_permian": {
+   "t": "EIA — Refined estimates for Permian tight oil and shale gas",
+   "u": "https://www.eia.gov/todayinenergy/detail.php?id=67364",
+   "d": "2026-03-17"
+  },
+  "eia_10b": {
+   "t": "EIA STEO Table 10b — Production from shale and tight formations",
+   "u": "https://www.eia.gov/outlooks/steo/tables/pdf/10btab.pdf",
+   "d": "2026"
+  },
+  "eia_us25": {
+   "t": "EIA — US crude oil production set a new record in 2025",
+   "u": "https://www.eia.gov/todayinenergy/detail.php?id=67404",
+   "d": "2026-03-31"
+  },
+  "iea_coal_ov": {
+   "t": "IEA — Coal Mid-Year Update 2026, overview",
+   "u": "https://www.iea.org/reports/coal-mid-year-update-2026/overview",
+   "d": "2026-09-10"
+  },
+  "iea_coal_prod": {
+   "t": "IEA — Coal Mid-Year Update 2026, production",
+   "u": "https://www.iea.org/reports/coal-mid-year-update-2026/production",
+   "d": "2026-09-10"
+  },
+  "ember_world": {
+   "t": "Ember — World electricity data (2025 shares)",
+   "u": "https://ember-energy.org/region/world/",
+   "d": "2026-05-27"
+  },
+  "ember_ger": {
+   "t": "Ember — Global Electricity Review 2026",
+   "u": "https://ember-energy.org/latest-insights/global-electricity-review-2026/",
+   "d": "2026-04-21"
+  },
+  "ember_ch3": {
+   "t": "Ember — Global Electricity Review 2026, demand and supply trends",
+   "u": "https://ember-energy.org/latest-insights/global-electricity-review-2026/electricity-demand-and-supply-trends/",
+   "d": "2026-04-21"
+  },
+  "iea_ai26": {
+   "t": "IEA — Key questions on energy and AI (2026), executive summary",
+   "u": "https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+   "d": "2026-04"
+  },
+  "iea_ai25": {
+   "t": "IEA — Energy and AI (2025), executive summary",
+   "u": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+   "d": "2025-04"
+  },
+  "epoch_rank": {
+   "t": "Epoch AI — Largest AI data centres by power capacity (updated 6 Nov 2026)",
+   "u": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "d": "2026-11-06"
+  },
+  "epoch_stargate": {
+   "t": "Epoch AI — OpenAI Stargate: where the US sites stand",
+   "u": "https://epoch.ai/publications/openai-stargate-where-the-us-sites-stand",
+   "d": "2026-04-17"
+  },
+  "epoch_dc": {
+   "t": "Epoch AI — AI data centres dataset",
+   "u": "https://epoch.ai/data/ai-data-centers",
+   "d": "2026"
+  },
+  "ieee_hyperion": {
+   "t": "IEEE Spectrum — What will it take to build the world's largest data centre (Hyperion)",
+   "u": "https://spectrum.ieee.org/amp/5gw-data-center-2676577917",
+   "d": "2026"
+  }
+ },
+ "lng": [
+  {
+   "id": "golden-pass",
+   "name": "Golden Pass LNG",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "QatarEnergy (70%), ExxonMobil (30%)",
+   "contractor": "McDermott, Chiyoda (Zachry exited 2024)",
+   "yard": "",
+   "mtpa": 15.6,
+   "fid": 2019,
+   "start": 2026,
+   "stage": "Partly operating",
+   "note": "Train 1 first LNG March 2026, first cargo 22 April 2026. Train 2 targeted 2H 2026, Train 3 1H 2027.",
+   "src": [
+    "iea_lng",
+    "eia_gp",
+    "enr_gp"
+   ],
+   "yards": []
+  },
+  {
+   "id": "ccl3",
+   "name": "Corpus Christi Stage 3",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "Cheniere",
+   "contractor": "Bechtel",
+   "yard": "",
+   "mtpa": 10.0,
+   "fid": 2022,
+   "start": 2025,
+   "stage": "Operating",
+   "note": "All seven midscale trains handed over by Bechtel on 28 August 2026.",
+   "src": [
+    "iea_lng",
+    "cd_ccl3"
+   ],
+   "yards": []
+  },
+  {
+   "id": "ccl89",
+   "name": "Corpus Christi Midscale Trains 8-9",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "Cheniere",
+   "contractor": "Bechtel",
+   "yard": "",
+   "mtpa": 5.0,
+   "fid": 2025,
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "Two midscale trains plus debottlenecking.",
+   "src": [
+    "iea_lng",
+    "enr_ccl89"
+   ],
+   "yards": []
+  },
+  {
+   "id": "sabine-exp1",
+   "name": "Sabine Pass Expansion Phase 1 (Train 7)",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "Cheniere",
+   "contractor": "Bechtel",
+   "yard": "",
+   "mtpa": 6.5,
+   "fid": 2026,
+   "start": 2031,
+   "stage": "Under construction",
+   "note": "FID 2026; Bechtel contract about $4.69bn.",
+   "src": [
+    "iea_lng",
+    "cd_sabine"
+   ],
+   "yards": []
+  },
+  {
+   "id": "cp2-1",
+   "name": "CP2 LNG Phase 1",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "Venture Global",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 14.4,
+   "fid": 2025,
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "cp2-2",
+   "name": "CP2 LNG Phase 2",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "Venture Global",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 5.6,
+   "fid": 2026,
+   "start": null,
+   "stage": "Under construction",
+   "note": "FID March 2026. IEA does not state a first-LNG year.",
+   "src": [
+    "iea_lng",
+    "rbn_delfin"
+   ],
+   "yards": []
+  },
+  {
+   "id": "plaq2",
+   "name": "Plaquemines LNG Phase 2",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "Venture Global",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 6.7,
+   "fid": 2023,
+   "start": 2025,
+   "stage": "Operating",
+   "note": "Production started 2025.",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "louisiana",
+   "name": "Louisiana LNG (ex-Driftwood), Phases 1-2",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "Woodside",
+   "contractor": "Bechtel",
+   "yard": "",
+   "mtpa": 16.5,
+   "fid": 2025,
+   "start": 2029,
+   "stage": "Under construction",
+   "note": "22% complete at end-2025; first LNG targeted 2029.",
+   "src": [
+    "iea_lng",
+    "enr_ll",
+    "pgj_woodside"
+   ],
+   "yards": []
+  },
+  {
+   "id": "pa1",
+   "name": "Port Arthur LNG Phase 1",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "Sempra Infrastructure",
+   "contractor": "Bechtel",
+   "yard": "",
+   "mtpa": 13.5,
+   "fid": 2023,
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "pa2",
+   "name": "Port Arthur LNG Phase 2",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "Sempra Infrastructure",
+   "contractor": "Bechtel",
+   "yard": "",
+   "mtpa": 13.5,
+   "fid": 2025,
+   "start": 2030,
+   "stage": "Under construction",
+   "note": "Fixed-price EPC with Bechtel.",
+   "src": [
+    "iea_lng",
+    "bechtel_pa2"
+   ],
+   "yards": []
+  },
+  {
+   "id": "rg13",
+   "name": "Rio Grande LNG Trains 1-3",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "NextDecade",
+   "contractor": "Bechtel",
+   "yard": "",
+   "mtpa": 17.6,
+   "fid": 2023,
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "Lump-sum EPC about $12bn.",
+   "src": [
+    "iea_lng",
+    "enr_rg"
+   ],
+   "yards": []
+  },
+  {
+   "id": "rg4",
+   "name": "Rio Grande LNG Train 4",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "NextDecade",
+   "contractor": "Bechtel",
+   "yard": "",
+   "mtpa": 5.9,
+   "fid": 2025,
+   "start": 2030,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "iea_lng",
+    "cd_sabine"
+   ],
+   "yards": []
+  },
+  {
+   "id": "rg5",
+   "name": "Rio Grande LNG Train 5",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "NextDecade",
+   "contractor": "Bechtel",
+   "yard": "",
+   "mtpa": 5.9,
+   "fid": 2025,
+   "start": 2031,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "iea_lng",
+    "cd_sabine"
+   ],
+   "yards": []
+  },
+  {
+   "id": "commonwealth",
+   "name": "Commonwealth LNG",
+   "type": "Onshore (modular)",
+   "country": "United States",
+   "client": "Caturus (Kimmeridge)",
+   "contractor": "Technip Energies (SnapLNG)",
+   "yard": "",
+   "mtpa": 9.5,
+   "fid": 2026,
+   "start": 2030,
+   "stage": "Under construction",
+   "note": "FID May 2026; six identical modular trains.",
+   "src": [
+    "iea_lng",
+    "lngind_cw"
+   ],
+   "yards": []
+  },
+  {
+   "id": "texas-lng",
+   "name": "Texas LNG",
+   "type": "Onshore",
+   "country": "United States",
+   "client": "Glenfarne",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 4.0,
+   "fid": null,
+   "start": 2030,
+   "stage": "Pre-FID",
+   "note": "FID was expected 2Q 2026 per Argus (April 2026); check for news.",
+   "src": [
+    "argus_pre"
+   ],
+   "yards": []
+  },
+  {
+   "id": "delfin1",
+   "name": "Delfin FLNG 1",
+   "type": "FLNG",
+   "country": "United States",
+   "client": "Delfin Midstream",
+   "contractor": "Samsung Heavy Industries (EPCI), Black & Veatch (topsides, PRICO)",
+   "yard": "Samsung Heavy Industries, Geoje (South Korea)",
+   "mtpa": 4.4,
+   "fid": 2026,
+   "start": 2030,
+   "stage": "Under construction",
+   "note": "First US floating LNG; FID June 2026.",
+   "src": [
+    "iea_lng",
+    "om_delfin",
+    "rbn_delfin"
+   ],
+   "yards": [
+    "Samsung Heavy Industries"
+   ]
+  },
+  {
+   "id": "eca1",
+   "name": "Energía Costa Azul (ECA) LNG Phase 1",
+   "type": "Onshore",
+   "country": "Mexico",
+   "client": "Sempra Infrastructure",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 3.3,
+   "fid": 2020,
+   "start": 2026,
+   "stage": "Commissioning",
+   "note": "",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "lngc1",
+   "name": "LNG Canada Phase 1",
+   "type": "Onshore",
+   "country": "Canada",
+   "client": "LNG Canada JV (Shell-led)",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 14.0,
+   "fid": 2018,
+   "start": 2025,
+   "stage": "Operating",
+   "note": "",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "lngc2",
+   "name": "LNG Canada Phase 2",
+   "type": "Onshore",
+   "country": "Canada",
+   "client": "LNG Canada JV (Shell-led)",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 14.0,
+   "fid": 2026,
+   "start": 2031,
+   "stage": "Under construction",
+   "note": "FID September 2026; doubles the terminal to 28 Mtpa.",
+   "src": [
+    "iea_lng",
+    "pm_lngc2"
+   ],
+   "yards": []
+  },
+  {
+   "id": "cedar",
+   "name": "Cedar LNG",
+   "type": "FLNG",
+   "country": "Canada",
+   "client": "Pembina, Haisla Nation",
+   "contractor": "Samsung Heavy Industries, Black & Veatch",
+   "yard": "Samsung Heavy Industries (South Korea)",
+   "mtpa": 3.3,
+   "fid": 2024,
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "First Indigenous majority-owned LNG project.",
+   "src": [
+    "iea_lng",
+    "ogj_cedar"
+   ],
+   "yards": [
+    "Samsung Heavy Industries"
+   ]
+  },
+  {
+   "id": "woodfibre",
+   "name": "Woodfibre LNG",
+   "type": "Onshore",
+   "country": "Canada",
+   "client": "Pacific Energy (70%), Enbridge (30%)",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 2.1,
+   "fid": 2022,
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "ksi",
+   "name": "Ksi Lisims LNG",
+   "type": "FLNG",
+   "country": "Canada",
+   "client": "Western LNG, Nisga'a Nation",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 12.0,
+   "fid": null,
+   "start": null,
+   "stage": "Pre-FID",
+   "note": "Referred to Canada's Major Projects Office.",
+   "src": [
+    "torys_ksi"
+   ],
+   "yards": []
+  },
+  {
+   "id": "nfe",
+   "name": "North Field East (NFE)",
+   "type": "Onshore",
+   "country": "Qatar",
+   "client": "QatarEnergy",
+   "contractor": "Chiyoda, Technip Energies",
+   "yard": "",
+   "mtpa": 32.0,
+   "fid": 2021,
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "First train expected 1H 2027, three more later in 2027 (CEO, 5 Dec 2026). Separately, Ras Laffan Trains 4 and 6, hit in March 2026, need about three years of repairs.",
+   "src": [
+    "iea_lng",
+    "gasworld_nfe",
+    "enerdata_nfe",
+    "meed_nfe"
+   ],
+   "yards": []
+  },
+  {
+   "id": "nfs",
+   "name": "North Field South (NFS)",
+   "type": "Onshore",
+   "country": "Qatar",
+   "client": "QatarEnergy",
+   "contractor": "Technip Energies, CCC",
+   "yard": "",
+   "mtpa": 16.0,
+   "fid": 2023,
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "iea_lng",
+    "ten_nfs"
+   ],
+   "yards": []
+  },
+  {
+   "id": "nfw",
+   "name": "North Field West (NFW)",
+   "type": "Onshore",
+   "country": "Qatar",
+   "client": "QatarEnergy",
+   "contractor": "Technip Energies, CCC, Gulf Asia Contracting",
+   "yard": "",
+   "mtpa": 16.0,
+   "fid": 2024,
+   "start": null,
+   "stage": "FID / early works",
+   "note": "Approved 2024; EPCC awarded Feb 2026. IEA lists it as approved, not yet under construction.",
+   "src": [
+    "iea_lng",
+    "ten_nfw"
+   ],
+   "yards": []
+  },
+  {
+   "id": "ruwais",
+   "name": "Ruwais LNG",
+   "type": "Onshore",
+   "country": "United Arab Emirates",
+   "client": "ADNOC",
+   "contractor": "Technip Energies, JGC, NMDC Energy",
+   "yard": "",
+   "mtpa": 9.6,
+   "fid": 2024,
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "Two electric-driven trains.",
+   "src": [
+    "iea_lng",
+    "wo_ruwais"
+   ],
+   "yards": []
+  },
+  {
+   "id": "marsa",
+   "name": "Marsa LNG",
+   "type": "Onshore",
+   "country": "Oman",
+   "client": "TotalEnergies, OQ",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 1.0,
+   "fid": 2024,
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "nlng7",
+   "name": "Nigeria LNG Train 7",
+   "type": "Onshore",
+   "country": "Nigeria",
+   "client": "Nigeria LNG",
+   "contractor": "Saipem, Chiyoda, Daewoo E&C (SCD JV)",
+   "yard": "",
+   "mtpa": 7.6,
+   "fid": 2019,
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "iea_lng",
+    "ms_nlng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "mozlng",
+   "name": "Mozambique LNG (Area 1)",
+   "type": "Onshore",
+   "country": "Mozambique",
+   "client": "TotalEnergies",
+   "contractor": "Saipem, McDermott, Chiyoda (CCS JV)",
+   "yard": "",
+   "mtpa": 12.9,
+   "fid": 2019,
+   "start": 2029,
+   "stage": "Under construction",
+   "note": "Restarted January 2026 after force majeure; about 40% complete.",
+   "src": [
+    "iea_lng",
+    "wo_mozlng",
+    "he_mozlng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "rovuma",
+   "name": "Rovuma LNG Phase 1 (Area 4)",
+   "type": "Onshore (modular)",
+   "country": "Mozambique",
+   "client": "ExxonMobil (operator), Eni, CNPC, ENH, KOGAS, XRG",
+   "contractor": "Saipem, McDermott, Daewoo E&C, CPECC (SMDC JV, selected)",
+   "yard": "",
+   "mtpa": 18.6,
+   "fid": null,
+   "start": 2031,
+   "stage": "Pre-FID",
+   "note": "12 modular liquefaction modules. FID targeted by end-2026; $1.1bn of pre-FID contracts awarded Aug 2026.",
+   "src": [
+    "xom_rov",
+    "jpt_rov",
+    "enerdata_rov"
+   ],
+   "yards": []
+  },
+  {
+   "id": "coral-north",
+   "name": "Coral North FLNG",
+   "type": "FLNG",
+   "country": "Mozambique",
+   "client": "Eni (Mozambique Rovuma Venture)",
+   "contractor": "Technip Energies, JGC, Samsung Heavy Industries",
+   "yard": "Samsung Heavy Industries, Geoje (South Korea)",
+   "mtpa": 3.6,
+   "fid": 2025,
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "Replica of Coral South; hull launched January 2026.",
+   "src": [
+    "iea_lng",
+    "inp_coral",
+    "rigzone_te"
+   ],
+   "yards": [
+    "Samsung Heavy Industries"
+   ]
+  },
+  {
+   "id": "argentina-lng",
+   "name": "Argentina LNG (two FLNG units)",
+   "type": "FLNG",
+   "country": "Argentina",
+   "client": "YPF, Eni, XRG",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 12.0,
+   "fid": 2026,
+   "start": 2030,
+   "stage": "Under construction",
+   "note": "Two 6 Mtpa FLNGs, start-up mid-2030 and mid-2031.",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "sesa1",
+   "name": "Southern Energy FLNG Phase 1 (Hilli Episeyo)",
+   "type": "FLNG",
+   "country": "Argentina",
+   "client": "Southern Energy (PAE, YPF, Pampa, Harbour, Golar)",
+   "contractor": "Golar LNG; Seatrium (upgrade)",
+   "yard": "Seatrium (upgrade)",
+   "mtpa": 2.4,
+   "fid": 2025,
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "Redeployed FLNG; first gas targeted end-2027.",
+   "src": [
+    "iea_lng",
+    "om_arg",
+    "jpt_hilli"
+   ],
+   "yards": [
+    "Seatrium"
+   ]
+  },
+  {
+   "id": "sesa2",
+   "name": "Southern Energy FLNG Phase 2 (MKII)",
+   "type": "FLNG",
+   "country": "Argentina",
+   "client": "Southern Energy (PAE, YPF, Pampa, Harbour, Golar)",
+   "contractor": "Golar LNG; CIMC Raffles (conversion)",
+   "yard": "CIMC Raffles, Yantai (China)",
+   "mtpa": 3.5,
+   "fid": 2025,
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "Converted LNG carrier.",
+   "src": [
+    "iea_lng",
+    "om_sesa"
+   ],
+   "yards": [
+    "CIMC Raffles"
+   ]
+  },
+  {
+   "id": "krakawi",
+   "name": "KrakaWi FLNG",
+   "type": "FLNG",
+   "country": "Suriname",
+   "client": "Petronas",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 1.5,
+   "fid": 2026,
+   "start": 2030,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "zflng",
+   "name": "ZFLNG",
+   "type": "FLNG",
+   "country": "Malaysia",
+   "client": "Petronas",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 2.0,
+   "fid": 2022,
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "genting",
+   "name": "Genting FLNG",
+   "type": "FLNG",
+   "country": "Indonesia",
+   "client": "Genting",
+   "contractor": "Wison",
+   "yard": "Wison (China)",
+   "mtpa": 1.2,
+   "fid": 2024,
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "iea_lng",
+    "gmi_flng"
+   ],
+   "yards": [
+    "Wison"
+   ]
+  },
+  {
+   "id": "caplopez",
+   "name": "Cap Lopez LNG",
+   "type": "FLNG",
+   "country": "Gabon",
+   "client": "Perenco",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 0.7,
+   "fid": 2023,
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "congo2",
+   "name": "Congo FLNG 2 (Nguya)",
+   "type": "FLNG",
+   "country": "Republic of the Congo",
+   "client": "Eni",
+   "contractor": "Wison",
+   "yard": "Wison (China)",
+   "mtpa": 2.4,
+   "fid": 2022,
+   "start": 2025,
+   "stage": "Operating",
+   "note": "",
+   "src": [
+    "iea_lng",
+    "ml_arg"
+   ],
+   "yards": [
+    "Wison"
+   ]
+  },
+  {
+   "id": "tortue",
+   "name": "Greater Tortue Ahmeyim FLNG Phase 1",
+   "type": "FLNG",
+   "country": "Senegal / Mauritania",
+   "client": "bp, Kosmos",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 2.5,
+   "fid": 2018,
+   "start": 2025,
+   "stage": "Operating",
+   "note": "Production started 2025.",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  },
+  {
+   "id": "pluto2",
+   "name": "Pluto LNG Train 2 (Scarborough)",
+   "type": "Onshore",
+   "country": "Australia",
+   "client": "Woodside",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 5.0,
+   "fid": 2021,
+   "start": 2026,
+   "stage": "Commissioning",
+   "note": "First LNG cargo targeted Q4 2026; Scarborough FPU arrived from China.",
+   "src": [
+    "iea_lng",
+    "ea_pluto",
+    "argus_scarb",
+    "oe_scarb"
+   ],
+   "yards": []
+  },
+  {
+   "id": "papua",
+   "name": "Papua LNG",
+   "type": "Onshore",
+   "country": "Papua New Guinea",
+   "client": "TotalEnergies",
+   "contractor": "",
+   "yard": "",
+   "mtpa": null,
+   "fid": null,
+   "start": null,
+   "stage": "Pre-FID",
+   "note": "Publicly stated goal of FID in 2026 (Poten). Capacity not given in our sources.",
+   "src": [
+    "poten"
+   ],
+   "yards": []
+  },
+  {
+   "id": "arctic2",
+   "name": "Arctic LNG 2",
+   "type": "Onshore (GBS)",
+   "country": "Russia",
+   "client": "Novatek",
+   "contractor": "",
+   "yard": "",
+   "mtpa": 19.8,
+   "fid": 2019,
+   "start": null,
+   "stage": "Delayed / sanctions",
+   "note": "Production started but under sanctions; IEA leaves it out of its headline totals.",
+   "src": [
+    "iea_lng"
+   ],
+   "yards": []
+  }
+ ],
+ "fpso": [
+  {
+   "id": "jaguar",
+   "name": "FPSO Jaguar (Whiptail)",
+   "type": "FPSO",
+   "country": "Guyana",
+   "client": "ExxonMobil",
+   "contractor": "SBM Offshore",
+   "yard": "Fast4Ward hull (China); integration by SBM",
+   "kbd": 250,
+   "gas": "540 MMscf/d",
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "Over 75% complete; topsides lifting finished.",
+   "src": [
+    "sbm_q3"
+   ],
+   "yards": [
+    "China (yard not named)"
+   ]
+  },
+  {
+   "id": "granmorgu",
+   "name": "FPSO GranMorgu",
+   "type": "FPSO",
+   "country": "Suriname",
+   "client": "TotalEnergies",
+   "contractor": "SBM Offshore",
+   "yard": "Fast4Ward hull and topsides (China)",
+   "kbd": 220,
+   "gas": "500 MMscf/d",
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "Over 50% complete.",
+   "src": [
+    "sbm_q3",
+    "om_sbm16"
+   ],
+   "yards": [
+    "China (yard not named)"
+   ]
+  },
+  {
+   "id": "p87",
+   "name": "FPSO SEAP II (P-87)",
+   "type": "FPSO",
+   "country": "Brazil",
+   "client": "Petrobras",
+   "contractor": "SBM Offshore",
+   "yard": "Fast4Ward hull (yard in China)",
+   "kbd": 120,
+   "gas": "",
+   "start": 2030,
+   "stage": "Under construction",
+   "note": "Contractual handover expected 2030.",
+   "src": [
+    "sbm_q3"
+   ],
+   "yards": [
+    "China (yard not named)"
+   ]
+  },
+  {
+   "id": "chalchi",
+   "name": "FSO Chalchi (Trion)",
+   "type": "FSO",
+   "country": "Mexico",
+   "client": "Woodside",
+   "contractor": "SBM Offshore",
+   "yard": "",
+   "kbd": null,
+   "gas": "",
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "Storage unit for Trion.",
+   "src": [
+    "sbm_q3"
+   ],
+   "yards": []
+  },
+  {
+   "id": "longtail",
+   "name": "FPSO Longtail",
+   "type": "FPSO",
+   "country": "Guyana",
+   "client": "ExxonMobil",
+   "contractor": "SBM Offshore (FEED)",
+   "yard": "",
+   "kbd": null,
+   "gas": "Largest gas handling on an FPSO (SBM)",
+   "start": null,
+   "stage": "Pre-FID",
+   "note": "In FEED.",
+   "src": [
+    "sbm_q3",
+    "om_sbm16"
+   ],
+   "yards": []
+  },
+  {
+   "id": "uaru",
+   "name": "FPSO Errea Wittu (Uaru)",
+   "type": "FPSO",
+   "country": "Guyana",
+   "client": "ExxonMobil",
+   "contractor": "MODEC",
+   "yard": "",
+   "kbd": 250,
+   "gas": "",
+   "start": 2026,
+   "stage": "Commissioning",
+   "note": "Arrived Aug 2026; first oil expected Q4 2026.",
+   "src": [
+    "oe_uaru",
+    "oilnow_modec"
+   ],
+   "yards": []
+  },
+  {
+   "id": "hammerhead",
+   "name": "FPSO Essequibo 1899 (Hammerhead)",
+   "type": "FPSO",
+   "country": "Guyana",
+   "client": "ExxonMobil",
+   "contractor": "MODEC",
+   "yard": "",
+   "kbd": 150,
+   "gas": "",
+   "start": 2029,
+   "stage": "Under construction",
+   "note": "Full EPCI awarded Sept 2025.",
+   "src": [
+    "om_hh",
+    "oilnow_modec"
+   ],
+   "yards": []
+  },
+  {
+   "id": "gato",
+   "name": "FPSO Gato do Mato (Orca field)",
+   "type": "FPSO",
+   "country": "Brazil",
+   "client": "Shell",
+   "contractor": "MODEC",
+   "yard": "Sumitomo Heavy Industries Marine & Engineering, Yokosuka (Japan) + yard in China",
+   "kbd": 120,
+   "gas": "",
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "First MODEC Next Generation Hull.",
+   "src": [
+    "om_gato",
+    "oilnow_modec"
+   ],
+   "yards": [
+    "Sumitomo Heavy Industries (SHI-ME)",
+    "China (yard not named)"
+   ]
+  },
+  {
+   "id": "p80",
+   "name": "FPSO P-80 (Búzios 9)",
+   "type": "FPSO",
+   "country": "Brazil",
+   "client": "Petrobras",
+   "contractor": "Seatrium",
+   "yard": "Seatrium Tuas, Singapore; modules Seatrium BrasFELS (Brazil)",
+   "kbd": 225,
+   "gas": "12 million m³/d compression",
+   "start": 2027,
+   "stage": "Commissioning",
+   "note": "Arrived at Búzios 5 Dec 2026; production expected 2027.",
+   "src": [
+    "wo_p80",
+    "ogj_p80"
+   ],
+   "yards": [
+    "Seatrium",
+    "Seatrium BrasFELS"
+   ]
+  },
+  {
+   "id": "p82",
+   "name": "FPSO P-82 (Búzios 10)",
+   "type": "FPSO",
+   "country": "Brazil",
+   "client": "Petrobras",
+   "contractor": "Seatrium",
+   "yard": "Seatrium Tuas, Singapore",
+   "kbd": 225,
+   "gas": "",
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "Final module integration (Aug 2026).",
+   "src": [
+    "ogj_p80",
+    "wo_p80"
+   ],
+   "yards": [
+    "Seatrium"
+   ]
+  },
+  {
+   "id": "p83",
+   "name": "FPSO P-83 (Búzios 11)",
+   "type": "FPSO",
+   "country": "Brazil",
+   "client": "Petrobras",
+   "contractor": "",
+   "yard": "",
+   "kbd": 225,
+   "gas": "",
+   "start": 2027,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "wo_p80"
+   ],
+   "yards": []
+  },
+  {
+   "id": "p79",
+   "name": "FPSO P-79 (Búzios 8)",
+   "type": "FPSO",
+   "country": "Brazil",
+   "client": "Petrobras",
+   "contractor": "",
+   "yard": "Built in South Korea",
+   "kbd": 180,
+   "gas": "",
+   "start": 2026,
+   "stage": "Operating",
+   "note": "Started May 2026, ahead of plan.",
+   "src": [
+    "yf_p79"
+   ],
+   "yards": [
+    "South Korea (yard not named)"
+   ]
+  },
+  {
+   "id": "p78",
+   "name": "FPSO P-78 (Búzios 6)",
+   "type": "FPSO",
+   "country": "Brazil",
+   "client": "Petrobras",
+   "contractor": "",
+   "yard": "",
+   "kbd": 180,
+   "gas": "",
+   "start": 2026,
+   "stage": "Operating",
+   "note": "Started January 2026.",
+   "src": [
+    "ot_p78",
+    "yf_p79"
+   ],
+   "yards": []
+  },
+  {
+   "id": "kaminho",
+   "name": "FPSO Kaminho (Cameia-Golfinho)",
+   "type": "FPSO",
+   "country": "Angola",
+   "client": "TotalEnergies, Petronas, Sonangol",
+   "contractor": "Saipem",
+   "yard": "VLCC conversion at CHI, Nantong (China)",
+   "kbd": 70,
+   "gas": "",
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "All-electric FPSO; Saipem contracts about $3.7bn.",
+   "src": [
+    "om_kaminho",
+    "oe_kaminho"
+   ],
+   "yards": [
+    "CHI, Nantong"
+   ]
+  },
+  {
+   "id": "venus",
+   "name": "Venus FPSO",
+   "type": "FPSO",
+   "country": "Namibia",
+   "client": "TotalEnergies",
+   "contractor": "",
+   "yard": "",
+   "kbd": null,
+   "gas": "",
+   "start": 2030,
+   "stage": "Pre-FID",
+   "note": "FID targeted mid-2026; first oil targeted 2030.",
+   "src": [
+    "om_venus"
+   ],
+   "yards": []
+  },
+  {
+   "id": "scarb-fpu",
+   "name": "Scarborough FPU",
+   "type": "FPU (gas)",
+   "country": "Australia",
+   "client": "Woodside",
+   "contractor": "",
+   "yard": "Built in China",
+   "kbd": null,
+   "gas": "Feeds Pluto LNG",
+   "start": 2026,
+   "stage": "Commissioning",
+   "note": "First gas reached Pluto; first LNG cargo Q4 2026.",
+   "src": [
+    "argus_scarb",
+    "pgj_woodside"
+   ],
+   "yards": [
+    "China (yard not named)"
+   ]
+  },
+  {
+   "id": "agogo",
+   "name": "FPSO Agogo",
+   "type": "FPSO",
+   "country": "Angola",
+   "client": "Azule Energy",
+   "contractor": "Yinson Production",
+   "yard": "",
+   "kbd": null,
+   "gas": "",
+   "start": 2025,
+   "stage": "Operating",
+   "note": "Offshore carbon capture started 30 Mar 2026.",
+   "src": [
+    "star_agogo"
+   ],
+   "yards": []
+  },
+  {
+   "id": "bacalhau",
+   "name": "FPSO Bacalhau",
+   "type": "FPSO",
+   "country": "Brazil",
+   "client": "Equinor",
+   "contractor": "MODEC",
+   "yard": "",
+   "kbd": null,
+   "gas": "",
+   "start": 2025,
+   "stage": "Operating",
+   "note": "Started October 2025.",
+   "src": [
+    "barchart_bac",
+    "oilnow_modec"
+   ],
+   "yards": []
+  }
+ ],
+ "datacentres": [
+  {
+   "id": "fairwater-wi",
+   "name": "Microsoft Fairwater Wisconsin",
+   "country": "United States",
+   "place": "Mount Pleasant, Wisconsin",
+   "client": "Microsoft",
+   "contractor": "",
+   "mw": 2263,
+   "start": 2028,
+   "stage": "Partly operating",
+   "note": "Largest planned AI data centre Epoch AI tracks (end-state IT power).",
+   "src": [
+    "epoch_rank"
+   ],
+   "yards": []
+  },
+  {
+   "id": "new-carlisle",
+   "name": "Anthropic-Amazon New Carlisle",
+   "country": "United States",
+   "place": "New Carlisle, Indiana",
+   "client": "Amazon (for Anthropic)",
+   "contractor": "",
+   "mw": 1925,
+   "start": 2028,
+   "stage": "Partly operating",
+   "note": "About 1,037 MW of IT power running in Nov 2026.",
+   "src": [
+    "epoch_rank"
+   ],
+   "yards": []
+  },
+  {
+   "id": "stargate-nm",
+   "name": "OpenAI Stargate New Mexico",
+   "country": "United States",
+   "place": "New Mexico",
+   "client": "OpenAI, Oracle",
+   "contractor": "",
+   "mw": 1750,
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "",
+   "src": [
+    "epoch_rank"
+   ],
+   "yards": []
+  },
+  {
+   "id": "hyperion",
+   "name": "Meta Hyperion",
+   "country": "United States",
+   "place": "Louisiana",
+   "client": "Meta",
+   "contractor": "",
+   "mw": 1632,
+   "start": 2028,
+   "stage": "Under construction",
+   "note": "Long-term plan 5 GW; 2 GW first phase by 2030.",
+   "src": [
+    "epoch_rank",
+    "ieee_hyperion"
+   ],
+   "yards": []
+  },
+  {
+   "id": "colossus2",
+   "name": "xAI Colossus 2",
+   "country": "United States",
+   "place": "Memphis, Tennessee",
+   "client": "xAI",
+   "contractor": "",
+   "mw": 1531,
+   "start": 2027,
+   "stage": "Partly operating",
+   "note": "About 946 MW running in Nov 2026.",
+   "src": [
+    "epoch_rank",
+    "epoch_dc"
+   ],
+   "yards": []
+  },
+  {
+   "id": "abilene",
+   "name": "OpenAI Stargate Abilene",
+   "country": "United States",
+   "place": "Abilene, Texas",
+   "client": "OpenAI, Oracle",
+   "contractor": "Crusoe",
+   "mw": 1200,
+   "start": 2026,
+   "stage": "Partly operating",
+   "note": "Projected 1.2 GW, completion Q4 2026; about 824 MW running in Nov 2026.",
+   "src": [
+    "epoch_stargate",
+    "epoch_rank"
+   ],
+   "yards": []
+  }
+ ],
+ "outlook": {
+  "lng_notes": [
+   {
+    "text": "IEA: global LNG supply is set to fall by about 3% (almost 20 bcm) in 2026 — the steepest yearly drop on record — assuming Strait of Hormuz flows stay largely disrupted to the end of 2026.",
+    "src": [
+     "iea_ggsr",
+     "iea_ggsr_news"
+    ]
+   },
+   {
+    "text": "IEA: cumulative LNG supply losses of about 150 bcm over 2026-2030 from the Middle East conflict, equal to about 15% of the new LNG supply due in that period.",
+    "src": [
+     "iea_ggsr"
+    ]
+   },
+   {
+    "text": "QatarEnergy: Ras Laffan Trains 4 and 6 (17% of Qatar's LNG output) need about three years of repairs, back mid-to-end 2029.",
+    "src": [
+     "enerdata_nfe"
+    ]
+   },
+   {
+    "text": "IEA (before the conflict): about 300 bcm/yr of new liquefaction capacity by 2030, mainly the United States and Qatar.",
+    "src": [
+     "iea_gas2025"
+    ]
+   },
+   {
+    "text": "EIA: US LNG exports forecast at 19 Bcf/d in 2027, up 26% on 2025.",
+    "src": [
+     "eia_steo"
+    ]
+   }
+  ],
+  "oil": {
+   "series": [
+    {
+     "year": 2025,
+     "mbd": 106.48,
+     "kind": "derived",
+     "note": "2026 value plus the 4.6 mb/d fall EIA reports for 2026"
+    },
+    {
+     "year": 2026,
+     "mbd": 101.88,
+     "kind": "forecast"
+    },
+    {
+     "year": 2027,
+     "mbd": 108.18,
+     "kind": "forecast"
+    }
+   ],
+   "src": [
+    "rigzone_dec",
+    "engine_dec",
+    "dmf_dec",
+    "eia_steo"
+   ],
+   "notes": [
+    {
+     "text": "EIA (Dec 2026): world liquids production 101.88 mb/d in 2026 and 108.18 mb/d in 2027.",
+     "src": [
+      "rigzone_dec",
+      "engine_dec"
+     ]
+    },
+    {
+     "text": "EIA: Middle East crude shut-ins averaged 3.2 mb/d in November 2026; most non-Iran output assumed back by mid-2027.",
+     "src": [
+      "engine_dec",
+      "ogj_eia_nov"
+     ]
+    },
+    {
+     "text": "S&P Global: eight of the largest field start-ups in 2026 could add about 462,000 b/d; Uganda's Lake Albert projects lead.",
+     "src": [
+      "spg_2026"
+     ]
+    }
+   ]
+  },
+  "shale": {
+   "tiles": [
+    {
+     "label": "US crude oil, 2025",
+     "value": "13.6",
+     "unit": "mb/d",
+     "src": [
+      "eia_us25"
+     ]
+    },
+    {
+     "label": "US tight oil, 2024",
+     "value": "8.90",
+     "unit": "mb/d",
+     "src": [
+      "eia_10b"
+     ]
+    },
+    {
+     "label": "Permian shale & tight oil, Dec 2025",
+     "value": "6.0",
+     "unit": "mb/d",
+     "src": [
+      "eia_permian"
+     ]
+    },
+    {
+     "label": "Permian share of US crude, Dec 2025",
+     "value": "44",
+     "unit": "%",
+     "src": [
+      "eia_permian"
+     ]
+    }
+   ],
+   "plays": [
+    {
+     "name": "Permian (Spraberry, Bone Spring, Wolfcamp + others)",
+     "mbd": 6.0,
+     "when": "Dec 2025",
+     "src": [
+      "eia_permian"
+     ]
+    },
+    {
+     "name": "Bakken",
+     "mbd": 1.22,
+     "when": "2024 average",
+     "src": [
+      "eia_10b"
+     ]
+    },
+    {
+     "name": "Eagle Ford",
+     "mbd": 1.01,
+     "when": "2024 average",
+     "src": [
+      "eia_10b"
+     ]
+    }
+   ]
+  },
+  "coal": {
+   "demand": [
+    {
+     "year": 2025,
+     "bt": 8.83,
+     "kind": "derived",
+     "note": "2026 demand divided by 1.012 (IEA's +1.2%)"
+    },
+    {
+     "year": 2026,
+     "bt": 8.94,
+     "kind": "forecast"
+    },
+    {
+     "year": 2027,
+     "bt": 8.91,
+     "kind": "scenario",
+     "note": "If Hormuz LNG flows recover and gas prices ease"
+    }
+   ],
+   "src": [
+    "iea_coal_ov"
+   ],
+   "notes": [
+    {
+     "text": "IEA: 2026 coal demand set to rise 1.2% to a record 8.94 billion tonnes, reversing an earlier forecast of decline, as high gas prices push gas-to-coal switching.",
+     "src": [
+      "iea_coal_ov"
+     ]
+    },
+    {
+     "text": "IEA: production matched the 9.1 Bt record in 2025, eases about 2% in 2026 and rises about 26 Mt in 2027, staying above 9 Bt.",
+     "src": [
+      "iea_coal_ov",
+      "iea_coal_prod"
+     ]
+    }
+   ]
+  },
+  "electricity": {
+   "year": 2025,
+   "total_twh": 31746,
+   "mix": [
+    {
+     "name": "Coal",
+     "share": 33.0,
+     "src": [
+      "ember_ger"
+     ]
+    },
+    {
+     "name": "Gas and other fossil (derived)",
+     "share": 24.0,
+     "src": [
+      "ember_world"
+     ]
+    },
+    {
+     "name": "Hydro",
+     "share": 14.0,
+     "src": [
+      "ember_world"
+     ]
+    },
+    {
+     "name": "Nuclear",
+     "share": 8.9,
+     "src": [
+      "ember_world"
+     ]
+    },
+    {
+     "name": "Solar",
+     "share": 8.7,
+     "src": [
+      "ember_world"
+     ]
+    },
+    {
+     "name": "Wind",
+     "share": 8.5,
+     "src": [
+      "ember_world"
+     ]
+    },
+    {
+     "name": "Bioenergy and other renewables (derived)",
+     "share": 2.6,
+     "src": [
+      "ember_world",
+      "ember_ger"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "Ember: renewables (33.8%, 10,730 TWh) overtook coal (33.0%, 10,476 TWh) in 2025 — the first time in a century.",
+     "src": [
+      "ember_ger"
+     ]
+    },
+    {
+     "text": "Ember: solar grew by 636 TWh in 2025 and met 75% of global demand growth; low-carbon sources reached 43% of generation.",
+     "src": [
+      "ember_ch3",
+      "ember_world"
+     ]
+    },
+    {
+     "text": "Total generation and the two 'derived' rows are worked out on this page from Ember's shares; they are not Ember's own figures.",
+     "src": [
+      "ember_world",
+      "ember_ger"
+     ]
+    }
+   ]
+  },
+  "dc": {
+   "series": [
+    {
+     "year": 2024,
+     "twh": 415,
+     "kind": "estimate",
+     "src": [
+      "iea_ai25"
+     ]
+    },
+    {
+     "year": 2025,
+     "twh": 485,
+     "kind": "estimate",
+     "src": [
+      "iea_ai26"
+     ]
+    },
+    {
+     "year": 2030,
+     "twh": 950,
+     "kind": "projection",
+     "src": [
+      "iea_ai26"
+     ]
+    },
+    {
+     "year": 2035,
+     "twh": 1200,
+     "kind": "projection",
+     "src": [
+      "iea_ai25"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "text": "IEA: data centre electricity use roughly doubles from 485 TWh (2025) to about 950 TWh (2030), around 3% of world demand; AI-focused use triples.",
+     "src": [
+      "iea_ai26"
+     ]
+    },
+    {
+     "text": "IEA Base Case: about 1,200 TWh by 2035.",
+     "src": [
+      "iea_ai25"
+     ]
+    }
+   ]
+  }
+ }
+}
