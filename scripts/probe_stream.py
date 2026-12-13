@@ -9,8 +9,12 @@ def sound_check(url, secs=25):
     the audio as Media3 does) and the plain way, and let ffmpeg say how many damaged frames each has, plus the loudest
     peak (a stream mastered right up to 0 dB clips as soon as anything boosts it). Added 13 Dec 2026 (Janvani crackles)."""
     import shutil, subprocess, time, tempfile, os
-    if not shutil.which("ffmpeg"):
-        print("  sound check: ffmpeg not installed"); return
+    ff = shutil.which("ffmpeg")
+    if not ff:
+        try:
+            import imageio_ffmpeg; ff = imageio_ffmpeg.get_ffmpeg_exe()
+        except Exception:
+            print("  sound check: ffmpeg not installed"); return
     tmp = tempfile.mkdtemp()
     def grab(icy):
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 RadioVelvet-probe", **({"Icy-MetaData": "1"} if icy else {})})
@@ -34,9 +38,9 @@ def sound_check(url, secs=25):
         except Exception as e:
             print(f"  sound check ({'with' if icy else 'without'} titles): could not record: {e}"); continue
         f = os.path.join(tmp, f"a{int(icy)}.bin"); open(f, "wb").write(data)
-        err = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-f", "null", "-"], capture_output=True, text=True).stderr
+        err = subprocess.run([ff, "-v", "error", "-i", f, "-f", "null", "-"], capture_output=True, text=True).stderr
         lines = [l for l in err.splitlines() if l.strip()]
-        vol = subprocess.run(["ffmpeg", "-hide_banner", "-i", f, "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
+        vol = subprocess.run([ff, "-hide_banner", "-i", f, "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
         mx = re.search(r"max_volume: (-?[\d.]+) dB", vol); mean = re.search(r"mean_volume: (-?[\d.]+) dB", vol)
         fmt = re.search(r"Audio: ([^\n]+)", vol)
         print(f"  sound check ({'with' if icy else 'without'} titles, metaint {mi}): {len(data)//1024} KB, "

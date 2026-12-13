@@ -12,4 +12,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: pip install -q imageio-ffmpeg || true
       - run: python3 scripts/probe_stream.py ${{ inputs.urls }}
