@@ -851,7 +851,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.mellowbangla.com/stream"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      192
+    ]
   },
   {
     "id": "rangeela-radio",
@@ -1338,7 +1341,8 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio083/playlist.m3u8"
     ],
     "added": "2026-11-03",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "aural-radio",
@@ -1947,7 +1951,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/cd626d48acead509/cd626d48acead509.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-chandigarh",
@@ -2127,8 +2132,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c27e3dffec59b473/c27e3dffec59b473.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "vividh-bharati-jamshedpur",
@@ -2539,4 +2543,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

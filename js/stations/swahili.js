@@ -382,7 +382,7 @@ window.STATIONS = [
     "added": "2026-10-27",
     "br": [
       96,
-      0
+      64
     ]
   },
   {
@@ -490,7 +490,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      128
+      32
     ]
   },
   {
@@ -501,7 +501,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/zedt9fv1w0hvv"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "baba-fm-87-7",
@@ -823,7 +825,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/449xd1stlsqtv"
     ],
     "added": "2026-12-07",
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "sdn-radio",
@@ -881,7 +885,9 @@ window.STATIONS = [
       "https://a12.asurahosting.com/listen/ukombozi_fm_geita/radio.mp3"
     ],
     "added": "2026-12-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "on-air-church-media",
@@ -1210,7 +1216,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/utrzcfw72hhvv"
     ],
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "br": [
+      128
+    ]
   },
   {
     "id": "livecity-radio-ke",
@@ -1219,7 +1228,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/eby0qz48508uv"
     ],
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "br": [
+      128
+    ]
   },
   {
     "id": "xfm-kenya",
@@ -1228,7 +1240,37 @@ window.STATIONS = [
     "streams": [
       "https://xfm-atunwadigital.streamguys1.com/xfm"
     ],
+    "added": "2026-12-13",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "560-power-country",
+    "name": "560 Power Country",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/181zrps10a0uv"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "id": "mixx-radio",
+    "name": "Mixx Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/ewm8r1at3a0uv"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "id": "charisma-fm",
+    "name": "Charisma FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/izjrq7cssrtuv"
+    ],
     "added": "2026-12-13"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

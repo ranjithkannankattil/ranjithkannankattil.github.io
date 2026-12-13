@@ -415,7 +415,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -682,7 +682,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -729,9 +729,7 @@ window.STATIONS = [
       "https://icecast.ithost.it/retesport.ogg"
     ],
     "added": "2026-10-27",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "radio-kiss-kiss-hits",
@@ -801,9 +799,7 @@ window.STATIONS = [
       "https://icecast.ithost.it/radiosei.ogg"
     ],
     "added": "2026-10-28",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "globo-vintage",
@@ -907,7 +903,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      132
+      128
     ]
   },
   {
@@ -919,7 +915,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      130
+      129
     ]
   },
   {
@@ -1736,7 +1732,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      66
+      67
     ]
   },
   {
@@ -1764,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

@@ -66,7 +66,9 @@ window.STATIONS = [
     "streams": [
       "https://live.radio.si/Toti"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "ars-tretji-program",
@@ -532,4 +534,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

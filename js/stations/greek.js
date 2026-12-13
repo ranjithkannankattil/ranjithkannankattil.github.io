@@ -406,7 +406,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiojar.com/kokkino-ath.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "kosmos-jazz",
@@ -1679,7 +1681,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      320
     ]
   },
   {
@@ -1714,7 +1716,9 @@ window.STATIONS = [
       "https://hroma1058thess.live24.gr/hroma1058thess"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rythmos-fm",
@@ -1753,4 +1757,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

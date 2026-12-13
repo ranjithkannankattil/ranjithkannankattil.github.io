@@ -230,9 +230,13 @@ window.STATIONS = [
     "name": "COPE Cartagena",
     "category": "devotional",
     "streams": [
+      "https://wecast01-o-cloud.flumotion.com/copesedes/cartagena.mp3",
       "https://wecast09-h-cloud.flumotion.com/copesedes/cartagena.mp3"
     ],
-    "offline": true
+    "br": [
+      96,
+      0
+    ]
   },
   {
     "id": "rne-r1-madrid",
@@ -1456,7 +1460,9 @@ window.STATIONS = [
       "https://salamanca-copesedes-rrcast.flumotion.com/copesedes/salamanca-low.mp3"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      56
+    ]
   },
   {
     "id": "esradio-granada",
@@ -1755,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

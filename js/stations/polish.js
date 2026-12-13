@@ -1696,9 +1696,7 @@ window.STATIONS = [
       "https://streaming.radio.lublin.pl:8843/radiofreeeacp"
     ],
     "added": "2026-11-10",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "eska-odz",
@@ -1761,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

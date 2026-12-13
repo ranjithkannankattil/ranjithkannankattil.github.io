@@ -1684,7 +1684,10 @@ window.STATIONS = [
     "streams": [
       "https://comcast01-h-cloud.flumotion.com/ajcerdanyola/live.mp3"
     ],
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "br": [
+      170
+    ]
   },
   {
     "id": "colera-radio",
@@ -1693,7 +1696,10 @@ window.STATIONS = [
     "streams": [
       "https://servidor24-5.brlogic.com:7494/live"
     ],
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "br": [
+      128
+    ]
   },
   {
     "id": "constanti-radio",
@@ -1702,7 +1708,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.enacast.com/radioconstantiSD.mp3"
     ],
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

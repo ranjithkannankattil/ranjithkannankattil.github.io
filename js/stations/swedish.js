@@ -279,7 +279,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.radio943.se/stream"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "p4-kalmar",
@@ -399,7 +401,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      128
+      32
     ]
   },
   {
@@ -524,7 +526,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      102
+      114
     ]
   },
   {
@@ -686,7 +688,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      312
+      248
     ]
   },
   {
@@ -1178,7 +1180,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "br": [
-      184
+      110
     ]
   },
   {
@@ -1188,7 +1190,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s74d4d7992/listen"
     ],
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

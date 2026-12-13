@@ -218,7 +218,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4310
+      4040
     ]
   },
   {
@@ -231,7 +231,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2361
+      2143
     ]
   },
   {
@@ -427,7 +427,10 @@ window.STATIONS = [
     "streams": [
       "https://radyo.radyoimza.com:8012/stream"
     ],
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

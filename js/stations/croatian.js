@@ -331,6 +331,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://klfmorgborg.radioca.st/stream?type=http&nocache=1089"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -1458,7 +1461,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.icv.hr/8002/stream"
     ],
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-nasice",
@@ -1467,7 +1473,10 @@ window.STATIONS = [
     "streams": [
       "https://s8.iqstreaming.com:8038/stream"
     ],
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "br": [
+      56
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

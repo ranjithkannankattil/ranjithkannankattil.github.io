@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "badrock-hard-heavy",
@@ -179,7 +177,7 @@ window.STATIONS = [
       "https://lb-hls.cdn.bg/2032/fls/Kardzhali.stream/playlist.m3u8"
     ],
     "br": [
-      70
+      71
     ]
   },
   {
@@ -297,9 +295,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.vidinlan.com/mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -956,7 +951,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -1196,7 +1191,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -1377,4 +1372,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

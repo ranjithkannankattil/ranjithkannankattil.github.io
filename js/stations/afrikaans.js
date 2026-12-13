@@ -228,7 +228,9 @@ window.STATIONS = [
       "https://superagent-269bfe30.base44.app/functions/kaleidoscopeRadio?go=stream"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-overberg-2",
@@ -331,7 +333,9 @@ window.STATIONS = [
       "https://zas3.ndx.co.za:8056/stream"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "good-news-community",
@@ -459,9 +463,7 @@ window.STATIONS = [
       "https://zas3.ndx.co.za:8016/stream"
     ],
     "added": "2026-12-04",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "bay-fm",
@@ -548,4 +550,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

@@ -119,7 +119,9 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-70-80-90"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-tev-lv",
@@ -732,4 +734,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

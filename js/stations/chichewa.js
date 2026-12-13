@@ -8,9 +8,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://ice31.securenetsystems.net/TIMESFM"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -53,7 +50,6 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/angoni/radio.mp3"
     ],
-    "offline": true,
     "hidden": true
   },
   {
@@ -73,9 +69,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live.netradio.pro/listen/jojofm/radio.mp3"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -85,7 +78,9 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/umunthu"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "mphate-community-radio",
@@ -93,9 +88,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live.netradio.pro/listen/mphate/radio.mp3"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -115,9 +107,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live.netradio.pro/listen/lingfm/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -136,9 +125,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live.netradio.pro/listen/choicemw/radio.mp3"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -232,7 +218,9 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/vol"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "kasupe-radio",
@@ -274,9 +262,7 @@ window.STATIONS = [
     "streams": [
       "https://s7.myradiostream.com:60218/;;"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "moyo-fm",
@@ -317,9 +303,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live.netradio.pro/listen/chanco/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -350,9 +333,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live.netradio.pro/listen/mtcr/radio.mp3"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -384,9 +364,7 @@ window.STATIONS = [
     "streams": [
       "https://lbsradio-dexterity.radioca.st/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "marweltan-radio59",
@@ -407,10 +385,7 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/dzimw/radio.mp3"
     ],
-    "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "adventist-north-malawi-radio-anmr",
@@ -468,7 +443,9 @@ window.STATIONS = [
       "https://radioalinafe.live/stream"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "love-fm",
@@ -543,4 +520,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

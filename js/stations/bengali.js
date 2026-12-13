@@ -8,9 +8,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiofoorti.fm/api/stream"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -68,6 +65,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.mellowbangla.com/stream"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -399,4 +399,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

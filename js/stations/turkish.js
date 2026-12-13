@@ -30,7 +30,8 @@ window.STATIONS = [
     "streams": [
       "https://radyo.duhnet.tv/ak_dtvh_slowturk"
     ],
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "radyo-seymen",
@@ -303,7 +304,7 @@ window.STATIONS = [
       "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -435,7 +436,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      318
+      324
     ]
   },
   {
@@ -496,7 +497,8 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "power-dance",
@@ -602,7 +604,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1242,7 +1244,8 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "bestefm",
@@ -1332,7 +1335,8 @@ window.STATIONS = [
     "added": "2026-11-04",
     "br": [
       106
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "gonul-fm-97-3",
@@ -1341,10 +1345,7 @@ window.STATIONS = [
     "streams": [
       "https://sslyayin.netyayin.net/gonulfm/stream"
     ],
-    "added": "2026-11-04",
-    "br": [
-      96
-    ]
+    "added": "2026-11-04"
   },
   {
     "id": "bestefm-mix",
@@ -1745,4 +1746,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

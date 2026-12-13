@@ -960,7 +960,8 @@ window.STATIONS = [
       "https://eu8.fastcast4u.com/proxy/ailevdcu?mp=/;"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "aanmeega-sudar",
@@ -1066,9 +1067,7 @@ window.STATIONS = [
       "https://tamilmurasam.radioca.st/live"
     ],
     "added": "2026-10-31",
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "universal-health-radio",
@@ -1173,8 +1172,7 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f"
     ],
-    "added": "2026-11-01",
-    "offline": true
+    "added": "2026-11-01"
   },
   {
     "id": "kannadasan-radio",
@@ -1183,8 +1181,7 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/kavi?station=kaviyarasarradio"
     ],
-    "added": "2026-11-01",
-    "offline": true
+    "added": "2026-11-01"
   },
   {
     "id": "isaiyaruvi-fm",
@@ -1845,4 +1842,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

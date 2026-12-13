@@ -53,9 +53,7 @@ window.STATIONS = [
     "streams": [
       "https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8"
     ],
-    "br": [
-      138
-    ]
+    "offline": true
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -760,6 +758,33 @@ window.STATIONS = [
     "br": [
       320
     ]
+  },
+  {
+    "id": "radio-rock-metal",
+    "name": "Radio Rock Metal",
+    "category": "music",
+    "streams": [
+      "https://ext-stream-pl03.nm-elemental.nelonenmedia.fi/a/v1/manifest/3d6abdb5591f08900cb040536f41dd5f29b64e7b/ext-stream-pl03/5f01c140-d4e5-497b-a0ad-18b71ff4d83d/0.m3u8"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "id": "radio-rock-lite",
+    "name": "Radio Rock Lite",
+    "category": "music",
+    "streams": [
+      "https://ext-stream-pl02.nm-elemental.nelonenmedia.fi/HEI/index.m3u8"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "id": "radio-rock-classics",
+    "name": "Radio Rock Classics",
+    "category": "music",
+    "streams": [
+      "https://ext-stream-pl01.nm-elemental.nelonenmedia.fi/HEC/index.m3u8"
+    ],
+    "added": "2026-12-13"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

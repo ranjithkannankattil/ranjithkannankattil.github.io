@@ -438,7 +438,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1338
+      1309
     ]
   },
   {
@@ -450,7 +450,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1417
+      1437
     ]
   },
   {
@@ -1272,4 +1272,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

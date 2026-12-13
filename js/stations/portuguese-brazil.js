@@ -922,10 +922,7 @@ window.STATIONS = [
     "streams": [
       "https://radios.poolwebwork.com.br/8010/stream"
     ],
-    "added": "2026-10-28",
-    "br": [
-      192
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "elektra-radio",
@@ -1766,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

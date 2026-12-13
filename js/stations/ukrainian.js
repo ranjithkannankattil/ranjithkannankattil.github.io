@@ -907,7 +907,10 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/wau320"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      320
+    ]
   },
   {
     "id": "the-west-pole-radio",
@@ -1577,7 +1580,9 @@ window.STATIONS = [
       "https://azurahosting.xtvmedia.pp.ua/listen/dogfm/DogFM.mp3"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "1000-hits-spain",
@@ -1774,4 +1779,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";

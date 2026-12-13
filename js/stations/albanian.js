@@ -447,7 +447,9 @@ window.STATIONS = [
       "https://stream.glamradio.fm:8443/glamradio"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-shqip-folklor",
@@ -874,4 +876,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T05:57Z";
+window.STATIONS_CHECKED = "2026-12-13T14:30Z";
