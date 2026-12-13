@@ -1486,8 +1486,7 @@ window.STATIONS = [
     "added": "2026-11-14",
     "br": [
       691
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "kairaly-tv",
@@ -1556,4 +1555,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T02:55Z";

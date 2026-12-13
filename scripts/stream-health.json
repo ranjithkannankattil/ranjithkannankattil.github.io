@@ -174,7 +174,6 @@
     "malay:myfriends-station": 66,
     "malay:sandakan-fm": 2,
     "malayalam:greenradio": 108,
-    "malayalam:kairali-news": 2,
     "malayalam:keralafm": 108,
     "malayalam:mazhavilfm": 108,
     "malayalam:menorahradio": 108,
@@ -1457,11 +1456,6 @@
   "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwNjI1NDMsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIzYTgwNGFmOC1kMjk4LTRiZWYtYTJkNi01MTA1N2E1Yjg5MmIiLCJpYXQiOjE3OTcwMTkzNDN9.Dre47jYCqWMiK---KV3Jap9qIemuSnKQOZKOIZA6yTM": {
     "fails": 1,
     "last_reason": "playlist HTTP 403",
-    "since": "2026-12-12"
-  },
-  "https://cdn.pishow.tv/ott/live/1469/master.m3u8": {
-    "fails": 2,
-    "last_reason": "segment HTTP 404, 555 bytes",
     "since": "2026-12-12"
   },
   "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8": {
