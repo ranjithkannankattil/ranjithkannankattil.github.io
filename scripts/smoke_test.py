@@ -83,21 +83,36 @@ sh("adb shell settings put system accelerometer_rotation 0; adb shell settings p
 sh(f"adb shell am start -W -n {PKG}/com.ranjithkb.radionative.MainActivity", check=True)
 time.sleep(8)
 
-# the one-time welcome: since 2.11 an English phone starts with no language ticked, so tap Malayalam before its Next
-for label in ("next", "malayalam", "next", "next", "start listening"):
-    for _ in range(10):
-        hit = [b for t, d, b in nodes() if t.lower() == label]
-        if hit:
-            tap(hit[0]); time.sleep(3); break
-        time.sleep(1)
+# the one-time welcome (it can appear a little after Home, once the language list has loaded) and any note on top:
+# act on whatever is showing until Home stays clear of them for a while
+def texts(ns):
+    return {t.lower() for t, d, b in ns}
 
-# the first-launch tour ("No thanks") and any in-app note from the site, e.g. the daily music poster ("Not now")
-for _ in range(6):
-    ns = nodes()
-    skip = [b for t, d, b in ns if t.lower() in ("no thanks", "skip", "not now", "later", "close")]
-    if not skip:
-        break
-    tap(skip[0]); time.sleep(2)
+def tap_text(ns, label):
+    hit = [b for t, d, b in ns if t.lower() == label]
+    if hit:
+        tap(hit[-1]); time.sleep(2)
+    return bool(hit)
+
+end, clear_since, seen = time.time() + 120, None, False
+while time.time() < end:
+    ns = nodes(); tx = texts(ns)
+    if "choose your language" in tx:                          # step 0: the app's language (English is fine)
+        seen = True; clear_since = None; tap_text(ns, "next"); continue
+    if "tap at least one language" in tx:                     # step 1: tick Malayalam first
+        seen = True; clear_since = None; tap_text(ns, "malayalam"); continue
+    if "start listening" in tx:
+        seen = True; clear_since = None; tap_text(ns, "start listening"); continue
+    if any(x in tx for x in ("which languages do you listen in?", "simple", "full")) and "next" in tx:
+        seen = True; clear_since = None; tap_text(ns, "next"); continue
+    if any(tap_text(ns, x) for x in ("not now", "no thanks", "skip")):
+        clear_since = None; continue
+    if "home" in tx and "stations" in tx:
+        clear_since = clear_since or time.time()
+        if time.time() - clear_since > (6 if seen else 20):
+            break
+    time.sleep(2)
+screen("after welcome")
 
 # the station list (Malayalam by default) must fill in: a row has a heart "Add … to favourites"
 heart = []
@@ -105,7 +120,6 @@ def has_rows():
     global heart
     heart = [b for t, d, b in nodes() if re.match(r"(Add|Remove) .+ (to|from) favourites", d)]
     return bool(heart)
-screen("after welcome")
 # the app opens on Home; the full list with hearts is on Stations
 if not has_rows():
     for _ in range(5):
