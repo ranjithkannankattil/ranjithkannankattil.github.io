@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
-      APP_VERSION: "2.10.4"
+      APP_VERSION: "2.11.0"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -49,6 +49,12 @@ jobs:
             echo "Version ${APP_VERSION} · released $(TZ=Europe/Rome date '+%-d %b %Y, %H:%M %Z')"
             echo
             echo "What's new:"
+            echo "- Listen in up to 7 languages, with Mine and All on Home"
+            echo "- In the car: the player sits beside your lists, and the radio stops when the car is off"
+            echo "- Dedicate: send the song that's playing to someone on WhatsApp"
+            echo "- Android TV keeps your place in the list and has sound presets"
+            echo "- Fixed a crash, mood tags not saving, and pasted station links"
+            echo "- Follow Radio Velvet on WhatsApp from the You tab"
             echo "- Simple mode: big buttons and letters, just your stations"
             echo "- Pick your language and your radio's look when you open the app"
             echo "- Android TV: Favourites, Settings and Info, smoother remote"
