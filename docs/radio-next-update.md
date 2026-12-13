@@ -493,3 +493,13 @@ Plays fine on his TV; "clear, good quality", simple and uncomplicated. Three ask
 - **Equaliser on TV.** TVs feed home theatres (5.1, his 12-inch subwoofer), so presets such as Normal, Pop, Classical,
   Bass boost would help; a simple preset menu is enough, sliders not needed. Plan: Android's Equalizer presets on the
   player's audio session (the phone already has bass/mid/treble on the era knobs), shown in TV Settings and on the player.
+
+## Station icons (his ask, 13 Dec 2026, for the next version after 2.11)
+- **Logos fill the whole tile.** Today a logo sits small inside a white rounded box inside the tile (Home, Recently
+  played, Favourites as tiles). Make it cover the tile edge to edge (crop to fill, rounded corners), with the letter
+  tile only when a station has no logo.
+- **Monochrome (themed) icons**, like Android's themed app icons: each logo drawn in one colour from the chosen colour
+  theme (light and dark), on the theme's tile colour, so the whole screen looks calm and matched.
+- **Choice in Settings → Station icons: Original colours · Theme colour (monochrome).** Original stays the default.
+  Same choice on the TV and in Simple mode; the car (Android Auto) keeps original colours.
+- Mock-ups first (Home, Favourites tiles, mini player, in light and dark, two or three colour themes), then build.
