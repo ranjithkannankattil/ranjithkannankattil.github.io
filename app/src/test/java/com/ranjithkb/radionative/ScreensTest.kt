@@ -769,6 +769,23 @@ class ScreensTest {
         if (playing) MiniPlayer(now(true), null, true, {}, {}, CastUi(false, false), {}, {}) {}
         BottomNav(HOME, 12) {}
     }
+    // station icons (his choices A and B, 13 Dec 2026): logos fill the tile; optional one theme colour
+    private fun fakeLogos(): List<String> {
+        val cols = listOf(0xFFD7261E to 0xFFFFD400, 0xFFF29A1F to 0xFF7A2E0E, 0xFF0B3D91 to 0xFF3EC1F3, 0xFFE8F5E1 to 0xFF2E8B3E,
+            0xFF5B1A8E to 0xFFE0B3FF, 0xFF111111 to 0xFFFF2D55)
+        return homeSts.mapIndexed { i, st ->
+            val (bg, fg) = cols[i % cols.size]
+            val b = android.graphics.Bitmap.createBitmap(120, 120, android.graphics.Bitmap.Config.ARGB_8888)
+            val c = android.graphics.Canvas(b); c.drawColor(bg.toInt())
+            c.drawCircle(60f, 52f, 30f, android.graphics.Paint().apply { color = fg.toInt(); isAntiAlias = true })
+            c.drawRect(14f, 92f, 106f, 104f, android.graphics.Paint().apply { color = fg.toInt() })
+            RowLogos.put(st.key, b.asImageBitmap()); st.key
+        }
+    }
+    @Test fun icons01_home_logos_fill() { val k = fakeLogos(); try { Theme.icons = "original"; shot("icons01-home-fill", false) { homeWith(false) } } finally { k.forEach { RowLogos.drop(it) } } }
+    @Test fun icons02_home_theme_light() { val k = fakeLogos(); try { Theme.icons = "theme"; shot("icons02-home-theme", false) { homeWith(false) } } finally { Theme.icons = "original"; k.forEach { RowLogos.drop(it) } } }
+    @Test fun icons03_home_theme_dark() { val k = fakeLogos(); try { Theme.icons = "theme"; shot("icons03-home-theme-dark", true) { homeWith(false) } } finally { Theme.icons = "original"; k.forEach { RowLogos.drop(it) } } }
+    @Test fun icons04_settings() { shot("icons04-settings", false) { SettingsScreen({}) {} }; rule.onNodeWithText("Station icons").assertExists() }
     @Test fun r17_continue_listening_only_when_nothing_plays() {
         shot("r17-home-stopped", false) { homeWith(false) }
         rule.onNodeWithText("CONTINUE LISTENING", ignoreCase = true).assertExists()

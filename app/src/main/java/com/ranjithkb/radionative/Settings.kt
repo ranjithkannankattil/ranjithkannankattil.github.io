@@ -93,6 +93,7 @@ object Theme {
     var simple by mutableStateOf(false)          // 2.10.2: Simple mode (big buttons, just your stations), for older listeners
     var look by mutableStateOf("std")            // the big player: std (today's) or a radio from Eras.LIST
     var lookColours by mutableStateOf("original") // original (the radio's own materials) · theme (the colour theme)
+    var icons by mutableStateOf("original")       // station logos: original colours · theme (one colour from the theme), his ask 13 Dec 2026
     /** True while the big player is on screen (it covers everything else). */
     var playerOpen by mutableStateOf(false)
     /** The colours on screen: the theme's, or, while the big player shows an original radio, that radio's page. */
@@ -119,12 +120,13 @@ object Theme {
         simple = p.getBoolean("simple", false)
         look = p.getString("look", "std")!!.let { if (it in Eras.IDS) it else "std" }
         lookColours = p.getString("lookColours", "original")!!.let { if (it in listOf("original", "theme")) it else "original" }
+        icons = p.getString("icons", "original")!!.let { if (it in listOf("original", "theme")) it else "original" }
     }
     fun save(ctx: Context) {
         prefs(ctx).edit().putString("theme", themeId).putString("mode", mode).putInt("text", text).putString("font", font)
             .putInt("spacing", spacing).putString("viz", viz).putBoolean("resume", resume).putBoolean("autoPlay", autoPlay)
             .putBoolean("favTiles", favTiles).putBoolean("simple", simple)
-            .putString("look", look).putString("lookColours", lookColours).apply()
+            .putString("look", look).putString("lookColours", lookColours).putString("icons", icons).apply()
     }
 }
 

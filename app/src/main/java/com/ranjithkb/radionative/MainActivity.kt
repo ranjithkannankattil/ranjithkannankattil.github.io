@@ -679,7 +679,7 @@ fun FavTiles(list: List<Station>, now: NowState, langOf: (Station) -> String, on
                 .semantics(mergeDescendants = true) { contentDescription = s.name + ", " + langOf(s) + (if (on) ", " + t("Now playing") else "") }) {
                 Column(Modifier.fillMaxWidth().padding(10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     Spacer(Modifier.height(6.dp))
-                    Tile(s.name, on, 48)
+                    if (on) Tile(s.name, on, 64) else StationLogo(s.key, 64, s.name, gap = false, corner = 12)
                     Spacer(Modifier.height(8.dp))
                     // every name gets room for two lines, so all tiles are the same height at any text size
                     Text(s.name, fontWeight = FontWeight.SemiBold, fontSize = 14.sp, lineHeight = 17.sp, minLines = 2, maxLines = 2,

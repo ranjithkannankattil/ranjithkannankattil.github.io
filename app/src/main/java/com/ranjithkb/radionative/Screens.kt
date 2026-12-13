@@ -221,6 +221,9 @@ fun SettingsScreen(close: () -> Unit, scroll: androidx.compose.foundation.Scroll
             RowLine()
             PickItem(t("Row size"), listOf(t("Compact"), t("Comfortable"), t("Expanded")), Theme.spacing,
                 icon = Icons.Outlined.ViewAgenda) { Theme.spacing = it; save() }
+            RowLine()
+            PickItem(t("Station icons"), listOf(t("Original colours"), t("Theme colour")), if (Theme.icons == "theme") 1 else 0,
+                icon = Icons.Outlined.Palette) { Theme.icons = if (it == 1) "theme" else "original"; save() }
         }
         Group(t("Favourites")) {
             PickItem(t("Show favourites as"), listOf(t("List"), t("Tiles")), if (Theme.favTiles) 1 else 0,
@@ -937,7 +940,7 @@ fun RecentStrip(items: List<Recent.Item>, nowKey: String?, onPlay: (Recent.Item)
                 Column(Modifier.width(96.dp).clickable(onClickLabel = "Play ${it0.station.name}") { onPlay(it0) }) {
                     Box(Modifier.size(96.dp).background(Paper2).border(if (on) 1.dp else 0.dp, if (on) GoldC else Color.Transparent),
                         contentAlignment = Alignment.Center) {
-                        Box(Modifier.padding(start = 12.dp)) { StationLogo(it0.station.key, 72, it0.station.name) }      // the station's own logo, as on Home (2.11)
+                        StationLogo(it0.station.key, 96, it0.station.name, gap = false, corner = 0)      // the logo fills the tile (13 Dec 2026)
                     }
                     Text(it0.station.name, fontSize = 13.sp, color = Title, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 6.dp))
                     Text(if (on) "Now" else Recent.whenLabel(it0.at), fontSize = 11.sp, color = Soft, maxLines = 1)

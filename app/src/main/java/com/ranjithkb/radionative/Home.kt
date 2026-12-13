@@ -483,7 +483,7 @@ private fun Tile(s: Station, sub: String, rank: Int = 0, live: Boolean = false, 
         verticalArrangement = Arrangement.spacedBy(6.dp)) {
         Box {
             Box(Modifier.size(116.dp).clip(RoundedCornerShape(18.dp)).background(CardBg), contentAlignment = Alignment.Center) {
-                Box(Modifier.padding(start = 12.dp)) { StationLogo(s.key, 84, s.name) } }
+                StationLogo(s.key, 116, s.name, gap = false, corner = 18) }      // the logo fills the tile (his choice A, 13 Dec 2026)
             if (rank > 0) Text("$rank", Modifier.padding(8.dp).clip(RoundedCornerShape(10.dp)).background(Title).padding(horizontal = 8.dp, vertical = 2.dp),
                 color = Paper, fontSize = 12.sp)
         }

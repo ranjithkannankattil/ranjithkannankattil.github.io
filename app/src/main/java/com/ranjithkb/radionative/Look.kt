@@ -42,6 +42,7 @@ import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.semantics.CustomAccessibilityAction
@@ -265,6 +266,9 @@ object NowControl { var toggle: () -> Unit = {} }
 /** Station logos for the rows: the list from the website, pictures kept in memory and on the phone. */
 object RowLogos {
     private val mem = android.util.LruCache<String, androidx.compose.ui.graphics.ImageBitmap>(160)
+    /** Each logo's edge colour, so a logo that doesn't cover its whole picture still fills the tile edge to edge. */
+    private val edge = android.util.LruCache<String, Int>(400)
+    fun edgeColour(key: String): Int? = edge.get(key)
     private val none = java.util.Collections.synchronizedSet(HashSet<String>())
     fun cached(key: String) = mem.get(key)
     internal fun put(key: String, b: androidx.compose.ui.graphics.ImageBitmap) { mem.put(key, b) }   // tests
@@ -279,8 +283,36 @@ object RowLogos {
                 if (!f.exists()) java.net.URL(url).openStream().use { inp -> f.outputStream().use { inp.copyTo(it) } }
                 android.graphics.BitmapFactory.decodeFile(f.path, android.graphics.BitmapFactory.Options().apply { inSampleSize = 2 })
             } catch (e: Exception) { null }
+            bmp?.let { b -> edge.put(key, edgeOf(b)) }
             bmp?.asImageBitmap()?.also { mem.put(key, it) } ?: run { none += key; null }
         }
+}
+
+/** The colour around a logo: the most common of its four corners (transparent corners count as white). Pure-ish. */
+internal fun edgeOf(b: android.graphics.Bitmap): Int {
+    if (b.width < 4 || b.height < 4) return android.graphics.Color.WHITE
+    val m = 1
+    val px = listOf(b.getPixel(m, m), b.getPixel(b.width - 1 - m, m), b.getPixel(m, b.height - 1 - m), b.getPixel(b.width - 1 - m, b.height - 1 - m))
+        .map { if (android.graphics.Color.alpha(it) < 128) android.graphics.Color.WHITE else (it or 0xFF000000.toInt()) }
+    return px.groupingBy { it }.eachCount().maxByOrNull { it.value }!!.key
+}
+
+/**
+ * Station icons in one colour from the theme (his choice B, 13 Dec 2026): each logo's lightness mapped between the
+ * theme's deep accent and its soft accent, like Android's themed app icons. Pure (colours in, matrix out).
+ */
+internal fun themedMatrix(lo: Color, hi: Color): androidx.compose.ui.graphics.ColorMatrix {
+    val w = floatArrayOf(0.299f, 0.587f, 0.114f)
+    fun row(a: Float, b: Float) = floatArrayOf(w[0] * (b - a), w[1] * (b - a), w[2] * (b - a), 0f, a * 255f)
+    return androidx.compose.ui.graphics.ColorMatrix(row(lo.red, hi.red) + row(lo.green, hi.green) + row(lo.blue, hi.blue) +
+        floatArrayOf(0f, 0f, 0f, 1f, 0f))
+}
+
+/** The theme's two ends for themed icons: the darker and the lighter of Accent and AccentSoft. */
+@Composable
+internal fun themedEnds(): Pair<Color, Color> {
+    val a = Accent; val b = AccentSoft
+    return if (a.luminance() < b.luminance()) a to b else b to a
 }
 
 /**
@@ -288,7 +320,7 @@ object RowLogos {
  * ("Radio Mango" → RM; he chose this, 27 Nov 2026). The space is kept while the logo loads, so names don't jump.
  */
 @Composable
-fun StationLogo(key: String, size: Int, name: String = "") {
+fun StationLogo(key: String, size: Int, name: String = "", gap: Boolean = true, corner: Int = 10) {
     val ctx = androidx.compose.ui.platform.LocalContext.current
     // null = still looking; then the logo, or "none"
     // A tile can be handed a new station (Home after changing language): always start again from that station's own
@@ -297,11 +329,21 @@ fun StationLogo(key: String, size: Int, name: String = "") {
         value = RowLogos.cached(key)
         if (value == null) value = RowLogos.load(ctx, key) ?: "none"
     }
-    Box(Modifier.padding(end = 12.dp).size(size.dp).clip(RoundedCornerShape(10.dp))
-        .background(if (state is androidx.compose.ui.graphics.ImageBitmap) Color.White else AccentSoft), contentAlignment = Alignment.Center) {
+    // the logo fills its tile edge to edge (his choice A, 13 Dec 2026): no white box around it; the space a logo doesn't
+    // cover takes the logo's own edge colour, so wide logos keep all their lettering. Themed: one colour from the theme (B).
+    val themed = Theme.icons == "theme"
+    val (lo, hi) = themedEnds()
+    val matrix = remember(themed, lo, hi) { if (themed) themedMatrix(lo, hi) else null }
+    val logoBg = (state as? androidx.compose.ui.graphics.ImageBitmap)?.let {
+        val c = Color(RowLogos.edgeColour(key) ?: android.graphics.Color.WHITE)
+        if (themed) { val l = 0.299f * c.red + 0.587f * c.green + 0.114f * c.blue; androidx.compose.ui.graphics.lerp(lo, hi, l) } else c
+    }
+    Box(Modifier.then(if (gap) Modifier.padding(end = 12.dp) else Modifier).size(size.dp).clip(RoundedCornerShape(corner.dp))
+        .background(logoBg ?: AccentSoft), contentAlignment = Alignment.Center) {
         when (val v = state) {
             is androidx.compose.ui.graphics.ImageBitmap ->
-                androidx.compose.foundation.Image(v, null, Modifier.fillMaxSize().padding(3.dp), contentScale = androidx.compose.ui.layout.ContentScale.Fit)
+                androidx.compose.foundation.Image(v, null, Modifier.fillMaxSize(), contentScale = androidx.compose.ui.layout.ContentScale.Fit,
+                    colorFilter = matrix?.let { androidx.compose.ui.graphics.ColorFilter.colorMatrix(it) })
             "none" -> if (name.isNotBlank()) Text(CarArt.letters(name), fontSize = (size * 0.36f).sp, color = AccentText,
                 fontWeight = FontWeight.Medium, letterSpacing = 0.5.sp, maxLines = 1)
             else -> {}
