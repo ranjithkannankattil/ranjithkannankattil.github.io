@@ -1113,7 +1113,9 @@ window.STATIONS = [
       "https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-misiek",
@@ -1600,9 +1602,7 @@ window.STATIONS = [
       "https://s3.slotex.pl:7132/;"
     ],
     "added": "2026-11-09",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rmf-maxx-wocawek",
@@ -1761,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

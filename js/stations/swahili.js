@@ -239,9 +239,7 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -378,11 +376,13 @@ window.STATIONS = [
     "name": "Radio Jambo",
     "category": "news",
     "streams": [
+      "https://cast3.asurahosting.com/proxy/jambocom/stream",
       "https://radiojambo-atunwadigital.streamguys1.com/radiojambo"
     ],
     "added": "2026-10-27",
     "br": [
-      64
+      96,
+      0
     ]
   },
   {
@@ -501,9 +501,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/zedt9fv1w0hvv"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "baba-fm-87-7",
@@ -825,9 +823,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/449xd1stlsqtv"
     ],
     "added": "2026-12-07",
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "sdn-radio",
@@ -885,9 +881,7 @@ window.STATIONS = [
       "https://a12.asurahosting.com/listen/ukombozi_fm_geita/radio.mp3"
     ],
     "added": "2026-12-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "on-air-church-media",
@@ -1087,9 +1081,7 @@ window.STATIONS = [
       "https://s28.myradiostream.com/29338/listen.mp3"
     ],
     "added": "2026-12-11",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "93-3-kfm",
@@ -1182,7 +1174,10 @@ window.STATIONS = [
     "streams": [
       "https://edge.mixlr.com/channel/ofrkn"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      128
+    ]
   },
   {
     "id": "mwananchi-radio-maua",
@@ -1191,7 +1186,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/uhsiqpfczaquv"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      128
+    ]
   },
   {
     "id": "galaxy-fm",
@@ -1200,7 +1198,37 @@ window.STATIONS = [
     "streams": [
       "https://galaxyfm-atunwadigital.streamguys1.com/galaxyfm"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "heaven-fm-radio",
+    "name": "Heaven FM Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/utrzcfw72hhvv"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "id": "livecity-radio-ke",
+    "name": "LIVECITY RADIO Ke",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/eby0qz48508uv"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "id": "xfm-kenya",
+    "name": "XFM Kenya",
+    "category": "music",
+    "streams": [
+      "https://xfm-atunwadigital.streamguys1.com/xfm"
+    ],
+    "added": "2026-12-13"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

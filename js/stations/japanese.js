@@ -438,7 +438,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      2230
+      1338
     ]
   },
   {
@@ -450,7 +450,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1411
+      1417
     ]
   },
   {
@@ -663,7 +663,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -767,7 +767,9 @@ window.STATIONS = [
       "https://kawaii-music.stream.laut.fm/kawaii-music"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "gensokyo-radio",
@@ -1270,4 +1272,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

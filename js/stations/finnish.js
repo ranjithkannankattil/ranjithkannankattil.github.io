@@ -756,7 +756,10 @@ window.STATIONS = [
     "streams": [
       "https://live.radio316.fi/listen/radio316/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      320
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

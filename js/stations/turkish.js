@@ -30,7 +30,6 @@ window.STATIONS = [
     "streams": [
       "https://radyo.duhnet.tv/ak_dtvh_slowturk"
     ],
-    "offline": true,
     "hidden": true
   },
   {
@@ -304,7 +303,7 @@ window.STATIONS = [
       "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -373,7 +372,8 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "dinamo-fm-locodyno",
@@ -435,7 +435,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      332
+      318
     ]
   },
   {
@@ -567,7 +567,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -602,7 +602,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1745,4 +1745,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

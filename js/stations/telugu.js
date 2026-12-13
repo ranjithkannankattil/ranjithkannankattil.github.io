@@ -49,6 +49,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -141,9 +144,7 @@ window.STATIONS = [
       "https://stream.aiir.com/dbv0rxpwp6ytv"
     ],
     "added": "2026-10-22",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "akashvani-markapur",
@@ -170,8 +171,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8bc9175bb717c13b/8bc9175bb717c13b.m3u8"
     ],
-    "added": "2026-10-28",
-    "offline": true
+    "added": "2026-10-28"
   },
   {
     "id": "voice-of-truth-radio-telugu",
@@ -252,7 +252,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/26ec521ec4f7c684/26ec521ec4f7c684.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-kurnool",
@@ -273,4 +274,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

@@ -17,7 +17,11 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio008/hlspbaudio008_Auto.m3u8"
     ],
-    "hidden": true
+    "hidden": true,
+    "br": [
+      32
+    ],
+    "offline": true
   },
   {
     "id": "radio-4-public-health-marathi",
@@ -108,7 +112,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      94
+      93
     ]
   },
   {
@@ -208,7 +212,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/464360d5ed44082b/464360d5ed44082b.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-tawang-arunachal",
@@ -217,7 +222,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/0ab7e5a9701ec9e2/0ab7e5a9701ec9e2.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-tezu-arunachal",
@@ -334,7 +340,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/0b169b8c30f2f151/0b169b8c30f2f151.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-bhuj-gujarati",
@@ -397,8 +404,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/283b994f330d1e21/283b994f330d1e21.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-leh-ladakh",
@@ -596,8 +602,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/b8a30c8945577840/b8a30c8945577840.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-churachandpur-manipur",
@@ -606,7 +611,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/1b5f328e785c8cf2/1b5f328e785c8cf2.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-imphal-sangai-manipur",
@@ -759,4 +765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

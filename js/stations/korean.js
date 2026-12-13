@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      139
+      132
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      150
+      153
     ]
   },
   {
@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "replay-news",
@@ -176,7 +174,9 @@ window.STATIONS = [
     "streams": [
       "https://juka-kpop.stream.laut.fm/juka-kpop?t302=2021-04-01_09-03-35&uuid=6aa06ca0-9a01-407d-91af-155d24c5c405"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "voice-of-chongro",
@@ -351,7 +351,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1143
+      1152
     ]
   },
   {
@@ -364,7 +364,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1305
+      1251
     ]
   },
   {
@@ -389,7 +389,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      98
+      97
     ]
   },
   {
@@ -414,7 +414,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1150
+      1141
     ]
   },
   {
@@ -427,9 +427,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4432
-    ],
-    "offline": true
+      4437
+    ]
   },
   {
     "id": "96-kool-fm",
@@ -500,7 +499,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      614
+      615
     ]
   },
   {
@@ -522,8 +521,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "gugakfm",
@@ -575,7 +573,8 @@ window.STATIONS = [
     "streams": [
       "https://2radio-ad.gscdn.kbs.co.kr/2radio_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ycmFkaW8tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMzI5MzR9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Owr90L0sJl3I8~TKaWlaL0LHsmfNwsemhF5Gam4KaTVsVl93ZvK2xJ42ICEvbYLGTSAiorIZDO8hrgxGN7saON6wqCCCAq2pvqaAbKO702BilsvvLTCU9KMUJFpjCglJnDRXk03kCwj7Kv5URNHyyS9rpmnUBjD8wbgTcwsyDp3zBFYCwULffHIcYN5O9dH-pnaTjqXPGZdYYLBzY8kFxYipRRMH2LsZOSo6WQc6xvzQQ6Vt2HNY0Qsp6I1veeKy6hN8DCttqE050Kerhuj3aZTWQH810V7JM0VOyHYs4qXWzsc6N39iolDlE-pYfOnSvFhKYYsW7fX07gDDeXJXQg__"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "offline": true
   },
   {
     "id": "station-4",
@@ -620,7 +619,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1111
+      1145
     ]
   },
   {
@@ -633,7 +632,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1151
+      1148
     ]
   },
   {
@@ -655,7 +654,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1159
+      1147
     ]
   },
   {
@@ -816,7 +815,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2401
+      2215
     ]
   },
   {
@@ -890,4 +889,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

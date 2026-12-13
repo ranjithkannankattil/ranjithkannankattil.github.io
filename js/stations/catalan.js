@@ -1648,7 +1648,10 @@ window.STATIONS = [
     "streams": [
       "https://control.streaming-pro.com:8002/stream"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ser-penedes-garraf",
@@ -1657,7 +1660,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_PENEDES_GARRAF.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ser-tarragona",
@@ -1666,7 +1672,37 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_TARRAGONA.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "cerdanyola-radio-en-directe",
+    "name": "Cerdanyola Ràdio en directe",
+    "category": "music",
+    "streams": [
+      "https://comcast01-h-cloud.flumotion.com/ajcerdanyola/live.mp3"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "id": "colera-radio",
+    "name": "Colera Ràdio",
+    "category": "music",
+    "streams": [
+      "https://servidor24-5.brlogic.com:7494/live"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "id": "constanti-radio",
+    "name": "Constantí Ràdio",
+    "category": "music",
+    "streams": [
+      "https://streaming.enacast.com/radioconstantiSD.mp3"
+    ],
+    "added": "2026-12-13"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

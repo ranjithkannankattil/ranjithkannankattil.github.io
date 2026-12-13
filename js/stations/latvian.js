@@ -85,6 +85,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streams.radioskonto.lv:8443/lounge-private"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -115,7 +118,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-70-80-90"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-tev-lv",
@@ -123,6 +127,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://streams.radiotev.lv:8443/lv"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -164,6 +171,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streams.radiotev.lv:8443/dance"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -183,7 +193,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-juniors"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-skonto-chill",
@@ -191,7 +202,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streams.radioskonto.lv:8443/chill"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "ehr-ice-ice-party",
@@ -654,7 +666,10 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-hiti"
     ],
-    "added": "2026-10-25"
+    "added": "2026-10-25",
+    "br": [
+      192
+    ]
   },
   {
     "id": "omh-our-music-history-since-1980",
@@ -717,4 +732,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

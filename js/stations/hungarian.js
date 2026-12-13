@@ -163,9 +163,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "cool-fm-xbeat",
@@ -746,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -865,9 +863,7 @@ window.STATIONS = [
       "https://radioinside.eu/live.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "manna-fm-98-6",
@@ -1725,7 +1721,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -1753,4 +1749,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

@@ -62,7 +62,7 @@ window.STATIONS = [
       "https://radio-station.hadawatha.lk/listen/jothi-fm/radio.mp3"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -230,7 +230,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-19",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -266,7 +266,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-11",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -278,7 +278,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-11",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -290,7 +290,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -302,7 +302,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -318,4 +318,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

@@ -85,9 +85,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/umunthu"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "mphate-community-radio",
@@ -470,9 +468,7 @@ window.STATIONS = [
       "https://radioalinafe.live/stream"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "love-fm",
@@ -547,4 +543,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

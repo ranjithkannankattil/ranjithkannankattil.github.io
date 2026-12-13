@@ -171,7 +171,9 @@ window.STATIONS = [
     "streams": [
       "https://radiobulbul.stream.laut.fm/radiobulbul"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-4",
@@ -179,9 +181,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qingting.fm/live/5022692/64k.mp3"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -308,9 +307,7 @@ window.STATIONS = [
       "https://listen9.myradio24.com/8134"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "station-9",
@@ -325,4 +322,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

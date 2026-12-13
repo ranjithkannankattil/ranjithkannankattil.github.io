@@ -66,9 +66,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radio.si/Toti"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "ars-tretji-program",
@@ -528,7 +526,10 @@ window.STATIONS = [
     "streams": [
       "https://altair.streamerr.co/stream/primorskival"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

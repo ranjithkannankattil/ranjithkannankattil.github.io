@@ -131,6 +131,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ic2326.c1261.fastserv.com/rm128"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -330,7 +333,10 @@ window.STATIONS = [
     "streams": [
       "https://www.miblradio.com.au/mibl3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      320
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

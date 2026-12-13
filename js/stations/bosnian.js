@@ -153,7 +153,7 @@ window.STATIONS = [
       "https://zpilipov-geckohost.radioca.st/stream"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -464,8 +464,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-konjic",
@@ -559,9 +558,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -571,9 +568,7 @@ window.STATIONS = [
       "https://stream1.srvnetplus.com:18039/radio/8020/radio.mp3?type=.mp3/*.mp3"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "free",
@@ -705,7 +700,8 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

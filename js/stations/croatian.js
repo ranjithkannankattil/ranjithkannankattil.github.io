@@ -331,9 +331,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://klfmorgborg.radioca.st/stream?type=http&nocache=1089"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -633,7 +630,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -987,7 +984,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      112
+      170
     ]
   },
   {
@@ -1190,9 +1187,7 @@ window.STATIONS = [
       "https://stream1.srvnetplus.com:18039/radio/8020/radio.mp3?type=.mp3/*.mp3"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-borovo",
@@ -1214,9 +1209,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1457,6 +1450,24 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "icv-radio",
+    "name": "ICV Radio",
+    "category": "music",
+    "streams": [
+      "https://streaming.icv.hr/8002/stream"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "id": "radio-nasice",
+    "name": "Radio Nasice",
+    "category": "music",
+    "streams": [
+      "https://s8.iqstreaming.com:8038/stream"
+    ],
+    "added": "2026-12-13"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

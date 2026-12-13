@@ -288,7 +288,10 @@ window.STATIONS = [
     "streams": [
       "https://play.radioking.io/radio-soafy"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

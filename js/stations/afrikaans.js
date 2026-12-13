@@ -194,7 +194,9 @@ window.STATIONS = [
     "streams": [
       "https://faithofgodseedchurch.stream.laut.fm/faithofgodseedchurch"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "worcester-fm1",
@@ -226,9 +228,7 @@ window.STATIONS = [
       "https://superagent-269bfe30.base44.app/functions/kaleidoscopeRadio?go=stream"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-overberg-2",
@@ -415,7 +415,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -548,4 +548,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

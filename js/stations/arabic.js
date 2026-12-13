@@ -127,10 +127,12 @@ window.STATIONS = [
     "name": "Radio Orient",
     "category": "devotional",
     "streams": [
+      "https://streams.radiomast.io/69a2563f-dc86-4b76-a823-a4c314b08bdf?referer=onlinetingfm",
       "https://stream.rcs.revma.com/7hnrkawf4p8uv.mp3"
     ],
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -294,7 +296,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/0tpy1h0kxtzuv"
     ],
     "br": [
-      192
+      80
     ]
   },
   {
@@ -771,7 +773,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      160
+      96
     ]
   },
   {
@@ -796,7 +798,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -1483,11 +1485,13 @@ window.STATIONS = [
     "name": "Radio Hala",
     "category": "news",
     "streams": [
+      "https://listen-halafm.sharp-stream.com/halafmlow.mp3",
       "https://hala-alrayamedia.radioca.st/;"
     ],
     "added": "2026-11-05",
     "br": [
-      160
+      64,
+      0
     ]
   },
   {
@@ -1764,4 +1768,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

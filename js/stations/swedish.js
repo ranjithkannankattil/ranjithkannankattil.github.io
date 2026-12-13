@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      280
+      128
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -160,7 +160,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -194,7 +194,7 @@ window.STATIONS = [
       "https://sverigesradio.se/topsy/direkt/213-lo-mp3.m3u"
     ],
     "br": [
-      188,
+      86,
       0
     ]
   },
@@ -279,9 +279,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.radio943.se/stream"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "p4-kalmar",
@@ -313,7 +311,7 @@ window.STATIONS = [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
     ],
     "br": [
-      164
+      208
     ]
   },
   {
@@ -401,7 +399,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      32
+      128
     ]
   },
   {
@@ -526,7 +524,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      114
+      102
     ]
   },
   {
@@ -867,7 +865,9 @@ window.STATIONS = [
       "https://leonfmlive.stream.laut.fm/leonfmlive"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "polarlicht",
@@ -877,7 +877,9 @@ window.STATIONS = [
       "https://polarlicht.stream.laut.fm/polarlicht"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "popradio-stockholm",
@@ -1174,7 +1176,19 @@ window.STATIONS = [
     "streams": [
       "https://live1.sr.se/p4jkpg-mp3-96"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      184
+    ]
+  },
+  {
+    "id": "radio-wix",
+    "name": "Radio Wix",
+    "category": "music",
+    "streams": [
+      "https://s2.radio.co/s74d4d7992/listen"
+    ],
+    "added": "2026-12-13"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

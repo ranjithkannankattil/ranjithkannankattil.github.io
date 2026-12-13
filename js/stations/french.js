@@ -435,11 +435,13 @@ window.STATIONS = [
     "name": "Radio Orient",
     "category": "devotional",
     "streams": [
+      "https://streams.radiomast.io/69a2563f-dc86-4b76-a823-a4c314b08bdf?referer=onlinetingfm",
       "https://stream.rcs.revma.com/7hnrkawf4p8uv.mp3"
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1194,7 +1196,9 @@ window.STATIONS = [
       "https://a2.asurahosting.com:6100/radio.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "setif",
@@ -1253,7 +1257,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1772,4 +1776,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

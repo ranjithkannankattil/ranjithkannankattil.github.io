@@ -724,7 +724,10 @@ window.STATIONS = [
     "streams": [
       "https://s05.w3bserver.com:20025/;"
     ],
-    "added": "2026-10-25"
+    "added": "2026-10-25",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-bandeirantes-90-9-fm",
@@ -1763,4 +1766,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

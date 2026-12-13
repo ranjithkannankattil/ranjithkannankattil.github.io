@@ -434,7 +434,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      320
+    ]
   },
   {
     "id": "walm-2",
@@ -650,7 +653,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "where": "US",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "bbc-radio-1-dance",
@@ -1902,4 +1907,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

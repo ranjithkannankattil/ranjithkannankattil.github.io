@@ -1044,10 +1044,7 @@ window.STATIONS = [
     "streams": [
       "https://s4.radio.co/s0f65dad2d/listen"
     ],
-    "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "added": "2026-10-31"
   },
   {
     "id": "radio-s-mix",
@@ -1728,4 +1725,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

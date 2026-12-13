@@ -118,6 +118,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
+    ],
+    "br": [
+      94
     ]
   },
   {
@@ -501,7 +504,11 @@ window.STATIONS = [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8"
     ],
     "added": "2026-10-22",
-    "hidden": true
+    "hidden": true,
+    "br": [
+      32
+    ],
+    "offline": true
   },
   {
     "id": "sandesh-radio",
@@ -654,7 +661,10 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      32
+    ]
   },
   {
     "id": "ar-radio",
@@ -676,9 +686,7 @@ window.STATIONS = [
       "https://stream.aiir.com/dbv0rxpwp6ytv"
     ],
     "added": "2026-10-24",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "shaiva-lahari",
@@ -843,10 +851,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.mellowbangla.com/stream"
     ],
-    "added": "2026-10-27",
-    "br": [
-      192
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "rangeela-radio",
@@ -1508,7 +1513,8 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio212/chunklist.m3u8"
     ],
     "added": "2026-11-05",
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "retrobollywood",
@@ -1614,7 +1620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -2121,7 +2127,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c27e3dffec59b473/c27e3dffec59b473.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "vividh-bharati-jamshedpur",
@@ -2328,8 +2335,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/227618c9892db107/227618c9892db107.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-churu",
@@ -2520,7 +2526,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      149
+      148
     ]
   },
   {
@@ -2533,4 +2539,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

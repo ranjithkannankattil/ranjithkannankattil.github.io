@@ -117,7 +117,7 @@ window.STATIONS = [
       "https://str.yodacdn.net/radio_respublica/video.m3u8"
     ],
     "br": [
-      210
+      220
     ],
     "offline": true
   },
@@ -218,7 +218,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4480
+      4310
     ]
   },
   {
@@ -230,7 +230,9 @@ window.STATIONS = [
       "https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      2361
+    ]
   },
   {
     "id": "106-3-fm-az",
@@ -417,6 +419,15 @@ window.STATIONS = [
       "https://str.yodacdn.net/azertv/tracks-v3a1/mono.ts.m3u8"
     ],
     "added": "2026-12-12"
+  },
+  {
+    "id": "best-fm",
+    "name": "Best FM",
+    "category": "music",
+    "streams": [
+      "https://radyo.radyoimza.com:8012/stream"
+    ],
+    "added": "2026-12-13"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

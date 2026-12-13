@@ -68,9 +68,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.mellowbangla.com/stream"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -251,9 +248,7 @@ window.STATIONS = [
       "https://stream.aiir.com/dbv0rxpwp6ytv"
     ],
     "added": "2026-10-22",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-bengali",
@@ -400,7 +395,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c84f390b94a07703/c84f390b94a07703.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";

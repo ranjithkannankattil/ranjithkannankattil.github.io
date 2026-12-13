@@ -1237,7 +1237,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/5t45zksv7mruv"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "la-kalle",
@@ -1384,7 +1386,7 @@ window.STATIONS = [
     "added": "2026-11-04",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1765,4 +1767,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-12T15:41Z";
+window.STATIONS_CHECKED = "2026-12-13T05:57Z";
