@@ -72,7 +72,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/EuropaFM_aac"
     ],
     "br": [
-      64
+      40
     ]
   },
   {
@@ -137,7 +137,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1202,7 +1202,9 @@ window.STATIONS = [
       "https://stream.noroc.tv/radiovb_aac"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-flo-manele",
@@ -1757,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

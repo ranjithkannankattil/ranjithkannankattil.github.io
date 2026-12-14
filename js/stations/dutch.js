@@ -47,7 +47,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -84,7 +84,7 @@ window.STATIONS = [
       "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3"
     ],
     "br": [
-      96,
+      95,
       128,
       128
     ]
@@ -220,7 +220,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      0
+      96
     ]
   },
   {
@@ -276,7 +276,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/willy.mp3"
     ],
     "br": [
-      96,
+      95,
       128
     ]
   },
@@ -664,9 +664,7 @@ window.STATIONS = [
       "https://25243.live.streamtheworld.com/KINK_SC"
     ],
     "added": "2026-10-24",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "omroep-zeeland-radio",
@@ -689,7 +687,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1021,7 +1019,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1113,11 +1111,13 @@ window.STATIONS = [
     "name": "KINK Classics",
     "category": "music",
     "streams": [
+      "https://28553.live.streamtheworld.com/KINK_DNA_SC",
       "https://25243.live.streamtheworld.com/KINK_DNA_SC"
     ],
     "added": "2026-10-31",
     "br": [
-      192
+      192,
+      0
     ]
   },
   {
@@ -1209,11 +1209,13 @@ window.STATIONS = [
     "name": "Sky Radio Smooth Hits",
     "category": "music",
     "streams": [
+      "https://22673.live.streamtheworld.com/SRGSTR15AAC_SC",
       "https://25223.live.streamtheworld.com/SRGSTR15AAC_SC"
     ],
     "added": "2026-11-01",
     "br": [
-      64
+      64,
+      0
     ]
   },
   {
@@ -1426,7 +1428,8 @@ window.STATIONS = [
     "streams": [
       "https://icecast.vrtcdn.be/radiobene.aac"
     ],
-    "added": "2026-11-04"
+    "added": "2026-11-04",
+    "offline": true
   },
   {
     "id": "candlelight-radio",
@@ -1789,4 +1792,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

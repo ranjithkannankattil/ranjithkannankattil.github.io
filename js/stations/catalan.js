@@ -1493,9 +1493,7 @@ window.STATIONS = [
       "https://radio.rtvvilafranca.cat/rtvvilafranca.mp3"
     ],
     "added": "2026-12-10",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "kick-fm",
@@ -1714,4 +1712,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

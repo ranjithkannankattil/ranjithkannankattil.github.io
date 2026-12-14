@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5"
     ],
     "br": [
-      64
+      80
     ]
   },
   {
@@ -108,7 +108,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/8s5u5tpdtwzuv"
     ],
     "br": [
-      80
+      64
     ]
   },
   {
@@ -285,7 +285,7 @@ window.STATIONS = [
       "https://n0e.radiojar.com/8s5u5tpdtwzuv?rj=&rj-tok=AAABg5BDP0EA2ElNLJYUJTsVcg&rj-ttl=5"
     ],
     "br": [
-      64
+      80
     ]
   },
   {
@@ -618,7 +618,10 @@ window.STATIONS = [
     "streams": [
       "https://streamer.mada.ps:8208/ajyal"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      128
+    ]
   },
   {
     "id": "zitouna-zitouna-fm",
@@ -798,7 +801,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -1768,4 +1771,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

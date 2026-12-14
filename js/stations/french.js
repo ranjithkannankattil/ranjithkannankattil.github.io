@@ -744,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1531,7 +1531,10 @@ window.STATIONS = [
     "streams": [
       "https://frequence3.net-radio.fr/frequence3gold.flac"
     ],
-    "added": "2026-11-07"
+    "added": "2026-11-07",
+    "br": [
+      320
+    ]
   },
   {
     "id": "culture",
@@ -1776,4 +1779,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

@@ -308,7 +308,9 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "maccfm-my",
@@ -393,6 +395,15 @@ window.STATIONS = [
     "br": [
       22
     ]
+  },
+  {
+    "id": "patani-fm",
+    "name": "Patani FM",
+    "category": "music",
+    "streams": [
+      "https://radio.patani.cc/live"
+    ],
+    "added": "2026-12-14"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

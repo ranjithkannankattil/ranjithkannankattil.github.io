@@ -492,9 +492,7 @@ window.STATIONS = [
       "https://live.zhanafm.kz:8443/vasheradio"
     ],
     "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "fm-70e",
@@ -622,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -747,7 +745,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-ultra",
@@ -841,7 +841,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "russian-chinese-music-radio",
@@ -1227,7 +1229,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/161"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-36",
@@ -1688,4 +1692,4 @@ window.STATIONS = [
     "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

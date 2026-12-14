@@ -8,6 +8,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://ice31.securenetsystems.net/TIMESFM"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -50,7 +53,8 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/angoni/radio.mp3"
     ],
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "timveni-online",
@@ -59,9 +63,7 @@ window.STATIONS = [
     "streams": [
       "https://strw3.openstream.co/495"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "jojo-fm",
@@ -69,6 +71,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live.netradio.pro/listen/jojofm/radio.mp3"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -78,9 +83,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/umunthu"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "mphate-community-radio",
@@ -88,6 +91,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live.netradio.pro/listen/mphate/radio.mp3"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -107,6 +113,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live.netradio.pro/listen/lingfm/radio.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -125,6 +134,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live.netradio.pro/listen/choicemw/radio.mp3"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -206,9 +218,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://c20.radioboss.fm:8493/stream"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -218,9 +227,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/vol"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "kasupe-radio",
@@ -262,7 +269,9 @@ window.STATIONS = [
     "streams": [
       "https://s7.myradiostream.com:60218/;;"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "moyo-fm",
@@ -303,6 +312,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live.netradio.pro/listen/chanco/radio.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -333,6 +345,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live.netradio.pro/listen/mtcr/radio.mp3"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -385,7 +400,10 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/dzimw/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "adventist-north-malawi-radio-anmr",
@@ -520,4 +538,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

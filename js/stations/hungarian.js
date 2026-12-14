@@ -163,9 +163,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "cool-fm-xbeat",
@@ -697,7 +695,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/6vc4ddpr3ehvv"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "eurodisco80-radio",
@@ -744,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -1723,7 +1723,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -1751,4 +1751,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

@@ -155,9 +155,7 @@ window.STATIONS = [
       "https://a12.asurahosting.com/listen/mapholi_fm/radio.mp3?1756077409753="
     ],
     "added": "2026-12-02",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "good-news-community",
@@ -360,4 +358,4 @@ window.STATIONS = [
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

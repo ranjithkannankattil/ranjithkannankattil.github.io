@@ -97,9 +97,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.freepi.io:8200/stream"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "la-popu",
@@ -216,7 +214,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      67
+      66
     ]
   },
   {
@@ -750,10 +748,7 @@ window.STATIONS = [
     "streams": [
       "https://ice42.securenetsystems.net/HRN"
     ],
-    "added": "2026-10-26",
-    "br": [
-      32
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "metro-95-1",
@@ -1767,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

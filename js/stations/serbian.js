@@ -201,9 +201,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.pumpaj.info/listen/pumpaj_radio/radio.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rsg-radio-stari-grad",
@@ -1722,4 +1720,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

@@ -851,10 +851,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.mellowbangla.com/stream"
     ],
-    "added": "2026-10-27",
-    "br": [
-      192
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "rangeela-radio",
@@ -923,10 +920,7 @@ window.STATIONS = [
     "streams": [
       "https://ice6.securenetsystems.net/INTRADIO?type=.mp3"
     ],
-    "added": "2026-10-28",
-    "br": [
-      32
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "hits-fm-91-2",
@@ -937,7 +931,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      48
+      64
     ]
   },
   {
@@ -1492,10 +1486,7 @@ window.STATIONS = [
     "streams": [
       "https://casper.radioca.st/stream"
     ],
-    "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "added": "2026-11-05"
   },
   {
     "id": "radio-vivid-voice",
@@ -1598,10 +1589,7 @@ window.STATIONS = [
     "streams": [
       "https://spice988fm.radioca.st/stream"
     ],
-    "added": "2026-11-07",
-    "br": [
-      320
-    ]
+    "added": "2026-11-07"
   },
   {
     "id": "bhakti-world-media-shri-ram",
@@ -1753,10 +1741,7 @@ window.STATIONS = [
     "streams": [
       "https://ice66.securenetsystems.net/TAJ"
     ],
-    "added": "2026-11-09",
-    "br": [
-      32
-    ]
+    "added": "2026-11-09"
   },
   {
     "id": "hindvani-fm",
@@ -1951,8 +1936,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/cd626d48acead509/cd626d48acead509.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-chandigarh",
@@ -2375,7 +2359,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/54f9c9d68de4282b/54f9c9d68de4282b.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-jhalawar",
@@ -2543,4 +2528,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

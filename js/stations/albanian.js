@@ -194,7 +194,7 @@ window.STATIONS = [
       "https://a8.asurahosting.com:8570/radio.mp3"
     ],
     "br": [
-      192
+      320
     ]
   },
   {
@@ -272,9 +272,7 @@ window.STATIONS = [
     "streams": [
       "https://play.primeradio.al/primeshqip"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radio-pendimi-live-kanali-1",
@@ -876,4 +874,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

@@ -72,9 +72,7 @@ window.STATIONS = [
     "streams": [
       "https://mettaswara.com:8700/d4d"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "delta-fm",
@@ -98,9 +96,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streaming.campursarifm.com/listen/campursari/campursari892"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -227,9 +222,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streaming.klcbsofficial.com/listen/newage/klcbs-newage"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -272,7 +264,9 @@ window.STATIONS = [
     "streams": [
       "https://i.klikhost.com:9154/stream"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radiks-fm-semarang",
@@ -282,7 +276,10 @@ window.STATIONS = [
       "https://i.klikhost.com:9620/;",
       "https://i.klikhost.com:9620/stream"
     ],
-    "offline": true
+    "br": [
+      64,
+      64
+    ]
   },
   {
     "id": "radio-music-indonesia",
@@ -354,9 +351,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streaming.bahterayudhafm.com:8050/;rojer.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -516,10 +510,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.klcbsofficial.com/listen/fusion/klcbs-fusion"
     ],
-    "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "amandit-93-9-fm",
@@ -904,9 +895,7 @@ window.STATIONS = [
       "https://mettaswara.com:8700//slowrock"
     ],
     "added": "2026-10-29",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro-4-101-3-fm-tanjungpinang",
@@ -1080,10 +1069,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.klcbsofficial.com/listen/tropical/klcbs-tropical"
     ],
-    "added": "2026-11-01",
-    "br": [
-      128
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "sti-fm-nunukan",
@@ -1187,10 +1173,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.swadesifm.com/radio/8000/radio.mp3"
     ],
-    "added": "2026-11-02",
-    "br": [
-      96
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "rri-pro-1-manado",
@@ -1283,10 +1266,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radiostream.id/listen/radiontalagewang/live"
     ],
-    "added": "2026-11-04",
-    "br": [
-      128
-    ]
+    "added": "2026-11-04"
   },
   {
     "id": "rri-pro-1-jakarta",
@@ -1355,10 +1335,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.swadesifm.com/radio/8130/radio.mp3"
     ],
-    "added": "2026-11-05",
-    "br": [
-      96
-    ]
+    "added": "2026-11-05"
   },
   {
     "id": "nusa-fm",
@@ -1475,10 +1452,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.swadesifm.com/radio/8090/radio.mp3"
     ],
-    "added": "2026-11-06",
-    "br": [
-      96
-    ]
+    "added": "2026-11-06"
   },
   {
     "id": "hot-93-2-fm",
@@ -1616,10 +1590,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.itmi.or.id:8190/radio"
     ],
-    "added": "2026-11-08",
-    "br": [
-      48
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "harley-radio-show",
@@ -1700,10 +1671,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiokita.my.id/listen/radiokita/radiokita"
     ],
-    "added": "2026-11-24",
-    "br": [
-      96
-    ]
+    "added": "2026-11-24"
   },
   {
     "id": "bellasalam-87-6-fm-tasikmalaya",
@@ -1712,10 +1680,7 @@ window.STATIONS = [
     "streams": [
       "https://listen.bellasalamfm.com/listen/radiobellasalam/live"
     ],
-    "added": "2026-11-25",
-    "br": [
-      128
-    ]
+    "added": "2026-11-25"
   },
   {
     "id": "delta-99-2-fm-makassar",
@@ -1724,10 +1689,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.radioalikhwan.com/listen/delta_fm_makassar/hd"
     ],
-    "added": "2026-11-25",
-    "br": [
-      32
-    ]
+    "added": "2026-11-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

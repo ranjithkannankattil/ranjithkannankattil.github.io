@@ -21,7 +21,7 @@ window.STATIONS = [
       "https://usa15.fastcast4u.com/proxy/hitsfm912?mp=/1"
     ],
     "br": [
-      48
+      64
     ]
   },
   {
@@ -128,7 +128,9 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10994/;stream.nsv"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-thaha-sanchar",
@@ -137,9 +139,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10988/;stream.nsv&type=mp3"
     ],
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "napho-radio-fm-88-25",
@@ -194,7 +194,9 @@ window.STATIONS = [
       "https://streaming.softnep.net:10982/stream.nsv&type=mp3&volume=10"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-rodhi",
@@ -255,4 +257,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

@@ -316,6 +316,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-plus-evergreen",
+    "name": "Radio Plus Evergreen",
+    "category": "music",
+    "streams": [
+      "https://altair.streamerr.co:8072/evergreenlive"
+    ],
+    "added": "2026-12-14"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

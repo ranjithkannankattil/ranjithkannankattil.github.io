@@ -31,9 +31,7 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/angelfm"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "nhyira-104-5-fm",
@@ -188,7 +186,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/ey34mac27vzuv"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -476,7 +474,9 @@ window.STATIONS = [
       "https://stream.streamgenial.stream/cxxs2usduv8uv"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "fruitful-radio",
@@ -537,7 +537,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -647,4 +647,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

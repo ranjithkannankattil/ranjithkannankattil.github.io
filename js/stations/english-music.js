@@ -275,11 +275,13 @@ window.STATIONS = [
     "name": "Hard Rock Heaven",
     "category": "rock",
     "streams": [
+      "https://ais-sa2.cdnstream1.com/1521_128",
       "https://hydra.cdnstream.com/1521_128"
     ],
     "where": "US",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -447,10 +449,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      192
-    ]
+    "where": "US"
   },
   {
     "id": "bbc-radio-2",
@@ -511,7 +510,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1017,7 +1016,7 @@ window.STATIONS = [
     "added": "2026-10-30",
     "where": "US",
     "br": [
-      128
+      120
     ]
   },
   {
@@ -1742,7 +1741,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1805,7 +1804,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "where": "Canada",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "the-jazz-groove-west",
@@ -1907,4 +1908,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

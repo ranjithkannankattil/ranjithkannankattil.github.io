@@ -9,9 +9,7 @@ window.STATIONS = [
     "streams": [
       "https://live.zhanafm.kz:8443/vasheradio"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "darhan-radio",
@@ -325,4 +323,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

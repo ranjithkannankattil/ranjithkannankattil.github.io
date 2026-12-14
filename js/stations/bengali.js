@@ -8,6 +8,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiofoorti.fm/api/stream"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -65,9 +68,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.mellowbangla.com/stream"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -150,9 +150,7 @@ window.STATIONS = [
     "streams": [
       "https://s3.myradiostream.com:14498/listen.mp3"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "universal-health-radio",
@@ -386,7 +384,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/00ff79c493fe8353/00ff79c493fe8353.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-kailashahar",
@@ -397,6 +396,15 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "offline": true
+  },
+  {
+    "id": "oye-radio",
+    "name": "Oye Radio",
+    "category": "devotional",
+    "streams": [
+      "https://stream.oye.radio/listen/oye_radio/radio.mp3"
+    ],
+    "added": "2026-12-14"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

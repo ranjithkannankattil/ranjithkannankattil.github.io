@@ -1252,7 +1252,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/181zrps10a0uv"
     ],
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "br": [
+      128
+    ]
   },
   {
     "id": "mixx-radio",
@@ -1261,7 +1264,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/ewm8r1at3a0uv"
     ],
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "br": [
+      128
+    ]
   },
   {
     "id": "charisma-fm",
@@ -1270,7 +1276,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/izjrq7cssrtuv"
     ],
-    "added": "2026-12-13"
+    "added": "2026-12-13",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "relax-103-fm",
+    "name": "Relax 103 FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/7vpygga1ra0uv"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "id": "truth-fm",
+    "name": "Truth FM",
+    "category": "music",
+    "streams": [
+      "https://truthfm-atunwadigital.streamguys1.com/truthfm"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "id": "east-fm",
+    "name": "East FM",
+    "category": "music",
+    "streams": [
+      "https://eastfm-atunwadigital.streamguys1.com/eastfm"
+    ],
+    "added": "2026-12-14"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";

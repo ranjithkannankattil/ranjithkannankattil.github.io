@@ -65,7 +65,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      72
+      69
     ]
   },
   {
@@ -96,9 +96,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice9.securenetsystems.net/CIRVFM"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -129,9 +126,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice24.securenetsystems.net/CKYE"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -140,9 +134,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -217,9 +208,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice66.securenetsystems.net/CIRF"
-    ],
-    "br": [
-      48
     ]
   },
   {
@@ -332,10 +320,7 @@ window.STATIONS = [
     "streams": [
       "https://ice24.securenetsystems.net/CKYE?playSessionID=FEC6C3A5-AAAF-839F-F4F9CC684849AEA6"
     ],
-    "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "live-gurbani-sri-darbar-sahib-sgpc",
@@ -368,10 +353,7 @@ window.STATIONS = [
     "streams": [
       "https://casper.radioca.st/;"
     ],
-    "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "redflow",
@@ -479,4 +461,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-13T14:30Z";
+window.STATIONS_CHECKED = "2026-12-14T05:09Z";
