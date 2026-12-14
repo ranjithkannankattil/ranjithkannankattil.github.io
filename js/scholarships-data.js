@@ -466,6 +466,26 @@ window.SCHOLARSHIPS = [
     closes: '2026-12-01', when: 'The deadline is 1 December 2026. Confirm it on the official page.',
     found: '2026-11-30',
     url: 'https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs', checked: '2026-11-30'
+  },
+  {
+    id: 'scholarship-for-foreign-students', name: 'Scholarship for Foreign Students', by: 'Honjo International Scholarship Foundation', place: 'Japan',
+    regions: ['asia'], countries: ['Japan'], levels: ['masters', 'phd'], funding: 'full',
+    amount: 'It provides ¥230,000 per month for 1 to 2 years degrees, ¥210,000 per month for 3 years degrees, and ¥180,000 per month for degrees beyond 3 years.',
+    who: 'Foreign students who study or plan to study in a Japanese graduate school for a doctoral or master’s degree. All nationalities and research fields are welcome.',
+    how: 'Enter the online application system, fill out the application form, and upload the required files and documents including a two-minute research movie.',
+    opens: '2026-09-01', closes: '2026-10-31', when: 'The last deadline was 31 October 2026. Check the official page for the next round.',
+    found: '2026-12-14',
+    url: 'https://www.hisf.or.jp/en/scholarship/foreigner/', checked: '2026-12-14'
+  },
+  {
+    id: 'eric-bleumink-fund-university-of-groning', name: 'Eric Bleumink Fund (University of Groningen)', by: 'University of Groningen', place: 'University of Groningen',
+    regions: ['asia'], countries: ['Netherlands'], levels: ['masters'], funding: 'full',
+    amount: 'The grant covers tuition fee, costs of international travel, subsistence, books, and health insurance.',
+    who: 'Candidates must have excellent academic performance, excellent English proficiency, be provisionally admitted to a Master’s programme at the University of Groningen before 1 February, and hold the nationality of one of the listed countries.',
+    how: 'It is not possible to actively apply for an Eric Bleumink Fellowship Scholarship. The Admission Office will nominate eligible candidates based on their excellent academic performance after they complete the regular application procedure.',
+    state: 'varies', when: 'The official page gives no single deadline. Check it for this year’s dates.',
+    found: '2026-12-14',
+    url: 'https://www.rug.nl/education/scholarships/eric-bleumink-fund', checked: '2026-12-14'
   }
 ];
 
