@@ -58,8 +58,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://1716664847.rsc.cdn77.org/1716664847/tracks-a1/mono.ts.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "station-6",
@@ -107,7 +106,8 @@ window.STATIONS = [
     ],
     "br": [
       100
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "fm94-7",
@@ -188,7 +188,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qingting.fm/live/1277/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "station-13",
@@ -298,8 +299,7 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qtfm.cn/live/471/64k.mp3"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "cnr-14",
@@ -472,7 +472,9 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/1278/64k.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-26",
@@ -657,8 +659,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/20701/64k.mp3"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "956",
@@ -667,10 +668,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/5037/64k.mp3"
     ],
-    "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "kradio",
@@ -701,7 +699,8 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/15318668/64k.mp3"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "offline": true
   },
   {
     "id": "station-40",
@@ -759,4 +758,4 @@ window.STATIONS = [
     "added": "2026-11-15"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

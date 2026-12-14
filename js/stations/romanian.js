@@ -72,7 +72,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/EuropaFM_aac"
     ],
     "br": [
-      40
+      64
     ]
   },
   {
@@ -137,7 +137,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1759,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

@@ -891,7 +891,10 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net:80/VOB929"
     ],
     "added": "2026-10-31",
-    "where": "Barbados"
+    "where": "Barbados",
+    "br": [
+      48
+    ]
   },
   {
     "id": "arirang-radio",
@@ -991,7 +994,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1211,7 +1214,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "Qatar",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -1793,10 +1796,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "where": "The Philippines",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "info-radio-ghana",
@@ -1902,4 +1902,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

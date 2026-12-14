@@ -196,7 +196,9 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-juniors"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-skonto-chill",
@@ -205,7 +207,9 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/chill"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "ehr-ice-ice-party",
@@ -734,4 +738,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

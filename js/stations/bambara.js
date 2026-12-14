@@ -54,7 +54,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/s8ng63k4tchvv"
     ],
     "br": [
-      128
+      320
     ]
   },
   {
@@ -137,4 +137,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

@@ -97,7 +97,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.freepi.io:8200/stream"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "la-popu",
@@ -214,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      66
+      67
     ]
   },
   {
@@ -270,9 +272,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.freepi.io:8202/stream"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-exitosa",
@@ -748,7 +748,10 @@ window.STATIONS = [
     "streams": [
       "https://ice42.securenetsystems.net/HRN"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      32
+    ]
   },
   {
     "id": "metro-95-1",
@@ -1183,10 +1186,7 @@ window.STATIONS = [
     "streams": [
       "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F"
     ],
-    "added": "2026-11-01",
-    "br": [
-      64
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "tropical-100-mix",
@@ -1414,7 +1414,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      96
+      104
     ]
   },
   {
@@ -1497,7 +1497,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      32
+      48
     ]
   },
   {
@@ -1762,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

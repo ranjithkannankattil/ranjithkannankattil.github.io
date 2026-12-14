@@ -281,7 +281,7 @@ window.STATIONS = [
     "where": "US",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -449,7 +449,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      192
+    ]
   },
   {
     "id": "bbc-radio-2",
@@ -1515,12 +1518,14 @@ window.STATIONS = [
     "name": "Gritty Rock Radio",
     "category": "rock",
     "streams": [
+      "https://www.radioking.com/play/gritty-rock",
       "https://listen.radioking.com/radio/10713/stream/224413"
     ],
     "added": "2026-11-02",
     "where": "Canada",
     "br": [
-      192
+      128,
+      0
     ]
   },
   {
@@ -1741,7 +1746,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1908,4 +1913,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

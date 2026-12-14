@@ -130,7 +130,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      171
+      167
     ]
   },
   {
@@ -174,7 +174,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8060.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -234,7 +234,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -278,7 +278,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      166
+      168
     ]
   },
   {
@@ -311,7 +311,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      186
+      164
     ],
     "offline": true
   },
@@ -381,7 +381,8 @@ window.STATIONS = [
     "br": [
       262,
       259
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "rca-radio-clube-de-armamar",
@@ -458,7 +459,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -470,7 +471,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      187
+      172
     ]
   },
   {
@@ -482,7 +483,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      188
+      180
     ]
   },
   {
@@ -719,7 +720,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -743,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -790,7 +791,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1245,7 +1246,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1355,7 +1356,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      160
+      320
     ]
   },
   {
@@ -1451,7 +1452,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      175
+      167
     ]
   },
   {
@@ -1531,9 +1532,7 @@ window.STATIONS = [
       "https://ice.ether.esr.li/esr-ch1.aac"
     ],
     "added": "2026-11-06",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-metropolitana-portugal",
@@ -1649,7 +1648,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -1773,4 +1772,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

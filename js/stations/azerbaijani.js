@@ -217,7 +217,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4560
+      4180
     ]
   },
   {
@@ -230,7 +230,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2120
+      2342
     ]
   },
   {
@@ -406,9 +406,7 @@ window.STATIONS = [
       "https://listen.radioking.com/radio/103396/stream/142219"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "azrbaycan-beynlxalq-radiosu",
@@ -417,8 +415,7 @@ window.STATIONS = [
     "streams": [
       "https://str.yodacdn.net/azertv/tracks-v3a1/mono.ts.m3u8"
     ],
-    "added": "2026-12-12",
-    "offline": true
+    "added": "2026-12-12"
   },
   {
     "id": "best-fm",
@@ -428,9 +425,7 @@ window.STATIONS = [
       "https://radyo.radyoimza.com:8012/stream"
     ],
     "added": "2026-12-13",
-    "br": [
-      64
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

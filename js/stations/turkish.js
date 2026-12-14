@@ -373,8 +373,7 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "dinamo-fm-locodyno",
@@ -436,7 +435,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      319
+      336
     ]
   },
   {
@@ -472,7 +471,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -579,7 +578,6 @@ window.STATIONS = [
       "https://radyo.ilef.net/stream"
     ],
     "added": "2026-10-24",
-    "offline": true,
     "hidden": true
   },
   {
@@ -603,7 +601,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -614,9 +612,7 @@ window.STATIONS = [
       "https://radyo24.radyotvonline.net/radyo24"
     ],
     "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radyo-sarkams",
@@ -698,9 +694,7 @@ window.STATIONS = [
       "https://stream.radiotedu.com/lofi"
     ],
     "added": "2026-10-26",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "canliradyo-tr-canl-radyo-mac-dinle",
@@ -1014,7 +1008,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1633,7 +1627,9 @@ window.STATIONS = [
       "https://icecast.netmedya.net/kupefm"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "mega-radyo-fm-97-7",
@@ -1744,4 +1740,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

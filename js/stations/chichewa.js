@@ -9,9 +9,7 @@ window.STATIONS = [
     "streams": [
       "https://ice31.securenetsystems.net/TIMESFM"
     ],
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "twr-malawi",
@@ -63,7 +61,9 @@ window.STATIONS = [
     "streams": [
       "https://strw3.openstream.co/495"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "jojo-fm",
@@ -218,6 +218,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://c20.radioboss.fm:8493/stream"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -227,7 +230,9 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/vol"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "kasupe-radio",
@@ -259,7 +264,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/tigabane"
     ],
     "br": [
-      140
+      64
     ]
   },
   {
@@ -379,7 +384,9 @@ window.STATIONS = [
     "streams": [
       "https://lbsradio-dexterity.radioca.st/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "marweltan-radio59",
@@ -538,4 +545,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

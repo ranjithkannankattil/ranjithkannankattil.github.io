@@ -274,9 +274,7 @@ window.STATIONS = [
     "streams": [
       "https://directe.eixamplebarcelonaradio.com:8443/radioOnline"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "comboi-la-radio-de-la-terreta",
@@ -567,7 +565,8 @@ window.STATIONS = [
     "streams": [
       "https://stream.recasound.es/proxy/radiopollensa/stream"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "offline": true
   },
   {
     "id": "idofm",
@@ -1267,7 +1266,9 @@ window.STATIONS = [
       "https://ssl.nexuscast.com:8077/stream"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "u-radio",
@@ -1493,7 +1494,9 @@ window.STATIONS = [
       "https://radio.rtvvilafranca.cat/rtvvilafranca.mp3"
     ],
     "added": "2026-12-10",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "kick-fm",
@@ -1712,4 +1715,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

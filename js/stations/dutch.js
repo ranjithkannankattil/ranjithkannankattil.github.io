@@ -220,7 +220,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      96
+      95
     ]
   },
   {
@@ -687,7 +687,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -875,9 +875,7 @@ window.STATIONS = [
       "https://stream-285.surfernetwork.com/thdtw5xd9eiuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0aGR0dzV4ZDllaXV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI0OUMxUU9PMFIyeTl5SThnTno0VTB3IiwiaWF0IjoxNzg1OTU0NjI0LCJleHAiOjE3ODU5NTQ2ODR9.TEC2qyYYTCv3OjNepwCqgyWWPAoxPRanj5XLmznekcA"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "vrt-radio-1-classics",
@@ -1019,7 +1017,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1428,8 +1426,7 @@ window.STATIONS = [
     "streams": [
       "https://icecast.vrtcdn.be/radiobene.aac"
     ],
-    "added": "2026-11-04",
-    "offline": true
+    "added": "2026-11-04"
   },
   {
     "id": "candlelight-radio",
@@ -1464,7 +1461,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1524,7 +1521,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1792,4 +1789,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

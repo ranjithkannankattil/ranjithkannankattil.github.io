@@ -324,7 +324,10 @@ window.STATIONS = [
     "streams": [
       "https://altair.streamerr.co:8072/evergreenlive"
     ],
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "br": [
+      160
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

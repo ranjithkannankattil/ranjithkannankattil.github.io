@@ -206,7 +206,9 @@ window.STATIONS = [
       "https://stream.hamropatro.com/8661"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "true-life-in-god-radio-nepali",
@@ -257,4 +259,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

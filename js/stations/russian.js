@@ -677,7 +677,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      256
     ]
   },
   {
@@ -816,10 +816,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.retrolan.party:8000/radio.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      192
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "radio-gameplay",
@@ -1692,4 +1689,4 @@ window.STATIONS = [
     "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

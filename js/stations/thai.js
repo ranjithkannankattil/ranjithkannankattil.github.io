@@ -349,7 +349,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2459
+      2492
     ]
   },
   {
@@ -420,7 +420,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -648,7 +648,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -878,4 +878,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

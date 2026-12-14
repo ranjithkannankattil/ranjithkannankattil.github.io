@@ -214,6 +214,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://ice42.securenetsystems.net/CR90?type=.mp3"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -1114,6 +1117,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ice7.securenetsystems.net/AMENFM"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -1501,7 +1507,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-14",
     "br": [
-      2530
+      2520
     ]
   },
   {
@@ -1564,7 +1570,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.oye.radio/listen/oye_radio/radio.mp3"
     ],
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "br": [
+      192
+    ]
   },
   {
     "id": "news-radio-malayalam",
@@ -1573,7 +1582,19 @@ window.STATIONS = [
     "streams": [
       "https://a1.asurahosting.com/listen/news_radio_malayalam/radio.mp3"
     ],
+    "added": "2026-12-14",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "soundbox-hashnix",
+    "name": "SoundBox Hashnix",
+    "category": "online",
+    "streams": [
+      "https://soundbox.hashnix.club/radio.mp3"
+    ],
     "added": "2026-12-14"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

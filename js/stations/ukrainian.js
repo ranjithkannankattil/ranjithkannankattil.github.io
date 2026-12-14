@@ -207,9 +207,7 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "24-breaking-live",
@@ -414,9 +412,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://cast.mediaonline.net.ua/prmfm320"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -461,10 +456,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/avtoradio"
     ],
-    "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "station-3",
@@ -523,10 +515,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.retrolan.party:8000/radio.mp3"
     ],
-    "added": "2026-10-22",
-    "br": [
-      192
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "station-5",
@@ -751,10 +740,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.dobreff.com/ukraine.mp3"
     ],
-    "added": "2026-10-26",
-    "br": [
-      192
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "mj-play-fm",
@@ -1220,9 +1206,7 @@ window.STATIONS = [
       "https://cdn-br2.live-tv.cloud/sferarvFM/320k/icecast.audio"
     ],
     "added": "2026-11-02",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "novaline",
@@ -1364,9 +1348,7 @@ window.STATIONS = [
       "https://cdn-br2.live-tv.cloud/sferarvFM/64k/icecast.audio"
     ],
     "added": "2026-11-04",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "fm-9",
@@ -1400,7 +1382,9 @@ window.STATIONS = [
       "https://online-novodnistrovsk.pp.ua:8443/playHD"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-30",
@@ -1777,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

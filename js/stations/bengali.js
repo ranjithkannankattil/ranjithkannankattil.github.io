@@ -68,6 +68,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.mellowbangla.com/stream"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -139,9 +142,7 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/1743/stream/125"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "peoples-radio",
@@ -150,7 +151,9 @@ window.STATIONS = [
     "streams": [
       "https://s3.myradiostream.com:14498/listen.mp3"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "universal-health-radio",
@@ -280,9 +283,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/8sn7cac604zuv"
     ],
     "added": "2026-12-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "hemel-music",
@@ -384,8 +385,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/00ff79c493fe8353/00ff79c493fe8353.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-kailashahar",
@@ -394,8 +394,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c84f390b94a07703/c84f390b94a07703.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "oye-radio",
@@ -404,7 +403,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.oye.radio/listen/oye_radio/radio.mp3"
     ],
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

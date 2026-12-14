@@ -157,9 +157,7 @@ window.STATIONS = [
     "streams": [
       "https://centova.dukahosting.com/proxy/021kafe/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "naxi-love-radio",
@@ -630,9 +628,7 @@ window.STATIONS = [
       "https://centova.dukahosting.com/proxy/021domaca/stream"
     ],
     "added": "2026-10-25",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "station-3",
@@ -804,9 +800,7 @@ window.STATIONS = [
       "https://centova.dukahosting.com/proxy/021disco/stream"
     ],
     "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "plus-radio-hit",
@@ -995,9 +989,7 @@ window.STATIONS = [
       "https://centova.dukahosting.com/proxy/rock/stream"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-s-rock",
@@ -1720,4 +1712,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

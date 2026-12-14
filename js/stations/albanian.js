@@ -272,7 +272,9 @@ window.STATIONS = [
     "streams": [
       "https://play.primeradio.al/primeshqip"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-pendimi-live-kanali-1",
@@ -809,9 +811,7 @@ window.STATIONS = [
       "https://listen.radioking.com/radio/261226/stream/306193"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "mango-hd-radio-albania",
@@ -874,4 +874,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

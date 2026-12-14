@@ -149,6 +149,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice8.securenetsystems.net/SGTRADIO"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -316,7 +319,10 @@ window.STATIONS = [
     "streams": [
       "https://casper.radioca.st/;"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ckye-fm-93-1-red-fm-vancouver-bc",
@@ -325,7 +331,10 @@ window.STATIONS = [
     "streams": [
       "https://ice24.securenetsystems.net/CKYE"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      32
+    ]
   },
   {
     "id": "radio-mirpur",
@@ -347,8 +356,9 @@ window.STATIONS = [
       "https://mediaserv68.live-streams.nl:8067/stream"
     ],
     "added": "2026-10-23",
-    "offline": true,
-    "hidden": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "power-radio-fm-99-islamabad",
@@ -381,7 +391,10 @@ window.STATIONS = [
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
     ],
-    "added": "2026-11-13"
+    "added": "2026-11-13",
+    "br": [
+      32
+    ]
   },
   {
     "id": "friendchatzone-radio",
@@ -499,7 +512,9 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "dostii4ever-fm",
@@ -589,7 +604,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

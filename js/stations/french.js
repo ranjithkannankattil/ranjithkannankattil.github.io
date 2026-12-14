@@ -744,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1257,7 +1257,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1711,11 +1711,13 @@ window.STATIONS = [
     "name": "Generations Rap U.S",
     "category": "music",
     "streams": [
+      "https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.aac",
       "https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3"
     ],
     "added": "2026-11-09",
     "br": [
-      128
+      64,
+      0
     ]
   },
   {
@@ -1723,11 +1725,13 @@ window.STATIONS = [
     "name": "Generations R&B",
     "category": "music",
     "streams": [
+      "https://generationfm-slowjam.ice.infomaniak.ch/generationfm-slowjam-high.aac",
       "https://generationfm-slowjam.ice.infomaniak.ch/generationfm-slowjam-high.mp3"
     ],
     "added": "2026-11-09",
     "br": [
-      128
+      64,
+      0
     ]
   },
   {
@@ -1779,4 +1783,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

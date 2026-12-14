@@ -239,7 +239,9 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -801,9 +803,7 @@ window.STATIONS = [
       "https://milelefm-atunwadigital.streamguys1.com/milelefm"
     ],
     "added": "2026-12-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "vision-radio",
@@ -993,7 +993,9 @@ window.STATIONS = [
       "https://dc4.serverse.com/proxy/aqzyrakq/stream"
     ],
     "added": "2026-12-09",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "uptown-radio",
@@ -1288,7 +1290,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/7vpygga1ra0uv"
     ],
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "br": [
+      128
+    ]
   },
   {
     "id": "truth-fm",
@@ -1297,7 +1302,10 @@ window.STATIONS = [
     "streams": [
       "https://truthfm-atunwadigital.streamguys1.com/truthfm"
     ],
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "br": [
+      192
+    ]
   },
   {
     "id": "east-fm",
@@ -1306,7 +1314,37 @@ window.STATIONS = [
     "streams": [
       "https://eastfm-atunwadigital.streamguys1.com/eastfm"
     ],
+    "added": "2026-12-14",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "hits-radio-kenya",
+    "name": "Hits Radio Kenya",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/xfdc36hmyk8uv"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "id": "bethel-radio-kenya",
+    "name": "Bethel Radio (Kenya)",
+    "category": "music",
+    "streams": [
+      "https://a5.asurahosting.com:7290/Kenya"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "id": "shammah-fm",
+    "name": "Shammah FM",
+    "category": "music",
+    "streams": [
+      "https://stream.rcast.net/71593"
+    ],
     "added": "2026-12-14"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

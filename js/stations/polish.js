@@ -1602,7 +1602,9 @@ window.STATIONS = [
       "https://s3.slotex.pl:7132/;"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rmf-maxx-wocawek",
@@ -1759,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

@@ -438,7 +438,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      994
+      1274
     ]
   },
   {
@@ -1270,6 +1270,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "soundbox-hashnix",
+    "name": "SoundBox Hashnix",
+    "category": "news",
+    "streams": [
+      "https://soundbox.hashnix.club/radio.mp3"
+    ],
+    "added": "2026-12-14"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

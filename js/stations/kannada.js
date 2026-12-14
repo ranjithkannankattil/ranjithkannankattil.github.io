@@ -321,8 +321,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/5f58506ab7d090ec/5f58506ab7d090ec.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-raichur",
@@ -352,7 +351,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.oye.radio/listen/oye_radio/radio.mp3"
     ],
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";

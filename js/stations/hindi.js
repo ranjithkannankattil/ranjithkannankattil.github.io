@@ -768,9 +768,7 @@ window.STATIONS = [
       "https://www.desizoneradio.com/relay2"
     ],
     "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "arijitsingh",
@@ -851,7 +849,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.mellowbangla.com/stream"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      192
+    ]
   },
   {
     "id": "rangeela-radio",
@@ -920,7 +921,10 @@ window.STATIONS = [
     "streams": [
       "https://ice6.securenetsystems.net/INTRADIO?type=.mp3"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      32
+    ]
   },
   {
     "id": "hits-fm-91-2",
@@ -1486,7 +1490,10 @@ window.STATIONS = [
     "streams": [
       "https://casper.radioca.st/stream"
     ],
-    "added": "2026-11-05"
+    "added": "2026-11-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-vivid-voice",
@@ -1589,7 +1596,8 @@ window.STATIONS = [
     "streams": [
       "https://spice988fm.radioca.st/stream"
     ],
-    "added": "2026-11-07"
+    "added": "2026-11-07",
+    "offline": true
   },
   {
     "id": "bhakti-world-media-shri-ram",
@@ -1612,7 +1620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1741,7 +1749,10 @@ window.STATIONS = [
     "streams": [
       "https://ice66.securenetsystems.net/TAJ"
     ],
-    "added": "2026-11-09"
+    "added": "2026-11-09",
+    "br": [
+      32
+    ]
   },
   {
     "id": "hindvani-fm",
@@ -1783,7 +1794,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/278ca8613f27411e/278ca8613f27411e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "fm-rainbow-kanpur",
@@ -1792,7 +1804,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c0df5324304ad39e/c0df5324304ad39e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-lucknow",
@@ -2053,7 +2066,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/0b6f48bb61b49957/0b6f48bb61b49957.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-shimla-fm",
@@ -2215,7 +2229,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/4934ba16034cf481/4934ba16034cf481.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-indore",
@@ -2359,8 +2374,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/54f9c9d68de4282b/54f9c9d68de4282b.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-jhalawar",
@@ -2528,4 +2542,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T05:09Z";
+window.STATIONS_CHECKED = "2026-12-14T15:31Z";
