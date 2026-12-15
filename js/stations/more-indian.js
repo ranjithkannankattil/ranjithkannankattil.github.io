@@ -98,10 +98,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio072/playlist.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      95
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "air-kolhapur",
@@ -110,10 +107,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      94
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "translation-of-the-quran-in-kashmiri",
@@ -482,7 +476,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/bd41e24a31710397/bd41e24a31710397.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "vividh-bharati-nagpur-marathi",
@@ -761,4 +756,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

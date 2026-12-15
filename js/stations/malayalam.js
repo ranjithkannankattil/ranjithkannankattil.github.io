@@ -91,6 +91,9 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://stream.aiir.com/dbv0rxpwp6ytv"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -213,9 +216,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://ice42.securenetsystems.net/CR90?type=.mp3"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -255,9 +255,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -341,9 +338,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/radiomattoli/stream"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -353,10 +347,7 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/radioculive/stream"
     ],
-    "added": "2026-11-22",
-    "br": [
-      320
-    ]
+    "added": "2026-11-22"
   },
   {
     "id": "enteradio",
@@ -364,9 +355,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/enteradio/stream"
-    ],
-    "br": [
-      112
     ]
   },
   {
@@ -423,9 +411,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/ahaliafm/stream"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -514,7 +499,7 @@ window.STATIONS = [
       "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
     ],
     "br": [
-      151,
+      149,
       135
     ]
   },
@@ -1035,10 +1020,7 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/avefm/stream"
     ],
-    "added": "2026-11-23",
-    "br": [
-      256
-    ]
+    "added": "2026-11-23"
   },
   {
     "id": "shalomradio",
@@ -1116,9 +1098,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ice7.securenetsystems.net/AMENFM"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -1332,10 +1311,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      94
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "aural-oldies",
@@ -1506,7 +1482,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-14",
     "br": [
-      2520
+      2530
     ]
   },
   {
@@ -1593,7 +1569,10 @@ window.STATIONS = [
     "streams": [
       "https://soundbox.hashnix.club/radio.mp3"
     ],
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T05:09Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

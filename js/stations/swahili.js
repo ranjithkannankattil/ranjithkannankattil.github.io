@@ -239,9 +239,7 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -803,7 +801,9 @@ window.STATIONS = [
       "https://milelefm-atunwadigital.streamguys1.com/milelefm"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "vision-radio",
@@ -836,10 +836,7 @@ window.STATIONS = [
     "streams": [
       "https://radios.solumedia.com/6432/stream"
     ],
-    "added": "2026-12-07",
-    "br": [
-      32
-    ]
+    "added": "2026-12-07"
   },
   {
     "id": "jambo-fm",
@@ -993,9 +990,7 @@ window.STATIONS = [
       "https://dc4.serverse.com/proxy/aqzyrakq/stream"
     ],
     "added": "2026-12-09",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "uptown-radio",
@@ -1134,10 +1129,7 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/sibukafm/sibuka"
     ],
-    "added": "2026-12-11",
-    "br": [
-      192
-    ]
+    "added": "2026-12-11"
   },
   {
     "id": "mikwekwe-fm",
@@ -1326,7 +1318,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/xfdc36hmyk8uv"
     ],
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "br": [
+      128
+    ]
   },
   {
     "id": "bethel-radio-kenya",
@@ -1335,7 +1330,10 @@ window.STATIONS = [
     "streams": [
       "https://a5.asurahosting.com:7290/Kenya"
     ],
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "br": [
+      128
+    ]
   },
   {
     "id": "shammah-fm",
@@ -1344,7 +1342,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.rcast.net/71593"
     ],
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "nbs-89-4-fm",
+    "name": "NBS 89.4 FM",
+    "category": "music",
+    "streams": [
+      "https://khodeyo.radioca.st/stream"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "id": "89-smart-fm",
+    "name": "89 Smart FM",
+    "category": "music",
+    "streams": [
+      "https://smart.radioca.st/stream"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "id": "vuuka-fm",
+    "name": "Vuuka FM",
+    "category": "music",
+    "streams": [
+      "https://vuukafm-atunwadigital.streamguys1.com/vuukafm"
+    ],
+    "added": "2026-12-15"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

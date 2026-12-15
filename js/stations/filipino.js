@@ -90,8 +90,8 @@ window.STATIONS = [
       "https://stream.zeno.fm/26ea0anpms8uv"
     ],
     "br": [
-      128,
-      128
+      64,
+      64
     ]
   },
   {
@@ -616,7 +616,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -711,7 +711,10 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      96,
+      96
+    ]
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -1081,7 +1084,9 @@ window.STATIONS = [
       "https://listen.radioking.com/radio/119053/stream/158503"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "sweet-cali-dylan",
@@ -1120,4 +1125,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

@@ -1113,9 +1113,7 @@ window.STATIONS = [
       "https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-misiek",
@@ -1698,7 +1696,9 @@ window.STATIONS = [
       "https://streaming.radio.lublin.pl:8843/radiofreeeacp"
     ],
     "added": "2026-11-10",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "eska-odz",
@@ -1761,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

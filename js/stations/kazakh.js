@@ -9,7 +9,9 @@ window.STATIONS = [
     "streams": [
       "https://live.zhanafm.kz:8443/vasheradio"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "darhan-radio",
@@ -160,6 +162,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qtfm.cn/live/1908/64k.mp3"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -306,7 +311,9 @@ window.STATIONS = [
       "https://listen9.myradio24.com/8134"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "station-9",
@@ -321,4 +328,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

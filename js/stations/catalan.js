@@ -274,7 +274,9 @@ window.STATIONS = [
     "streams": [
       "https://directe.eixamplebarcelonaradio.com:8443/radioOnline"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "comboi-la-radio-de-la-terreta",
@@ -1713,6 +1715,15 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "can10fm",
+    "name": "Can10FM",
+    "category": "music",
+    "streams": [
+      "https://radios.solumedia.com/6716/stream"
+    ],
+    "added": "2026-12-15"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

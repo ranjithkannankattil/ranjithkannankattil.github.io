@@ -123,9 +123,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/eventas/stream"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -226,7 +223,7 @@ window.STATIONS = [
       "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8"
     ],
     "br": [
-      89
+      90
     ]
   },
   {
@@ -410,4 +407,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

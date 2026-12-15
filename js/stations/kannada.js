@@ -143,9 +143,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio028/hlspbaudio028_Auto.m3u8"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -173,9 +170,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio027/hlspbaudio027_Auto.m3u8"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -198,7 +192,9 @@ window.STATIONS = [
       "https://stream.aiir.com/dbv0rxpwp6ytv"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "translation-of-the-quran-in-kannada",
@@ -285,7 +281,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/113d144f4ecf1dd5/113d144f4ecf1dd5.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-karwar",
@@ -357,4 +354,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

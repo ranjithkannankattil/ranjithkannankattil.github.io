@@ -9,10 +9,6 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/cde7bdd265f54e70/cde7bdd265f54e70.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
-    ],
-    "br": [
-      0,
-      94
     ]
   },
   {
@@ -66,10 +62,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio112/playlist.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      85
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "akashvani-baripada",
@@ -96,7 +89,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/01249e3a4e4625bf/01249e3a4e4625bf.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-balangir",
@@ -171,4 +165,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

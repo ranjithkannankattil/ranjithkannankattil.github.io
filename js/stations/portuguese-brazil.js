@@ -811,9 +811,7 @@ window.STATIONS = [
       "https://8214.brasilstream.com.br/stream"
     ],
     "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "98-rock",
@@ -1383,7 +1381,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1597,7 +1595,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br/8300/stream/"
     ],
-    "added": "2026-11-07"
+    "added": "2026-11-07",
+    "br": [
+      128
+    ]
   },
   {
     "id": "gold-classic",
@@ -1765,4 +1766,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

@@ -207,7 +207,9 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "24-breaking-live",
@@ -238,9 +240,7 @@ window.STATIONS = [
     "streams": [
       "https://online-radio.nv.ua/radionv.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "fm-95-2",
@@ -412,6 +412,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://cast.mediaonline.net.ua/prmfm320"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -456,7 +459,10 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/avtoradio"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-3",
@@ -515,7 +521,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.retrolan.party:8000/radio.mp3"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      192
+    ]
   },
   {
     "id": "station-5",
@@ -740,7 +749,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.dobreff.com/ukraine.mp3"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      192
+    ]
   },
   {
     "id": "mj-play-fm",
@@ -1206,7 +1218,9 @@ window.STATIONS = [
       "https://cdn-br2.live-tv.cloud/sferarvFM/320k/icecast.audio"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "novaline",
@@ -1348,7 +1362,9 @@ window.STATIONS = [
       "https://cdn-br2.live-tv.cloud/sferarvFM/64k/icecast.audio"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "fm-9",
@@ -1525,10 +1541,7 @@ window.STATIONS = [
     "streams": [
       "https://c2.auracast.net:8048/stream"
     ],
-    "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "added": "2026-12-01"
   },
   {
     "id": "aw-kiev",
@@ -1607,13 +1620,13 @@ window.STATIONS = [
     "name": "HITS 80s",
     "category": "music",
     "streams": [
-      "https://c2.auracast.net:8048/stream",
-      "https://stream.laut.fm/hits_80s"
+      "https://stream.laut.fm/hits_80s",
+      "https://c2.auracast.net:8048/stream"
     ],
     "added": "2026-12-02",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1661,7 +1674,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      93
+      128
     ]
   },
   {
@@ -1761,4 +1774,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

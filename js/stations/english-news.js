@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -457,9 +457,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "where": "Malaysia",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "falklands-radio-530-stanley",
@@ -891,10 +889,7 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net:80/VOB929"
     ],
     "added": "2026-10-31",
-    "where": "Barbados",
-    "br": [
-      48
-    ]
+    "where": "Barbados"
   },
   {
     "id": "arirang-radio",
@@ -928,9 +923,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "where": "Malaysia",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "talksport",
@@ -1214,7 +1207,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "Qatar",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -1744,7 +1737,7 @@ window.STATIONS = [
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1796,7 +1789,10 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "where": "The Philippines",
-    "offline": true
+    "br": [
+      96,
+      96
+    ]
   },
   {
     "id": "info-radio-ghana",
@@ -1808,7 +1804,7 @@ window.STATIONS = [
     "added": "2026-11-12",
     "where": "Ghana",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1902,4 +1898,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

@@ -32,8 +32,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8"
     ],
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "all4masti",
@@ -96,9 +95,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice9.securenetsystems.net/CIRVFM"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -129,9 +125,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice24.securenetsystems.net/CKYE"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -140,9 +133,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -217,9 +207,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice66.securenetsystems.net/CIRF"
-    ],
-    "br": [
-      48
     ]
   },
   {
@@ -323,7 +310,9 @@ window.STATIONS = [
       "https://stream.aiir.com/dbv0rxpwp6ytv"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "red-fm",
@@ -332,10 +321,7 @@ window.STATIONS = [
     "streams": [
       "https://ice24.securenetsystems.net/CKYE?playSessionID=FEC6C3A5-AAAF-839F-F4F9CC684849AEA6"
     ],
-    "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "live-gurbani-sri-darbar-sahib-sgpc",
@@ -479,4 +465,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

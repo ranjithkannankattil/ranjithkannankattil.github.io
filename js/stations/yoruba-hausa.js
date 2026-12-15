@@ -50,9 +50,7 @@ window.STATIONS = [
     "streams": [
       "https://cast1.asurahosting.com/proxy/brightb1/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "usaku-fm-90-5",
@@ -242,4 +240,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

@@ -9,7 +9,9 @@ window.STATIONS = [
     "streams": [
       "https://ice31.securenetsystems.net/TIMESFM"
     ],
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "twr-malawi",
@@ -40,9 +42,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/btsynod"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "angoni-radio",
@@ -158,7 +158,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/yetu"
     ],
     "br": [
-      120
+      64
     ]
   },
   {
@@ -264,7 +264,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/tigabane"
     ],
     "br": [
-      64
+      140
     ]
   },
   {
@@ -468,9 +468,7 @@ window.STATIONS = [
       "https://radioalinafe.live/stream"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "love-fm",
@@ -545,4 +543,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

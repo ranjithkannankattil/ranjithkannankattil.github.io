@@ -8,13 +8,13 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC_SC",
-      "https://22593.live.streamtheworld.com/RFMAAC.aac",
-      "https://23603.live.streamtheworld.com/RFMAAC.aac"
+      "https://23603.live.streamtheworld.com/RFMAAC.aac",
+      "https://22593.live.streamtheworld.com/RFMAAC.aac"
     ],
     "br": [
       64,
       64,
-      64
+      0
     ]
   },
   {
@@ -38,7 +38,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -130,8 +130,9 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      167
-    ]
+      166
+    ],
+    "offline": true
   },
   {
     "id": "m80-radio-ballads",
@@ -141,7 +142,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80ballads.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -234,7 +235,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -256,7 +257,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -275,10 +276,12 @@ window.STATIONS = [
     "name": "Antena 3",
     "category": "music",
     "streams": [
+      "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8",
       "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      168
+      168,
+      170
     ]
   },
   {
@@ -311,9 +314,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      164
-    ],
-    "offline": true
+      181
+    ]
   },
   {
     "id": "cidade-fm-2",
@@ -323,7 +325,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -375,14 +377,13 @@ window.STATIONS = [
     "name": "Antena 2",
     "category": "music",
     "streams": [
-      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR",
-      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8"
+      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8",
+      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR"
     ],
     "br": [
-      262,
-      259
-    ],
-    "offline": true
+      259,
+      262
+    ]
   },
   {
     "id": "rca-radio-clube-de-armamar",
@@ -436,7 +437,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -459,7 +460,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -471,8 +472,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      172
-    ]
+      169
+    ],
+    "offline": true
   },
   {
     "id": "antena-1-acores-portugal",
@@ -483,7 +485,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      180
+      182
     ]
   },
   {
@@ -551,9 +553,7 @@ window.STATIONS = [
       "https://22593.live.streamtheworld.com/RADIO_RENASCENCAAAC.aac"
     ],
     "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "antena-2-opera",
@@ -744,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -767,7 +767,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -779,7 +779,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -791,7 +791,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -848,7 +848,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -872,7 +872,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -908,7 +908,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -956,7 +956,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1065,7 +1065,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128,
+      127,
       128
     ]
   },
@@ -1149,9 +1149,7 @@ window.STATIONS = [
       "https://player.radiocalheta.pt/listen/radiocalheta/live"
     ],
     "added": "2026-11-01",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-comercial-natal",
@@ -1162,7 +1160,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1356,7 +1354,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      320
+      160
     ]
   },
   {
@@ -1452,7 +1450,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      167
+      169
     ]
   },
   {
@@ -1600,7 +1598,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      166
+      167
     ]
   },
   {
@@ -1772,4 +1770,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

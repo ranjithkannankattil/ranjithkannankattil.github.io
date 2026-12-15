@@ -86,9 +86,7 @@ window.STATIONS = [
     "streams": [
       "https://www.desizoneradio.com/relay3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "big-92-7-fm",
@@ -118,9 +116,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
-    ],
-    "br": [
-      94
     ]
   },
   {
@@ -354,8 +349,7 @@ window.STATIONS = [
     "hidden": true,
     "br": [
       32
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-mirchi-usa",
@@ -507,8 +501,7 @@ window.STATIONS = [
     "hidden": true,
     "br": [
       32
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "sandesh-radio",
@@ -686,7 +679,9 @@ window.STATIONS = [
       "https://stream.aiir.com/dbv0rxpwp6ytv"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "shaiva-lahari",
@@ -921,10 +916,7 @@ window.STATIONS = [
     "streams": [
       "https://ice6.securenetsystems.net/INTRADIO?type=.mp3"
     ],
-    "added": "2026-10-28",
-    "br": [
-      32
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "hits-fm-91-2",
@@ -1339,7 +1331,6 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio083/playlist.m3u8"
     ],
     "added": "2026-11-03",
-    "offline": true,
     "hidden": true
   },
   {
@@ -1597,7 +1588,9 @@ window.STATIONS = [
       "https://spice988fm.radioca.st/stream"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "bhakti-world-media-shri-ram",
@@ -1749,10 +1742,7 @@ window.STATIONS = [
     "streams": [
       "https://ice66.securenetsystems.net/TAJ"
     ],
-    "added": "2026-11-09",
-    "br": [
-      32
-    ]
+    "added": "2026-11-09"
   },
   {
     "id": "hindvani-fm",
@@ -1794,8 +1784,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/278ca8613f27411e/278ca8613f27411e.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "fm-rainbow-kanpur",
@@ -1804,8 +1793,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c0df5324304ad39e/c0df5324304ad39e.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-lucknow",
@@ -2066,8 +2054,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/0b6f48bb61b49957/0b6f48bb61b49957.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-shimla-fm",
@@ -2229,8 +2216,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/4934ba16034cf481/4934ba16034cf481.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-indore",
@@ -2284,7 +2270,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/f1fadabe736fb80d/f1fadabe736fb80d.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-sagar",
@@ -2527,10 +2514,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio233/playlist.m3u8"
     ],
-    "added": "2026-12-08",
-    "br": [
-      148
-    ]
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-kotputli",
@@ -2542,4 +2526,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

@@ -71,8 +71,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mettaswara.com:8700/d4d"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "delta-fm",
@@ -96,6 +95,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streaming.campursarifm.com/listen/campursari/campursari892"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -341,7 +343,9 @@ window.STATIONS = [
     "streams": [
       "https://i.klikhost.com:8500/;super.mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "bahtera-yudha-fm-surabaya",
@@ -358,7 +362,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.heartline.co.id:8443/djati_aceh"
     ],
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "sebayu-fm-tegal",
@@ -856,7 +862,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -892,8 +898,7 @@ window.STATIONS = [
     "streams": [
       "https://mettaswara.com:8700//slowrock"
     ],
-    "added": "2026-10-29",
-    "offline": true
+    "added": "2026-10-29"
   },
   {
     "id": "rri-pro-4-101-3-fm-tanjungpinang",
@@ -940,7 +945,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-30",
     "br": [
-      64
+      94
     ]
   },
   {
@@ -1404,7 +1409,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      80
+      64
     ]
   },
   {
@@ -1613,7 +1618,9 @@ window.STATIONS = [
       "https://s2.free-shoutcast.com/stream/18096"
     ],
     "added": "2026-11-12",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "onix-radio",
@@ -1647,9 +1654,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9616/stream"
     ],
     "added": "2026-11-14",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "cybernet-fm-banjarmasin",
@@ -1691,4 +1696,4 @@ window.STATIONS = [
     "added": "2026-11-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

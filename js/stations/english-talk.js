@@ -242,11 +242,13 @@ window.STATIONS = [
     "name": "Cape Talk",
     "category": "world",
     "streams": [
+      "https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC?dist=CapeTalkWeb&pname=TDSdk",
       "https://22733.live.streamtheworld.com/CAPE_TALK_SC"
     ],
     "where": "South Africa",
     "br": [
-      64
+      32,
+      0
     ]
   },
   {
@@ -260,7 +262,7 @@ window.STATIONS = [
     "where": "South Africa",
     "br": [
       64,
-      0
+      64
     ]
   },
   {
@@ -906,10 +908,7 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net:80/VOB929"
     ],
     "added": "2026-10-29",
-    "where": "Barbados",
-    "br": [
-      48
-    ]
+    "where": "Barbados"
   },
   {
     "id": "dublin-s-98fm",
@@ -1059,9 +1058,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "where": "Malaysia",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "cna-938-live-singapore",
@@ -1436,7 +1433,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "Qatar",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -1613,8 +1610,7 @@ window.STATIONS = [
       "https://ice42.securenetsystems.net/TAMBRIN"
     ],
     "added": "2026-11-07",
-    "where": "Trinidad And Tobago",
-    "offline": true
+    "where": "Trinidad And Tobago"
   },
   {
     "id": "ghana-waves-radio",
@@ -1880,4 +1876,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

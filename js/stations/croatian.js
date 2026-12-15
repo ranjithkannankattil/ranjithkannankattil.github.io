@@ -861,11 +861,13 @@ window.STATIONS = [
     "name": "HRT Radio Rijeka",
     "category": "music",
     "streams": [
+      "https://25683.live.streamtheworld.com/RIJEKAAAC_SC",
       "https://29103.live.streamtheworld.com/RIJEKAAAC_SC"
     ],
     "added": "2026-11-01",
     "br": [
-      64
+      64,
+      0
     ]
   },
   {
@@ -985,7 +987,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -1188,7 +1190,9 @@ window.STATIONS = [
       "https://stream1.srvnetplus.com:18039/radio/8020/radio.mp3?type=.mp3/*.mp3"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-borovo",
@@ -1477,6 +1481,15 @@ window.STATIONS = [
     "br": [
       56
     ]
+  },
+  {
+    "id": "radio-roza",
+    "name": "Radio Roža",
+    "category": "music",
+    "streams": [
+      "https://radio.radio-roza.org/listen/radioroza/live.mp3"
+    ],
+    "added": "2026-12-15"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

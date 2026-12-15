@@ -327,7 +327,9 @@ window.STATIONS = [
     "streams": [
       "https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8"
     ],
-    "offline": true
+    "br": [
+      250
+    ]
   },
   {
     "id": "requestradio-string-alt",
@@ -349,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2492
+      2446
     ]
   },
   {
@@ -420,7 +422,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -480,7 +482,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-13",
     "br": [
-      48
+      52
     ]
   },
   {
@@ -648,7 +650,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -791,7 +793,9 @@ window.STATIONS = [
       "https://rsas.bkk.fm/spot"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "jakkajee-radio-station",
@@ -878,4 +882,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

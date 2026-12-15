@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      126
+      156
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      137
+      148
     ]
   },
   {
@@ -63,7 +63,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "replay-news",
@@ -351,7 +352,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1147
+      1141
     ]
   },
   {
@@ -364,7 +365,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1313
+      1273
     ]
   },
   {
@@ -377,7 +378,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1139
+      1154
     ]
   },
   {
@@ -389,7 +390,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      97
+      95
     ]
   },
   {
@@ -414,7 +415,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1152
+      1150
     ]
   },
   {
@@ -427,8 +428,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4419
-    ]
+      4434
+    ],
+    "offline": true
   },
   {
     "id": "96-kool-fm",
@@ -619,7 +621,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1149
+      1148
     ]
   },
   {
@@ -632,7 +634,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1145
+      1137
     ]
   },
   {
@@ -654,7 +656,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1148
+      1152
     ]
   },
   {
@@ -707,11 +709,16 @@ window.STATIONS = [
     "name": "SBS Love FM",
     "category": "music",
     "streams": [
+      "https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTczNzQ1MzksInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiMWQ1NDQyYTItYjBiMi00MTM4LTlhM2QtNmYwZDUzZjJlY2U3IiwiaWF0IjoxNzk3MzMxMzM5fQ.HLzkXurldUqLiouajDDXJzaDNbspjGoU7uPKDmHr06c",
       "https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcyMDE3NDAsInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiZDgzNGZjNzUtMGQ3Mi00OTQxLWEzN2EtZDc0M2U3OTFmNjhjIiwiaWF0IjoxNzk3MTU4NTQwfQ.W81pcXmCgyeFEJN3NImAH-UKc_m22DZa47BriYcZpfA",
       "https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwMjg5NDQsInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNjZkZTVmZGQtMWQ3Yy00YjMwLTgyODQtN2RjMzQ4MDhlMDA0IiwiaWF0IjoxNzk2OTg1NzQ0fQ.639t0k81Qzy-kA4iuXDmSWkC4KYZh7vGdt51MoXsXTQ"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      147,
+      0,
+      0
+    ]
   },
   {
     "id": "cpbc",
@@ -817,7 +824,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2246
+      2219
     ]
   },
   {
@@ -891,4 +898,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

@@ -38,9 +38,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio032/playlist.m3u8"
-    ],
-    "br": [
-      95
     ]
   },
   {
@@ -144,7 +141,9 @@ window.STATIONS = [
       "https://stream.aiir.com/dbv0rxpwp6ytv"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "akashvani-markapur",
@@ -273,4 +272,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

@@ -177,7 +177,7 @@ window.STATIONS = [
       "https://lb-hls.cdn.bg/2032/fls/Kardzhali.stream/playlist.m3u8"
     ],
     "br": [
-      70
+      71
     ]
   },
   {
@@ -449,7 +449,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -568,9 +568,7 @@ window.STATIONS = [
       "https://29103.live.streamtheworld.com/RADIO_ENERGYAAC_H.aac"
     ],
     "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-nova",
@@ -956,7 +954,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -1216,11 +1214,13 @@ window.STATIONS = [
     "name": "Radio Energy NRJ Bulgaria",
     "category": "music",
     "streams": [
+      "https://play.global.audio/nrj128",
       "https://29003.live.streamtheworld.com/RADIO_ENERGYAAC_L.aac?dist=WEBSITEBG&dist=DESKTOP"
     ],
     "added": "2026-12-04",
     "br": [
-      48
+      128,
+      0
     ]
   },
   {
@@ -1267,9 +1267,7 @@ window.STATIONS = [
       "https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP"
     ],
     "added": "2026-12-04",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "bg-radio",
@@ -1375,6 +1373,24 @@ window.STATIONS = [
     "br": [
       320
     ]
+  },
+  {
+    "id": "radio-ai-teleorman",
+    "name": "Radio AI Teleorman",
+    "category": "music",
+    "streams": [
+      "https://radio.s366.online/api/radio/stream.mp3"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "id": "darik-radio",
+    "name": "Дарик Радио (Darik Radio)",
+    "category": "news",
+    "streams": [
+      "https://a12.asurahosting.com/listen/darik_radio/radio.mp3?station=darik-radio"
+    ],
+    "added": "2026-12-15"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

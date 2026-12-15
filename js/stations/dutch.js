@@ -71,7 +71,7 @@ window.STATIONS = [
     ],
     "br": [
       192,
-      96
+      0
     ]
   },
   {
@@ -276,7 +276,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/willy.mp3"
     ],
     "br": [
-      95,
+      96,
       128
     ]
   },
@@ -523,9 +523,7 @@ window.STATIONS = [
       "https://28983.live.streamtheworld.com/SRGSTR07AAC_SC"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "veronica-rock-radio",
@@ -608,7 +606,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -644,7 +642,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -664,7 +662,9 @@ window.STATIONS = [
       "https://25243.live.streamtheworld.com/KINK_SC"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "omroep-zeeland-radio",
@@ -687,7 +687,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -815,9 +815,7 @@ window.STATIONS = [
       "https://22723.live.streamtheworld.com/SRGSTR03AAC_SC"
     ],
     "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "pinguin-classics",
@@ -851,9 +849,7 @@ window.STATIONS = [
       "https://22663.live.streamtheworld.com/KINK_90S_SC"
     ],
     "added": "2026-10-27",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "only-80-s-radio",
@@ -1017,7 +1013,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1097,11 +1093,13 @@ window.STATIONS = [
     "name": "Radio 538 Party",
     "category": "music",
     "streams": [
+      "https://28553.live.streamtheworld.com/TLPSTR16_SC",
       "https://22533.live.streamtheworld.com/TLPSTR16_SC"
     ],
     "added": "2026-10-31",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1115,7 +1113,7 @@ window.STATIONS = [
     "added": "2026-10-31",
     "br": [
       192,
-      0
+      192
     ]
   },
   {
@@ -1150,9 +1148,7 @@ window.STATIONS = [
       "https://29043.live.streamtheworld.com/KINK_DNA_SC"
     ],
     "added": "2026-11-01",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "pinguin-on-the-rocks",
@@ -1207,8 +1203,8 @@ window.STATIONS = [
     "name": "Sky Radio Smooth Hits",
     "category": "music",
     "streams": [
-      "https://22673.live.streamtheworld.com/SRGSTR15AAC_SC",
-      "https://25223.live.streamtheworld.com/SRGSTR15AAC_SC"
+      "https://25223.live.streamtheworld.com/SRGSTR15AAC_SC",
+      "https://22673.live.streamtheworld.com/SRGSTR15AAC_SC"
     ],
     "added": "2026-11-01",
     "br": [
@@ -1329,9 +1325,7 @@ window.STATIONS = [
       "https://22613.live.streamtheworld.com/TLPSTR19_SC"
     ],
     "added": "2026-11-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "bnl",
@@ -1520,9 +1514,7 @@ window.STATIONS = [
       "https://stream.qmusic.nl/10s/aac"
     ],
     "added": "2026-11-05",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "br6-radio",
@@ -1569,7 +1561,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1637,11 +1629,13 @@ window.STATIONS = [
     "name": "SoulRadio",
     "category": "music",
     "streams": [
+      "https://20073.live.streamtheworld.com/SOULRADIOAAC_SC",
       "https://29093.live.streamtheworld.com/SOULRADIOAAC_SC"
     ],
     "added": "2026-11-07",
     "br": [
-      96
+      96,
+      0
     ]
   },
   {
@@ -1652,9 +1646,7 @@ window.STATIONS = [
       "https://22713.live.streamtheworld.com/TLPSTR21_SC"
     ],
     "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "bnr-business-beats",
@@ -1789,4 +1781,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

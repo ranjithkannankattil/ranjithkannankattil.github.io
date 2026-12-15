@@ -509,9 +509,7 @@ window.STATIONS = [
       "https://stream.slagr-radio.cz/pisnicka"
     ],
     "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-expres-2",
@@ -548,8 +546,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       96
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "ta3",
@@ -561,7 +558,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      631
+      632
     ]
   },
   {
@@ -727,7 +724,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -739,7 +736,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -911,4 +908,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

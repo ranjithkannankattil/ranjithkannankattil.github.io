@@ -118,7 +118,8 @@ window.STATIONS = [
     ],
     "br": [
       210
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "kn-music-tv",
@@ -217,7 +218,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4180
+      3980
     ]
   },
   {
@@ -230,7 +231,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2342
+      2380
     ]
   },
   {
@@ -406,7 +407,9 @@ window.STATIONS = [
       "https://listen.radioking.com/radio/103396/stream/142219"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "azrbaycan-beynlxalq-radiosu",
@@ -428,4 +431,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

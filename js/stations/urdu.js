@@ -149,9 +149,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice8.securenetsystems.net/SGTRADIO"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -286,7 +283,9 @@ window.STATIONS = [
       "https://stream.aiir.com/dbv0rxpwp6ytv"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-vivid-voice",
@@ -331,10 +330,7 @@ window.STATIONS = [
     "streams": [
       "https://ice24.securenetsystems.net/CKYE"
     ],
-    "added": "2026-10-23",
-    "br": [
-      32
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "radio-mirpur",
@@ -368,9 +364,7 @@ window.STATIONS = [
       "https://isb.power99.live/stream"
     ],
     "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-urdu",
@@ -391,10 +385,7 @@ window.STATIONS = [
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
     ],
-    "added": "2026-11-13",
-    "br": [
-      32
-    ]
+    "added": "2026-11-13"
   },
   {
     "id": "friendchatzone-radio",
@@ -608,4 +599,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

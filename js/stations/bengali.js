@@ -40,7 +40,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/spqbxkqxdf9uv"
     ],
     "br": [
-      96
+      56
     ]
   },
   {
@@ -142,7 +142,9 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/1743/stream/125"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "peoples-radio",
@@ -249,7 +251,9 @@ window.STATIONS = [
       "https://stream.aiir.com/dbv0rxpwp6ytv"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "translation-of-the-quran-in-bengali",
@@ -283,7 +287,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/8sn7cac604zuv"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "hemel-music",
@@ -409,4 +415,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

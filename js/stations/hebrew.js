@@ -135,7 +135,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      0
+      64
     ]
   },
   {
@@ -288,9 +288,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/101fm"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-angelika",
@@ -410,7 +408,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      147
+      146
     ]
   },
   {
@@ -570,10 +568,7 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23",
-    "br": [
-      32
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "kol-radio",
@@ -620,7 +615,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -918,10 +913,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/yezreel"
     ],
-    "added": "2026-12-05",
-    "br": [
-      128
-    ]
+    "added": "2026-12-05"
   },
   {
     "id": "toker-fm",
@@ -991,9 +983,7 @@ window.STATIONS = [
       "https://liveradio.co.il/kolhagolan"
     ],
     "added": "2026-12-06",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "kol-ramat-hasharon",
@@ -1002,10 +992,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/1036"
     ],
-    "added": "2026-12-07",
-    "br": [
-      192
-    ]
+    "added": "2026-12-07"
   },
   {
     "id": "radio-770-jerusalem",
@@ -1066,6 +1053,15 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "radio-bb-vostok-bukharian-radio",
+    "name": "Radio BB Vostok - Bukharian Radio",
+    "category": "music",
+    "streams": [
+      "https://liveradio.co.il:1100/stream"
+    ],
+    "added": "2026-12-15"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

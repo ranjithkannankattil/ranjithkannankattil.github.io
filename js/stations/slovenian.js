@@ -7,12 +7,12 @@ window.STATIONS = [
     "name": "Radio 1",
     "category": "news",
     "streams": [
-      "https://live.radio.si/Radio1",
-      "https://live.radio1.si/Radio1"
+      "https://live.radio1.si/Radio1",
+      "https://live.radio.si/Radio1"
     ],
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -534,4 +534,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

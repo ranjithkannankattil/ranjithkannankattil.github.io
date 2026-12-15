@@ -77,7 +77,8 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "axa-rojava",
@@ -218,9 +219,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://live.radyositesihazir.com:8056/stream"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -240,9 +238,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://anadolu.liderhost.com.tr/9078/stream"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -362,4 +357,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

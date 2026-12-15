@@ -293,9 +293,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radios.albaniadigitalradio.al/albanialoveradio"
-    ],
-    "br": [
-      160
     ]
   },
   {
@@ -494,10 +491,7 @@ window.STATIONS = [
     "streams": [
       "https://radios.albaniadigitalradio.al/albaniaradiodj"
     ],
-    "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "radio-popullore",
@@ -705,7 +699,9 @@ window.STATIONS = [
       "https://streams.radiomast.io/346318d3-5312-4a69-8f80-64d75640fd35"
     ],
     "added": "2026-11-13",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-helix-104-4-fm",
@@ -811,7 +807,9 @@ window.STATIONS = [
       "https://listen.radioking.com/radio/261226/stream/306193"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "mango-hd-radio-albania",
@@ -874,4 +872,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

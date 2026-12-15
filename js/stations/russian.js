@@ -155,7 +155,7 @@ window.STATIONS = [
       "https://rock.volna.top/RusRock"
     ],
     "br": [
-      128
+      48
     ]
   },
   {
@@ -188,7 +188,7 @@ window.STATIONS = [
       "https://retro.volna.top/Retro"
     ],
     "br": [
-      128
+      48
     ]
   },
   {
@@ -492,7 +492,9 @@ window.STATIONS = [
       "https://live.zhanafm.kz:8443/vasheradio"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "fm-70e",
@@ -595,9 +597,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/52"
     ],
     "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "95-6-fm",
@@ -677,7 +677,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -816,7 +816,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.retrolan.party:8000/radio.mp3"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-gameplay",
@@ -1539,9 +1542,7 @@ window.STATIONS = [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
     "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "89-1fm",
@@ -1682,11 +1683,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.discomagic.ru/all"
     ],
-    "br": [
-      192
-    ],
     "added": "2026-12-04",
     "logo": "https://discomagic.ru/apple-touch-icon.png"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

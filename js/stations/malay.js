@@ -105,9 +105,7 @@ window.STATIONS = [
     "streams": [
       "https://22243.live.streamtheworld.com/TERENGGANU_FMAAC_SC"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "myfriends-station",
@@ -308,7 +306,9 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "maccfm-my",
@@ -407,4 +407,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

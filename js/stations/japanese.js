@@ -384,7 +384,9 @@ window.STATIONS = [
     "streams": [
       "https://aska.ru-hoster.com:8093/mikuparu"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "sbs-popasia",
@@ -438,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1274
+      1250
     ]
   },
   {
@@ -663,7 +665,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      112
+      256
     ]
   },
   {
@@ -1278,7 +1280,10 @@ window.STATIONS = [
     "streams": [
       "https://soundbox.hashnix.club/radio.mp3"
     ],
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

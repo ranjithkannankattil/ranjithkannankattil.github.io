@@ -15,12 +15,14 @@ window.STATIONS = [
     "name": "Virgin Radio Türkiye",
     "category": "music",
     "streams": [
+      "https://23613.live.streamtheworld.com/VIRGIN_RADIOAAC_SC",
       "https://29073.live.streamtheworld.com/VIRGIN_RADIO_SC",
       "https://29103.live.streamtheworld.com/VIRGIN_RADIO_SC"
     ],
     "br": [
       64,
-      64
+      0,
+      0
     ]
   },
   {
@@ -304,7 +306,7 @@ window.STATIONS = [
       "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -435,7 +437,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      336
+      273
     ]
   },
   {
@@ -567,7 +569,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -578,7 +580,8 @@ window.STATIONS = [
       "https://radyo.ilef.net/stream"
     ],
     "added": "2026-10-24",
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "yaren-fm",
@@ -612,7 +615,9 @@ window.STATIONS = [
       "https://radyo24.radyotvonline.net/radyo24"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radyo-sarkams",
@@ -636,7 +641,8 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radyo-mezopotamya",
@@ -672,7 +678,8 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "dinamo-fm-legacy",
@@ -694,7 +701,9 @@ window.STATIONS = [
       "https://stream.radiotedu.com/lofi"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "canliradyo-tr-canl-radyo-mac-dinle",
@@ -817,10 +826,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radyositesihazir.com:8056/stream"
     ],
-    "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "radyo-nida",
@@ -1237,7 +1243,8 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "bestefm",
@@ -1327,7 +1334,8 @@ window.STATIONS = [
     "added": "2026-11-04",
     "br": [
       106
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "gonul-fm-97-3",
@@ -1419,10 +1427,7 @@ window.STATIONS = [
     "streams": [
       "https://anadolu.liderhost.com.tr/9078/stream"
     ],
-    "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "added": "2026-11-05"
   },
   {
     "id": "loops-radio-elektronica-station",
@@ -1740,4 +1745,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";

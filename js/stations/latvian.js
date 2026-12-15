@@ -86,9 +86,7 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/lounge-private"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "star-fm",
@@ -325,9 +323,7 @@ window.STATIONS = [
     "streams": [
       "https://29053.live.streamtheworld.com/EHR_SUPERHITS_GOLDAAC.aac"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "true-life-in-god-latvian",
@@ -649,9 +645,7 @@ window.STATIONS = [
       "https://28993.live.streamtheworld.com/EHR_LMT_STRAUMEAAC.aac"
     ],
     "added": "2026-10-25",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "european-hit-radio-kool-hits",
@@ -738,4 +732,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T11:35Z";
