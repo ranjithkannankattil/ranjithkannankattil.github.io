@@ -91,8 +91,7 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://stream.aiir.com/dbv0rxpwp6ytv"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radiolemonlive",
@@ -1597,4 +1596,4 @@ window.STATIONS = [
     "added": "2026-12-14"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-14T15:31Z";
+window.STATIONS_CHECKED = "2026-12-15T05:09Z";

@@ -181,7 +181,6 @@
     "malay:sandakan-fm": 1,
     "malayalam:greenradio": 112,
     "malayalam:keralafm": 112,
-    "malayalam:livefm1072": 4,
     "malayalam:mazhavilfm": 112,
     "malayalam:menorahradio": 112,
     "malayalam:njanmalayalibhakthi": 112,
@@ -2386,11 +2385,6 @@
     "fails": 2,
     "last_reason": "HTTP 503, 40 bytes",
     "since": "2026-12-14"
-  },
-  "https://stream.aiir.com/dbv0rxpwp6ytv": {
-    "fails": 32,
-    "last_reason": "HTTP 503, 40 bytes",
-    "since": "2026-12-13"
   },
   "https://stream.crete.ovh:8443/1": {
     "fails": 7,
