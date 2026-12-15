@@ -90,9 +90,7 @@ window.STATIONS = [
     "streams": [
       "https://nmcdn-ea00263bf2fa4959b1207c5b169d1517.msvdn.net/icecastRelay/S92303783/lih0S0uubyJi/icecast"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "athina-984",
@@ -1080,9 +1078,7 @@ window.STATIONS = [
       "https://laikinota.gr/laikinota"
     ],
     "added": "2026-10-30",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "blue-space-107-2-fm-athens",
@@ -1500,9 +1496,7 @@ window.STATIONS = [
       "https://sp1.19cloudsnetwork.gr/8008/stream"
     ],
     "added": "2026-11-05",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "aktina-104-7",
@@ -1757,4 +1751,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

@@ -1129,7 +1129,10 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/sibukafm/sibuka"
     ],
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "br": [
+      192
+    ]
   },
   {
     "id": "mikwekwe-fm",
@@ -1354,7 +1357,10 @@ window.STATIONS = [
     "streams": [
       "https://khodeyo.radioca.st/stream"
     ],
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "br": [
+      128
+    ]
   },
   {
     "id": "89-smart-fm",
@@ -1363,7 +1369,10 @@ window.STATIONS = [
     "streams": [
       "https://smart.radioca.st/stream"
     ],
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "br": [
+      128
+    ]
   },
   {
     "id": "vuuka-fm",
@@ -1372,7 +1381,37 @@ window.STATIONS = [
     "streams": [
       "https://vuukafm-atunwadigital.streamguys1.com/vuukafm"
     ],
+    "added": "2026-12-15",
+    "br": [
+      66
+    ]
+  },
+  {
+    "id": "softradio-station",
+    "name": "SoftRadio Station",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/4c31t51b0rhvv"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "id": "bahari-fm",
+    "name": "Bahari FM",
+    "category": "music",
+    "streams": [
+      "https://baharifm-atunwadigital.streamguys1.com/baharifm"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "id": "banana-fm",
+    "name": "Banana FM",
+    "category": "music",
+    "streams": [
+      "https://bananafm.radioca.st/stream"
+    ],
     "added": "2026-12-15"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

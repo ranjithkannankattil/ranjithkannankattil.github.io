@@ -412,7 +412,7 @@ window.STATIONS = [
       "https://house.radioparty.pl:8010/"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1113,7 +1113,9 @@ window.STATIONS = [
       "https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-misiek",
@@ -1761,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

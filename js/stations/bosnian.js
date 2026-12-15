@@ -31,7 +31,9 @@ window.STATIONS = [
     "streams": [
       "https://team-data.ba:10000/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-studio-m",
@@ -414,8 +416,7 @@ window.STATIONS = [
     "added": "2026-10-24",
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-gbg-sevdah",
@@ -557,9 +558,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -703,7 +702,8 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

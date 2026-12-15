@@ -170,9 +170,7 @@ window.STATIONS = [
       "https://stream.hamropatro.com/8112"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-harpal-90-9-mhz",
@@ -259,4 +257,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

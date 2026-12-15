@@ -867,7 +867,7 @@ window.STATIONS = [
     "added": "2026-11-01",
     "br": [
       64,
-      0
+      64
     ]
   },
   {
@@ -987,7 +987,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      112
+      96
     ]
   },
   {
@@ -1214,9 +1214,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1489,7 +1487,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.radio-roza.org/listen/radioroza/live.mp3"
     ],
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

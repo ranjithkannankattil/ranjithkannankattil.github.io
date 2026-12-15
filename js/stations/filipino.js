@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      69
+      74
     ]
   },
   {
@@ -458,9 +458,7 @@ window.STATIONS = [
       "https://us1.amfmph.com/ssl/rmniloilo?mp=/stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      24
-    ]
+    "offline": true
   },
   {
     "id": "palawan-wave-fm",
@@ -711,10 +709,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -785,7 +780,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -805,9 +800,14 @@ window.STATIONS = [
     "name": "Radio 143",
     "category": "music",
     "streams": [
+      "https://live.tambayan.app/radio143.mp3",
       "https://3-144-96-209.sslip.io/radio143.mp3"
     ],
-    "added": "2026-11-28"
+    "added": "2026-11-28",
+    "br": [
+      128,
+      0
+    ]
   },
   {
     "id": "budots-box",
@@ -838,9 +838,14 @@ window.STATIONS = [
     "name": "OFW Live",
     "category": "news",
     "streams": [
+      "https://live.tambayan.app/ofw.mp3",
       "https://3-144-96-209.sslip.io/ofw.mp3"
     ],
-    "added": "2026-11-29"
+    "added": "2026-11-29",
+    "br": [
+      128,
+      0
+    ]
   },
   {
     "id": "paskong-pinoy-radio",
@@ -1125,4 +1130,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

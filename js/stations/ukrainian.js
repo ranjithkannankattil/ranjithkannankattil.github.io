@@ -240,7 +240,9 @@ window.STATIONS = [
     "streams": [
       "https://online-radio.nv.ua/radionv.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "fm-95-2",
@@ -1195,7 +1197,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      256
+      264
     ]
   },
   {
@@ -1541,7 +1543,10 @@ window.STATIONS = [
     "streams": [
       "https://c2.auracast.net:8048/stream"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "aw-kiev",
@@ -1626,7 +1631,7 @@ window.STATIONS = [
     "added": "2026-12-02",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1774,4 +1779,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

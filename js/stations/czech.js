@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3231
+      3184
     ]
   },
   {
@@ -885,9 +885,7 @@ window.STATIONS = [
       "https://ice.abradio.cz/hitradiofm128.mp3"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio7",
@@ -1051,9 +1049,7 @@ window.STATIONS = [
       "https://ice.abradio.cz/crystal128.mp3"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "mnau-tv",
@@ -1065,7 +1061,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3710
+      3332
     ]
   },
   {
@@ -1743,4 +1739,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

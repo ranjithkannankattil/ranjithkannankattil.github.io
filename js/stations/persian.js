@@ -98,6 +98,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice41.securenetsystems.net/KIRN"
+    ],
+    "br": [
+      24
     ]
   },
   {
@@ -128,6 +131,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ic2326.c1261.fastserv.com/rm128"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -202,6 +208,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice9.securenetsystems.net/SHADI"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -330,4 +339,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

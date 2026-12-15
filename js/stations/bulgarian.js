@@ -64,7 +64,9 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "badrock-hard-heavy",
@@ -449,7 +451,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      256
+      320
     ]
   },
   {
@@ -568,7 +570,9 @@ window.STATIONS = [
       "https://29103.live.streamtheworld.com/RADIO_ENERGYAAC_H.aac"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-nova",
@@ -1220,7 +1224,7 @@ window.STATIONS = [
     "added": "2026-12-04",
     "br": [
       128,
-      0
+      48
     ]
   },
   {
@@ -1267,7 +1271,9 @@ window.STATIONS = [
       "https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "bg-radio",
@@ -1381,7 +1387,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.s366.online/api/radio/stream.mp3"
     ],
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "br": [
+      128
+    ]
   },
   {
     "id": "darik-radio",
@@ -1390,7 +1399,10 @@ window.STATIONS = [
     "streams": [
       "https://a12.asurahosting.com/listen/darik_radio/radio.mp3?station=darik-radio"
     ],
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "br": [
+      320
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

@@ -33,7 +33,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/exyuretro.php"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "time-fm-gevgelija",
@@ -116,7 +118,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostream.neotel.mk/kanal103"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "makedonsko-radio-1-radio-skopje",
@@ -147,7 +151,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/mknarodna.php"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "star-radio-live-skopje-macedonia",
@@ -156,7 +162,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/starlive.php"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "star-radio-boemi-skopje-macedonia",
@@ -198,7 +206,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/narodna.php"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "star-radio-plus-skopje-macedonia",
@@ -265,7 +275,10 @@ window.STATIONS = [
     "streams": [
       "https://live.playfm.mk:8046/live"
     ],
-    "added": "2026-11-12"
+    "added": "2026-11-12",
+    "br": [
+      128
+    ]
   },
   {
     "id": "90-1-nbc-fm-narwee-90-1-fm",
@@ -289,4 +302,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

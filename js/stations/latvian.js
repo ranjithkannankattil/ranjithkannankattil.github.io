@@ -86,7 +86,9 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/lounge-private"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "star-fm",
@@ -117,9 +119,7 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-70-80-90"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-tev-lv",
@@ -323,7 +323,9 @@ window.STATIONS = [
     "streams": [
       "https://29053.live.streamtheworld.com/EHR_SUPERHITS_GOLDAAC.aac"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "true-life-in-god-latvian",
@@ -645,7 +647,9 @@ window.STATIONS = [
       "https://28993.live.streamtheworld.com/EHR_LMT_STRAUMEAAC.aac"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "european-hit-radio-kool-hits",
@@ -667,9 +671,7 @@ window.STATIONS = [
       "https://streams.radioskonto.lv:8443/skonto-hiti"
     ],
     "added": "2026-10-25",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "omh-our-music-history-since-1980",
@@ -732,4 +734,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

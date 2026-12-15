@@ -87,7 +87,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "89-4-tamil-fm",
@@ -224,8 +225,8 @@ window.STATIONS = [
     "name": "AIR Tirunelveli FM",
     "category": "music",
     "streams": [
-      "https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8",
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8"
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8",
+      "https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8"
     ]
   },
   {
@@ -350,9 +351,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://psrlive4.listenon.in/mohan?station=mohanradio"
-    ],
-    "br": [
-      48
     ]
   },
   {
@@ -363,7 +361,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8"
     ],
     "br": [
-      80
+      78
     ]
   },
   {
@@ -554,7 +552,10 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      80
+    ]
   },
   {
     "id": "mellisai-fm",
@@ -672,7 +673,8 @@ window.STATIONS = [
       "https://cast1.my-control-panel.com/proxy/geethan3/stream"
     ],
     "added": "2026-10-25",
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "tamilkaterumbufm",
@@ -801,7 +803,10 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      79
+    ]
   },
   {
     "id": "oli-968",
@@ -1755,7 +1760,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-puducherry",
@@ -1839,4 +1845,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

@@ -1723,7 +1723,10 @@ window.STATIONS = [
     "streams": [
       "https://radios.solumedia.com/6716/stream"
     ],
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

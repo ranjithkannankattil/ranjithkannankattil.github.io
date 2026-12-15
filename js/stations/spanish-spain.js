@@ -296,6 +296,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://c2.auracast.net:8048/stream"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -1410,7 +1413,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -1457,7 +1460,9 @@ window.STATIONS = [
       "https://salamanca-copesedes-rrcast.flumotion.com/copesedes/salamanca-low.mp3"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      56
+    ]
   },
   {
     "id": "esradio-granada",
@@ -1756,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

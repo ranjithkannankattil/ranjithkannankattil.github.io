@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      80
+      64
     ]
   },
   {
@@ -288,7 +288,9 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/101fm"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-angelika",
@@ -329,9 +331,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.breslevforyou.co.il/listen/halachot/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -340,9 +339,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.breslevforyou.co.il/listen/music-toravezimra/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -384,9 +380,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.breslevforyou.co.il/listen/radiobreslev/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -395,9 +388,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.breslevforyou.co.il/listen/shorts/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -408,7 +398,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      146
+      147
     ]
   },
   {
@@ -487,10 +477,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.breslevforyou.co.il/listen/books/radio.mp3"
     ],
-    "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "ivri-6",
@@ -568,7 +555,10 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      32
+    ]
   },
   {
     "id": "kol-radio",
@@ -615,7 +605,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      112
+      96
     ]
   },
   {
@@ -839,10 +829,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.ereznet.co.il/radio/8030/radio.mp3"
     ],
-    "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "radio-dudi-fm",
@@ -913,7 +900,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/yezreel"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "toker-fm",
@@ -983,7 +973,9 @@ window.STATIONS = [
       "https://liveradio.co.il/kolhagolan"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "kol-ramat-hasharon",
@@ -992,7 +984,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/1036"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-770-jerusalem",
@@ -1061,7 +1056,10 @@ window.STATIONS = [
     "streams": [
       "https://liveradio.co.il:1100/stream"
     ],
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";

@@ -597,7 +597,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/52"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "95-6-fm",
@@ -698,7 +700,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      342
+      320
     ]
   },
   {
@@ -745,9 +747,7 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-ultra",
@@ -1684,7 +1684,10 @@ window.STATIONS = [
       "https://radio.discomagic.ru/all"
     ],
     "added": "2026-12-04",
-    "logo": "https://discomagic.ru/apple-touch-icon.png"
+    "logo": "https://discomagic.ru/apple-touch-icon.png",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T11:35Z";
+window.STATIONS_CHECKED = "2026-12-15T20:28Z";
