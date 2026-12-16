@@ -163,9 +163,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "cool-fm-xbeat",
@@ -415,9 +413,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://slagerfm.netregator.hu:7813/slagerfm320.mp3"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -566,7 +561,9 @@ window.STATIONS = [
       "https://radio.streamxradio.live/listen/streamx_radio/radio.mp3"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "rabakoz-radio",
@@ -1751,4 +1748,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

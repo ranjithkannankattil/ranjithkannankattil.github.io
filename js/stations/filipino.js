@@ -90,8 +90,8 @@ window.STATIONS = [
       "https://stream.zeno.fm/26ea0anpms8uv"
     ],
     "br": [
-      64,
-      64
+      128,
+      128
     ]
   },
   {
@@ -222,9 +222,7 @@ window.STATIONS = [
     "streams": [
       "https://listen.streamaudio.co/proxy/kaibiganradio/opm"
     ],
-    "br": [
-      112
-    ]
+    "offline": true
   },
   {
     "id": "tag-91-1",
@@ -291,7 +289,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      74
+      76
     ]
   },
   {
@@ -1133,6 +1131,24 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radyo-asenso",
+    "name": "Radyo Asenso",
+    "category": "news",
+    "streams": [
+      "https://77-216-152-19.sslip.io/asenso.mp3"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "id": "radio-liwanag",
+    "name": "Radio Liwanag",
+    "category": "music",
+    "streams": [
+      "https://77-216-152-19.sslip.io/liwanag.mp3"
+    ],
+    "added": "2026-12-16"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

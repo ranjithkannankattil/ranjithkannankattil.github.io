@@ -337,6 +337,15 @@ window.STATIONS = [
     "br": [
       320
     ]
+  },
+  {
+    "id": "radio-javdan",
+    "name": "Radio Javdan · رادیو جاودان",
+    "category": "music",
+    "streams": [
+      "https://a7.asurahosting.com/listen/radio_javdan/radio.mp3"
+    ],
+    "added": "2026-12-16"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

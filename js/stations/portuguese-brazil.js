@@ -762,7 +762,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10948/stream"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      48
+    ]
   },
   {
     "id": "89fm-radio-rock",
@@ -842,9 +845,7 @@ window.STATIONS = [
       "https://servidor36.brlogic.com:8300/live?1696916321806"
     ],
     "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-verdinha-92-5-fm",
@@ -883,7 +884,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10913/stream"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      128
+    ]
   },
   {
     "id": "lovetimes-romantic-music-hits",
@@ -1515,12 +1519,10 @@ window.STATIONS = [
     "name": "Rádio Gospel Hits",
     "category": "devotional",
     "streams": [
+      "https://stream.radiogospelhits.com.br/listen/gospelhits/live",
       "https://webradio.bsoundradio.com.br/listen/gospelhits/live"
     ],
-    "added": "2026-11-06",
-    "br": [
-      64
-    ]
+    "added": "2026-11-06"
   },
   {
     "id": "012-rock-news",
@@ -1743,9 +1745,7 @@ window.STATIONS = [
       "https://radio.psybrazil.com.br/electro"
     ],
     "added": "2026-11-09",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-am-news",
@@ -1760,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

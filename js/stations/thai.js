@@ -327,7 +327,9 @@ window.STATIONS = [
     "streams": [
       "https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "requestradio-string-alt",
@@ -349,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2428
+      2416
     ]
   },
   {
@@ -395,9 +397,7 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -479,9 +479,7 @@ window.STATIONS = [
       "https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;"
     ],
     "added": "2026-11-13",
-    "br": [
-      52
-    ]
+    "offline": true
   },
   {
     "id": "green-wave-106-5",
@@ -527,9 +525,7 @@ window.STATIONS = [
       "https://radio14.plathong.net/7072/stream.mp3"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "8090-music",
@@ -839,9 +835,7 @@ window.STATIONS = [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8895"
     ],
     "added": "2026-12-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "farclubradio",
@@ -862,10 +856,7 @@ window.STATIONS = [
     "streams": [
       "https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8"
     ],
-    "added": "2026-12-08",
-    "br": [
-      500
-    ]
+    "added": "2026-12-08"
   },
   {
     "id": "ariane-web-radio",
@@ -874,10 +865,7 @@ window.STATIONS = [
     "streams": [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
-    "added": "2026-12-12",
-    "br": [
-      192
-    ]
+    "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

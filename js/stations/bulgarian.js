@@ -64,7 +64,9 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "badrock-hard-heavy",
@@ -449,7 +451,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -689,7 +691,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      71
+      70
     ]
   },
   {
@@ -872,7 +874,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      70
+      71
     ]
   },
   {
@@ -1403,4 +1405,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

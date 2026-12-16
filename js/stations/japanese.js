@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      989
+      1336
     ]
   },
   {
@@ -452,7 +452,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1437
+      1445
     ]
   },
   {
@@ -1268,10 +1268,7 @@ window.STATIONS = [
     "streams": [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
-    "added": "2026-12-12",
-    "br": [
-      192
-    ]
+    "added": "2026-12-12"
   },
   {
     "id": "soundbox-hashnix",
@@ -1286,4 +1283,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

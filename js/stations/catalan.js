@@ -567,8 +567,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.recasound.es/proxy/radiopollensa/stream"
     ],
-    "added": "2026-10-23",
-    "offline": true
+    "added": "2026-10-23"
   },
   {
     "id": "idofm",
@@ -1112,9 +1111,7 @@ window.STATIONS = [
       "https://relay.stream.enacast-cloud.com:30324/radiogranollersHD.mp3"
     ],
     "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-montblanc",
@@ -1729,4 +1726,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

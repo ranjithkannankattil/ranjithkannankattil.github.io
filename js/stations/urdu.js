@@ -264,8 +264,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       32
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "all4masti",
@@ -430,7 +429,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -603,7 +602,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

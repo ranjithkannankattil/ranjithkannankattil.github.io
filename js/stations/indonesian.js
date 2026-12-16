@@ -71,6 +71,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mettaswara.com:8700/d4d"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -96,9 +99,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.campursarifm.com/listen/campursari/campursari892"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "89-2-fm-jakarta-campur-sari",
@@ -107,9 +108,7 @@ window.STATIONS = [
     "streams": [
       "https://a8.siar.us/listen/campursari/stream"
     ],
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro-2-92-1-fm-tanjungpinang",
@@ -278,10 +277,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9620/;",
       "https://i.klikhost.com:9620/stream"
     ],
-    "br": [
-      64,
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-music-indonesia",
@@ -343,9 +339,7 @@ window.STATIONS = [
     "streams": [
       "https://i.klikhost.com:8500/;super.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "bahtera-yudha-fm-surabaya",
@@ -373,7 +367,9 @@ window.STATIONS = [
     "streams": [
       "https://radio-streaming.tegalkota.go.id/stream.mp3"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "polaris-fm",
@@ -394,7 +390,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/ar3nv92ahfhvv"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -712,9 +708,7 @@ window.STATIONS = [
       "https://i.klikhost.com/8228/;radio"
     ],
     "added": "2026-10-26",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "bandung-death-metal-syndicate",
@@ -847,9 +841,7 @@ window.STATIONS = [
       "https://svara-stream.radioddns.net/bali_voksradio_993fm"
     ],
     "added": "2026-10-28",
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "imelda-fm",
@@ -860,7 +852,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -896,7 +888,10 @@ window.STATIONS = [
     "streams": [
       "https://mettaswara.com:8700//slowrock"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      64
+    ]
   },
   {
     "id": "rri-pro-4-101-3-fm-tanjungpinang",
@@ -1116,9 +1111,7 @@ window.STATIONS = [
       "https://live.elpasradio.com/listen/elpasradio/stream"
     ],
     "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "istara-fm-surabaya",
@@ -1175,7 +1168,9 @@ window.STATIONS = [
       "https://stream.swadesifm.com/radio/8000/radio.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "rri-pro-1-manado",
@@ -1197,9 +1192,7 @@ window.STATIONS = [
       "https://ssg.streamingmurah.com:8078/;"
     ],
     "added": "2026-11-03",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "wawa-radio-101-2-fm",
@@ -1338,7 +1331,9 @@ window.STATIONS = [
       "https://stream.swadesifm.com/radio/8130/radio.mp3"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "nusa-fm",
@@ -1456,7 +1451,9 @@ window.STATIONS = [
       "https://stream.swadesifm.com/radio/8090/radio.mp3"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "hot-93-2-fm",
@@ -1619,9 +1616,7 @@ window.STATIONS = [
       "https://s2.free-shoutcast.com/stream/18096"
     ],
     "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "onix-radio",
@@ -1631,9 +1626,7 @@ window.STATIONS = [
       "https://pu.klikhost.com/proxy/onixradio/stream"
     ],
     "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "homebrew-radio",
@@ -1699,4 +1692,4 @@ window.STATIONS = [
     "added": "2026-11-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

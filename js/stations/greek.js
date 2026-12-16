@@ -90,7 +90,9 @@ window.STATIONS = [
     "streams": [
       "https://nmcdn-ea00263bf2fa4959b1207c5b169d1517.msvdn.net/icecastRelay/S92303783/lih0S0uubyJi/icecast"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "athina-984",
@@ -1055,7 +1057,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-30",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -1755,4 +1757,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

@@ -417,7 +417,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -493,7 +493,8 @@ window.STATIONS = [
     "streams": [
       "https://edge.iono.fm/xice/70_medium.aac"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "offline": true
   },
   {
     "id": "sikanye-nawe",
@@ -550,4 +551,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

@@ -298,9 +298,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radioangelika.com/stream"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -410,7 +407,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      147
+      146
     ]
   },
   {
@@ -944,9 +941,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/0n5wzu13cpeuv"
     ],
     "added": "2026-12-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "station-8",
@@ -1081,4 +1076,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

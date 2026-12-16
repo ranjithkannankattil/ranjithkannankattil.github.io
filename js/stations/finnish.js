@@ -338,7 +338,9 @@ window.STATIONS = [
     "streams": [
       "https://moygid.online/fi/radio.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "yleradiosuomilahti",
@@ -435,9 +437,7 @@ window.STATIONS = [
     "streams": [
       "https://servidor39-5.brlogic.com:7076/live"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-voima",
@@ -788,4 +788,4 @@ window.STATIONS = [
     "added": "2026-12-13"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

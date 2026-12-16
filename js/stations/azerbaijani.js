@@ -148,7 +148,9 @@ window.STATIONS = [
     "streams": [
       "https://icecast.livetv.az/mediamugam"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "dalgafm-92-5",
@@ -156,6 +158,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://live.dinle.az/dalgafm"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -164,6 +169,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://live.dinle.az/planetfm"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -209,7 +217,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4600
+      4450
     ]
   },
   {
@@ -222,7 +230,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2478
+      2445
     ]
   },
   {
@@ -232,7 +240,10 @@ window.STATIONS = [
     "streams": [
       "https://audiostr.atv.az/106.3fm"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      192
+    ]
   },
   {
     "id": "translation-of-the-quran-in-azerbaijani",
@@ -253,7 +264,10 @@ window.STATIONS = [
     "streams": [
       "https://audiostr.atv.az/106fm"
     ],
-    "added": "2026-11-19"
+    "added": "2026-11-19",
+    "br": [
+      128
+    ]
   },
   {
     "id": "baku-retro-fm",
@@ -414,4 +428,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

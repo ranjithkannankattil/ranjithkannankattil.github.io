@@ -240,6 +240,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://anadolu.liderhost.com.tr/9078/stream"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -359,4 +362,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

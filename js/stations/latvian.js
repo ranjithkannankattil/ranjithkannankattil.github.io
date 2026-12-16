@@ -86,7 +86,9 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/lounge-private"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "star-fm",
@@ -671,7 +673,9 @@ window.STATIONS = [
       "https://streams.radioskonto.lv:8443/skonto-hiti"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "omh-our-music-history-since-1980",
@@ -740,7 +744,10 @@ window.STATIONS = [
     "streams": [
       "https://a1.asurahosting.com/listen/alise_plus_shake/radio.mp3"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      192
+    ]
   },
   {
     "id": "alise-plus-2",
@@ -749,7 +756,10 @@ window.STATIONS = [
     "streams": [
       "https://fm2inet.aliseplus.lv/"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      256
+    ]
   },
   {
     "id": "alise-plus-3",
@@ -758,7 +768,28 @@ window.STATIONS = [
     "streams": [
       "https://a7.asurahosting.com/listen/alise_plus_rock_wave/radio.mp3"
     ],
+    "added": "2026-12-16",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "alise-plus-4",
+    "name": "ALISE PLUS - СВЕЖЕЕ",
+    "category": "music",
+    "streams": [
+      "https://a7.asurahosting.com/listen/alise_plus_drive/radio.mp3"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "id": "alise-plus-5",
+    "name": "ALISE PLUS - РЕТРО",
+    "category": "music",
+    "streams": [
+      "https://a9.asurahosting.com/listen/alise_plus_retro/radio.mp3"
+    ],
     "added": "2026-12-16"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

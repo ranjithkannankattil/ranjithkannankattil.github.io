@@ -747,7 +747,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-ultra",
@@ -975,7 +977,10 @@ window.STATIONS = [
     "streams": [
       "https://retroserver.streamr.ru:8043/retro128"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      128
+    ]
   },
   {
     "id": "eurodance",
@@ -1418,9 +1423,7 @@ window.STATIONS = [
       "https://ic1.radiosignal.one/vanya-mp3"
     ],
     "added": "2026-11-05",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "record-trancemission",
@@ -1690,4 +1693,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

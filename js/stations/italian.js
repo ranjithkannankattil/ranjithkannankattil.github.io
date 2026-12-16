@@ -919,7 +919,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      129
+      130
     ]
   },
   {
@@ -1378,7 +1378,8 @@ window.STATIONS = [
       "https://s1.forstream.it:8070/radiocentrale.mp3"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-manila",
@@ -1764,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

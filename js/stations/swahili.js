@@ -1087,7 +1087,9 @@ window.STATIONS = [
       "https://s28.myradiostream.com/29338/listen.mp3"
     ],
     "added": "2026-12-11",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "93-3-kfm",
@@ -1432,7 +1434,10 @@ window.STATIONS = [
     "streams": [
       "https://edge.mixlr.com/channel/ehipp"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      128
+    ]
   },
   {
     "id": "560-smooth-jazz",
@@ -1441,7 +1446,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/tvtat3ru2a0uv"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      128
+    ]
   },
   {
     "id": "wimwaro-fm",
@@ -1450,7 +1458,37 @@ window.STATIONS = [
     "streams": [
       "https://wimwarofm-atunwadigital.streamguys1.com/wimwarofm"
     ],
+    "added": "2026-12-16",
+    "br": [
+      49
+    ]
+  },
+  {
+    "id": "antenna-web-nairobi",
+    "name": "Antenna Web Nairobi",
+    "category": "music",
+    "streams": [
+      "https://tinyurl.com/Antenna-Web-Nairobi"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "id": "osiepe-fm",
+    "name": "Osiepe FM",
+    "category": "music",
+    "streams": [
+      "https://osiepefm-atunwadigital.streamguys1.com/osiepefm"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "id": "bethel-radio",
+    "name": "Bethel Radio",
+    "category": "music",
+    "streams": [
+      "https://a5.asurahosting.com:7290/radio.mp3"
+    ],
     "added": "2026-12-16"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

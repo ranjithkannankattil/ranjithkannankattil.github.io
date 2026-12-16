@@ -157,7 +157,9 @@ window.STATIONS = [
     "streams": [
       "https://centova.dukahosting.com/proxy/021kafe/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "naxi-love-radio",
@@ -630,7 +632,9 @@ window.STATIONS = [
       "https://centova.dukahosting.com/proxy/021domaca/stream"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-3",
@@ -802,7 +806,9 @@ window.STATIONS = [
       "https://centova.dukahosting.com/proxy/021disco/stream"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "plus-radio-hit",
@@ -991,7 +997,9 @@ window.STATIONS = [
       "https://centova.dukahosting.com/proxy/rock/stream"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-s-rock",
@@ -1060,10 +1068,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.bigfm.de/balkan/mp3-128/onlineradiobox"
     ],
-    "added": "2026-11-01",
-    "br": [
-      128
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "radio-sumadinac",
@@ -1720,4 +1725,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

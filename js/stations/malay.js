@@ -298,8 +298,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.rcs.revma.com/nzgauqq1v7zuv"
     ],
-    "added": "2026-12-03",
-    "offline": true
+    "added": "2026-12-03"
   },
   {
     "id": "sandakan-fm",
@@ -405,9 +404,7 @@ window.STATIONS = [
       "https://radio.patani.cc/live"
     ],
     "added": "2026-12-14",
-    "br": [
-      128
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

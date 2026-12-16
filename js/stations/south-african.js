@@ -154,7 +154,10 @@ window.STATIONS = [
     "streams": [
       "https://a12.asurahosting.com/listen/mapholi_fm/radio.mp3?1756077409753="
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      96
+    ]
   },
   {
     "id": "good-news-community",
@@ -238,7 +241,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -314,7 +317,8 @@ window.STATIONS = [
     "streams": [
       "https://edge.iono.fm/xice/70_medium.aac"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "offline": true
   },
   {
     "id": "sikanye-nawe",
@@ -359,4 +363,4 @@ window.STATIONS = [
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";

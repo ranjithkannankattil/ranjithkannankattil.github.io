@@ -989,7 +989,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      160
+      170
     ]
   },
   {
@@ -1216,9 +1216,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1503,7 +1501,10 @@ window.STATIONS = [
     "streams": [
       "https://play.radioking.io/dijaspora-fm"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T22:33Z";
