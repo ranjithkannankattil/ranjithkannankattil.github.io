@@ -122,7 +122,8 @@
       // which hid this line, 16 Dec 2026); the live database counter only if it says more
       everyone = 0;
       try { const r = await fetch("/js/station-stats.json", { cache: "no-cache" });
-        if (r.ok) { const j = await r.json(); everyone = Object.values(j.perday || {}).reduce((a, b) => a + (+b || 0), 0); } } catch { /* offline */ }
+        if (r.ok) { const j = await r.json(); const add = (o) => Object.values(o || {}).reduce((a, b) => a + (+b || 0), 0);
+          everyone = Math.max(add(j.total), add(j.perday)); } } catch { /* offline */ }
       if (KEY) try { const r = await fetch(`${STATS}?key=${KEY}`);
         if (r.ok) { const j = await r.json(); everyone = Math.max(everyone, +(((j.fields || {}).minutes || {}).integerValue || 0)); } } catch { /* offline or allowance used up */ }
     }
