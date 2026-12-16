@@ -117,8 +117,14 @@
     const ol = $("lsTop"); ol.innerHTML = "";
     Object.values(sum).sort((a, b) => b.ms - a.ms).slice(0, 5).filter((x) => x.ms >= 60000).forEach((x) => {
       const li = document.createElement("li"); li.textContent = `${x.n} · ${hm(x.ms)}`; ol.append(li); });
-    if (everyone === null && KEY) {
-      try { const r = await fetch(`${STATS}?key=${KEY}`); if (r.ok) { const j = await r.json(); everyone = +(((j.fields || {}).minutes || {}).integerValue || 0); } } catch { /* offline */ }
+    if (everyone === null) {
+      // the nightly totals file first (no database read: Firebase's free daily allowance runs out in the evenings,
+      // which hid this line, 16 Dec 2026); the live database counter only if it says more
+      everyone = 0;
+      try { const r = await fetch("/js/station-stats.json", { cache: "no-cache" });
+        if (r.ok) { const j = await r.json(); everyone = Object.values(j.perday || {}).reduce((a, b) => a + (+b || 0), 0); } } catch { /* offline */ }
+      if (KEY) try { const r = await fetch(`${STATS}?key=${KEY}`);
+        if (r.ok) { const j = await r.json(); everyone = Math.max(everyone, +(((j.fields || {}).minutes || {}).integerValue || 0)); } } catch { /* offline or allowance used up */ }
     }
     if (everyone) { $("lsAll").hidden = false; $("lsAll").textContent = `Listeners have enjoyed ${Math.floor(everyone / 60).toLocaleString()} hours of radio on Radio Velvet.`; }
   }
