@@ -762,10 +762,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10948/stream"
     ],
-    "added": "2026-10-26",
-    "br": [
-      48
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "89fm-radio-rock",
@@ -886,10 +883,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10913/stream"
     ],
-    "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "lovetimes-romantic-music-hits",
@@ -1766,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      73
+      203
     ]
   },
   {
@@ -203,7 +203,10 @@ window.STATIONS = [
     "streams": [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

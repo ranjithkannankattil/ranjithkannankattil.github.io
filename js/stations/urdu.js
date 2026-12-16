@@ -264,7 +264,8 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       32
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "all4masti",
@@ -429,7 +430,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -488,7 +489,9 @@ window.STATIONS = [
       "https://cast6.asurahosting.com/proxy/lifestyleradio/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "funcafe",
@@ -600,8 +603,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

@@ -27,7 +27,7 @@ window.STATIONS = [
       128,
       192,
       24,
-      96
+      128
     ]
   },
   {
@@ -386,9 +386,7 @@ window.STATIONS = [
     "streams": [
       "https://live.streams.klassikradio.de/klassikradio-deutschland/stream/mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "antenne-bayern-chillout",
@@ -887,7 +885,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      104
+      88
     ]
   },
   {
@@ -1652,7 +1650,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      256
+      320
     ]
   },
   {
@@ -1788,4 +1786,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

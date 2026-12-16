@@ -55,7 +55,8 @@ window.STATIONS = [
     ],
     "br": [
       138
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -337,9 +338,7 @@ window.STATIONS = [
     "streams": [
       "https://moygid.online/fi/radio.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "yleradiosuomilahti",
@@ -789,4 +788,4 @@ window.STATIONS = [
     "added": "2026-12-13"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

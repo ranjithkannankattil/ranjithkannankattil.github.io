@@ -412,7 +412,8 @@ window.STATIONS = [
     "streams": [
       "https://onair.pulsefm.cloud/listen/pulsefm/pulsefm"
     ],
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-ngjallja",
@@ -872,4 +873,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

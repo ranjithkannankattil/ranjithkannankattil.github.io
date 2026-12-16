@@ -41,9 +41,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.leftor.com/proxy/studiom2/stream"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -558,7 +555,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "krajiski-radio-dubica",
@@ -581,7 +580,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      104
     ]
   },
   {
@@ -702,8 +701,7 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ],
-    "offline": true
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

@@ -1796,7 +1796,10 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "where": "The Philippines",
-    "offline": true
+    "br": [
+      96,
+      96
+    ]
   },
   {
     "id": "info-radio-ghana",
@@ -1902,4 +1905,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

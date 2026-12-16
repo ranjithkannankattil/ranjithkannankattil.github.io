@@ -529,7 +529,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.vinylhits.dk/vinylaac"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "2town-radio",
@@ -720,7 +723,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -732,7 +735,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -972,7 +975,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -984,7 +987,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1020,7 +1023,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1068,7 +1071,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1233,7 +1236,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1281,7 +1284,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1293,7 +1296,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-11",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1307,4 +1310,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

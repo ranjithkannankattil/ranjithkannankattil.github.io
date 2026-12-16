@@ -184,7 +184,10 @@ window.STATIONS = [
     "streams": [
       "https://ice5.somafm.com/secretagent-128-mp3"
     ],
-    "where": "US"
+    "where": "US",
+    "br": [
+      128
+    ]
   },
   {
     "id": "big-r-radio-80s-metal",
@@ -324,7 +327,10 @@ window.STATIONS = [
     "streams": [
       "https://ice6.somafm.com/indiepop-128-aac"
     ],
-    "where": "US"
+    "where": "US",
+    "br": [
+      128
+    ]
   },
   {
     "id": "101-smooth-jazz-mellow-mix",
@@ -357,7 +363,10 @@ window.STATIONS = [
     "streams": [
       "https://ice6.somafm.com/u80s-128-mp3"
     ],
-    "where": "US"
+    "where": "US",
+    "br": [
+      128
+    ]
   },
   {
     "id": "somafm-left-coast-70s",
@@ -366,7 +375,10 @@ window.STATIONS = [
     "streams": [
       "https://ice2.somafm.com/seventies-320-mp3"
     ],
-    "where": "US"
+    "where": "US",
+    "br": [
+      320
+    ]
   },
   {
     "id": "smooth-jazz-24-7",
@@ -411,7 +423,10 @@ window.STATIONS = [
     "streams": [
       "https://ice2.somafm.com/reggae-256-mp3"
     ],
-    "where": "US"
+    "where": "US",
+    "br": [
+      320
+    ]
   },
   {
     "id": "walm-2-hd",
@@ -421,7 +436,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      320
+    ]
   },
   {
     "id": "walm-2",
@@ -431,10 +449,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      192
-    ]
+    "where": "US"
   },
   {
     "id": "bbc-radio-2",
@@ -495,7 +510,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -747,7 +762,10 @@ window.STATIONS = [
       "https://ice5.somafm.com/metal-128-aac"
     ],
     "added": "2026-10-26",
-    "where": "US"
+    "where": "US",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kexp-90-3-fm-seattle",
@@ -793,7 +811,10 @@ window.STATIONS = [
       "https://ice2.somafm.com/poptron-128-mp3"
     ],
     "added": "2026-10-27",
-    "where": "US"
+    "where": "US",
+    "br": [
+      128
+    ]
   },
   {
     "id": "smoothjazz-com",
@@ -1295,7 +1316,11 @@ window.STATIONS = [
       "https://ice6.somafm.com/bootliquor-320-mp3"
     ],
     "where": "US",
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      128,
+      320
+    ]
   },
   {
     "id": "181-fm-real-country",
@@ -1477,12 +1502,14 @@ window.STATIONS = [
     "name": "Indie X FM",
     "category": "rock",
     "streams": [
+      "https://kathy.torontocast.com:2145/stream",
       "https://kathy.torontocast.com:2695/stream"
     ],
     "added": "2026-11-02",
     "where": "US",
     "br": [
-      320
+      128,
+      0
     ]
   },
   {
@@ -1718,7 +1745,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1886,4 +1913,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

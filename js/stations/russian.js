@@ -700,7 +700,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      320
+      342
     ]
   },
   {
@@ -975,10 +975,7 @@ window.STATIONS = [
     "streams": [
       "https://retroserver.streamr.ru:8043/retro128"
     ],
-    "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "eurodance",
@@ -1451,7 +1448,8 @@ window.STATIONS = [
       "https://radiohub.kz/s/retrofm/112/playlist.m3u8"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "stand-up",
@@ -1542,7 +1540,9 @@ window.STATIONS = [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "89-1fm",
@@ -1690,4 +1690,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

@@ -258,6 +258,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -376,9 +379,7 @@ window.STATIONS = [
     "streams": [
       "https://radiosavre.com:8060/radio.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radiomacfast",
@@ -386,6 +387,9 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -411,7 +415,7 @@ window.STATIONS = [
     ],
     "br": [
       0,
-      128
+      32
     ]
   },
   {
@@ -431,6 +435,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://onair.junefm.in/live"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -481,6 +488,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://a5.asurahosting.com:7450/radio.mp3"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -972,9 +982,7 @@ window.STATIONS = [
     "streams": [
       "https://radiosavre.com:8020/radio.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rafaradio",
@@ -1290,7 +1298,8 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       32
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "anbu-fm-malayalam",
@@ -1325,7 +1334,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      94
+      93
     ]
   },
   {
@@ -1548,7 +1557,8 @@ window.STATIONS = [
     "streams": [
       "https://a5.asurahosting.com:8340/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "offline": true
   },
   {
     "id": "oye-radio",
@@ -1581,7 +1591,10 @@ window.STATIONS = [
     "streams": [
       "https://soundbox.hashnix.club/radio.mp3"
     ],
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T04:12Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

@@ -86,9 +86,7 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/lounge-private"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "star-fm",
@@ -119,7 +117,9 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-70-80-90"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-tev-lv",
@@ -732,6 +732,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "alise-plus",
+    "name": "ALISE PLUS - КАЧАЕМ",
+    "category": "music",
+    "streams": [
+      "https://a1.asurahosting.com/listen/alise_plus_shake/radio.mp3"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "id": "alise-plus-2",
+    "name": "Alise Plus",
+    "category": "music",
+    "streams": [
+      "https://fm2inet.aliseplus.lv/"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "id": "alise-plus-3",
+    "name": "ALISE PLUS - ШАНСОН",
+    "category": "music",
+    "streams": [
+      "https://a7.asurahosting.com/listen/alise_plus_rock_wave/radio.mp3"
+    ],
+    "added": "2026-12-16"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

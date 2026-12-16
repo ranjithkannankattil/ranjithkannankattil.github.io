@@ -88,7 +88,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.pumpaj.info/listen/pumpaj_radio/radio.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "folk-radio-kneginec",
@@ -631,7 +633,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -987,7 +989,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      96
+      160
     ]
   },
   {
@@ -1214,7 +1216,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-deejay",
@@ -1381,7 +1385,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      104
     ]
   },
   {
@@ -1491,6 +1495,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "dijaspora-fm",
+    "name": "Dijaspora.FM",
+    "category": "music",
+    "streams": [
+      "https://play.radioking.io/dijaspora-fm"
+    ],
+    "added": "2026-12-16"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

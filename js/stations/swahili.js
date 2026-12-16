@@ -836,7 +836,10 @@ window.STATIONS = [
     "streams": [
       "https://radios.solumedia.com/6432/stream"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      32
+    ]
   },
   {
     "id": "jambo-fm",
@@ -1393,7 +1396,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/4c31t51b0rhvv"
     ],
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "br": [
+      128
+    ]
   },
   {
     "id": "bahari-fm",
@@ -1402,7 +1408,10 @@ window.STATIONS = [
     "streams": [
       "https://baharifm-atunwadigital.streamguys1.com/baharifm"
     ],
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "br": [
+      49
+    ]
   },
   {
     "id": "banana-fm",
@@ -1411,7 +1420,37 @@ window.STATIONS = [
     "streams": [
       "https://bananafm.radioca.st/stream"
     ],
-    "added": "2026-12-15"
+    "added": "2026-12-15",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "kyela-fm-radio-96-1-mhz-mbeya",
+    "name": "Kyela FM Radio 96.1 Mhz Mbeya",
+    "category": "music",
+    "streams": [
+      "https://edge.mixlr.com/channel/ehipp"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "id": "560-smooth-jazz",
+    "name": "560 Smooth Jazz",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/tvtat3ru2a0uv"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "id": "wimwaro-fm",
+    "name": "Wimwaro FM",
+    "category": "music",
+    "streams": [
+      "https://wimwarofm-atunwadigital.streamguys1.com/wimwarofm"
+    ],
+    "added": "2026-12-16"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

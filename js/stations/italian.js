@@ -100,7 +100,7 @@ window.STATIONS = [
       "https://icecast.unitedradio.it/r101"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -341,7 +341,7 @@ window.STATIONS = [
       "https://icy.unitedradio.it/101Legend.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -682,7 +682,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -838,7 +838,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -919,7 +919,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      130
+      129
     ]
   },
   {
@@ -1764,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

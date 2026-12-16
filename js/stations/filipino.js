@@ -458,7 +458,9 @@ window.STATIONS = [
       "https://us1.amfmph.com/ssl/rmniloilo?mp=/stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      24
+    ]
   },
   {
     "id": "palawan-wave-fm",
@@ -567,7 +569,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -709,7 +711,10 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      96,
+      96
+    ]
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -780,7 +785,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -1130,4 +1135,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

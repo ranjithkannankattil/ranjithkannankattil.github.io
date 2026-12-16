@@ -298,7 +298,8 @@ window.STATIONS = [
     "streams": [
       "https://stream.rcs.revma.com/nzgauqq1v7zuv"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "offline": true
   },
   {
     "id": "sandakan-fm",
@@ -409,4 +410,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

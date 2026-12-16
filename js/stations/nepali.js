@@ -160,7 +160,8 @@ window.STATIONS = [
       "https://stream1.radionepal.gov.np/live/"
     ],
     "added": "2026-11-13",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "dhadkan-fm-91-8-mhz",
@@ -170,7 +171,9 @@ window.STATIONS = [
       "https://stream.hamropatro.com/8112"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-harpal-90-9-mhz",
@@ -193,7 +196,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -257,4 +260,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";

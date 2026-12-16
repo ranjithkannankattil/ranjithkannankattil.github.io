@@ -154,10 +154,7 @@ window.STATIONS = [
     "streams": [
       "https://a12.asurahosting.com/listen/mapholi_fm/radio.mp3?1756077409753="
     ],
-    "added": "2026-12-02",
-    "br": [
-      96
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "good-news-community",
@@ -166,8 +163,7 @@ window.STATIONS = [
     "streams": [
       "https://edge.iono.fm/xice/155_medium.aac"
     ],
-    "added": "2026-12-03",
-    "offline": true
+    "added": "2026-12-03"
   },
   {
     "id": "hope-fm",
@@ -363,4 +359,4 @@ window.STATIONS = [
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-15T20:28Z";
+window.STATIONS_CHECKED = "2026-12-16T07:21Z";
