@@ -179,7 +179,6 @@
     "macedonian:star-radio-world-hits-skopje-macedonia": 1,
     "malay:manis-fm": 1,
     "malay:myfriends-station": 73,
-    "malayalam:azevision-radio": 1,
     "malayalam:greenradio": 115,
     "malayalam:janvanifm": 1,
     "malayalam:kancheeravamradio": 1,
@@ -189,7 +188,6 @@
     "malayalam:njanmalayalibhakthi": 115,
     "malayalam:omrradio": 115,
     "malayalam:quranradiomalayalam": 115,
-    "malayalam:raagam-air-24-7": 1,
     "malayalam:radioangelos": 115,
     "malayalam:radioayyappa": 115,
     "malayalam:radiocafe": 115,
@@ -1389,11 +1387,6 @@
     "last_reason": "HTTP 530 error page",
     "since": "2026-11-04"
   },
-  "https://a5.asurahosting.com:8340/radio.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-16"
-  },
   "https://air.dnbfm.ru/listen/player/play": {
     "fails": 14,
     "last_reason": "HTTP 0, 0 bytes",
@@ -1451,11 +1444,6 @@
   },
   "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio030/hlspbaudio030_Auto.m3u8": {
     "fails": 1,
-    "last_reason": "segment HTTP 404, 196 bytes",
-    "since": "2026-12-16"
-  },
-  "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8": {
-    "fails": 6,
     "last_reason": "segment HTTP 404, 196 bytes",
     "since": "2026-12-16"
   },

@@ -1298,8 +1298,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       32
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "anbu-fm-malayalam",
@@ -1557,8 +1556,7 @@ window.STATIONS = [
     "streams": [
       "https://a5.asurahosting.com:8340/radio.mp3"
     ],
-    "added": "2026-12-12",
-    "offline": true
+    "added": "2026-12-12"
   },
   {
     "id": "oye-radio",
@@ -1597,4 +1595,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T07:21Z";
+window.STATIONS_CHECKED = "2026-12-16T12:25Z";
