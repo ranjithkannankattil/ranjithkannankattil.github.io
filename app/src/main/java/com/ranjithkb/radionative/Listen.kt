@@ -165,15 +165,20 @@ object Listen {
         } catch (e: Exception) { }
     }
 
-    /** Minutes everyone has listened, or null if it can't be read. */
-    suspend fun everyone(): Long? = withContext(Dispatchers.IO) {
+    /** Minutes everyone has listened, or null if it can't be read: the nightly totals file (no database read; Firebase's
+     *  free daily allowance runs out in the evenings, which hid the line, 16 Dec 2026), or the live counter if it says more. */
+    suspend fun everyone(ctx: android.content.Context): Long? = withContext(Dispatchers.IO) {
+        val nightly = runCatching { Stats.get(ctx)?.allMinutes }.getOrNull()?.takeIf { it > 0 }
+        val live = liveTotal()
+        listOfNotNull(nightly, live).maxOrNull()
+    }
+    private fun liveTotal(): Long? =
         try {
             val c = java.net.URL("https://firestore.googleapis.com/v1/$STATS?key=${Account.KEY}").openConnection() as java.net.HttpURLConnection
             c.setRequestProperty("Referer", "https://ranjithkb.com/"); c.connectTimeout = 8000
             JSONObject(c.inputStream.bufferedReader().use { it.readText() }).optJSONObject("fields")
                 ?.optJSONObject("minutes")?.optString("integerValue")?.toLongOrNull()
         } catch (e: Exception) { null }
-    }
 
     fun hm(ms: Long): String { val m = ms / 60_000; return if (m >= 60) "${m / 60} h ${m % 60} min" else "$m min" }
     /** Short form for a tile: "12 h", "45 min", "0 min". */

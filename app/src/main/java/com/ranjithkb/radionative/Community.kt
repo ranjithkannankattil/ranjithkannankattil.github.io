@@ -156,7 +156,9 @@ object Stats {
                     val total: Map<String, Int> = emptyMap(),   // minutes since counting began (Most heard uses this)
                     // 2.10: hearts per station, approved moods & eras per station, styles he added per language
                     val hearts: Map<String, Int> = emptyMap(), val tags: Map<String, List<String>> = emptyMap(),
-                    val moodsExtra: Map<String, List<String>> = emptyMap())
+                    val moodsExtra: Map<String, List<String>> = emptyMap(),
+                    /** every listener's minutes, all days added up (from "perday"): the overall hours without a database read */
+                    val allMinutes: Long = 0)
     @Volatile private var mem: Data? = null
     const val MIN_RATINGS = 3
 
@@ -168,7 +170,8 @@ object Stats {
             r.keys().asSequence().mapNotNull { k -> r.optJSONArray(k)?.let { a -> k to (a.optDouble(0) to a.optInt(1)) } }.toMap(),
             j.optString("updated"), tot.keys().asSequence().associateWith { tot.optInt(it) },
             (j.optJSONObject("hearts") ?: JSONObject()).let { h -> h.keys().asSequence().associateWith { h.optInt(it) } },
-            lists(j.optJSONObject("tags")), lists(j.optJSONObject("moodsExtra")))
+            lists(j.optJSONObject("tags")), lists(j.optJSONObject("moodsExtra")),
+            (j.optJSONObject("perday") ?: JSONObject()).let { d -> d.keys().asSequence().sumOf { d.optLong(it) } })
     }
     private fun lists(o: JSONObject?): Map<String, List<String>> {
         if (o == null) return emptyMap()

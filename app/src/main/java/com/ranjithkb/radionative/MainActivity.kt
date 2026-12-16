@@ -1268,7 +1268,7 @@ fun ListeningSection() {
     var all by remember { mutableStateOf<Long?>(null) }
     LaunchedEffect(Session.name) {
         Listen.account(ctx)?.let { mine = it; synced = true }
-        all = Listen.everyone()
+        all = Listen.everyone(ctx)
     }
     Text(if (mine.total < 60_000) t("Nothing yet — your listening time starts counting now.") else t("You've listened for") + " ${Listen.hm(mine.total)}",
         fontWeight = FontWeight.SemiBold)
