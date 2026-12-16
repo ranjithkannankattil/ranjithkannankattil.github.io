@@ -378,8 +378,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://radiosavre.com:8060/radio.mp3"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radiomacfast",
@@ -981,8 +980,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://radiosavre.com:8020/radio.mp3"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "rafaradio",
@@ -1595,4 +1593,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T12:25Z";
+window.STATIONS_CHECKED = "2026-12-16T16:25Z";

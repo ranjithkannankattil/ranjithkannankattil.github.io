@@ -180,8 +180,6 @@
     "malay:manis-fm": 1,
     "malay:myfriends-station": 73,
     "malayalam:greenradio": 115,
-    "malayalam:janvanifm": 1,
-    "malayalam:kancheeravamradio": 1,
     "malayalam:keralafm": 115,
     "malayalam:mazhavilfm": 115,
     "malayalam:menorahradio": 115,
@@ -2243,16 +2241,6 @@
     "since": "2026-12-16"
   },
   "https://radioparalelo.indymedia.pt/listen/paralelo/radio.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-16"
-  },
-  "https://radiosavre.com:8020/radio.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 0, 0 bytes",
-    "since": "2026-12-16"
-  },
-  "https://radiosavre.com:8060/radio.mp3": {
     "fails": 1,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-16"
