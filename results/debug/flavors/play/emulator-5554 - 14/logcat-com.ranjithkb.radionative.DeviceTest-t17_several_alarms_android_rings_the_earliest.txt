@@ -1,0 +1,42 @@
+12-16 18:54:32.211  4798  4935 I TestRunner: started: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)
+12-16 18:54:32.221  4798  4798 I MediaController: Init 6de6810 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-16 18:54:32.256  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:54:32.256  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:54:32.263  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:54:32.263  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:54:32.267   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:54:32.276   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:54:32.293   890   890 W AlarmManager: Unrecognized alarm listener com.android.systemui.keyguard.KeyguardSliceProvider$$ExternalSyntheticLambda0@a4ed435
+12-16 18:54:32.315   890   890 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$showNextAlarm$1@2d488a8
+12-16 18:54:32.318  4798  4935 I VELVET-TEST: next alarm: want Soon Wed Dec 16 21:10:00 UTC 2026, Android has Wed Dec 16 21:10:00 UTC 2026
+12-16 18:54:32.338  1690  2036 I AiAiEcho: Predicting[0]:
+12-16 18:54:32.338  1690  2036 I AiAiEcho: EchoTargets:
+12-16 18:54:32.338  1690  2036 I AiAiEcho: Filtered by AiAi flag check:
+12-16 18:54:32.338  1690  2036 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-16 18:54:32.339   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:54:32.339   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:54:32.339   890   890 W ConstraintSet: id unknown icon
+12-16 18:54:32.339   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:54:32.341   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:54:32.341   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:54:32.341   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:54:32.341   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:54:32.341   890   890 W ConstraintSet: id unknown settings
+12-16 18:54:32.341   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:54:32.341   890   890 W ConstraintSet: id unknown cancel
+12-16 18:54:32.345   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:54:32.345   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:54:32.345   890   890 W ConstraintSet: id unknown icon
+12-16 18:54:32.346   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:54:32.346   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:54:32.346   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:54:32.346   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:54:32.346   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:54:32.346   890   890 W ConstraintSet: id unknown settings
+12-16 18:54:32.346   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:54:32.346   890   890 W ConstraintSet: id unknown cancel
+12-16 18:54:32.347  1690  2036 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-16 18:54:32.355   890  1048 V WallpaperService: Setting wallpaper dimming: 0
+12-16 18:54:32.371  4798  4798 I MediaController: Release 6de6810 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-16 18:54:32.371  4798  4798 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-16 18:54:32.376  4798  4935 I TestRunner: finished: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)

@@ -1,0 +1,1077 @@
+12-16 18:53:10.471  4798  4935 I TestRunner: started: t11_widget_play_button(com.ranjithkb.radionative.DeviceTest)
+12-16 18:53:10.487   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:10.495   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:10.512  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:10.512  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:10.516  4798  6958 D TrafficStats: tagSocket(195) with statsTag=0xffffffff, statsUid=-1
+12-16 18:53:10.517  4798  4798 I MediaController: Init cebbf96 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-16 18:53:10.525   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:10.525   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:10.525   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:10.525   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:10.525   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:10.525   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:10.525   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:10.525   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:10.526   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:10.527   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:10.527   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:10.533   399   505 D audioserver: FGS Logger Transaction failed
+12-16 18:53:10.533   399   505 D audioserver: -129
+12-16 18:53:10.596   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:10.596   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:10.596   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:10.596   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:10.596   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:10.596   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:10.597   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:10.597   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:10.598   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:10.598   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:10.598   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:10.611   890   942 E OpenGLRenderer: Unable to match the desired swap behavior.
+12-16 18:53:10.615   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:10.615   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:10.615   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:10.615   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:10.616   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:10.616   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:10.616   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:10.617   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:10.617   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:10.617   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:10.617   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:10.631   890   890 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-16 18:53:10.635   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:10.635   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:10.635   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:10.635   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:10.635   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:10.635   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:10.635   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:10.635   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:10.635   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:10.635   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:10.635   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:10.704   890  1048 V WallpaperService: Setting wallpaper dimming: 0
+12-16 18:53:10.719   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:10.720  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:10.720  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:10.722  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:10.722  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:10.739   890   890 D Tonal   : Tonal Palette - index: 4. Main color: ff343e65
+12-16 18:53:10.739   890   890 D Tonal   : Colors: ff0b0c16, ff141627, ff1d2138, ff272d4c, ff343e65, ff41477e, ff4e5597, ff8184a4, ff898cc3, ff9e9ecd, ffb7b6d9, ffd9d7eb, ffefeef7
+12-16 18:53:10.739   890   890 D Tonal   : Gradients:
+12-16 18:53:10.739   890   890 D Tonal   : 	Normal GradientColors(ff343e65, ff343e65)
+12-16 18:53:10.739   890   890 D Tonal   : 	Dark GradientColors(ff272d4c, ff272d4c)
+12-16 18:53:10.739   890   890 D Tonal   : 	Extra dark: GradientColors(ff1d2138, ff1d2138)
+12-16 18:53:10.778   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:10.808   890   890 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.screen.ui.GrayscaleTileService}(0)
+12-16 18:53:10.810   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:10.810   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:10.813   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:10.814   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:10.814   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:10.814   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:10.814   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:10.814   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:10.814   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:10.814   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:10.814   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:10.869   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:10.886  4798  5150 D MediaCodec: keep callback message for reclaim
+12-16 18:53:10.886  4798  5278 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-16 18:53:10.887  4798  5278 D BufferPoolAccessor2.0: bufferpool2 0x75e3de85d308 : 5(40960 size) total buffers - 1(8192 size) used buffers - 2253/2269 (recycle/alloc) - 38/4440 (fetch/transfer)
+12-16 18:53:10.889  4798  5278 W Codec2Client: query -- param skipped: index = 1342179345.
+12-16 18:53:10.889  4798  5278 W Codec2Client: query -- param skipped: index = 2415921170.
+12-16 18:53:10.896   338  7070 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-16 18:53:10.896   338  7071 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:53:10.896   338  7071 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7177dd829c10
+12-16 18:53:10.896   338  7071 I resolv  : doQuery: rcode=0, ancount=0, return value=112
+12-16 18:53:10.898   338  7072 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:53:10.898   338  7072 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7177dd827b70
+12-16 18:53:10.898   338  7072 I resolv  : doQuery: rcode=0, ancount=4, return value=111
+12-16 18:53:10.905  4798  7069 D TrafficStats: tagSocket(125) with statsTag=0xffffffff, statsUid=-1
+12-16 18:53:10.914   399   414 D audioserver: FGS Logger Transaction failed
+12-16 18:53:10.914   399   414 D audioserver: -129
+12-16 18:53:10.923  6152  6251 W NamedFutures: Timeout future task has been cancelled: 60000 milliseconds
+12-16 18:53:10.926  6152  6406 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task MDD_CELLULAR_CHARGING_TASK.
+12-16 18:53:10.930  6152  6152 E A       : Task 255 failed or timed out. Client 27058579583440242 disconnecting from SearchService!
+12-16 18:53:10.930  6152  6152 E A       : java.util.concurrent.CancellationException: Task was cancelled.
+12-16 18:53:10.930  6152  6152 E A       : 	at com.google.common.util.concurrent.d.s(PG:3)
+12-16 18:53:10.930  6152  6152 E A       : 	at com.google.common.util.concurrent.d.get(PG:4)
+12-16 18:53:10.930  6152  6152 E A       : 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-16 18:53:10.930  6152  6152 E A       : 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-16 18:53:10.930  6152  6152 E A       : 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-16 18:53:10.930  6152  6152 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.ba.run(PG:1)
+12-16 18:53:10.930  6152  6152 E A       : 	at android.os.Handler.handleCallback(Handler.java:958)
+12-16 18:53:10.930  6152  6152 E A       : 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-16 18:53:10.930  6152  6152 E A       : 	at android.os.Looper.loopOnce(Looper.java:205)
+12-16 18:53:10.930  6152  6152 E A       : 	at android.os.Looper.loop(Looper.java:294)
+12-16 18:53:10.930  6152  6152 E A       : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-16 18:53:10.930  6152  6152 E A       : 	at java.lang.reflect.Method.invoke(Native Method)
+12-16 18:53:10.930  6152  6152 E A       : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-16 18:53:10.930  6152  6152 E A       : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-16 18:53:10.931  6152  6250 W SearchServiceCore: Abort, client detached.
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: PERIODIC background task MDD_CELLULAR_CHARGING_TASK was cancelled.
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: java.util.concurrent.CancellationException: Task was cancelled.
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.s(PG:3)
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.get(PG:4)
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.i.run(PG:2)
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.p.run(PG:4)
+12-16 18:53:10.947  6152  6324 E BgTaskExecutorImpl: 	at java.lang.Thread.run(Thread.java:1012)
+12-16 18:53:10.952  6152  6220 I A       : Starting batch sync for corpora: [1004]
+12-16 18:53:10.952  6152  6227 W A       : Corpus: GDD_APA_LIGHTWEIGHT_TOKENS is disabled
+12-16 18:53:10.985  6152  6225 I A       : Starting batch sync for corpora: [1015]
+12-16 18:53:10.987  6152  6226 I A       : Starting batch sync for corpora: [1014]
+12-16 18:53:10.990  6152  6220 I A       : Setting isLegacySQLite mode to false.
+12-16 18:53:10.992  6635  6635 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-16 18:53:10.997  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:10.999  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:10.999  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=275790, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.000  6635  6635 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-16 18:53:11.000  6635  6635 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-16 18:53:11.001  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:11.001  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:11.001  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:11.001  6635  6635 W MediaControlGattService: Feature TRACK_TITLE(BIT 5) support: true
+12-16 18:53:11.001  6635  6635 W MediaControlGattService: Feature TRACK_TITLE(BIT 5) support: true
+12-16 18:53:11.002  6635  6635 W MediaControlGattService: Feature TRACK_TITLE_NOTIFY support: true
+12-16 18:53:11.002  6635  6635 W MediaControlGattService: Feature TRACK_DURATION(BIT 6) support: true
+12-16 18:53:11.002  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:11.002  6635  6635 W MediaControlGattService: Feature TRACK_CHANGED(BIT 4) support: true
+12-16 18:53:11.002  6635  6635 W AudioMediaPlayerWrapper: onMetadataChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:11.003  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=275790, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.003  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:11.004  6635  6635 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-16 18:53:11.032   890   890 D MediaDataManager: State updated outside of notification
+12-16 18:53:11.035  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:11.041  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:11.050  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=275790, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.051  6635  6635 D AvrcpTargetJni: sendMediaUpdateNative
+12-16 18:53:11.055  6635  6635 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=1 :  play_state=0 :  queue=1
+12-16 18:53:11.056  6635  6635 W AudioMediaPlayerWrapper: onMetadataChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:11.057  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=275790, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.058  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:11.074   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:11.074   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:11.075   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:11.075   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:11.075   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:11.075   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:11.075   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:11.075   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:11.075   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:11.075   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:11.075   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:11.109   890   898 I ndroid.systemui: Background young concurrent copying GC freed 570945(16MB) AllocSpace objects, 10(520KB) LOS objects, 38% free, 24MB/40MB, paused 75us,29us total 184.384ms
+12-16 18:53:11.115  6152  6324 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-16 18:53:11.116  6152  6409 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-16 18:53:11.117  6152  6212 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-16 18:53:11.129  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=275942, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.133  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:11.134  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=275942, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.135  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:11.138  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=275952, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.139  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:11.139  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=275952, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.139  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:11.148  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=275957, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.150  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:11.154  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=275957, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.154  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:11.156  4798  4798 I VELVET-PLAY: play by com.ranjithkb.radio
+12-16 18:53:11.166   527  2411 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-16 18:53:11.169  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=275982, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.174  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:11.176  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:11.178  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=275982, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.182  6635  6635 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-16 18:53:11.182  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:11.182  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:11.183  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:11.183  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-16 18:53:11.185  6152  6212 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_BISTO to true.
+12-16 18:53:11.186  6635  6635 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-16 18:53:11.186  6635  6635 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-16 18:53:11.186  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:11.187  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:11.188  6152  6242 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_BISTO.
+12-16 18:53:11.188  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:11.188  6635  6635 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-16 18:53:11.188  6635  6635 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED_NOTIFY support: true
+12-16 18:53:11.189  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:11.189  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:11.189  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:11.189  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:11.190  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:11.189  6152  6242 I A       : There are 0 elements to delete from the server for corpus GDD_APA_BISTO.
+12-16 18:53:11.190  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=275982, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.191  6152  6324 I A       : No previous syncToken for corpus GDD_APA_BISTO found.
+12-16 18:53:11.192  6152  6212 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_HEAD_SUGGEST to true.
+12-16 18:53:11.193  6152  6251 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_HEAD_SUGGEST.
+12-16 18:53:11.193  6152  6251 I A       : There are 0 elements to delete from the server for corpus GDD_APA_HEAD_SUGGEST.
+12-16 18:53:11.196  6152  6212 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_SMART_ACTION_MODELS to true.
+12-16 18:53:11.198  6152  6242 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_SMART_ACTION_MODELS.
+12-16 18:53:11.199  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:11.202  6152  6242 I A       : There are 0 elements to delete from the server for corpus GDD_APA_SMART_ACTION_MODELS.
+12-16 18:53:11.202  6152  6324 I A       : No previous syncToken for corpus GDD_APA_SMART_ACTION_MODELS found.
+12-16 18:53:11.202  6152  6409 I A       : No previous syncToken for corpus GDD_APA_HEAD_SUGGEST found.
+12-16 18:53:11.204   338  7077 I resolv  : GetAddrInfoHandler::run: {105 262249 105 983145 10132 0}
+12-16 18:53:11.206  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:11.207  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=275982, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:11.207  6635  6635 D AvrcpTargetJni: sendMediaUpdateNative
+12-16 18:53:11.207  6635  6635 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-16 18:53:11.208   338  7079 I resolv  : GetAddrInfoHandler::run: {105 262249 105 983145 10132 0}
+12-16 18:53:11.209   338  7078 I resolv  : GetAddrInfoHandler::run: {105 262249 105 983145 10132 0}
+12-16 18:53:11.209   338  7081 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:53:11.210   338  7080 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:53:11.210   338  7084 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:53:11.210   338  7084 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-16 18:53:11.212   338  7083 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:53:11.212   338  7085 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:53:11.212   338  7085 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-16 18:53:11.212   338  7083 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-16 18:53:11.212   338  7082 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:53:11.212   338  7082 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-16 18:53:11.238   338  7080 I resolv  : res_nsend: used send_dg 266 terrno: 0
+12-16 18:53:11.238   338  7080 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-16 18:53:11.239   338  7082 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71778d829310
+12-16 18:53:11.239   338  7082 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-16 18:53:11.239   338  7084 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71778d829310
+12-16 18:53:11.239   338  7084 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-16 18:53:11.241   338  7081 I resolv  : res_nsend: used send_dg 170 terrno: 0
+12-16 18:53:11.241   338  7081 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-16 18:53:11.241   338  7085 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71783d82fab0
+12-16 18:53:11.241   338  7085 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-16 18:53:11.242   338  7083 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71783d82fab0
+12-16 18:53:11.242   338  7083 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-16 18:53:11.246  6152  6212 D TrafficStats: tagSocket(213) with statsTag=0x0, statsUid=-1
+12-16 18:53:11.246  6152  6409 D TrafficStats: tagSocket(214) with statsTag=0x0, statsUid=-1
+12-16 18:53:11.247  6152  6324 D TrafficStats: tagSocket(216) with statsTag=0x0, statsUid=-1
+12-16 18:53:11.268  6635  6635 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-16 18:53:11.274  6635  6635 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:11.275  6635  6635 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-16 18:53:11.278  6635  6635 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:11.276   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:11.299   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:11.299   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:11.299   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:11.299   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:11.300   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:11.300   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:11.300   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:11.301   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:11.301   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:11.301   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:11.301   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:11.307   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:11.308   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:11.308   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:11.309   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:11.309   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:11.310   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:11.310   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:11.310   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:11.311   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:11.311   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:11.311   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:11.346   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:11.347   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:11.347   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:11.348   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:11.349   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:11.349   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:11.349   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:11.350   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:11.350   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:11.350   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:11.351   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:11.363   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:11.363   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:11.364   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:11.364   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:11.364   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:11.367   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:11.367   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:11.368   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:11.369   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:11.369   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:11.370   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:11.408  6152  6409 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_BISTO
+12-16 18:53:11.409  6152  6409 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_BISTO
+12-16 18:53:11.425  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:11.425  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:11.435  6152  6304 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_SMART_ACTION_MODELS
+12-16 18:53:11.435  6152  6304 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_SMART_ACTION_MODELS
+12-16 18:53:11.470   890   942 D EGL_emulation: app_time_stats: avg=173.66ms min=43.00ms max=421.20ms count=6
+12-16 18:53:11.496  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:11.496  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:11.528   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:11.563   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:11.569   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:11.569   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:11.569   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:11.570   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:11.570   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:11.570   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:11.570   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:11.570   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:11.570   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:11.570   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:11.598   527   638 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+12-16 18:53:11.600  1111  1111 D CarrierSvcBindHelper: onPackageModified: com.google.android.apps.wellbeing
+12-16 18:53:11.601  1111  1111 D CarrierSvcBindHelper: No carrier app for: 0
+12-16 18:53:11.603   527   627 I RoleService: Granting default roles...
+12-16 18:53:11.609  6635  6635 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-16 18:53:11.610  6635  6635 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-16 18:53:11.632   904  5560 I PermissionControllerServiceImpl: Updating user sensitive for uid 10119
+12-16 18:53:11.635   890   890 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-16 18:53:11.645  1111  1320 D ImsResolver: maybeAddedImsService, packageName: com.google.android.apps.wellbeing
+12-16 18:53:11.656   527  1689 D ConnectivityService: requestNetwork for uid/pid:10156/1898 activeRequest: null callbackRequest: 168 [NetworkRequest [ REQUEST id=169, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10156 RequestorUid: 10156 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-16 18:53:11.658   527   809 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=169, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10156 RequestorUid: 10156 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-16 18:53:11.658   527   809 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=169, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10156 RequestorUid: 10156 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-16 18:53:11.658   527   809 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=169, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10156 RequestorUid: 10156 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-16 18:53:11.658   527   809 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=169, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10156 RequestorUid: 10156 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]
+12-16 18:53:11.659   527   816 D ConnectivityService: NetReassign [169 : null → 105] [c 0] [a 1] [i 1]
+12-16 18:53:11.669  6152  6152 I BgTaskExecutorImpl: Starting EXCLUSIVE background task INTERNAL_PERIODIC_TASK_SYNC.
+12-16 18:53:11.676  6152  6152 W TaskServiceHelper: Not enough time has passed between starts of two 67 periodic tasks.
+12-16 18:53:11.679  6152  6250 W SearchServiceCore: Abort, client detached.
+12-16 18:53:11.679  6152  6250 W SearchServiceCore: Abort, client detached.
+12-16 18:53:11.689   904  7089 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-16 18:53:11.691   338  7091 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10156 0}
+12-16 18:53:11.692   338  7093 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:53:11.692   338  7093 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71783d8305b0
+12-16 18:53:11.692   338  7093 I resolv  : doQuery: rcode=0, ancount=8, return value=169
+12-16 18:53:11.694   904  7089 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-16 18:53:11.694   904  7089 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-16 18:53:11.696   338  7092 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:53:11.696   338  7092 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71778d828c10
+12-16 18:53:11.696   338  7092 I resolv  : doQuery: rcode=0, ancount=8, return value=265
+12-16 18:53:11.704   904  7089 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-16 18:53:11.713  1690  1690 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.apps.wellbeing.
+12-16 18:53:11.717  1690  2928 I AiAiEcho: AppIndexer Package:[com.google.android.apps.wellbeing] UserProfile:[0] Enabled:[true].
+12-16 18:53:11.718  1690  2928 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.apps.wellbeing], userId:[0], reason:[package is updated.].
+12-16 18:53:11.737   890   941 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+12-16 18:53:11.738   890   941 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+12-16 18:53:11.740   890   941 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+12-16 18:53:11.740   890   941 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+12-16 18:53:11.741   890   941 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+12-16 18:53:11.741   890   941 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+12-16 18:53:11.742   890   941 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+12-16 18:53:11.742   890   941 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+12-16 18:53:11.743   890   941 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+12-16 18:53:11.743   890   941 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+12-16 18:53:11.744   890   941 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+12-16 18:53:11.782  4443  4443 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 276597 currentTimeMillis: 1797447191782
+12-16 18:53:11.783  4443  4591 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_BACKGROUND_QUEUED_GenericWorkerQueueAction elapsedRealTime: 276597 currentTimeMillis: 1797447191783
+12-16 18:53:11.801  4443  4560 I BugleJobs: GenericWorkerQueueAction: Work found
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: Could not register for notifications with InnerTube:
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: abqx: zvm: Precondition check failed.
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at yyi.r(PG:5)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at yyi.b(PG:2)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at abqp.d(PG:4)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at agsb.c(PG:63)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at agsb.i(PG:4)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at agsb.c(PG:92)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at agsb.j(PG:38)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at agsb.d(PG:3)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at smg.run(PG:2)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at snu.run(PG:5)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: Caused by: zvm: Precondition check failed.
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at abpb.e(PG:5)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at zhp.f(PG:1)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at zhp.e(PG:1)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at zgl.run(PG:19)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at aosb.run(PG:3)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at yxr.run(PG:11)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: Caused by: efc
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	at zgl.run(PG:13)
+12-16 18:53:11.816  1898  2400 W YouTubeMusic: 	... 5 more
+12-16 18:53:11.838  1690  1700 I ogle.android.as: Background young concurrent copying GC freed 76998(3427KB) AllocSpace objects, 2(104KB) LOS objects, 27% free, 9800KB/13MB, paused 35us,25us total 119.187ms
+12-16 18:53:11.854  4443  4597 I BugleJobs: GenericWorkerQueueAction: Rescheduling immediately to continue processing since we didn't yet reach the end.
+12-16 18:53:11.860  4443  4560 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_RESPONSE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 276675 currentTimeMillis: 1797447191860
+12-16 18:53:11.879  4443  4443 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_EXECUTE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 276693 currentTimeMillis: 1797447191879
+12-16 18:53:11.890  5748  6990 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-16 18:53:11.891  4443  4597 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_BACKGROUND_QUEUED_GenericWorkerQueueAction elapsedRealTime: 276706 currentTimeMillis: 1797447191891
+12-16 18:53:11.894  4443  4591 I BugleJobs: GenericWorkerQueueAction: Bailing early, no work found, no failed work found
+12-16 18:53:11.895  4443  4591 I BugleDataModel: ActionExecutorImpl: Timestamp for ACTION_RESPONSE_QUEUED_GenericWorkerQueueAction elapsedRealTime: 276709 currentTimeMillis: 1797447191895
+12-16 18:53:11.907  4443  4542 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-16 18:53:11.908  5777  7106 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-16 18:53:11.920  1710  1784 D StrictMode: StrictMode policy violation: android.os.strictmode.SqliteObjectLeakedViolation: Finalizing a Cursor that has not been deactivated or closed. database = /data/user/0/com.android.providers.contacts/databases/contacts2.db, table = raw_contacts, query = SELECT contacts_view._id AS _id, contacts_view.display_name AS display_name, contacts_view.photo_thumb_uri AS photo_thumb_uri, data1 AS number, data2 AS type, data3 AS label, contacts_view.lookup AS lookup FROM raw_contacts JOIN view_contacts as contacts_view ON (contacts_view._id = raw_contacts.contact_id) JOIN (SELECT data_id,normalized_number FROM phone_lookup WHERE (phone_lookup.min_match = '7654321')) AS lookup ON lookup.data_id=data._id JOIN data ON data.raw_contact_id=raw_contacts._id WHERE (PHONE_NUMBERS_EQUAL(data.data1, '+15551234567', 0, 7)) ORDER BY  length(lookup.normalized_number) DESC
+12-16 18:53:11.920  1710  1784 D StrictMode: 	at android.os.StrictMode.onSqliteObjectLeaked(StrictMode.java:2222)
+12-16 18:53:11.920  1710  1784 D StrictMode: 	at android.database.sqlite.SQLiteCursor.finalize(SQLiteCursor.java:282)
+12-16 18:53:11.920  1710  1784 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:339)
+12-16 18:53:11.920  1710  1784 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:324)
+12-16 18:53:11.920  1710  1784 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:300)
+12-16 18:53:11.920  1710  1784 D StrictMode: 	at java.lang.Daemons$Daemon.run(Daemons.java:145)
+12-16 18:53:11.920  1710  1784 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-16 18:53:11.923  1710  1784 D StrictMode: StrictMode policy violation: android.os.strictmode.LeakedClosableViolation: A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.os.StrictMode$AndroidCloseGuardReporter.report(StrictMode.java:1994)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at dalvik.system.CloseGuard.warnIfOpen(CloseGuard.java:336)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.database.AbstractCursor.finalize(AbstractCursor.java:531)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.database.sqlite.SQLiteCursor.finalize(SQLiteCursor.java:291)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:339)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.processReference(Daemons.java:324)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:300)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at java.lang.Daemons$Daemon.run(Daemons.java:145)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at java.lang.Thread.run(Thread.java:1012)
+12-16 18:53:11.923  1710  1784 D StrictMode: Caused by: java.lang.Throwable: Explicit termination method 'AbstractCursor.close' not called
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.database.AbstractCursor.<init>(AbstractCursor.java:227)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.database.AbstractWindowedCursor.<init>(AbstractWindowedCursor.java:39)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.database.sqlite.SQLiteCursor.<init>(SQLiteCursor.java:98)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.database.sqlite.SQLiteDirectCursorDriver.query(SQLiteDirectCursorDriver.java:52)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.database.sqlite.SQLiteDatabase.rawQueryWithFactory(SQLiteDatabase.java:1714)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.database.sqlite.SQLiteQueryBuilder.query(SQLiteQueryBuilder.java:592)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.doQuery(ContactsProvider2.java:7543)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryLocal(ContactsProvider2.java:7249)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryCorpLookupIfNecessary(ContactsProvider2.java:7728)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryLookupEnterprise(ContactsProvider2.java:7867)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryPhoneLookupEnterprise(ContactsProvider2.java:7838)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryLocal(ContactsProvider2.java:7172)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryDirectoryIfNecessary(ContactsProvider2.java:5883)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryInternal(ContactsProvider2.java:5728)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.query(ContactsProvider2.java:5673)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.content.ContentProvider.query(ContentProvider.java:1692)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:292)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-16 18:53:11.923  1710  1784 D StrictMode: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-16 18:53:11.935  5748  5794 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-16 18:53:11.940  5777  7106 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2318189190800+mlkit.ocr.common,tflite_dynamite:2640104055100800+tflite_dynamite,vision_ocr:2316024025100000+vision.ocr
+12-16 18:53:11.944  5777  7106 I GmsDebugLogger: [73] 1801
+12-16 18:53:11.945  5777  7106 W ZappDownloader: No successful module downloads for requested features [vision.ocr].
+12-16 18:53:11.945  5777  7106 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-16 18:53:11.948   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:11.958  5777  7106 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-16 18:53:11.958  5777  7106 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-16 18:53:11.970  5777  7094 W Vision  : Request for optional module download of ocr failed. Request again.
+12-16 18:53:11.970  5777  7094 W Vision  : Would have logged:
+12-16 18:53:11.970  5777  7094 W Vision  : # dsae@37884fe7
+12-16 18:53:11.970  5777  7094 I Vision  : Schedule retrying download ocr at 276784 with backoff 40 seconds
+12-16 18:53:11.975  5748  7098 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-16 18:53:11.977  5748  6762 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 276 [CONTEXT service_id=218 ]
+12-16 18:53:11.982   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:11.983   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:11.983   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:11.983   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:11.983   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:11.983   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:11.983   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:11.983   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:11.984   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:11.984   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:11.984   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:11.988  5748  5794 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-16 18:53:11.988  5777  6027 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=36
+12-16 18:53:11.998  5748  6762 V NFC     : this device does not have NFC support
+12-16 18:53:11.999  5748  6762 W TapAndPay: NfcAdapter is null while obtaining CardEmulation instance. [CONTEXT service_id=79 ]
+12-16 18:53:11.999  5748  6762 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+12-16 18:53:11.999  5748  6762 W TapAndPay: 	at android.nfc.cardemulation.CardEmulation.getInstance(CardEmulation.java:152)
+12-16 18:53:11.999  5748  6762 W TapAndPay: 	at cdoy.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-16 18:53:11.999  5748  6762 W TapAndPay: 	at com.google.android.gms.tapandpay.hce.task.TapAndPayAidRegistrationTaskOperation.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-16 18:53:11.999  5748  6762 W TapAndPay: 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-16 18:53:11.999  5748  6762 W TapAndPay: 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-16 18:53:11.999  5748  6762 W TapAndPay: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-16 18:53:11.999  5748  6762 W TapAndPay: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-16 18:53:11.999  5748  6762 W TapAndPay: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-16 18:53:11.999  5748  6762 W TapAndPay: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-16 18:53:11.999  5748  6762 W TapAndPay: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-16 18:53:11.999  5748  6762 W TapAndPay: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-16 18:53:11.999  5748  6762 W TapAndPay: 	at java.lang.Thread.run(Thread.java:1012)
+12-16 18:53:12.010  5748  6762 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 118 uptime_millis: 118 exec_start_elapsed_seconds: 276 [CONTEXT service_id=218 ]
+12-16 18:53:12.017  5777  5861 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-16 18:53:12.018  5777  5861 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-16 18:53:12.020  5777  5861 I Icing   : Indexing done com.google.android.gms-apps
+12-16 18:53:12.024  5748  5755 I .gms.persistent: Background young concurrent copying GC freed 307017(13MB) AllocSpace objects, 28(744KB) LOS objects, 46% free, 15MB/29MB, paused 65us,23us total 128.829ms
+12-16 18:53:12.045  5777  6027 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-16 18:53:12.057  5777  5861 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-16 18:53:12.065  5748  7115 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.telephonyspam.sync.SpamListSyncTaskService started execution. cause:5 exec_start_elapsed_seconds: 276 [CONTEXT service_id=218 ]
+12-16 18:53:12.066  5777  5969 I TelephonySpamChimeraSer: Running Telephony Spam Chimera Service [CONTEXT service_id=150 ]
+12-16 18:53:12.072  5777  5969 I TelephonySpamChimeraSer: Cleaning SIP Header local table of old entries [CONTEXT service_id=150 ]
+12-16 18:53:12.082  5748  5893 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:5 exec_start_elapsed_seconds: 276 [CONTEXT service_id=218 ]
+12-16 18:53:12.083  5777  5969 I SpamListSync: Call spam module disabled. Skipping cleaning cache sip header table. [CONTEXT service_id=150 ]
+12-16 18:53:12.083  5777  5969 I TelephonySpamChimeraSer: Syncing Call Spam List [CONTEXT service_id=150 ]
+12-16 18:53:12.084  5777  5969 I SpamListSync: SpamListSyncChimeraService.syncSpamList called with tag: telephonyspam.SpamListSyncOneOffTask, extras: Bundle[{SpamList Type=0, Action=1.0}] [CONTEXT service_id=150 ]
+12-16 18:53:12.084  5777  5969 I SpamListSync: Call spam module disabled. Skipping spam list syncing. [CONTEXT service_id=150 ]
+12-16 18:53:12.090  5748  6762 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.telephonyspam.sync.SpamListSyncTaskService finished executing. cause:5 result: 1 elapsed_millis: 43 uptime_millis: 43 exec_start_elapsed_seconds: 276 [CONTEXT service_id=218 ]
+12-16 18:53:12.127  4798  5150 D MediaCodec: keep callback message for reclaim
+12-16 18:53:12.127  4798  5278 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-16 18:53:12.128  4798  5278 W Codec2Client: query -- param skipped: index = 1342179345.
+12-16 18:53:12.128  4798  5278 W Codec2Client: query -- param skipped: index = 2415921170.
+12-16 18:53:12.130   482  5279 D BufferPoolAccessor2.0: bufferpool2 0x75a1df492ce8 : 4(9216 size) total buffers - 1(2304 size) used buffers - 2212/2221 (recycle/alloc) - 15/2220 (fetch/transfer)
+12-16 18:53:12.146   399  5079 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+12-16 18:53:12.146   399  5079 D AudioFlinger: Client defaulted notificationFrames to 4384 for frameCount 8768
+12-16 18:53:12.150  6635  6635 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-16 18:53:12.151   399  5079 D AF::TrackHandle: OpPlayAudio: track:67 usage:1 not muted
+12-16 18:53:12.155  6635  6635 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:12.156  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=276963, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.156  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:12.157  6635  6635 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-16 18:53:12.160  6635  6635 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:12.163  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=276963, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.163  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:12.182  5748  7115 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.chimera.container.ConfigService started execution. cause:5 exec_start_elapsed_seconds: 276 [CONTEXT service_id=218 ]
+12-16 18:53:12.187  5777  5861 I ChimeraConfigurator: Starting update, reason: 1 urgentFeatures:
+12-16 18:53:12.190   338  7120 I resolv  : GetAddrInfoHandler::run: {105 786537 105 983145 10128 0}
+12-16 18:53:12.191  3757  4730 D TrafficStats: tagSocket(118) with statsTag=0x1809, statsUid=-1
+12-16 18:53:12.197  3757  3757 W binder:3757_5: type=1400 audit(0.0:201): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-16 18:53:12.206  3757  4730 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-16 18:53:12.205  3757  3757 W binder:3757_5: type=1400 audit(0.0:202): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-16 18:53:12.217  3757  4730 W libc    : Access denied finding property "service.adb.tls.port"
+12-16 18:53:12.235   399  5079 D audioserver: FGS Logger Transaction failed
+12-16 18:53:12.235   399  5079 D audioserver: -129
+12-16 18:53:12.241  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=5424, speed=1.0, updated=277055, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.244  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:12.244  4798  5150 D AudioTrack: getTimestamp_l(27): device stall time corrected using current time 277059166462
+12-16 18:53:12.246  4798  4798 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-16 18:53:12.246  4798  4798 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-16 18:53:12.250  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:12.250  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=6, buffered position=5424, speed=1.0, updated=277063, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.251  6635  6635 D AvrcpTargetJni: sendMediaUpdateNative
+12-16 18:53:12.251  6635  6635 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-16 18:53:12.251  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=5424, speed=1.0, updated=277055, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.254  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:12.256  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:12.257   890   890 D MediaDataManager: State updated outside of notification
+12-16 18:53:12.256  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=12, buffered position=5424, speed=1.0, updated=277069, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.258  6635  6635 D MediaControlGattService: updatePlayerState: playbackState= PLAYING
+12-16 18:53:12.258  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:12.258  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:12.258  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:12.258  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-16 18:53:12.259  6635  6635 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-16 18:53:12.259  6635  6635 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-16 18:53:12.260  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.260  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:12.260  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:12.261  6635  6635 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-16 18:53:12.261  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.261  6635  6635 D MediaControlGattService: updateMediaStateChar
+12-16 18:53:12.261  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.261  6635  6635 D MediaControlGattService: updateMediaStateChar setting to state= 1
+12-16 18:53:12.262  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.262  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:12.262  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:12.263  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:12.263  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=5424, speed=1.0, updated=277057, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.264  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:12.264  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=5424, speed=1.0, updated=277057, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.265  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:12.269  5748  5794 W GmsUrlRequestImpl: Content-Type header is overwritten.
+12-16 18:53:12.273   338  7121 I resolv  : GetAddrInfoHandler::run: {105 786537 105 983145 10128 0}
+12-16 18:53:12.276   338  7122 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-16 18:53:12.276   338  7123 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:53:12.278   338  7124 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:53:12.279   338  7123 I resolv  : res_nsend: used send_dg 264 terrno: 0
+12-16 18:53:12.279   338  7123 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+12-16 18:53:12.280   338  7126 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:53:12.280   338  7126 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7177dd828e90
+12-16 18:53:12.280   338  7125 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:53:12.280   338  7126 I resolv  : doQuery: rcode=0, ancount=2, return value=85
+12-16 18:53:12.280   338  7125 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7177dd827150
+12-16 18:53:12.280   338  7125 I resolv  : doQuery: rcode=0, ancount=2, return value=109
+12-16 18:53:12.282  4798  6958 D TrafficStats: tagSocket(159) with statsTag=0xffffffff, statsUid=-1
+12-16 18:53:12.282   338  7124 I resolv  : res_nsend: used send_dg 168 terrno: 0
+12-16 18:53:12.282   338  7124 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+12-16 18:53:12.283  5748  6564 D TrafficStats: tagSocket(228) with statsTag=0x401, statsUid=10128
+12-16 18:53:12.285  5748  6564 D TrafficStats: tagSocket(228) with statsTag=0x401, statsUid=10128
+12-16 18:53:12.289   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:12.289   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:12.290   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:12.290   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:12.290   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:12.291   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:12.291   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:12.291   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:12.292   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:12.292   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:12.292   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:12.294  5748  6564 D TrafficStats: tagSocket(228) with statsTag=0x401, statsUid=10128
+12-16 18:53:12.308  5748  6564 D TrafficStats: tagSocket(228) with statsTag=0x401, statsUid=10128
+12-16 18:53:12.314  5748  6564 D TrafficStats: tagSocket(228) with statsTag=0x401, statsUid=10128
+12-16 18:53:12.329  6635  6635 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-16 18:53:12.337  5748  6564 D TrafficStats: tagSocket(228) with statsTag=0x401, statsUid=10128
+12-16 18:53:12.339  6635  6635 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-16 18:53:12.347  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:12.348  5748  6564 D TrafficStats: tagSocket(228) with statsTag=0x401, statsUid=10128
+12-16 18:53:12.350  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:12.350  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=105, buffered position=5424, speed=1.0, updated=277162, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.350  6635  6635 D AvrcpTargetJni: sendMediaUpdateNative
+12-16 18:53:12.350  6635  6635 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=1 :  play_state=0 :  queue=1
+12-16 18:53:12.355  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:12.358  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:12.358  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=113, buffered position=5424, speed=1.0, updated=277170, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.358  5748  6564 D TrafficStats: tagSocket(228) with statsTag=0x401, statsUid=10128
+12-16 18:53:12.358  6635  6635 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-16 18:53:12.358  6635  6635 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-16 18:53:12.359  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.359  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.364  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:12.365  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:12.365  6635  6635 W MediaControlGattService: Feature TRACK_TITLE(BIT 5) support: true
+12-16 18:53:12.365  6635  6635 W MediaControlGattService: Feature TRACK_TITLE(BIT 5) support: true
+12-16 18:53:12.365  6635  6635 W MediaControlGattService: Feature TRACK_TITLE_NOTIFY support: true
+12-16 18:53:12.367  6635  6635 W MediaControlGattService: Feature TRACK_DURATION(BIT 6) support: true
+12-16 18:53:12.367  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.367  6635  6635 W MediaControlGattService: Feature TRACK_CHANGED(BIT 4) support: true
+12-16 18:53:12.374  5748  6564 D TrafficStats: tagSocket(228) with statsTag=0x401, statsUid=10128
+12-16 18:53:12.378  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:12.378  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:12.386   527   536 I system_server: Background young concurrent copying GC freed 463981(17MB) AllocSpace objects, 20(396KB) LOS objects, 34% free, 34MB/52MB, paused 302us,50us total 141.872ms
+12-16 18:53:12.395  5777  5861 I GmsDebugLogger: [73] 1801
+12-16 18:53:12.403  5777  5861 W ZappDownloader: No successful module downloads for requested features [].
+12-16 18:53:12.404  5777  5861 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[MapsCoreDynamite.integ:264320701100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MlkitBarcodeUi.optional:231818100000]
+12-16 18:53:12.420  5777  5861 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43201] seconds from now (1797447192420) [CONTEXT service_id=264 ]
+12-16 18:53:12.434  5777  5861 I ChimeraConfigService: Scheduling checkin every 43201 seconds, with flex of 21600 seconds [CONTEXT service_id=264 ]
+12-16 18:53:12.441  5748  6762 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.chimera.container.ConfigService finished executing. cause:5 result: 2 elapsed_millis: 323 uptime_millis: 323 exec_start_elapsed_seconds: 276 [CONTEXT service_id=218 ]
+12-16 18:53:12.472  4798  4935 I VELVET-TEST: playing BBC World Service
+12-16 18:53:12.477  4798  4798 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-16 18:53:12.483   527  2407 I WifiService: releaseWifiLock uid=10192
+12-16 18:53:12.486  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:12.486  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:12.495  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=183, buffered position=9552, speed=0.0, updated=277307, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.499  5748  6761 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService started execution. cause:5 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+12-16 18:53:12.499  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:12.502  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:12.503  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=183, buffered position=9552, speed=0.0, updated=277307, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.503  6635  6635 D AvrcpTargetJni: sendMediaUpdateNative
+12-16 18:53:12.503  6635  6635 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-16 18:53:12.503  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=183, buffered position=9552, speed=0.0, updated=277307, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.508  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:12.511  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:12.511  5748  5794 W GLSUser : [AppCertManager] Exception while requesting key:
+12-16 18:53:12.511  5748  5794 W GLSUser : java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at dlnv.s(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at dlnv.get(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at oub.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):78)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at otz.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at otu.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at otx.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at lzq.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at java.lang.Thread.run(Thread.java:1012)
+12-16 18:53:12.511  5748  5794 W GLSUser : Caused by: avvw: Parse Proto Exception.
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at avxk.onSucceeded(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at jf.onSucceeded(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):0)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at ie.run(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):4)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	... 6 more
+12-16 18:53:12.511  5748  5794 W GLSUser : Caused by: dzfz: Protocol message contained an invalid tag (zero).
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at dzdb.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):13)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at dzha.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):47)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at dzha.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):45)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at dzfd.A(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at dzex.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at dzcx.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at dzcx.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at dzcx.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at avwn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	at avwn.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-16 18:53:12.511  5748  5794 W GLSUser : 	... 9 more
+12-16 18:53:12.514  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=183, buffered position=9552, speed=0.0, updated=277307, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.514  6635  6635 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-16 18:53:12.514  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:12.514  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:12.514  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:12.514  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-16 18:53:12.516  6635  6635 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-16 18:53:12.516  6635  6635 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-16 18:53:12.516  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.516  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.518  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:12.518  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:12.518  6635  6635 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-16 18:53:12.518  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.518  6635  6635 D MediaControlGattService: updateMediaStateChar
+12-16 18:53:12.518  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.518  6635  6635 D MediaControlGattService: updateMediaStateChar setting to state= 2
+12-16 18:53:12.520  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.520  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:12.520  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:12.520  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:12.522  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=183, buffered position=9552, speed=0.0, updated=277335, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.522  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:12.522  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=183, buffered position=9552, speed=0.0, updated=277335, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.522  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:12.525  5748  7115 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:5 result: 3 elapsed_millis: 442 uptime_millis: 442 exec_start_elapsed_seconds: 276 [CONTEXT service_id=218 ]
+12-16 18:53:12.531   890   890 D MediaDataManager: State updated outside of notification
+12-16 18:53:12.540   890   942 D EGL_emulation: app_time_stats: avg=267.41ms min=72.15ms max=667.39ms count=4
+12-16 18:53:12.550   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:12.556   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:12.556   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:12.557   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:12.558   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:12.558   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:12.558   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:12.558   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:12.558   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:12.558   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:12.558   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:12.558   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:12.562  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:12.562  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:12.570  4798  4798 I MediaController: Init b64adc5 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-16 18:53:12.579  4798  4798 I VELVET-PLAY: play by com.ranjithkb.radio
+12-16 18:53:12.589  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:12.590  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:12.592   527  1677 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-16 18:53:12.604  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=189, buffered position=9552, speed=1.0, updated=277412, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.606  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:12.610  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:12.611  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=198, buffered position=9552, speed=1.0, updated=277421, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.611  6635  6635 D AvrcpTargetJni: sendMediaUpdateNative
+12-16 18:53:12.612  6635  6635 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-16 18:53:12.613  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=189, buffered position=9552, speed=1.0, updated=277412, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.616  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:12.618   890   890 D MediaDataManager: State updated outside of notification
+12-16 18:53:12.621  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:12.621  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=208, buffered position=9552, speed=1.0, updated=277431, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.622  6635  6635 D MediaControlGattService: updatePlayerState: playbackState= PLAYING
+12-16 18:53:12.622  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:12.622  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:12.622  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:12.622  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-16 18:53:12.631  6635  6635 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-16 18:53:12.631  6635  6635 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-16 18:53:12.631  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.631  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:12.631  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:12.631  6635  6635 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-16 18:53:12.631  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.631  6635  6635 D MediaControlGattService: updateMediaStateChar
+12-16 18:53:12.631  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.631  6635  6635 D MediaControlGattService: updateMediaStateChar setting to state= 1
+12-16 18:53:12.632  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:12.632  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:12.632  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:12.632  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:12.633  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=189, buffered position=9552, speed=1.0, updated=277445, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.633  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:12.634  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=189, buffered position=9552, speed=1.0, updated=277445, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:12.634  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:12.642  4798  4798 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-16 18:53:12.644  4798  4798 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-16 18:53:12.705  5748  5893 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService started execution. cause:5 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+12-16 18:53:12.718   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:12.726  5748  5893 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 264 uptime_millis: 264 exec_start_elapsed_seconds: 277 [CONTEXT service_id=218 ]
+12-16 18:53:12.732   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:12.732   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:12.733   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:12.733   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:12.733   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:12.733   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:12.733   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:12.733   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:12.733   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:12.733   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:12.733   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:12.735   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:12.750  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:12.750  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:12.766  6152  6242 W NamedFutures: Timeout future task has been cancelled: 60000 milliseconds
+12-16 18:53:12.769  6152  6152 E A       : Task 255 failed or timed out. Client 27058579583440272 disconnecting from SearchService!
+12-16 18:53:12.769  6152  6152 E A       : java.util.concurrent.CancellationException: Task was cancelled.
+12-16 18:53:12.769  6152  6152 E A       : 	at com.google.common.util.concurrent.d.s(PG:3)
+12-16 18:53:12.769  6152  6152 E A       : 	at com.google.common.util.concurrent.d.get(PG:4)
+12-16 18:53:12.769  6152  6152 E A       : 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-16 18:53:12.769  6152  6152 E A       : 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-16 18:53:12.769  6152  6152 E A       : 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-16 18:53:12.769  6152  6152 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.ba.run(PG:1)
+12-16 18:53:12.769  6152  6152 E A       : 	at android.os.Handler.handleCallback(Handler.java:958)
+12-16 18:53:12.769  6152  6152 E A       : 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-16 18:53:12.769  6152  6152 E A       : 	at android.os.Looper.loopOnce(Looper.java:205)
+12-16 18:53:12.769  6152  6152 E A       : 	at android.os.Looper.loop(Looper.java:294)
+12-16 18:53:12.769  6152  6152 E A       : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-16 18:53:12.769  6152  6152 E A       : 	at java.lang.reflect.Method.invoke(Native Method)
+12-16 18:53:12.769  6152  6152 E A       : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-16 18:53:12.769  6152  6152 E A       : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-16 18:53:12.769  6152  6250 W SearchServiceCore: Abort, client detached.
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: PERIODIC background task MDD_WIFI_CHARGING_TASK was cancelled.
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: java.util.concurrent.CancellationException: Task was cancelled.
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.s(PG:3)
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.get(PG:4)
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.i.run(PG:2)
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.p.run(PG:4)
+12-16 18:53:12.773  6152  6304 E BgTaskExecutorImpl: 	at java.lang.Thread.run(Thread.java:1012)
+12-16 18:53:12.777  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:12.777  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:12.793   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:12.793   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:12.793   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:12.793   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:12.794   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:12.794   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:12.794   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:12.794   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:12.794   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:12.794   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:12.794   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:12.833   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:12.835   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:12.837   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:12.838   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:12.838   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:12.838   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:12.838   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:12.838   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:12.838   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:12.838   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:12.838   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:12.892  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:12.893  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:12.907   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:12.917   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:12.917   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:12.917   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:12.917   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:12.918   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:12.918   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:12.918   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:12.918   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:12.918   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:12.918   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:12.918   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:12.923   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:12.971   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:13.033   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:13.033   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:13.034   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:13.034   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:13.034   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:13.035   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:13.035   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:13.035   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:13.035   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:13.035   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:13.035   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:13.041   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:13.041   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:13.041   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:13.041   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:13.041   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:13.041   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:13.041   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:13.041   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:13.041   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:13.041   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:13.041   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:13.042   338  7133 I resolv  : GetAddrInfoHandler::run: {105 786537 105 983145 10128 0}
+12-16 18:53:13.045   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:13.045   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:13.045   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:13.045   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:13.045   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:13.045   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:13.045   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:13.045   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:13.045   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:13.046   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:13.046   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:13.051   338  7134 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:53:13.051   338  7135 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:53:13.074   338  7135 I resolv  : res_nsend: used send_dg 165 terrno: 0
+12-16 18:53:13.074   338  7135 I resolv  : doQuery: rcode=0, ancount=8, return value=165
+12-16 18:53:13.078   338  7134 I resolv  : res_nsend: used send_dg 261 terrno: 0
+12-16 18:53:13.078   338  7134 I resolv  : doQuery: rcode=0, ancount=8, return value=261
+12-16 18:53:13.081  5748  6564 D TrafficStats: tagSocket(81) with statsTag=0x1065fff, statsUid=10132
+12-16 18:53:13.140   890   941 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-16 18:53:13.167   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:13.167   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:13.167   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:13.167   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:13.167   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:13.168   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:13.168   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:13.168   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:13.168   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:13.168   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:13.168   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:13.268  5748  6564 D TrafficStats: tagSocket(129) with statsTag=0x1065fff, statsUid=-1
+12-16 18:53:13.415   890   890 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-16 18:53:13.638  6152  6226 E MDD     : GddFileGroupPopulator: GDD Sync failed for corpus: GDD_APA_HEAD_SUGGEST, configuration: GddAgsaApaHeadSuggest
+12-16 18:53:13.638  6152  6226 E MDD     : com.google.android.libraries.mdi.download.bg: refresh failed [GDD_FAIL_IN_SYNC_RUNNER_PUBLIC]
+12-16 18:53:13.638  6152  6226 E MDD     : 	at com.google.android.libraries.mdi.download.be.a(PG:2)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at com.google.android.libraries.mdi.download.h.b.ao.apply(PG:2)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at com.google.apps.tiktok.tracing.eo.apply(PG:2)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at com.google.common.util.concurrent.a.e(PG:2)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at com.google.common.util.concurrent.c.run(PG:12)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at com.google.android.libraries.i.k.run(PG:2)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at com.google.android.libraries.i.p.run(PG:4)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at java.lang.Thread.run(Thread.java:1012)
+12-16 18:53:13.638  6152  6226 E MDD     : Caused by: io.grpc.ey: UNAVAILABLE: The service is currently unavailable.
+12-16 18:53:13.638  6152  6226 E MDD     : 	at io.grpc.i.n.b(PG:6)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at io.grpc.e.bt.run(PG:1)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at io.grpc.e.bv.e(PG:4)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at io.grpc.e.bv.b(PG:1)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at io.grpc.e.ai.a(PG:3)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at io.grpc.e.bf.run(PG:2)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at io.grpc.e.kg.run(PG:2)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-16 18:53:13.638  6152  6226 E MDD     : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-16 18:53:13.638  6152  6226 E MDD     : 	... 1 more
+12-16 18:53:13.641  6152  6251 W A       : onTaskDone() callback not found; batchId=1
+12-16 18:53:13.644  6152  6212 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task MDD_CELLULAR_CHARGING_TASK.
+12-16 18:53:13.652  6152  6227 I A       : Scheduling a pending sync for corpus: GDD_APA_HEAD_SUGGEST
+12-16 18:53:13.654  6152  6225 W A       : Corpus: GDD_APA_LIGHTWEIGHT_TOKENS is disabled
+12-16 18:53:13.655  6152  6227 I A       : Scheduling a pending sync for corpus: GDD_APA_SMART_ACTION_MODELS
+12-16 18:53:13.655  6152  6242 I A       : Starting batch sync for corpora: [1014]
+12-16 18:53:13.657  6152  6251 I A       : Starting batch sync for corpora: [1015]
+12-16 18:53:13.659  6152  6225 I A       : Scheduling a pending sync for corpus: GDD_APA_BISTO
+12-16 18:53:13.659  6152  6251 I A       : Starting batch sync for corpora: [1004]
+12-16 18:53:13.685  6152  6212 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-16 18:53:13.687  6152  6304 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-16 18:53:13.690  6152  6212 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_HEAD_SUGGEST to true.
+12-16 18:53:13.691  6152  6242 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_HEAD_SUGGEST.
+12-16 18:53:13.691  6152  6242 I A       : There are 0 elements to delete from the server for corpus GDD_APA_HEAD_SUGGEST.
+12-16 18:53:13.692  6152  6212 I A       : No previous syncToken for corpus GDD_APA_HEAD_SUGGEST found.
+12-16 18:53:13.693  6152  6304 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_SMART_ACTION_MODELS to true.
+12-16 18:53:13.694   338  7138 I resolv  : GetAddrInfoHandler::run: {105 262249 105 983145 10132 0}
+12-16 18:53:13.695  6152  6242 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_SMART_ACTION_MODELS.
+12-16 18:53:13.695  6152  6242 I A       : There are 0 elements to delete from the server for corpus GDD_APA_SMART_ACTION_MODELS.
+12-16 18:53:13.696   338  7139 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:53:13.696  6152  6212 I A       : The syncToken for corpus GDD_APA_SMART_ACTION_MODELS is EgkIru3pyszYmAM=.
+12-16 18:53:13.696   338  7139 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71778d829310
+12-16 18:53:13.696   338  7139 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-16 18:53:13.698   338  7141 I resolv  : GetAddrInfoHandler::run: {105 262249 105 983145 10132 0}
+12-16 18:53:13.699   338  7143 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:53:13.699   338  7143 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71783d82fab0
+12-16 18:53:13.699   338  7143 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-16 18:53:13.700   338  7140 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:53:13.700   338  7142 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:53:13.700   338  7142 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71778d829310
+12-16 18:53:13.700   338  7142 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-16 18:53:13.700   338  7140 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71783d82fab0
+12-16 18:53:13.700   338  7140 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-16 18:53:13.702  6152  6212 D TrafficStats: tagSocket(120) with statsTag=0x0, statsUid=-1
+12-16 18:53:13.703  6152  6304 D TrafficStats: tagSocket(123) with statsTag=0x0, statsUid=-1
+12-16 18:53:13.707  6152  6406 I DeviceCapHelper: Adding surface identity to the device capabilities for surface OPA_AGSA.
+12-16 18:53:13.709  6152  6406 I A       : The GellerConfig is not present, defaulting isUploadEnabled for corpus GDD_APA_BISTO to true.
+12-16 18:53:13.710  6152  6251 I A       : There are 0 elements to be updated on the server for corpus GDD_APA_BISTO.
+12-16 18:53:13.710  6152  6251 I A       : There are 0 elements to delete from the server for corpus GDD_APA_BISTO.
+12-16 18:53:13.710  6152  6406 I A       : The syncToken for corpus GDD_APA_BISTO is Ei4IgtnpyszYmAPiPiIKIDZjNWQ2YjJjODVjZWJmOTFiZGRjMTViN2MzYTY1Njc5.
+12-16 18:53:13.711  6152  6406 D TrafficStats: tagSocket(121) with statsTag=0x0, statsUid=-1
+12-16 18:53:13.774  5748  7115 I CCTUploader: Failed to get auth token for log sources [[CHIME]] because the account doesn't exist on the device.
+12-16 18:53:13.789  5748  6564 D TrafficStats: tagSocket(154) with statsTag=0x1065fff, statsUid=10143
+12-16 18:53:13.795  6152  6417 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_SMART_ACTION_MODELS
+12-16 18:53:13.797  6152  6417 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_SMART_ACTION_MODELS
+12-16 18:53:13.799  6152  6324 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_BISTO
+12-16 18:53:13.800  6152  6324 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_BISTO
+12-16 18:53:13.838  6152  6406 I A       : Writing metadata key: _sync_timestamp_micros, corpus: GDD_APA_HEAD_SUGGEST
+12-16 18:53:13.838  6152  6406 I A       : Writing metadata key: _sync_token, corpus: GDD_APA_HEAD_SUGGEST
+12-16 18:53:13.841  6152  6242 I A       : Batch succeeded; batchId=2 taskId=-1000009
+12-16 18:53:13.869  6152  6212 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/24595/ed0f96777a389bea5994e7465ec7caca366d904a
+12-16 18:53:13.870  6152  6212 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/24595/ed0f96777a389bea5994e7465ec7caca366d904a)
+12-16 18:53:13.870  6152  6324 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/24595/0fad69316d6cfdbe6a541a278d2f18c3560eb959
+12-16 18:53:13.870  6152  6324 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/24595/0fad69316d6cfdbe6a541a278d2f18c3560eb959)
+12-16 18:53:13.884  5748  6564 D TrafficStats: tagSocket(200) with statsTag=0x1065fff, statsUid=10131
+12-16 18:53:13.898  6152  6324 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797447063883
+12-16 18:53:13.901  6152  6304 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-head-suggest/13542/b13327b4ced688b251e6b0268ca2e01fce1c3879
+12-16 18:53:13.901  6152  6304 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-head-suggest/13542/b13327b4ced688b251e6b0268ca2e01fce1c3879)
+12-16 18:53:13.928  6152  6304 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797447063888
+12-16 18:53:13.943  6152  6212 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797447063882
+12-16 18:53:13.950  6152  6324 D t       : Starting download: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/093578cccafa7554c592b1756ecd6d0176942a9f
+12-16 18:53:13.950  6152  6324 V t       : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-smart-action-models/1129/093578cccafa7554c592b1756ecd6d0176942a9f)
+12-16 18:53:13.985  6152  6324 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.googlequicksearchbox/files/datadownload/shared/public/datadownloadfile_1797447063884
+12-16 18:53:14.080  4798  4798 I MediaController: Release b64adc5 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-16 18:53:14.097  4798  4798 I MediaController: Init 67f611f [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-16 18:53:14.144  4798  4798 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-16 18:53:14.172   527  1155 I WifiService: releaseWifiLock uid=10192
+12-16 18:53:14.206  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=1861, buffered position=11160, speed=0.0, updated=279019, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:14.211   890   890 D MediaDataManager: State updated outside of notification
+12-16 18:53:14.219  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:14.231  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:14.237  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=1861, buffered position=11160, speed=0.0, updated=279019, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:14.239  6635  6635 D AvrcpTargetJni: sendMediaUpdateNative
+12-16 18:53:14.239  6635  6635 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-16 18:53:14.240  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=1861, buffered position=11160, speed=0.0, updated=279019, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:14.251  6635  6635 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-16 18:53:14.257  6635  6635 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-16 18:53:14.257  6635  6635 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=1861, buffered position=11160, speed=0.0, updated=279045, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:14.258  6635  6635 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-16 18:53:14.258  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:14.258  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:14.259  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-16 18:53:14.259  6635  6635 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-16 18:53:14.260  6635  6635 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-16 18:53:14.260  6635  6635 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-16 18:53:14.260  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:14.261  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:14.270  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:14.270  6635  6635 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-16 18:53:14.270  6635  6635 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-16 18:53:14.270  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:14.270  6635  6635 D MediaControlGattService: updateMediaStateChar
+12-16 18:53:14.270  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:14.271  6635  6635 D MediaControlGattService: updateMediaStateChar setting to state= 2
+12-16 18:53:14.272  6635  6635 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-16 18:53:14.272  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:14.272  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:14.272  6635  6635 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-16 18:53:14.273  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=1861, buffered position=11160, speed=0.0, updated=279045, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:14.276  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:14.278   399   505 D audioserver: FGS Logger Transaction failed
+12-16 18:53:14.278   399   505 D audioserver: -129
+12-16 18:53:14.280   890   890 W ConstraintSet: id unknown center_vertical_guideline
+12-16 18:53:14.287   890   890 W ConstraintSet: id unknown action_button_guideline
+12-16 18:53:14.287   890   890 W ConstraintSet: id unknown icon
+12-16 18:53:14.287   890   890 W ConstraintSet: id unknown media_seamless
+12-16 18:53:14.287  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=1861, buffered position=11160, speed=0.0, updated=279045, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:14.288  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:14.288   890   890 W ConstraintSet: id unknown media_action_barrier_start
+12-16 18:53:14.294   890   890 W ConstraintSet: id unknown media_action_barrier_end
+12-16 18:53:14.295   890   890 W ConstraintSet: id unknown media_action_barrier_top
+12-16 18:53:14.313   890   890 W ConstraintSet: id unknown remove_text
+12-16 18:53:14.315   890   890 W ConstraintSet: id unknown settings
+12-16 18:53:14.316   890   890 W ConstraintSet: id unknown dismiss
+12-16 18:53:14.317   890   890 W ConstraintSet: id unknown cancel
+12-16 18:53:14.355  1690  2227 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-16 18:53:14.355  1690  2227 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-16 18:53:14.360  4798  4935 I VELVET-TEST: widget shows: BBC World Service playing=false
+12-16 18:53:14.360   338  7144 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-16 18:53:14.361  4798  4798 I MediaController: Release cebbf96 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-16 18:53:14.362  4798  4798 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-16 18:53:14.363   338  7145 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:53:14.363   338  7145 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7177dd827150
+12-16 18:53:14.363   338  7145 I resolv  : doQuery: rcode=0, ancount=2, return value=109
+12-16 18:53:14.365   338  7146 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:53:14.365   338  7146 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7177dd828e90
+12-16 18:53:14.365   338  7146 I resolv  : doQuery: rcode=0, ancount=2, return value=85
+12-16 18:53:14.366  4798  5047 D TrafficStats: tagSocket(173) with statsTag=0xffffffff, statsUid=-1
+12-16 18:53:14.369  4798  4935 I TestRunner: finished: t11_widget_play_button(com.ranjithkb.radionative.DeviceTest)

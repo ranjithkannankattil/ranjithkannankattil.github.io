@@ -1,0 +1,20 @@
+12-16 18:53:16.567  4798  4935 I TestRunner: started: t13_stats_and_logos_files_load(com.ranjithkb.radionative.DeviceTest)
+12-16 18:53:16.570  4798  4798 I MediaController: Init 594422a [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-16 18:53:16.578   338  7157 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-16 18:53:16.579   338  7158 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:53:16.579   338  7159 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:53:16.583   338  7159 I resolv  : res_nsend: used send_dg 95 terrno: 0
+12-16 18:53:16.583   338  7159 I resolv  : doQuery: rcode=0, ancount=4, return value=95
+12-16 18:53:16.622   338  7158 I resolv  : res_nsend: used send_dg 91 terrno: 0
+12-16 18:53:16.622   338  7158 I resolv  : doQuery: rcode=0, ancount=0, return value=91
+12-16 18:53:16.624  4798  6874 D TrafficStats: tagSocket(124) with statsTag=0xffffffff, statsUid=-1
+12-16 18:53:16.656  5777  5777 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.mobiledataplan.service.START pkg=com.google.android.gms }
+12-16 18:53:17.197   344  5179 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 3923328
+12-16 18:53:17.246  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=1869, buffered position=13152, speed=0.0, updated=282059, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:17.246  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:17.247  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=1869, buffered position=13152, speed=0.0, updated=282059, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:53:17.247  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:53:17.285  4798  4935 I VELVET-TEST: stats: 490 heard, 114 rated
+12-16 18:53:17.286  4798  4798 I MediaController: Release 594422a [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-16 18:53:17.286  4798  4798 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-16 18:53:17.288  4798  4935 I TestRunner: finished: t13_stats_and_logos_files_load(com.ranjithkb.radionative.DeviceTest)

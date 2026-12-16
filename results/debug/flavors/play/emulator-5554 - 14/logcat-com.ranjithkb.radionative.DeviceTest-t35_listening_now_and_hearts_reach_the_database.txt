@@ -1,0 +1,344 @@
+12-16 18:59:16.883  4798  4935 I TestRunner: started: t35_listening_now_and_hearts_reach_the_database(com.ranjithkb.radionative.DeviceTest)
+12-16 18:59:16.890  4798  4798 I MediaController: Init a0170d9 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-16 18:59:16.902   338  8181 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-16 18:59:16.903  5777  5777 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-16 18:59:16.903  5777  5777 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-16 18:59:16.905  5777  5777 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-16 18:59:16.906   338  8183 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:59:16.907   338  8183 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7177dd828e90
+12-16 18:59:16.907   338  8183 I resolv  : doQuery: rcode=0, ancount=2, return value=85
+12-16 18:59:16.907  5777  5855 E constellation: [api_verify_phone_operation] Failed to generate Client Signature
+12-16 18:59:16.907  5777  5855 E constellation: acwp: Stored private key deleted
+12-16 18:59:16.907  5777  5855 E constellation: 	at acos.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-16 18:59:16.907  5777  5855 E constellation: 	at acos.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-16 18:59:16.907  5777  5855 E constellation: 	at acoa.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+12-16 18:59:16.907  5777  5855 E constellation: 	at acoa.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+12-16 18:59:16.907  5777  5855 E constellation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-16 18:59:16.907  5777  5855 E constellation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-16 18:59:16.907  5777  5855 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-16 18:59:16.907  5777  5855 E constellation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-16 18:59:16.907  5777  5855 E constellation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-16 18:59:16.907  5777  5855 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-16 18:59:16.907  5777  5855 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-16 18:59:16.907  5777  5855 E constellation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-16 18:59:16.907  5777  5855 E constellation: 	at java.lang.Thread.run(Thread.java:1012)
+12-16 18:59:16.910  2840  2882 W DialerVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.VerifiedNumberProvider.lambda$getConstellationResponse$1:155 Failed to get constellation token.
+12-16 18:59:16.910  2840  2882 W DialerVerifiedNumberProvider: nkq: 5004:
+12-16 18:59:16.910  2840  2882 W DialerVerifiedNumberProvider: 	at nov.au(PG:1)
+12-16 18:59:16.910  2840  2882 W DialerVerifiedNumberProvider: 	at nnf.g(PG:2)
+12-16 18:59:16.910  2840  2882 W DialerVerifiedNumberProvider: 	at npo.a(Unknown Source:2)
+12-16 18:59:16.910  2840  2882 W DialerVerifiedNumberProvider: 	at npy.dm(PG:9)
+12-16 18:59:16.910  2840  2882 W DialerVerifiedNumberProvider: 	at ncz.onTransact(PG:4)
+12-16 18:59:16.910  2840  2882 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+12-16 18:59:16.910  2840  2882 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-16 18:59:16.912   338  8182 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:59:16.912   338  8182 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7177dd827150
+12-16 18:59:16.912   338  8182 I resolv  : doQuery: rcode=0, ancount=2, return value=109
+12-16 18:59:16.915  4798  7989 D TrafficStats: tagSocket(93) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:16.915  2840  2882 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5004
+12-16 18:59:16.916  2840  2883 I WM-WorkerWrapper: Worker result RETRY for Work [ id=528d0cc7-8e36-4daf-8935-5f7d64abc13e, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker } ]
+12-16 18:59:17.173  4798  7656 D TrafficStats: tagSocket(93) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:17.414  4798  4935 I VELVET-TEST: listening now for the test station: 1
+12-16 18:59:17.618  4798  7989 D TrafficStats: tagSocket(93) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:17.936  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=85968, speed=0.0, updated=642750, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:17.937  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:17.938  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=85968, speed=0.0, updated=642750, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:17.938  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:20.941  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=89160, speed=0.0, updated=645755, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:20.941  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:20.942  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=89160, speed=0.0, updated=645755, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:20.942  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:23.415  7414  7414 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-16 18:59:23.946  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=90360, speed=0.0, updated=648759, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:23.947  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:23.947  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=90360, speed=0.0, updated=648759, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:23.948  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:23.961  2840  2879 W TimedProcessReaper: Memory state is: 400
+12-16 18:59:23.961  2840  2879 W TimedProcessReaper: Killing process to refresh configuration
+12-16 18:59:23.961  2840  2879 I Process : Sending signal. PID: 2840 SIG: 9
+12-16 18:59:23.970   339   339 I Zygote  : Process 2840 exited due to signal 9 (Killed)
+12-16 18:59:23.971   527   559 I libprocessgroup: Successfully killed process cgroup uid 10130 pid 2840 in 0ms
+12-16 18:59:26.953  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=94560, speed=0.0, updated=651766, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:26.953  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:26.954  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=94560, speed=0.0, updated=651766, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:26.954  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:29.960  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=98568, speed=0.0, updated=654772, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:29.960  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:29.960  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=98568, speed=0.0, updated=654772, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:29.960  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:32.964  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=101160, speed=0.0, updated=657777, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:32.965  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:32.965  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=101160, speed=0.0, updated=657777, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:32.966  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:33.431  7414  7414 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-16 18:59:35.968  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=105144, speed=0.0, updated=660781, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:35.968  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:35.969  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=105144, speed=0.0, updated=660781, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:35.969  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:38.972  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=109152, speed=0.0, updated=663786, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:38.973  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:38.974  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=109152, speed=0.0, updated=663786, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:38.974  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:39.675  6152  6152 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPLOAD_ASSISTANT_DEVICE_SETTINGS.
+12-16 18:59:39.678  6152  8180 I NetworkRecognitionRnr: Using pair HTTP connection
+12-16 18:59:39.679  6152  6281 W LocationOracle: getBestLocation(): no location is available
+12-16 18:59:39.682  6152  6987 I A       : [Upload] Connected
+12-16 18:59:39.685  6152  6227 W LocationOracle: No location returned by GMS core getLastLocation()
+12-16 18:59:39.686  6152  6152 E A       : onError
+12-16 18:59:39.686  6152  6152 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:3)
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.cd.g.a.f.e(PG:2)
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-16 18:59:39.686  6152  6152 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-16 18:59:39.686  6152  6152 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-16 18:59:39.686  6152  6152 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-16 18:59:39.686  6152  6152 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-16 18:59:39.686  6152  6152 E A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-16 18:59:39.686  6152  6152 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-16 18:59:39.686  6152  6152 E A       : 	... 15 more
+12-16 18:59:39.686  6152  6152 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.h.a(PG:5)
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hE(PG:2)
+12-16 18:59:39.686  6152  6152 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:16)
+12-16 18:59:39.686  6152  6152 E A       : 	... 12 more
+12-16 18:59:39.689  6152  6987 I NetworkRecognitionRnr: Using pair HTTP connection
+12-16 18:59:39.691  6152  8184 I A       : [Upload] Connected
+12-16 18:59:39.692  6152  6152 W A       : Failed to sync device settings.
+12-16 18:59:39.692  6152  6152 I A       : Retrying to sync device settings.
+12-16 18:59:41.700   527   956 D ConnectivityService: requestNetwork for uid/pid:10132/6152 activeRequest: null callbackRequest: 189 [NetworkRequest [ REQUEST id=189, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-16 18:59:41.702   338   366 I netd    : networkSetPermissionForNetwork(104, 0) <1.23ms>
+12-16 18:59:41.707   527   816 D ConnectivityService: NetReassign [189 : null → 104] [c 0] [a 5] [i 1]
+12-16 18:59:41.707   527   816 D ConnectivityService: reportNetworkConnectivity(105, false) by 10132
+12-16 18:59:41.708  1054  6844 D NetworkMonitor/105: Forcing reevaluation for UID 10132. Dns signal count: 0
+12-16 18:59:41.709  1054  8189 D TrafficStats: tagSocket(68) with statsTag=0xffffff81, statsUid=-1
+12-16 18:59:41.710  1054  8188 D TrafficStats: tagSocket(75) with statsTag=0xffffff81, statsUid=-1
+12-16 18:59:41.710  1054  8189 D TrafficStats: tagSocket(68) with statsTag=0xffffff81, statsUid=-1
+12-16 18:59:41.711  1054  8188 D TrafficStats: tagSocket(68) with statsTag=0xffffff81, statsUid=-1
+12-16 18:59:41.712   338  8190 I resolv  : ResNSendHandler::run: 0 / {105 983145 105 983145 1073 1}
+12-16 18:59:41.712   338  8191 I resolv  : ResNSendHandler::run: 0 / {105 983145 105 983145 1073 1}
+12-16 18:59:41.714   338  8192 I resolv  : ResNSendHandler::run: 0 / {105 983145 105 983145 1073 1}
+12-16 18:59:41.715   338  8192 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71788d8283b0
+12-16 18:59:41.715   338  8191 I resolv  : res_nsend: used send_dg 256 terrno: 0
+12-16 18:59:41.716   338  8193 I resolv  : ResNSendHandler::run: 0 / {105 983145 105 983145 1073 1}
+12-16 18:59:41.716   338  8193 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7177dd8298b0
+12-16 18:59:41.717  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.717  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.718  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.719  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.719  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.720  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.720  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.721  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.722  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.722   338  8190 I resolv  : res_nsend: used send_dg 75 terrno: 0
+12-16 18:59:41.723  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.724  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.724  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.725  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.727  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.728  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.729  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.732  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.732  1054  8188 D NetworkMonitor/105: PROBE_DNS www.google.com 23ms OK 142.251.155.119,142.251.152.119,142.251.154.119,142.251.151.119,142.251.157.119,142.251.153.119,142.251.156.119,142.251.150.119,2001:4860:4827:7700::,2001:4860:482a:7700::,2001:4860:482b:7700::,2001:4860:4828:7700::,2001:4860:482c:7700::,2001:4860:4829:7700::,2001:4860:482d:7700::,2001:4860:4826:7700::
+12-16 18:59:41.734  1054  1054 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-16 18:59:41.734  1054  8189 D NetworkMonitor/105: PROBE_DNS connectivitycheck.gstatic.com 25ms OK 142.251.150.120,2001:4860:4826:7800::
+12-16 18:59:41.735   338  8194 I resolv  : GetAddrInfoHandler::run: {105 983145 105 983145 1073 1}
+12-16 18:59:41.735   338  8195 I resolv  : GetAddrInfoHandler::run: {105 983145 105 983145 1073 1}
+12-16 18:59:41.736   338  8198 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:59:41.736   338  8198 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71788d82a250
+12-16 18:59:41.736   338  8198 I resolv  : doQuery: rcode=0, ancount=1, return value=75
+12-16 18:59:41.736   338  8196 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 18:59:41.736   338  8196 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71778d82a110
+12-16 18:59:41.736   338  8196 I resolv  : doQuery: rcode=0, ancount=8, return value=256
+12-16 18:59:41.736   338  8197 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:59:41.736   338  8197 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7177dd8298b0
+12-16 18:59:41.737   338  8199 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 18:59:41.737   338  8199 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71788d8283b0
+12-16 18:59:41.737   338  8199 I resolv  : doQuery: rcode=0, ancount=1, return value=63
+12-16 18:59:41.737  1054  8189 D TrafficStats: tagSocket(75) with statsTag=0xffffff81, statsUid=-1
+12-16 18:59:41.737   338  8197 I resolv  : doQuery: rcode=0, ancount=8, return value=160
+12-16 18:59:41.738  1054  8188 D TrafficStats: tagSocket(108) with statsTag=0xffffff81, statsUid=-1
+12-16 18:59:41.895  1054  8189 D NetworkMonitor/105: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=160ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 16 Dec 2026 18:59:41 GMT], X-Android-Received-Millis=[1797447581895], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1797447581761]}
+12-16 18:59:41.911  1054  8188 D NetworkMonitor/105: PROBE_HTTPS https://www.google.com/generate_204 time=176ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 16 Dec 2026 18:59:42 GMT], X-Android-Received-Millis=[1797447581910], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1797447581897]}
+12-16 18:59:41.912  1054  8187 D NetworkMonitor/105: isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=204ms
+12-16 18:59:41.914   527   816 D ConnectivityService: [105 WIFI] validation passed
+12-16 18:59:41.978  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=110952, speed=0.0, updated=666791, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:41.979  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:41.980  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=110952, speed=0.0, updated=666791, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:41.980  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:43.304  6152  6281 W A       : [Download] response code: 400
+12-16 18:59:43.415  7414  7414 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-16 18:59:44.981  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=113160, speed=0.0, updated=669795, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:44.982  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:44.982  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=113160, speed=0.0, updated=669795, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:44.983  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:47.989  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=117144, speed=0.0, updated=672802, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:47.989  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:47.991  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=117144, speed=0.0, updated=672802, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:47.991  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:50.996  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=119544, speed=0.0, updated=675808, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:50.996  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:50.996  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=119544, speed=0.0, updated=675808, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:50.997  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:53.415  7414  7414 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-16 18:59:53.999  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=123144, speed=0.0, updated=678813, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:54.000  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:54.000  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=123144, speed=0.0, updated=678813, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:54.000  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:57.004  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=123744, speed=0.0, updated=681818, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:57.005  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 18:59:57.006  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=123744, speed=0.0, updated=681818, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 18:59:57.007  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:00.011  1123  1169 D BatteryUsageDataLoader: loadUsageDataSafely() in the AsyncTask
+12-16 19:00:00.012  1123  1123 D PeriodicJobReceiver: refresh periodic job from action=com.android.settings.battery.action.PERIODIC_JOB_UPDATE
+12-16 19:00:00.019  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=127944, speed=0.0, updated=684821, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:00.019  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:00.020  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=127944, speed=0.0, updated=684821, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:00.020  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:00.020  1123  1123 D PeriodicJobManager: schedule next alarm job at Dec 16, 2026, 20:00:00
+12-16 19:00:00.027  1123  1169 W DataProcessor: shouldShowBatteryAttributionList(): 0.1
+12-16 19:00:00.027  1123  1169 W BatteryUsageDataLoader: getBatteryEntryList() returns null or empty content
+12-16 19:00:00.027  1123  1169 D BatteryUsageDataLoader: getBatteryUsageStats() in 16/ms
+12-16 19:00:00.037  1690  2036 I AiAiEcho: Predicting[0]:
+12-16 19:00:00.037  1690  2036 I AiAiEcho: EchoTargets:
+12-16 19:00:00.037  1690  2036 I AiAiEcho: Filtered by AiAi flag check:
+12-16 19:00:00.037  1690  2036 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-16 19:00:00.038  1690  2036 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-16 19:00:00.046  7414  7448 D EGL_emulation: app_time_stats: avg=60009.20ms min=60009.20ms max=60009.20ms count=1
+12-16 19:00:00.050  7414  7414 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-16 19:00:00.050  1690  2036 I AiAiEcho: Predicting[0]:
+12-16 19:00:00.051  1690  2036 I AiAiEcho: EchoTargets:
+12-16 19:00:00.051  1690  2036 I AiAiEcho: Filtered by AiAi flag check:
+12-16 19:00:00.051  1690  2036 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-16 19:00:00.051  1690  2036 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-16 19:00:00.055  1123  1169 D DatabaseUtils: insert() data into database with isFullChargeStart:false
+12-16 19:00:00.055  1123  1169 D DatabaseUtils: sendBatteryEntryData() size=1 in 28/ms
+12-16 19:00:00.056  1123  8202 D AppUsageDataLoader: loadAppUsageDataSafely() in the AsyncTask
+12-16 19:00:00.057  1123  8202 D BatteryUsageContentProvider: getQueryUserId from uri: content://com.android.settings.battery.usage.provider/appUsageLatestTimestamp?userid=0
+12-16 19:00:00.059  1123  8202 D BatteryUsageContentProvider: query app usage latest timestamp 1797447600057 for user 0 in 2/ms
+12-16 19:00:00.060  1123  8202 D DatabaseUtils: getAppUsageStartTimestampOfUser() userId=0 latestTimestamp=Dec 07, 1969, 03:28:36 in 2/ms
+12-16 19:00:00.062  1123  8202 D DataProcessor: getAppUsageEventsForUser(): 0 from 1796860800000 to 1797447600056 in 2/ms
+12-16 19:00:00.062  1123  8202 D DataProcessor: getAppUsageEvents() for all unlocked users in 6/ms
+12-16 19:00:00.068  1123  8202 W DataProcessor: Read 55 relevant events (457 total) from UsageStatsManager
+12-16 19:00:00.068  1123  8202 D AppUsageDataLoader: loadAppUsageData() size=55 in 12/ms
+12-16 19:00:00.078  7414  7414 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-16 19:00:00.117  1123  8202 D DatabaseUtils: insert() app usage events data into database
+12-16 19:00:00.117  1123  8202 D DatabaseUtils: sendAppUsageEventData() size=55 in 49/ms
+12-16 19:00:03.022  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=131160, speed=0.0, updated=687836, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:03.023  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:03.023  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=131160, speed=0.0, updated=687836, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:03.023  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:03.416  7414  7414 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-16 19:00:06.027  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=135144, speed=0.0, updated=690841, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:06.027  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:06.028  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=135144, speed=0.0, updated=690841, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:06.028  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:09.032  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=137160, speed=0.0, updated=693845, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:09.033  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:09.033  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=137160, speed=0.0, updated=693845, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:09.033  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:10.020   527   559 I libprocessgroup: Successfully killed process cgroup uid 10150 pid 6332 in 0ms
+12-16 19:00:10.071  6152  6152 W A       : Custom Tabs connection lost
+12-16 19:00:10.073   339   339 I Zygote  : Process 6332 exited due to signal 9 (Killed)
+12-16 19:00:10.075   527   559 I libprocessgroup: Successfully killed process cgroup uid 10118 pid 5638 in 0ms
+12-16 19:00:10.082   339   339 I Zygote  : Process 3588 exited due to signal 9 (Killed)
+12-16 19:00:10.090   339   339 I Zygote  : Process 1592 exited due to signal 9 (Killed)
+12-16 19:00:10.097   339   339 I Zygote  : Process 2915 exited due to signal 9 (Killed)
+12-16 19:00:10.097   339   339 I Zygote  : Process 4002 exited due to signal 9 (Killed)
+12-16 19:00:10.102   339   339 I Zygote  : Process 1804 exited due to signal 9 (Killed)
+12-16 19:00:10.104   339   339 I Zygote  : Process 4089 exited due to signal 9 (Killed)
+12-16 19:00:10.108   339   339 I Zygote  : Process 1558 exited due to signal 9 (Killed)
+12-16 19:00:10.108   339   339 I Zygote  : Process 2703 exited due to signal 9 (Killed)
+12-16 19:00:10.110   339   339 I Zygote  : Process 2440 exited due to signal 9 (Killed)
+12-16 19:00:10.114   339   339 I Zygote  : Process 4444 exited due to signal 9 (Killed)
+12-16 19:00:10.114   339   339 I Zygote  : Process 4494 exited due to signal 9 (Killed)
+12-16 19:00:10.115   339   339 I Zygote  : Process 3970 exited due to signal 9 (Killed)
+12-16 19:00:10.118   339   339 I Zygote  : Process 4434 exited due to signal 9 (Killed)
+12-16 19:00:10.118   339   339 I Zygote  : Process 2429 exited due to signal 9 (Killed)
+12-16 19:00:10.122   339   339 I Zygote  : Process 2287 exited due to signal 9 (Killed)
+12-16 19:00:10.123   339   339 I Zygote  : Process 2239 exited due to signal 9 (Killed)
+12-16 19:00:10.126   339   339 I Zygote  : Process 5537 exited due to signal 9 (Killed)
+12-16 19:00:10.128   339   339 I Zygote  : Process 4180 exited due to signal 9 (Killed)
+12-16 19:00:10.129   339   339 I Zygote  : Process 1911 exited due to signal 9 (Killed)
+12-16 19:00:10.137   339   339 I Zygote  : Process 2048 exited due to signal 9 (Killed)
+12-16 19:00:10.137   339   339 I Zygote  : Process 2461 exited due to signal 9 (Killed)
+12-16 19:00:10.138   339   339 I Zygote  : Process 1284 exited due to signal 9 (Killed)
+12-16 19:00:10.138   339   339 I Zygote  : Process 2126 exited due to signal 9 (Killed)
+12-16 19:00:10.138   339   339 I Zygote  : Process 5638 exited due to signal 9 (Killed)
+12-16 19:00:10.138   339   339 I Zygote  : Process 1150 exited due to signal 9 (Killed)
+12-16 19:00:10.138   339   339 I Zygote  : Process 3197 exited due to signal 9 (Killed)
+12-16 19:00:10.139   339   339 I Zygote  : Process 3833 exited due to signal 9 (Killed)
+12-16 19:00:10.139   339   339 I Zygote  : Process 3660 exited due to signal 9 (Killed)
+12-16 19:00:10.139   339   339 I Zygote  : Process 1315 exited due to signal 9 (Killed)
+12-16 19:00:10.140   339   339 I Zygote  : Process 3726 exited due to signal 9 (Killed)
+12-16 19:00:10.142   339   339 I Zygote  : Process 1970 exited due to signal 9 (Killed)
+12-16 19:00:10.143   339   339 I Zygote  : Process 3035 exited due to signal 9 (Killed)
+12-16 19:00:10.143   339   339 I Zygote  : Process 3773 exited due to signal 9 (Killed)
+12-16 19:00:10.143   339   339 I Zygote  : Process 3517 exited due to signal 9 (Killed)
+12-16 19:00:10.144   527   559 I libprocessgroup: Successfully killed process cgroup uid 10122 pid 2287 in 0ms
+12-16 19:00:10.144   527   559 I libprocessgroup: Successfully killed process cgroup uid 10086 pid 1911 in 0ms
+12-16 19:00:10.144   527   559 I libprocessgroup: Successfully killed process cgroup uid 10184 pid 4180 in 0ms
+12-16 19:00:10.144   527   559 I libprocessgroup: Successfully killed process cgroup uid 10189 pid 1284 in 0ms
+12-16 19:00:10.144   527   559 I libprocessgroup: Successfully killed process cgroup uid 10117 pid 2915 in 0ms
+12-16 19:00:10.144   527   559 I libprocessgroup: Successfully killed process cgroup uid 10108 pid 3588 in 0ms
+12-16 19:00:10.144   527   559 I libprocessgroup: Successfully killed process cgroup uid 10129 pid 4002 in 0ms
+12-16 19:00:10.144   527   559 I libprocessgroup: Successfully killed process cgroup uid 10139 pid 4494 in 0ms
+12-16 19:00:10.144   527   559 I libprocessgroup: Successfully killed process cgroup uid 10160 pid 2440 in 0ms
+12-16 19:00:10.144   527   559 I libprocessgroup: Successfully killed process cgroup uid 10134 pid 5537 in 0ms
+12-16 19:00:10.144   527   559 I libprocessgroup: Successfully killed process cgroup uid 10126 pid 2126 in 0ms
+12-16 19:00:10.144   527   559 I libprocessgroup: Successfully killed process cgroup uid 10186 pid 4444 in 0ms
+12-16 19:00:10.147   527   559 I libprocessgroup: Successfully killed process cgroup uid 10113 pid 3517 in 0ms
+12-16 19:00:10.147   527   559 I libprocessgroup: Successfully killed process cgroup uid 10164 pid 4434 in 0ms
+12-16 19:00:10.147   527   559 I libprocessgroup: Successfully killed process cgroup uid 10094 pid 4089 in 0ms
+12-16 19:00:10.147   527   559 I libprocessgroup: Successfully killed process cgroup uid 10090 pid 1804 in 0ms
+12-16 19:00:10.147   527   559 I libprocessgroup: Successfully killed process cgroup uid 10188 pid 2461 in 0ms
+12-16 19:00:10.152   527   559 I libprocessgroup: Successfully killed process cgroup uid 2000 pid 3970 in 0ms
+12-16 19:00:10.152   527   559 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 3833 in 0ms
+12-16 19:00:10.153   527   559 I libprocessgroup: Successfully killed process cgroup uid 10099 pid 1558 in 0ms
+12-16 19:00:10.154   527   559 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 3773 in 0ms
+12-16 19:00:10.155   527   559 I libprocessgroup: Successfully killed process cgroup uid 10146 pid 3726 in 0ms
+12-16 19:00:10.155   527   559 I libprocessgroup: Successfully killed process cgroup uid 10098 pid 3035 in 0ms
+12-16 19:00:10.156   527   559 I libprocessgroup: Successfully killed process cgroup uid 10084 pid 2703 in 0ms
+12-16 19:00:10.156   527   559 I libprocessgroup: Successfully killed process cgroup uid 10125 pid 3660 in 0ms
+12-16 19:00:10.157   527   559 I libprocessgroup: Successfully killed process cgroup uid 10163 pid 2239 in 0ms
+12-16 19:00:10.157   527   559 I libprocessgroup: Successfully killed process cgroup uid 10134 pid 3197 in 0ms
+12-16 19:00:10.158   527   559 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 2048 in 0ms
+12-16 19:00:10.158   527   559 I libprocessgroup: Successfully killed process cgroup uid 10091 pid 1315 in 0ms
+12-16 19:00:10.158   527   559 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 2429 in 0ms
+12-16 19:00:10.159   527   559 I libprocessgroup: Successfully killed process cgroup uid 1002 pid 1150 in 0ms
+12-16 19:00:10.159   527   559 I libprocessgroup: Successfully killed process cgroup uid 10104 pid 1970 in 0ms
+12-16 19:00:10.159   527   559 I libprocessgroup: Successfully killed process cgroup uid 10157 pid 1592 in 0ms
+12-16 19:00:10.524  5380  5406 W TimedProcessReaper: Memory state is: 125
+12-16 19:00:12.038  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=140352, speed=0.0, updated=696851, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:12.038  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:12.039  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=140352, speed=0.0, updated=696851, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:12.039  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:13.432  7414  7414 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-16 19:00:13.434  7414  7448 D EGL_emulation: app_time_stats: avg=13387.35ms min=13387.35ms max=13387.35ms count=1
+12-16 19:00:15.043  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=141144, speed=0.0, updated=699856, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:15.043  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:15.044  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=141144, speed=0.0, updated=699856, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:15.045  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:17.815   338  8208 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-16 19:00:17.816   338  8210 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-16 19:00:17.816   338  8209 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-16 19:00:17.817   338  8209 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x71788d825470
+12-16 19:00:17.817   338  8209 I resolv  : doQuery: rcode=0, ancount=1, return value=70
+12-16 19:00:17.848   338  8210 I resolv  : res_nsend: used send_dg 58 terrno: 0
+12-16 19:00:17.848   338  8210 I resolv  : doQuery: rcode=0, ancount=1, return value=58
+12-16 19:00:17.850  4798  7989 D TrafficStats: tagSocket(107) with statsTag=0xffffffff, statsUid=-1
+12-16 19:00:18.047  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=145152, speed=0.0, updated=702860, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:18.048  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:18.049  6635  6635 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2879, buffered position=145152, speed=0.0, updated=702860, actions=7339703, custom actions=[], active item id=0, error=null}
+12-16 19:00:18.050  6635  6635 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-16 19:00:18.809  4798  4798 I MediaController: Release a0170d9 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-16 19:00:18.809  4798  4798 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-16 19:00:18.812  4798  4935 I TestRunner: finished: t35_listening_now_and_hearts_reach_the_database(com.ranjithkb.radionative.DeviceTest)
