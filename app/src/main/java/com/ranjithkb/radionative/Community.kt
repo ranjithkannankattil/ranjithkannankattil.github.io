@@ -171,7 +171,8 @@ object Stats {
             j.optString("updated"), tot.keys().asSequence().associateWith { tot.optInt(it) },
             (j.optJSONObject("hearts") ?: JSONObject()).let { h -> h.keys().asSequence().associateWith { h.optInt(it) } },
             lists(j.optJSONObject("tags")), lists(j.optJSONObject("moodsExtra")),
-            (j.optJSONObject("perday") ?: JSONObject()).let { d -> d.keys().asSequence().sumOf { d.optLong(it) } })
+            maxOf(tot.keys().asSequence().sumOf { tot.optLong(it) },
+                (j.optJSONObject("perday") ?: JSONObject()).let { d -> d.keys().asSequence().sumOf { d.optLong(it) } }))
     }
     private fun lists(o: JSONObject?): Map<String, List<String>> {
         if (o == null) return emptyMap()
