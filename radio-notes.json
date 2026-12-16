@@ -2,12 +2,12 @@
  "_help": "Messages shown inside the Radio Velvet app (version 2.3.5 and later), one per app start. Fields: id (unique; change it to show a note again), to (web = website app, play = Google Play app, all), times (how many times each person sees it), until (last day, yyyy-mm-dd, optional), title, text (blank line = new paragraph), button + link (optional; a link 'whatsapp:<message>' opens a WhatsApp chat with Ranjith with that message typed in), sayTimes (true adds 'This note is shown only N times').",
  "notes": [
   {
-   "id": "day-2026-12-15",
+   "id": "day-2026-12-16",
    "to": "all",
    "times": 2,
-   "until": "2026-12-15",
-   "title": "15 December: a day in Indian music",
-   "text": "On 15 December we remember Usha Mangeshkar, born on this day in 1935, and Zakir Hussain and Rasoolan Bai, who left us on this day in 2024 and 1974.\n\nShare the poster as your WhatsApp status.",
+   "until": "2026-12-16",
+   "title": "16 December: a day in Indian music",
+   "text": "On 16 December we remember Harshdeep Kaur, Madhuri Chattopadhyay and Jim Gelcer, born on this day in 1986 and 1939 and 1961.\n\nShare the poster as your WhatsApp status.",
    "button": "See and share the poster",
    "link": "https://ranjithkb.com/radio-day.html"
   },
