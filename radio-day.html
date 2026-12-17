@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>17 December · A day in Indian music · Radio Velvet</title>
-<meta property="og:title" content="17 December · A day in Indian music">
-<meta property="og:description" content="Umayalpuram K. Sivaraman. Listen free on Radio Velvet.">
-<meta property="og:image" content="https://media.ranjithkb.com/radio/days/2026-12-17.png">
+<title>18 December · A day in Indian music · Radio Velvet</title>
+<meta property="og:title" content="18 December · A day in Indian music">
+<meta property="og:description" content="Baani Sandhu. Listen free on Radio Velvet.">
+<meta property="og:image" content="https://media.ranjithkb.com/radio/days/2026-12-18.png">
 <link rel="icon" href="assets/icons/radio-velvet-192.png">
 <style>
   :root{ --velvet:#3a0d1c; --gold:#d8b36a; --cream:#f7efe1; }
@@ -23,8 +23,8 @@
 </style>
 </head>
 <body>
-  <img class="poster" id="poster" src="https://media.ranjithkb.com/radio/days/2026-12-17.png"
-       alt="17 December, a day in Indian music. Umayalpuram K. Sivaraman, musician, born 1935. Radio Velvet.">
+  <img class="poster" id="poster" src="https://media.ranjithkb.com/radio/days/2026-12-18.png"
+       alt="18 December, a day in Indian music. Baani Sandhu, punjabi singer and actress, born 1993. Radio Velvet.">
   <div class="btns">
     <button id="share">Share as your status</button>
     <a class="btn" href="https://ranjithkb.com/radio.html">Listen on Radio Velvet</a>
@@ -33,10 +33,10 @@
 <script>
 document.getElementById('share').onclick = async () => {
   const img = document.getElementById('poster').src;
-  const text = '17 December, a day in Indian music. Listen free on Radio Velvet: https://ranjithkb.com/radio.html';
+  const text = '18 December, a day in Indian music. Listen free on Radio Velvet: https://ranjithkb.com/radio.html';
   try {
     const blob = await (await fetch(img + '?share=1', { mode: 'cors', cache: 'no-store' })).blob();
-    const file = new File([blob], 'radio-velvet-17-december.png', { type: 'image/png' });
+    const file = new File([blob], 'radio-velvet-18-december.png', { type: 'image/png' });
     if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], text }); return; }
   } catch (e) { if (e && e.name === 'AbortError') return; }
   try { await navigator.share({ title: document.title, text, url: location.href }); }
