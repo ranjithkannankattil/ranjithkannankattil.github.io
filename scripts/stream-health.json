@@ -179,7 +179,6 @@
     "malayalam:radioutsav": 70,
     "malayalam:radiovatakara": 117,
     "malayalam:ragamradio": 117,
-    "malayalam:soundbox-hashnix": 1,
     "malayalam:tcrliveradio": 115,
     "malayalam:thaalamradio": 117,
     "malayalam:tharangamradio": 117,
@@ -2261,11 +2260,6 @@
     "fails": 95,
     "last_reason": "HTTP 404 error page",
     "since": "2026-10-31"
-  },
-  "https://soundbox.hashnix.club/radio.mp3": {
-    "fails": 3,
-    "last_reason": "HTTP 502 error page",
-    "since": "2026-12-17"
   },
   "https://ssl120.radyotelekom.com.tr/8122/stream": {
     "fails": 3,

@@ -1587,8 +1587,7 @@ window.STATIONS = [
     "streams": [
       "https://soundbox.hashnix.club/radio.mp3"
     ],
-    "added": "2026-12-14",
-    "offline": true
+    "added": "2026-12-14"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-17T12:51Z";
