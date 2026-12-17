@@ -1,1 +1,66 @@
-{"updated": null, "sources": [], "jobs": [], "seen": {}}
+{
+ "updated": "2026-12-17",
+ "sources": [
+  {
+   "id": "norka",
+   "name": "NORKA Roots",
+   "by": "Government of Kerala",
+   "url": "https://nifl.norkaroots.org/placements/",
+   "ok": true,
+   "notices": 2
+  },
+  {
+   "id": "odepc",
+   "name": "ODEPC",
+   "by": "Government of Kerala",
+   "url": "https://odepc.kerala.gov.in/jobs-list",
+   "ok": true,
+   "notices": 1
+  },
+  {
+   "id": "omcl",
+   "name": "OMCL",
+   "by": "Government of Tamil Nadu",
+   "url": "https://omcmanpower.tn.gov.in/current-openings",
+   "ok": true,
+   "notices": 0
+  }
+ ],
+ "jobs": [
+  {
+   "id": "b625809a4910",
+   "source": "odepc",
+   "url": "https://odepc.kerala.gov.in/job/free-recruitment-of-assistant-nurse-to-uae-homecare/2026-12-31%2000%3A00%3A00",
+   "title": {
+    "en": "Assistant Nurse for UAE Homecare",
+    "ml": "യു.എ.ഇ ഹോംകെയറിലേക്ക് അസിസ്റ്റന്റ് നഴ്സ്"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യു.എ.ഇ"
+   },
+   "employer": null,
+   "who": {
+    "en": "Female candidates aged 20-40 years with B.Sc or GNM, MOH/DHA/SHA license, dataflow or ongoing dataflow, and 1 year of experience in Hospital/Clinic/Homecare. Must communicate well in English.",
+    "ml": "20നും 40നും ഇടയിൽ പ്രായമുള്ള, B.Sc അല്ലെങ്കിൽ GNM ഉം MOH/DHA/SHA ലൈസൻസും ഡാറ്റാഫ്ലോ ഉള്ളതുമായ വനിതാ ഉദ്യോഗാർത്ഥികൾക്ക് അപേക്ഷിക്കാം. ആശുപത്രിയിലോ ക്ലിനിക്കിലോ ഹോംകെയറിലോ 1 വർഷത്തെ പരിചയവും നല്ല ഇംഗ്ലീഷ് ആശയവിനിമയ ശേഷിയും ഉണ്ടായിരിക്കണം."
+   },
+   "pay": {
+    "en": "Salary is AED 4,000 per month for GNM and AED 4,500 for B.Sc nurses, with free accommodation, transportation, and basic medical insurance.",
+    "ml": "GNM നഴ്സുമാർക്ക് മാസം AED 4,000 ഉം B.Sc നഴ്സുമാർക്ക് AED 4,500 ഉം ശമ്പളം ലഭിക്കും. സൗജന്യ താമസവും യാത്രാസൗകര്യവും അടിസ്ഥാന മെഡിക്കൽ ഇൻഷുറൻസും ഉണ്ട്."
+   },
+   "how": {
+    "en": "Send your CV, passport, and all certificates to recruit@odepc.in with the subject line 'Assistant Nurse to UAE'.",
+    "ml": "നിങ്ങളുടെ സി.വി, പാസ്‌പോർട്ട്, സർട്ടിഫിക്കറ്റുകൾ എന്നിവ 'Assistant Nurse to UAE' എന്ന സബ്ജക്റ്റ് ലൈനോടെ recruit@odepc.in എന്ന വിലാസത്തിലേക്ക് അയക്കുക."
+   },
+   "free": true,
+   "fee": null,
+   "vacancies": 50,
+   "closes": "2026-12-31",
+   "posted": null,
+   "hash": "2f0e2e3aa4875c21",
+   "first_seen": "2026-12-17",
+   "checked": "2026-12-17"
+  }
+ ],
+ "seen": {}
+}
