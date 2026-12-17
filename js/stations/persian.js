@@ -98,9 +98,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice41.securenetsystems.net/KIRN"
-    ],
-    "br": [
-      24
     ]
   },
   {
@@ -208,9 +205,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice9.securenetsystems.net/SHADI"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -345,7 +339,10 @@ window.STATIONS = [
     "streams": [
       "https://a7.asurahosting.com/listen/radio_javdan/radio.mp3"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

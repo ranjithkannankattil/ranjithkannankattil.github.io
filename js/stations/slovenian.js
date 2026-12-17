@@ -21,6 +21,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mp3.rtvslo.si/val202"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -63,7 +66,9 @@ window.STATIONS = [
     "streams": [
       "https://live.radio.si/Toti"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "ars-tretji-program",
@@ -511,7 +516,10 @@ window.STATIONS = [
     "streams": [
       "https://mp3.rtvslo.si/rsi"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      192
+    ]
   },
   {
     "id": "primorski-val",
@@ -526,4 +534,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

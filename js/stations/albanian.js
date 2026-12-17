@@ -598,9 +598,7 @@ window.STATIONS = [
       "https://play.4plusmedia.tv/radio.mp3"
     ],
     "added": "2026-10-24",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "lefutur-radio",
@@ -879,4 +877,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

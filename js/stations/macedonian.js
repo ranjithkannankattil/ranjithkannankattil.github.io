@@ -217,9 +217,7 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/starplus.php"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "plenty-valley-fm-mill-park-melbourne-88-",
@@ -275,10 +273,7 @@ window.STATIONS = [
     "streams": [
       "https://live.playfm.mk:8046/live"
     ],
-    "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "added": "2026-11-12"
   },
   {
     "id": "90-1-nbc-fm-narwee-90-1-fm",
@@ -308,7 +303,10 @@ window.STATIONS = [
     "streams": [
       "https://fms.off.net.mk:8000/city.stream"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

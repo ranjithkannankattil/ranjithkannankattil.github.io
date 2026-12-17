@@ -117,7 +117,7 @@ window.STATIONS = [
       "https://str.yodacdn.net/radio_respublica/video.m3u8"
     ],
     "br": [
-      210
+      220
     ]
   },
   {
@@ -217,7 +217,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4450
+      3200
     ]
   },
   {
@@ -230,7 +230,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2445
+      2972
     ]
   },
   {
@@ -428,4 +428,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

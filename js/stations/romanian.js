@@ -104,8 +104,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radioanisoara.ro:8080/stream"
     ],
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "rockfm",
@@ -137,7 +136,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -345,9 +344,7 @@ window.STATIONS = [
     "streams": [
       "https://radio-romantic.ro/stream"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "clasic-radio-chopin-bucuresti",
@@ -539,10 +536,7 @@ window.STATIONS = [
     "streams": [
       "https://asculta.muzicaok.de:8002/stream"
     ],
-    "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "radio-liberty-muzica-romaneasca-bucurest",
@@ -1759,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      120
+      173
     ]
   },
   {
@@ -52,9 +52,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mediaworks.dema.mil.kr/live_edge/audio.sdp/playlist.m3u8"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -63,8 +60,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "replay-news",
@@ -354,7 +350,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1148
+      1154
     ]
   },
   {
@@ -367,7 +363,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1305
+      1289
     ]
   },
   {
@@ -380,7 +376,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1143
+      1149
     ]
   },
   {
@@ -392,7 +388,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      96
+      100
     ]
   },
   {
@@ -417,7 +413,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1145
+      1143
     ]
   },
   {
@@ -430,7 +426,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4441
+      4414
     ]
   },
   {
@@ -502,7 +498,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      614
+      637
     ]
   },
   {
@@ -622,7 +618,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1148
+      1132
     ]
   },
   {
@@ -635,7 +631,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1151
+      1149
     ]
   },
   {
@@ -657,7 +653,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1155
+      1141
     ]
   },
   {
@@ -822,7 +818,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2266
+      2265
     ]
   },
   {
@@ -890,7 +886,10 @@ window.STATIONS = [
     "streams": [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

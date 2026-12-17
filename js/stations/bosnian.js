@@ -153,7 +153,7 @@ window.STATIONS = [
       "https://zpilipov-geckohost.radioca.st/stream"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -546,9 +546,7 @@ window.STATIONS = [
       "https://server1.tnt.ba/proxy/tnttuzla?mp=/stream1"
     ],
     "added": "2026-11-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "jajce",
@@ -558,7 +556,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "krajiski-radio-dubica",
@@ -581,7 +581,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      104
+      96
     ]
   },
   {
@@ -702,8 +702,7 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ],
-    "offline": true
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

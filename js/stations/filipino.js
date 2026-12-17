@@ -289,7 +289,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      76
+      74
     ]
   },
   {
@@ -783,7 +783,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -1139,7 +1139,10 @@ window.STATIONS = [
     "streams": [
       "https://77-216-152-19.sslip.io/asenso.mp3"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-liwanag",
@@ -1148,7 +1151,10 @@ window.STATIONS = [
     "streams": [
       "https://77-216-152-19.sslip.io/liwanag.mp3"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

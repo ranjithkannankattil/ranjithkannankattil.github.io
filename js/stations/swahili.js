@@ -490,7 +490,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      32
+      128
     ]
   },
   {
@@ -645,9 +645,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/hg18dkfn1v8uv"
     ],
     "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-maria",
@@ -1470,7 +1468,10 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/Antenna-Web-Nairobi"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      320
+    ]
   },
   {
     "id": "osiepe-fm",
@@ -1479,7 +1480,10 @@ window.STATIONS = [
     "streams": [
       "https://osiepefm-atunwadigital.streamguys1.com/osiepefm"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      128
+    ]
   },
   {
     "id": "bethel-radio",
@@ -1488,7 +1492,37 @@ window.STATIONS = [
     "streams": [
       "https://a5.asurahosting.com:7290/radio.mp3"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "hali-radio",
+    "name": "Hali Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.haliradio.co.ke/listen/hali_radio/radio.mp3"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "id": "riri-radio",
+    "name": "Riri Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/grw4n0p49xjvv"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "id": "iftiin-fm",
+    "name": "Iftiin FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/1v7yr8499yzuv"
+    ],
+    "added": "2026-12-17"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

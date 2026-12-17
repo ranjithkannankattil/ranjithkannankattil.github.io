@@ -207,9 +207,7 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "24-breaking-live",
@@ -489,7 +487,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       320,
-      320
+      0
     ]
   },
   {
@@ -535,10 +533,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/avtoradio320"
     ],
-    "added": "2026-10-23",
-    "br": [
-      320
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "station-6",
@@ -1779,4 +1774,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

@@ -240,6 +240,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-dawn-107-6-fm",
+    "name": "Radio Dawn 107.6 FM",
+    "category": "devotional",
+    "streams": [
+      "https://radiodawn.radioca.st/stream"
+    ],
+    "added": "2026-12-17"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

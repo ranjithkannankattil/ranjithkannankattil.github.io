@@ -42,7 +42,9 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/btsynod"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "angoni-radio",
@@ -61,7 +63,9 @@ window.STATIONS = [
     "streams": [
       "https://strw3.openstream.co/495"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "jojo-fm",
@@ -545,4 +549,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

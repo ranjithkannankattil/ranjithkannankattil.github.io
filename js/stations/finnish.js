@@ -55,8 +55,7 @@ window.STATIONS = [
     ],
     "br": [
       138
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -437,7 +436,9 @@ window.STATIONS = [
     "streams": [
       "https://servidor39-5.brlogic.com:7076/live"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-voima",
@@ -788,4 +789,4 @@ window.STATIONS = [
     "added": "2026-12-13"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

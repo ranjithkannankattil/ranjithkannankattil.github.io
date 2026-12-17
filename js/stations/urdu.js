@@ -149,9 +149,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice8.securenetsystems.net/SGTRADIO"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -333,10 +330,7 @@ window.STATIONS = [
     "streams": [
       "https://ice24.securenetsystems.net/CKYE"
     ],
-    "added": "2026-10-23",
-    "br": [
-      32
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "radio-mirpur",
@@ -391,10 +385,7 @@ window.STATIONS = [
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
     ],
-    "added": "2026-11-13",
-    "br": [
-      32
-    ]
+    "added": "2026-11-13"
   },
   {
     "id": "friendchatzone-radio",
@@ -512,7 +503,9 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "dostii4ever-fm",
@@ -602,8 +595,34 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
+  },
+  {
+    "id": "lyca-radio-midlands",
+    "name": "Lyca Radio Midlands",
+    "category": "music",
+    "streams": [
+      "https://listen-lycaradio.sharp-stream.com/831_lyca_radio_leicester_192_mp3"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "id": "lyca-radio-greater-manchester",
+    "name": "Lyca Radio Greater Manchester",
+    "category": "music",
+    "streams": [
+      "https://listen-lycaradio.sharp-stream.com/802_asian_sound_radio_192_mp3"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "id": "lyca-gold-1035",
+    "name": "Lyca Gold 1035",
+    "category": "music",
+    "streams": [
+      "https://listen-lycaradio.sharp-stream.com/1035.mp3?"
+    ],
+    "added": "2026-12-17"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

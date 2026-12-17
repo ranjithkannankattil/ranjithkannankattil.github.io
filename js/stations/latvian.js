@@ -780,7 +780,10 @@ window.STATIONS = [
     "streams": [
       "https://a7.asurahosting.com/listen/alise_plus_drive/radio.mp3"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      192
+    ]
   },
   {
     "id": "alise-plus-5",
@@ -789,7 +792,10 @@ window.STATIONS = [
     "streams": [
       "https://a9.asurahosting.com/listen/alise_plus_retro/radio.mp3"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";

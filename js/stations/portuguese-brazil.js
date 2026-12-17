@@ -845,7 +845,9 @@ window.STATIONS = [
       "https://servidor36.brlogic.com:8300/live?1696916321806"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-verdinha-92-5-fm",
@@ -1745,7 +1747,9 @@ window.STATIONS = [
       "https://radio.psybrazil.com.br/electro"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-am-news",
@@ -1760,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-16T22:33Z";
+window.STATIONS_CHECKED = "2026-12-17T07:16Z";
