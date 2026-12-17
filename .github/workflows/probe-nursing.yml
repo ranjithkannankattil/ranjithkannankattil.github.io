@@ -7,17 +7,10 @@ jobs:
     steps:
       - run: |
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
-          for u in https://norkajobs.cdit.live/ https://norkajobs.cdit.live/jobs https://norkajobs.cdit.live/job-list; do
-            echo "== $u"; curl -sSL -m 60 -A "$UA" "$u" -o p.html -w 'HTTP %{http_code} %{size_download}\n'
+          for p in 1 2 3 4 5 6 7; do curl -sSL -m 60 -A "$UA" "https://omcmanpower.tn.gov.in/current-openings?page=$p" -o l.html
             python3 -c "
-          import re,html
-          t=open('p.html',encoding='utf8',errors='replace').read()
-          for h,x in re.findall(r'<a[^>]+href=\"([^\"#]+)\"[^>]*>(.*?)</a>',t,re.S)[:80]:
-              x=re.sub(r'<[^>]+>','',x).strip()
-              if x: print('LINK',x[:70],'->',h[:120])
-          s=re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',t); s=html.unescape(re.sub(r'<[^>]+>','\n',s))
-          print('\n'.join(l for l in (re.sub(r'\s+',' ',z).strip() for z in s.split('\n')) if len(l)>3)[:2500])
-          for m in re.finditer(r'ajax|fetch\(|api/',t): print('JS',t[m.start()-80:m.start()+160].replace('\n',' '))
-          "
-          done
-          for p in 1 2 3 4 5 6; do curl -sSL -m 60 -A "$UA" "https://omcmanpower.tn.gov.in/current-openings?page=$p" | grep -oE 'job-title">[^<]+|job/[0-9]+|Apply by:[^<]+' | paste -sd' ' | tr -s ' ' | sed 's/job-title">/\n/g' | grep -i -E "nurs|care" ; done
+          import re
+          t=open('l.html',encoding='utf8',errors='replace').read()
+          for title,u in re.findall(r'class=\"job-title\">\s*([^<]+?)\s*</h3>.*?(https://omcmanpower\.tn\.gov\.in/job/\d+)',t,re.S):
+              print('$p',title[:60],u)"
+          done | grep -iE "nurs|care" | while read p rest; do u=${rest##* }; echo "$rest :: $(curl -sSL -m 60 -A "$UA" "$u" | grep -oE 'Apply by:[^<]+' | head -1)"; done
