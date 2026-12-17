@@ -33,31 +33,32 @@
    "url": "https://odepc.kerala.gov.in/job/free-recruitment-of-assistant-nurse-to-uae-homecare/2026-12-31%2000%3A00%3A00",
    "title": {
     "en": "Assistant Nurse for UAE Homecare",
-    "ml": "യു.എ.ഇ ഹോംകെയറിലേക്ക് അസിസ്റ്റന്റ് നഴ്സ്"
+    "ml": "UAE ഹോംകെയറിലേക്ക് അസിസ്റ്റന്റ് നഴ്സ്"
    },
    "country": {
     "en": "UAE",
-    "ml": "യു.എ.ഇ"
+    "ml": "യു.എ.ഇ."
    },
    "employer": null,
    "who": {
-    "en": "Female candidates aged 20-40 years with B.Sc or GNM, MOH/DHA/SHA license, dataflow or ongoing dataflow, and 1 year of experience in Hospital/Clinic/Homecare. Must communicate well in English.",
-    "ml": "20നും 40നും ഇടയിൽ പ്രായമുള്ള, B.Sc അല്ലെങ്കിൽ GNM ഉം MOH/DHA/SHA ലൈസൻസും ഡാറ്റാഫ്ലോ ഉള്ളതുമായ വനിതാ ഉദ്യോഗാർത്ഥികൾക്ക് അപേക്ഷിക്കാം. ആശുപത്രിയിലോ ക്ലിനിക്കിലോ ഹോംകെയറിലോ 1 വർഷത്തെ പരിചയവും നല്ല ഇംഗ്ലീഷ് ആശയവിനിമയ ശേഷിയും ഉണ്ടായിരിക്കണം."
+    "en": "Female only, age 20-40 years, B.Sc/GNM with MOH/DHA/SHA License as Assistant Nurse, dataflow or ongoing dataflow, 1 year experience in Hospital/Clinic/Homecare, able to communicate in English.",
+    "ml": "പെണ്ണുങ്ങൾ മാത്രം, പ്രായം 20-40 വയസ്സ്, B.Sc അല്ലെങ്കിൽ GNM ഒപ്പം MOH/DHA/SHA ലൈസൻസ്, ഡാറ്റാഫ്ലോ ഉള്ളവർ, 1 വർഷത്തെ പരിചയം, ഇംഗ്ലീഷ് സംസാരിക്കാൻ അറിയണം."
    },
    "pay": {
-    "en": "Salary is AED 4,000 per month for GNM and AED 4,500 for B.Sc nurses, with free accommodation, transportation, and basic medical insurance.",
-    "ml": "GNM നഴ്സുമാർക്ക് മാസം AED 4,000 ഉം B.Sc നഴ്സുമാർക്ക് AED 4,500 ഉം ശമ്പളം ലഭിക്കും. സൗജന്യ താമസവും യാത്രാസൗകര്യവും അടിസ്ഥാന മെഡിക്കൽ ഇൻഷുറൻസും ഉണ്ട്."
+    "en": "Salary: AED 4,000 to AED 4,500 per month with free accommodation and transportation.",
+    "ml": "ശമ്പളം: മാസം AED 4,000 മുതൽ AED 4,500 വരെ, സൗജന്യ താമസമും യാത്രയും ലഭിക്കും."
    },
    "how": {
-    "en": "Send your CV, passport, and all certificates to recruit@odepc.in with the subject line 'Assistant Nurse to UAE'.",
-    "ml": "നിങ്ങളുടെ സി.വി, പാസ്‌പോർട്ട്, സർട്ടിഫിക്കറ്റുകൾ എന്നിവ 'Assistant Nurse to UAE' എന്ന സബ്ജക്റ്റ് ലൈനോടെ recruit@odepc.in എന്ന വിലാസത്തിലേക്ക് അയക്കുക."
+    "en": "Send your CV, passport and all certificates to recruit@odepc.in with subject line \"Assistant Nurse to UAE\".",
+    "ml": "CV, പാസ്‌പോർട്ട്, സർട്ടിഫിക്കറ്റുകൾ എന്നിവ \"Assistant Nurse to UAE\" എന്ന് സബ്ജക്റ്റ് എഴുതി recruit@odepc.in എന്ന ഇമെയിലിലേക്ക് അയക്കുക."
    },
    "free": true,
    "fee": null,
    "vacancies": 50,
    "closes": "2026-12-31",
    "posted": null,
-   "hash": "2f0e2e3aa4875c21",
+   "kind": "nurse",
+   "hash": "f435057c0fe693e7",
    "first_seen": "2026-12-17",
    "checked": "2026-12-17"
   }
