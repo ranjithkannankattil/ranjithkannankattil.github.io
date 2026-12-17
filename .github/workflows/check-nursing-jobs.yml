@@ -1,0 +1,47 @@
+name: Check nursing jobs abroad
+
+# Twice a week, reads the government recruiters' notices (NORKA Roots, ODEPC, OMCL),
+# lets Gemini (free key, no Claude) turn new nursing notices into English and Malayalam
+# cards, and publishes js/nursing-jobs.json for productivity/nursing.html.
+# It needs nothing from the owner.
+on:
+  schedule:
+    - cron: "23 4 * * 1,4"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run, or dry (show results, change nothing)"
+        required: false
+        default: run
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nursing-jobs
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read the notices and update the list
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$MODE" = dry ]; then python3 scripts/check_nursing_jobs.py --dry; else python3 scripts/check_nursing_jobs.py; fi
+      - name: Save
+        if: inputs.mode != 'dry'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add js/nursing-jobs.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Nursing jobs abroad: check $(date -u '+%F')"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
