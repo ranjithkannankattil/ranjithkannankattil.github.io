@@ -266,14 +266,9 @@
     "luganda:foundation-of-truth-radio": 116,
     "malay:myfriends-station": 74,
     "malay:patani-fm": 1,
-    "malayalam:air-kavaratti-lakshadweep": 1,
     "malayalam:airdevikulam": 1,
-    "malayalam:airkannur": 1,
-    "malayalam:akashvanithrissur": 1,
     "malayalam:greenradio": 116,
-    "malayalam:karunasairadio": 1,
     "malayalam:keralafm": 116,
-    "malayalam:manjerifm": 1,
     "malayalam:mazhavilfm": 116,
     "malayalam:menorahradio": 116,
     "malayalam:myradio90fm": 1,
@@ -286,7 +281,6 @@
     "malayalam:radiokerala": 61,
     "malayalam:radiolalsalam": 116,
     "malayalam:radiolemonbengaluru": 71,
-    "malayalam:radiomacfast": 1,
     "malayalam:radiomallu": 116,
     "malayalam:radiomangalam": 116,
     "malayalam:radionellika": 116,
@@ -1812,11 +1806,6 @@
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-14"
   },
-  "https://icecast.octosignals.com/radiomacfast": {
-    "fails": 1,
-    "last_reason": "HTTP 404 error page",
-    "since": "2026-12-16"
-  },
   "https://indianlink1.radioca.st/;": {
     "fails": 15,
     "last_reason": "HTTP 401, 0 bytes",
@@ -2597,11 +2586,6 @@
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-16"
   },
-  "https://radio.wavespb.com/live/58390a2ed33cea4a/58390a2ed33cea4a.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-16"
-  },
   "https://radio.wavespb.com/live/5d9989b5189a8f4a/5d9989b5189a8f4a.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
@@ -2932,11 +2916,6 @@
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-16"
   },
-  "https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-16"
-  },
   "https://radio.wavespb.com/live/b8a30c8945577840/b8a30c8945577840.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
@@ -3147,11 +3126,6 @@
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-16"
   },
-  "https://radio.wavespb.com/live/f70fdeca437dc326/f70fdeca437dc326.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-16"
-  },
   "https://radio.wavespb.com/live/f717aeec095b1dd3/f717aeec095b1dd3.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
@@ -3173,11 +3147,6 @@
     "since": "2026-12-16"
   },
   "https://radio.wavespb.com/live/fdba5613a31b678b/fdba5613a31b678b.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-16"
-  },
-  "https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-16"
@@ -3551,11 +3520,6 @@
     "fails": 21,
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-06"
-  },
-  "https://streamasiahlscdn.atc-labs.com/karunasairadio.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-16"
   },
   "https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8": {
     "fails": 85,
