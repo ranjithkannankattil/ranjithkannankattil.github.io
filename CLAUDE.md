@@ -213,7 +213,7 @@ and quotes every date. Max 5 a week; such cards carry `found:` and show an "Adde
 as he suggested. Keep the disclaimer at the top of the page.
 
 ## Nursing jobs abroad (productivity/nursing.html, js/tool-nursing.js, js/nursing-jobs.json)
-His ask of 18 Dec 2026: nursing jobs abroad from reliable sources only, in Malayalam, checked at least weekly. The page is
+His ask of 18 Dec 2026: nursing (and, same evening, caregiver) jobs abroad from reliable sources only, in Malayalam, checked at least weekly. The page is
 Malayalam first with an English switch (his request, an exception to English-only). Sources are government recruiters only:
 NORKA Roots (nifl.norkaroots.org WordPress feed), ODEPC (job/get-job feed + job pages) and OMCL Tamil Nadu (current-openings).
 `check-nursing-jobs.yml` runs `scripts/check_nursing_jobs.py` every Monday and Thursday (no Claude): Gemini (free key) turns

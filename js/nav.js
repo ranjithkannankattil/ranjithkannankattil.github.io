@@ -15,7 +15,7 @@
     { id: "map", label: "Map colourer", desc: "Colour countries and regions", href: "productivity/map.html" },
     { id: "keyboard", label: "Malayalam keyboard", desc: "Malayalam typing on iPhone", href: "productivity/keyboard.html" },
     { id: "scholarships", label: "Scholarship finder", desc: "Study abroad funding for Indians", href: "productivity/scholarships.html" },
-    { id: "nursing", label: "Nursing jobs abroad", desc: "Government recruiters, in Malayalam", href: "productivity/nursing.html" },
+    { id: "nursing", label: "Nursing & caregiver jobs", desc: "Jobs abroad, in Malayalam", href: "productivity/nursing.html" },
   ];
   // which productivity tool is open, if any (from <main data-tool="…">)
   const toolHere = (document.querySelector("main[data-tool]") || {}).dataset?.tool;

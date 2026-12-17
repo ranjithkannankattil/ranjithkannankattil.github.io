@@ -12,8 +12,8 @@
   var MONTHS_ML = ['ജനുവരി', 'ഫെബ്രുവരി', 'മാർച്ച്', 'ഏപ്രിൽ', 'മെയ്', 'ജൂൺ', 'ജൂലൈ', 'ഓഗസ്റ്റ്', 'സെപ്റ്റംബർ', 'ഒക്ടോബർ', 'നവംബർ', 'ഡിസംബർ'];
   var SRC = { norka: 'NORKA Roots', odepc: 'ODEPC', omcl: 'OMCL' };
   var T = {
-    ml: { all: 'എല്ലാം', allC: 'എല്ലാ രാജ്യങ്ങളും', allS: 'എല്ലാ ഏജൻസികളും', jobs: ' ഒഴിവുകൾ', job: ' ഒഴിവ്', who: 'ആർക്കൊക്കെ', pay: 'ശമ്പളം', how: 'എങ്ങനെ അപേക്ഷിക്കാം', fee: 'ഫീസ്', last: 'അവസാന തീയതി', left: ' ദിവസം കൂടി', today: 'ഇന്ന് അവസാനിക്കും', nodate: 'തീയതി അറിയിപ്പിൽ നോക്കുക', free: 'സൗജന്യ റിക്രൂട്ട്മെന്റ്', vac: ' ഒഴിവുകൾ', notice: 'ഔദ്യോഗിക അറിയിപ്പ്', ph: 'ജോലി, രാജ്യം, ആശുപത്രി', note: 'NORKA Roots, ODEPC, OMCL സൈറ്റുകൾ എല്ലാ തിങ്കളും വ്യാഴവും പരിശോധിക്കുന്നു. അവസാനം പരിശോധിച്ചത്: ', down: ' ഈ തവണ വായിക്കാനായില്ല; മുൻപത്തെ വിവരങ്ങൾ കാണിക്കുന്നു.', mistake: ' തെറ്റ് കണ്ടാൽ എഴുതുക: ', share: 'പങ്കിടുക', copied: 'ലിങ്ക് കോപ്പി ചെയ്തു' },
-    en: { all: 'All', allC: 'All countries', allS: 'All recruiters', jobs: ' vacancies', job: ' vacancy', who: 'Who can apply', pay: 'Pay', how: 'How to apply', fee: 'Fee', last: 'Last date', left: ' days left', today: 'Closes today', nodate: 'See the notice for dates', free: 'Free recruitment', vac: ' vacancies', notice: 'Official notice', ph: 'Job, country, hospital', note: 'NORKA Roots, ODEPC and OMCL are checked every Monday and Thursday. Last checked: ', down: ' could not be read this time, so earlier details are shown.', mistake: ' Spotted a mistake? Write to ', share: 'Share', copied: 'Link copied' }
+    ml: { all: 'എല്ലാം', allC: 'എല്ലാ രാജ്യങ്ങളും', allS: 'എല്ലാ ഏജൻസികളും', allK: 'എല്ലാ ജോലികളും', nurse: 'നഴ്സ്', care: 'കെയർഗിവർ', jobs: ' ഒഴിവുകൾ', job: ' ഒഴിവ്', who: 'ആർക്കൊക്കെ', pay: 'ശമ്പളം', how: 'എങ്ങനെ അപേക്ഷിക്കാം', fee: 'ഫീസ്', last: 'അവസാന തീയതി', left: ' ദിവസം കൂടി', today: 'ഇന്ന് അവസാനിക്കും', nodate: 'തീയതി അറിയിപ്പിൽ നോക്കുക', free: 'സൗജന്യ റിക്രൂട്ട്മെന്റ്', vac: ' ഒഴിവുകൾ', notice: 'ഔദ്യോഗിക അറിയിപ്പ്', ph: 'ജോലി, രാജ്യം, സ്ഥാപനം', note: 'NORKA Roots, ODEPC, OMCL സൈറ്റുകൾ എല്ലാ തിങ്കളും വ്യാഴവും പരിശോധിക്കുന്നു. അവസാനം പരിശോധിച്ചത്: ', down: ' ഈ തവണ വായിക്കാനായില്ല; മുൻപത്തെ വിവരങ്ങൾ കാണിക്കുന്നു.', mistake: ' തെറ്റ് കണ്ടാൽ എഴുതുക: ', share: 'പങ്കിടുക', copied: 'ലിങ്ക് കോപ്പി ചെയ്തു' },
+    en: { all: 'All', allC: 'All countries', allS: 'All recruiters', allK: 'All jobs', nurse: 'Nurse', care: 'Caregiver', jobs: ' vacancies', job: ' vacancy', who: 'Who can apply', pay: 'Pay', how: 'How to apply', fee: 'Fee', last: 'Last date', left: ' days left', today: 'Closes today', nodate: 'See the notice for dates', free: 'Free recruitment', vac: ' vacancies', notice: 'Official notice', ph: 'Job, country, employer', note: 'NORKA Roots, ODEPC and OMCL are checked every Monday and Thursday. Last checked: ', down: ' could not be read this time, so earlier details are shown.', mistake: ' Spotted a mistake? Write to ', share: 'Share', copied: 'Link copied' }
   };
 
   var lang = 'ml';
@@ -21,7 +21,7 @@
   var q = new URLSearchParams(location.search);
   if (q.get('lang') === 'en' || q.get('lang') === 'ml') lang = q.get('lang');
   var DATA = { jobs: [], sources: [] };
-  var state = { q: '', country: '', source: '' };
+  var state = { q: '', country: '', source: '', kind: '' };
 
   var now = new Date();
   var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
@@ -56,11 +56,14 @@
       return '<option value="' + s + '">' + SRC[s] + '</option>';
     }).join('');
     $('njSource').value = state.source;
+    $('njKind').innerHTML = '<option value="">' + esc(t('allK')) + '</option><option value="nurse">' + esc(t('nurse')) + '</option><option value="care">' + esc(t('care')) + '</option>';
+    $('njKind').value = state.kind;
   }
 
   function match(j) {
     if (state.country && j.country.en !== state.country) return false;
     if (state.source && j.source !== state.source) return false;
+    if (state.kind && (j.kind || 'nurse') !== state.kind) return false;
     if (state.q) {
       var hay = [j.title, j.country, j.employer, j.who, j.pay].map(function (o) { return o ? (o.en || '') + ' ' + (o.ml || '') : ''; }).join(' ').toLowerCase();
       if (!state.q.toLowerCase().split(/\s+/).filter(Boolean).every(function (w) { return hay.indexOf(w) >= 0; })) return false;
@@ -79,7 +82,7 @@
       when = '<span class="nj-when none">' + esc(t('nodate')) + '</span>';
     }
     return '<li class="nj-card" id="j-' + esc(j.id) + '">' +
-      '<div class="nj-top"><span class="nj-country">' + esc(tx(j.country)) + '</span><span class="nj-src">' + esc(SRC[j.source] || j.source) + '</span></div>' +
+      '<div class="nj-top"><span class="nj-country">' + esc(tx(j.country)) + ' · ' + esc(t(j.kind === 'care' ? 'care' : 'nurse')) + '</span><span class="nj-src">' + esc(SRC[j.source] || j.source) + '</span></div>' +
       '<h3>' + esc(tx(j.title)) + '</h3>' +
       (j.employer ? '<p class="nj-emp">' + esc(tx(j.employer)) + '</p>' : '') +
       '<p class="nj-tags">' + when +
@@ -109,8 +112,9 @@
   $('njQ').addEventListener('input', function (e) { state.q = e.target.value.trim(); render(); });
   $('njCountry').addEventListener('change', function (e) { state.country = e.target.value; render(); });
   $('njSource').addEventListener('change', function (e) { state.source = e.target.value; render(); });
+  $('njKind').addEventListener('change', function (e) { state.kind = e.target.value; render(); });
   $('njReset').addEventListener('click', function () {
-    state = { q: '', country: '', source: '' }; $('njQ').value = ''; drawFilters(); render();
+    state = { q: '', country: '', source: '', kind: '' }; $('njQ').value = ''; drawFilters(); render();
   });
   $('njList').addEventListener('click', function (e) {
     var b = e.target.closest('[data-share]');

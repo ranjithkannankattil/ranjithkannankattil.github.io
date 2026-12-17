@@ -123,12 +123,12 @@ window.TOOLS = [
   },
   {
     id: 'nursing', group: 'study',
-    name: 'Nursing jobs abroad',
+    name: 'Nursing & caregiver jobs abroad',
     short: 'Nursing jobs',
     href: 'nursing.html',
-    blurb: 'വിദേശ നഴ്സിങ് ജോലികൾ. Nursing vacancies abroad from government recruiters only (NORKA Roots, ODEPC, OMCL), in Malayalam and English, checked twice a week.',
+    blurb: 'വിദേശ നഴ്സ്, കെയർഗിവർ ജോലികൾ. Nurse and caregiver vacancies abroad from government recruiters only (NORKA Roots, ODEPC, OMCL), in Malayalam and English, checked twice a week.',
     meta: 'Malayalam · NORKA · ODEPC · OMCL · Official notices',
-    keys: 'nurse nursing jobs abroad vacancy recruitment norka odepc omcl gulf saudi uae germany uk belgium malayalam നഴ്സ് ജോലി'
+    keys: 'nurse nursing caregiver carer care assistant home care jobs abroad vacancy recruitment norka odepc omcl gulf saudi uae germany uk belgium malayalam നഴ്സ് ജോലി'
   }
 ];
 
