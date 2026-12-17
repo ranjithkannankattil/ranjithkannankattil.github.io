@@ -9,13 +9,13 @@ jobs:
         run: |
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
           curl -sSL -m 60 -A "$UA" -o j.html https://odepc.kerala.gov.in/jobs-list
-          echo "== ODEPC script hints"; grep -oE "(fetch|axios[.a-z]*|\\\$\.(get|post|ajax)|url)\s*\(?\s*['\"\`][^'\"\`]{2,160}" j.html | sort -u | head -40
-          grep -oE "['\"\`]/?(api|ajax|get|job)[A-Za-z0-9_/\-]*['\"\`]" j.html | sort -u | head -40
-          echo "== NORKA posts"
-          curl -sS -m 120 -A "$UA" 'https://nifl.norkaroots.org/wp-json/wp/v2/posts?per_page=4&_fields=date,modified,link,categories,title,content' | head -c 7000; echo
-          echo "== OMCL job"
-          curl -sSL -m 60 -A "$UA" https://omcmanpower.tn.gov.in/current-openings | grep -oiE "<h[2-6][^>]*>[^<]{5,120}</h[2-6]>|job/[0-9]+" | head -40
-          curl -sSL -m 60 -A "$UA" https://omcmanpower.tn.gov.in/job/520 | python3 -c "
-          import sys,re,html
-          t=sys.stdin.read(); s=re.sub(r'(?is)<(script|style|noscript|svg)\b.*?</\1>',' ',t); s=html.unescape(re.sub(r'<[^>]+>','\n',s))
-          print('\n'.join(l for l in (re.sub(r'\s+',' ',x).strip() for x in s.split('\n')) if len(l)>3)[:3500])"
+          python3 - <<'P'
+          import re
+          t=open('j.html',encoding='utf8',errors='replace').read()
+          for m in re.finditer(r'slug|jobs\s*=|JSON\.parse|ajax|route\(|axios|fetch\(|data-url|@json|window\.\w+\s*=',t):
+              print('---',t[max(0,m.start()-200):m.start()+300].replace('\n',' ')[:500])
+          print('LEN',len(t))
+          P
+          for u in https://odepc.kerala.gov.in/jobs-list-feature 'https://odepc.kerala.gov.in/jobs-list?page=2' 'https://odepc.kerala.gov.in/job-listing' 'https://odepc.kerala.gov.in/jobs-list?category=&keyword=nurse'; do
+            echo "== $u"; curl -sSL -m 60 -A "$UA" "$u" -w '\nHTTP %{http_code}\n' | grep -oE "/job/[^\"'<]+|HTTP [0-9]+" | sort -u | head -30
+          done
