@@ -67,7 +67,7 @@ body[data-section="productivity"] .nj-share{ background:none; color:var(--accent
 .nj-sites a{ font-weight:700; display:inline-block; padding:.2rem 0; }
 
 @media (max-width:760px){
-  .nj-filters{ grid-template-columns:repeat(3,minmax(0,1fr)); }
-  .nj-filters .nj-q{ grid-column:1 / -1; }
+  .nj-filters{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .nj-filters .nj-q, .nj-filters label:last-child{ grid-column:1 / -1; }
   .nj-list, .nj-info{ grid-template-columns:1fr; }
 }
