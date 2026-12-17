@@ -37,7 +37,7 @@ def _updated():
 
 
 UPDATED = _updated()
-NAV_V = "26"
+NAV_V = "27"
 
 GROUPS = [
     ("m1", "M1", "Papers & money"),

@@ -174,7 +174,8 @@ def odepc(today):
         t = main_part(text_of(page), ["A gateway to global"], ["Subscribe to our newsletter"])
         t = t.replace("A gateway to global", "").strip()
         title = html.unescape(label).strip() or t.split("\n")[0]
-        out.append({"source": "odepc", "url": u, "title": title, "posted": None, "text": t})
+        out.append({"source": "odepc", "url": u, "title": title, "posted": None,
+                    "deadline": m.group(1) if m else None, "text": t})
     return out
 
 
@@ -195,11 +196,19 @@ def omcl(today):
             if not NURSE.search(title):
                 continue
             try:
-                t = main_part(text_of(fetch(u)), ["Back to Jobs"], ["Copyright ©"])
+                t = main_part(text_of(fetch(u)), ["ஆம், தொடரவும்"], ["Copyright ©"])
+                t = t.replace("ஆம், தொடரவும்", "").strip("| \n")
             except Exception as e:  # noqa: BLE001
                 print("OMCL job unreadable", u, str(e)[:60])
                 continue
-            out.append({"source": "omcl", "url": u, "title": title, "posted": None, "text": title + "\n" + t})
+            d = None
+            m = re.search(r"Apply by:\s*([A-Z][a-z]{2}) (\d{1,2}), (\d{4})", t)
+            if m and m.group(1).lower() in [x[:3] for x in MONTHS]:
+                d = "%s-%02d-%02d" % (m.group(3), [x[:3] for x in MONTHS].index(m.group(1).lower()) + 1, int(m.group(2)))
+                if d < today.isoformat():
+                    continue  # closed
+            out.append({"source": "omcl", "url": u, "title": title, "posted": None, "deadline": d,
+                        "text": title + "\n" + t})
         if "?page=%d" % (page + 1) not in listing:
             break
     return out
@@ -212,7 +221,7 @@ def ask(prompt, key, model):
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}
     req = urllib.request.Request(API.format(model), data=json.dumps(body).encode(), method="POST",
                                  headers={"Content-Type": "application/json", "x-goog-api-key": key})
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=240) as r:
         d = json.load(r)
     t = "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"])
     m = re.search(r"\{.*\}", t, re.S)
@@ -302,6 +311,8 @@ def card(item, c, today):
     if re.search(r"^india$", country["en"], re.I):
         return None, "job is in India"
     closes = checked_date(c.get("closes"), c.get("closes_quote"), item["text"], today)
+    if not closes and item.get("deadline"):
+        closes = item["deadline"]  # the recruiter's own "apply by" field on the job page
     vac = c.get("vacancies") if isinstance(c.get("vacancies"), int) and 0 < c.get("vacancies") < 100000 else None
     rec = {
         "id": hashlib.sha1(item["url"].encode()).hexdigest()[:12],
@@ -359,10 +370,9 @@ def main():
             try:
                 c = ask(prompt_for(it, today), key, m)
                 break
-            except Exception as e:  # noqa: BLE001
+            except Exception as e:  # noqa: BLE001  try the next model (a slow answer times out)
                 err = e
-                if getattr(e, "code", None) not in (429, 500, 503, 404):
-                    break
+                print("  ", m, "failed:", str(e)[:80])
         calls += 1
         time.sleep(6)  # stay under the free per-minute limit
         if c is None:

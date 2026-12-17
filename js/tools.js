@@ -18,7 +18,7 @@ window.TOOL_GROUPS = [
   { id: 'docs', name: 'Documents & photos' },
   { id: 'eng', name: 'Engineering' },
   { id: 'lang', name: 'Maps & language' },
-  { id: 'study', name: 'Study abroad' }
+  { id: 'study', name: 'Study & work abroad' }
 ];
 
 window.TOOLS = [
@@ -120,6 +120,15 @@ window.TOOLS = [
     blurb: 'Scholarships for Indian students on every continent. Filter by country, level, funding, age and work experience, then go straight to the official page.',
     meta: 'India · Study abroad · Deadlines · Official links',
     keys: 'scholarship fellowship grant study abroad india indian students university masters phd chevening commonwealth erasmus fulbright mext gks kaust funding'
+  },
+  {
+    id: 'nursing', group: 'study',
+    name: 'Nursing jobs abroad',
+    short: 'Nursing jobs',
+    href: 'nursing.html',
+    blurb: 'വിദേശ നഴ്സിങ് ജോലികൾ. Nursing vacancies abroad from government recruiters only (NORKA Roots, ODEPC, OMCL), in Malayalam and English, checked twice a week.',
+    meta: 'Malayalam · NORKA · ODEPC · OMCL · Official notices',
+    keys: 'nurse nursing jobs abroad vacancy recruitment norka odepc omcl gulf saudi uae germany uk belgium malayalam നഴ്സ് ജോലി'
   }
 ];
 

@@ -212,6 +212,15 @@ from GitHub, and a card goes **straight onto the page** (he chose this) only if 
 and quotes every date. Max 5 a week; such cards carry `found:` and show an "Added by the weekly search" note. If the free limit is hit, move the job to every 3 days,
 as he suggested. Keep the disclaimer at the top of the page.
 
+## Nursing jobs abroad (productivity/nursing.html, js/tool-nursing.js, js/nursing-jobs.json)
+His ask of 18 Dec 2026: nursing jobs abroad from reliable sources only, in Malayalam, checked at least weekly. The page is
+Malayalam first with an English switch (his request, an exception to English-only). Sources are government recruiters only:
+NORKA Roots (nifl.norkaroots.org WordPress feed), ODEPC (job/get-job feed + job pages) and OMCL Tamil Nadu (current-openings).
+`check-nursing-jobs.yml` runs `scripts/check_nursing_jobs.py` every Monday and Thursday (no Claude): Gemini (free key) turns
+each new or changed nursing notice into an English + Malayalam card from the notice text only; a closing date needs its exact
+quote on the notice, or the recruiter's own "Apply by" / URL deadline. Closed jobs drop off; undated ones after 120 days.
+Unchanged notices aren't sent to Gemini again. Don't add private agencies or job boards. Keep the disclaimer and MEA scam box.
+
 ## Milan expat guide (expat/milan/, built by scripts/build_expat.py)
 Edit the content in `scripts/expat/milan/<topic>.html`, then run `python3 scripts/build_expat.py` and commit both.
 The Milan hub shows public holidays for the next 12 months from `scripts/expat/milan/holidays.json`; a small
