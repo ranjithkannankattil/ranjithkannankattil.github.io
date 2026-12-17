@@ -9,25 +9,23 @@ jobs:
         run: |
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
           for u in \
-            'https://nifl.norkaroots.org/placements/' \
-            'https://nifl.norkaroots.org/wp-json/wp/v2/posts?per_page=15&_fields=date,link,title,categories' \
-            'https://nifl.norkaroots.org/wp-json/wp/v2/categories?per_page=50&_fields=id,name,count' \
-            'https://norkaroots.kerala.gov.in/' \
-            'https://www.norkaroots.org/' \
-            'https://odepc.kerala.gov.in/' \
-            'https://odepc.kerala.gov.in/jobs/' \
-            'https://odepc.kerala.gov.in/wp-json/wp/v2/posts?per_page=15&_fields=date,link,title' \
-            'https://omcmanpower.tn.gov.in/' \
-            'https://www.emigrate.gov.in/' \
-            'https://www.jobs.nhs.uk/candidate/search/results?keyword=international%20nurse' \
-            'https://www.hse.ie/eng/staff/jobs/' ; do
+            'https://odepc.kerala.gov.in/jobs-list' \
+            'https://odepc.kerala.gov.in/job/free-recruitment-of-assistant-nurse-to-uae-homecare/2026-12-31%2000:00:00' \
+            'https://odepc.kerala.gov.in/recruitment' \
+            'https://omcmanpower.tn.gov.in/current-openings' \
+            'https://www.norkaroots.org/recruitment' \
+            'https://nifl.norkaroots.org/wp-json/wp/v2/posts?per_page=3&categories=12&_fields=date,modified,link,title,content' \
+            'https://www.nmc.org.uk/registration/joining-the-register/trained-outside-the-uk/' \
+            'https://www.nmbi.ie/Registration/Trained-outside-Ireland' \
+            'https://www.ahpra.gov.au/Registration/Registration-Process/Overseas-Practitioner-Registration.aspx' \
+            'https://www.mea.gov.in/overseas-employment.htm' ; do
             echo "=================== $u"
             curl -sSL -m 40 -A "$UA" -o p.bin -w 'HTTP %{http_code} %{content_type} %{size_download}B final=%{url_effective}\n' "$u" || echo FAILED
             python3 - <<'P'
           import re,html
           t=open('p.bin','rb').read().decode('utf-8','replace')
           if t.lstrip().startswith(('[','{')):
-              print(t[:2500]); raise SystemExit
+              print(t[:6000]); raise SystemExit
           links=re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>',t,re.S)
           for h,x in links:
               x=re.sub(r'<[^>]+>','',x).strip()
@@ -35,6 +33,6 @@ jobs:
           s=re.sub(r'(?is)<(script|style|noscript|svg)\b.*?</\1>',' ',t); s=html.unescape(re.sub(r'<[^>]+>','\n',s))
           ls=[re.sub(r'\s+',' ',l).strip() for l in s.split('\n')]; ls=[l for l in ls if len(l)>15]
           for l in ls:
-              if re.search(r'nurs|vacanc|last date|recruit|interview',l,re.I): print('TXT',l[:200])
+              print('TXT',l[:220])
           P
-          done 2>&1 | head -c 60000
+          done 2>&1 | head -c 120000
