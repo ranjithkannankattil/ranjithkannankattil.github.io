@@ -1746,7 +1746,9 @@ window.STATIONS = [
       "https://listen7.myradio24.com/radiometal"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      88
+    ]
   },
   {
     "id": "radio-felichita",
@@ -1773,4 +1775,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

@@ -283,9 +283,7 @@ window.STATIONS = [
     "streams": [
       "https://s10.webradio-hosting.com/proxy/fredradiojp/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "big-b-radio",
@@ -396,7 +394,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      95
+      97
     ]
   },
   {
@@ -440,7 +438,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1300
+      1263
     ]
   },
   {
@@ -885,7 +883,10 @@ window.STATIONS = [
     "streams": [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-gambaru",
@@ -1278,7 +1279,9 @@ window.STATIONS = [
       "https://soundbox.hashnix.club/radio.mp3"
     ],
     "added": "2026-12-14",
-    "offline": true
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

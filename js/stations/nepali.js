@@ -128,9 +128,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10994/;stream.nsv"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-thaha-sanchar",
@@ -139,7 +137,9 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10988/;stream.nsv&type=mp3"
     ],
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "napho-radio-fm-88-25",
@@ -207,7 +207,9 @@ window.STATIONS = [
       "https://stream.hamropatro.com/8661"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "true-life-in-god-radio-nepali",
@@ -258,4 +260,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

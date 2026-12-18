@@ -237,7 +237,9 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -1073,9 +1075,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/1iyvqiofnrxtv"
     ],
     "added": "2026-12-11",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "80svibe",
@@ -1085,7 +1085,9 @@ window.STATIONS = [
       "https://s28.myradiostream.com/29338/listen.mp3"
     ],
     "added": "2026-12-11",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "93-3-kfm",
@@ -1538,7 +1540,10 @@ window.STATIONS = [
     "streams": [
       "https://tinyurl.com/Radio-Chifa"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      256
+    ]
   },
   {
     "id": "mbingu-duniani-fm",
@@ -1547,7 +1552,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/sx1rtiepnwitv"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      128
+    ]
   },
   {
     "id": "aura-radio",
@@ -1556,7 +1564,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/708821/stream/774344"
     ],
+    "added": "2026-12-18",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "wapo-radio",
+    "name": "WAPO Radio",
+    "category": "music",
+    "streams": [
+      "https://cast3.my-control-panel.com/proxy/john1236/stream"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "id": "gee-radio",
+    "name": "Gee Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/f4c1ude8mg0uv"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "id": "kimnet-radio",
+    "name": "Kimnet Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.radiojar.com/ghxcfk7sq3bwv"
+    ],
     "added": "2026-12-18"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

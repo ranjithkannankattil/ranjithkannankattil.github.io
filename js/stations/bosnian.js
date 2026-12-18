@@ -242,7 +242,8 @@ window.STATIONS = [
     ],
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-busovaca",
@@ -438,7 +439,9 @@ window.STATIONS = [
       "https://stream.rcast.net/70602"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-vogosca",
@@ -556,7 +559,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "krajiski-radio-dubica",
@@ -700,7 +705,8 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

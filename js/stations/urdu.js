@@ -42,7 +42,9 @@ window.STATIONS = [
     "streams": [
       "https://radio.cityfm89.com/stream"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-pakistan-lahore-news-am-1332",
@@ -259,7 +261,10 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      32
+    ]
   },
   {
     "id": "all4masti",
@@ -507,9 +512,7 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "dostii4ever-fm",
@@ -599,7 +602,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "lyca-radio-midlands",
@@ -644,7 +648,10 @@ window.STATIONS = [
     "streams": [
       "https://listen-lycaradio.sharp-stream.com/lyca_gold_2.mp3?"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      128
+    ]
   },
   {
     "id": "diverse-fm-102-8",
@@ -653,7 +660,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast.mediaice.co.uk/DiverseMP3"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      128
+    ]
   },
   {
     "id": "lyca-radio-1458",
@@ -662,7 +672,28 @@ window.STATIONS = [
     "streams": [
       "https://listen-lycaradio.sharp-stream.com/1458.mp3"
     ],
+    "added": "2026-12-18",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "crescent-radio-97fm",
+    "name": "Crescent Radio 97FM",
+    "category": "music",
+    "streams": [
+      "https://radio.canstream.co.uk:8152/live.mp3"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "id": "radio-dawn-107-6-fm",
+    "name": "Radio Dawn 107.6 FM",
+    "category": "devotional",
+    "streams": [
+      "https://radiodawn.radioca.st/stream"
+    ],
     "added": "2026-12-18"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

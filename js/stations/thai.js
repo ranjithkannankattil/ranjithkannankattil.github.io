@@ -249,7 +249,7 @@ window.STATIONS = [
       "https://radio10.plathong.net/7590/;stream.mp3"
     ],
     "br": [
-      192
+      185
     ]
   },
   {
@@ -327,9 +327,7 @@ window.STATIONS = [
     "streams": [
       "https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "requestradio-string-alt",
@@ -351,7 +349,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2421
+      2439
     ]
   },
   {
@@ -373,9 +371,7 @@ window.STATIONS = [
       "https://lb-media.mcot.net/RegionRadio/ChumphonLangsuan.stream_aac/playlist.m3u8"
     ],
     "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krb-radio-2",
@@ -397,9 +393,7 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -529,7 +523,9 @@ window.STATIONS = [
       "https://radio14.plathong.net/7072/stream.mp3"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "8090-music",
@@ -837,9 +833,7 @@ window.STATIONS = [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8895"
     ],
     "added": "2026-12-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "farclubradio",
@@ -878,4 +872,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

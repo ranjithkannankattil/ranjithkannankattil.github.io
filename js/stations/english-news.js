@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -994,7 +994,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1796,10 +1796,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "where": "The Philippines",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "info-radio-ghana",
@@ -1860,10 +1857,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-13",
     "where": "US",
-    "br": [
-      128,
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rthk-radio-3",
@@ -1905,4 +1899,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

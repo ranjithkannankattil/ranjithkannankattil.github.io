@@ -163,7 +163,9 @@ window.STATIONS = [
     "streams": [
       "https://solid33.streamupsolutions.com/proxy/mujdmamw/trnavske"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-jazz",
@@ -675,9 +677,7 @@ window.STATIONS = [
       "https://s10.webradio-hosting.com/proxy/fredradiosk/stream"
     ],
     "added": "2026-10-25",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "party-radio",
@@ -724,7 +724,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -908,4 +908,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

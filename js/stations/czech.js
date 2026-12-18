@@ -384,7 +384,9 @@ window.STATIONS = [
     "streams": [
       "https://ice.abradio.cz/orion128.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "cro-jazz",
@@ -439,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3215
+      3174
     ]
   },
   {
@@ -1065,7 +1067,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3452
+      3588
     ]
   },
   {
@@ -1510,7 +1512,9 @@ window.STATIONS = [
       "https://s49.myradiostream.com/8142/listen.mp3"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "hitradio-contact",
@@ -1724,9 +1728,7 @@ window.STATIONS = [
       "https://s10.webradio-hosting.com/proxy/fredradiocz/stream/"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "free",
@@ -1741,4 +1743,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

@@ -351,7 +351,9 @@ window.STATIONS = [
     "streams": [
       "https://enacast.com/alpicatradio/streams/SD"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-altea",
@@ -1683,9 +1685,7 @@ window.STATIONS = [
       "https://comcast01-h-cloud.flumotion.com/ajcerdanyola/live.mp3"
     ],
     "added": "2026-12-13",
-    "br": [
-      170
-    ]
+    "offline": true
   },
   {
     "id": "colera-radio",
@@ -1730,7 +1730,28 @@ window.STATIONS = [
     "streams": [
       "https://streaming.enacast.com/onamar128.mp3"
     ],
+    "added": "2026-12-18",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "cooltura-fm",
+    "name": "Cooltura FM",
+    "category": "music",
+    "streams": [
+      "https://server9.emitironline.com:19244/"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "id": "cope-lleida",
+    "name": "COPE Lleida",
+    "category": "music",
+    "streams": [
+      "https://wecast-bl01.flumotion.com/copesedes/lleida.mp3"
+    ],
     "added": "2026-12-18"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

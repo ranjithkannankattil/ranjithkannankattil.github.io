@@ -53,9 +53,7 @@ window.STATIONS = [
     "streams": [
       "https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8"
     ],
-    "br": [
-      138
-    ]
+    "offline": true
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -787,6 +785,15 @@ window.STATIONS = [
       "https://ext-stream-pl01.nm-elemental.nelonenmedia.fi/HEC/index.m3u8"
     ],
     "added": "2026-12-13"
+  },
+  {
+    "id": "popjoulu-jouluradio",
+    "name": "PopJoulu (Jouluradio)",
+    "category": "music",
+    "streams": [
+      "https://aud-stream-jouluradio05.nm-elemental.nelonenmedia.fi/master.m3u8"
+    ],
+    "added": "2026-12-18"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

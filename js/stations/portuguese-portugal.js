@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -97,7 +97,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      128
+      127
     ]
   },
   {
@@ -130,8 +130,9 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      171
-    ]
+      169
+    ],
+    "offline": true
   },
   {
     "id": "m80-radio-ballads",
@@ -162,9 +163,7 @@ window.STATIONS = [
     "streams": [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
-    "br": [
-      127
-    ]
+    "offline": true
   },
   {
     "id": "m80-radio-60s",
@@ -233,9 +232,7 @@ window.STATIONS = [
     "streams": [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
-    "br": [
-      127
-    ]
+    "offline": true
   },
   {
     "id": "deep-mix-radio",
@@ -256,7 +253,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -279,10 +276,9 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      181,
-      181
-    ],
-    "offline": true
+      178,
+      178
+    ]
   },
   {
     "id": "golofm",
@@ -314,7 +310,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      184
+      168
     ]
   },
   {
@@ -325,7 +321,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -460,7 +456,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -472,7 +468,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      173
+      183
     ],
     "offline": true
   },
@@ -485,7 +481,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      178
+      164
     ]
   },
   {
@@ -519,7 +515,8 @@ window.STATIONS = [
     "streams": [
       "https://radioparalelo.indymedia.pt/listen/paralelo/radio.mp3"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "rfm-latinas",
@@ -566,7 +563,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      166
+      165
     ]
   },
   {
@@ -613,9 +610,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80pop.aac"
     ],
     "added": "2026-10-24",
-    "br": [
-      127
-    ]
+    "offline": true
   },
   {
     "id": "ruc-radio-universidade-de-coimbra",
@@ -722,7 +717,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -742,11 +737,13 @@ window.STATIONS = [
     "name": "M80 Rádio – Rock",
     "category": "music",
     "streams": [
+      "https://stream-icy.rayo.pt/m80rock.aac",
       "https://stream-icy.bauermedia.pt/m80rock.aac"
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127,
+      0
     ]
   },
   {
@@ -768,9 +765,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rcrock.aac"
     ],
     "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "smooth-jazz-portugal",
@@ -781,7 +776,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -793,7 +788,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -873,9 +868,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rcdance.aac"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-maria-portugal",
@@ -994,7 +987,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      96
+      40
     ]
   },
   {
@@ -1067,7 +1060,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128,
+      127,
       128
     ]
   },
@@ -1164,7 +1157,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1248,7 +1241,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1452,7 +1445,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      168
+      167
     ]
   },
   {
@@ -1600,7 +1593,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      177
+      178
     ]
   },
   {
@@ -1770,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

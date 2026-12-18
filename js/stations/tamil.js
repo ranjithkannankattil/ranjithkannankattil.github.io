@@ -85,8 +85,8 @@ window.STATIONS = [
     "name": "AIR Kodai FM",
     "category": "music",
     "streams": [
-      "https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8",
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8"
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8",
+      "https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8"
     ]
   },
   {
@@ -118,9 +118,7 @@ window.STATIONS = [
     "streams": [
       "https://a9oldhits-a9media.radioca.st/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "ks-chitra",
@@ -224,8 +222,8 @@ window.STATIONS = [
     "name": "AIR Tirunelveli FM",
     "category": "music",
     "streams": [
-      "https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8",
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8"
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8",
+      "https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8"
     ]
   },
   {
@@ -256,6 +254,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -358,6 +359,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8"
+    ],
+    "br": [
+      78
     ]
   },
   {
@@ -793,7 +797,10 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      79
+    ]
   },
   {
     "id": "oli-968",
@@ -911,9 +918,7 @@ window.STATIONS = [
       "https://a9newhits-a9media.radioca.st/stream"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "lifefmkarur",
@@ -1150,9 +1155,7 @@ window.STATIONS = [
       "https://a9radio1-a9media.radioca.st/stream"
     ],
     "added": "2026-11-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "ilayaraja-radio",
@@ -1745,7 +1748,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-puducherry",
@@ -1829,4 +1833,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

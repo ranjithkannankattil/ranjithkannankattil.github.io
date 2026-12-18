@@ -266,9 +266,7 @@ window.STATIONS = [
     "streams": [
       "https://ssl.nexuscast.com:8060/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "luv-fm",
@@ -366,7 +364,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/249ba9e1q0quv"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -651,4 +649,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

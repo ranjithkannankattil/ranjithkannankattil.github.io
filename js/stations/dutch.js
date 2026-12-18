@@ -84,7 +84,7 @@ window.STATIONS = [
       "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3"
     ],
     "br": [
-      95,
+      96,
       128,
       128
     ]
@@ -276,7 +276,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/willy.mp3"
     ],
     "br": [
-      96,
+      95,
       128
     ]
   },
@@ -608,7 +608,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -713,7 +713,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1465,7 +1465,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1525,7 +1525,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1536,9 +1536,7 @@ window.STATIONS = [
       "https://qxjr001.digiplay.nl/stream/9160/stream"
     ],
     "added": "2026-11-05",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "funx",
@@ -1573,7 +1571,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1795,4 +1793,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

@@ -64,7 +64,9 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "badrock-hard-heavy",
@@ -689,7 +691,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      70
+      71
     ]
   },
   {
@@ -814,9 +816,7 @@ window.STATIONS = [
       "https://s10.webradio-hosting.com/proxy/fredradiobg/stream"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-fresh-ruse-93-6-fm",
@@ -1409,7 +1409,37 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/magicfm"
     ],
+    "added": "2026-12-18",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "e-volutionmedia",
+    "name": "E-volutionMedia",
+    "category": "music",
+    "streams": [
+      "https://cast4.my-control-panel.com/proxy/rosen/stream"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "id": "the-voice",
+    "name": "The Voice",
+    "category": "music",
+    "streams": [
+      "https://nova-radio.neterra.tv/thevoice"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "id": "radio-focus",
+    "name": "Радио Фокус (Radio Focus)",
+    "category": "news",
+    "streams": [
+      "https://focusradio.dataserv.cc/1?station=focus"
+    ],
     "added": "2026-12-18"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

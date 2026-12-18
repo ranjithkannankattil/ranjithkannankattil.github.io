@@ -352,7 +352,8 @@ window.STATIONS = [
       "https://zas7.ndx.co.za:8020/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "joe-fm",
@@ -551,4 +552,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

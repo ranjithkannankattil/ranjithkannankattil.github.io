@@ -240,7 +240,7 @@ window.STATIONS = [
       "https://anadolu.liderhost.com.tr/9078/stream"
     ],
     "br": [
-      128
+      160
     ]
   },
   {
@@ -360,4 +360,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

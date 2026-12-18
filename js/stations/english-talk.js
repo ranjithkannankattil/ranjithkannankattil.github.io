@@ -721,7 +721,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "where": "UK",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1333,7 +1333,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "where": "Jamaica",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "bbc-sounds-news",
@@ -1863,8 +1865,7 @@ window.STATIONS = [
       "https://10gb1.acangroup.org:8000/postenational"
     ],
     "added": "2026-11-10",
-    "where": "Cameroon",
-    "offline": true
+    "where": "Cameroon"
   },
   {
     "id": "96-6-sky-abc-radio",
@@ -1880,4 +1881,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

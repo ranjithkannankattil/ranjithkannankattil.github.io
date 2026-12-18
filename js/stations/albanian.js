@@ -129,8 +129,7 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://live1.mediadesk.al/oranews.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "alfa-omega-radio",
@@ -646,7 +645,10 @@ window.STATIONS = [
     "streams": [
       "https://business.playfm.al:8170/paperplay"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-dielli",
@@ -877,4 +879,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

@@ -174,7 +174,9 @@ window.STATIONS = [
     "streams": [
       "https://streams.radiotev.lv:8443/dance"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "ehr-latviesu-hiti",
@@ -194,7 +196,9 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-juniors"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-skonto-chill",
@@ -693,9 +697,7 @@ window.STATIONS = [
       "https://s10.webradio-hosting.com/proxy/fredradiolv/stream/"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "hmr-deluxe",
@@ -794,4 +796,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

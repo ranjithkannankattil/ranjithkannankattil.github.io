@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      120
+      138
     ]
   },
   {
@@ -52,9 +52,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mediaworks.dema.mil.kr/live_edge/audio.sdp/playlist.m3u8"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -155,7 +152,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      95
+      97
     ]
   },
   {
@@ -283,9 +280,7 @@ window.STATIONS = [
       "https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8"
     ],
     "added": "2026-10-23",
-    "br": [
-      37
-    ]
+    "offline": true
   },
   {
     "id": "mbc-fm",
@@ -343,9 +338,7 @@ window.STATIONS = [
       "https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8"
     ],
     "added": "2026-10-23",
-    "br": [
-      37
-    ]
+    "offline": true
   },
   {
     "id": "ebs-tv-kids",
@@ -357,7 +350,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1142
+      1158
     ]
   },
   {
@@ -370,7 +363,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1340
+      1251
     ]
   },
   {
@@ -383,7 +376,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1153
+      1112
     ]
   },
   {
@@ -395,7 +388,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      98
+      97
     ]
   },
   {
@@ -420,7 +413,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1150
+      1145
     ]
   },
   {
@@ -433,7 +426,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4451
+      4411
     ]
   },
   {
@@ -492,9 +485,7 @@ window.STATIONS = [
       "https://s10.webradio-hosting.com/proxy/fredradiokr/stream"
     ],
     "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "ebs-tune-in",
@@ -505,7 +496,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      615
+      613
     ]
   },
   {
@@ -527,7 +518,10 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      64
+    ]
   },
   {
     "id": "gugakfm",
@@ -546,7 +540,8 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/20324/64k.mp3"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "offline": true
   },
   {
     "id": "gukak",
@@ -625,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1155
+      1111
     ]
   },
   {
@@ -638,7 +633,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1133
+      1112
     ]
   },
   {
@@ -660,7 +655,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1147
+      1110
     ]
   },
   {
@@ -731,12 +726,7 @@ window.STATIONS = [
       "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwNjI1NDMsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIzYTgwNGFmOC1kMjk4LTRiZWYtYTJkNi01MTA1N2E1Yjg5MmIiLCJpYXQiOjE3OTcwMTkzNDN9.Dre47jYCqWMiK---KV3Jap9qIemuSnKQOZKOIZA6yTM"
     ],
     "added": "2026-11-01",
-    "br": [
-      192,
-      0,
-      0,
-      0
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-korean",
@@ -831,7 +821,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2262
+      2300
     ]
   },
   {
@@ -905,4 +895,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

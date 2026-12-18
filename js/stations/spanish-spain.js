@@ -18,10 +18,12 @@ window.STATIONS = [
     "name": "Cadena 100",
     "category": "music",
     "streams": [
+      "https://str1.mediatelekom.net/proxy/cadena100/stream",
       "https://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3"
     ],
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -322,8 +324,7 @@ window.STATIONS = [
     ],
     "br": [
       1155
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "esradio-principal",
@@ -471,7 +472,10 @@ window.STATIONS = [
     "streams": [
       "https://granada-copesedes-rrcast.flumotion.com/copesedes/granada-low.mp3"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      56
+    ]
   },
   {
     "id": "canal-fiesta-radio",
@@ -713,7 +717,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -1408,7 +1412,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1756,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

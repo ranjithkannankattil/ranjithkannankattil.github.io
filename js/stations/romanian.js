@@ -104,8 +104,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radioanisoara.ro:8080/stream"
     ],
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "rockfm",
@@ -1162,7 +1161,8 @@ window.STATIONS = [
       "https://s10.streamingcloud.online/stream/13664"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-doxologia",
@@ -1750,4 +1750,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

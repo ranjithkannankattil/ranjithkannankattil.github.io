@@ -300,7 +300,10 @@ window.STATIONS = [
     "streams": [
       "https://artemis.streamerr.co/listen/nomad_radio/radio.mp3"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";

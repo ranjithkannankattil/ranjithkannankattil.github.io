@@ -25,9 +25,9 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      256,
+      192,
       24,
-      128
+      96
     ]
   },
   {
@@ -463,10 +463,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.bigfm.de/deutschland/mp3-128/radio-browser"
     ],
-    "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "orf-hitradio-o3",
@@ -537,7 +534,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      256
+      192
     ]
   },
   {
@@ -887,7 +884,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      104
+      88
     ]
   },
   {
@@ -1387,11 +1384,7 @@ window.STATIONS = [
       "https://0n-christmas.radionetz.de/0n-christmas.aac",
       "https://0n-christmas.radionetz.de/0n-christmas.mp3"
     ],
-    "added": "2026-11-03",
-    "br": [
-      64,
-      128
-    ]
+    "added": "2026-11-03"
   },
   {
     "id": "jazz-radio-swiss",
@@ -1652,7 +1645,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -1663,7 +1656,9 @@ window.STATIONS = [
       "https://radio886.at/streams/88.6_Hard_Rock/mp3"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "energy-hit-music-only",
@@ -1786,4 +1781,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T06:32Z";
+window.STATIONS_CHECKED = "2026-12-18T18:59Z";
