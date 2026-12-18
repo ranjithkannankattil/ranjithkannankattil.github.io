@@ -31,7 +31,7 @@
    "by": "UK National Health Service",
    "url": "https://www.jobs.nhs.uk/",
    "ok": true,
-   "notices": 53
+   "notices": 50
   },
   {
    "id": "jobbank",
@@ -87,6 +87,105 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "9eccef07e6c7",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50652807",
+   "title": {
+    "en": "Registered nurse (R.N.)",
+    "ml": "രജിസ്റ്റർ നഴ്സ് (R.N.)"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Carevo Home Healthcare",
+    "ml": null
+   },
+   "place": "Whitby, ON",
+   "pay": {
+    "en": "$44.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-18",
+   "posted": "2026-11-03",
+   "kind": "nurse",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "cd69e82151ac",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50542252",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Carolyn Perea",
+    "ml": null
+   },
+   "place": "Hamilton, ON",
+   "pay": {
+    "en": "$22.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-19",
+   "posted": "2026-10-20",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "3a72d02c82e4",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50414793",
+   "title": {
+    "en": "Registered nurse (R.N.)",
+    "ml": "രജിസ്റ്റർ നഴ്സ് (R.N.)"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Valleyview Residence",
+    "ml": null
+   },
+   "place": "North York, ON",
+   "pay": {
+    "en": "$45.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-19",
+   "posted": "2026-10-03",
+   "kind": "nurse",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "1ea04e00100f",
    "source": "seha",
    "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6409",
@@ -116,6 +215,69 @@
    "posted": "2026-12-16",
    "kind": "nurse",
    "flag": "check",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "21a910c20cae",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/M9043-26-00028",
+   "title": {
+    "en": "Health Courier Services Store Keeper/Driver",
+    "ml": "ഹെൽത്ത് കൊറിയർ സർവീസസ് സ്റ്റോർ കീപ്പർ/ഡ്രൈവർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "NHS Wales Shared Services Partnership",
+    "ml": null
+   },
+   "place": "Singleton Hospital Sketty Lane, Sketty, Swansea Swansea",
+   "pay": null,
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-20",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "11c54e2c0a1d",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878218",
+   "title": {
+    "en": "Child caregiver - private home",
+    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Shehan Doss",
+    "ml": null
+   },
+   "place": "Scarborough, ON",
+   "pay": {
+    "en": "$23.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-21",
+   "posted": "2026-12-07",
+   "kind": "care",
+   "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -186,6 +348,138 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "928edeac3617",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50301387",
+   "title": {
+    "en": "Nurse aide",
+    "ml": "നഴ്സ് എയ്ഡ്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "WELLNESS HOME HEALTHCARE SERVICES",
+    "ml": null
+   },
+   "place": "Edmonton, AB",
+   "pay": {
+    "en": "$22.60 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-21",
+   "posted": "2026-09-16",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "5377550885bd",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50425037",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "JESSICA KOKIN",
+    "ml": null
+   },
+   "place": "Cote-Saint-Luc, QC",
+   "pay": {
+    "en": "$19.27 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-21",
+   "posted": "2026-10-05",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "d9ad9952d300",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50243763",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Yutong Dong",
+    "ml": null
+   },
+   "place": "Niagara Falls, ON",
+   "pay": {
+    "en": "$22.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-21",
+   "posted": "2026-09-08",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "5980f007bc86",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50216423",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "QINGYU MA",
+    "ml": null
+   },
+   "place": "St. Catharines, ON",
+   "pay": {
+    "en": "$22.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-21",
+   "posted": "2026-09-03",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "af7863ef1489",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9203-26-00056",
@@ -252,32 +546,728 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "1a643b8b1171",
+   "id": "04b3a6fe2245",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00296",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9317-26-00081",
    "title": {
-    "en": "Health Care Assistant",
-    "ml": "ഹെൽത്ത് കെയർ അസിസ്റ്റന്റ്"
+    "en": "Consultant Neurophysiologist",
+    "ml": "കൺസൾട്ടന്റ് ന്യൂറോഫിസിയോളജിസ്റ്റ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Betsi Cadwaladr University Health Board",
+    "en": "The Newcastle upon Tyne Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Ysbyty Glan Clwyd Sarn Lane Bodelwyddan",
-   "pay": null,
+   "place": "Royal Victoria Infirmary Newcastle upon Tyne",
+   "pay": {
+    "en": "£113,565 to £150,569 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-22",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "d28fe754fe7f",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50794834",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "PUGUON NANNY PAYROLL ACCT",
+    "ml": null
+   },
+   "place": "Mississauga, ON",
+   "pay": {
+    "en": "$22.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-22",
+   "posted": "2026-11-24",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "a67d7e5dd563",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50722988",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Baumann Residence",
+    "ml": null
+   },
+   "place": "Westerose, AB",
+   "pay": {
+    "en": "$22.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-22",
+   "posted": "2026-11-13",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "a124d2f03b1c",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348995",
+   "title": {
+    "en": "Licensed practical nurse (L.P.N.)",
+    "ml": "ലൈസൻഡ് പ്രാക്ടിക്കൽ നഴ്സ് (L.P.N.)"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "PWL WAINWRIGHT",
+    "ml": null
+   },
+   "place": "Wainwright, AB",
+   "pay": {
+    "en": "$37.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-22",
+   "posted": "2026-09-23",
+   "kind": "nurse",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "f8a661ccfd25",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50460326",
+   "title": {
+    "en": "Nurse aide",
+    "ml": "നഴ്സ് എയ്ഡ്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Ascent Home Care",
+    "ml": null
+   },
+   "place": "Calgary, AB",
+   "pay": {
+    "en": "$65,000.83 a year (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-22",
+   "posted": "2026-10-09",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "c0db0bb36dbf",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50202642",
+   "title": {
+    "en": "Nurse aide",
+    "ml": "നഴ്സ് എയ്ഡ്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Canadian Western Home Care",
+    "ml": null
+   },
+   "place": "Victoria, BC",
+   "pay": {
+    "en": "$28.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-22",
+   "posted": "2026-09-01",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "6cea695f288e",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50796563",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Wendy Wong, Gloria Hau",
+    "ml": null
+   },
+   "place": "North York, ON",
+   "pay": {
+    "en": "$21.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-22",
+   "posted": "2026-11-24",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "92b856d53c12",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50584616",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Hatts Off Inc",
+    "ml": null
+   },
+   "place": "Kitchener, ON",
+   "pay": {
+    "en": "$24.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-22",
+   "posted": "2026-10-26",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "f450ca31611b",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50455096",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Private household",
+    "ml": null
+   },
+   "place": "Markham, ON",
+   "pay": {
+    "en": "$19.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-22",
+   "posted": "2026-10-08",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "d9a09da60771",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50360635",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Elena Morderer and Vitali Morderer",
+    "ml": null
+   },
+   "place": "Maple, ON",
+   "pay": {
+    "en": "$22.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-22",
+   "posted": "2026-09-24",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "c47152a15ad2",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50515655",
+   "title": {
+    "en": "Personal support worker – nursing care",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - നഴ്സിങ് കെയർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Mariann Nursing Home and Residence",
+    "ml": null
+   },
+   "place": "Richmond Hill, ON",
+   "pay": {
+    "en": "$24.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-22",
+   "posted": "2026-10-16",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "4b1c02830b7e",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50852351",
+   "title": {
+    "en": "Child caregiver - private home",
+    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Xiao Yue Shan",
+    "ml": null
+   },
+   "place": "Vancouver, BC",
+   "pay": {
+    "en": "$21.00 an hour (CAD)",
+    "ml": null
+   },
    "who": null,
    "how": null,
    "free": null,
    "fee": null,
    "vacancies": null,
    "closes": "2026-12-23",
-   "posted": null,
+   "posted": "2026-12-02",
    "kind": "care",
-   "flag": "sponsor",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "ab3f32715e1b",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50769598",
+   "title": {
+    "en": "Child caregiver - private home",
+    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "CHERYL KWAN",
+    "ml": null
+   },
+   "place": "Markham, ON",
+   "pay": {
+    "en": "$21.25 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": "2026-11-20",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "1851339c7f44",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50740223",
+   "title": {
+    "en": "Child caregiver - private home",
+    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "JENNIFER ZUBIETO",
+    "ml": null
+   },
+   "place": "North York, ON",
+   "pay": {
+    "en": "$22.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": "2026-11-16",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "b90215a77ae2",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50757088",
+   "title": {
+    "en": "Family caregiver",
+    "ml": "ഫാമിലി കെയർഗിവർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "AdCh - Private Household",
+    "ml": null
+   },
+   "place": "York, ON",
+   "pay": {
+    "en": "$21.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": "2026-11-18",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "d41370a6f0b5",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50706068",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Surjit Singh",
+    "ml": null
+   },
+   "place": "Surrey, BC",
+   "pay": {
+    "en": "$25.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": "2026-11-11",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "a1536f6a3072",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50854242",
+   "title": {
+    "en": "Home-care worker",
+    "ml": "ഹോം കെയർ വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "SUKHJINDER SINGH SIDHU",
+    "ml": null
+   },
+   "place": "Surrey, BC",
+   "pay": {
+    "en": "$25.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": "2026-12-02",
+   "kind": "nurse",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "c42cb5eba1b1",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50244284",
+   "title": {
+    "en": "Nurse aide",
+    "ml": "നഴ്സ് എയ്ഡ്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Mariam's Footsteps Inc",
+    "ml": null
+   },
+   "place": "Edmonton, AB",
+   "pay": {
+    "en": "$23.25 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": "2026-09-08",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "fb141b121231",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50460317",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Beryl Onofriechuk",
+    "ml": null
+   },
+   "place": "Calgary, AB",
+   "pay": {
+    "en": "$20.83 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": "2026-10-09",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "72edbd54bf45",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50423798",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "BALDOZA HOUSEHOLD",
+    "ml": null
+   },
+   "place": "Saskatoon, SK",
+   "pay": {
+    "en": "$20.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": "2026-10-04",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "3e9ed896467e",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50267308",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Augustine Savariyan",
+    "ml": null
+   },
+   "place": "Etobicoke, ON",
+   "pay": {
+    "en": "$22.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": "2026-09-11",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "96dac4411c41",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50156399",
+   "title": {
+    "en": "Registered practical nurse (R.P.N.)",
+    "ml": "രജിസ്റ്റർ പ്രാക്ടിക്കൽ നഴ്സ് (R.P.N.)"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "MASSIMO HEALTHCARE TALENT MOBILITY INC,",
+    "ml": null
+   },
+   "place": "Brampton, ON",
+   "pay": {
+    "en": "$28.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": "2026-08-25",
+   "kind": "nurse",
+   "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -315,6 +1305,69 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "a5b80282d4f0",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9364-26-00028",
+   "title": {
+    "en": "LAS Trust Grade ST Level Psychiatry",
+    "ml": "LAS ട്രസ്റ്റ് ഗ്രേഡ് ST ലെവൽ സൈക്യാട്രി"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Essex Partnership University NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Trustwide Chelmsford/Colchester/Brentwood",
+   "pay": null,
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-24",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "238d7523150d",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50160601",
+   "title": {
+    "en": "Nurse aide",
+    "ml": "നഴ്സ് എയ്ഡ്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "EAST COAST HOMECARE",
+    "ml": null
+   },
+   "place": "Halifax, NS",
+   "pay": {
+    "en": "$23.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-24",
+   "posted": "2026-08-26",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "ab71930edd60",
    "source": "seha",
    "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6455",
@@ -348,6 +1401,303 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "65051e2d692d",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50332227",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "JASPREET SINGH DHERARI",
+    "ml": null
+   },
+   "place": "Abbotsford, BC",
+   "pay": {
+    "en": "$25.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-24",
+   "posted": "2026-09-21",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "5b18413b9760",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9357-26-00059",
+   "title": {
+    "en": "Clinical Health Care Support Worker - Boston Breast Unit Band 3",
+    "ml": "ക്ലിനിക്കൽ ഹെൽത്ത് കെയർ സപ്പോർട്ട് വർക്കർ - ബോസ്റ്റൺ ബ്രെസ്റ്റ് യൂണിറ്റ് Band 3"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "United Lincolnshire Hospitals NHS Trust",
+    "ml": null
+   },
+   "place": "Pilgrim Hospital Sibsey Road Boston",
+   "pay": {
+    "en": "£25,760 to £27,476 a year · Band 3",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-25",
+   "posted": null,
+   "kind": "care",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "da07b0243aa8",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50636257",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "ANITA SAPRA",
+    "ml": null
+   },
+   "place": "Markham, ON",
+   "pay": {
+    "en": "$21.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-25",
+   "posted": "2026-11-02",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "177131a7d89d",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50857397",
+   "title": {
+    "en": "Child caregiver - private home",
+    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Private Household",
+    "ml": null
+   },
+   "place": "Calgary, AB",
+   "pay": {
+    "en": "$21.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-26",
+   "posted": "2026-12-03",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "1403f373596c",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50857398",
+   "title": {
+    "en": "Child caregiver - private home",
+    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Perez Family",
+    "ml": null
+   },
+   "place": "Calgary, AB",
+   "pay": {
+    "en": "$21.91 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-26",
+   "posted": "2026-12-03",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "d22540114f44",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50437441",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Zhang's Family",
+    "ml": null
+   },
+   "place": "Oakville, ON",
+   "pay": {
+    "en": "$21.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-26",
+   "posted": "2026-10-06",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "521a8a0f4239",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50403699",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Tania Sala",
+    "ml": null
+   },
+   "place": "Mississauga, ON",
+   "pay": {
+    "en": "$19.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-26",
+   "posted": "2026-10-01",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "b8870608dcfa",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50587171",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "YK Family Managed Services",
+    "ml": null
+   },
+   "place": "Medicine Hat, AB",
+   "pay": {
+    "en": "$20.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-27",
+   "posted": "2026-10-26",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "10ce32cbc713",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50462815",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "ROBYN STEINER",
+    "ml": null
+   },
+   "place": "Thornhill, ON",
+   "pay": {
+    "en": "$21.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-27",
+   "posted": "2026-10-09",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "36d8ef9badb9",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9349-26-00406",
@@ -377,6 +1727,39 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "7a228b3d72ae",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50877061",
+   "title": {
+    "en": "Child caregiver - private home",
+    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Private Household Nanny - Clanton Park",
+    "ml": null
+   },
+   "place": "North York, ON",
+   "pay": {
+    "en": "$21.25 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-28",
+   "posted": "2026-12-07",
+   "kind": "care",
+   "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -447,26 +1830,23 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "0a07d9cf2b9a",
+   "id": "29bffeb325ca",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9180-26-00115",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00301",
    "title": {
-    "en": "Emergency Department Receptionist",
-    "ml": "എമർജൻസി ഡിപ്പാർട്ട്മെന്റ് റിസപ്ഷനിസ്റ്റ്"
+    "en": "Domestic Assistant - Glan Clwyd Hospital",
+    "ml": "ഡൊമസ്റ്റിക് അസിസ്റ്റന്റ് - ഗ്ലാൻ ക്ലൂയിഡ് ഹോസ്പിറ്റൽ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Cambridge University Hospital NHS Foundation Trust",
+    "en": "Betsi Cadwaladr University Health Board",
     "ml": null
    },
-   "place": "Addenbrookes Hospital-Division C Hills Road Cambridge",
-   "pay": {
-    "en": "£25,760 to £27,476 a year · Band 3",
-    "ml": null
-   },
+   "place": "Glan Clwyd Hospital Sarn Lane Bodelwyddan",
+   "pay": null,
    "who": null,
    "how": null,
    "free": null,
@@ -480,32 +1860,101 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "bcc4a640d43c",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00298",
+   "id": "b31020ed6e02",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50552010",
    "title": {
-    "en": "Healthcare Support Worker",
-    "ml": "ഹെൽത്ത്‌കെയർ സപ്പോർട്ട് വർക്കർ"
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
    },
    "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
+    "en": "Canada",
+    "ml": "കാനഡ"
    },
    "employer": {
-    "en": "Betsi Cadwaladr University Health Board",
+    "en": "Giovanni Scalia",
     "ml": null
    },
-   "place": "Holywell Community Hospital Halkyn Road Holywell",
-   "pay": null,
+   "place": "Saint-Laurent, QC",
+   "pay": {
+    "en": "$19.27 an hour (CAD)",
+    "ml": null
+   },
    "who": null,
    "how": null,
    "free": null,
    "fee": null,
    "vacancies": null,
    "closes": "2026-12-28",
-   "posted": null,
+   "posted": "2026-10-21",
    "kind": "care",
-   "flag": "sponsor",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "b514a009820c",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50544263",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Constantopoulos Private Household",
+    "ml": null
+   },
+   "place": "Richmond Hill, ON",
+   "pay": {
+    "en": "$22.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-28",
+   "posted": "2026-10-20",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "63a4179f99aa",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50722105",
+   "title": {
+    "en": "Live-in caregiver - seniors",
+    "ml": "ലൈവ്-ഇൻ കെയർഗിവർ - സീനിയേഴ്സ്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Helen Fernando",
+    "ml": null
+   },
+   "place": "Hamilton, ON",
+   "pay": {
+    "en": "$23.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-28",
+   "posted": "2026-11-13",
+   "kind": "care",
+   "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -576,6 +2025,204 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "17d88ed98775",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50267240",
+   "title": {
+    "en": "Nurse aide",
+    "ml": "നഴ്സ് എയ്ഡ്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Abbeylawn Manor Living",
+    "ml": null
+   },
+   "place": "Pickering, ON",
+   "pay": {
+    "en": "$19.45 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-28",
+   "posted": "2026-09-11",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "ea31dae62ff6",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50467271",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Gamini Divadalage",
+    "ml": null
+   },
+   "place": "Ennismore, ON",
+   "pay": {
+    "en": "$23.70 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-28",
+   "posted": "2026-10-10",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "9ba91fbe2a0d",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50343112",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Tracy Petruska",
+    "ml": null
+   },
+   "place": "Calgary, AB",
+   "pay": {
+    "en": "$22.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-28",
+   "posted": "2026-09-22",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "5bfdd7f5c39b",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50289840",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Charles Kon",
+    "ml": null
+   },
+   "place": "Chilliwack, BC",
+   "pay": {
+    "en": "$24.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-28",
+   "posted": "2026-09-15",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "6f4746269355",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50267298",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "MARK WONG",
+    "ml": null
+   },
+   "place": "Coquitlam, BC",
+   "pay": {
+    "en": "$25.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-28",
+   "posted": "2026-09-11",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "410bbbd5f811",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50282417",
+   "title": {
+    "en": "Personal support worker – nursing care",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - നഴ്സിങ് കെയർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "peopleCare Communities Inc.",
+    "ml": null
+   },
+   "place": "Cambridge, ON",
+   "pay": {
+    "en": "$27.62 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-28",
+   "posted": "2026-09-14",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "9ab929de5137",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9405-26-00068",
@@ -605,6 +2252,237 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "210dfcd84e0e",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/M9043-26-00029",
+   "title": {
+    "en": "Trainee Solicitor",
+    "ml": "ട്രെയിനി സോളിസിറ്റർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "NHS Wales Shared Services Partnership",
+    "ml": null
+   },
+   "place": "Companies House Crown Way Cardiff",
+   "pay": {
+    "en": "£28,819 to £31,626 a year · Band 4",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-28",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "5aec856e518f",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50660897",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Judy Raftery",
+    "ml": null
+   },
+   "place": "Sherwood Park, AB",
+   "pay": {
+    "en": "$20.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-29",
+   "posted": "2026-11-04",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "0bd73731f3c5",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50740964",
+   "title": {
+    "en": "Live-in caregiver - persons with disabilities",
+    "ml": "ലൈവ്-ഇൻ കെയർഗിവർ - പേഴ്സൺസ് വിത്ത് ഡിസബിലിറ്റീസ്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Stacy Markin",
+    "ml": null
+   },
+   "place": "North York, ON",
+   "pay": {
+    "en": "$21.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-29",
+   "posted": "2026-11-16",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "649aafc89630",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9180-26-00116",
+   "title": {
+    "en": "MRI Radiographer",
+    "ml": "MRI റേഡിയോഗ്രാഫർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Cambridge University Hospital NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Addenbrookes Hospital-Division B Hills Road Cambridge",
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 5",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-29",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "8ec7304f82b1",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50243254",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Hashem Moazzen-Ahmadi",
+    "ml": null
+   },
+   "place": "Burnaby, BC",
+   "pay": {
+    "en": "$24.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-29",
+   "posted": "2026-09-08",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "8ac7c954199f",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50224876",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Mandeep Gill",
+    "ml": null
+   },
+   "place": "Surrey, BC",
+   "pay": {
+    "en": "$25.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-29",
+   "posted": "2026-09-04",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "570cdfdac410",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50787773",
+   "title": {
+    "en": "Registered nurse (R.N.)",
+    "ml": "രജിസ്റ്റർ നഴ്സ് (R.N.)"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "The Gardens at Qualicum Beach",
+    "ml": null
+   },
+   "place": "Qualicum Beach, BC",
+   "pay": {
+    "en": "$41.42 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-29",
+   "posted": "2026-11-23",
+   "kind": "nurse",
+   "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -642,6 +2520,39 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "f7495752d63f",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/M9043-26-00031",
+   "title": {
+    "en": "Clinical Negligence Paralegal",
+    "ml": "ക്ലിനിക്കൽ നെഗ്ലിജൻസ് പാരാലീഗൽ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "NHS Wales Shared Services Partnership",
+    "ml": null
+   },
+   "place": "4th Floor, Companies House Crown Way Cardiff",
+   "pay": {
+    "en": "£28,819 to £31,626 a year · Band 4",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "00cbbccf7ad1",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9319-26-00098",
@@ -671,6 +2582,336 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "137cfaf9eeb8",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50845135",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Norma Acala Duy",
+    "ml": null
+   },
+   "place": "Victoria, BC",
+   "pay": {
+    "en": "$25.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": "2026-12-01",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "c8b5d029c1ca",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50743864",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Elvira Alberelli Pecora",
+    "ml": null
+   },
+   "place": "Montréal-Nord, QC",
+   "pay": {
+    "en": "$19.27 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": "2026-11-16",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "c5ca656101ff",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50741948",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Reda's Private Household",
+    "ml": null
+   },
+   "place": "King City, ON",
+   "pay": {
+    "en": "$22.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": "2026-11-16",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "55124dafd422",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50740555",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "JOHN GENNARO",
+    "ml": null
+   },
+   "place": "North York, ON",
+   "pay": {
+    "en": "$24.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": "2026-11-16",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "0b997c3e1704",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50703262",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "ROSALINDA SIBUTANO",
+    "ml": null
+   },
+   "place": "North York, ON",
+   "pay": {
+    "en": "$21.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": "2026-11-10",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "ddd96b095f80",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50596683",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Luz Dairo Alegado",
+    "ml": null
+   },
+   "place": "Vancouver, BC",
+   "pay": {
+    "en": "$21.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": "2026-10-27",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "008d973eed54",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50504341",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "HELEN CHU",
+    "ml": null
+   },
+   "place": "Markham, ON",
+   "pay": {
+    "en": "$21.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": "2026-10-15",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "63dfea6f4c95",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50503641",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Crizelda Baccay",
+    "ml": null
+   },
+   "place": "Montréal, QC",
+   "pay": {
+    "en": "$19.27 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": "2026-10-15",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "41314b817629",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50317127",
+   "title": {
+    "en": "Licensed practical nurse (L.P.N.)",
+    "ml": "ലൈസൻഡ് പ്രാക്ടിക്കൽ നഴ്സ് (L.P.N.)"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Williams Lake Seniors Village",
+    "ml": null
+   },
+   "place": "Williams Lake, BC",
+   "pay": {
+    "en": "$28.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": "2026-09-18",
+   "kind": "nurse",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "bf44b80a24bd",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50865296",
+   "title": {
+    "en": "Live-in caregiver - persons with disabilities",
+    "ml": "ലൈവ്-ഇൻ കെയർഗിവർ - പേഴ്സൺസ് വിത്ത് ഡിസബിലിറ്റീസ്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Sophie Dubé",
+    "ml": null
+   },
+   "place": "Pierrefonds, QC",
+   "pay": {
+    "en": "$16.60 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": "2026-12-04",
+   "kind": "care",
+   "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -741,6 +2982,72 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "5507bb5d7730",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50400607",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "James Gouveia",
+    "ml": null
+   },
+   "place": "Calgary, AB",
+   "pay": {
+    "en": "$24.90 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": "2026-10-01",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "fd02c6b816b3",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348650",
+   "title": {
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "LEA VILLARUEL ,  ALEXANDER VILLARUEL",
+    "ml": null
+   },
+   "place": "North York, ON",
+   "pay": {
+    "en": "$21.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": "2026-09-23",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "2d54c1d39a96",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9373-26-00078",
@@ -807,6 +3114,138 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "8b70ba8c4949",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50895792",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Jasmin espinosa",
+    "ml": null
+   },
+   "place": "Saint-Laurent, QC",
+   "pay": {
+    "en": "$20.80 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-31",
+   "posted": "2026-12-10",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "8ba98cd4d5af",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50715602",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Cristina S Baruela",
+    "ml": null
+   },
+   "place": "Mississauga, ON",
+   "pay": {
+    "en": "$22.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-31",
+   "posted": "2026-11-12",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "f939cde599ed",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50628466",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Gary Sidney Silverberg",
+    "ml": null
+   },
+   "place": "Richmond, BC",
+   "pay": {
+    "en": "$24.50 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-31",
+   "posted": "2026-11-01",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "648451b8532b",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50608607",
+   "title": {
+    "en": "Home support worker",
+    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Jatinder S Rana",
+    "ml": null
+   },
+   "place": "Richmond, BC",
+   "pay": {
+    "en": "$24.75 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-31",
+   "posted": "2026-10-29",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "8d75a07d8b99",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9203-26-00054",
@@ -836,6 +3275,39 @@
    "posted": null,
    "kind": "care",
    "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "6230f4d2319b",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50695539",
+   "title": {
+    "en": "Registered practical nurse (R.P.N.)",
+    "ml": "രജിസ്റ്റർ പ്രാക്ടിക്കൽ നഴ്സ് (R.P.N.)"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Neo-Wecare healthcare Services Inc",
+    "ml": null
+   },
+   "place": "North Bay, ON",
+   "pay": {
+    "en": "$39.99 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-31",
+   "posted": "2026-11-09",
+   "kind": "nurse",
+   "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -873,26 +3345,56 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "1c1ca52a8d5b",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9223-26-00081",
+   "id": "9756c0348aca",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50727204",
    "title": {
-    "en": "Advanced Clinical Practitioner - Emergency",
-    "ml": "അഡ്വാൻസ്ഡ് ക്ലിനിക്കൽ പ്രാക്ടീഷണർ - എമർജൻസി"
+    "en": "Home health care worker",
+    "ml": "ഹോം ഹെൽത്ത് കെയർ വർക്കർ"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Marnette Family",
+    "ml": null
+   },
+   "place": "Scarborough, ON",
+   "pay": {
+    "en": "$21.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-01",
+   "posted": "2026-11-14",
+   "kind": "nurse",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "0c0cb103125c",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/R0028-277510BR",
+   "title": {
+    "en": "Pharmacist",
+    "ml": "ഫാർമസിസ്റ്റ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "The Shrewsbury and Telford Hospital NHS Trust",
+    "en": "Boots UK",
     "ml": null
    },
-   "place": "The Royal Shrewsbury Hospital Mytton Oak Road Shrewsbury",
-   "pay": {
-    "en": "£57,528 to £64,750 a year · Band 8a",
-    "ml": null
-   },
+   "place": "Market Place Saffron Walden Essex",
+   "pay": null,
    "who": null,
    "how": null,
    "free": null,
@@ -939,105 +3441,6 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "4d38d8dc0101",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9188-26-00073",
-   "title": {
-    "en": "Senior Sister/Nurse",
-    "ml": "സീനിയർ സിസ്റ്റർ / നഴ്സ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "University Hospital Southampton NHS Trust",
-    "ml": null
-   },
-   "place": "Princess Anne Hospital Coxford Road Southampton",
-   "pay": {
-    "en": "£49,387 to £56,515 per annum · Band 7",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-01",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "8cb45d3fcd12",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9389-26-00009",
-   "title": {
-    "en": "Sister/Charge Nurse, Ward 22",
-    "ml": "സിസ്റ്റർ / ചാർജ് നഴ്സ്, വാർഡ് 22"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Bradford Teaching Hospitals NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Bradford Royal Infirmary Duckworth lane BRADFORD",
-   "pay": {
-    "en": "£39,959 to £48,117 a year · Band 6",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-01",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "6957785844b1",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9389-26-00010",
-   "title": {
-    "en": "Sister/Charge Nurse, Ward 22 - 12 months",
-    "ml": "സിസ്റ്റർ / ചാർജ് നഴ്സ്, വാർഡ് 22 - 12 മാസം"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Bradford Teaching Hospitals NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Bradford Royal Infirmary Duckworth lane BRADFORD",
-   "pay": {
-    "en": "£39,959 to £48,117 a year · Band 6",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-01",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
    "id": "d7a50c3443d0",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9412-26-00051",
@@ -1068,24 +3471,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "b0d135b704ae",
+   "id": "db7fa0d5d473",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00297",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9001-26-00065",
    "title": {
-    "en": "Business Support Manager",
-    "ml": "ബിസിനസ് സപ്പോർട്ട് മാനേജർ"
+    "en": "Clinical Research Fellow in Experimental Functional Neurosurgery",
+    "ml": "ക്ലിനിക്കൽ റിസർച്ച് ഫെലോ ഇൻ എക്സ്പിരിമെന്റൽ ഫങ്ഷണൽ ന്യൂറോസർജറി"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Betsi Cadwaladr University Health Board",
+    "en": "Cardiff and Vale University Health Board",
     "ml": null
    },
-   "place": "Glan Clwyd Hospital Bodelwyddan",
+   "place": "Neuroscience Directorate, University Hospital of Wales Heath Park Cardiff",
    "pay": {
-    "en": "£40,559 to £48,841 a year · Band 6",
+    "en": "£56,925 to £80,730 a year",
     "ml": null
    },
    "who": null,
@@ -1134,24 +3537,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "54277b131657",
+   "id": "02fc89bfa8cf",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9380-26-00087",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00300",
    "title": {
-    "en": "Locum Consultant Psychiatrist- Foxglove Ward (In-patient)",
-    "ml": "ലോക്കം കൺസൾട്ടന്റ് സൈക്യാട്രിസ്റ്റ് - ഫോക്സ്ഗ്ലോവ് വാർഡ് (ഇൻ-പേഷ്യന്റ്)"
+    "en": "Lung Cancer Specialist Nurse",
+    "ml": "ലങ് കാൻസർ സ്പെഷ്യലിസ്റ്റ് നഴ്സ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Kent and Medway Mental Health NHS Trust",
+    "en": "Betsi Cadwaladr University Health Board",
     "ml": null
    },
-   "place": "Foxglove Ward St Martins Hospital Canterbury",
+   "place": "Ysbyty Gwynedd Penrhos Road Bangor",
    "pay": {
-    "en": "£113,565 to £150,569 a year",
+    "en": "£40,559 to £48,841 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -1200,12 +3603,78 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "23485a674ced",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00292",
+   "id": "f8b93ae6d34c",
+   "source": "jobbank",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50920275",
    "title": {
-    "en": "Registered Nurse",
-    "ml": "രജിസ്റ്റേർഡ് നഴ്സ്"
+    "en": "Personal support worker - home support",
+    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+   },
+   "country": {
+    "en": "Canada",
+    "ml": "കാനഡ"
+   },
+   "employer": {
+    "en": "Cecilia Araneta",
+    "ml": null
+   },
+   "place": "Mississauga, ON",
+   "pay": {
+    "en": "$22.00 an hour (CAD)",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": "2026-12-13",
+   "kind": "care",
+   "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "f247d8022f4c",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9290-26-00103",
+   "title": {
+    "en": "Practice Development Nurse, Emergency Department",
+    "ml": "പ്രാക്ടീസ് ഡെവലപ്‌മെന്റ് നഴ്‌സ്, എമർജൻസി ഡിപ്പാർട്ട്മെന്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Imperial College Healthcare NHS Trust",
+    "ml": null
+   },
+   "place": "Charing Cross Hospital Fulham Palace Road London",
+   "pay": {
+    "en": "£58,133 to £65,261 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "0dbc86966579",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00299",
+   "title": {
+    "en": "Principal Clinical Psychologist - Adult Inpatient Central",
+    "ml": "പ്രിൻസിപ്പൽ ക്ലിനിക്കൽ സൈക്കോളജിസ്റ്റ് - അഡൽറ്റ് ഇൻപേഷ്യന്റ് സെൻട്രൽ"
    },
    "country": {
     "en": "United Kingdom",
@@ -1215,9 +3684,9 @@
     "en": "Betsi Cadwaladr University Health Board",
     "ml": null
    },
-   "place": "Ysbyty Glan Clwyd Rhuddlan Road Rhyl",
+   "place": "Ablett Unit, Glan Clwyd Hospital Bodelwyddan",
    "pay": {
-    "en": "£32,557 to £39,631 a year · Band 5",
+    "en": "£67,583 to £78,530 a year · Band 8b",
     "ml": null
    },
    "who": null,
@@ -1332,72 +3801,6 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "c467d59941e9",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9196-26-00107",
-   "title": {
-    "en": "Senior Research Nurse - Asthma",
-    "ml": "സീനിയർ റിസർച്ച് നഴ്സ് - ആസ്ത്മ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Guy's and St Thomas' NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Guys Hospital London",
-   "pay": {
-    "en": "£58,133 to £65,261 a year · Band 7",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-03",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "20d07f709e60",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/M0048-26-00052",
-   "title": {
-    "en": "Specialist Nurse Organ Donation",
-    "ml": "ഓർഗൻ ഡൊണേഷൻ സ്പെഷ്യലിസ്റ്റ് നഴ്സ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "NHS Blood and Transplant",
-    "ml": null
-   },
-   "place": "NHSBT Royal Berkshire Foundation Trust Reading United Kingdom",
-   "pay": {
-    "en": "£49,387 to £56,515 a year · Band 7",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-03",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
    "id": "271274b0eb20",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9229-26-00093",
@@ -1431,24 +3834,57 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "7ed6971e5cfa",
+   "id": "8167587ec3bb",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9196-26-00109",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9846-26-00077",
    "title": {
-    "en": "Clinical Engineering Technologist - Royal Brompton Hospital",
-    "ml": "ക്ലിനിക്കൽ എൻജിനീയറിങ് ടെക്നോളജിസ്റ്റ് - റോയൽ ബ്രോംപ്ടൺ ഹോസ്പിറ്റൽ"
+    "en": "Speech and Language Therapist",
+    "ml": "സ്പീച്ച് ആൻഡ് ലാംഗ്വേജ് തെറാപ്പിസ്റ്റ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Guy's and St Thomas' NHS Foundation Trust",
+    "en": "Kent Community Health NHS Foundation Trust",
     "ml": null
    },
-   "place": "Royal Brompton and Harefield Hospitals Sydney Street London",
+   "place": "Westbrook House (Post is for East Kent CNRT so can be asked to work from other sites) Margate",
    "pay": {
-    "en": "£47,951 to £56,863 a year · Band 6",
+    "en": "£49,387 to £56,515 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "e37c938ee4b6",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9220-26-00077",
+   "title": {
+    "en": "Patient Contact Centre Operator & Administrator",
+    "ml": "പേഷ്യന്റ് കോൺടാക്റ്റ് സെന്റർ ഓപ്പറേറ്റർ & അഡ്മിനിസ്ട്രേറ്റർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Whittington Hospital NHS Trust",
+    "ml": null
+   },
+   "place": "Whittington Health Magdala Avenue London",
+   "pay": {
+    "en": "£31,554 to £33,270 a year · Band 3",
     "ml": null
    },
    "who": null,
@@ -1464,54 +3900,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "c75e6f81f74e",
+   "id": "f80aeeb51f21",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9190-26-00117",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C8192-26-00074",
    "title": {
-    "en": "Performance and Information Director",
-    "ml": "പെർഫോമൻസ് ആൻഡ് ഇൻഫർമേഷൻ ഡയറക്ടർ"
+    "en": "Sonographer",
+    "ml": "സോണോഗ്രാഫർ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Sheffield Teaching Hospitals NHS Foundation Trust",
+    "en": "Portsmouth Hospitals University NHS Trust",
     "ml": null
    },
-   "place": "Northern General Sheffield",
-   "pay": null,
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-06",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "c49d4c47b66b",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9359-26-00065",
-   "title": {
-    "en": "Locum Consultant Clinical Oncologist - Neuro-oncology & UGI",
-    "ml": "ലോക്കം കൺസൾട്ടന്റ് ക്ലിനിക്കൽ ഓങ്കോളജിസ്റ്റ് - ന്യൂറോ-ഓങ്കോളജി & UGI"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Maidstone and Tunbridge Wells NHS Trust",
-    "ml": null
-   },
-   "place": "Maidstone Hospital Maidstone",
+   "place": "Queen Alexandra Hospital Southwick Hill Road Cosham Hampshire",
    "pay": {
-    "en": "£113,565 to £150,569 a year",
+    "en": "£49,387 - £56,515 per annum · Band 7",
     "ml": null
    },
    "who": null,
@@ -1519,7 +3925,7 @@
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2027-01-07",
+   "closes": "2027-01-04",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
@@ -1626,24 +4032,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "2c6bf1981a50",
+   "id": "b2fd6c7a25af",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9001-26-00064",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9220-26-00079",
    "title": {
-    "en": "Consultant in Surgical Gynaecological Oncology",
-    "ml": "സർജിക്കൽ ഗൈനക്കോളജിക്കൽ ഓങ്കോളജി കൺസൾട്ടന്റ്"
+    "en": "School Nurse",
+    "ml": "സ്കൂൾ നഴ്സ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Cardiff and Vale University Health Board",
+    "en": "Whittington Hospital NHS Trust",
     "ml": null
    },
-   "place": "University Hospital of Wales Cardiff",
+   "place": "Highbury Grange Health Centre. London, Islington",
    "pay": {
-    "en": "£114,099 to £166,585 a year",
+    "en": "£47,951 to £56,863 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -1659,118 +4065,22 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "f21d8d2592c3",
+   "id": "4931f466e41e",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9196-26-00104",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9176-26-00114",
    "title": {
-    "en": "Graduate Paediatric Audiologist",
-    "ml": "ഗ്രാജ്വേറ്റ് പീഡിയാട്രിക് ഓഡിയോളജിസ്റ്റ്"
+    "en": "Consultant Orthopaedic Arthroplasty, sub-specialty Knees",
+    "ml": "കൺസൾട്ടന്റ് ഓർത്തോപീഡിക് ആർത്രോപ്ലാസ്റ്റി, സബ് സ്പെഷ്യാലിറ്റി നീസ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Guy's and St Thomas' NHS Foundation Trust",
+    "en": "North West Anglia NHS Foundation Trust",
     "ml": null
    },
-   "place": "St Thomas Hospital Westminster Bridge Road London",
-   "pay": {
-    "en": "£38,488 to £46,852 a year · Band 5",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-10",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "998f97b10e64",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9180-26-00114",
-   "title": {
-    "en": "Deputy Supply Chain Manager",
-    "ml": "ഡെപ്യൂട്ടി സപ്ലൈ ചെയിൻ മാനേജർ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Cambridge University Hospital NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Addenbrookes Hospital-Division Corporate Hills Road Cambridge",
-   "pay": {
-    "en": "£39,959 to £48,117 a year · Band 6",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-12",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "0c0fba60a8d0",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/M0044-26-00036",
-   "title": {
-    "en": "Receptionist Meddygfa Teilo",
-    "ml": "റിസപ്ഷനിസ്റ്റ് - മെഡിഗ്ഫാ ടെയിലോ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "GP Practice in Wales",
-    "ml": null
-   },
-   "place": "Meddygfa Teilo Crescent Road LLANDEILO Dyfed",
-   "pay": null,
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-14",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "e8d1fd8e843b",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9357-26-00060",
-   "title": {
-    "en": "Consultant in Palliative Medicine",
-    "ml": "പാലിയേറ്റീവ് മെഡിസിൻ കൺസൾട്ടന്റ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "United Lincolnshire Hospitals NHS Trust",
-    "ml": null
-   },
-   "place": "Trustwide Greetwell Road Lincoln",
+   "place": "Peterborough City Hospital Bretton Gate Peterborough",
    "pay": {
     "en": "£113,565 to £150,569 a year",
     "ml": null
@@ -1814,39 +4124,6 @@
    "fee": null,
    "vacancies": null,
    "closes": "2027-01-17",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "df5ee2dd8f8e",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9331-26-00114",
-   "title": {
-    "en": "Consultant Medical Oncologist",
-    "ml": "കൺസൾട്ടന്റ് മെഡിക്കൽ ഓങ്കോളജിസ്റ്റ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "University Hospitals of Morecambe Bay NHS Trust",
-    "ml": null
-   },
-   "place": "Royal Lancaster Infirmary Ashton Road Lancaster",
-   "pay": {
-    "en": "£113,565 to £150,569 a year",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-26",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
@@ -1920,270 +4197,6 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "11c54e2c0a1d",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878218",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Shehan Doss",
-    "ml": null
-   },
-   "place": "Scarborough, ON",
-   "pay": {
-    "en": "$23.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-12-07",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "7a228b3d72ae",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50877061",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Private Household Nanny - Clanton Park",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$21.25 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-12-07",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "177131a7d89d",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50857397",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Private Household",
-    "ml": null
-   },
-   "place": "Calgary, AB",
-   "pay": {
-    "en": "$21.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-12-03",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "1403f373596c",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50857398",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Perez Family",
-    "ml": null
-   },
-   "place": "Calgary, AB",
-   "pay": {
-    "en": "$21.91 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-12-03",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "4b1c02830b7e",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50852351",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Xiao Yue Shan",
-    "ml": null
-   },
-   "place": "Vancouver, BC",
-   "pay": {
-    "en": "$21.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-12-02",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "ab3f32715e1b",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50769598",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "CHERYL KWAN",
-    "ml": null
-   },
-   "place": "Markham, ON",
-   "pay": {
-    "en": "$21.25 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-20",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "1851339c7f44",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50740223",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "JENNIFER ZUBIETO",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "b90215a77ae2",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50757088",
-   "title": {
-    "en": "Family caregiver",
-    "ml": "ഫാമിലി കെയർഗിവർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "AdCh - Private Household",
-    "ml": null
-   },
-   "place": "York, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-18",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
    "id": "5ede7c129a09",
    "source": "seha",
    "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4251",
@@ -2213,1953 +4226,6 @@
    "posted": "2026-06-24",
    "kind": "care",
    "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "9756c0348aca",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50727204",
-   "title": {
-    "en": "Home health care worker",
-    "ml": "ഹോം ഹെൽത്ത് കെയർ വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Marnette Family",
-    "ml": null
-   },
-   "place": "Scarborough, ON",
-   "pay": {
-    "en": "$21.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-14",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "8b70ba8c4949",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50895792",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Jasmin espinosa",
-    "ml": null
-   },
-   "place": "Saint-Laurent, QC",
-   "pay": {
-    "en": "$20.80 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-12-10",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "137cfaf9eeb8",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50845135",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Norma Acala Duy",
-    "ml": null
-   },
-   "place": "Victoria, BC",
-   "pay": {
-    "en": "$25.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-12-01",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "d28fe754fe7f",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50794834",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "PUGUON NANNY PAYROLL ACCT",
-    "ml": null
-   },
-   "place": "Mississauga, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-24",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "c8b5d029c1ca",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50743864",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Elvira Alberelli Pecora",
-    "ml": null
-   },
-   "place": "Montréal-Nord, QC",
-   "pay": {
-    "en": "$19.27 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "c5ca656101ff",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50741948",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Reda's Private Household",
-    "ml": null
-   },
-   "place": "King City, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "55124dafd422",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50740555",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "JOHN GENNARO",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$24.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "a67d7e5dd563",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50722988",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Baumann Residence",
-    "ml": null
-   },
-   "place": "Westerose, AB",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-13",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "8ba98cd4d5af",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50715602",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Cristina S Baruela",
-    "ml": null
-   },
-   "place": "Mississauga, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-12",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "d41370a6f0b5",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50706068",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Surjit Singh",
-    "ml": null
-   },
-   "place": "Surrey, BC",
-   "pay": {
-    "en": "$25.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-11",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "0b997c3e1704",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50703262",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "ROSALINDA SIBUTANO",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$21.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-10",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "5aec856e518f",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50660897",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Judy Raftery",
-    "ml": null
-   },
-   "place": "Sherwood Park, AB",
-   "pay": {
-    "en": "$20.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-04",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "da07b0243aa8",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50636257",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "ANITA SAPRA",
-    "ml": null
-   },
-   "place": "Markham, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-02",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "f939cde599ed",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50628466",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Gary Sidney Silverberg",
-    "ml": null
-   },
-   "place": "Richmond, BC",
-   "pay": {
-    "en": "$24.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-01",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "648451b8532b",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50608607",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Jatinder S Rana",
-    "ml": null
-   },
-   "place": "Richmond, BC",
-   "pay": {
-    "en": "$24.75 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-29",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "ddd96b095f80",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50596683",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Luz Dairo Alegado",
-    "ml": null
-   },
-   "place": "Vancouver, BC",
-   "pay": {
-    "en": "$21.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-27",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "b8870608dcfa",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50587171",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "YK Family Managed Services",
-    "ml": null
-   },
-   "place": "Medicine Hat, AB",
-   "pay": {
-    "en": "$20.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-26",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "b31020ed6e02",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50552010",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Giovanni Scalia",
-    "ml": null
-   },
-   "place": "Saint-Laurent, QC",
-   "pay": {
-    "en": "$19.27 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-21",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "b514a009820c",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50544263",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Constantopoulos Private Household",
-    "ml": null
-   },
-   "place": "Richmond Hill, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-20",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "cd69e82151ac",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50542252",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Carolyn Perea",
-    "ml": null
-   },
-   "place": "Hamilton, ON",
-   "pay": {
-    "en": "$22.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-20",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "008d973eed54",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50504341",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "HELEN CHU",
-    "ml": null
-   },
-   "place": "Markham, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-15",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "63dfea6f4c95",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50503641",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Crizelda Baccay",
-    "ml": null
-   },
-   "place": "Montréal, QC",
-   "pay": {
-    "en": "$19.27 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-15",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "a1536f6a3072",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50854242",
-   "title": {
-    "en": "Home-care worker",
-    "ml": "ഹോം കെയർ വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "SUKHJINDER SINGH SIDHU",
-    "ml": null
-   },
-   "place": "Surrey, BC",
-   "pay": {
-    "en": "$25.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-12-02",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "a124d2f03b1c",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348995",
-   "title": {
-    "en": "Licensed practical nurse (L.P.N.)",
-    "ml": "ലൈസൻഡ് പ്രാക്ടിക്കൽ നഴ്സ് (L.P.N.)"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "PWL WAINWRIGHT",
-    "ml": null
-   },
-   "place": "Wainwright, AB",
-   "pay": {
-    "en": "$37.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-23",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "41314b817629",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50317127",
-   "title": {
-    "en": "Licensed practical nurse (L.P.N.)",
-    "ml": "ലൈസൻഡ് പ്രാക്ടിക്കൽ നഴ്സ് (L.P.N.)"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Williams Lake Seniors Village",
-    "ml": null
-   },
-   "place": "Williams Lake, BC",
-   "pay": {
-    "en": "$28.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-18",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "bf44b80a24bd",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50865296",
-   "title": {
-    "en": "Live-in caregiver - persons with disabilities",
-    "ml": "ലൈവ്-ഇൻ കെയർഗിവർ - പേഴ്സൺസ് വിത്ത് ഡിസബിലിറ്റീസ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Sophie Dubé",
-    "ml": null
-   },
-   "place": "Pierrefonds, QC",
-   "pay": {
-    "en": "$16.60 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-12-04",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "0bd73731f3c5",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50740964",
-   "title": {
-    "en": "Live-in caregiver - persons with disabilities",
-    "ml": "ലൈവ്-ഇൻ കെയർഗിവർ - പേഴ്സൺസ് വിത്ത് ഡിസബിലിറ്റീസ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Stacy Markin",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$21.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "63a4179f99aa",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50722105",
-   "title": {
-    "en": "Live-in caregiver - seniors",
-    "ml": "ലൈവ്-ഇൻ കെയർഗിവർ - സീനിയേഴ്സ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Helen Fernando",
-    "ml": null
-   },
-   "place": "Hamilton, ON",
-   "pay": {
-    "en": "$23.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-13",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "f8a661ccfd25",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50460326",
-   "title": {
-    "en": "Nurse aide",
-    "ml": "നഴ്സ് എയ്ഡ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Ascent Home Care",
-    "ml": null
-   },
-   "place": "Calgary, AB",
-   "pay": {
-    "en": "$65,000.83 a year (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-09",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "928edeac3617",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50301387",
-   "title": {
-    "en": "Nurse aide",
-    "ml": "നഴ്സ് എയ്ഡ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "WELLNESS HOME HEALTHCARE SERVICES",
-    "ml": null
-   },
-   "place": "Edmonton, AB",
-   "pay": {
-    "en": "$22.60 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "17d88ed98775",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50267240",
-   "title": {
-    "en": "Nurse aide",
-    "ml": "നഴ്സ് എയ്ഡ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Abbeylawn Manor Living",
-    "ml": null
-   },
-   "place": "Pickering, ON",
-   "pay": {
-    "en": "$19.45 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-11",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "c42cb5eba1b1",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50244284",
-   "title": {
-    "en": "Nurse aide",
-    "ml": "നഴ്സ് എയ്ഡ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Mariam's Footsteps Inc",
-    "ml": null
-   },
-   "place": "Edmonton, AB",
-   "pay": {
-    "en": "$23.25 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-08",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "c0db0bb36dbf",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50202642",
-   "title": {
-    "en": "Nurse aide",
-    "ml": "നഴ്സ് എയ്ഡ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Canadian Western Home Care",
-    "ml": null
-   },
-   "place": "Victoria, BC",
-   "pay": {
-    "en": "$28.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-01",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "238d7523150d",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50160601",
-   "title": {
-    "en": "Nurse aide",
-    "ml": "നഴ്സ് എയ്ഡ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "EAST COAST HOMECARE",
-    "ml": null
-   },
-   "place": "Halifax, NS",
-   "pay": {
-    "en": "$23.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-08-26",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "f8b93ae6d34c",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50920275",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Cecilia Araneta",
-    "ml": null
-   },
-   "place": "Mississauga, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-12-13",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "6cea695f288e",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50796563",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Wendy Wong, Gloria Hau",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-24",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "92b856d53c12",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50584616",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Hatts Off Inc",
-    "ml": null
-   },
-   "place": "Kitchener, ON",
-   "pay": {
-    "en": "$24.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-26",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "ea31dae62ff6",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50467271",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Gamini Divadalage",
-    "ml": null
-   },
-   "place": "Ennismore, ON",
-   "pay": {
-    "en": "$23.70 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-10",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "10ce32cbc713",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50462815",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "ROBYN STEINER",
-    "ml": null
-   },
-   "place": "Thornhill, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-09",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "fb141b121231",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50460317",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Beryl Onofriechuk",
-    "ml": null
-   },
-   "place": "Calgary, AB",
-   "pay": {
-    "en": "$20.83 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-09",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "f450ca31611b",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50455096",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Private household",
-    "ml": null
-   },
-   "place": "Markham, ON",
-   "pay": {
-    "en": "$19.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-08",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "d22540114f44",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50437441",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Zhang's Family",
-    "ml": null
-   },
-   "place": "Oakville, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-06",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "5377550885bd",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50425037",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "JESSICA KOKIN",
-    "ml": null
-   },
-   "place": "Cote-Saint-Luc, QC",
-   "pay": {
-    "en": "$19.27 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-05",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "72edbd54bf45",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50423798",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "BALDOZA HOUSEHOLD",
-    "ml": null
-   },
-   "place": "Saskatoon, SK",
-   "pay": {
-    "en": "$20.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-04",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "521a8a0f4239",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50403699",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Tania Sala",
-    "ml": null
-   },
-   "place": "Mississauga, ON",
-   "pay": {
-    "en": "$19.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-01",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "5507bb5d7730",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50400607",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "James Gouveia",
-    "ml": null
-   },
-   "place": "Calgary, AB",
-   "pay": {
-    "en": "$24.90 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-01",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "d9a09da60771",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50360635",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Elena Morderer and Vitali Morderer",
-    "ml": null
-   },
-   "place": "Maple, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-24",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "fd02c6b816b3",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348650",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "LEA VILLARUEL ,  ALEXANDER VILLARUEL",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-23",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "9ba91fbe2a0d",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50343112",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Tracy Petruska",
-    "ml": null
-   },
-   "place": "Calgary, AB",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-22",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "65051e2d692d",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50332227",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "JASPREET SINGH DHERARI",
-    "ml": null
-   },
-   "place": "Abbotsford, BC",
-   "pay": {
-    "en": "$25.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-21",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "5bfdd7f5c39b",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50289840",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Charles Kon",
-    "ml": null
-   },
-   "place": "Chilliwack, BC",
-   "pay": {
-    "en": "$24.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-15",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "3e9ed896467e",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50267308",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Augustine Savariyan",
-    "ml": null
-   },
-   "place": "Etobicoke, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-11",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "6f4746269355",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50267298",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "MARK WONG",
-    "ml": null
-   },
-   "place": "Coquitlam, BC",
-   "pay": {
-    "en": "$25.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-11",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "d9ad9952d300",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50243763",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Yutong Dong",
-    "ml": null
-   },
-   "place": "Niagara Falls, ON",
-   "pay": {
-    "en": "$22.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-08",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "8ec7304f82b1",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50243254",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Hashem Moazzen-Ahmadi",
-    "ml": null
-   },
-   "place": "Burnaby, BC",
-   "pay": {
-    "en": "$24.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-08",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "8ac7c954199f",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50224876",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Mandeep Gill",
-    "ml": null
-   },
-   "place": "Surrey, BC",
-   "pay": {
-    "en": "$25.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-04",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "5980f007bc86",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50216423",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "QINGYU MA",
-    "ml": null
-   },
-   "place": "St. Catharines, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-03",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "c47152a15ad2",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50515655",
-   "title": {
-    "en": "Personal support worker – nursing care",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - നഴ്സിങ് കെയർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Mariann Nursing Home and Residence",
-    "ml": null
-   },
-   "place": "Richmond Hill, ON",
-   "pay": {
-    "en": "$24.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "410bbbd5f811",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50282417",
-   "title": {
-    "en": "Personal support worker – nursing care",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - നഴ്സിങ് കെയർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "peopleCare Communities Inc.",
-    "ml": null
-   },
-   "place": "Cambridge, ON",
-   "pay": {
-    "en": "$27.62 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-14",
-   "kind": "care",
-   "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -4292,171 +4358,6 @@
    "posted": "2026-06-25",
    "kind": "nurse",
    "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "570cdfdac410",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50787773",
-   "title": {
-    "en": "Registered nurse (R.N.)",
-    "ml": "രജിസ്റ്റർ നഴ്സ് (R.N.)"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "The Gardens at Qualicum Beach",
-    "ml": null
-   },
-   "place": "Qualicum Beach, BC",
-   "pay": {
-    "en": "$41.42 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-23",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "9eccef07e6c7",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50652807",
-   "title": {
-    "en": "Registered nurse (R.N.)",
-    "ml": "രജിസ്റ്റർ നഴ്സ് (R.N.)"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Carevo Home Healthcare",
-    "ml": null
-   },
-   "place": "Whitby, ON",
-   "pay": {
-    "en": "$44.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-03",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "3a72d02c82e4",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50414793",
-   "title": {
-    "en": "Registered nurse (R.N.)",
-    "ml": "രജിസ്റ്റർ നഴ്സ് (R.N.)"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Valleyview Residence",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$45.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-10-03",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "6230f4d2319b",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50695539",
-   "title": {
-    "en": "Registered practical nurse (R.P.N.)",
-    "ml": "രജിസ്റ്റർ പ്രാക്ടിക്കൽ നഴ്സ് (R.P.N.)"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Neo-Wecare healthcare Services Inc",
-    "ml": null
-   },
-   "place": "North Bay, ON",
-   "pay": {
-    "en": "$39.99 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-09",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "96dac4411c41",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50156399",
-   "title": {
-    "en": "Registered practical nurse (R.P.N.)",
-    "ml": "രജിസ്റ്റർ പ്രാക്ടിക്കൽ നഴ്സ് (R.P.N.)"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "MASSIMO HEALTHCARE TALENT MOBILITY INC,",
-    "ml": null
-   },
-   "place": "Brampton, ON",
-   "pay": {
-    "en": "$28.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-08-25",
-   "kind": "nurse",
-   "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -4747,6 +4648,24 @@
   "Staff Nurse (Radiology)": "സ്റ്റാഫ് നഴ്സ് (റേഡിയോളജി)",
   "Staff Nurse (STMC Rehab)": "സ്റ്റാഫ് നഴ്സ് (STMC റീഹാബ്)",
   "Staff Nurse - ICU (STMC)": "സ്റ്റാഫ് നഴ്സ് - ICU (STMC)",
-  "Staff Nurse - Operating Theatre": "സ്റ്റാഫ് നഴ്സ് - ഓപ്പറേഷൻ തിയേറ്റർ"
+  "Staff Nurse - Operating Theatre": "സ്റ്റാഫ് നഴ്സ് - ഓപ്പറേഷൻ തിയേറ്റർ",
+  "Clinical Health Care Support Worker - Boston Breast Unit Band 3": "ക്ലിനിക്കൽ ഹെൽത്ത് കെയർ സപ്പോർട്ട് വർക്കർ - ബോസ്റ്റൺ ബ്രെസ്റ്റ് യൂണിറ്റ് Band 3",
+  "Clinical Negligence Paralegal": "ക്ലിനിക്കൽ നെഗ്ലിജൻസ് പാരാലീഗൽ",
+  "Clinical Research Fellow in Experimental Functional Neurosurgery": "ക്ലിനിക്കൽ റിസർച്ച് ഫെലോ ഇൻ എക്സ്പിരിമെന്റൽ ഫങ്ഷണൽ ന്യൂറോസർജറി",
+  "Consultant Neurophysiologist": "കൺസൾട്ടന്റ് ന്യൂറോഫിസിയോളജിസ്റ്റ്",
+  "Consultant Orthopaedic Arthroplasty, sub-specialty Knees": "കൺസൾട്ടന്റ് ഓർത്തോപീഡിക് ആർത്രോപ്ലാസ്റ്റി, സബ് സ്പെഷ്യാലിറ്റി നീസ്",
+  "Domestic Assistant - Glan Clwyd Hospital": "ഡൊമസ്റ്റിക് അസിസ്റ്റന്റ് - ഗ്ലാൻ ക്ലൂയിഡ് ഹോസ്പിറ്റൽ",
+  "Health Courier Services Store Keeper/Driver": "ഹെൽത്ത് കൊറിയർ സർവീസസ് സ്റ്റോർ കീപ്പർ/ഡ്രൈവർ",
+  "LAS Trust Grade ST Level Psychiatry": "LAS ട്രസ്റ്റ് ഗ്രേഡ് ST ലെവൽ സൈക്യാട്രി",
+  "Lung Cancer Specialist Nurse": "ലങ് കാൻസർ സ്പെഷ്യലിസ്റ്റ് നഴ്സ്",
+  "MRI Radiographer": "MRI റേഡിയോഗ്രാഫർ",
+  "Patient Contact Centre Operator & Administrator": "പേഷ്യന്റ് കോൺടാക്റ്റ് സെന്റർ ഓപ്പറേറ്റർ & അഡ്മിനിസ്ട്രേറ്റർ",
+  "Pharmacist": "ഫാർമസിസ്റ്റ്",
+  "Practice Development Nurse, Emergency Department": "പ്രാക്ടീസ് ഡെവലപ്‌മെന്റ് നഴ്‌സ്, എമർജൻസി ഡിപ്പാർട്ട്മെന്റ്",
+  "Principal Clinical Psychologist - Adult Inpatient Central": "പ്രിൻസിപ്പൽ ക്ലിനിക്കൽ സൈക്കോളജിസ്റ്റ് - അഡൽറ്റ് ഇൻപേഷ്യന്റ് സെൻട്രൽ",
+  "School Nurse": "സ്കൂൾ നഴ്സ്",
+  "Sonographer": "സോണോഗ്രാഫർ",
+  "Speech and Language Therapist": "സ്പീച്ച് ആൻഡ് ലാംഗ്വേജ് തെറാപ്പിസ്റ്റ്",
+  "Trainee Solicitor": "ട്രെയിനി സോളിസിറ്റർ"
  }
 }
