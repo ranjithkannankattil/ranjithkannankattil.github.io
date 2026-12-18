@@ -42,9 +42,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/btsynod"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "angoni-radio",
@@ -236,9 +234,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/vol"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "kasupe-radio",
@@ -270,7 +266,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/tigabane"
     ],
     "br": [
-      140
+      64
     ]
   },
   {
@@ -280,7 +276,9 @@ window.STATIONS = [
     "streams": [
       "https://s7.myradiostream.com:60218/;;"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "moyo-fm",
@@ -549,4 +547,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

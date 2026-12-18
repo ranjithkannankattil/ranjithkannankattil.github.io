@@ -207,7 +207,7 @@ window.STATIONS = [
       "https://trt.radyotvonline.net/trt1"
     ],
     "br": [
-      129
+      130
     ]
   },
   {
@@ -272,9 +272,7 @@ window.STATIONS = [
     "streams": [
       "https://sslyayin.netyayin.net:1215/stream"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radyo-35",
@@ -437,7 +435,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      335
+      332
     ]
   },
   {
@@ -591,9 +589,7 @@ window.STATIONS = [
       "https://yarenfmn.80.yayin.com.tr//stream"
     ],
     "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radyo-7-turku",
@@ -677,8 +673,7 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "dinamo-fm-legacy",
@@ -1016,7 +1011,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1245,8 +1240,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "bestefm",
@@ -1578,7 +1572,8 @@ window.STATIONS = [
     "streams": [
       "https://yayin1.canlitv.fun/radyo/gencfm/chunklist_w1257533803.m3u8"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "offline": true
   },
   {
     "id": "bitlis-fm-98-8",
@@ -1637,7 +1632,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      192
+      320
     ]
   },
   {
@@ -1749,4 +1744,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      80
+      112
     ]
   },
   {
@@ -298,6 +298,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radioangelika.com/stream"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -407,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      147
+      148
     ]
   },
   {
@@ -567,7 +570,10 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      32
+    ]
   },
   {
     "id": "kol-radio",
@@ -614,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -710,7 +716,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      96
+      24
     ]
   },
   {
@@ -1073,4 +1079,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

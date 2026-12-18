@@ -1543,9 +1543,7 @@ window.STATIONS = [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
     "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "89-1fm",
@@ -1693,4 +1691,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

@@ -98,6 +98,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice41.securenetsystems.net/KIRN"
+    ],
+    "br": [
+      24
     ]
   },
   {
@@ -205,6 +208,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice9.securenetsystems.net/SHADI"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -345,4 +351,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

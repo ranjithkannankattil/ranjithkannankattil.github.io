@@ -1401,6 +1401,15 @@ window.STATIONS = [
     "br": [
       320
     ]
+  },
+  {
+    "id": "magic-fm",
+    "name": "Magic FM",
+    "category": "music",
+    "streams": [
+      "https://nova-radio.neterra.tv/magicfm"
+    ],
+    "added": "2026-12-18"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

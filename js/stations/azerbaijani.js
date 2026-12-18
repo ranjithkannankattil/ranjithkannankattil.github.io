@@ -116,9 +116,7 @@ window.STATIONS = [
     "streams": [
       "https://str.yodacdn.net/radio_respublica/video.m3u8"
     ],
-    "br": [
-      220
-    ]
+    "offline": true
   },
   {
     "id": "kn-music-tv",
@@ -217,7 +215,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      3200
+      4480
     ]
   },
   {
@@ -230,7 +228,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2972
+      2482
     ]
   },
   {
@@ -301,7 +299,9 @@ window.STATIONS = [
       "https://stream.surfernetwork.com/rxzd8t0l1ivvv"
     ],
     "added": "2026-11-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "day-az-radio",
@@ -415,7 +415,8 @@ window.STATIONS = [
     "streams": [
       "https://str.yodacdn.net/azertv/tracks-v3a1/mono.ts.m3u8"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "offline": true
   },
   {
     "id": "best-fm",
@@ -425,7 +426,9 @@ window.STATIONS = [
       "https://radyo.radyoimza.com:8012/stream"
     ],
     "added": "2026-12-13",
-    "offline": true
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

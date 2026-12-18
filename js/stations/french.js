@@ -744,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1582,9 +1582,7 @@ window.STATIONS = [
       "https://azotradio1.ice.infomaniak.ch/azotradio1-128.mp3"
     ],
     "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "fip-cultes",
@@ -1783,4 +1781,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

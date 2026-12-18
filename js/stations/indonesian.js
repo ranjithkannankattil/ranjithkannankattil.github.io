@@ -227,6 +227,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streaming.klcbsofficial.com/listen/newage/klcbs-newage"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -356,6 +359,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streaming.bahterayudhafm.com:8050/;rojer.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -515,7 +521,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.klcbsofficial.com/listen/fusion/klcbs-fusion"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "amandit-93-9-fm",
@@ -681,9 +690,7 @@ window.STATIONS = [
       "https://streaming.shoutcast.com/synchronizeradio"
     ],
     "added": "2026-10-25",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-suara-al-iman-846-am-surabaya",
@@ -865,7 +872,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1078,7 +1085,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.klcbsofficial.com/listen/tropical/klcbs-tropical"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "sti-fm-nunukan",
@@ -1124,7 +1134,9 @@ window.STATIONS = [
       "https://live.elpasradio.com/listen/elpasradio/stream"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "istara-fm-surabaya",
@@ -1288,7 +1300,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      32
+      128
     ]
   },
   {
@@ -1480,7 +1492,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      43
+      44
     ]
   },
   {
@@ -1710,7 +1722,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radioalikhwan.com/listen/delta_fm_makassar/hd"
     ],
-    "added": "2026-11-25"
+    "added": "2026-11-25",
+    "br": [
+      32
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

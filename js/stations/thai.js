@@ -248,7 +248,9 @@ window.STATIONS = [
     "streams": [
       "https://radio10.plathong.net/7590/;stream.mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "nbt-north-ease-digital-tv-channel-11",
@@ -349,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2439
+      2421
     ]
   },
   {
@@ -777,9 +779,7 @@ window.STATIONS = [
       "https://radio-org-01-ott.prd.go.th/pre_fm91"
     ],
     "added": "2026-12-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "thespot-fm",
@@ -878,4 +878,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

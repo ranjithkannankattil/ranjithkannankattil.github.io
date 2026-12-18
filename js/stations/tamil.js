@@ -224,8 +224,8 @@ window.STATIONS = [
     "name": "AIR Tirunelveli FM",
     "category": "music",
     "streams": [
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8",
-      "https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8"
+      "https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8",
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8"
     ]
   },
   {
@@ -256,9 +256,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -369,9 +366,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
-    ],
-    "br": [
-      79
     ]
   },
   {
@@ -551,10 +545,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8"
     ],
-    "added": "2026-10-23",
-    "br": [
-      79
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "mellisai-fm",
@@ -1545,9 +1536,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/ssnf4ya44d0uv"
     ],
     "added": "2026-11-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "sstamilradio",
@@ -1840,4 +1829,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

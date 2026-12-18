@@ -88,7 +88,9 @@ window.STATIONS = [
     "streams": [
       "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "cadena-dial",
@@ -233,7 +235,7 @@ window.STATIONS = [
     ],
     "br": [
       96,
-      0
+      96
     ]
   },
   {
@@ -320,7 +322,8 @@ window.STATIONS = [
     ],
     "br": [
       1155
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "esradio-principal",
@@ -468,10 +471,7 @@ window.STATIONS = [
     "streams": [
       "https://granada-copesedes-rrcast.flumotion.com/copesedes/granada-low.mp3"
     ],
-    "added": "2026-10-22",
-    "br": [
-      56
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "canal-fiesta-radio",
@@ -1408,7 +1408,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -1756,4 +1756,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

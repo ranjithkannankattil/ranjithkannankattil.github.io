@@ -351,9 +351,7 @@ window.STATIONS = [
     "streams": [
       "https://enacast.com/alpicatradio/streams/SD"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-altea",
@@ -1724,6 +1722,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "ona-mar-88-0-fm",
+    "name": "Ona Mar 88.0 FM",
+    "category": "music",
+    "streams": [
+      "https://streaming.enacast.com/onamar128.mp3"
+    ],
+    "added": "2026-12-18"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

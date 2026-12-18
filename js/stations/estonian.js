@@ -376,7 +376,9 @@ window.STATIONS = [
     "streams": [
       "https://sb.err.ee/live/r2chill.m3u8?short=true"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "space-fm",
@@ -650,7 +652,9 @@ window.STATIONS = [
       "https://sb.err.ee/live/r2rock.m3u8"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "retro-fm-eestikas",
@@ -713,4 +717,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

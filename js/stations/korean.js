@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      173
+      120
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      156
+      153
     ]
   },
   {
@@ -52,6 +52,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mediaworks.dema.mil.kr/live_edge/audio.sdp/playlist.m3u8"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -60,6 +63,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -215,6 +221,7 @@ window.STATIONS = [
     "name": "KBS Classic FM",
     "category": "music",
     "streams": [
+      "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc2OTQ3NzJ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=YSxt-2AEhhsXgutEmgh355v1uskv6~Iey-~K5AHzYY5emv9iCiQG1yYqQCN6jjWeSrK6Ok2pZk8GyJghNdiHi~GL3DmNazkl9-vVPhXL0r0rKs9a79ExuyaVeYHIZPdZ-ZPCle-FTR0EdvBJ7pkA0aDBxvvYPvJvv05hDS3LqI7RNWYghVrEAB0uST0Wuvjvj9Rs0Ulkep6yr1Gd8NQT34oi171vwsqmymZF3KF204Y2SHkmLkMG7-5-FZimI5kHAI1qfBMW9-9KMOCX1gaKtyf3qkMmdF5u4FcJGhvP7YRVIGQBeAih~HPLZj7VMf-DZlF4lFPJldARJrAUHMA5fQ__",
       "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc1MjA3Mjl9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=dAM4wP5mYtPf7DW8BZ39a~QLeEF8oTt8mMYPEz~SEZIrWYbSpWm1n78iFJzviddQwMM4gR3iJ5CrGAqkT6jhudY~T1uT2tw1~t1GfgcfiQtkYpkYBmyHlV0KIQ4QBJV-fmsrYZakavjzyYR4rgjXoYy0ub6U9YbBa2U6GFHTUhrwEnOiozavv1RRVyoTdoyXsAeZi8U1jvNOBeFeF2F9yBIKvP557-iD0FoJiPR7O2D6I1Cu7KUc6ohQ5S9o9Cx~qeZXWAfFQasGfEPeAb6Fe8TQk60cIqgRYtttYNsPxSbT1mf3akZAGqYalWqsQlKVi61o~MnvOWLHuBO8L500Ug__",
       "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTczNDc5ODF9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=FCEi8nui87dFdOhQPVEp2TgyUIwuPjQNwnCJDhSOY4R3zVZNtdsCJhn9gGaUIHP18tU3is~I0DQlKTSTZ87F7BGVxLhd0546gxasXdverGAYJhbQ2g49wfp5qYsGCf-RUmpS1cZvCxZT3NNBfYImoVUpbr6BqjoDRp33gcwdoqy1FRr6cvUSQHNJmBESnlkYaMMgK60al0KWG6Q5Le0rr0350fDp9PMDhEWWUbwTWbHyzO702GnGEDL-JjXyYmPVRxRo~OHiCrecnOQHjRNTFGAzHOtQBryP0WpaPRTAn2ZAxZGiE2GshQSSmwtGF-WAbkPtDBh7u9-uLllcTc4JPA__",
       "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxNzUxNzh9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=LSAFJElyy7LgbhM-nEl6ZA16-HHasSM~J4QEEkWQzbW5HWrW31WfDFRthGgPiTqwKuC2GtY7js2GhVhD3TGFVS0vxyAgEDpMl4crKr6dPaozdozZj-i4ShnI8mAE~nCj3D44kaLoYYZHu1noBXt-y1KEZq7Gt2ant3l-~VnJBjoy8knH89p708gSZRJm4G--aGSeQH3p02YJ~MhnE4iGvaw5m1RxKwAGa2iuX5MD0veBCiMmaaFjy3WiMXPt55fo5SxfChccqNGNdVYQ9EIho~7uVhS-cwdh4mdsoGMeoGAEEQhJEKZNJQwkpQVbkaCERKhY7k06sgZtT89vBCPr6w__"
@@ -350,7 +357,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1154
+      1142
     ]
   },
   {
@@ -363,7 +370,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1289
+      1340
     ]
   },
   {
@@ -376,7 +383,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1149
+      1153
     ]
   },
   {
@@ -388,7 +395,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      100
+      98
     ]
   },
   {
@@ -413,7 +420,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1143
+      1150
     ]
   },
   {
@@ -426,7 +433,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4414
+      4451
     ]
   },
   {
@@ -498,7 +505,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      637
+      615
     ]
   },
   {
@@ -618,7 +625,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1132
+      1155
     ]
   },
   {
@@ -631,7 +638,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1149
+      1133
     ]
   },
   {
@@ -653,7 +660,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1141
+      1147
     ]
   },
   {
@@ -718,12 +725,18 @@ window.STATIONS = [
     "name": "CPBC",
     "category": "music",
     "streams": [
+      "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc1OTE3NTUsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI0NTlhMjY0OS1lYjM5LTQ2ODAtYjYzNC0xMmVjOWQ0MDk5ZmYiLCJpYXQiOjE3OTc1NDg1NTV9.H3Od_GdbHI5FWiiDsa1fQWECK8ili46HQlhZsl6YyyM",
       "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc0MTQxNTgsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI1ODZlNmQzNS1jYzllLTQ2ZWEtYjlkMC03YzM4YmI3ZWExNGIiLCJpYXQiOjE3OTczNzA5NTh9.JQU1U9G1vDVzxVEOwPN-xMhqNkqu0fgVGV5u_0Kw_PI",
       "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcyMzY1NDUsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI3OTVmZDQ5OC1hOGIwLTQyZTctYTBmYi01MGFkODNmMDhjMzAiLCJpYXQiOjE3OTcxOTMzNDV9.P7d8aSRwkeGiBIl-yDYgUfKsZ0Qdks_4ZfUMzoEvxfc",
       "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwNjI1NDMsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiIzYTgwNGFmOC1kMjk4LTRiZWYtYTJkNi01MTA1N2E1Yjg5MmIiLCJpYXQiOjE3OTcwMTkzNDN9.Dre47jYCqWMiK---KV3Jap9qIemuSnKQOZKOIZA6yTM"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      192,
+      0,
+      0,
+      0
+    ]
   },
   {
     "id": "translation-of-the-quran-in-korean",
@@ -818,7 +831,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2265
+      2262
     ]
   },
   {
@@ -892,4 +905,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

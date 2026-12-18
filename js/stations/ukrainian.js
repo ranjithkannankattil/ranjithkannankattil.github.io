@@ -207,7 +207,9 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "24-breaking-live",
@@ -487,7 +489,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       320,
-      0
+      320
     ]
   },
   {
@@ -533,7 +535,10 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/avtoradio320"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-6",
@@ -891,9 +896,7 @@ window.STATIONS = [
       "https://listen2.myradio24.com/50904"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "station-15",
@@ -1395,9 +1398,7 @@ window.STATIONS = [
       "https://online-novodnistrovsk.pp.ua:8443/playHD"
     ],
     "added": "2026-11-05",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "station-30",
@@ -1745,9 +1746,7 @@ window.STATIONS = [
       "https://listen7.myradio24.com/radiometal"
     ],
     "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-felichita",
@@ -1774,4 +1773,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

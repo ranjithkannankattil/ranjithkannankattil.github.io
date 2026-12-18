@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5"
     ],
     "br": [
-      80
+      64
     ]
   },
   {
@@ -108,7 +108,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/8s5u5tpdtwzuv"
     ],
     "br": [
-      80
+      64
     ]
   },
   {
@@ -296,7 +296,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/0tpy1h0kxtzuv"
     ],
     "br": [
-      80
+      96
     ]
   },
   {
@@ -1206,9 +1206,7 @@ window.STATIONS = [
       "https://sslyayin.netyayin.net:1215/stream"
     ],
     "added": "2026-11-02",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "tamanrasset",
@@ -1338,9 +1336,7 @@ window.STATIONS = [
       "https://radio.xecod.com/station/albanna"
     ],
     "added": "2026-11-03",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "mp3quran",
@@ -1362,9 +1358,7 @@ window.STATIONS = [
       "https://radio.xecod.com/station/abdulbasit"
     ],
     "added": "2026-11-03",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "hala-sabratha",
@@ -1599,9 +1593,7 @@ window.STATIONS = [
       "https://radio.xecod.com/station/quran-cairo"
     ],
     "added": "2026-11-07",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "ain-temouchent",
@@ -1704,9 +1696,7 @@ window.STATIONS = [
       "https://radio.xecod.com/station/alhussary"
     ],
     "added": "2026-11-08",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "omniradio-sheikh-mohammed-siddiq-al-mins",
@@ -1716,9 +1706,7 @@ window.STATIONS = [
       "https://radio.xecod.com/station/alminshawi"
     ],
     "added": "2026-11-08",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "omniradio-sheikh-mishary-rashid-al-afasy",
@@ -1728,9 +1716,7 @@ window.STATIONS = [
       "https://radio.xecod.com/station/alafasi"
     ],
     "added": "2026-11-08",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "omniradio-sheikh-ahmad-tamim-al-maraghi",
@@ -1740,9 +1726,7 @@ window.STATIONS = [
       "https://radio.xecod.com/station/ahmad-tamim"
     ],
     "added": "2026-11-09",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "biskra",
@@ -1764,9 +1748,7 @@ window.STATIONS = [
       "https://radio.xecod.com/station/abubakr-shatri"
     ],
     "added": "2026-11-09",
-    "br": [
-      32
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

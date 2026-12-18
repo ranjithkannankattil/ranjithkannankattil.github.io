@@ -162,7 +162,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qtfm.cn/live/1908/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-bulbul",
@@ -214,9 +215,7 @@ window.STATIONS = [
       "https://icecast.luxfm.kz/luxfm"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "synthwave-club",
@@ -311,7 +310,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      192
+      320
     ]
   },
   {
@@ -327,4 +326,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

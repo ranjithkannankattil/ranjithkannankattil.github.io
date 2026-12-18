@@ -42,9 +42,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.cityfm89.com/stream"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-pakistan-lahore-news-am-1332",
@@ -149,6 +147,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice8.securenetsystems.net/SGTRADIO"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -258,10 +259,7 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "all4masti",
@@ -330,7 +328,10 @@ window.STATIONS = [
     "streams": [
       "https://ice24.securenetsystems.net/CKYE"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      32
+    ]
   },
   {
     "id": "radio-mirpur",
@@ -385,7 +386,10 @@ window.STATIONS = [
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
     ],
-    "added": "2026-11-13"
+    "added": "2026-11-13",
+    "br": [
+      32
+    ]
   },
   {
     "id": "friendchatzone-radio",
@@ -420,7 +424,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -604,7 +608,10 @@ window.STATIONS = [
     "streams": [
       "https://listen-lycaradio.sharp-stream.com/831_lyca_radio_leicester_192_mp3"
     ],
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "br": [
+      192
+    ]
   },
   {
     "id": "lyca-radio-greater-manchester",
@@ -613,7 +620,10 @@ window.STATIONS = [
     "streams": [
       "https://listen-lycaradio.sharp-stream.com/802_asian_sound_radio_192_mp3"
     ],
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "br": [
+      192
+    ]
   },
   {
     "id": "lyca-gold-1035",
@@ -622,7 +632,37 @@ window.STATIONS = [
     "streams": [
       "https://listen-lycaradio.sharp-stream.com/1035.mp3?"
     ],
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "lyca-radio-ghazals",
+    "name": "Lyca Radio Ghazals",
+    "category": "music",
+    "streams": [
+      "https://listen-lycaradio.sharp-stream.com/lyca_gold_2.mp3?"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "id": "diverse-fm-102-8",
+    "name": "Diverse FM 102.8",
+    "category": "music",
+    "streams": [
+      "https://icecast.mediaice.co.uk/DiverseMP3"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "id": "lyca-radio-1458",
+    "name": "Lyca Radio 1458",
+    "category": "music",
+    "streams": [
+      "https://listen-lycaradio.sharp-stream.com/1458.mp3"
+    ],
+    "added": "2026-12-18"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

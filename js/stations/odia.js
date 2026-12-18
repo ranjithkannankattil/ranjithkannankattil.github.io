@@ -62,10 +62,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio112/playlist.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      85
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "akashvani-baripada",
@@ -74,8 +71,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/9a5be453a1319cad/9a5be453a1319cad.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-berhampur",
@@ -168,4 +164,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

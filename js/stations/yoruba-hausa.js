@@ -248,7 +248,10 @@ window.STATIONS = [
     "streams": [
       "https://radiodawn.radioca.st/stream"
     ],
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

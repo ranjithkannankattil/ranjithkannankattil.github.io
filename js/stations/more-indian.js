@@ -20,8 +20,7 @@ window.STATIONS = [
     "hidden": true,
     "br": [
       32
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-4-public-health-marathi",
@@ -98,10 +97,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio072/playlist.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      95
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "air-kolhapur",
@@ -110,10 +106,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      93
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "translation-of-the-quran-in-kashmiri",
@@ -358,7 +351,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/3fa69e2c950b70e8/3fa69e2c950b70e8.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-rajkot-gujarati",
@@ -764,4 +758,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

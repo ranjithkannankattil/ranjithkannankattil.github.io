@@ -8,9 +8,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiofoorti.fm/api/stream"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -391,7 +388,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/00ff79c493fe8353/00ff79c493fe8353.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-kailashahar",
@@ -415,4 +413,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

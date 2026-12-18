@@ -292,6 +292,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "nomad-radio-92-2fm",
+    "name": "Nomad Radio 92.2FM",
+    "category": "music",
+    "streams": [
+      "https://artemis.streamerr.co/listen/nomad_radio/radio.mp3"
+    ],
+    "added": "2026-12-18"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

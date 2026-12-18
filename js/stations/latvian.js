@@ -174,9 +174,7 @@ window.STATIONS = [
     "streams": [
       "https://streams.radiotev.lv:8443/dance"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "ehr-latviesu-hiti",
@@ -196,9 +194,7 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-juniors"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-skonto-chill",
@@ -798,4 +794,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

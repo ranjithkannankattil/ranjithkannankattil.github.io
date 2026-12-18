@@ -387,7 +387,9 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/happyfm989accra"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "cape-fm",
@@ -539,7 +541,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      56
+      112
     ]
   },
   {
@@ -649,4 +651,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

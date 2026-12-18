@@ -347,7 +347,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      320
+    ]
   },
   {
     "id": "npr-24-hour-program-stream",
@@ -370,10 +373,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      192
-    ]
+    "where": "US"
   },
   {
     "id": "times-radio",
@@ -905,7 +905,10 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net:80/VOB929"
     ],
     "added": "2026-10-29",
-    "where": "Barbados"
+    "where": "Barbados",
+    "br": [
+      48
+    ]
   },
   {
     "id": "dublin-s-98fm",
@@ -1330,9 +1333,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "where": "Jamaica",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "bbc-sounds-news",
@@ -1432,7 +1433,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "Qatar",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -1609,7 +1610,10 @@ window.STATIONS = [
       "https://ice42.securenetsystems.net/TAMBRIN"
     ],
     "added": "2026-11-07",
-    "where": "Trinidad And Tobago"
+    "where": "Trinidad And Tobago",
+    "br": [
+      32
+    ]
   },
   {
     "id": "ghana-waves-radio",
@@ -1859,7 +1863,8 @@ window.STATIONS = [
       "https://10gb1.acangroup.org:8000/postenational"
     ],
     "added": "2026-11-10",
-    "where": "Cameroon"
+    "where": "Cameroon",
+    "offline": true
   },
   {
     "id": "96-6-sky-abc-radio",
@@ -1875,4 +1880,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

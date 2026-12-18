@@ -42,7 +42,9 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10828/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "ujyaalo-90-network",
@@ -126,7 +128,9 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10994/;stream.nsv"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-thaha-sanchar",
@@ -135,9 +139,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10988/;stream.nsv&type=mp3"
     ],
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "napho-radio-fm-88-25",
@@ -205,9 +207,7 @@ window.STATIONS = [
       "https://stream.hamropatro.com/8661"
     ],
     "added": "2026-12-02",
-    "br": [
-      112
-    ]
+    "offline": true
   },
   {
     "id": "true-life-in-god-radio-nepali",
@@ -258,4 +258,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

@@ -227,9 +227,7 @@ window.STATIONS = [
       "https://streaming.radionomy.com/JamendoLounge"
     ],
     "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "104-1-favour-fm-gulu-104-1-fm",
@@ -490,7 +488,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      128
+      32
     ]
   },
   {
@@ -991,7 +989,9 @@ window.STATIONS = [
       "https://dc4.serverse.com/proxy/aqzyrakq/stream"
     ],
     "added": "2026-12-09",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "uptown-radio",
@@ -1085,9 +1085,7 @@ window.STATIONS = [
       "https://s28.myradiostream.com/29338/listen.mp3"
     ],
     "added": "2026-12-11",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "93-3-kfm",
@@ -1504,7 +1502,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.haliradio.co.ke/listen/hali_radio/radio.mp3"
     ],
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "br": [
+      192
+    ]
   },
   {
     "id": "riri-radio",
@@ -1513,7 +1514,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/grw4n0p49xjvv"
     ],
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "br": [
+      128
+    ]
   },
   {
     "id": "iftiin-fm",
@@ -1522,7 +1526,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/1v7yr8499yzuv"
     ],
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-chifa",
+    "name": "Radio Chifa",
+    "category": "devotional",
+    "streams": [
+      "https://tinyurl.com/Radio-Chifa"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "id": "mbingu-duniani-fm",
+    "name": "Mbingu Duniani FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/sx1rtiepnwitv"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "id": "aura-radio",
+    "name": "Aura Radio",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/708821/stream/774344"
+    ],
+    "added": "2026-12-18"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

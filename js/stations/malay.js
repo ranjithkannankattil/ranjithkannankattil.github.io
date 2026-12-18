@@ -404,7 +404,9 @@ window.STATIONS = [
       "https://radio.patani.cc/live"
     ],
     "added": "2026-12-14",
-    "offline": true
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";

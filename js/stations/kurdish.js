@@ -53,9 +53,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.radionomy.com/JamendoLounge"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "speda-radio",
@@ -77,8 +75,7 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "axa-rojava",
@@ -363,4 +360,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-17T07:16Z";
+window.STATIONS_CHECKED = "2026-12-18T06:32Z";
