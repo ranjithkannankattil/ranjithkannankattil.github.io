@@ -31,7 +31,7 @@
    "by": "UK National Health Service",
    "url": "https://www.jobs.nhs.uk/",
    "ok": true,
-   "notices": 31
+   "notices": 53
   },
   {
    "id": "jobbank",
@@ -40,6 +40,14 @@
    "url": "https://www.jobbank.gc.ca/",
    "ok": true,
    "notices": 72
+  },
+  {
+   "id": "seha",
+   "name": "SEHA",
+   "by": "Abu Dhabi Health Services (government)",
+   "url": "https://www.seha.ae/careers",
+   "ok": true,
+   "notices": 14
   }
  ],
  "jobs": [
@@ -48,8 +56,8 @@
    "source": "odepc",
    "url": "https://odepc.kerala.gov.in/job/free-recruitment-of-assistant-nurse-to-uae-homecare/2026-12-31%2000%3A00%3A00",
    "title": {
-    "en": "Assistant Nurse for UAE Homecare",
-    "ml": "UAE ഹോംകെയറിലേക്ക് അസിസ്റ്റന്റ് നഴ്സ്"
+    "en": "Assistant Nurses (Female) for UAE Homecare",
+    "ml": "യു.എ.ഇ.യിലേക്ക് അസിസ്റ്റന്റ് നഴ്സ് (വനിതകൾ - ഹോംകെയർ)"
    },
    "country": {
     "en": "UAE",
@@ -57,16 +65,16 @@
    },
    "employer": null,
    "who": {
-    "en": "Female only, age 20-40 years, B.Sc/GNM with MOH/DHA/SHA License as Assistant Nurse, dataflow or ongoing dataflow, 1 year experience in Hospital/Clinic/Homecare, able to communicate in English.",
-    "ml": "പെണ്ണുങ്ങൾ മാത്രം, പ്രായം 20-40 വയസ്സ്, B.Sc അല്ലെങ്കിൽ GNM ഒപ്പം MOH/DHA/SHA ലൈസൻസ്, ഡാറ്റാഫ്ലോ ഉള്ളവർ, 1 വർഷത്തെ പരിചയം, ഇംഗ്ലീഷ് സംസാരിക്കാൻ അറിയണം."
+    "en": "Female B.Sc Nursing or GNM candidates aged 20–40 with MOH, DHA, or SHA license as Assistant Nurse (or ongoing Dataflow). At least 1 year of experience in a hospital, clinic, or homecare and good English communication are required.",
+    "ml": "MOH, DHA അല്ലെങ്കിൽ SHA ലൈസൻസോ ഡാറ്റാഫ്ലോയോ ഉള്ള B.Sc Nursing അല്ലെങ്കിൽ GNM കഴിഞ്ഞ വനിതകൾക്ക് അപേക്ഷിക്കാം. 20 മുതൽ 40 വയസ്സ് വരെ പ്രായവും ഹോസ്പിറ്റൽ, ക്ലിനിക് അല്ലെങ്കിൽ ഹോംകെയറിൽ കുറഞ്ഞത് 1 വർഷത്തെ പ്രവൃത്തിപരിചയവും ഇംഗ്ലീഷ് പരിജ്ഞാനവും വേണം."
    },
    "pay": {
-    "en": "Salary: AED 4,000 to AED 4,500 per month with free accommodation and transportation.",
-    "ml": "ശമ്പളം: മാസം AED 4,000 മുതൽ AED 4,500 വരെ, സൗജന്യ താമസമും യാത്രയും ലഭിക്കും."
+    "en": "Monthly salary is AED 4,000 for GNM and AED 4,500 for B.Sc Nurses, plus rent-free accommodation, transportation, and medical insurance.",
+    "ml": "പ്രതിമാസം GNM നഴ്സുമാർക്ക് 4,000 ദിർഹവും B.Sc Nursing കഴിഞ്ഞവർക്ക് 4,500 ദിർഹവും ശമ്പളം ലഭിക്കും; ഒപ്പം സൗജന്യ താമസം, യാത്രാസൗകര്യം, മെഡിക്കൽ ഇൻഷുറൻസ് എന്നിവയും നൽകും."
    },
    "how": {
-    "en": "Send your CV, passport and all certificates to recruit@odepc.in with subject line \"Assistant Nurse to UAE\".",
-    "ml": "CV, പാസ്‌പോർട്ട്, സർട്ടിഫിക്കറ്റുകൾ എന്നിവ \"Assistant Nurse to UAE\" എന്ന് സബ്ജക്റ്റ് എഴുതി recruit@odepc.in എന്ന ഇമെയിലിലേക്ക് അയക്കുക."
+    "en": "Send your CV, passport, and all certificates to recruit@odepc.in with the subject line \"Assistant Nurse to UAE\" on or before 31 December 2026.",
+    "ml": "\"Assistant Nurse to UAE\" എന്ന സബ്ജക്റ്റോടെ നിങ്ങളുടെ CV, പാസ്‌പോർട്ട്, സർട്ടിഫിക്കറ്റുകൾ എന്നിവ 2026 ഡിസംബർ 31-നകം recruit@odepc.in എന്ന ഇമെയിലിലേക്ക് അയക്കുക."
    },
    "free": true,
    "fee": null,
@@ -74,8 +82,41 @@
    "closes": "2026-12-31",
    "posted": null,
    "kind": "nurse",
-   "hash": "f435057c0fe693e7",
+   "hash": "312ed65aa3b90648",
    "first_seen": "2026-12-17",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "1ea04e00100f",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6409",
+   "title": {
+    "en": "Senior Charge Midwife - (Madinat Zayed Hospital)",
+    "ml": "സീനിയർ ചാർജ് മിഡ്‌വൈഫ് - (മദീനത്ത് സായിദ് ഹോസ്പിറ്റൽ)"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "Al Dhafra, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Qualification :- Special Certificate:- Required: * NLT 6 years clinical experience in an appropriate & relevant healthcare settings post qualification and * NLT2 year in Senior Charge Nurse (S. C.N.) position, OR NLT 3 years in a Charge Nurse Position.",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-19",
+   "posted": "2026-12-16",
+   "kind": "nurse",
+   "flag": "check",
+   "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
   {
@@ -88,7 +129,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Imperial College Healthcare NHS Trust",
@@ -97,39 +138,6 @@
    "place": "St Marys Hospital Praed Street London",
    "pay": {
     "en": "£47,951 to £56,863 a year · Band 6",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-21",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "98667a74af67",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9470-26-00063",
-   "title": {
-    "en": "Integrated Midwife",
-    "ml": "ഇന്റഗ്രേറ്റഡ് മിഡ്വൈഫ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
-   },
-   "employer": {
-    "en": "Isle of Wight NHS Trust",
-    "ml": null
-   },
-   "place": "St Mary's Hospital Parkhurst Road Newport Isle of Wight",
-   "pay": {
-    "en": "£39,959 - £48,117 · Band 6",
     "ml": null
    },
    "who": null,
@@ -154,7 +162,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Imperial College Healthcare NHS Trust",
@@ -187,7 +195,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "South Warwickshire University NHS Foundation Trust",
@@ -220,7 +228,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Barnsley Hospital NHS Foundation Trust",
@@ -244,6 +252,102 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "1a643b8b1171",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00296",
+   "title": {
+    "en": "Health Care Assistant",
+    "ml": "ഹെൽത്ത് കെയർ അസിസ്റ്റന്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Betsi Cadwaladr University Health Board",
+    "ml": null
+   },
+   "place": "Ysbyty Glan Clwyd Sarn Lane Bodelwyddan",
+   "pay": null,
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": null,
+   "kind": "care",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "ba40d4d2af50",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/K9919-26-00040",
+   "title": {
+    "en": "Immunisation Nurse Specialist",
+    "ml": "ഇമ്മ്യൂണൈസേഷൻ സ്പെഷ്യലിസ്റ്റ് നഴ്സ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "UK Health Security Agency",
+    "ml": null
+   },
+   "place": "Homeworking Homeworking",
+   "pay": {
+    "en": "£49,387 to £56,515 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-24",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "ab71930edd60",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6455",
+   "title": {
+    "en": "Patient Care Navigator - GI",
+    "ml": "പേഷ്യന്റ് കെയർ നാവിഗേറ്റർ - GI"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Charge Nurse experience + 2 years experience as per DOH PQR with GI Experience Staff Nurse experience as per DOH PQR / + 4 years experience with GI Experience OR Being current SEHA Charge Nurse or Staff Nurse with no experience in Care Coordination but Completed SEHA specialty Training Program in li…",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-24",
+   "posted": "2026-12-18",
+   "kind": "nurse",
+   "flag": "check",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "36d8ef9badb9",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9349-26-00406",
@@ -253,7 +357,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Manchester University NHS Foundation Trust",
@@ -286,7 +390,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "East Kent Hospitals University NHS Foundation Trust",
@@ -319,7 +423,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Bedfordshire Hospitals NHS Foundation Trust",
@@ -343,6 +447,69 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "0a07d9cf2b9a",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9180-26-00115",
+   "title": {
+    "en": "Emergency Department Receptionist",
+    "ml": "എമർജൻസി ഡിപ്പാർട്ട്മെന്റ് റിസപ്ഷനിസ്റ്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Cambridge University Hospital NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Addenbrookes Hospital-Division C Hills Road Cambridge",
+   "pay": {
+    "en": "£25,760 to £27,476 a year · Band 3",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-28",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "bcc4a640d43c",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00298",
+   "title": {
+    "en": "Healthcare Support Worker",
+    "ml": "ഹെൽത്ത്‌കെയർ സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Betsi Cadwaladr University Health Board",
+    "ml": null
+   },
+   "place": "Holywell Community Hospital Halkyn Road Holywell",
+   "pay": null,
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-28",
+   "posted": null,
+   "kind": "care",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "d410df4c99f8",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9349-26-00409",
@@ -352,7 +519,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Manchester University NHS Foundation Trust",
@@ -385,7 +552,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Bedfordshire Hospitals NHS Foundation Trust",
@@ -418,7 +585,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Dorset County Hospital NHS Foundation Trust",
@@ -442,39 +609,6 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "1ca718fcd988",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9425-26-00025",
-   "title": {
-    "en": "Deputy Associate Director of Operations",
-    "ml": "ഡെപ്യൂട്ടി അസോസിയേറ്റ് ഡയറക്ടർ ഓഫ് ഓപ്പറേഷൻസ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
-   },
-   "employer": {
-    "en": "Sheffield Children’s NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Sheffield Children's NHS Foundation Trust Western Bank Sheffield",
-   "pay": {
-    "en": "£66,582 to £77,368 a year · Band 8b",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-29",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
    "id": "820c36552d6a",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9193-26-00109",
@@ -484,7 +618,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Royal Berkshire NHS Foundation Trust",
@@ -517,7 +651,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Northumbria Healthcare NHS Foundation Trust",
@@ -550,7 +684,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Sandwell and West Birmingham NHS Trust",
@@ -583,7 +717,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Liverpool University Hospitals NHS Foundation Trust",
@@ -607,24 +741,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "cee81b25ca31",
+   "id": "2d54c1d39a96",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9334-26-00110",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9373-26-00078",
    "title": {
-    "en": "Care Coordinator - Early Intervention in Psychosis",
-    "ml": "കെയർ കോർഡിനേറ്റർ - ഏർലി ഇന്റർവെൻഷൻ ഇൻ സൈക്കോസിസ്"
+    "en": "Specialist Practitioner Safeguarding Children",
+    "ml": "സ്പെഷ്യലിസ്റ്റ് പ്രാക്ടീഷണർ - സേഫ്ഗാർഡിംഗ് ചിൽഡ്രൻ"
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
-    "en": "South London and Maudsley NHS Foundation Trust",
+    "en": "Cheshire and Wirral Partnership NHS Foundation Trust",
     "ml": null
    },
-   "place": "LEO Community Team 190 Kennington Lane London",
+   "place": "Redesmere Building, Countess of Chester Health Park Safeguarding Team Parsons Lane Chester",
    "pay": {
-    "en": "£47,951 to £56,863 a year · Band 6",
+    "en": "£49,387 to £56,515 a year · Band 7",
     "ml": null
    },
    "who": null,
@@ -632,7 +766,7 @@
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2026-12-31",
+   "closes": "2026-12-30",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
@@ -640,35 +774,35 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "629fcfa43dae",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9334-26-00111",
+   "id": "328ad45791cb",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5760",
    "title": {
-    "en": "Community Mental Health Practitioner",
-    "ml": "കമ്മ്യൂണിറ്റി മെന്റൽ ഹെൽത്ത് പ്രാക്ടീഷണർ"
+    "en": "Staff Midwife (Corniche Hospital)",
+    "ml": "സ്റ്റാഫ് മിഡ്‌വൈഫ് (കോർണിഷ് ഹോസ്പിറ്റൽ)"
    },
    "country": {
-    "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "en": "UAE",
+    "ml": "യുഎഇ"
    },
    "employer": {
-    "en": "South London and Maudsley NHS Foundation Trust",
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
     "ml": null
    },
-   "place": "Churchdown Mental Health Centre 1A Churchdown Downham",
-   "pay": {
-    "en": "£45,953 to £54,254 a year · Band 6",
+   "place": "Abu Dhabi, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Qualification :- Special Certificate:-",
     "ml": null
    },
-   "who": null,
    "how": null,
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2026-12-31",
-   "posted": null,
+   "closes": "2026-12-30",
+   "posted": "2026-11-11",
    "kind": "nurse",
-   "flag": "sponsor",
+   "flag": "check",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -682,7 +816,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "South Warwickshire University NHS Foundation Trust",
@@ -715,7 +849,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Sheffield Teaching Hospitals NHS Foundation Trust",
@@ -739,6 +873,171 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "1c1ca52a8d5b",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9223-26-00081",
+   "title": {
+    "en": "Advanced Clinical Practitioner - Emergency",
+    "ml": "അഡ്വാൻസ്ഡ് ക്ലിനിക്കൽ പ്രാക്ടീഷണർ - എമർജൻസി"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "The Shrewsbury and Telford Hospital NHS Trust",
+    "ml": null
+   },
+   "place": "The Royal Shrewsbury Hospital Mytton Oak Road Shrewsbury",
+   "pay": {
+    "en": "£57,528 to £64,750 a year · Band 8a",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-01",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "8d50dba3cf3b",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00213",
+   "title": {
+    "en": "Senior Clerical Officer - Gastroenterology",
+    "ml": "സീനിയർ ക്ലറിക്കൽ ഓഫീസർ - ഗ്യാസ്ട്രോഎൻട്രോളജി"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Royal Hospital Mount Vernon St Liverpool",
+   "pay": {
+    "en": "£25,760 to £27,476 a year · Band 3",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-01",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "4d38d8dc0101",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9188-26-00073",
+   "title": {
+    "en": "Senior Sister/Nurse",
+    "ml": "സീനിയർ സിസ്റ്റർ / നഴ്സ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "University Hospital Southampton NHS Trust",
+    "ml": null
+   },
+   "place": "Princess Anne Hospital Coxford Road Southampton",
+   "pay": {
+    "en": "£49,387 to £56,515 per annum · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-01",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "8cb45d3fcd12",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9389-26-00009",
+   "title": {
+    "en": "Sister/Charge Nurse, Ward 22",
+    "ml": "സിസ്റ്റർ / ചാർജ് നഴ്സ്, വാർഡ് 22"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Bradford Teaching Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Bradford Royal Infirmary Duckworth lane BRADFORD",
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 6",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-01",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "6957785844b1",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9389-26-00010",
+   "title": {
+    "en": "Sister/Charge Nurse, Ward 22 - 12 months",
+    "ml": "സിസ്റ്റർ / ചാർജ് നഴ്സ്, വാർഡ് 22 - 12 മാസം"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Bradford Teaching Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Bradford Royal Infirmary Duckworth lane BRADFORD",
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 6",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-01",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "d7a50c3443d0",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9412-26-00051",
@@ -748,7 +1047,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Mid Cheshire Hospitals NHS Foundation Trust",
@@ -756,6 +1055,39 @@
    },
    "place": "Leighton Hospital Middlewich Road Crewe",
    "pay": null,
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "b0d135b704ae",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00297",
+   "title": {
+    "en": "Business Support Manager",
+    "ml": "ബിസിനസ് സപ്പോർട്ട് മാനേജർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Betsi Cadwaladr University Health Board",
+    "ml": null
+   },
+   "place": "Glan Clwyd Hospital Bodelwyddan",
+   "pay": {
+    "en": "£40,559 to £48,841 a year · Band 6",
+    "ml": null
+   },
    "who": null,
    "how": null,
    "free": null,
@@ -778,7 +1110,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Sandwell and West Birmingham NHS Trust",
@@ -802,23 +1134,158 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "76eb0983eead",
+   "id": "54277b131657",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9190-26-00114",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9380-26-00087",
    "title": {
-    "en": "LAS Specialty Registrar in Anaesthetics (ST3)",
-    "ml": "LAS സ്പെഷ്യാലിറ്റി രജിസ്ട്രാർ ഇൻ അനസ്തേഷ്യറ്റിക്സ് (ST3)"
+    "en": "Locum Consultant Psychiatrist- Foxglove Ward (In-patient)",
+    "ml": "ലോക്കം കൺസൾട്ടന്റ് സൈക്യാട്രിസ്റ്റ് - ഫോക്സ്ഗ്ലോവ് വാർഡ് (ഇൻ-പേഷ്യന്റ്)"
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
-    "en": "Sheffield Teaching Hospitals NHS Foundation Trust",
+    "en": "Kent and Medway Mental Health NHS Trust",
     "ml": null
    },
-   "place": "Sheffield Teaching Hospitals Glossop Raod Sheffield",
-   "pay": null,
+   "place": "Foxglove Ward St Martins Hospital Canterbury",
+   "pay": {
+    "en": "£113,565 to £150,569 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "a617c888afb1",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9798-26-00070",
+   "title": {
+    "en": "Mental Health Depot and Clozapine Nurse",
+    "ml": "മെന്റൽ ഹെൽത്ത് ഡിപ്പോ ആൻഡ് ക്ലോസപൈൻ നഴ്സ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Herefordshire and Worcestershire Health and Care NHS Trust",
+    "ml": null
+   },
+   "place": "Hillcrest Quinneys Lane, Redditch Redditch",
+   "pay": {
+    "en": "£32,073 to £39,043 a year · Band 5",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "23485a674ced",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00292",
+   "title": {
+    "en": "Registered Nurse",
+    "ml": "രജിസ്റ്റേർഡ് നഴ്സ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Betsi Cadwaladr University Health Board",
+    "ml": null
+   },
+   "place": "Ysbyty Glan Clwyd Rhuddlan Road Rhyl",
+   "pay": {
+    "en": "£32,557 to £39,631 a year · Band 5",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "47d89b52200e",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9208-26-00065",
+   "title": {
+    "en": "Rotational Midwife",
+    "ml": "റൊട്ടേഷണൽ മിഡ്‌വൈഫ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Northern Lincolnshire and Goole NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "SGH Scunthorpe General Hospital Scunthorpe",
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 6",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "f5e55fdac114",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9208-26-00063",
+   "title": {
+    "en": "Rotational Midwife",
+    "ml": "റൊട്ടേഷണൽ മിഡ്‌വൈഫ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Northern Lincolnshire and Goole NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "DPOW Diana Princess of Wales Hospital Grimsby",
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 6",
+    "ml": null
+   },
    "who": null,
    "how": null,
    "free": null,
@@ -841,7 +1308,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Bristol NHS Foundation Trust",
@@ -865,24 +1332,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "2ba2356d0781",
+   "id": "c467d59941e9",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9846-26-00075",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9196-26-00107",
    "title": {
-    "en": "Senior Therapy Assistant",
-    "ml": "സീനിയർ തെറാപ്പി അസിസ്റ്റന്റ്"
+    "en": "Senior Research Nurse - Asthma",
+    "ml": "സീനിയർ റിസർച്ച് നഴ്സ് - ആസ്ത്മ"
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
-    "en": "Kent Community Health NHS Foundation Trust",
+    "en": "Guy's and St Thomas' NHS Foundation Trust",
     "ml": null
    },
-   "place": "Westcliff House Folkestone",
+   "place": "Guys Hospital London",
    "pay": {
-    "en": "£28,392 to £31,157 a year · Band 4",
+    "en": "£58,133 to £65,261 a year · Band 7",
     "ml": null
    },
    "who": null,
@@ -898,23 +1365,92 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "e1d508fd7ce0",
+   "id": "20d07f709e60",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9190-26-00112",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/M0048-26-00052",
    "title": {
-    "en": "Advanced Clinical Fellow in Anaesthesia",
-    "ml": "അഡ്വാൻസ്ഡ് ക്ലിനിക്കൽ ഫെല്ലോ ഇൻ അനസ്തേഷ്യ"
+    "en": "Specialist Nurse Organ Donation",
+    "ml": "ഓർഗൻ ഡൊണേഷൻ സ്പെഷ്യലിസ്റ്റ് നഴ്സ്"
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
-    "en": "Sheffield Teaching Hospitals NHS Foundation Trust",
+    "en": "NHS Blood and Transplant",
     "ml": null
    },
-   "place": "Sheffield Teaching Hospitals NHS Trust Sheffield",
-   "pay": null,
+   "place": "NHSBT Royal Berkshire Foundation Trust Reading United Kingdom",
+   "pay": {
+    "en": "£49,387 to £56,515 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "271274b0eb20",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9229-26-00093",
+   "title": {
+    "en": "Specialty Doctor in Geriatric Medicine",
+    "ml": "സ്പെഷ്യാലിറ്റി ഡോക്ടർ - ജെറിയാട്രിക് മെഡിസിൻ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Wye Valley NHS Trust",
+    "ml": null
+   },
+   "place": "Hereford County Hospital Union Walk Hereford",
+   "pay": {
+    "en": "£63,696 to £102,689 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "7ed6971e5cfa",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9196-26-00109",
+   "title": {
+    "en": "Clinical Engineering Technologist - Royal Brompton Hospital",
+    "ml": "ക്ലിനിക്കൽ എൻജിനീയറിങ് ടെക്നോളജിസ്റ്റ് - റോയൽ ബ്രോംപ്ടൺ ഹോസ്പിറ്റൽ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Guy's and St Thomas' NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Royal Brompton and Harefield Hospitals Sydney Street London",
+   "pay": {
+    "en": "£47,951 to £56,863 a year · Band 6",
+    "ml": null
+   },
    "who": null,
    "how": null,
    "free": null,
@@ -928,29 +1464,95 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "cde800b1f0ed",
+   "id": "c75e6f81f74e",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/A5432-26-00000",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9190-26-00117",
    "title": {
-    "en": "Primary Care Nurse",
-    "ml": "പ്രൈമറി കെയർ നഴ്സ്"
+    "en": "Performance and Information Director",
+    "ml": "പെർഫോമൻസ് ആൻഡ് ഇൻഫർമേഷൻ ഡയറക്ടർ"
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
-    "en": "Salford Care Centres",
+    "en": "Sheffield Teaching Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Cornerstone Medical Practice 451 Liverpool Street Salford Manchester",
+   "place": "Northern General Sheffield",
    "pay": null,
    "who": null,
    "how": null,
    "free": null,
    "fee": null,
    "vacancies": null,
+   "closes": "2027-01-06",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "c49d4c47b66b",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9359-26-00065",
+   "title": {
+    "en": "Locum Consultant Clinical Oncologist - Neuro-oncology & UGI",
+    "ml": "ലോക്കം കൺസൾട്ടന്റ് ക്ലിനിക്കൽ ഓങ്കോളജിസ്റ്റ് - ന്യൂറോ-ഓങ്കോളജി & UGI"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Maidstone and Tunbridge Wells NHS Trust",
+    "ml": null
+   },
+   "place": "Maidstone Hospital Maidstone",
+   "pay": {
+    "en": "£113,565 to £150,569 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
    "closes": "2027-01-07",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "b7b250a1df87",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/K9919-26-00038",
+   "title": {
+    "en": "Lead Immunisation Nurse Specialist",
+    "ml": "ലീഡ് ഇമ്മ്യൂണൈസേഷൻ സ്പെഷ്യലിസ്റ്റ് നഴ്സ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "UK Health Security Agency",
+    "ml": null
+   },
+   "place": "Homeworking Homeworking",
+   "pay": {
+    "en": "£66,582 to £77,368 a year · Band 8b",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-08",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
@@ -967,7 +1569,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Medway NHS Foundation Trust",
@@ -991,24 +1593,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "e360b2b33212",
+   "id": "4da4a4d35387",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9070-26-00038",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9346-26-00171",
    "title": {
-    "en": "Lead Nurse Safeguarding",
-    "ml": "ലീഡ് നഴ്സ് സേഫ്ഗാർഡിങ്"
+    "en": "CAMHS Crisis Clinician",
+    "ml": "CAMHS ക്രൈസിസ് ക്ലിനീഷ്യൻ"
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
-    "en": "Powys Teaching Health Board",
+    "en": "Tees Esk and Wear Valleys NHS Foundation Trust",
     "ml": null
    },
-   "place": "This will be decided following the appointment of the successful applicant TBC",
+   "place": "Lanchester Road Hospital Lanchester Road Durham",
    "pay": {
-    "en": "£50,129 to £57,365 a year · Band 7",
+    "en": "£39,959 to £48,117 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -1024,29 +1626,260 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "2d14191eebce",
+   "id": "2c6bf1981a50",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/E0058-26-00029",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9001-26-00064",
    "title": {
-    "en": "Bank Registered Nurse- Outpatients",
-    "ml": "ബാങ്ക് രജിസ്റ്റർ നഴ്സ് - ഔട്ട്പേഷ്യന്റ്സ്"
+    "en": "Consultant in Surgical Gynaecological Oncology",
+    "ml": "സർജിക്കൽ ഗൈനക്കോളജിക്കൽ ഓങ്കോളജി കൺസൾട്ടന്റ്"
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
-    "en": "Spire Healthcare Ltd",
+    "en": "Cardiff and Vale University Health Board",
     "ml": null
    },
-   "place": "139 Bath Rd Worcester",
+   "place": "University Hospital of Wales Cardiff",
+   "pay": {
+    "en": "£114,099 to £166,585 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-10",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "f21d8d2592c3",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9196-26-00104",
+   "title": {
+    "en": "Graduate Paediatric Audiologist",
+    "ml": "ഗ്രാജ്വേറ്റ് പീഡിയാട്രിക് ഓഡിയോളജിസ്റ്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Guy's and St Thomas' NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "St Thomas Hospital Westminster Bridge Road London",
+   "pay": {
+    "en": "£38,488 to £46,852 a year · Band 5",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-10",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "998f97b10e64",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9180-26-00114",
+   "title": {
+    "en": "Deputy Supply Chain Manager",
+    "ml": "ഡെപ്യൂട്ടി സപ്ലൈ ചെയിൻ മാനേജർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Cambridge University Hospital NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Addenbrookes Hospital-Division Corporate Hills Road Cambridge",
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 6",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-12",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "0c0fba60a8d0",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/M0044-26-00036",
+   "title": {
+    "en": "Receptionist Meddygfa Teilo",
+    "ml": "റിസപ്ഷനിസ്റ്റ് - മെഡിഗ്ഫാ ടെയിലോ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "GP Practice in Wales",
+    "ml": null
+   },
+   "place": "Meddygfa Teilo Crescent Road LLANDEILO Dyfed",
    "pay": null,
    "who": null,
    "how": null,
    "free": null,
    "fee": null,
    "vacancies": null,
+   "closes": "2027-01-14",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "e8d1fd8e843b",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9357-26-00060",
+   "title": {
+    "en": "Consultant in Palliative Medicine",
+    "ml": "പാലിയേറ്റീവ് മെഡിസിൻ കൺസൾട്ടന്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "United Lincolnshire Hospitals NHS Trust",
+    "ml": null
+   },
+   "place": "Trustwide Greetwell Road Lincoln",
+   "pay": {
+    "en": "£113,565 to £150,569 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
    "closes": "2027-01-17",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "c8ef7872f005",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9290-26-00102",
+   "title": {
+    "en": "Lead Sonographer",
+    "ml": "ലീഡ് സോണോഗ്രാഫർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Imperial College Healthcare NHS Trust",
+    "ml": null
+   },
+   "place": "Queen Charlottes Hospital London",
+   "pay": {
+    "en": "£66,274 to £73,496 a year · Band 8a",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-17",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "df5ee2dd8f8e",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9331-26-00114",
+   "title": {
+    "en": "Consultant Medical Oncologist",
+    "ml": "കൺസൾട്ടന്റ് മെഡിക്കൽ ഓങ്കോളജിസ്റ്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "University Hospitals of Morecambe Bay NHS Trust",
+    "ml": null
+   },
+   "place": "Royal Lancaster Infirmary Ashton Road Lancaster",
+   "pay": {
+    "en": "£113,565 to £150,569 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-26",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "ee997b1e5ff6",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9835-DEN26-171",
+   "title": {
+    "en": "Dental Therapist",
+    "ml": "ഡെന്റൽ തെറാപ്പിസ്റ്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "North Cheshire and Mersey NHS Foundation Trust (BCH)",
+    "ml": null
+   },
+   "place": "Dental Department Integrated Care Centre New Radcliffe Street Oldham",
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 6",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-29",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
@@ -1063,7 +1896,7 @@
    },
    "country": {
     "en": "United Kingdom",
-    "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"
+    "ml": "യുകെ"
    },
    "employer": {
     "en": "Kent Community Health NHS Foundation Trust",
@@ -1347,6 +2180,39 @@
    "posted": "2026-11-18",
    "kind": "care",
    "flag": "lmia",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "5ede7c129a09",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4251",
+   "title": {
+    "en": "Health Care Assistant",
+    "ml": "ഹെൽത്ത് കെയർ അസിസ്റ്റന്റ്"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "Abu Dhabi, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Qualifications & Requirements Certified Nursing Aide / Caregiver (required) Diploma in Nursing (preferred) Valid BLS certification (mandatory) At least 1 year of healthcare experience (preferably long-term care) English fluency required; Arabic preferred",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": null,
+   "posted": "2026-06-24",
+   "kind": "care",
+   "flag": "check",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -3298,6 +4164,138 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "ea375a196031",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4463",
+   "title": {
+    "en": "Practical Midwife (Corniche Hospital)",
+    "ml": "പ്രാക്ടിക്കൽ മിഡ്‌വൈഫ് (കോർണിഷ് ഹോസ്പിറ്റൽ)"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "Abu Dhabi, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Qualification : Diploma or Associate Degree in Midwifery Required: NLT 1 year clinical experience after graduation in maternity hospital or appropriate setting *Candidates will be considered only for antenatal, postnatal and outpatient setting",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": null,
+   "posted": "2026-07-10",
+   "kind": "nurse",
+   "flag": "check",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "30ff538529fb",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5168",
+   "title": {
+    "en": "Practical Nurse",
+    "ml": "പ്രാക്ടിക്കൽ നഴ്സ്"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "Abu Dhabi, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Required : Diploma of nursing not less than 18 month’s course duration .",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": null,
+   "posted": "2026-08-31",
+   "kind": "nurse",
+   "flag": "check",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "cbc254829b76",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4462",
+   "title": {
+    "en": "Practical Nurse (Corniche Hospital)",
+    "ml": "പ്രാക്ടിക്കൽ നഴ്സ് (കോർണിഷ് ഹോസ്പിറ്റൽ)"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "Abu Dhabi, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Qualification : Diploma in Nursing / Associate Degree in Nursing Special Certificate:- Required: NLT 1 year clinical experience after graduation in appropriate setting",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": null,
+   "posted": "2026-07-10",
+   "kind": "nurse",
+   "flag": "check",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "82b183657cc6",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4269",
+   "title": {
+    "en": "Practical Nurse (Radiology)",
+    "ml": "പ്രാക്ടിക്കൽ നഴ്സ് (റേഡിയോളജി)"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "Abu Dhabi, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Qualification :- Special Certificate:- Required: NLT 1 year clinical experience after graduation in appropriate setting Desired: a. N.A.",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": null,
+   "posted": "2026-06-25",
+   "kind": "nurse",
+   "flag": "check",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "570cdfdac410",
    "source": "jobbank",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50787773",
@@ -3461,6 +4459,204 @@
    "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
+  },
+  {
+   "id": "ba6bf80eda01",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5323",
+   "title": {
+    "en": "Senior Infection Prevention and Control Nurse (Corniche Hospital)",
+    "ml": "സീനിയർ ഇൻഫെക്ഷൻ പ്രിവൻഷൻ ആൻഡ് കൺട്രോൾ നഴ്സ് (കോർണിഷ് ഹോസ്പിറ്റൽ)"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "Abu Dhabi, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Required: RN/RM with Bachelor’s degree in nursing or midwifery or equivalent Licensing: HAAD licence in Nursing or Midwifery Desired: Master’s Degree is preferred. Certified in Infection Control (CIC) (i.e. Board of Infection Control and Epidemiology or equivalent) and maintain certification status …",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": null,
+   "posted": "2026-09-14",
+   "kind": "nurse",
+   "flag": "check",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "7439d77e3929",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6201",
+   "title": {
+    "en": "Staff Nurse (IVF)",
+    "ml": "സ്റ്റാഫ് നഴ്സ് (IVF)"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "Abu Dhabi, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Qualification :- Special Certificate:- Required: a. NLT 2 years clinical experience post qualification in appropriate setting (Note: Experience requirement waived for graduates of UAE nursing colleges/universities after completion of internship). Desired: a. N.A.",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": null,
+   "posted": "2026-11-23",
+   "kind": "nurse",
+   "flag": "check",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "8dd63d5147a4",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6149",
+   "title": {
+    "en": "Staff Nurse (Radiology)",
+    "ml": "സ്റ്റാഫ് നഴ്സ് (റേഡിയോളജി)"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "Abu Dhabi, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Required: Bachelor's degree in nursing or equivalent qualification of NLT 3 years study duration in “Nursing” from accredited program, OR Associate degree Nurses from North America. (Binding), with evidence of passing the National exam (USA: NCLEX - RN) - Canada: Licensing Exam. *AND valid/current n…",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": null,
+   "posted": "2026-11-18",
+   "kind": "nurse",
+   "flag": "check",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "b24b0cc71aa0",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6107",
+   "title": {
+    "en": "Staff Nurse (STMC Rehab)",
+    "ml": "സ്റ്റാഫ് നഴ്സ് (STMC റീഹാബ്)"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "Al Ain, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Required: a. Bachelor degree in nursing or equivalent qualification of NLT 3 years study duration in “Nursing” from accredited program, OR b. Associate Degree Nurses from North America. (Binding), with evidence of passing the National exam (USA: NCLEX - RN) - Canada: Licensing Exam. *AND valid/curre…",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": null,
+   "posted": "2026-11-12",
+   "kind": "nurse",
+   "flag": "check",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "5a8e985b9a60",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5516",
+   "title": {
+    "en": "Staff Nurse - ICU (STMC)",
+    "ml": "സ്റ്റാഫ് നഴ്സ് - ICU (STMC)"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "Al Ain, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Qualification :- Special Certificate:- Required: a. NLT 2 years clinical experience post qualification in appropriate setting (Note: Experience requirement waived for graduates of UAE nursing colleges/universities after completion of internship). Desired: a. N.A.",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": null,
+   "posted": "2026-09-24",
+   "kind": "nurse",
+   "flag": "check",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "4972662f251b",
+   "source": "seha",
+   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3080",
+   "title": {
+    "en": "Staff Nurse - Operating Theatre",
+    "ml": "സ്റ്റാഫ് നഴ്സ് - ഓപ്പറേഷൻ തിയേറ്റർ"
+   },
+   "country": {
+    "en": "UAE",
+    "ml": "യുഎഇ"
+   },
+   "employer": {
+    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
+    "ml": null
+   },
+   "place": "Abu Dhabi, United Arab Emirates",
+   "pay": null,
+   "who": {
+    "en": "Bachelor Degree in Nursing; or Associate degree in Nursing from Canada or USA with minimum two (2) years course duration and Successful completion of the National exam: ✓ USA: NCLEX - RN ✓ Canada: Licensing Exam DOH License or Eligibility Minimum two (2) years clinical experience post qualification",
+    "ml": null
+   },
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": null,
+   "posted": "2026-09-25",
+   "kind": "nurse",
+   "flag": "check",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
   }
  ],
  "seen": {},
@@ -3507,6 +4703,50 @@
   "Senior Clinical Research Practitioner/Nurse/Midwife/AHP": "സീനിയർ ക്ലിനിക്കൽ റിസർച്ച് പ്രാക്ടീഷണർ/നഴ്സ്/മിഡ്വൈഫ്/AHP",
   "Senior Therapy Assistant": "സീനിയർ തെറാപ്പി അസിസ്റ്റന്റ്",
   "Team Leader (Safeguarding Team)": "ടീം ലീഡർ (സേഫ്ഗാർഡിങ് ടീം)",
-  "Trainee Advanced Clinical Practitioner": "ട്രെയിനി അഡ്വാൻസ്ഡ് ക്ലിനിക്കൽ പ്രാക്ടീഷണർ"
+  "Trainee Advanced Clinical Practitioner": "ട്രെയിനി അഡ്വാൻസ്ഡ് ക്ലിനിക്കൽ പ്രാക്ടീഷണർ",
+  "Advanced Clinical Practitioner - Emergency": "അഡ്വാൻസ്ഡ് ക്ലിനിക്കൽ പ്രാക്ടീഷണർ - എമർജൻസി",
+  "Business Support Manager": "ബിസിനസ് സപ്പോർട്ട് മാനേജർ",
+  "CAMHS Crisis Clinician": "CAMHS ക്രൈസിസ് ക്ലിനീഷ്യൻ",
+  "Clinical Engineering Technologist - Royal Brompton Hospital": "ക്ലിനിക്കൽ എൻജിനീയറിങ് ടെക്നോളജിസ്റ്റ് - റോയൽ ബ്രോംപ്ടൺ ഹോസ്പിറ്റൽ",
+  "Consultant Medical Oncologist": "കൺസൾട്ടന്റ് മെഡിക്കൽ ഓങ്കോളജിസ്റ്റ്",
+  "Consultant in Palliative Medicine": "പാലിയേറ്റീവ് മെഡിസിൻ കൺസൾട്ടന്റ്",
+  "Consultant in Surgical Gynaecological Oncology": "സർജിക്കൽ ഗൈനക്കോളജിക്കൽ ഓങ്കോളജി കൺസൾട്ടന്റ്",
+  "Dental Therapist": "ഡെന്റൽ തെറാപ്പിസ്റ്റ്",
+  "Deputy Supply Chain Manager": "ഡെപ്യൂട്ടി സപ്ലൈ ചെയിൻ മാനേജർ",
+  "Emergency Department Receptionist": "എമർജൻസി ഡിപ്പാർട്ട്മെന്റ് റിസപ്ഷനിസ്റ്റ്",
+  "Graduate Paediatric Audiologist": "ഗ്രാജ്വേറ്റ് പീഡിയാട്രിക് ഓഡിയോളജിസ്റ്റ്",
+  "Health Care Assistant": "ഹെൽത്ത് കെയർ അസിസ്റ്റന്റ്",
+  "Healthcare Support Worker": "ഹെൽത്ത്‌കെയർ സപ്പോർട്ട് വർക്കർ",
+  "Immunisation Nurse Specialist": "ഇമ്മ്യൂണൈസേഷൻ സ്പെഷ്യലിസ്റ്റ് നഴ്സ്",
+  "Lead Immunisation Nurse Specialist": "ലീഡ് ഇമ്മ്യൂണൈസേഷൻ സ്പെഷ്യലിസ്റ്റ് നഴ്സ്",
+  "Lead Sonographer": "ലീഡ് സോണോഗ്രാഫർ",
+  "Locum Consultant Clinical Oncologist - Neuro-oncology & UGI": "ലോക്കം കൺസൾട്ടന്റ് ക്ലിനിക്കൽ ഓങ്കോളജിസ്റ്റ് - ന്യൂറോ-ഓങ്കോളജി & UGI",
+  "Locum Consultant Psychiatrist- Foxglove Ward (In-patient)": "ലോക്കം കൺസൾട്ടന്റ് സൈക്യാട്രിസ്റ്റ് - ഫോക്സ്ഗ്ലോവ് വാർഡ് (ഇൻ-പേഷ്യന്റ്)",
+  "Mental Health Depot and Clozapine Nurse": "മെന്റൽ ഹെൽത്ത് ഡിപ്പോ ആൻഡ് ക്ലോസപൈൻ നഴ്സ്",
+  "Patient Care Navigator - GI": "പേഷ്യന്റ് കെയർ നാവിഗേറ്റർ - GI",
+  "Performance and Information Director": "പെർഫോമൻസ് ആൻഡ് ഇൻഫർമേഷൻ ഡയറക്ടർ",
+  "Practical Midwife (Corniche Hospital)": "പ്രാക്ടിക്കൽ മിഡ്‌വൈഫ് (കോർണിഷ് ഹോസ്പിറ്റൽ)",
+  "Practical Nurse": "പ്രാക്ടിക്കൽ നഴ്സ്",
+  "Practical Nurse (Corniche Hospital)": "പ്രാക്ടിക്കൽ നഴ്സ് (കോർണിഷ് ഹോസ്പിറ്റൽ)",
+  "Practical Nurse (Radiology)": "പ്രാക്ടിക്കൽ നഴ്സ് (റേഡിയോളജി)",
+  "Receptionist Meddygfa Teilo": "റിസപ്ഷനിസ്റ്റ് - മെഡിഗ്ഫാ ടെയിലോ",
+  "Registered Nurse": "രജിസ്റ്റേർഡ് നഴ്സ്",
+  "Rotational Midwife": "റൊട്ടേഷണൽ മിഡ്‌വൈഫ്",
+  "Senior Charge Midwife - (Madinat Zayed Hospital)": "സീനിയർ ചാർജ് മിഡ്‌വൈഫ് - (മദീനത്ത് സായിദ് ഹോസ്പിറ്റൽ)",
+  "Senior Clerical Officer - Gastroenterology": "സീനിയർ ക്ലറിക്കൽ ഓഫീസർ - ഗ്യാസ്ട്രോഎൻട്രോളജി",
+  "Senior Infection Prevention and Control Nurse (Corniche Hospital)": "സീനിയർ ഇൻഫെക്ഷൻ പ്രിവൻഷൻ ആൻഡ് കൺട്രോൾ നഴ്സ് (കോർണിഷ് ഹോസ്പിറ്റൽ)",
+  "Senior Research Nurse - Asthma": "സീനിയർ റിസർച്ച് നഴ്സ് - ആസ്ത്മ",
+  "Senior Sister/Nurse": "സീനിയർ സിസ്റ്റർ / നഴ്സ്",
+  "Sister/Charge Nurse, Ward 22": "സിസ്റ്റർ / ചാർജ് നഴ്സ്, വാർഡ് 22",
+  "Sister/Charge Nurse, Ward 22 - 12 months": "സിസ്റ്റർ / ചാർജ് നഴ്സ്, വാർഡ് 22 - 12 മാസം",
+  "Specialist Nurse Organ Donation": "ഓർഗൻ ഡൊണേഷൻ സ്പെഷ്യലിസ്റ്റ് നഴ്സ്",
+  "Specialist Practitioner Safeguarding Children": "സ്പെഷ്യലിസ്റ്റ് പ്രാക്ടീഷണർ - സേഫ്ഗാർഡിംഗ് ചിൽഡ്രൻ",
+  "Specialty Doctor in Geriatric Medicine": "സ്പെഷ്യാലിറ്റി ഡോക്ടർ - ജെറിയാട്രിക് മെഡിസിൻ",
+  "Staff Midwife (Corniche Hospital)": "സ്റ്റാഫ് മിഡ്‌വൈഫ് (കോർണിഷ് ഹോസ്പിറ്റൽ)",
+  "Staff Nurse (IVF)": "സ്റ്റാഫ് നഴ്സ് (IVF)",
+  "Staff Nurse (Radiology)": "സ്റ്റാഫ് നഴ്സ് (റേഡിയോളജി)",
+  "Staff Nurse (STMC Rehab)": "സ്റ്റാഫ് നഴ്സ് (STMC റീഹാബ്)",
+  "Staff Nurse - ICU (STMC)": "സ്റ്റാഫ് നഴ്സ് - ICU (STMC)",
+  "Staff Nurse - Operating Theatre": "സ്റ്റാഫ് നഴ്സ് - ഓപ്പറേഷൻ തിയേറ്റർ"
  }
 }
