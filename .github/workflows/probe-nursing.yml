@@ -7,16 +7,26 @@ jobs:
     steps:
       - run: |
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
-          curl -sSL -m 60 -A "$UA" -o nz.html 'https://jobs.tewhatuora.govt.nz/jobtools/jncustomsearch.searchResults?in_organid=19739&in_jobDate=All&in_summary=S&in_searchBox=nurse'
-          echo "== NZ links"; grep -oiE 'href="[^"]*"[^>]*>[^<]{4,90}' nz.html | grep -iE "nurs|jnCounter|viewFullSingle|searchResults" | head -25
-          grep -oiE '[0-9]+ (jobs|results|vacancies)[^<]{0,40}|in_others=[0-9]+|in_pageNo[^&"]*' nz.html | sort -u | head
-          u=$(grep -oE 'href="[^"]*(jnCounter|viewFullSingle)[^"]*"' nz.html | head -1 | sed 's/href="//;s/"$//;s/&amp;/\&/g'); case "$u" in http*) ;; *) u="https://jobs.tewhatuora.govt.nz$u";; esac
-          echo "== NZ job $u"; curl -sSL -m 60 -A "$UA" "$u" | python3 -c "
+          B='https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest'
+          echo "== SEHA nurse titles"
+          curl -sS -m 60 -A "$UA" "$B/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1,keyword=nurse,limit=50,sortBy=POSTING_DATES_DESC" | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)['items'][0]
+          print('TOTAL',d['TotalJobsCount'])
+          for r in d['requisitionList']: print('REQ',r['Id'],r['PostedDate'],r['PostingEndDate'],r['Title'],'|',r['PrimaryLocation'])"
+          echo "== SEHA detail"
+          curl -sS -m 60 -A "$UA" "$B/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%226455%22,siteNumber=CX_1" | python3 -c "
+          import json,sys,re
+          d=json.load(sys.stdin)['items'][0]
+          for k,v in d.items():
+              if isinstance(v,str) and v: print('K',k,'::',re.sub(r'<[^>]+>|\s+',' ',v)[:300])"
+          echo "== NZ feeds"
+          for u in 'https://jobs.tewhatuora.govt.nz/jobtools/jncustomsearch.rss?in_organid=19739' 'https://jobs.tewhatuora.govt.nz/jobtools/jncustomsearch.searchResults?in_organid=19739&in_searchBox=nurse&in_format=json' 'https://jobs.tewhatuora.govt.nz/jobtools/jn_rss_feed?in_organid=19739'; do
+            echo "-- $u"; curl -sSL -m 40 -A "$UA" "$u" -w '\nHTTP %{http_code} %{content_type}\n' | head -c 800; echo; done
+          echo "== HSE staff nurse advert"
+          curl -sSL -m 60 -A "$UA" -o h.html 'https://about.hse.ie/jobs/job-search/?keywords=staff+nurse'
+          u=$(grep -oE 'href="/jobs/job-search/staff-nurse[^"]+"' h.html | head -2 | tail -1 | sed 's/href="//;s/"$//')
+          echo "URL $u"; curl -sSL -m 60 -A "$UA" "https://about.hse.ie$u" | python3 -c "
           import sys,re,html
-          t=sys.stdin.read(); s=re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',t); s=html.unescape(re.sub(r'<[^>]+>','\n',s))
-          ls=[re.sub(r'\s+',' ',x).strip() for x in s.split('\n')]; print('\n'.join(l for l in ls if len(l)>2)[:2500])"
-          echo "== SEHA API"
-          curl -sS -m 60 -A "$UA" 'https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1,keyword=nurse,limit=5,sortBy=POSTING_DATES_DESC' -w '\nHTTP %{http_code}\n' | head -c 4000; echo
-          echo "== SEHA one job"
-          id=$(curl -sS -m 60 -A "$UA" 'https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1,keyword=nurse,limit=1' | grep -oE '"Id":"?[0-9]+' | head -1 | grep -oE '[0-9]+$')
-          curl -sS -m 60 -A "$UA" "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22$id%22,siteNumber=CX_1" | head -c 3500; echo
+          t=sys.stdin.read(); s=html.unescape(re.sub(r'<[^>]+>',' ',re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',t)))
+          for m in re.finditer(r'[^.]{0,160}(EEA|EU|work permit|visa|overseas|international|NMBI|closing date)[^.]{0,200}',s,re.I): print('SIG',re.sub(r'\s+',' ',m.group(0))[:330])" | head -15
