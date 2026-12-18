@@ -31,21 +31,13 @@
    "by": "UK National Health Service",
    "url": "https://www.jobs.nhs.uk/",
    "ok": true,
-   "notices": 50
+   "notices": 57
   },
   {
    "id": "jobbank",
    "name": "Job Bank",
    "by": "Government of Canada",
    "url": "https://www.jobbank.gc.ca/",
-   "ok": true,
-   "notices": 72
-  },
-  {
-   "id": "seha",
-   "name": "SEHA",
-   "by": "Abu Dhabi Health Services (government)",
-   "url": "https://www.seha.ae/careers",
    "ok": true,
    "notices": 14
   }
@@ -87,168 +79,6 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "9eccef07e6c7",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50652807",
-   "title": {
-    "en": "Registered nurse (R.N.)",
-    "ml": "രജിസ്റ്റർ നഴ്സ് (R.N.)"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Carevo Home Healthcare",
-    "ml": null
-   },
-   "place": "Whitby, ON",
-   "pay": {
-    "en": "$44.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-18",
-   "posted": "2026-11-03",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "cd69e82151ac",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50542252",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Carolyn Perea",
-    "ml": null
-   },
-   "place": "Hamilton, ON",
-   "pay": {
-    "en": "$22.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-19",
-   "posted": "2026-10-20",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "3a72d02c82e4",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50414793",
-   "title": {
-    "en": "Registered nurse (R.N.)",
-    "ml": "രജിസ്റ്റർ നഴ്സ് (R.N.)"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Valleyview Residence",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$45.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-19",
-   "posted": "2026-10-03",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "1ea04e00100f",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6409",
-   "title": {
-    "en": "Senior Charge Midwife - (Madinat Zayed Hospital)",
-    "ml": "സീനിയർ ചാർജ് മിഡ്‌വൈഫ് - (മദീനത്ത് സായിദ് ഹോസ്പിറ്റൽ)"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Al Dhafra, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Qualification :- Special Certificate:- Required: * NLT 6 years clinical experience in an appropriate & relevant healthcare settings post qualification and * NLT2 year in Senior Charge Nurse (S. C.N.) position, OR NLT 3 years in a Charge Nurse Position.",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-19",
-   "posted": "2026-12-16",
-   "kind": "nurse",
-   "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "21a910c20cae",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/M9043-26-00028",
-   "title": {
-    "en": "Health Courier Services Store Keeper/Driver",
-    "ml": "ഹെൽത്ത് കൊറിയർ സർവീസസ് സ്റ്റോർ കീപ്പർ/ഡ്രൈവർ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "NHS Wales Shared Services Partnership",
-    "ml": null
-   },
-   "place": "Singleton Hospital Sketty Lane, Sketty, Swansea Swansea",
-   "pay": null,
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-20",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
    "id": "11c54e2c0a1d",
    "source": "jobbank",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878218",
@@ -278,6 +108,40 @@
    "posted": "2026-12-07",
    "kind": "care",
    "flag": "lmia",
+   "abroad": true,
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "b0b8b8576874",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9040-26-00107",
+   "title": {
+    "en": "Community Childrens Health Care Support Worker",
+    "ml": "കമ്മ്യൂണിറ്റി ചിൽഡ്രൻസ് ഹെൽത്ത് കെയർ സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Aneurin Bevan University Health Board",
+    "ml": null
+   },
+   "place": "Risca Health Centre Cromwell Road Risca",
+   "pay": {
+    "en": "£26,813 to £27,890 a year · Band 3",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-21",
+   "posted": null,
+   "kind": "care",
+   "flag": "sponsor",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -348,138 +212,6 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "928edeac3617",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50301387",
-   "title": {
-    "en": "Nurse aide",
-    "ml": "നഴ്സ് എയ്ഡ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "WELLNESS HOME HEALTHCARE SERVICES",
-    "ml": null
-   },
-   "place": "Edmonton, AB",
-   "pay": {
-    "en": "$22.60 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-21",
-   "posted": "2026-09-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "5377550885bd",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50425037",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "JESSICA KOKIN",
-    "ml": null
-   },
-   "place": "Cote-Saint-Luc, QC",
-   "pay": {
-    "en": "$19.27 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-21",
-   "posted": "2026-10-05",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "d9ad9952d300",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50243763",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Yutong Dong",
-    "ml": null
-   },
-   "place": "Niagara Falls, ON",
-   "pay": {
-    "en": "$22.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-21",
-   "posted": "2026-09-08",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "5980f007bc86",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50216423",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "QINGYU MA",
-    "ml": null
-   },
-   "place": "St. Catharines, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-21",
-   "posted": "2026-09-03",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
    "id": "af7863ef1489",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9203-26-00056",
@@ -546,270 +278,6 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "04b3a6fe2245",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9317-26-00081",
-   "title": {
-    "en": "Consultant Neurophysiologist",
-    "ml": "കൺസൾട്ടന്റ് ന്യൂറോഫിസിയോളജിസ്റ്റ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "The Newcastle upon Tyne Hospitals NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Royal Victoria Infirmary Newcastle upon Tyne",
-   "pay": {
-    "en": "£113,565 to £150,569 a year",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-22",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "d28fe754fe7f",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50794834",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "PUGUON NANNY PAYROLL ACCT",
-    "ml": null
-   },
-   "place": "Mississauga, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-22",
-   "posted": "2026-11-24",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "a67d7e5dd563",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50722988",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Baumann Residence",
-    "ml": null
-   },
-   "place": "Westerose, AB",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-22",
-   "posted": "2026-11-13",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "a124d2f03b1c",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348995",
-   "title": {
-    "en": "Licensed practical nurse (L.P.N.)",
-    "ml": "ലൈസൻഡ് പ്രാക്ടിക്കൽ നഴ്സ് (L.P.N.)"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "PWL WAINWRIGHT",
-    "ml": null
-   },
-   "place": "Wainwright, AB",
-   "pay": {
-    "en": "$37.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-22",
-   "posted": "2026-09-23",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "f8a661ccfd25",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50460326",
-   "title": {
-    "en": "Nurse aide",
-    "ml": "നഴ്സ് എയ്ഡ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Ascent Home Care",
-    "ml": null
-   },
-   "place": "Calgary, AB",
-   "pay": {
-    "en": "$65,000.83 a year (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-22",
-   "posted": "2026-10-09",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "c0db0bb36dbf",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50202642",
-   "title": {
-    "en": "Nurse aide",
-    "ml": "നഴ്സ് എയ്ഡ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Canadian Western Home Care",
-    "ml": null
-   },
-   "place": "Victoria, BC",
-   "pay": {
-    "en": "$28.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-22",
-   "posted": "2026-09-01",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "6cea695f288e",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50796563",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Wendy Wong, Gloria Hau",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-22",
-   "posted": "2026-11-24",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "92b856d53c12",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50584616",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Hatts Off Inc",
-    "ml": null
-   },
-   "place": "Kitchener, ON",
-   "pay": {
-    "en": "$24.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-22",
-   "posted": "2026-10-26",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
    "id": "f450ca31611b",
    "source": "jobbank",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50455096",
@@ -839,204 +307,7 @@
    "posted": "2026-10-08",
    "kind": "care",
    "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "d9a09da60771",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50360635",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Elena Morderer and Vitali Morderer",
-    "ml": null
-   },
-   "place": "Maple, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-22",
-   "posted": "2026-09-24",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "c47152a15ad2",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50515655",
-   "title": {
-    "en": "Personal support worker – nursing care",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - നഴ്സിങ് കെയർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Mariann Nursing Home and Residence",
-    "ml": null
-   },
-   "place": "Richmond Hill, ON",
-   "pay": {
-    "en": "$24.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-22",
-   "posted": "2026-10-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "4b1c02830b7e",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50852351",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Xiao Yue Shan",
-    "ml": null
-   },
-   "place": "Vancouver, BC",
-   "pay": {
-    "en": "$21.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-23",
-   "posted": "2026-12-02",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "ab3f32715e1b",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50769598",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "CHERYL KWAN",
-    "ml": null
-   },
-   "place": "Markham, ON",
-   "pay": {
-    "en": "$21.25 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-23",
-   "posted": "2026-11-20",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "1851339c7f44",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50740223",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "JENNIFER ZUBIETO",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-23",
-   "posted": "2026-11-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "b90215a77ae2",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50757088",
-   "title": {
-    "en": "Family caregiver",
-    "ml": "ഫാമിലി കെയർഗിവർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "AdCh - Private Household",
-    "ml": null
-   },
-   "place": "York, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-23",
-   "posted": "2026-11-18",
-   "kind": "care",
-   "flag": "lmia",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -1070,39 +341,7 @@
    "posted": "2026-11-11",
    "kind": "care",
    "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "a1536f6a3072",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50854242",
-   "title": {
-    "en": "Home-care worker",
-    "ml": "ഹോം കെയർ വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "SUKHJINDER SINGH SIDHU",
-    "ml": null
-   },
-   "place": "Surrey, BC",
-   "pay": {
-    "en": "$25.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-23",
-   "posted": "2026-12-02",
-   "kind": "nurse",
-   "flag": "lmia",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -1136,6 +375,7 @@
    "posted": "2026-09-08",
    "kind": "care",
    "flag": "lmia",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -1169,72 +409,7 @@
    "posted": "2026-10-09",
    "kind": "care",
    "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "72edbd54bf45",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50423798",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "BALDOZA HOUSEHOLD",
-    "ml": null
-   },
-   "place": "Saskatoon, SK",
-   "pay": {
-    "en": "$20.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-23",
-   "posted": "2026-10-04",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "3e9ed896467e",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50267308",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Augustine Savariyan",
-    "ml": null
-   },
-   "place": "Etobicoke, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-23",
-   "posted": "2026-09-11",
-   "kind": "care",
-   "flag": "lmia",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -1268,69 +443,7 @@
    "posted": "2026-08-25",
    "kind": "nurse",
    "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "ba40d4d2af50",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/K9919-26-00040",
-   "title": {
-    "en": "Immunisation Nurse Specialist",
-    "ml": "ഇമ്മ്യൂണൈസേഷൻ സ്പെഷ്യലിസ്റ്റ് നഴ്സ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "UK Health Security Agency",
-    "ml": null
-   },
-   "place": "Homeworking Homeworking",
-   "pay": {
-    "en": "£49,387 to £56,515 a year · Band 7",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-24",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "a5b80282d4f0",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9364-26-00028",
-   "title": {
-    "en": "LAS Trust Grade ST Level Psychiatry",
-    "ml": "LAS ട്രസ്റ്റ് ഗ്രേഡ് ST ലെവൽ സൈക്യാട്രി"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Essex Partnership University NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Trustwide Chelmsford/Colchester/Brentwood",
-   "pay": null,
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-24",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -1364,96 +477,28 @@
    "posted": "2026-08-26",
    "kind": "care",
    "flag": "lmia",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
   {
-   "id": "ab71930edd60",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6455",
-   "title": {
-    "en": "Patient Care Navigator - GI",
-    "ml": "പേഷ്യന്റ് കെയർ നാവിഗേറ്റർ - GI"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Charge Nurse experience + 2 years experience as per DOH PQR with GI Experience Staff Nurse experience as per DOH PQR / + 4 years experience with GI Experience OR Being current SEHA Charge Nurse or Staff Nurse with no experience in Care Coordination but Completed SEHA specialty Training Program in li…",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-24",
-   "posted": "2026-12-18",
-   "kind": "nurse",
-   "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "65051e2d692d",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50332227",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "JASPREET SINGH DHERARI",
-    "ml": null
-   },
-   "place": "Abbotsford, BC",
-   "pay": {
-    "en": "$25.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-24",
-   "posted": "2026-09-21",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "5b18413b9760",
+   "id": "442994c5ad7a",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9357-26-00059",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9349-26-00412",
    "title": {
-    "en": "Clinical Health Care Support Worker - Boston Breast Unit Band 3",
-    "ml": "ക്ലിനിക്കൽ ഹെൽത്ത് കെയർ സപ്പോർട്ട് വർക്കർ - ബോസ്റ്റൺ ബ്രെസ്റ്റ് യൂണിറ്റ് Band 3"
+    "en": "Senior LED in Cardiac Intervention and Patent Foramen Ovale Closure",
+    "ml": "സീനിയർ LED ഇൻ കാർഡിയാക് ഇന്റർവെൻഷൻ ആൻഡ് പേറ്റന്റ് ഫൊറാമെൻ ഒവേൽ ക്ലോഷർ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "United Lincolnshire Hospitals NHS Trust",
+    "en": "Manchester University NHS Foundation Trust",
     "ml": null
    },
-   "place": "Pilgrim Hospital Sibsey Road Boston",
-   "pay": {
-    "en": "£25,760 to £27,476 a year · Band 3",
-    "ml": null
-   },
+   "place": "Manchester Royal Infirmary Oxford Road Manchester",
+   "pay": null,
    "who": null,
    "how": null,
    "free": null,
@@ -1461,107 +506,8 @@
    "vacancies": null,
    "closes": "2026-12-25",
    "posted": null,
-   "kind": "care",
+   "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "da07b0243aa8",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50636257",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "ANITA SAPRA",
-    "ml": null
-   },
-   "place": "Markham, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-25",
-   "posted": "2026-11-02",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "177131a7d89d",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50857397",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Private Household",
-    "ml": null
-   },
-   "place": "Calgary, AB",
-   "pay": {
-    "en": "$21.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-26",
-   "posted": "2026-12-03",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "1403f373596c",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50857398",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Perez Family",
-    "ml": null
-   },
-   "place": "Calgary, AB",
-   "pay": {
-    "en": "$21.91 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-26",
-   "posted": "2026-12-03",
-   "kind": "care",
-   "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -1595,105 +541,37 @@
    "posted": "2026-10-06",
    "kind": "care",
    "flag": "lmia",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
   {
-   "id": "521a8a0f4239",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50403699",
+   "id": "a9dc91ee47ee",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00302",
    "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+    "en": "Domestic Assistant - Glan Clwyd Hospital",
+    "ml": "ഡൊമസ്റ്റിക് അസിസ്റ്റന്റ് - ഗ്ലാൻ ക്ലൂയിഡ് ഹോസ്പിറ്റൽ"
    },
    "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
+    "en": "United Kingdom",
+    "ml": "യുകെ"
    },
    "employer": {
-    "en": "Tania Sala",
+    "en": "Betsi Cadwaladr University Health Board",
     "ml": null
    },
-   "place": "Mississauga, ON",
-   "pay": {
-    "en": "$19.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-26",
-   "posted": "2026-10-01",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "b8870608dcfa",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50587171",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "YK Family Managed Services",
-    "ml": null
-   },
-   "place": "Medicine Hat, AB",
-   "pay": {
-    "en": "$20.00 an hour (CAD)",
-    "ml": null
-   },
+   "place": "Glan Clwyd Hospital Sarn Lane Bodelwyddan",
+   "pay": null,
    "who": null,
    "how": null,
    "free": null,
    "fee": null,
    "vacancies": null,
    "closes": "2026-12-27",
-   "posted": "2026-10-26",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "10ce32cbc713",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50462815",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "ROBYN STEINER",
-    "ml": null
-   },
-   "place": "Thornhill, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-27",
-   "posted": "2026-10-09",
-   "kind": "care",
-   "flag": "lmia",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -1727,39 +605,6 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "7a228b3d72ae",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50877061",
-   "title": {
-    "en": "Child caregiver - private home",
-    "ml": "ചൈൽഡ് കെയർഗിവർ - പ്രൈവറ്റ് ഹോം"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Private Household Nanny - Clanton Park",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$21.25 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-28",
-   "posted": "2026-12-07",
-   "kind": "care",
-   "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -1860,72 +705,6 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "b31020ed6e02",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50552010",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Giovanni Scalia",
-    "ml": null
-   },
-   "place": "Saint-Laurent, QC",
-   "pay": {
-    "en": "$19.27 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-28",
-   "posted": "2026-10-21",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "b514a009820c",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50544263",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Constantopoulos Private Household",
-    "ml": null
-   },
-   "place": "Richmond Hill, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-28",
-   "posted": "2026-10-20",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
    "id": "63a4179f99aa",
    "source": "jobbank",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50722105",
@@ -1955,6 +734,7 @@
    "posted": "2026-11-13",
    "kind": "care",
    "flag": "lmia",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -2054,28 +834,29 @@
    "posted": "2026-09-11",
    "kind": "care",
    "flag": "lmia",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
   {
-   "id": "ea31dae62ff6",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50467271",
+   "id": "0e5da7440cc3",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9349-26-00414",
    "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+    "en": "Operating Department Practitioner",
+    "ml": "ഓപ്പറേറ്റിംഗ് ഡിപ്പാർട്ട്മെന്റ് പ്രാക്ടീഷണർ"
    },
    "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
+    "en": "United Kingdom",
+    "ml": "യുകെ"
    },
    "employer": {
-    "en": "Gamini Divadalage",
+    "en": "Manchester University NHS Foundation Trust",
     "ml": null
    },
-   "place": "Ennismore, ON",
+   "place": "Manchester Royal Infirmary Oxford Road Manchester",
    "pay": {
-    "en": "$23.70 an hour (CAD)",
+    "en": "£32,073 to £39,043 a year · Band 5",
     "ml": null
    },
    "who": null,
@@ -2084,31 +865,31 @@
    "fee": null,
    "vacancies": null,
    "closes": "2026-12-28",
-   "posted": "2026-10-10",
-   "kind": "care",
-   "flag": "lmia",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
   {
-   "id": "9ba91fbe2a0d",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50343112",
+   "id": "b296713dc4e1",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9349-26-00415",
    "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+    "en": "Scrub Theatre Practitioner",
+    "ml": "സ്ക്രബ് തിയേറ്റർ പ്രാക്ടീഷണർ"
    },
    "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
+    "en": "United Kingdom",
+    "ml": "യുകെ"
    },
    "employer": {
-    "en": "Tracy Petruska",
+    "en": "Manchester University NHS Foundation Trust",
     "ml": null
    },
-   "place": "Calgary, AB",
+   "place": "Manchester Royal Infirmary Main Theatres Manchester",
    "pay": {
-    "en": "$22.00 an hour (CAD)",
+    "en": "£32,073 to £39,043 a year · Band 5",
     "ml": null
    },
    "who": null,
@@ -2117,31 +898,31 @@
    "fee": null,
    "vacancies": null,
    "closes": "2026-12-28",
-   "posted": "2026-09-22",
-   "kind": "care",
-   "flag": "lmia",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
   {
-   "id": "5bfdd7f5c39b",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50289840",
+   "id": "6a5e189b0aba",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9349-26-00417",
    "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
+    "en": "Theatre Recovery Practitioner",
+    "ml": "തിയേറ്റർ റിക്കവറി പ്രാക്ടീഷണർ"
    },
    "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
+    "en": "United Kingdom",
+    "ml": "യുകെ"
    },
    "employer": {
-    "en": "Charles Kon",
+    "en": "Manchester University NHS Foundation Trust",
     "ml": null
    },
-   "place": "Chilliwack, BC",
+   "place": "Manchester Royal Infirmary Oxford road Manchester",
    "pay": {
-    "en": "$24.50 an hour (CAD)",
+    "en": "£32,073 to £39,043 a year · Band 5",
     "ml": null
    },
    "who": null,
@@ -2150,75 +931,9 @@
    "fee": null,
    "vacancies": null,
    "closes": "2026-12-28",
-   "posted": "2026-09-15",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "6f4746269355",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50267298",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "MARK WONG",
-    "ml": null
-   },
-   "place": "Coquitlam, BC",
-   "pay": {
-    "en": "$25.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-28",
-   "posted": "2026-09-11",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "410bbbd5f811",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50282417",
-   "title": {
-    "en": "Personal support worker – nursing care",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - നഴ്സിങ് കെയർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "peopleCare Communities Inc.",
-    "ml": null
-   },
-   "place": "Cambridge, ON",
-   "pay": {
-    "en": "$27.62 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-28",
-   "posted": "2026-09-14",
-   "kind": "care",
-   "flag": "lmia",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -2256,72 +971,6 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "210dfcd84e0e",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/M9043-26-00029",
-   "title": {
-    "en": "Trainee Solicitor",
-    "ml": "ട്രെയിനി സോളിസിറ്റർ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "NHS Wales Shared Services Partnership",
-    "ml": null
-   },
-   "place": "Companies House Crown Way Cardiff",
-   "pay": {
-    "en": "£28,819 to £31,626 a year · Band 4",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-28",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "5aec856e518f",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50660897",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Judy Raftery",
-    "ml": null
-   },
-   "place": "Sherwood Park, AB",
-   "pay": {
-    "en": "$20.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-29",
-   "posted": "2026-11-04",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
    "id": "0bd73731f3c5",
    "source": "jobbank",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50740964",
@@ -2351,138 +1000,7 @@
    "posted": "2026-11-16",
    "kind": "care",
    "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "649aafc89630",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9180-26-00116",
-   "title": {
-    "en": "MRI Radiographer",
-    "ml": "MRI റേഡിയോഗ്രാഫർ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Cambridge University Hospital NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Addenbrookes Hospital-Division B Hills Road Cambridge",
-   "pay": {
-    "en": "£39,959 to £48,117 a year · Band 5",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-29",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "8ec7304f82b1",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50243254",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Hashem Moazzen-Ahmadi",
-    "ml": null
-   },
-   "place": "Burnaby, BC",
-   "pay": {
-    "en": "$24.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-29",
-   "posted": "2026-09-08",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "8ac7c954199f",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50224876",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Mandeep Gill",
-    "ml": null
-   },
-   "place": "Surrey, BC",
-   "pay": {
-    "en": "$25.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-29",
-   "posted": "2026-09-04",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "570cdfdac410",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50787773",
-   "title": {
-    "en": "Registered nurse (R.N.)",
-    "ml": "രജിസ്റ്റർ നഴ്സ് (R.N.)"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "The Gardens at Qualicum Beach",
-    "ml": null
-   },
-   "place": "Qualicum Beach, BC",
-   "pay": {
-    "en": "$41.42 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-29",
-   "posted": "2026-11-23",
-   "kind": "nurse",
-   "flag": "lmia",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -2520,39 +1038,6 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "f7495752d63f",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/M9043-26-00031",
-   "title": {
-    "en": "Clinical Negligence Paralegal",
-    "ml": "ക്ലിനിക്കൽ നെഗ്ലിജൻസ് പാരാലീഗൽ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "NHS Wales Shared Services Partnership",
-    "ml": null
-   },
-   "place": "4th Floor, Companies House Crown Way Cardiff",
-   "pay": {
-    "en": "£28,819 to £31,626 a year · Band 4",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
    "id": "00cbbccf7ad1",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9319-26-00098",
@@ -2582,336 +1067,6 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "137cfaf9eeb8",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50845135",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Norma Acala Duy",
-    "ml": null
-   },
-   "place": "Victoria, BC",
-   "pay": {
-    "en": "$25.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": "2026-12-01",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "c8b5d029c1ca",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50743864",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Elvira Alberelli Pecora",
-    "ml": null
-   },
-   "place": "Montréal-Nord, QC",
-   "pay": {
-    "en": "$19.27 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": "2026-11-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "c5ca656101ff",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50741948",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Reda's Private Household",
-    "ml": null
-   },
-   "place": "King City, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": "2026-11-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "55124dafd422",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50740555",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "JOHN GENNARO",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$24.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": "2026-11-16",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "0b997c3e1704",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50703262",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "ROSALINDA SIBUTANO",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$21.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": "2026-11-10",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "ddd96b095f80",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50596683",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Luz Dairo Alegado",
-    "ml": null
-   },
-   "place": "Vancouver, BC",
-   "pay": {
-    "en": "$21.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": "2026-10-27",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "008d973eed54",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50504341",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "HELEN CHU",
-    "ml": null
-   },
-   "place": "Markham, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": "2026-10-15",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "63dfea6f4c95",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50503641",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Crizelda Baccay",
-    "ml": null
-   },
-   "place": "Montréal, QC",
-   "pay": {
-    "en": "$19.27 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": "2026-10-15",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "41314b817629",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50317127",
-   "title": {
-    "en": "Licensed practical nurse (L.P.N.)",
-    "ml": "ലൈസൻഡ് പ്രാക്ടിക്കൽ നഴ്സ് (L.P.N.)"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Williams Lake Seniors Village",
-    "ml": null
-   },
-   "place": "Williams Lake, BC",
-   "pay": {
-    "en": "$28.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": "2026-09-18",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "bf44b80a24bd",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50865296",
-   "title": {
-    "en": "Live-in caregiver - persons with disabilities",
-    "ml": "ലൈവ്-ഇൻ കെയർഗിവർ - പേഴ്സൺസ് വിത്ത് ഡിസബിലിറ്റീസ്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Sophie Dubé",
-    "ml": null
-   },
-   "place": "Pierrefonds, QC",
-   "pay": {
-    "en": "$16.60 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": "2026-12-04",
-   "kind": "care",
-   "flag": "lmia",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -3011,61 +1166,29 @@
    "posted": "2026-10-01",
    "kind": "care",
    "flag": "lmia",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
   {
-   "id": "fd02c6b816b3",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50348650",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "LEA VILLARUEL ,  ALEXANDER VILLARUEL",
-    "ml": null
-   },
-   "place": "North York, ON",
-   "pay": {
-    "en": "$21.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": "2026-09-23",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "2d54c1d39a96",
+   "id": "c6701f6b2dbc",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9373-26-00078",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/K0005-26-00017",
    "title": {
-    "en": "Specialist Practitioner Safeguarding Children",
-    "ml": "സ്പെഷ്യലിസ്റ്റ് പ്രാക്ടീഷണർ - സേഫ്ഗാർഡിംഗ് ചിൽഡ്രൻ"
+    "en": "Advanced Critical Care Practitioner",
+    "ml": "അഡ്വാൻസ്ഡ് ക്രിട്ടിക്കൽ കെയർ പ്രാക്ടീഷണർ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Cheshire and Wirral Partnership NHS Foundation Trust",
+    "en": "States of Guernsey",
     "ml": null
    },
-   "place": "Redesmere Building, Countess of Chester Health Park Safeguarding Team Parsons Lane Chester",
+   "place": "Princess Elizabeth Hospital Le Vauquiedor ST. MARTIN GY4 6UU Guernsey",
    "pay": {
-    "en": "£49,387 to £56,515 a year · Band 7",
+    "en": "£73,340 to £87,888 a year · Band 8a",
     "ml": null
    },
    "who": null,
@@ -3073,43 +1196,10 @@
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2026-12-30",
+   "closes": "2026-12-31",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "328ad45791cb",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5760",
-   "title": {
-    "en": "Staff Midwife (Corniche Hospital)",
-    "ml": "സ്റ്റാഫ് മിഡ്‌വൈഫ് (കോർണിഷ് ഹോസ്പിറ്റൽ)"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Abu Dhabi, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Qualification :- Special Certificate:-",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-30",
-   "posted": "2026-11-11",
-   "kind": "nurse",
-   "flag": "check",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -3143,127 +1233,29 @@
    "posted": "2026-12-10",
    "kind": "care",
    "flag": "lmia",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
   {
-   "id": "8ba98cd4d5af",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50715602",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Cristina S Baruela",
-    "ml": null
-   },
-   "place": "Mississauga, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-31",
-   "posted": "2026-11-12",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "f939cde599ed",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50628466",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Gary Sidney Silverberg",
-    "ml": null
-   },
-   "place": "Richmond, BC",
-   "pay": {
-    "en": "$24.50 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-31",
-   "posted": "2026-11-01",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "648451b8532b",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50608607",
-   "title": {
-    "en": "Home support worker",
-    "ml": "ഹോം സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Jatinder S Rana",
-    "ml": null
-   },
-   "place": "Richmond, BC",
-   "pay": {
-    "en": "$24.75 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-31",
-   "posted": "2026-10-29",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "8d75a07d8b99",
+   "id": "adcde953a754",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9203-26-00054",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9384-26-00101",
    "title": {
-    "en": "Maternity Support Worker",
-    "ml": "മാറ്റേണിറ്റി സപ്പോർട്ട് വർക്കർ"
+    "en": "Junior Sister",
+    "ml": "ജൂനിയർ സിസ്റ്റർ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "South Warwickshire University NHS Foundation Trust",
+    "en": "Royal Surrey NHS Foundation Trust",
     "ml": null
    },
-   "place": "Bluebell Birth Centre Lakin Road Warwick",
+   "place": "Milford Hospital Godalming",
    "pay": {
-    "en": "£25,760 to £27,476 a year · Band 2",
+    "en": "£41,957 to £50,387 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -3273,7 +1265,7 @@
    "vacancies": null,
    "closes": "2026-12-31",
    "posted": null,
-   "kind": "care",
+   "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
@@ -3308,6 +1300,7 @@
    "posted": "2026-11-09",
    "kind": "nurse",
    "flag": "lmia",
+   "abroad": true,
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   },
@@ -3345,56 +1338,26 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "9756c0348aca",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50727204",
-   "title": {
-    "en": "Home health care worker",
-    "ml": "ഹോം ഹെൽത്ത് കെയർ വർക്കർ"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Marnette Family",
-    "ml": null
-   },
-   "place": "Scarborough, ON",
-   "pay": {
-    "en": "$21.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-01",
-   "posted": "2026-11-14",
-   "kind": "nurse",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "0c0cb103125c",
+   "id": "785e602d4e57",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/R0028-277510BR",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9321-26-00240",
    "title": {
-    "en": "Pharmacist",
-    "ml": "ഫാർമസിസ്റ്റ്"
+    "en": "CENTRALISED ADVERT - Band 5 Cath Lab Staff Nurse",
+    "ml": "സെൻട്രലൈസ്ഡ് പരസ്യം - Band 5 Cath Lab സ്റ്റാഫ് നഴ്സ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Boots UK",
+    "en": "Oxford University Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Market Place Saffron Walden Essex",
-   "pay": null,
+   "place": "John Radcliffe Hospital Headley Way Oxford",
+   "pay": {
+    "en": "£31,049 to £37,796 a year · Band 5",
+    "ml": null
+   },
    "who": null,
    "how": null,
    "free": null,
@@ -3408,24 +1371,156 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "8d50dba3cf3b",
+   "id": "613bf4a3f36b",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00213",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9418-26-00089",
    "title": {
-    "en": "Senior Clerical Officer - Gastroenterology",
-    "ml": "സീനിയർ ക്ലറിക്കൽ ഓഫീസർ - ഗ്യാസ്ട്രോഎൻട്രോളജി"
+    "en": "Clinical Practice Support Facilitator",
+    "ml": "ക്ലിനിക്കൽ പ്രാക്ടീസ് സപ്പോർട്ട് ഫെസിലിറ്റേറ്റർ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Liverpool University Hospitals NHS Foundation Trust",
+    "en": "Bedfordshire Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Royal Hospital Mount Vernon St Liverpool",
+   "place": "Luton and Dunstable Hospital Lewsey Road Luton",
    "pay": {
-    "en": "£25,760 to £27,476 a year · Band 3",
+    "en": "£49,387 to £56,515 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-01",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "07e594be9bac",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9363-26-00164",
+   "title": {
+    "en": "Junior Clinical Fellow in Forensic Psychiatry",
+    "ml": "ജൂനിയർ ക്ലിനിക്കൽ ഫെല്ലോ ഇൻ ഫോറൻസിക് സൈക്യാട്രി"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "East London NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Wolfson House 311-315 Green Lanes London",
+   "pay": {
+    "en": "£49,909 to £61,825 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-01",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "183b17bcc93c",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9387-26-00372",
+   "title": {
+    "en": "Senior Medical Secretary",
+    "ml": "സീനിയർ മെഡിക്കൽ സെക്രട്ടറി"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Bristol NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Bristol Dental Hospital Lower Maudlin Street Bristol",
+   "pay": {
+    "en": "£28,392 to £31,157 a year · Band 4",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-01",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "aaee5c1a17c1",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9363-26-00157",
+   "title": {
+    "en": "Specialty Doctor - Community Recovery Team",
+    "ml": "സ്പെഷ്യാലിറ്റി ഡോക്ടർ - കമ്മ്യൂണിറ്റി റിക്കവറി ടീം"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "East London NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Community Recovery Teams Newham East Ham Memorial Hospital London",
+   "pay": {
+    "en": "£63,696 to £102,689 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-01",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "834eb01a6a8f",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9321-26-00238",
+   "title": {
+    "en": "Upper Limb Specialist Physiotherapist",
+    "ml": "അപ്പർ ലിംബ് സ്പെഷ്യലിസ്റ്റ് ഫിസിയോതെറാപ്പിസ്റ്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Oxford University Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Nuffield Orthopaedic Centre Windmill Road Oxford",
+   "pay": {
+    "en": "£49,387 to £56,515 a year · Band 7",
     "ml": null
    },
    "who": null,
@@ -3471,24 +1566,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "db7fa0d5d473",
+   "id": "863c6ba99b99",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9001-26-00065",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9342-26-00116",
    "title": {
-    "en": "Clinical Research Fellow in Experimental Functional Neurosurgery",
-    "ml": "ക്ലിനിക്കൽ റിസർച്ച് ഫെലോ ഇൻ എക്സ്പിരിമെന്റൽ ഫങ്ഷണൽ ന്യൂറോസർജറി"
+    "en": "Band 6 Specialist Intensive Practitioner - Devizes",
+    "ml": "Band 6 സ്പെഷ്യലിസ്റ്റ് ഇന്റൻസീവ് പ്രാക്ടീഷണർ - ഡിവിസസ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Cardiff and Vale University Health Board",
+    "en": "Avon & Wiltshire Mental Health Partnership NHS Trust",
     "ml": null
    },
-   "place": "Neuroscience Directorate, University Hospital of Wales Heath Park Cardiff",
+   "place": "Green Lane Hospital Marshall Road Devizes",
    "pay": {
-    "en": "£56,925 to £80,730 a year",
+    "en": "£39,959 to £48,117 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -3504,26 +1599,155 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "e7c5145433fa",
+   "id": "e8e9df100118",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9381-26-00055",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9342-26-00115",
    "title": {
-    "en": "Community Midwife",
-    "ml": "കമ്മ്യൂണിറ്റി മിഡ്വൈഫ്"
+    "en": "Band 6 Specialist Liaison Practitioner - Weston-super-Mare",
+    "ml": "Band 6 സ്പെഷ്യലിസ്റ്റ് ലെയ്സൺ പ്രാക്ടീഷണർ - വെസ്റ്റൺ-സൂപ്പർ-മേയർ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Sandwell and West Birmingham NHS Trust",
+    "en": "Avon & Wiltshire Mental Health Partnership NHS Trust",
     "ml": null
    },
-   "place": "SWB NHS Trust MMUH Birmingham",
+   "place": "Long Fox Unit Grange Road Weston-super-Mare",
    "pay": {
     "en": "£39,959 to £48,117 a year · Band 6",
     "ml": null
    },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "1055a3ffafae",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9418-26-00091",
+   "title": {
+    "en": "Bank Band 6 Midwife",
+    "ml": "ബാങ്ക് Band 6 മിഡ്‌വൈഫ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Bedfordshire Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Luton and Dunstable University Hospital Lewsey Rd Luton",
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 6",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "7eae38b3313d",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C8192-26-00076",
+   "title": {
+    "en": "CT/MRI Radiographer",
+    "ml": "CT/MRI റേഡിയോഗ്രാഫർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Portsmouth Hospitals University NHS Trust",
+    "ml": null
+   },
+   "place": "Queen Alexandra Hospital Southwick Hill Road Cosham",
+   "pay": {
+    "en": "£39,959 - £48,117 · Band 6",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "0ebb5d4cc660",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9290-26-00120",
+   "title": {
+    "en": "Endoscopy Staff Nurse",
+    "ml": "എൻഡോസ്കോപ്പി സ്റ്റാഫ് നഴ്സ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Imperial College Healthcare NHS Trust",
+    "ml": null
+   },
+   "place": "Charing Cross Hospital London",
+   "pay": {
+    "en": "£38,488 to £46,852 a year · Band 5",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "2497be7a79d3",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9448-26-00043",
+   "title": {
+    "en": "Highly Specialist Speech & Language Therapist - BEDFORD",
+    "ml": "ഹൈലി സ്പെഷ്യലിസ്റ്റ് സ്പീച്ച് & ലാംഗ്വേജ് തെറാപ്പിസ്റ്റ് - ബെഡ്ഫോർഡ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "East of England Community Health and Care NHS Trust (Cambridge)",
+    "ml": null
+   },
+   "place": "Child Development Centre Hill Rise Kempston Bedford",
+   "pay": null,
    "who": null,
    "how": null,
    "free": null,
@@ -3570,123 +1794,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "a617c888afb1",
+   "id": "7a1e14b837d7",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9798-26-00070",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9418-26-00090",
    "title": {
-    "en": "Mental Health Depot and Clozapine Nurse",
-    "ml": "മെന്റൽ ഹെൽത്ത് ഡിപ്പോ ആൻഡ് ക്ലോസപൈൻ നഴ്സ്"
+    "en": "Newly Qualified Midwife",
+    "ml": "ന്യൂലി ക്വാളിഫൈഡ് മിഡ്‌വൈഫ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Herefordshire and Worcestershire Health and Care NHS Trust",
+    "en": "Bedfordshire Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Hillcrest Quinneys Lane, Redditch Redditch",
+   "place": "Luton & Dunstable Hospital Lewsey Road Luton",
    "pay": {
     "en": "£32,073 to £39,043 a year · Band 5",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-03",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "f8b93ae6d34c",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50920275",
-   "title": {
-    "en": "Personal support worker - home support",
-    "ml": "പേഴ്സണൽ സപ്പോർട്ട് വർക്കർ - ഹോം സപ്പോർട്ട്"
-   },
-   "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
-   },
-   "employer": {
-    "en": "Cecilia Araneta",
-    "ml": null
-   },
-   "place": "Mississauga, ON",
-   "pay": {
-    "en": "$22.00 an hour (CAD)",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-03",
-   "posted": "2026-12-13",
-   "kind": "care",
-   "flag": "lmia",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "f247d8022f4c",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9290-26-00103",
-   "title": {
-    "en": "Practice Development Nurse, Emergency Department",
-    "ml": "പ്രാക്ടീസ് ഡെവലപ്‌മെന്റ് നഴ്‌സ്, എമർജൻസി ഡിപ്പാർട്ട്മെന്റ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Imperial College Healthcare NHS Trust",
-    "ml": null
-   },
-   "place": "Charing Cross Hospital Fulham Palace Road London",
-   "pay": {
-    "en": "£58,133 to £65,261 a year · Band 7",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-03",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "0dbc86966579",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00299",
-   "title": {
-    "en": "Principal Clinical Psychologist - Adult Inpatient Central",
-    "ml": "പ്രിൻസിപ്പൽ ക്ലിനിക്കൽ സൈക്കോളജിസ്റ്റ് - അഡൽറ്റ് ഇൻപേഷ്യന്റ് സെൻട്രൽ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Betsi Cadwaladr University Health Board",
-    "ml": null
-   },
-   "place": "Ablett Unit, Glan Clwyd Hospital Bodelwyddan",
-   "pay": {
-    "en": "£67,583 to £78,530 a year · Band 8b",
     "ml": null
    },
    "who": null,
@@ -3768,6 +1893,39 @@
    "checked": "2026-12-18"
   },
   {
+   "id": "1522cc3c1784",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9384-26-00104",
+   "title": {
+    "en": "Senior Biomedical Scientist",
+    "ml": "സീനിയർ ബയോമെഡിക്കൽ സയന്റിസ്റ്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Royal Surrey NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Royal Surrey NHS Foundation Trust Guildford",
+   "pay": {
+    "en": "£51,657 to £58,785 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
    "id": "c0a5cf196832",
    "source": "nhs",
    "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9387-26-00352",
@@ -3801,90 +1959,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "271274b0eb20",
+   "id": "4f83ff955258",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9229-26-00093",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9427-26-00040",
    "title": {
-    "en": "Specialty Doctor in Geriatric Medicine",
-    "ml": "സ്പെഷ്യാലിറ്റി ഡോക്ടർ - ജെറിയാട്രിക് മെഡിസിൻ"
+    "en": "Lead Pharmacist - SACT Clinical Trials",
+    "ml": "ലീഡ് ഫാർമസിസ്റ്റ് - SACT ക്ലിനിക്കൽ ട്രയൽസ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Wye Valley NHS Trust",
+    "en": "Royal United Hospitals Bath NHS Foundation Trust",
     "ml": null
    },
-   "place": "Hereford County Hospital Union Walk Hereford",
+   "place": "Royal United Hospitals Bath Combe Park Bath",
    "pay": {
-    "en": "£63,696 to £102,689 a year",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-03",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "8167587ec3bb",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9846-26-00077",
-   "title": {
-    "en": "Speech and Language Therapist",
-    "ml": "സ്പീച്ച് ആൻഡ് ലാംഗ്വേജ് തെറാപ്പിസ്റ്റ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Kent Community Health NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Westbrook House (Post is for East Kent CNRT so can be asked to work from other sites) Margate",
-   "pay": {
-    "en": "£49,387 to £56,515 a year · Band 7",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-03",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "e37c938ee4b6",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9220-26-00077",
-   "title": {
-    "en": "Patient Contact Centre Operator & Administrator",
-    "ml": "പേഷ്യന്റ് കോൺടാക്റ്റ് സെന്റർ ഓപ്പറേറ്റർ & അഡ്മിനിസ്ട്രേറ്റർ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Whittington Hospital NHS Trust",
-    "ml": null
-   },
-   "place": "Whittington Health Magdala Avenue London",
-   "pay": {
-    "en": "£31,554 to £33,270 a year · Band 3",
+    "en": "£57,528 to £64,750 a year · Band 8a",
     "ml": null
    },
    "who": null,
@@ -3900,24 +1992,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "f80aeeb51f21",
+   "id": "29344d4b19a3",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C8192-26-00074",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9321-26-00236",
    "title": {
-    "en": "Sonographer",
-    "ml": "സോണോഗ്രാഫർ"
+    "en": "Trial Administrator- Haematology Trials Unit",
+    "ml": "ട്രയൽ അഡ്മിനിസ്ട്രേറ്റർ - ഹെമറ്റോളജി ട്രയൽസ് യൂണിറ്റ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Portsmouth Hospitals University NHS Trust",
+    "en": "Oxford University Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Queen Alexandra Hospital Southwick Hill Road Cosham Hampshire",
+   "place": "Churchill Hospital Old Road , Headington, Oxford",
    "pay": {
-    "en": "£49,387 - £56,515 per annum · Band 7",
+    "en": "£28,392 to £39,043 a year · Band 4",
     "ml": null
    },
    "who": null,
@@ -3926,6 +2018,99 @@
    "fee": null,
    "vacancies": null,
    "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "1b6c61e3c7a4",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9205-26-00165",
+   "title": {
+    "en": "Advanced Training Fellow Cardiology",
+    "ml": "അഡ്വാൻസ്ഡ് ട്രെയിനിംഗ് ഫെല്ലോ കാർഡിയോളജി"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "University Hospital of North Midlands NHS Trust",
+    "ml": null
+   },
+   "place": "University Hospitals of North Midlands NHS Trust UHNM Newcastle-under-Lyme",
+   "pay": null,
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-05",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "a399ab5a669f",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9279-26-00055",
+   "title": {
+    "en": "Locally Employed Doctor in Anaesthetics/ICU (CT3+ equivalent)",
+    "ml": "അനസ്തെറ്റിക്സ്/ICU ലോക്കലി എംപ്ലോയ്ഡ് ഡോക്ടർ (CT3+ തുല്യം)"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "University Hospitals Sussex NHS Foundation Trust (279)",
+    "ml": null
+   },
+   "place": "Worthing Hospital Lyndhurst Road Worthing",
+   "pay": null,
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-06",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "7d682e28f39d",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9427-26-00038",
+   "title": {
+    "en": "Clinical Safety Officer",
+    "ml": "ക്ലിനിക്കൽ സേഫ്റ്റി ഓഫീസർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Royal United Hospitals Bath NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "GWH, RUH, SFT Commonhead Offices Swindon",
+   "pay": {
+    "en": "£57,528 to £64,750 a year · Band 8a",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-08",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
@@ -3951,6 +2136,39 @@
    "place": "Homeworking Homeworking",
    "pay": {
     "en": "£66,582 to £77,368 a year · Band 8b",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-08",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "dcb742186793",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/K9919-26-00041",
+   "title": {
+    "en": "Meningococcal Reference Unit Biomedical Scientist",
+    "ml": "മെനിഞ്ചോകോക്കൽ റഫറൻസ് യൂണിറ്റ് ബയോമെഡിക്കൽ സയന്റിസ്റ്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "UK Health Security Agency",
+    "ml": null
+   },
+   "place": "Manchester Manchester",
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -3999,22 +2217,22 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "4da4a4d35387",
+   "id": "97f0a5e0a1e3",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9346-26-00171",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9342-26-00114",
    "title": {
-    "en": "CAMHS Crisis Clinician",
-    "ml": "CAMHS ക്രൈസിസ് ക്ലിനീഷ്യൻ"
+    "en": "Band 6 Mental Health Liaison Practitioner - Swindon",
+    "ml": "Band 6 മെന്റൽ ഹെൽത്ത് ലെയ്സൺ പ്രാക്ടീഷണർ - സ്വിൻഡൻ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Tees Esk and Wear Valleys NHS Foundation Trust",
+    "en": "Avon & Wiltshire Mental Health Partnership NHS Trust",
     "ml": null
    },
-   "place": "Lanchester Road Hospital Lanchester Road Durham",
+   "place": "Victoria Centre Downs Way Swindon",
    "pay": {
     "en": "£39,959 to £48,117 a year · Band 6",
     "ml": null
@@ -4032,45 +2250,12 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "b2fd6c7a25af",
+   "id": "cb0cd7b96425",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9220-26-00079",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9176-26-00115",
    "title": {
-    "en": "School Nurse",
-    "ml": "സ്കൂൾ നഴ്സ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Whittington Hospital NHS Trust",
-    "ml": null
-   },
-   "place": "Highbury Grange Health Centre. London, Islington",
-   "pay": {
-    "en": "£47,951 to £56,863 a year · Band 6",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-10",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "4931f466e41e",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9176-26-00114",
-   "title": {
-    "en": "Consultant Orthopaedic Arthroplasty, sub-specialty Knees",
-    "ml": "കൺസൾട്ടന്റ് ഓർത്തോപീഡിക് ആർത്രോപ്ലാസ്റ്റി, സബ് സ്പെഷ്യാലിറ്റി നീസ്"
+    "en": "Locum Consultant General Surgeon",
+    "ml": "ലൊക്കം കൺസൾട്ടന്റ് ജനറൽ സർജൻ"
    },
    "country": {
     "en": "United Kingdom",
@@ -4080,7 +2265,7 @@
     "en": "North West Anglia NHS Foundation Trust",
     "ml": null
    },
-   "place": "Peterborough City Hospital Bretton Gate Peterborough",
+   "place": "Hinchingbrooke Hospital Hinchingbrooke Park Huntingdon",
    "pay": {
     "en": "£113,565 to £150,569 a year",
     "ml": null
@@ -4090,7 +2275,7 @@
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2027-01-17",
+   "closes": "2027-01-10",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
@@ -4098,24 +2283,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "c8ef7872f005",
+   "id": "5ea13dd4030d",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9290-26-00102",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9427-26-00039",
    "title": {
-    "en": "Lead Sonographer",
-    "ml": "ലീഡ് സോണോഗ്രാഫർ"
+    "en": "Deputy Blood Sciences Laboratory Manager",
+    "ml": "ഡെപ്യൂട്ടി ബ്ലഡ് സയൻസസ് ലബോറട്ടറി മാനേജർ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Imperial College Healthcare NHS Trust",
+    "en": "Royal United Hospitals Bath NHS Foundation Trust",
     "ml": null
    },
-   "place": "Queen Charlottes Hospital London",
+   "place": "Pathology Department (B38) Royal United Hospitals Bath NHS Foundation Trust Combe Park, Bath",
    "pay": {
-    "en": "£66,274 to £73,496 a year · Band 8a",
+    "en": "£66,582 to £77,368 a year · Band 8b",
     "ml": null
    },
    "who": null,
@@ -4123,7 +2308,7 @@
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2027-01-17",
+   "closes": "2027-01-12",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
@@ -4131,24 +2316,24 @@
    "checked": "2026-12-18"
   },
   {
-   "id": "ee997b1e5ff6",
+   "id": "8b27b1f0de51",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9835-DEN26-171",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9363-26-00158",
    "title": {
-    "en": "Dental Therapist",
-    "ml": "ഡെന്റൽ തെറാപ്പിസ്റ്റ്"
+    "en": "Consultant Child and Adolescent Psychiatrist & CTL (EB1 Pathway)",
+    "ml": "കൺസൾട്ടന്റ് ചൈൽഡ് ആൻഡ് അഡോളസന്റ് സൈക്യാട്രിസ്റ്റ് & CTL (EB1 പാത്ത്‌വേ)"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "North Cheshire and Mersey NHS Foundation Trust (BCH)",
+    "en": "East London NHS Foundation Trust",
     "ml": null
    },
-   "place": "Dental Department Integrated Care Centre New Radcliffe Street Oldham",
+   "place": "Tower Hamlets CAMHS 18 Greatorex Street London",
    "pay": {
-    "en": "£39,959 to £48,117 a year · Band 6",
+    "en": "£113,565 to £150,569 a year",
     "ml": null
    },
    "who": null,
@@ -4156,7 +2341,40 @@
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2027-01-29",
+   "closes": "2027-01-15",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-18",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "20d1af9210e6",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9346-CYPS-163M2",
+   "title": {
+    "en": "Consultant Psychiatrist in CYPS - Northallerton",
+    "ml": "കൺസൾട്ടന്റ് സൈക്യാട്രിസ്റ്റ് ഇൻ CYPS - നോർത്തല്ലർട്ടൺ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Tees Esk and Wear Valleys NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "North Moor House North Moor Road NORTHALLERTON North Yorkshire",
+   "pay": {
+    "en": "£113,565 to £150,569 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-15",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
@@ -4193,369 +2411,6 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "5ede7c129a09",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4251",
-   "title": {
-    "en": "Health Care Assistant",
-    "ml": "ഹെൽത്ത് കെയർ അസിസ്റ്റന്റ്"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Abu Dhabi, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Qualifications & Requirements Certified Nursing Aide / Caregiver (required) Diploma in Nursing (preferred) Valid BLS certification (mandatory) At least 1 year of healthcare experience (preferably long-term care) English fluency required; Arabic preferred",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-06-24",
-   "kind": "care",
-   "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "ea375a196031",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4463",
-   "title": {
-    "en": "Practical Midwife (Corniche Hospital)",
-    "ml": "പ്രാക്ടിക്കൽ മിഡ്‌വൈഫ് (കോർണിഷ് ഹോസ്പിറ്റൽ)"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Abu Dhabi, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Qualification : Diploma or Associate Degree in Midwifery Required: NLT 1 year clinical experience after graduation in maternity hospital or appropriate setting *Candidates will be considered only for antenatal, postnatal and outpatient setting",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-07-10",
-   "kind": "nurse",
-   "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "30ff538529fb",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5168",
-   "title": {
-    "en": "Practical Nurse",
-    "ml": "പ്രാക്ടിക്കൽ നഴ്സ്"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Abu Dhabi, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Required : Diploma of nursing not less than 18 month’s course duration .",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-08-31",
-   "kind": "nurse",
-   "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "cbc254829b76",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4462",
-   "title": {
-    "en": "Practical Nurse (Corniche Hospital)",
-    "ml": "പ്രാക്ടിക്കൽ നഴ്സ് (കോർണിഷ് ഹോസ്പിറ്റൽ)"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Abu Dhabi, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Qualification : Diploma in Nursing / Associate Degree in Nursing Special Certificate:- Required: NLT 1 year clinical experience after graduation in appropriate setting",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-07-10",
-   "kind": "nurse",
-   "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "82b183657cc6",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4269",
-   "title": {
-    "en": "Practical Nurse (Radiology)",
-    "ml": "പ്രാക്ടിക്കൽ നഴ്സ് (റേഡിയോളജി)"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Abu Dhabi, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Qualification :- Special Certificate:- Required: NLT 1 year clinical experience after graduation in appropriate setting Desired: a. N.A.",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-06-25",
-   "kind": "nurse",
-   "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "ba6bf80eda01",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5323",
-   "title": {
-    "en": "Senior Infection Prevention and Control Nurse (Corniche Hospital)",
-    "ml": "സീനിയർ ഇൻഫെക്ഷൻ പ്രിവൻഷൻ ആൻഡ് കൺട്രോൾ നഴ്സ് (കോർണിഷ് ഹോസ്പിറ്റൽ)"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Abu Dhabi, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Required: RN/RM with Bachelor’s degree in nursing or midwifery or equivalent Licensing: HAAD licence in Nursing or Midwifery Desired: Master’s Degree is preferred. Certified in Infection Control (CIC) (i.e. Board of Infection Control and Epidemiology or equivalent) and maintain certification status …",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-14",
-   "kind": "nurse",
-   "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "7439d77e3929",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6201",
-   "title": {
-    "en": "Staff Nurse (IVF)",
-    "ml": "സ്റ്റാഫ് നഴ്സ് (IVF)"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Abu Dhabi, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Qualification :- Special Certificate:- Required: a. NLT 2 years clinical experience post qualification in appropriate setting (Note: Experience requirement waived for graduates of UAE nursing colleges/universities after completion of internship). Desired: a. N.A.",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-23",
-   "kind": "nurse",
-   "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "8dd63d5147a4",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6149",
-   "title": {
-    "en": "Staff Nurse (Radiology)",
-    "ml": "സ്റ്റാഫ് നഴ്സ് (റേഡിയോളജി)"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Abu Dhabi, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Required: Bachelor's degree in nursing or equivalent qualification of NLT 3 years study duration in “Nursing” from accredited program, OR Associate degree Nurses from North America. (Binding), with evidence of passing the National exam (USA: NCLEX - RN) - Canada: Licensing Exam. *AND valid/current n…",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-18",
-   "kind": "nurse",
-   "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "b24b0cc71aa0",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6107",
-   "title": {
-    "en": "Staff Nurse (STMC Rehab)",
-    "ml": "സ്റ്റാഫ് നഴ്സ് (STMC റീഹാബ്)"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Al Ain, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Required: a. Bachelor degree in nursing or equivalent qualification of NLT 3 years study duration in “Nursing” from accredited program, OR b. Associate Degree Nurses from North America. (Binding), with evidence of passing the National exam (USA: NCLEX - RN) - Canada: Licensing Exam. *AND valid/curre…",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-11-12",
-   "kind": "nurse",
-   "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "5a8e985b9a60",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5516",
-   "title": {
-    "en": "Staff Nurse - ICU (STMC)",
-    "ml": "സ്റ്റാഫ് നഴ്സ് - ICU (STMC)"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Al Ain, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Qualification :- Special Certificate:- Required: a. NLT 2 years clinical experience post qualification in appropriate setting (Note: Experience requirement waived for graduates of UAE nursing colleges/universities after completion of internship). Desired: a. N.A.",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-24",
-   "kind": "nurse",
-   "flag": "check",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "4972662f251b",
-   "source": "seha",
-   "url": "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3080",
-   "title": {
-    "en": "Staff Nurse - Operating Theatre",
-    "ml": "സ്റ്റാഫ് നഴ്സ് - ഓപ്പറേഷൻ തിയേറ്റർ"
-   },
-   "country": {
-    "en": "UAE",
-    "ml": "യുഎഇ"
-   },
-   "employer": {
-    "en": "SEHA · Abu Dhabi Health Services .Co ( Psc )",
-    "ml": null
-   },
-   "place": "Abu Dhabi, United Arab Emirates",
-   "pay": null,
-   "who": {
-    "en": "Bachelor Degree in Nursing; or Associate degree in Nursing from Canada or USA with minimum two (2) years course duration and Successful completion of the National exam: ✓ USA: NCLEX - RN ✓ Canada: Licensing Exam DOH License or Eligibility Minimum two (2) years clinical experience post qualification",
-    "ml": null
-   },
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": null,
-   "posted": "2026-09-25",
-   "kind": "nurse",
-   "flag": "check",
    "first_seen": "2026-12-18",
    "checked": "2026-12-18"
   }
@@ -4666,6 +2521,38 @@
   "School Nurse": "സ്കൂൾ നഴ്സ്",
   "Sonographer": "സോണോഗ്രാഫർ",
   "Speech and Language Therapist": "സ്പീച്ച് ആൻഡ് ലാംഗ്വേജ് തെറാപ്പിസ്റ്റ്",
-  "Trainee Solicitor": "ട്രെയിനി സോളിസിറ്റർ"
+  "Trainee Solicitor": "ട്രെയിനി സോളിസിറ്റർ",
+  "Advanced Critical Care Practitioner": "അഡ്വാൻസ്ഡ് ക്രിട്ടിക്കൽ കെയർ പ്രാക്ടീഷണർ",
+  "Advanced Training Fellow Cardiology": "അഡ്വാൻസ്ഡ് ട്രെയിനിംഗ് ഫെല്ലോ കാർഡിയോളജി",
+  "Band 6 Mental Health Liaison Practitioner - Swindon": "Band 6 മെന്റൽ ഹെൽത്ത് ലെയ്സൺ പ്രാക്ടീഷണർ - സ്വിൻഡൻ",
+  "Band 6 Specialist Intensive Practitioner - Devizes": "Band 6 സ്പെഷ്യലിസ്റ്റ് ഇന്റൻസീവ് പ്രാക്ടീഷണർ - ഡിവിസസ്",
+  "Band 6 Specialist Liaison Practitioner - Weston-super-Mare": "Band 6 സ്പെഷ്യലിസ്റ്റ് ലെയ്സൺ പ്രാക്ടീഷണർ - വെസ്റ്റൺ-സൂപ്പർ-മേയർ",
+  "Bank Band 6 Midwife": "ബാങ്ക് Band 6 മിഡ്‌വൈഫ്",
+  "CENTRALISED ADVERT - Band 5 Cath Lab Staff Nurse": "സെൻട്രലൈസ്ഡ് പരസ്യം - Band 5 Cath Lab സ്റ്റാഫ് നഴ്സ്",
+  "CT/MRI Radiographer": "CT/MRI റേഡിയോഗ്രാഫർ",
+  "Clinical Practice Support Facilitator": "ക്ലിനിക്കൽ പ്രാക്ടീസ് സപ്പോർട്ട് ഫെസിലിറ്റേറ്റർ",
+  "Clinical Safety Officer": "ക്ലിനിക്കൽ സേഫ്റ്റി ഓഫീസർ",
+  "Community Childrens Health Care Support Worker": "കമ്മ്യൂണിറ്റി ചിൽഡ്രൻസ് ഹെൽത്ത് കെയർ സപ്പോർട്ട് വർക്കർ",
+  "Consultant Child and Adolescent Psychiatrist & CTL (EB1 Pathway)": "കൺസൾട്ടന്റ് ചൈൽഡ് ആൻഡ് അഡോളസന്റ് സൈക്യാട്രിസ്റ്റ് & CTL (EB1 പാത്ത്‌വേ)",
+  "Consultant Psychiatrist in CYPS - Northallerton": "കൺസൾട്ടന്റ് സൈക്യാട്രിസ്റ്റ് ഇൻ CYPS - നോർത്തല്ലർട്ടൺ",
+  "Deputy Blood Sciences Laboratory Manager": "ഡെപ്യൂട്ടി ബ്ലഡ് സയൻസസ് ലബോറട്ടറി മാനേജർ",
+  "Endoscopy Staff Nurse": "എൻഡോസ്കോപ്പി സ്റ്റാഫ് നഴ്സ്",
+  "Highly Specialist Speech & Language Therapist - BEDFORD": "ഹൈലി സ്പെഷ്യലിസ്റ്റ് സ്പീച്ച് & ലാംഗ്വേജ് തെറാപ്പിസ്റ്റ് - ബെഡ്ഫോർഡ്",
+  "Junior Clinical Fellow in Forensic Psychiatry": "ജൂനിയർ ക്ലിനിക്കൽ ഫെല്ലോ ഇൻ ഫോറൻസിക് സൈക്യാട്രി",
+  "Junior Sister": "ജൂനിയർ സിസ്റ്റർ",
+  "Lead Pharmacist - SACT Clinical Trials": "ലീഡ് ഫാർമസിസ്റ്റ് - SACT ക്ലിനിക്കൽ ട്രയൽസ്",
+  "Locally Employed Doctor in Anaesthetics/ICU (CT3+ equivalent)": "അനസ്തെറ്റിക്സ്/ICU ലോക്കലി എംപ്ലോയ്ഡ് ഡോക്ടർ (CT3+ തുല്യം)",
+  "Locum Consultant General Surgeon": "ലൊക്കം കൺസൾട്ടന്റ് ജനറൽ സർജൻ",
+  "Meningococcal Reference Unit Biomedical Scientist": "മെനിഞ്ചോകോക്കൽ റഫറൻസ് യൂണിറ്റ് ബയോമെഡിക്കൽ സയന്റിസ്റ്റ്",
+  "Newly Qualified Midwife": "ന്യൂലി ക്വാളിഫൈഡ് മിഡ്‌വൈഫ്",
+  "Operating Department Practitioner": "ഓപ്പറേറ്റിംഗ് ഡിപ്പാർട്ട്മെന്റ് പ്രാക്ടീഷണർ",
+  "Scrub Theatre Practitioner": "സ്ക്രബ് തിയേറ്റർ പ്രാക്ടീഷണർ",
+  "Senior Biomedical Scientist": "സീനിയർ ബയോമെഡിക്കൽ സയന്റിസ്റ്റ്",
+  "Senior LED in Cardiac Intervention and Patent Foramen Ovale Closure": "സീനിയർ LED ഇൻ കാർഡിയാക് ഇന്റർവെൻഷൻ ആൻഡ് പേറ്റന്റ് ഫൊറാമെൻ ഒവേൽ ക്ലോഷർ",
+  "Senior Medical Secretary": "സീനിയർ മെഡിക്കൽ സെക്രട്ടറി",
+  "Specialty Doctor - Community Recovery Team": "സ്പെഷ്യാലിറ്റി ഡോക്ടർ - കമ്മ്യൂണിറ്റി റിക്കവറി ടീം",
+  "Theatre Recovery Practitioner": "തിയേറ്റർ റിക്കവറി പ്രാക്ടീഷണർ",
+  "Trial Administrator- Haematology Trials Unit": "ട്രയൽ അഡ്മിനിസ്ട്രേറ്റർ - ഹെമറ്റോളജി ട്രയൽസ് യൂണിറ്റ്",
+  "Upper Limb Specialist Physiotherapist": "അപ്പർ ലിംബ് സ്പെഷ്യലിസ്റ്റ് ഫിസിയോതെറാപ്പിസ്റ്റ്"
  }
 }
