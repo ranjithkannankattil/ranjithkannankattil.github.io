@@ -7,31 +7,16 @@ jobs:
     steps:
       - run: |
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
-          get() { echo "=================== $1"; curl -sSL -m 50 -A "$UA" -o p.html -w 'HTTP %{http_code} %{content_type} %{size_download}B final=%{url_effective}\n' "$1" || echo FAILED
-            python3 - "$2" <<'P'
-          import re,html,sys
-          t=open('p.html',encoding='utf8',errors='replace').read()
-          pat=sys.argv[1] if len(sys.argv)>1 and sys.argv[1] else 'nurs'
-          links=[(h,re.sub(r'<[^>]+>','',x).strip()) for h,x in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>',t,re.S)]
-          for h,x in links:
-              if re.search(pat,h+' '+x,re.I) and x: print('LINK',x[:80],'->',html.unescape(h)[:160])
-          s=html.unescape(re.sub(r'<[^>]+>',' ',re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',t)))
-          for m in re.finditer(r'[^.]{0,120}(sponsor|overseas|international (?:applicants|nurses|candidates)|visa|work permit|relocation)[^.]{0,140}',s,re.I):
-              print('SIG',re.sub(r'\s+',' ',m.group(0))[:260])
-          for m in re.finditer(r'(fetch\(|ajax|/api/)[^\n]{0,160}',t): print('JS',m.group(0)[:170])
-          P
-          }
-          get 'https://jobs.tewhatuora.govt.nz/jobtools/jncustomsearch.searchResults?in_organid=19739&in_jobDate=All&in_summary=S&in_searchBox=nurse' 'nurs|jnCounter'
-          get 'https://smartjobs.qld.gov.au/jobs/QLD-search?keywords=registered+nurse' 'nurs|job'
-          get 'https://iworkfor.nsw.gov.au/jobs/all-keywords/health/all-locations/all-worktypes?keywords=registered+nurse' 'nurs|job'
-          get 'https://www.workforceaustralia.gov.au/individuals/jobs/search?searchText=registered%20nurse' 'nurs'
-          get 'https://careers.vic.gov.au/jobs?keywords=nurse' 'nurs'
-          get 'https://about.hse.ie/jobs/job-search/?keywords=staff+nurse' 'nurs|job-search/'
-          get 'https://www.healthnz.govt.nz/careers/international/international-candidates' ''
-          get 'https://www.seha.ae/careers' 'job|career'
-          get 'https://www.dha.gov.ae/en/careers' 'job|career'
-          get 'https://www.moh.gov.sa/en/Pages/Default.aspx' 'job|career|recruit'
-          get 'https://www.hamad.qa/EN/Careers/Pages/default.aspx' 'job|career|nurs'
-          echo "== EURES"
-          curl -sS -m 60 -A "$UA" -H 'Content-Type: application/json' -X POST 'https://europa.eu/eures/eures-apps/searchengine/page/jv-search/search' \
-            -d '{"resultsPerPage":3,"page":1,"sortSearch":"MOST_RECENT","keywords":[{"keyword":"nurse","specificSearchCode":"EVERYWHERE"}],"publicationPeriod":null,"occupationUris":[],"skillUris":[],"requiredExperienceCodes":[],"positionScheduleCodes":[],"sectorCodes":[],"educationAndQualificationLevelCodes":[],"positionOfferingCodes":[],"locationCodes":[],"euresFlagCodes":[],"otherBenefitsCodes":[],"requiredLanguages":[],"minNumberPost":null,"sessionId":"probe"}' -w '\nHTTP %{http_code}\n' | head -c 2500; echo
+          curl -sSL -m 60 -A "$UA" -o nz.html 'https://jobs.tewhatuora.govt.nz/jobtools/jncustomsearch.searchResults?in_organid=19739&in_jobDate=All&in_summary=S&in_searchBox=nurse'
+          echo "== NZ links"; grep -oiE 'href="[^"]*"[^>]*>[^<]{4,90}' nz.html | grep -iE "nurs|jnCounter|viewFullSingle|searchResults" | head -25
+          grep -oiE '[0-9]+ (jobs|results|vacancies)[^<]{0,40}|in_others=[0-9]+|in_pageNo[^&"]*' nz.html | sort -u | head
+          u=$(grep -oE 'href="[^"]*(jnCounter|viewFullSingle)[^"]*"' nz.html | head -1 | sed 's/href="//;s/"$//;s/&amp;/\&/g'); case "$u" in http*) ;; *) u="https://jobs.tewhatuora.govt.nz$u";; esac
+          echo "== NZ job $u"; curl -sSL -m 60 -A "$UA" "$u" | python3 -c "
+          import sys,re,html
+          t=sys.stdin.read(); s=re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',t); s=html.unescape(re.sub(r'<[^>]+>','\n',s))
+          ls=[re.sub(r'\s+',' ',x).strip() for x in s.split('\n')]; print('\n'.join(l for l in ls if len(l)>2)[:2500])"
+          echo "== SEHA API"
+          curl -sS -m 60 -A "$UA" 'https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1,keyword=nurse,limit=5,sortBy=POSTING_DATES_DESC' -w '\nHTTP %{http_code}\n' | head -c 4000; echo
+          echo "== SEHA one job"
+          id=$(curl -sS -m 60 -A "$UA" 'https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;siteNumber=CX_1,keyword=nurse,limit=1' | grep -oE '"Id":"?[0-9]+' | head -1 | grep -oE '[0-9]+$')
+          curl -sS -m 60 -A "$UA" "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22$id%22,siteNumber=CX_1" | head -c 3500; echo
