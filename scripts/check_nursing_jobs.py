@@ -344,14 +344,17 @@ def jobbank(today, known):
     for jid, kw in ids.items():
         url = "https://www.jobbank.gc.ca/jobsearch/jobposting/" + jid
         prev = known.get(url)
-        if prev and (not prev.get("closes") or prev["closes"] >= today.isoformat()):
+        # reuse a card only once it has its closing date (older runs missed the date format)
+        if prev and prev.get("closes") and prev["closes"] >= today.isoformat():
             prev["checked"] = today.isoformat()
             out.append(prev)
             continue
         try:
-            page = fetch(url)
+            page = fetch(url, tries=4)  # Job Bank's servers often answer 503 for a moment
         except Exception as e:  # noqa: BLE001
             print("Job Bank posting unreadable", jid, str(e)[:60])
+            if prev:  # site busy: keep yesterday's card rather than drop a live job
+                out.append(prev)
             continue
         time.sleep(1)
         text = plain(page)
@@ -365,11 +368,11 @@ def jobbank(today, known):
         city = re.search(r'property="addressLocality"[^>]*>\s*([^<]+)<', page)
         prov = re.search(r'property="addressRegion"[^>]*>\s*([^<]+)<', page)
         pay = re.search(r'property="minValue"[^>]*>\s*([\d.,]+)<.*?(?:property="maxValue"[^>]*>\s*([\d.,]+)<)?.*?property="unitText"[^>]*>\s*([A-Za-z]+)', page, re.S)
-        until = re.search(r"Advertised until\s*([A-Za-z]+ \d{1,2}, \d{4})", text)
-        closes = long_date(until.group(1)) if until else None
+        until = re.search(r"Advertised until\s*([A-Za-z]+ \d{1,2}, \d{4}|\d{4}-\d{2}-\d{2})", text)
+        closes = (until.group(1) if until and until.group(1)[0].isdigit() else long_date(until.group(1))) if until else None
         if closes and closes < today.isoformat():
             continue
-        posted = re.search(r"Posted on\s*([A-Za-z]+ \d{1,2}, \d{4})", text)
+        posted = re.search(r"Posted on\s*([A-Za-z]+ \d{1,2}, \d{4}|\d{4}-\d{2}-\d{2})", text)
         payline = None
         if pay:
             payline = "$" + pay.group(1) + (" to $" + pay.group(2) if pay.group(2) else "") + " " + pay.group(3).lower().replace("hour", "an hour").replace("year", "a year")
@@ -381,7 +384,7 @@ def jobbank(today, known):
             "place": ", ".join(html.unescape(x.group(1)).strip() for x in (city, prov) if x) or None,
             "pay": {"en": payline + " (CAD)", "ml": None} if payline else None,
             "who": None, "how": None, "free": None, "fee": None, "vacancies": None,
-            "closes": closes, "posted": long_date(posted.group(1)) if posted else None,
+            "closes": closes, "posted": (posted.group(1) if posted.group(1)[0].isdigit() else long_date(posted.group(1))) if posted else None,
             "kind": "nurse" if NURSE.search(title) and not re.search(r"aide|support worker|caregiver", title, re.I) else "care",
             "flag": "lmia", "first_seen": (prev or {}).get("first_seen") or today.isoformat(), "checked": today.isoformat(),
         })
