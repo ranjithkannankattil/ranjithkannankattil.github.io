@@ -223,8 +223,9 @@ Unchanged notices aren't sent to Gemini again. Same evening he asked for oversea
 NHS Jobs (UK; only adverts with the "Skilled worker sponsorship ... welcome" line, nurse/midwife searches) and Canada's
 Job Bank (only postings whose employer asked for an LMIA, `fskl=101010`). Their fields are read straight from the advert
 (`flag: sponsor|lmia`), no Gemini per job; titles get one batched Malayalam translation (cached in `titles`).
-Added 18 Dec 2026: SEHA (Abu Dhabi government health; Oracle recruiting API, nurse/midwife/HCA titles, not "UAE National"
-posts, `flag: check` because its adverts don't say whether overseas applicants are accepted). Looked at and left out that day:
+**Only jobs Indians can apply for** (his rule, 18 Dec 2026): Job Bank postings must also say "with or without a valid Canadian
+work permit"; SEHA (Abu Dhabi; reader `seha()` still in the script) is not listed because its adverts don't say who may apply.
+Job Bank writes dates as YYYY-MM-DD and answers 503 at busy moments (retried; the old card is kept). Looked at and left out that day:
 Health NZ (JS-only job board), HSE Ireland (no overseas signal in adverts), Germany's BA (403), Australian state boards
 (403/JS), Workforce Australia (JS), DHA / Hamad / Saudi MOH (no reachable job list), EURES (API not found).
 Don't add private agencies or commercial job boards. Keep the disclaimer and MEA scam box.

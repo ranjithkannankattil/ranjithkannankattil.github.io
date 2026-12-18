@@ -62,8 +62,9 @@ SOURCES = [
 ABROAD = [
     {"id": "nhs", "name": "NHS Jobs", "by": "UK National Health Service", "url": "https://www.jobs.nhs.uk/"},
     {"id": "jobbank", "name": "Job Bank", "by": "Government of Canada", "url": "https://www.jobbank.gc.ca/"},
-    {"id": "seha", "name": "SEHA", "by": "Abu Dhabi Health Services (government)", "url": "https://www.seha.ae/careers"},
 ]
+# SEHA (Abu Dhabi) is read by seha() below but not listed: its adverts don't say that applicants
+# from India are accepted, and the owner wants only jobs Indians can apply for (18 Dec 2026).
 SEHA_API = "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/"
 SEHA_JOB = "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/"
 SEHA_SEARCHES = ["nurse", "midwife", "health care assistant"]
@@ -345,7 +346,7 @@ def jobbank(today, known):
         url = "https://www.jobbank.gc.ca/jobsearch/jobposting/" + jid
         prev = known.get(url)
         # reuse a card only once it has its closing date (older runs missed the date format)
-        if prev and prev.get("closes") and prev["closes"] >= today.isoformat():
+        if prev and prev.get("closes") and prev.get("abroad") and prev["closes"] >= today.isoformat():
             prev["checked"] = today.isoformat()
             out.append(prev)
             continue
@@ -359,6 +360,10 @@ def jobbank(today, known):
         time.sleep(1)
         text = plain(page)
         if not re.search(r"Labour Market Impact Assessment|LMIA", text):
+            continue
+        # Job Bank's "Who can apply" box: only postings that take people without a Canadian work
+        # permit, so someone in India can apply (others want a permit holder already in Canada)
+        if not re.search(r"with or without a valid Canadian work permit", text, re.I):
             continue
         t = re.search(r'<span property="title"[^>]*>\s*([^<]+)<', page) or re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S)
         title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t.group(1)))).strip() if t else kw
@@ -386,7 +391,7 @@ def jobbank(today, known):
             "who": None, "how": None, "free": None, "fee": None, "vacancies": None,
             "closes": closes, "posted": (posted.group(1) if posted.group(1)[0].isdigit() else long_date(posted.group(1))) if posted else None,
             "kind": "nurse" if NURSE.search(title) and not re.search(r"aide|support worker|caregiver", title, re.I) else "care",
-            "flag": "lmia", "first_seen": (prev or {}).get("first_seen") or today.isoformat(), "checked": today.isoformat(),
+            "flag": "lmia", "abroad": True, "first_seen": (prev or {}).get("first_seen") or today.isoformat(), "checked": today.isoformat(),
         })
     return out
 
@@ -651,7 +656,7 @@ def main():
         jobs.append(rec)
 
     # overseas governments' job boards: read directly, titles translated in one batch
-    for s, reader in zip(ABROAD, (nhs, jobbank, seha)):
+    for s, reader in zip(ABROAD, (nhs, jobbank)):
         try:
             got = reader(today, known)
             jobs += got
@@ -668,6 +673,7 @@ def main():
     down = {s["id"] for s in status if not s["ok"]}
     urls = {j["url"] for j in jobs}
     jobs += [j for j in known.values() if j["source"] in down and j["url"] not in urls]
+    jobs = [j for j in jobs if j["source"] != "seha"]
 
     def live(j):
         if j.get("closes"):
