@@ -247,6 +247,13 @@ def plain(page):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", page)))).strip()
 
 
+def uk_place(s):
+    """'Warwick Hospital Lakin Road Warwick CV34 5BW United Kingdom' -> 'Warwick Hospital Lakin Road Warwick'."""
+    s = re.sub(r"\s*United Kingdom\s*$", "", s.strip())
+    s = re.sub(r"\s*[A-Z]{1,2}\d[A-Z\d]? ?\d[A-Z]{2}\s*$", "", s)
+    return s[:110] or None
+
+
 def nhs(today, known):
     """NHS Jobs adverts for nurses and midwives that welcome applicants needing visa sponsorship."""
     ids = []
@@ -296,7 +303,7 @@ def nhs(today, known):
             "title": {"en": title, "ml": None},
             "country": {"en": "United Kingdom", "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"},
             "employer": {"en": html.unescape(emp.group(1)).strip(), "ml": None} if emp else None,
-            "place": loc.group(1).strip()[:120] if loc else None,
+            "place": uk_place(loc.group(1)) if loc else None,
             "pay": {"en": pay.group(1) + (" · Band " + band.group(1) if band else ""), "ml": None} if pay else None,
             "who": None, "how": None, "free": None, "fee": None, "vacancies": None,
             "closes": closes, "posted": None, "kind": "care" if re.search(r"care assistant|support worker|carer", title, re.I) else "nurse",
@@ -608,7 +615,9 @@ def main():
     out = {"updated": today.isoformat(), "sources": status, "jobs": jobs, "seen": seen_now, "titles": titles}
     print(len(jobs), "jobs on the page;", calls, "Gemini calls")
     if dry:
-        print(json.dumps(jobs, ensure_ascii=False, indent=1)[:6000])
+        for src in ("norka", "odepc", "omcl", "nhs", "jobbank"):
+            for j in [x for x in jobs if x["source"] == src][:3]:
+                print(json.dumps({k: j.get(k) for k in ("url", "title", "employer", "place", "pay", "closes", "posted", "kind", "flag")}, ensure_ascii=False))
         return
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
