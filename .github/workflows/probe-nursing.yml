@@ -1,0 +1,33 @@
+name: Probe nursing sources (one-off)
+on:
+  workflow_dispatch: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+          show() { python3 -c "
+          import re,html,sys
+          t=open('p.html',encoding='utf8',errors='replace').read()
+          for m in re.finditer(r'<(input|select|option)[^>]*(name|value)=\"([^\"]{1,60})\"[^>]*>',t):
+              s=m.group(0)
+              if re.search(r'spons|visa|internat|lmia|foreign|abroad|overseas',s,re.I): print('FORM',s[:200])
+          for h,x in re.findall(r'<a[^>]+href=\"([^\"#]+)\"[^>]*>(.*?)</a>',t,re.S):
+              x=re.sub(r'<[^>]+>','',x).strip()
+              if re.search(r'nurs|spons|visa|internat|lmia|job',h+x,re.I) and x: print('LINK',x[:70],'->',html.unescape(h)[:150])
+          s=re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',t); s=html.unescape(re.sub(r'<[^>]+>','\n',s))
+          ls=[re.sub(r'\s+',' ',z).strip() for z in s.split('\n')]
+          print('\n'.join('TXT '+l for l in ls if len(l)>3)[:1800])" | head -70; }
+          for u in \
+            'https://www.jobs.nhs.uk/candidate/search/results?keyword=staff%20nurse&skipPhonetic=false&language=en' \
+            'https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=registered+nurse&sort=M' \
+            'https://www.jobbank.gc.ca/jobsearch/feed/jobSearchRSSfeed?searchstring=registered%20nurse&sort=D' \
+            'https://about.hse.ie/jobs/job-search/' \
+            'https://careers.hamad.qa/' \
+            'https://www.healthnz.govt.nz/careers' \
+            'https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?was=Pflegefachkraft&size=3' ; do
+            echo "=================== $u"
+            curl -sSL -m 60 -A "$UA" -H 'X-API-Key: jobboerse-jobsuche' -o p.html -w 'HTTP %{http_code} %{content_type} %{size_download}B final=%{url_effective}\n' "$u" || echo FAILED
+            if head -c 1 p.html | grep -q '[{[]'; then head -c 1500 p.html; echo; elif head -c 100 p.html | grep -q '<?xml'; then head -c 2500 p.html; echo; else show; fi
+          done
