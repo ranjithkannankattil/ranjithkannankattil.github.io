@@ -7,27 +7,25 @@ jobs:
     steps:
       - run: |
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
-          show() { python3 -c "
-          import re,html,sys
-          t=open('p.html',encoding='utf8',errors='replace').read()
-          for m in re.finditer(r'<(input|select|option)[^>]*(name|value)=\"([^\"]{1,60})\"[^>]*>',t):
-              s=m.group(0)
-              if re.search(r'spons|visa|internat|lmia|foreign|abroad|overseas',s,re.I): print('FORM',s[:200])
-          for h,x in re.findall(r'<a[^>]+href=\"([^\"#]+)\"[^>]*>(.*?)</a>',t,re.S):
-              x=re.sub(r'<[^>]+>','',x).strip()
-              if re.search(r'nurs|spons|visa|internat|lmia|job',h+x,re.I) and x: print('LINK',x[:70],'->',html.unescape(h)[:150])
-          s=re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',t); s=html.unescape(re.sub(r'<[^>]+>','\n',s))
-          ls=[re.sub(r'\s+',' ',z).strip() for z in s.split('\n')]
-          print('\n'.join('TXT '+l for l in ls if len(l)>3)[:1800])" | head -70; }
-          for u in \
-            'https://www.jobs.nhs.uk/candidate/search/results?keyword=staff%20nurse&skipPhonetic=false&language=en' \
-            'https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=registered+nurse&sort=M' \
-            'https://www.jobbank.gc.ca/jobsearch/feed/jobSearchRSSfeed?searchstring=registered%20nurse&sort=D' \
-            'https://about.hse.ie/jobs/job-search/' \
-            'https://careers.hamad.qa/' \
-            'https://www.healthnz.govt.nz/careers' \
-            'https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?was=Pflegefachkraft&size=3' ; do
-            echo "=================== $u"
-            curl -sSL -m 60 -A "$UA" -H 'X-API-Key: jobboerse-jobsuche' -o p.html -w 'HTTP %{http_code} %{content_type} %{size_download}B final=%{url_effective}\n' "$u" || echo FAILED
-            if head -c 1 p.html | grep -q '[{[]'; then head -c 1500 p.html; echo; elif head -c 100 p.html | grep -q '<?xml'; then head -c 2500 p.html; echo; else show; fi
+          curl -sSL -m 60 -A "$UA" -o jb.html 'https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=registered+nurse&sort=M'
+          python3 - <<'P'
+          import re,html
+          t=open('jb.html',encoding='utf8',errors='replace').read()
+          for m in re.finditer(r'<input[^>]+name="lmiagroup"[^>]*>\s*(?:<label[^>]*>)?([^<]*(?:<[^>]+>[^<]*){0,4})',t):
+              du=re.search(r'data-url="([^"]+)"',m.group(0)); print('LMIA', html.unescape(du.group(1)) if du else '', '|', re.sub(r'<[^>]+>|\s+',' ',m.group(1))[:120])
+          i=t.find('lmiaitem_0'); print('CTX', re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',t[i-1500:i+1500]))[:900])
+          P
+          echo "== feed"; curl -sSL -m 60 -A "$UA" 'https://www.jobbank.gc.ca/jobsearch/feed/jobSearchRSSfeed?searchstring=registered%20nurse&sort=D' | head -c 3000; echo
+          echo "== NHS advert"
+          for id in G0005-26-00001 E0358-26-0620 C9369-26-0922; do
+            curl -sSL -m 60 -A "$UA" "https://www.jobs.nhs.uk/candidate/jobadvert/$id" -o a.html
+            python3 - <<'P'
+          import re,html
+          t=open('a.html',encoding='utf8',errors='replace').read()
+          for k in ['id="employer_name"','id="salary_heading"','id="closing_date"','id="employer_address','data-test="heading-title"','sponsor']:
+              i=t.find(k)
+              if i>=0: print('KEY',k,'::',re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',t[i-300:i+500])))[:420])
+          P
           done
+          curl -sSL -m 60 -A "$UA" -o s.html 'https://www.jobs.nhs.uk/candidate/search/results?keyword=staff%20nurse&sort=publicationDateDesc&language=en'
+          grep -oE 'name="[a-zA-Z]+"[^>]*value="[^"]*"|<option[^>]*value="[^"]*"' s.html | sort -u | head -60
