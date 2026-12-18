@@ -62,7 +62,12 @@ SOURCES = [
 ABROAD = [
     {"id": "nhs", "name": "NHS Jobs", "by": "UK National Health Service", "url": "https://www.jobs.nhs.uk/"},
     {"id": "jobbank", "name": "Job Bank", "by": "Government of Canada", "url": "https://www.jobbank.gc.ca/"},
+    {"id": "seha", "name": "SEHA", "by": "Abu Dhabi Health Services (government)", "url": "https://www.seha.ae/careers"},
 ]
+SEHA_API = "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/"
+SEHA_JOB = "https://fa-eutv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/"
+SEHA_SEARCHES = ["nurse", "midwife", "health care assistant"]
+SEHA_DAYS = 240        # an advert with no end date stays this long after posting
 NHS_SEARCHES = ["registered nurse", "staff nurse", "midwife"]
 NHS_PAGES = 5          # 10 adverts a page, newest first, per search
 SPONSOR = re.compile(r"skilled worker sponsorship to work in the UK are welcome", re.I)
@@ -383,6 +388,61 @@ def jobbank(today, known):
     return out
 
 
+def seha(today, known):
+    """SEHA (Abu Dhabi's government health service) nursing posts, except those for UAE nationals only."""
+    reqs = {}
+    for kw in SEHA_SEARCHES:
+        for off in (0, 25, 50, 75):
+            u = (SEHA_API + "recruitingCEJobRequisitions?onlyData=true&expand=requisitionList&finder=findReqs;"
+                 "siteNumber=CX_1,keyword=%s,limit=25,offset=%d,sortBy=POSTING_DATES_DESC" % (urllib.parse.quote(kw), off))
+            items = (json.loads(fetch(u, accept_json=True)).get("items") or [{}])[0].get("requisitionList") or []
+            for r in items:
+                reqs.setdefault(str(r["Id"]), r)
+            if len(items) < 25:
+                break
+    out = []
+    for rid, r in reqs.items():
+        title = (r.get("Title") or "").strip()
+        if not NURSE.search(title) or re.search(r"UAE National|Emirati", title, re.I):
+            continue
+        posted = (r.get("PostedDate") or "")[:10] or None
+        url = SEHA_JOB + rid
+        prev = known.get(url)
+        if prev and (not prev.get("closes") or prev["closes"] >= today.isoformat()):
+            prev["checked"] = today.isoformat()
+            out.append(prev)
+            continue
+        try:
+            d = json.loads(fetch(SEHA_API + "recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;"
+                                 "Id=%%22%s%%22,siteNumber=CX_1" % rid, accept_json=True))["items"][0]
+        except Exception as e:  # noqa: BLE001
+            print("SEHA job unreadable", rid, str(e)[:60])
+            continue
+        time.sleep(1)
+        qual = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", d.get("ExternalQualificationsStr") or ""))).strip()
+        if re.search(r"UAE National|Emirati only|current SEHA (employees|staff) only", qual, re.I):
+            continue
+        end = (d.get("ExternalPostedEndDate") or "")[:10] or None
+        if end and end < today.isoformat():
+            continue
+        if not end and posted and posted < (today - timedelta(days=SEHA_DAYS)).isoformat():
+            continue
+        place = ", ".join(x.get("Name", "") for x in (r.get("secondaryLocations") or [])[:1]) or r.get("PrimaryLocation")
+        out.append({
+            "id": hashlib.sha1(url.encode()).hexdigest()[:12], "source": "seha", "url": url,
+            "title": {"en": title, "ml": None},
+            "country": {"en": "UAE", "ml": "യുഎഇ"},
+            "employer": {"en": "SEHA · " + (d.get("LegalEmployer") or "Abu Dhabi Health Services"), "ml": None},
+            "place": place,
+            "pay": None, "who": {"en": qual[:300] + ("…" if len(qual) > 300 else ""), "ml": None} if qual else None,
+            "how": None, "free": None, "fee": None, "vacancies": None,
+            "closes": end, "posted": posted,
+            "kind": "care" if re.search(r"care assistant|assistant", title, re.I) and not re.search(r"nurse", title, re.I) else "nurse",
+            "flag": "check", "first_seen": (prev or {}).get("first_seen") or today.isoformat(), "checked": today.isoformat(),
+        })
+    return out
+
+
 def translate_titles(jobs, key, models, cache):
     """One Gemini call per run for the English titles that have no Malayalam yet."""
     need = sorted({j["title"]["en"] for j in jobs if not j["title"].get("ml") and j["title"]["en"] not in cache})
@@ -588,7 +648,7 @@ def main():
         jobs.append(rec)
 
     # overseas governments' job boards: read directly, titles translated in one batch
-    for s, reader in zip(ABROAD, (nhs, jobbank)):
+    for s, reader in zip(ABROAD, (nhs, jobbank, seha)):
         try:
             got = reader(today, known)
             jobs += got
@@ -610,11 +670,12 @@ def main():
         if j.get("closes"):
             return j["closes"] >= today.isoformat()
         start = j.get("posted") or j.get("first_seen") or today.isoformat()
-        return start >= (today - timedelta(days=MAX_AGE)).isoformat()
+        days = SEHA_DAYS if j["source"] == "seha" else MAX_AGE
+        return start >= (today - timedelta(days=days)).isoformat()
 
     jobs = [j for j in jobs if live(j)]
     # government recruiters in India first, then the overseas boards; soonest deadline first within each
-    rank = {"norka": 0, "odepc": 0, "omcl": 0, "nhs": 1, "jobbank": 1}
+    rank = {"norka": 0, "odepc": 0, "omcl": 0, "nhs": 1, "jobbank": 1, "seha": 1}
     jobs.sort(key=lambda j: (rank.get(j["source"], 1), j.get("closes") or "9999", j["title"]["en"]))
     out = {"updated": today.isoformat(), "sources": status, "jobs": jobs, "seen": seen_now, "titles": titles}
     print(len(jobs), "jobs on the page;", calls, "Gemini calls")
