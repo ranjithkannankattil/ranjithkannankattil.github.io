@@ -219,7 +219,11 @@ NORKA Roots (nifl.norkaroots.org WordPress feed), ODEPC (job/get-job feed + job 
 `check-nursing-jobs.yml` runs `scripts/check_nursing_jobs.py` every Monday and Thursday (no Claude): Gemini (free key) turns
 each new or changed nursing notice into an English + Malayalam card from the notice text only; a closing date needs its exact
 quote on the notice, or the recruiter's own "Apply by" / URL deadline. Closed jobs drop off; undated ones after 120 days.
-Unchanged notices aren't sent to Gemini again. Don't add private agencies or job boards. Keep the disclaimer and MEA scam box.
+Unchanged notices aren't sent to Gemini again. Same evening he asked for overseas governments' own job sites too:
+NHS Jobs (UK; only adverts with the "Skilled worker sponsorship ... welcome" line, nurse/midwife searches) and Canada's
+Job Bank (only postings whose employer asked for an LMIA, `fskl=101010`). Their fields are read straight from the advert
+(`flag: sponsor|lmia`), no Gemini per job; titles get one batched Malayalam translation (cached in `titles`).
+Don't add private agencies or commercial job boards. Keep the disclaimer and MEA scam box.
 
 ## Milan expat guide (expat/milan/, built by scripts/build_expat.py)
 Edit the content in `scripts/expat/milan/<topic>.html`, then run `python3 scripts/build_expat.py` and commit both.

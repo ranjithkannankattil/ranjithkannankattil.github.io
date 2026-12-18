@@ -10,10 +10,10 @@
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var MONTHS_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var MONTHS_ML = ['ജനുവരി', 'ഫെബ്രുവരി', 'മാർച്ച്', 'ഏപ്രിൽ', 'മെയ്', 'ജൂൺ', 'ജൂലൈ', 'ഓഗസ്റ്റ്', 'സെപ്റ്റംബർ', 'ഒക്ടോബർ', 'നവംബർ', 'ഡിസംബർ'];
-  var SRC = { norka: 'NORKA Roots', odepc: 'ODEPC', omcl: 'OMCL' };
+  var SRC = { norka: 'NORKA Roots', odepc: 'ODEPC', omcl: 'OMCL', nhs: 'NHS Jobs (UK)', jobbank: 'Job Bank (Canada)' };
   var T = {
-    ml: { all: 'എല്ലാം', allC: 'എല്ലാ രാജ്യങ്ങളും', allS: 'എല്ലാ ഏജൻസികളും', allK: 'എല്ലാ ജോലികളും', nurse: 'നഴ്സ്', care: 'കെയർഗിവർ', jobs: ' ഒഴിവുകൾ', job: ' ഒഴിവ്', who: 'ആർക്കൊക്കെ', pay: 'ശമ്പളം', how: 'എങ്ങനെ അപേക്ഷിക്കാം', fee: 'ഫീസ്', last: 'അവസാന തീയതി', left: ' ദിവസം കൂടി', today: 'ഇന്ന് അവസാനിക്കും', nodate: 'തീയതി അറിയിപ്പിൽ നോക്കുക', free: 'സൗജന്യ റിക്രൂട്ട്മെന്റ്', vac: ' ഒഴിവുകൾ', notice: 'ഔദ്യോഗിക അറിയിപ്പ്', ph: 'ജോലി, രാജ്യം, സ്ഥാപനം', note: 'NORKA Roots, ODEPC, OMCL സൈറ്റുകൾ എല്ലാ തിങ്കളും വ്യാഴവും പരിശോധിക്കുന്നു. അവസാനം പരിശോധിച്ചത്: ', down: ' ഈ തവണ വായിക്കാനായില്ല; മുൻപത്തെ വിവരങ്ങൾ കാണിക്കുന്നു.', mistake: ' തെറ്റ് കണ്ടാൽ എഴുതുക: ', share: 'പങ്കിടുക', copied: 'ലിങ്ക് കോപ്പി ചെയ്തു' },
-    en: { all: 'All', allC: 'All countries', allS: 'All recruiters', allK: 'All jobs', nurse: 'Nurse', care: 'Caregiver', jobs: ' vacancies', job: ' vacancy', who: 'Who can apply', pay: 'Pay', how: 'How to apply', fee: 'Fee', last: 'Last date', left: ' days left', today: 'Closes today', nodate: 'See the notice for dates', free: 'Free recruitment', vac: ' vacancies', notice: 'Official notice', ph: 'Job, country, employer', note: 'NORKA Roots, ODEPC and OMCL are checked every Monday and Thursday. Last checked: ', down: ' could not be read this time, so earlier details are shown.', mistake: ' Spotted a mistake? Write to ', share: 'Share', copied: 'Link copied' }
+    ml: { all: 'എല്ലാം', allC: 'എല്ലാ രാജ്യങ്ങളും', allS: 'എല്ലാ ഏജൻസികളും', allK: 'എല്ലാ ജോലികളും', nurse: 'നഴ്സ്', care: 'കെയർഗിവർ', where: 'സ്ഥലം', why: 'വിദേശികൾക്ക് അപേക്ഷിക്കാമോ', sponsor: 'ഈ തൊഴിലുടമ വിസ സ്പോൺസർഷിപ്പ് (Skilled Worker visa) ആവശ്യമുള്ളവരുടെ അപേക്ഷകൾ സ്വാഗതം ചെയ്യുന്നു. യുകെയിൽ നഴ്സായി ജോലി ചെയ്യാൻ NMC രജിസ്ട്രേഷൻ വേണം.', lmia: 'വിദേശ തൊഴിലാളിയെ നിയമിക്കാനുള്ള അനുമതിയായ LMIA-യ്ക്ക് തൊഴിലുടമ അപേക്ഷിച്ചിട്ടുണ്ട്.', lmiaN: ' കാനഡയിൽ നഴ്സായി ജോലി ചെയ്യാൻ ആ പ്രവിശ്യയിലെ രജിസ്ട്രേഷൻ വേണം.', direct: 'ഔദ്യോഗിക പരസ്യത്തിൽ തൊഴിലുടമയ്ക്ക് നേരിട്ട് അപേക്ഷിക്കുക. അപേക്ഷിക്കാൻ ആർക്കും പണം നൽകരുത്.', abroadNote: 'വിദേശ സർക്കാരുകളുടെ ഔദ്യോഗിക ജോലി സൈറ്റുകൾ', jobs: ' ഒഴിവുകൾ', job: ' ഒഴിവ്', who: 'ആർക്കൊക്കെ', pay: 'ശമ്പളം', how: 'എങ്ങനെ അപേക്ഷിക്കാം', fee: 'ഫീസ്', last: 'അവസാന തീയതി', left: ' ദിവസം കൂടി', today: 'ഇന്ന് അവസാനിക്കും', nodate: 'തീയതി അറിയിപ്പിൽ നോക്കുക', free: 'സൗജന്യ റിക്രൂട്ട്മെന്റ്', vac: ' ഒഴിവുകൾ', notice: 'ഔദ്യോഗിക അറിയിപ്പ്', ph: 'ജോലി, രാജ്യം, സ്ഥാപനം', note: 'NORKA Roots, ODEPC, OMCL, NHS Jobs, Canada Job Bank സൈറ്റുകൾ എല്ലാ തിങ്കളും വ്യാഴവും പരിശോധിക്കുന്നു. അവസാനം പരിശോധിച്ചത്: ', down: ' ഈ തവണ വായിക്കാനായില്ല; മുൻപത്തെ വിവരങ്ങൾ കാണിക്കുന്നു.', mistake: ' തെറ്റ് കണ്ടാൽ എഴുതുക: ', share: 'പങ്കിടുക', copied: 'ലിങ്ക് കോപ്പി ചെയ്തു' },
+    en: { all: 'All', allC: 'All countries', allS: 'All recruiters', allK: 'All jobs', nurse: 'Nurse', care: 'Caregiver', where: 'Where', why: 'Open to overseas applicants?', sponsor: 'This employer welcomes applicants who need Skilled Worker visa sponsorship. Nurses need NMC registration to work in the UK.', lmia: 'The employer has asked for an LMIA, the permit to hire a foreign worker.', lmiaN: ' Nurses need registration in that province to work in Canada.', direct: 'Apply directly to the employer through the official advert. Never pay anyone to apply.', abroadNote: 'Overseas governments’ official job sites', jobs: ' vacancies', job: ' vacancy', who: 'Who can apply', pay: 'Pay', how: 'How to apply', fee: 'Fee', last: 'Last date', left: ' days left', today: 'Closes today', nodate: 'See the notice for dates', free: 'Free recruitment', vac: ' vacancies', notice: 'Official notice', ph: 'Job, country, employer', note: 'NORKA Roots, ODEPC, OMCL, NHS Jobs and Canada’s Job Bank are checked every Monday and Thursday. Last checked: ', down: ' could not be read this time, so earlier details are shown.', mistake: ' Spotted a mistake? Write to ', share: 'Share', copied: 'Link copied' }
   };
 
   var lang = 'ml';
@@ -72,6 +72,12 @@
   }
 
   function row(k, o) { return o && tx(o) ? '<dt>' + esc(t(k)) + '</dt><dd>' + esc(tx(o)) + '</dd>' : ''; }
+  function line(k, s) { return s ? '<dt>' + esc(t(k)) + '</dt><dd>' + esc(s) + '</dd>' : ''; }
+  function why(j) {
+    if (j.flag === 'sponsor') return t('sponsor');
+    if (j.flag === 'lmia') return t('lmia') + ((j.kind || 'nurse') === 'nurse' ? t('lmiaN') : '');
+    return '';
+  }
 
   function card(j) {
     var when;
@@ -88,7 +94,7 @@
       '<p class="nj-tags">' + when +
       (j.free === true ? '<span class="nj-free">' + esc(t('free')) + '</span>' : '') +
       (j.vacancies ? '<span class="nj-vac">' + j.vacancies + esc(t('vac')) + '</span>' : '') + '</p>' +
-      '<dl>' + row('who', j.who) + row('pay', j.pay) + row('how', j.how) + (j.free !== true ? row('fee', j.fee) : '') + '</dl>' +
+      '<dl>' + line('where', j.place) + line('why', why(j)) + row('who', j.who) + row('pay', j.pay) + (j.flag ? line('how', t('direct')) : row('how', j.how)) + (j.free !== true ? row('fee', j.fee) : '') + '</dl>' +
       '<div class="nj-acts"><a class="nj-go" href="' + esc(j.url) + '" target="_blank" rel="noopener">' + esc(t('notice')) + ' ↗</a>' +
       '<button class="nj-share" type="button" data-share="' + esc(j.id) + '">' + esc(t('share')) + '</button></div>' +
       '</li>';
