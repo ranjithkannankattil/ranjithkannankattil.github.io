@@ -247,6 +247,9 @@ def plain(page):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", page)))).strip()
 
 
+UK = {"en": "United Kingdom", "ml": "യുകെ"}
+
+
 def uk_place(s):
     """'Warwick Hospital Lakin Road Warwick CV34 5BW United Kingdom' -> 'Warwick Hospital Lakin Road Warwick'."""
     s = re.sub(r"\s*United Kingdom\s*$", "", s.strip())
@@ -278,6 +281,7 @@ def nhs(today, known):
         prev = known.get(url)
         if prev and prev.get("closes", "") >= today.isoformat():
             prev["checked"] = today.isoformat()
+            prev["country"] = UK
             out.append(prev)  # already read; its details don't change
             continue
         try:
@@ -301,7 +305,7 @@ def nhs(today, known):
         out.append({
             "id": hashlib.sha1(url.encode()).hexdigest()[:12], "source": "nhs", "url": url,
             "title": {"en": title, "ml": None},
-            "country": {"en": "United Kingdom", "ml": "യുണൈറ്റഡ് കിങ്ഡം (യുകെ)"},
+            "country": UK,
             "employer": {"en": html.unescape(emp.group(1)).strip(), "ml": None} if emp else None,
             "place": uk_place(loc.group(1)) if loc else None,
             "pay": {"en": pay.group(1) + (" · Band " + band.group(1) if band else ""), "ml": None} if pay else None,
