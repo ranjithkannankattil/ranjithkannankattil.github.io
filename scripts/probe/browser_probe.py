@@ -4,8 +4,7 @@ from playwright.sync_api import sync_playwright
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 SIG = re.compile(r"[^.]{0,120}(sponsor|visa|overseas|international (?:applicants|nurses|candidates)|work permit|relocation|non-EU|outside the EU|482|skills in demand)[^.]{0,140}", re.I)
 
-print("== WORKFORCE AU API by plain request")
-try:
+if False:
     req = urllib.request.Request("https://www.workforceaustralia.gov.au/api/v1/global/vacancies/?searchText=registered%20nurse%20sponsorship", headers={"User-Agent": UA, "Accept": "application/json"})
     d = json.load(urllib.request.urlopen(req, timeout=60))
     print("TOTAL", d.get("totalCount"), "KEYS", list(d.keys()))
@@ -13,8 +12,6 @@ try:
     for x in d["results"][:6]:
         r = x["result"]; desc = r.get("description") or ""
         print("AU", r.get("title"), "|", r.get("employerName") or r.get("organisationName"), "|", [m.group(0)[:200] for m in SIG.finditer(desc)][:2])
-except Exception as e:
-    print("AU ERR", e)
 
 with sync_playwright() as p:
     b = p.chromium.launch()
@@ -23,12 +20,16 @@ with sync_playwright() as p:
     print("== HEALTH NZ")
     page.goto("https://jobs.tewhatuora.govt.nz/jobtools/jncustomsearch.searchResults?in_organid=19739&in_jobDate=All&in_summary=S&in_searchBox=registered%20nurse", wait_until="domcontentloaded", timeout=60000)
     page.wait_for_timeout(9000)
+    try:
+        page.fill("input[name=in_searchBox], #in_searchBox, input[type=search]", "registered nurse"); page.keyboard.press("Enter"); page.wait_for_timeout(8000)
+        print("NZ URL after search", page.url)
+    except Exception as e: print("NZ fill err", e)
     links = page.eval_on_selector_all("a", "els => els.map(e => [e.innerText.trim(), e.getAttribute('href') || ''])")
-    nz = [(t, h) for t, h in links if "jnCounter" in h or "viewFull" in h]
+    nz = [(t, h) for t, h in links if ("jnCounter" in h or "viewFull" in h) and re.search("nurs|midwi", t, re.I)] or [(t, h) for t, h in links if "jnCounter" in h]
     print("NZ LINKS", len(nz)); [print("NZ", t[:90].replace("\n", " "), "->", h[:200]) for t, h in nz[:8]]
     m = re.search(r"(\d+) jobs found", page.inner_text("body")); print("NZ COUNT", m.group(0) if m else None)
     if nz:
-        h = nz[0][1]; h = h if h.startswith("http") else "https://jobs.tewhatuora.govt.nz" + h
+        h = nz[0][1]; h = h if h.startswith("http") else "https://jobs.tewhatuora.govt.nz/jobtools/" + h
         page.goto(h, wait_until="domcontentloaded", timeout=60000); page.wait_for_timeout(6000)
         txt = re.sub(r"\s+", " ", page.inner_text("body"))
         print("NZJOB", txt[:1500]); [print("NZSIG", m.group(0)[:260]) for m in SIG.finditer(txt)][:5]
