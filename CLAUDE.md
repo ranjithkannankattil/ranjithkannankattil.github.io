@@ -71,6 +71,9 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
 - **Most heard / Top rated**: the page and the app add anonymous minutes per station per day to Firestore
   `listens/<day>/s/<collection:station>`; every night `station-stats.yml` runs `scripts/build_station_stats.py` (no Claude)
   and writes `js/station-stats.json` (this week's minutes, star averages). Both read that file; `sw.js` never caches it.
+  Runs at 08:25 and 14:10 UTC, after Firestore's free daily allowance renews (08:00 UTC); the old early run failed 17-19 Dec 2026.
+- **Radio Velvet in numbers** (`radio-stats.html`, his ask 19 Dec 2026): public page of everyone's listening from station-stats.json
+  (incl. `names`) + the velvet-live Worker counts only; no Firestore reads. Linked from the Radio page's Info. Listeners' own links (`mine:`) and removed stations aren't listed.
 - **Settings** (page: `js/radio-settings.js`, localStorage `rv-settings`; app: Settings.kt): 15 colour themes with Malayalam
   names, each light + dark, text size, spacing, visualiser. Defaults = the original look. The page keeps the site's fonts.
 - **Request a station** and app **crash reports** go to Firestore `requests` / `crashes` (owner-only read; one a minute).
