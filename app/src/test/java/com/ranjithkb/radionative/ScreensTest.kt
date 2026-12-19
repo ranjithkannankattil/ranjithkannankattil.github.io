@@ -476,6 +476,8 @@ class ScreensTest {
         save("sc03-boombox-original-dark", drawLookCard(ctx, "boombox", true, true, "velvet", song, artist, st, link))
         save("sc04-valve-mytheme-dark", drawLookCard(ctx, "valve", false, true, "velvet", song, artist, st, link))
         save("sc05-cathedral-original-dark", drawLookCard(ctx, "cathedral", true, true, "velvet", song, artist, st, link))
+        save("sc07-receiver-original-light", drawLookCard(ctx, "receiver", true, false, "velvet", song, artist, st, link))
+        save("sc08-receiver-mytheme-light", drawLookCard(ctx, "receiver", false, false, "velvet", song, artist, st, link))
         save("sc06-digital-mytheme-kadal", drawLookCard(ctx, "digital", false, false, "kadal", song, artist, st, link))
     }
     @Test fun n24_player_visualiser_off_switch() = shot("n24-player-viz-off", false, viz = "off") { Player(true) }
@@ -937,7 +939,7 @@ class ScreensTest {
         md = MediaMetadata.Builder().setStation("Radio Me").setTitle("Udane Jumailath | Shahaja Malappuram | Moyeenkutty Vaidyar Mappila Song")
             .setArtist("Ishal Gallery").setExtras(android.os.Bundle().apply { putString("lang", "Malayalam") }).build()
     }
-    @Composable private fun RealPlayer() = PlayerContent(longNow(), null, "Malayalam", CastUi(true, false), {}, {}, {}, {}, {}, {}, true, {}, {}) {
+    @Composable private fun RealPlayer() = PlayerContent(longNow().also { PlayerHint.gotIt(rule.activity) }, null, "Malayalam", CastUi(true, false), {}, {}, {}, {}, {}, {}, true, {}, {}) {
         // as tall as the real hearts + tags lines
         Column(Modifier.padding(top = 10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Text("♡  5 people love it    ● 1 listening now", fontSize = 14.sp, color = Soft, modifier = Modifier.heightIn(min = 44.dp).padding(top = 12.dp))
@@ -948,6 +950,11 @@ class ScreensTest {
         val b = rule.onNode(hasClickLabel("Share")).fetchSemanticsNode().boundsInRoot
         val h = rule.activity.window.decorView.rootView.height
         assertTrue("Share row on screen (bottom ${b.bottom} of $h)", b.bottom <= h)
+        // the radio sits in the middle of the screen (he saw them off to one side, 19 Dec 2026)
+        val era = Eras.byId(Theme.look) ?: return
+        val r = rule.onNode(hasContentDescription("${era.name} radio", substring = true)).fetchSemanticsNode().boundsInRoot
+        val w = rule.activity.window.decorView.rootView.width
+        assertEquals("${era.name} centred", w / 2f, r.center.x, 3f)
     }
     @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real01() { shot("real01-receiver", false, look = "receiver", animated = true) { RealPlayer() }; shareOnScreen() }
     @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real02() { shot("real02-receiver-velvet", false, look = "receiver", lookColours = "theme", animated = true) { RealPlayer() }; shareOnScreen() }
