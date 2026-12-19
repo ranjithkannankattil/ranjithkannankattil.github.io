@@ -29,6 +29,7 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.rotate
+import androidx.compose.ui.graphics.drawscope.clipPath
 import androidx.compose.ui.graphics.drawscope.withTransform
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.asAndroidBitmap
@@ -81,15 +82,17 @@ object Eras {
 
     /** The radio's own colours. */
     class Skin(val bodyTop: Color, val bodyBottom: Color, val body2: Color, val panel: Color, val panelInk: Color, val metal: Color,
-               val needle: Color, val glow: Color, val grille: Color, val grilleBg: Color)
+               val needle: Color, val glow: Color, val grille: Color, val grilleBg: Color,
+               /** What the cabinet is made of, for its surface: "paint", "wood", "brushed" (aluminium), "woodcase" (aluminium front in a walnut case). */
+               val material: String = "paint")
     private fun c(v: Long) = Color(v)
     private val ORIGINAL = mapOf(
-        "cathedral" to Skin(c(0xFF7A4A26), c(0xFF4A2A12), c(0xFF3A200C), c(0xFFF3E6C8), c(0xFF2B1A0E), c(0xFFC59A4A), c(0xFFB23A1E), c(0xFFFFB347), c(0xFF3A200C), c(0xFFD8C29A)),
-        "valve" to Skin(c(0xFF5A3A28), c(0xFF2E1C12), c(0xFF24160E), c(0xFFF3E6C8), c(0xFF2B1A12), c(0xFFD8C29A), c(0xFFC23A1E), c(0xFFFFB347), c(0xFF3A2414), c(0xFFE3D2A8)),
+        "cathedral" to Skin(c(0xFF7A4A26), c(0xFF4A2A12), c(0xFF3A200C), c(0xFFF3E6C8), c(0xFF2B1A0E), c(0xFFC59A4A), c(0xFFB23A1E), c(0xFFFFB347), c(0xFF3A200C), c(0xFFD8C29A), "wood"),
+        "valve" to Skin(c(0xFF5A3A28), c(0xFF2E1C12), c(0xFF24160E), c(0xFFF3E6C8), c(0xFF2B1A12), c(0xFFD8C29A), c(0xFFC23A1E), c(0xFFFFB347), c(0xFF3A2414), c(0xFFE3D2A8), "wood"),
         "transistor" to Skin(c(0xFFB07A46), c(0xFF7A4E28), c(0xFF4A2E16), c(0xFFF7F2E6), c(0xFF2A2420), c(0xFFD9D9D9), c(0xFFD23A2A), c(0xFFFFB347), c(0xFF5A5A5A), c(0xFFC8C8C8)),
-        "receiver" to Skin(c(0xFFD7D9DC), c(0xFFA9ADB2), c(0xFF2A2C30), c(0xFF1A3B5C), c(0xFFBFE3FF), c(0xFF2A2C30), c(0xFFFF6A3A), c(0xFF7FC8FF), c(0xFF2A2C30), c(0xFF9AA0A6)),
+        "receiver" to Skin(c(0xFFD7D9DC), c(0xFFA9ADB2), c(0xFF2A2C30), c(0xFF1A3B5C), c(0xFFBFE3FF), c(0xFF2A2C30), c(0xFFFF6A3A), c(0xFF7FC8FF), c(0xFF2A2C30), c(0xFF9AA0A6), "woodcase"),
         "boombox" to Skin(c(0xFF2C2C2C), c(0xFF141414), c(0xFF0C0C0C), c(0xFF9FB59A), c(0xFF1C2A1A), c(0xFFC8C8C8), c(0xFFE8463A), c(0xFFF2C230), c(0xFF3A3A3A), c(0xFF2A2A2A)),
-        "digital" to Skin(c(0xFF26262A), c(0xFF16161A), c(0xFF2E2E34), c(0xFF061108), c(0xFF7CF08E), c(0xFF8A8A92), c(0xFFE8463A), c(0xFF7CF08E), c(0xFF26262A), c(0xFF16161A)),
+        "digital" to Skin(c(0xFF26262A), c(0xFF16161A), c(0xFF2E2E34), c(0xFF061108), c(0xFF7CF08E), c(0xFF8A8A92), c(0xFFE8463A), c(0xFF7CF08E), c(0xFF26262A), c(0xFF16161A), "brushed"),
     )
     /** Velvet exactly as designed. */
     private val VELVET = Skin(c(0xFF6B2D5C), c(0xFF3A1430), c(0xFF2A1424), c(0xFFF3E6C8), c(0xFF2A1424), c(0xFFC9A86A), c(0xFFE8463A), c(0xFFFFB347), c(0xFF2A1424), c(0xFFD9C49A))
@@ -438,28 +441,101 @@ private fun DrawScope.txt(tm: TextMeasurer, text: String, x: Float, y: Float, si
 
 private fun DrawScope.body(s: Eras.Skin, x: Float, y: Float, w: Float, h: Float, top: Float, bottom: Float) {
     val p = Path().apply { addRoundRect(RoundRect(x, y, x + w, y + h, CornerRadius(top), CornerRadius(top), CornerRadius(bottom), CornerRadius(bottom))) }
-    drawPath(p, Color.Black.copy(alpha = 0.18f), style = Stroke(6f))   // a soft edge so the radio sits on the page
-    drawPath(p, Brush.verticalGradient(listOf(s.bodyTop, s.bodyBottom), y, y + h))
+    // a soft shadow under the cabinet, so it stands on the shelf rather than being printed on the page (realistic looks, 19 Dec 2026)
+    for (i in 1..4) drawPath(Path().apply { addRoundRect(RoundRect(x - i * 1.2f, y + i * 2.2f, x + w + i * 1.2f, y + h + i * 2.6f,
+        CornerRadius(top + i), CornerRadius(top + i), CornerRadius(bottom + i), CornerRadius(bottom + i))) }, Color.Black.copy(alpha = 0.07f))
+    val woodcase = s.material == "woodcase"
+    val cab = if (woodcase) Color(0xFF5A3418) else s.bodyTop
+    val cab2 = if (woodcase) Color(0xFF3A200E) else s.bodyBottom
+    drawPath(p, Brush.verticalGradient(listOf(cab, cab2), y, y + h))
+    clipPath(p) {
+        if (s.material == "wood" || woodcase) grain(x, y, w, h, lerp(cab2, Color.Black, 0.35f))
+        if (woodcase) {
+            // the aluminium front panel, set into the walnut case
+            val fx = x + 8f; val fy = y + 5f; val fw = w - 16f; val fh = h - 10f
+            drawRect(Color.Black.copy(alpha = 0.35f), Offset(fx - 1f, fy - 1f), Size(fw + 2f, fh + 2f))
+            drawRect(Brush.verticalGradient(listOf(s.bodyTop, lerp(s.bodyTop, s.bodyBottom, 0.6f), s.bodyBottom), fy, fy + fh), Offset(fx, fy), Size(fw, fh))
+            brushed(fx, fy, fw, fh)
+            drawRect(Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.55f), Color.Transparent), fy, fy + 3f), Offset(fx, fy), Size(fw, 3f))
+        } else if (s.material == "brushed") brushed(x, y, w, h)
+        // light from above: a sheen at the top, a little shade at the bottom
+        drawRect(Brush.verticalGradient(0f to Color.White.copy(alpha = 0.16f), 0.3f to Color.Transparent, 0.8f to Color.Transparent,
+            1f to Color.Black.copy(alpha = 0.16f), startY = y, endY = y + h), Offset(x, y), Size(w, h))
+    }
+    // the edge catches the light at the top and falls into shadow underneath
+    drawPath(p, Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.45f), Color.Transparent, Color.Black.copy(alpha = 0.45f)), y, y + h), style = Stroke(1.6f))
+}
+
+/** Walnut grain: long wavy lines across the cabinet. The same every time (no randomness), so nothing flickers. */
+private fun DrawScope.grain(x: Float, y: Float, w: Float, h: Float, ink: Color) {
+    val n = (h / 7f).toInt()
+    for (k in 0 until n) {
+        val gp = Path(); val y0 = y + k * h / n
+        var px = x; gp.moveTo(px, y0)
+        while (px <= x + w) { px += 6f; gp.lineTo(px, y0 + 2.6f * sin(px / 41f + k * 1.7f) + 1.3f * sin(px / 13f + k * 0.9f) + 4f * sin(k * 0.37f + px / 160f)) }
+        drawPath(gp, ink.copy(alpha = 0.10f + 0.10f * abs(sin(k * 2.3f))), style = Stroke(0.7f + 0.9f * abs(sin(k * 1.1f))))
+    }
+}
+
+/** Brushed aluminium: fine horizontal hairlines, lighter and darker. */
+private fun DrawScope.brushed(x: Float, y: Float, w: Float, h: Float) {
+    var yy = y; var k = 0
+    while (yy < y + h) {
+        val a = abs(sin(k * 12.9898f) * 43758.547f) % 1f
+        drawLine((if (k % 3 == 0) Color.Black else Color.White).copy(alpha = 0.03f + 0.07f * a), Offset(x, yy), Offset(x + w, yy), 0.6f)
+        yy += 1.1f; k++
+    }
+}
+
+/** Glass over a dial or meter: a dark bezel, a shadow inside the top edge and a soft reflection across the upper half. */
+private fun DrawScope.glass(x: Float, y: Float, w: Float, h: Float) {
+    drawRect(Brush.verticalGradient(listOf(Color.Black.copy(alpha = 0.38f), Color.Transparent), y, y + 7f), Offset(x, y), Size(w, 7f))
+    drawRect(Brush.horizontalGradient(listOf(Color.Black.copy(alpha = 0.18f), Color.Transparent), x, x + 5f), Offset(x, y), Size(5f, h))
+    val r = Path().apply { moveTo(x, y); lineTo(x + w * 0.62f, y); lineTo(x + w * 0.38f, y + h); lineTo(x, y + h); close() }
+    drawPath(r, Brush.linearGradient(listOf(Color.White.copy(alpha = 0.20f), Color.White.copy(alpha = 0.03f)), Offset(x, y), Offset(x + w * 0.5f, y + h)))
+    drawRect(Color.Black.copy(alpha = 0.55f), Offset(x - 1.5f, y - 1.5f), Size(w + 3f, h + 3f), style = Stroke(1.5f))
+    drawLine(Color.White.copy(alpha = 0.35f), Offset(x - 1.5f, y + h + 2f), Offset(x + w + 1.5f, y + h + 2f), 0.8f)
+}
+
+/** A cloth speaker grille: a fine weave over the cloth colour. */
+private fun DrawScope.cloth(path: Path, x: Float, y: Float, w: Float, h: Float) = clipPath(path) {
+    var i = x; while (i < x + w) { drawLine(Color.Black.copy(alpha = 0.07f), Offset(i, y), Offset(i, y + h), 0.6f); i += 2.2f }
+    var j = y; while (j < y + h) { drawLine(Color.White.copy(alpha = 0.05f), Offset(x, j), Offset(x + w, j), 0.6f); j += 2.2f }
 }
 
 private fun DrawScope.knob(tm: TextMeasurer, cx: Float, cy: Float, r: Float, ang: Float, label: String, s: Eras.Skin) {
+    val c = Offset(cx, cy)
     for (a in -135..135 step 27) {
         val rad = Math.toRadians((a - 90).toDouble())
         drawLine(s.metal.copy(alpha = 0.7f), Offset(cx + cos(rad).toFloat() * r * 1.15f, cy + sin(rad).toFloat() * r * 1.15f),
             Offset(cx + cos(rad).toFloat() * r * 1.32f, cy + sin(rad).toFloat() * r * 1.32f), 1f)
     }
-    drawCircle(s.body2, r, Offset(cx, cy))
-    drawCircle(s.metal, r, Offset(cx, cy), style = Stroke(1.4f))
-    drawCircle(s.metal.copy(alpha = 0.35f), r * 0.8f, Offset(cx, cy), style = Stroke(1f))
-    val rad = Math.toRadians((ang - 90).toDouble())
-    drawLine(s.metal, Offset(cx, cy), Offset(cx + cos(rad).toFloat() * r * 0.8f, cy + sin(rad).toFloat() * r * 0.8f), 2.2f, StrokeCap.Round)
+    // the knob's shadow on the panel
+    drawCircle(Color.Black.copy(alpha = 0.14f), r * 1.14f, Offset(cx + 1.8f, cy + 4.2f))
+    drawCircle(Color.Black.copy(alpha = 0.26f), r * 1.02f, Offset(cx + 1f, cy + 2.4f))
+    // the skirt, with knurled grip lines that turn with the knob
+    drawCircle(Brush.verticalGradient(listOf(lerp(s.body2, Color.White, 0.28f), s.body2, lerp(s.body2, Color.Black, 0.45f)), cy - r, cy + r), r, c)
+    rotate(ang, c) {
+        for (i in 0 until 40) rotate(i * 9f, c) { drawLine(Color.Black.copy(alpha = 0.4f), Offset(cx, cy - r * 0.99f), Offset(cx, cy - r * 0.84f), 0.9f) }
+    }
+    // the cap: spun metal that shines as light moves round it
+    val m = s.metal; val cr = r * 0.76f
+    drawCircle(Brush.sweepGradient(listOf(lerp(m, Color.White, 0.6f), lerp(m, Color.Black, 0.28f), lerp(m, Color.White, 0.45f),
+        lerp(m, Color.Black, 0.32f), lerp(m, Color.White, 0.6f)), c), cr, c)
+    for (k in 1..7) drawCircle(Color.White.copy(alpha = 0.05f), cr * k / 7f, c, style = Stroke(0.5f))
+    drawCircle(Brush.linearGradient(listOf(Color.White.copy(alpha = 0.7f), Color.Transparent, Color.Black.copy(alpha = 0.5f)),
+        Offset(cx - cr, cy - cr), Offset(cx + cr, cy + cr)), cr, c, style = Stroke(1.2f))
+    // the pointer: a dark notch cut into the cap
+    rotate(ang, c) { drawRoundRect(lerp(m, Color.Black, 0.75f), Offset(cx - 1.3f, cy - cr * 0.95f), Size(2.6f, cr * 0.5f), CornerRadius(1.3f)) }
     txt(tm, label, cx, cy + r * 1.36f, 7.5f, s.metal, caps = true)
 }
 
 /** The long station dial: scale 88–108, the station's name beside the needle. */
 private fun DrawScope.hdial(tm: TextMeasurer, x: Float, y: Float, w: Float, h: Float, v: RadioVals, s: Eras.Skin, frame: Float) {
     drawRect(s.panel, Offset(x, y), Size(w, h))
-    drawRect(s.glow.copy(alpha = 0.10f + 0.18f * v.level), Offset(x, y), Size(w, h))   // the lamp behind the dial breathes with the music
+    // lit from behind: brightest in the middle, falling off to the ends; the lamp breathes with the music
+    drawRect(Brush.horizontalGradient(listOf(Color.Black.copy(alpha = 0.16f), s.glow.copy(alpha = 0.14f + 0.2f * v.level), Color.Black.copy(alpha = 0.16f)), x, x + w),
+        Offset(x, y), Size(w, h))
     for (i in 0..24) {
         val px = x + 6 + i * (w - 12) / 24
         drawLine(s.panelInk.copy(alpha = 0.8f), Offset(px, y + h), Offset(px, y + h - if (i % 4 == 0) 12 else 6), 1f)
@@ -470,19 +546,25 @@ private fun DrawScope.hdial(tm: TextMeasurer, x: Float, y: Float, w: Float, h: F
     if (nx < x + w / 2) txt(tm, v.station.take(18), nx + 7, y + 5, 7f, s.panelInk, left = true, caps = true)
     else txt(tm, v.station.take(18), nx - 7, y + 5, 7f, s.panelInk, right = true, caps = true)
     drawRect(s.needle.copy(alpha = 0.25f), Offset(nx - 3, y), Size(6f, h))
+    drawRect(Color.Black.copy(alpha = 0.22f), Offset(nx + 1.2f, y), Size(1.4f, h))   // the needle's shadow on the dial
     drawRect(s.needle, Offset(nx - 1, y), Size(2f, h))
-    if (frame > 0) drawRect(s.metal, Offset(x, y), Size(w, h), style = Stroke(frame))
+    glass(x, y, w, h)
+    if (frame > 0) drawRect(s.metal, Offset(x - 1.5f, y - 1.5f), Size(w + 3f, h + 3f), style = Stroke(frame))
 }
 
 private fun DrawScope.lamp(cx: Float, cy: Float, r: Float, c: Color, on: Float) {
-    drawCircle(c.copy(alpha = 0.25f * on), r * 2.4f, Offset(cx, cy))
-    drawCircle(c.copy(alpha = 0.35f + 0.65f * on), r, Offset(cx, cy))
+    drawCircle(Brush.radialGradient(listOf(c.copy(alpha = 0.45f * on), Color.Transparent), Offset(cx, cy), r * 3f), r * 3f, Offset(cx, cy))
+    drawCircle(Color.Black.copy(alpha = 0.5f), r + 1.2f, Offset(cx, cy))           // the bezel
+    drawCircle(Brush.radialGradient(listOf(lerp(c, Color.White, 0.5f * on), c.copy(alpha = 0.35f + 0.65f * on), lerp(c, Color.Black, 0.5f)),
+        Offset(cx - r * 0.3f, cy - r * 0.3f), r * 1.3f), r, Offset(cx, cy))
+    drawCircle(Color.White.copy(alpha = 0.6f), r * 0.28f, Offset(cx - r * 0.35f, cy - r * 0.38f))   // a glint on the lens
 }
 
 private fun DrawScope.cathedral(s: Eras.Skin, v: RadioVals, tm: TextMeasurer) {
     body(s, 0f, 0f, 300f, 412f, 150f, 18f)
     val g = Path().apply { addRoundRect(RoundRect(24f, 24f, 276f, 274f, CornerRadius(126f), CornerRadius(126f), CornerRadius(8f), CornerRadius(8f))) }
     drawPath(g, s.grilleBg)
+    cloth(g, 24f, 24f, 252f, 250f)
     drawPath(g, s.glow.copy(alpha = 0.08f + 0.22f * v.level))     // the warm light through the cloth
     for (i in 0 until 5) {
         val ah = 150f - abs(i - 2) * 28f; val ax = 54f + i * 52f - 15f
@@ -503,6 +585,8 @@ private fun DrawScope.cathedral(s: Eras.Skin, v: RadioVals, tm: TextMeasurer) {
     drawLine(s.needle, Offset(cx, cy), Offset(cx + cos(na).toFloat() * 36, cy + sin(na).toFloat() * 36), 2f, StrokeCap.Round)
     drawCircle(s.panelInk, 4f, Offset(cx, cy))
     txt(tm, v.freqLabel, cx, cy + 14, 8f, s.panelInk)
+    drawArc(Brush.linearGradient(listOf(Color.White.copy(alpha = 0.32f), Color.Transparent), Offset(cx - r, cy - r), Offset(cx, cy)),
+        190f, 120f, true, Offset(cx - r + 5, cy - r + 5), Size(2 * r - 10, 2 * r - 10))     // the convex glass
     knob(tm, 61f, 331f, 22.4f, TuneSpin.angle.floatValue, "Tune", s)
     knob(tm, 239f, 331f, 22.4f, v.k("VOLUME", Eras.angle(v.vol)), "Volume", s)
 }
@@ -510,6 +594,7 @@ private fun DrawScope.cathedral(s: Eras.Skin, v: RadioVals, tm: TextMeasurer) {
 private fun DrawScope.valve(s: Eras.Skin, v: RadioVals, tm: TextMeasurer) {
     body(s, 0f, 0f, 340f, 346f, 26f, 14f)
     drawRoundRect(s.grilleBg, Offset(18f, 18f), Size(304f, 144f), CornerRadius(12f))
+    cloth(Path().apply { addRoundRect(RoundRect(18f, 18f, 322f, 162f, CornerRadius(12f))) }, 18f, 18f, 304f, 144f)
     for (i in 0 until 12) drawRoundRect(s.grille, Offset(34f, 32f + i * 8f), Size(272f, 3f), CornerRadius(2f))
     txt(tm, "VELVET", 170f, 130f, 15f, s.grille, spacing = 4.8f, weight = FontWeight.Normal)
     drawRoundRect(s.metal, Offset(18f, 18f), Size(304f, 144f), CornerRadius(12f), style = Stroke(2f))
@@ -540,23 +625,37 @@ private fun DrawScope.transistor(s: Eras.Skin, v: RadioVals, tm: TextMeasurer) {
 }
 
 private fun DrawScope.vu(tm: TextMeasurer, x: Float, y: Float, w: Float, h: Float, value: Float, label: String, s: Eras.Skin) {
-    drawRect(s.panel, Offset(x, y), Size(w, h))
-    drawRect(s.glow.copy(alpha = 0.18f), Offset(x, y), Size(w, h))
     val cx = x + w / 2; val cy = y + h * 0.95f; val r = h * 0.8f
+    // the meter face, lit from behind by a warm lamp
+    drawRect(s.panel, Offset(x, y), Size(w, h))
+    drawRect(Brush.radialGradient(listOf(s.glow.copy(alpha = 0.26f), Color.Transparent), Offset(cx, y + h * 0.7f), w * 0.62f), Offset(x, y), Size(w, h))
+    // the red zone as an arc, and the scale
+    drawArc(s.needle.copy(alpha = 0.85f), -90f + 22f, 28f, false, Offset(cx - r * 0.9f, cy - r * 0.9f), Size(r * 1.8f, r * 1.8f), style = Stroke(r * 0.045f))
+    drawArc(s.panelInk.copy(alpha = 0.8f), -90f - 50f, 72f, false, Offset(cx - r * 0.9f, cy - r * 0.9f), Size(r * 1.8f, r * 1.8f), style = Stroke(0.8f))
     for (d in -50..50 step 10) {
         val rad = Math.toRadians((d - 90).toDouble())
         drawLine(if (d > 25) s.needle else s.panelInk, Offset(cx + cos(rad).toFloat() * r * 0.86f, cy + sin(rad).toFloat() * r * 0.86f),
-            Offset(cx + cos(rad).toFloat() * r * 0.95f, cy + sin(rad).toFloat() * r * 0.95f), 1.2f)
+            Offset(cx + cos(rad).toFloat() * r * 0.98f, cy + sin(rad).toFloat() * r * 0.98f), 1.2f)
     }
-    val a = Math.toRadians((-50 + 100 * value - 90).toDouble())
-    drawLine(s.panelInk, Offset(cx, cy), Offset(cx + cos(a).toFloat() * r * 0.93f, cy + sin(a).toFloat() * r * 0.93f), 1.6f)
+    listOf(-40 to "20", -18 to "7", 0 to "3", 20 to "0", 40 to "+3").forEach { (d, t) ->
+        val rad = Math.toRadians((d - 90).toDouble())
+        txt(tm, t, cx + cos(rad).toFloat() * r * 1.1f, cy + sin(rad).toFloat() * r * 1.1f - 4f, 5.5f, if (d > 25) s.needle else s.panelInk, weight = FontWeight.Normal)
+    }
     txt(tm, "VU", cx, y + h * 0.42f, 10f, s.panelInk, spacing = 3f)
     txt(tm, label, x + 5, y + h - 13, 7f, s.panelInk, left = true, caps = true)
+    // the needle, with its shadow falling on the face
+    val a = Math.toRadians((-50 + 100 * value - 90).toDouble())
+    val tip = Offset(cx + cos(a).toFloat() * r * 0.95f, cy + sin(a).toFloat() * r * 0.95f)
+    drawLine(Color.Black.copy(alpha = 0.18f), Offset(cx + 2f, cy), tip + Offset(2.5f, 2.5f), 1.6f)
+    drawLine(s.panelInk, Offset(cx, cy), tip, 1.5f)
+    // the pivot housing at the bottom
+    drawArc(Brush.verticalGradient(listOf(Color(0xFF3A3A3A), Color(0xFF101010)), cy - 10f, cy + 10f), 180f, 180f, true, Offset(cx - 14f, cy - 10f), Size(28f, 20f))
+    glass(x, y, w, h)
 }
 
 private fun DrawScope.receiver(s: Eras.Skin, v: RadioVals, tm: TextMeasurer) {
     body(s, 0f, 0f, 340f, 300f, 6f, 6f)
-    drawRect(s.metal, Offset(3f, 0f), Size(334f, 3f))
+    if (s.material != "woodcase") drawRect(s.metal, Offset(3f, 0f), Size(334f, 3f))
     vu(tm, 14f, 14f, 150f, 92f, v.vuL, "Left", s)
     vu(tm, 176f, 14f, 150f, 92f, v.vuR, "Right", s)
     hdial(tm, 14f, 118f, 312f, 64f, v, s, 1f)
@@ -573,15 +672,19 @@ private fun DrawScope.boombox(s: Eras.Skin, v: RadioVals, tm: TextMeasurer) {
     body(s, 0f, 14f, 340f, 170f, 14f, 14f)
     for (cx in listOf(64f, 276f)) {
         val p = 1f + 0.07f * v.level * (if (v.playing) 1f else 0f)   // the cones push out with the beat
-        drawCircle(s.body2, 50f, Offset(cx, 78f))
-        drawCircle(s.metal, 50f * 0.64f, Offset(cx, 78f), style = Stroke(2f))
-        drawCircle(s.grille, 50f * 0.6f * p, Offset(cx, 78f))
-        drawCircle(s.body2, 50f * 0.3f * p, Offset(cx, 78f))
-        drawCircle(s.metal.copy(alpha = 0.6f), 50f, Offset(cx, 78f), style = Stroke(1.5f))
+        val o = Offset(cx, 78f)
+        drawCircle(s.body2, 50f, o)
+        var gy = 34f; while (gy < 124f) { drawLine(s.metal.copy(alpha = 0.25f), Offset(cx - 48f, gy), Offset(cx + 48f, gy), 0.6f); gy += 3f }  // the grille mesh
+        drawCircle(Brush.verticalGradient(listOf(lerp(s.metal, Color.White, 0.4f), lerp(s.metal, Color.Black, 0.4f)), 78f - 32f, 78f + 32f), 50f * 0.64f, o, style = Stroke(3f))
+        // the cone: deep in the middle, with the light catching its rim
+        drawCircle(Brush.radialGradient(listOf(lerp(s.grille, Color.Black, 0.55f), s.grille, lerp(s.grille, Color.White, 0.18f)), o, 30f * p), 50f * 0.6f * p, o)
+        drawCircle(Brush.radialGradient(listOf(lerp(s.body2, Color.White, 0.3f), s.body2), Offset(cx - 4f, 74f), 15f * p), 50f * 0.3f * p, o)   // the dust cap
+        drawCircle(s.metal.copy(alpha = 0.6f), 50f, o, style = Stroke(1.5f))
     }
     drawRect(s.panel, Offset(124f, 30f), Size(92f, 30f))
     drawRect(s.metal, Offset(124f, 30f), Size(92f, 30f), style = Stroke(2f))
     txt(tm, if (v.freqLabel.startsWith("CH")) v.freqLabel else "FM ${v.freqLabel}".take(9), 170f, 33f, 16f, s.panelInk, mono = true)
+    glass(124f, 30f, 92f, 30f)
     drawRoundRect(s.body2, Offset(124f, 68f), Size(92f, 44f), CornerRadius(4f))
     drawRoundRect(s.metal, Offset(124f, 68f), Size(92f, 44f), CornerRadius(4f), style = Stroke(2f))
     for (cx in listOf(148f, 192f)) rotate(if (v.playing) v.t * 120f else 0f, Offset(cx, 90f)) {
@@ -608,6 +711,7 @@ private fun DrawScope.digital(s: Eras.Skin, v: RadioVals, tm: TextMeasurer) {
         if (i == 0) wave.moveTo(x, y) else wave.lineTo(x, y)
     }
     drawPath(wave, s.glow, style = Stroke(2f))
+    glass(14f, 14f, 312f, 104f)
     drawRoundRect(s.metal, Offset(14f, 14f), Size(312f, 104f), CornerRadius(5f), style = Stroke(1f))
     txt(tm, "${v.freqLabel}${if (v.freqLabel.startsWith("CH")) "" else " MHz"}", 318f, 19f, 10f, if (Palettes.luma(s.panel) > 0.5f) s.panelInk else s.glow, mono = true, right = true)
     for (k in 0 until 20) {

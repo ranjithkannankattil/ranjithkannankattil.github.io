@@ -17,6 +17,8 @@ import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.Alignment
 import androidx.media3.common.MediaMetadata
 import org.junit.Rule
 import org.junit.Assert.*
@@ -929,4 +931,32 @@ class ScreensTest {
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo09() = promoShot("09-valve-dark", dark = true, look = "valve", animated = true) { Player(true) }
     @Test @Config(qualifiers = "w960dp-h540dp-land-television-xhdpi") fun promo10() = promoShot("10-tv", dark = true) { Tv() }
     @Test @Config(qualifiers = "w360dp-h720dp-xxhdpi") fun promo11() = promoShot("11-tags-hearts") { TagSheet("malayalam:radiomalabar", "Radio Malabar", "malayalam", listOf("80s", "Retro")) {} }
+
+    // ---- 19 Dec 2026: the whole player on one screen, the song title scrolling, radios with real materials
+    private fun longNow() = now(true).apply {
+        md = MediaMetadata.Builder().setStation("Radio Me").setTitle("Udane Jumailath | Shahaja Malappuram | Moyeenkutty Vaidyar Mappila Song")
+            .setArtist("Ishal Gallery").setExtras(android.os.Bundle().apply { putString("lang", "Malayalam") }).build()
+    }
+    @Composable private fun RealPlayer() = PlayerContent(longNow(), null, "Malayalam", CastUi(true, false), {}, {}, {}, {}, {}, {}, true, {}, {}) {
+        // as tall as the real hearts + tags lines
+        Column(Modifier.padding(top = 10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            Text("♡  5 people love it    ● 1 listening now", fontSize = 14.sp, color = Soft, modifier = Modifier.heightIn(min = 44.dp).padding(top = 12.dp))
+            Text("Film songs    + Tag mood or era", fontSize = 13.sp, color = Soft, modifier = Modifier.heightIn(min = 44.dp).padding(top = 12.dp))
+        }
+    }
+    private fun shareOnScreen() {
+        val b = rule.onNode(hasClickLabel("Share")).fetchSemanticsNode().boundsInRoot
+        val h = rule.activity.window.decorView.rootView.height
+        assertTrue("Share row on screen (bottom ${b.bottom} of $h)", b.bottom <= h)
+    }
+    @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real01() { shot("real01-receiver", false, look = "receiver", animated = true) { RealPlayer() }; shareOnScreen() }
+    @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real02() { shot("real02-receiver-velvet", false, look = "receiver", lookColours = "theme", animated = true) { RealPlayer() }; shareOnScreen() }
+    @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real03() { shot("real03-valve", false, look = "valve", animated = true) { RealPlayer() }; shareOnScreen() }
+    @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real04() { shot("real04-cathedral", false, look = "cathedral", animated = true) { RealPlayer() }; shareOnScreen() }
+    @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real05() { shot("real05-transistor", false, look = "transistor", animated = true) { RealPlayer() }; shareOnScreen() }
+    @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real06() { shot("real06-boombox-dark", true, look = "boombox", animated = true) { RealPlayer() }; shareOnScreen() }
+    @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real07() { shot("real07-digital-dark", true, look = "digital", animated = true) { RealPlayer() }; shareOnScreen() }
+    @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real08() { shot("real08-standard", false, viz = "bars", animated = true) { RealPlayer() }; shareOnScreen() }
+    @Test @Config(qualifiers = "w360dp-h640dp-xxhdpi") fun real09() { shot("real09-receiver-small", false, look = "receiver", animated = true) { RealPlayer() }; shareOnScreen() }
+    @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real10() { shot("real10-receiver-dark", true, look = "receiver", animated = true) { RealPlayer() }; shareOnScreen() }
 }

@@ -2,6 +2,7 @@ package com.ranjithkb.radionative
 
 import android.content.Context
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.basicMarquee
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -562,6 +563,7 @@ fun SideRail(tab: Int, favCount: Int, go: (Int) -> Unit) {
 }
 
 /** The big player: cover, song, rating, controls and SHARE · SPOTIFY · SLEEP · CAST. Fills the screen evenly. */
+@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
 @Composable
 fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, language: String, cast: CastUi,
                   onCast: () -> Unit, onShare: () -> Unit, onSpotify: (() -> Unit)?, onSleep: () -> Unit,
@@ -584,6 +586,9 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
         // whichever look you swipe to, and nothing is pushed off the bottom (he saw both, 26 Nov 2026)
         val slot = if (wide) h.value - 12f else maxOf(h.value * 0.42f, art + 66f)
         val visW = if (wide) leftW - 16f else fullW.value - 48f
+        // a tall-enough phone shows the whole player on one screen, no scrolling: the picture takes whatever room the
+        // rest leaves (his ask, 19 Dec 2026: the Share · Dedicate row was cut off under the radio). Very short screens still scroll.
+        val fit = !wide && h.value >= 560f
         val pctx = androidx.compose.ui.platform.LocalContext.current
         var lookSheet by remember { mutableStateOf(false) }
         if (lookSheet) LookSheet { lookSheet = false }
@@ -627,21 +632,23 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                 LaunchedEffect(shown) { if (shown != null) { kotlinx.coroutines.delay(1400); shown = null } }
                 val flip: (Int) -> Unit = { dir -> Theme.look = Eras.step(Theme.look, dir); Theme.save(ctx); shown = Eras.name(Theme.look) }
                 val slide = rememberLookSlide()
-                Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+                BoxWithConstraints(Modifier.fillMaxWidth().then(if (fit) Modifier.fillMaxHeight() else Modifier), contentAlignment = Alignment.Center) {
                 // every look gets the same room, so the station, song and buttons below stay in exactly the same place
                 // whichever look you swipe to, and nothing is pushed off the bottom (he saw both, 26 Nov 2026)
-                Column(Modifier.fillMaxWidth().height(slot.dp).offset(x = nudge.value.dp).lookSlide(slide), horizontalAlignment = Alignment.CenterHorizontally,
+                val room = if (fit) maxHeight.value else slot
+                val artNow = if (fit) minOf(art, room - 66f).coerceAtLeast(96f) else art
+                Column(Modifier.fillMaxWidth().height(room.dp).offset(x = nudge.value.dp).lookSlide(slide), horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.Center) {
                 if (era != null) {
                     // a radio from one era: it takes the cover's place (its own needles and meters replace the visualiser)
                     val rw = visW
                     val tone = if (Eras.hasTone(era.id)) 44f else 0f            // room for "Reset knobs" under the radio
-                    val rh = minOf(slot - 10f - tone, rw * era.h / era.w).coerceAtLeast(120f) + tone
-                    Box(Modifier.padding(top = 10.dp).fillMaxWidth().height(rh.dp), contentAlignment = Alignment.Center) {
+                    val rh = minOf(room - 6f - tone, rw * era.h / era.w).coerceAtLeast(96f) + tone
+                    Box(Modifier.padding(top = 6.dp).fillMaxWidth().height(rh.dp), contentAlignment = Alignment.Center) {
                         EraRadio(era, now, c, Modifier.fillMaxSize(), onSwipe = flip, slide = slide)
                     }
                 } else {
-                    Box(Modifier.padding(top = 10.dp).size(art.dp).background(ArtBg).themeSwipe(flip, slide), contentAlignment = Alignment.Center) {
+                    Box(Modifier.padding(top = 10.dp).size(artNow.dp).background(ArtBg).themeSwipe(flip, slide), contentAlignment = Alignment.Center) {
                         val bmp = artBitmap(now.md.artworkUri?.toString()?.takeUnless(CarArt::isStationArt))
                         if (bmp != null) Image(bmp.asImageBitmap(), null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop,
                             alpha = if (Theme.viz == "circle") 0.35f else 1f)
@@ -658,19 +665,19 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                                     value = logoKey?.let { RowLogos.cached(it) }
                                     if (value == null) value = logoKey?.let { RowLogos.load(ctx, it) } }
                                 val l = logo
-                                if (l != null) Box(Modifier.size((art * (if (band) 0.3f else 0.4f)).dp).clip(RoundedCornerShape(14.dp))
+                                if (l != null) Box(Modifier.size((artNow * (if (band) 0.3f else 0.4f)).dp).clip(RoundedCornerShape(14.dp))
                                     .background(Color.White).testTag("player-logo"), contentAlignment = Alignment.Center) {
                                     Image(l, null, Modifier.fillMaxSize().padding(8.dp), contentScale = ContentScale.Fit) }
-                                else Icon(painterResource(R.drawable.ic_logo_mark), null, Modifier.size((art * (if (band) 0.2f else 0.26f)).dp), tint = GoldC)
+                                else Icon(painterResource(R.drawable.ic_logo_mark), null, Modifier.size((artNow * (if (band) 0.2f else 0.26f)).dp), tint = GoldC)
                                 // the station name on the cover (not with the circle, which draws round the logo; it's shown below anyway)
                                 if (Theme.viz != "circle") Label(station, nameColor, 9, Modifier.padding(top = 10.dp, start = 4.dp, end = 4.dp))
                                 Spacer(Modifier.weight(1f))
-                                if (band) VizView(Theme.viz, now.playing, Modifier.fillMaxWidth().height((art * 0.30f).dp).padding(horizontal = 4.dp))
+                                if (band) VizView(Theme.viz, now.playing, Modifier.fillMaxWidth().height((artNow * 0.30f).dp).padding(horizontal = 4.dp))
                             }
                             if (Theme.viz == "circle") VizView("circle", now.playing, Modifier.fillMaxSize().padding(4.dp))
                         } else {
                             if (Theme.viz == "circle") VizView("circle", now.playing, Modifier.fillMaxSize().padding(8.dp))
-                            else if (band) Box(Modifier.align(Alignment.BottomCenter).fillMaxWidth().height((art * 0.34f).dp)
+                            else if (band) Box(Modifier.align(Alignment.BottomCenter).fillMaxWidth().height((artNow * 0.34f).dp)
                                 .background(ArtBg.copy(alpha = 0.72f))) {   // a soft band over the song's cover picture
                                 VizView(Theme.viz, now.playing, Modifier.fillMaxSize().padding(horizontal = 14.dp, vertical = 8.dp))
                             }
@@ -689,7 +696,7 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                     Text(t("Got it"), fontSize = 15.sp, color = GoldC, modifier = Modifier.heightIn(min = 44.dp)
                         .clickable { hint = false; PlayerHint.gotIt(pctx) }.padding(horizontal = 12.dp, vertical = 12.dp))
                 }
-                Column(Modifier.fillMaxWidth().padding(top = if (wide) 0.dp else 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                Column(Modifier.fillMaxWidth().padding(top = if (wide) 0.dp else if (fit) 8.dp else 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     // the ♡ sits right by the station's name, within thumb reach (agreed 26 Nov)
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Label(if (hasSong) "On $station" else station, AccentText, 10, Modifier.weight(1f, fill = false))
@@ -698,12 +705,16 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                                 if (isFav) "Remove $station from favourites" else "Add $station to favourites", 22, if (isFav) AccentText else Soft) }
                     }
                     val big = if (hasSong) song else station
-                    Text(big, fontSize = if (big.length > 24) 22.sp else 26.sp, lineHeight = if (big.length > 24) 27.sp else 31.sp,
-                        fontWeight = FontWeight.Light, letterSpacing = 0.5.sp, color = Title, textAlign = TextAlign.Center, maxLines = if (wide) 1 else 2,
-                        overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = if (wide) 2.dp else 8.dp))
+                    // one line that glides sideways when it's too long to fit (his ask, 19 Dec 2026), instead of two lines and "…"
+                    Text(big, fontSize = 24.sp, lineHeight = 30.sp, fontWeight = FontWeight.Light, letterSpacing = 0.5.sp, color = Title,
+                        textAlign = TextAlign.Center, maxLines = 1, softWrap = false,
+                        modifier = Modifier.padding(top = if (wide) 2.dp else 6.dp).fillMaxWidth()
+                            .basicMarquee(iterations = Int.MAX_VALUE, initialDelayMillis = 1500, repeatDelayMillis = 2000, velocity = 34.dp)
+                            .testTag("player-title"))
                     val second = now.error ?: if (now.buffering) "Connecting…" else if (hasSong) artist else if (cast.connected) "Playing on your TV / speaker" else "Live radio"
                     if (second.isNotBlank()) Text(second, fontSize = 15.sp, fontWeight = FontWeight.Light, color = Soft, textAlign = TextAlign.Center,
-                        maxLines = 2, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 3.dp))
+                        maxLines = 1, softWrap = false, modifier = Modifier.padding(top = 2.dp).fillMaxWidth()
+                            .basicMarquee(iterations = Int.MAX_VALUE, initialDelayMillis = 2500, repeatDelayMillis = 2000, velocity = 30.dp))
                     // side by side: the stars and Comments share one line when the player is laid out wide
                     if (wide) Row(verticalAlignment = Alignment.CenterVertically) { rating() } else rating()
                 }
@@ -754,6 +765,11 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                 verticalArrangement = Arrangement.SpaceEvenly, horizontalAlignment = Alignment.CenterHorizontally) {
                 headerPart(); infoPart(); controlsPart(); cellsPart()
             }
+        } else if (fit) Column(Modifier.fillMaxSize().padding(start = Pad, end = Pad, top = 4.dp, bottom = 10.dp).testTag("player-fit"),
+            horizontalAlignment = Alignment.CenterHorizontally) {
+            headerPart()
+            Box(Modifier.fillMaxWidth().weight(1f), contentAlignment = Alignment.Center) { visualPart() }
+            infoPart(); controlsPart(); cellsPart()
         } else Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).heightIn(min = h)
             .padding(start = Pad, end = Pad, top = 6.dp, bottom = 18.dp),
             verticalArrangement = Arrangement.SpaceBetween, horizontalAlignment = Alignment.CenterHorizontally) {
