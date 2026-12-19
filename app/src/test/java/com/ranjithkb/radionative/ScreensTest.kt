@@ -1007,32 +1007,46 @@ class ScreensTest {
     }
 
     // The old way (header following the list's position), kept only to show in the test log whether it looped. Never fails.
-    @Test fun fold00_old_way_for_the_record() {
+    @Test fun fold00_old_way_for_the_record() = foldRecord(old = true)
+    @Test fun fold02_new_way_for_the_record() = foldRecord(old = false)
+    /** Scroll to the end, then push at the end 4 times as people do, counting every header change and every jump of
+     *  the rows, frame by frame (the old way, following the list's position, or the new FoldingHead). Logs; never fails. */
+    private fun foldRecord(old: Boolean) {
         lateinit var st: androidx.compose.foundation.lazy.LazyListState
-        val shown = androidx.compose.runtime.mutableStateOf(true)
+        val shownOld = androidx.compose.runtime.mutableStateOf(true)
+        lateinit var fold: FoldingHead
         rule.setContent {
-            st = androidx.compose.foundation.lazy.rememberLazyListState()
-            androidx.compose.runtime.LaunchedEffect(st) {
+            st = androidx.compose.foundation.lazy.rememberLazyListState(); fold = rememberFoldingHead(st)
+            if (old) androidx.compose.runtime.LaunchedEffect(st) {
                 var li = 0; var lo = 0
                 androidx.compose.runtime.snapshotFlow { st.firstVisibleItemIndex to st.firstVisibleItemScrollOffset }.collect { (i, o) ->
-                    when { i == 0 && o < 60 -> shown.value = true
-                        i > li || (i == li && o > lo + 24) -> shown.value = false
-                        i < li || (i == li && o < lo - 24) -> shown.value = true }
+                    when { i == 0 && o < 60 -> shownOld.value = true
+                        i > li || (i == li && o > lo + 24) -> shownOld.value = false
+                        i < li || (i == li && o < lo - 24) -> shownOld.value = true }
                     li = i; lo = o }
             }
             Column(Modifier.fillMaxSize()) {
-                androidx.compose.animation.AnimatedVisibility(shown.value) { Box(Modifier.fillMaxWidth().height(120.dp)) }
-                Box(Modifier.fillMaxWidth().weight(1f).testTag("list")) {
-                    LazyColumn(state = st) { items(80) { i -> Text("Station $i", Modifier.fillMaxWidth().height(64.dp)) } } }
+                androidx.compose.animation.AnimatedVisibility(if (old) shownOld.value else fold.shown) { Box(Modifier.fillMaxWidth().height(120.dp)) }
+                Box(Modifier.fillMaxWidth().weight(1f).testTag("list").then(if (old) Modifier else Modifier.nestedScroll(fold.connection))) {
+                    LazyColumn(state = st) { items(80) { i -> Text("Station $i", Modifier.fillMaxWidth().height(64.dp).testTag("row$i")) } } }
             }
         }
         rule.waitForIdle()
         repeat(14) { rule.onNodeWithTag("list").performTouchInput { swipeUp(durationMillis = 120) }; rule.waitForIdle() }
-        repeat(4) { rule.onNodeWithTag("list").performTouchInput { swipeUp(startY = centerY, endY = centerY - 80f, durationMillis = 200) } }
         rule.mainClock.autoAdvance = false
-        var flips = 0; var last = shown.value; val moves = mutableSetOf<Int>()
-        repeat(90) { rule.mainClock.advanceTimeByFrame(); if (shown.value != last) { flips++; last = shown.value }; moves += st.firstVisibleItemScrollOffset }
+        val shown = { if (old) shownOld.value else fold.shown }
+        var flips = 0; var last = shown(); val tops = mutableListOf<Float>()
+        fun frames(n: Int) = repeat(n) {
+            rule.mainClock.advanceTimeByFrame()
+            if (shown() != last) { flips++; last = shown() }
+            tops += runCatching { rule.onNodeWithTag("row78").fetchSemanticsNode().boundsInRoot.top }.getOrDefault(-1f)
+        }
+        repeat(4) {
+            rule.onNodeWithTag("list").performTouchInput { down(center); repeat(8) { moveBy(androidx.compose.ui.geometry.Offset(0f, -12f)); advanceEventTime(16) }; up() }
+            frames(30)
+        }
+        val jumps = tops.zipWithNext().count { (a, b) -> kotlin.math.abs(a - b) > 20f }
         rule.mainClock.autoAdvance = true
-        println("OLD-WAY header flips=$flips, list offsets seen=${moves.size}")
+        println("${if (old) "OLD" else "NEW"}-WAY header changes=$flips, big row jumps=$jumps, row 78 top went ${tops.minOrNull()}..${tops.maxOrNull()}")
     }
 }
