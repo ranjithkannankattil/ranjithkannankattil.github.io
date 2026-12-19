@@ -953,4 +953,11 @@ class LogicTest {
         assertEquals(l, OwnStations.cleanLink(" " + l + ". "))
         assertTrue(OwnStations.looksLikeLink(OwnStations.cleanLink("\u200E" + l)))
     }
+
+    @org.junit.Test fun song_titles_drop_question_marks_sent_for_malayalam() {
+        assertEquals("Udane Jumailath | Shahaja Malappuram | Moyeenkutty Vaidyar", Titles.unmangle("Udane Jumailath | ???? ????????? | Shahaja Malappuram | Moyeenkutty Vaidyar"))
+        assertEquals("JB RagaMix - Sambrani Penthiri (Remix) | Alvakannale", Titles.unmangle("JB RagaMix ?? - Sambrani Penthiri (Remix) | Alvakannale"))
+        assertEquals("", Titles.unmangle("???? ?????"))
+        assertEquals("Who? - Me?", Titles.unmangle("Who? - Me?"))
+    }
 }

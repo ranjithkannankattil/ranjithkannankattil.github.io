@@ -561,7 +561,9 @@ class PlaybackService : MediaLibraryService() {
     private fun stopTone() { try { tone?.stop() } catch (e: Exception) { }; tone = null; toneOn = false }
 
     /** "Artist - Song" from the stream: show it, and look up the cover. */
-    private fun nowPlaying(raw: String) {
+    private fun nowPlaying(sent: String) {
+        val raw = Titles.unmangle(sent)
+        if (raw.isBlank()) return
         val item = player.currentMediaItem ?: return
         val station = item.mediaMetadata.extras?.getString("station") ?: item.mediaMetadata.station?.toString() ?: ""
         val parts = raw.split(" - ", limit = 2).map { it.trim() }
@@ -880,3 +882,16 @@ object SwipeAway {
 
 /** Whether Android Auto is connected right now (set by the player's car watcher). */
 object CarNow { @Volatile var projection = false }
+
+
+/** Song titles as stations send them. */
+object Titles {
+    /** Some stations' encoders can't send Malayalam letters and send "????" in their place (Radio Me, 19 Dec 2026:
+     *  "Udane Jumailath | ???? ????????? | Shahaja Malappuram"). Drop those parts rather than show the question marks. */
+    fun unmangle(t: String): String {
+        if (!t.contains("??")) return t.trim()
+        val parts = t.split("|").map { p -> p.split(Regex("\\s+")).filterNot { w -> w.length >= 2 && w.all { it == '?' } }.joinToString(" ").trim() }
+            .filter { p -> p.isNotBlank() && p.any { it.isLetterOrDigit() } }
+        return parts.joinToString(" | ").replace(Regex("\\s+-\\s*$"), "").replace(Regex("^\\s*-\\s+"), "").trim()
+    }
+}
