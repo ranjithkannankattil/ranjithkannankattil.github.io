@@ -266,7 +266,6 @@
     "lithuanian:ziniu-radijas": 1,
     "luganda:foundation-of-truth-radio": 119,
     "malay:myfriends-station": 77,
-    "malayalam:airdevikulam": 1,
     "malayalam:greenradio": 119,
     "malayalam:keralafm": 119,
     "malayalam:mazhavilfm": 119,
@@ -3086,11 +3085,6 @@
     "since": "2026-12-18"
   },
   "https://radio.wavespb.com/live/e82b2584f0277bda/e82b2584f0277bda.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-18"
-  },
-  "https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-18"
