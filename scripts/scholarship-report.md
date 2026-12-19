@@ -1,36 +1,19 @@
-# Scholarship page check, 2026-12-18
+# Scholarship page check, 2026-12-19
 
 These pages changed. Update `js/scholarships-data.js` if the facts changed.
+
+## Tata Scholarship at Cornell
+http://admissions.cornell.edu/apply/international-students/tata-scholarship
+
+- New: Cornell University will be closed December 24 through January 3, 2027; our team looks forward to assisting you when we return on January 4. Regular Decision applicants, be sure to review important information before the January 2 application deadline.
 
 ## MEXT Undergraduate Scholarship
 https://www.in.emb-japan.go.jp/education/undergraduate_student.html
 
-- Gone: Age Applicants, in principle, must have been born on or after April 2, 2002.
-- Gone: Fields of art, including music, are not majors eligible for application.
-- Gone: Qualifications and conditions In addition to the qualifications and conditions listed in the Guidelines, the following conditions must be fulfilled:
-- Gone: 1. If you have completed your Grade 12 in or before 2026, then minimum 80% marks are required.
-- Gone: 2. For students who do not have their Grade 12 result at the time of the application, 80% marks are required in their Grade 10, along with a provisional document from the current school certifying that the applicant is expected to score more than 80% in their 2027 Grade 12 board examinations.
-
-## Beca Colombia for Foreigners
-https://web.icetex.gov.co/documents/20122/4110366/bases-ingles-beca-colombia-2026-2.pdf
-
-- New: Until 5:00 p.m. (GMT-5) on June 5th 2026
-- New: Evaluation and selection of applicants ICETEX
-- New: From June 6th to June 17th, 2026
-- New: Publication of results on the ICETEX website
-- New: June 18th 2026
-- New: Email notification to selected applicants
-- New: June 19th 2026
-- New: Submission of scholarship acceptance letter by selected applicants
-- Gone: Until 5:00 p.m. (GMT-5) on
-- Gone: June 5th 2026
-- Gone: NOTE 2: All dates and times correspond to GMT-5 (Colombia time). Documents must be uploaded
-- Gone: to the ICETEX platform no later than 5:00 p.m. (Colombia time). Documents not uploaded to the
-- Gone: platform will not be considered.
-- Gone: 1. Age: The applicant must be over 18 years of age and under 50 years of age at the time of
-- Gone: the closing of the call. This requirement is strict and does not admit exceptions.
-- Gone: To verify compliance with this requirement, the applicant's date of birth will be compared with
-- More changes on the page.
+- New: Age Applicants, in principle, must have been born on or after April 2, 2002.
+- New: Qualifications and conditions In addition to the qualifications and conditions listed in the Guidelines, the following conditions must be fulfilled:
+- New: 1. If you have completed your Grade 12 in or before 2026, then minimum 80% marks are required.
+- New: 2. For students who do not have their Grade 12 result at the time of the application, 80% marks are required in their Grade 10, along with a provisional document from the current school certifying that the applicant is expected to score more than 80% in their 2027 Grade 12 board examinations.
 
 ## Could not read from GitHub today
 
