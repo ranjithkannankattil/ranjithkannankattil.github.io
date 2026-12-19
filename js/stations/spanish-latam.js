@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      67
+      66
     ]
   },
   {
@@ -272,7 +272,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.freepi.io:8202/stream"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-exitosa",
@@ -1760,7 +1762,9 @@ window.STATIONS = [
       "https://usa3.lhdserver.es:8197/stream"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

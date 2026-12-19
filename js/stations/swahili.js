@@ -237,9 +237,7 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -429,9 +427,7 @@ window.STATIONS = [
       "https://usa9-vn.mixstream.net:8084/;"
     ],
     "added": "2026-11-13",
-    "br": [
-      112
-    ]
+    "offline": true
   },
   {
     "id": "kizazi-radio",
@@ -1075,7 +1071,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/1iyvqiofnrxtv"
     ],
     "added": "2026-12-11",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "80svibe",
@@ -1576,7 +1574,10 @@ window.STATIONS = [
     "streams": [
       "https://cast3.my-control-panel.com/proxy/john1236/stream"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      192
+    ]
   },
   {
     "id": "gee-radio",
@@ -1585,7 +1586,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/f4c1ude8mg0uv"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kimnet-radio",
@@ -1594,7 +1598,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiojar.com/ghxcfk7sq3bwv"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "sure-fm-99-9",
+    "name": "Sure FM 99.9",
+    "category": "music",
+    "streams": [
+      "https://surefm.radioca.st/stream"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "id": "voice-of-tabora-fm",
+    "name": "Voice of Tabora FM",
+    "category": "music",
+    "streams": [
+      "https://cast1.my-control-panel.com/proxy/voicefm/voice"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "id": "xtra-radio-uganda",
+    "name": "Xtra radio Uganda",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/xnkrclewfviuv"
+    ],
+    "added": "2026-12-19"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

@@ -896,7 +896,9 @@ window.STATIONS = [
       "https://listen2.myradio24.com/50904"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-15",
@@ -1775,4 +1777,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

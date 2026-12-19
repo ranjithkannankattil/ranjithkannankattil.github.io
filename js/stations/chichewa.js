@@ -162,7 +162,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/yetu"
     ],
     "br": [
-      64
+      120
     ]
   },
   {
@@ -270,7 +270,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/tigabane"
     ],
     "br": [
-      64
+      140
     ]
   },
   {
@@ -390,7 +390,9 @@ window.STATIONS = [
     "streams": [
       "https://lbsradio-dexterity.radioca.st/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "marweltan-radio59",
@@ -549,4 +551,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

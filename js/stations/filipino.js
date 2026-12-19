@@ -42,9 +42,7 @@ window.STATIONS = [
     "streams": [
       "https://s74.radiolize.com:8020/radio.mp3?t=1780673757445"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "win-radio-davao",
@@ -709,7 +707,10 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      96,
+      96
+    ]
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -768,7 +769,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-09",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -1154,4 +1155,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

@@ -512,7 +512,9 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "dostii4ever-fm",
@@ -602,8 +604,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "lyca-radio-midlands",
@@ -684,7 +685,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.canstream.co.uk:8152/live.mp3"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      82
+    ]
   },
   {
     "id": "radio-dawn-107-6-fm",
@@ -693,7 +697,10 @@ window.STATIONS = [
     "streams": [
       "https://radiodawn.radioca.st/stream"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

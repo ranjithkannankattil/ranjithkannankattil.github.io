@@ -108,7 +108,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/8s5u5tpdtwzuv"
     ],
     "br": [
-      80
+      96
     ]
   },
   {
@@ -296,7 +296,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/0tpy1h0kxtzuv"
     ],
     "br": [
-      96
+      64
     ]
   },
   {
@@ -418,7 +418,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/u1wbm3k7gxquv"
     ],
     "br": [
-      96
+      192
     ]
   },
   {
@@ -774,7 +774,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -799,7 +799,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -990,7 +990,8 @@ window.STATIONS = [
       "https://radiohelmna.com/stream/;"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "tizi-ouzou",
@@ -1765,4 +1766,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

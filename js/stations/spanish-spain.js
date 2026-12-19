@@ -23,7 +23,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -90,9 +90,7 @@ window.STATIONS = [
     "streams": [
       "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "cadena-dial",
@@ -589,7 +587,10 @@ window.STATIONS = [
     "streams": [
       "https://punkirratia.net:8443/punk"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      192
+    ]
   },
   {
     "id": "rac105",
@@ -717,7 +718,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -1458,10 +1459,7 @@ window.STATIONS = [
     "streams": [
       "https://salamanca-copesedes-rrcast.flumotion.com/copesedes/salamanca-low.mp3"
     ],
-    "added": "2026-11-05",
-    "br": [
-      56
-    ]
+    "added": "2026-11-05"
   },
   {
     "id": "esradio-granada",
@@ -1760,4 +1758,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

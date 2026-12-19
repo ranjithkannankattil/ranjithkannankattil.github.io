@@ -334,9 +334,7 @@ window.STATIONS = [
     "streams": [
       "https://s1.slotex.pl/shoutcast/7102/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-rmf-classic",
@@ -1113,7 +1111,9 @@ window.STATIONS = [
       "https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-misiek",
@@ -1220,7 +1220,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1761,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

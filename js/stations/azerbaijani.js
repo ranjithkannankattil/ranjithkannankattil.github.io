@@ -31,9 +31,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.itv.az/rtmp:/radio/playlist.m3u8"
     ],
-    "br": [
-      323
-    ]
+    "offline": true
   },
   {
     "id": "caspian-business-radio-boss",
@@ -216,7 +214,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4420
+      3940
     ]
   },
   {
@@ -229,7 +227,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2124
+      2079
     ]
   },
   {
@@ -432,4 +430,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

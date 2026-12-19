@@ -47,7 +47,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -84,7 +84,7 @@ window.STATIONS = [
       "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3"
     ],
     "br": [
-      96,
+      95,
       128,
       128
     ]
@@ -713,7 +713,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -884,13 +884,13 @@ window.STATIONS = [
     "name": "VRT Radio 1 Classics",
     "category": "music",
     "streams": [
-      "https://icecast.vrtcdn.be/radio1_classics.aac",
-      "https://icecast.vrtcdn.be/radio1_classics-high.mp3"
+      "https://icecast.vrtcdn.be/radio1_classics-high.mp3",
+      "https://icecast.vrtcdn.be/radio1_classics.aac"
     ],
     "added": "2026-10-27",
     "br": [
-      0,
-      128
+      128,
+      0
     ]
   },
   {
@@ -1536,7 +1536,9 @@ window.STATIONS = [
       "https://qxjr001.digiplay.nl/stream/9160/stream"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "funx",
@@ -1571,7 +1573,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1793,4 +1795,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

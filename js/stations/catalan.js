@@ -1685,7 +1685,9 @@ window.STATIONS = [
       "https://comcast01-h-cloud.flumotion.com/ajcerdanyola/live.mp3"
     ],
     "added": "2026-12-13",
-    "offline": true
+    "br": [
+      170
+    ]
   },
   {
     "id": "colera-radio",
@@ -1742,7 +1744,10 @@ window.STATIONS = [
     "streams": [
       "https://server9.emitironline.com:19244/"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      64
+    ]
   },
   {
     "id": "cope-lleida",
@@ -1751,7 +1756,10 @@ window.STATIONS = [
     "streams": [
       "https://wecast-bl01.flumotion.com/copesedes/lleida.mp3"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      96
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

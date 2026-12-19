@@ -849,10 +849,7 @@ window.STATIONS = [
     "streams": [
       "https://mars.streamerr.co/8052/stream"
     ],
-    "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "radio-maria",
@@ -879,4 +876,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

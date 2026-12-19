@@ -199,7 +199,7 @@ window.STATIONS = [
       "https://atlfm1005.radioca.st/stream?type=http&nocache=231"
     ],
     "br": [
-      128
+      56
     ]
   },
   {
@@ -364,7 +364,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/249ba9e1q0quv"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -539,7 +539,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -649,4 +649,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

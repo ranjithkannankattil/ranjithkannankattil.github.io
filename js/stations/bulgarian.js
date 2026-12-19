@@ -691,7 +691,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      71
+      70
     ]
   },
   {
@@ -1171,9 +1171,7 @@ window.STATIONS = [
       "https://offbeat.out.airtime.pro/offbeat_a"
     ],
     "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-el-shadai",
@@ -1421,7 +1419,10 @@ window.STATIONS = [
     "streams": [
       "https://cast4.my-control-panel.com/proxy/rosen/stream"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      128
+    ]
   },
   {
     "id": "the-voice",
@@ -1430,7 +1431,10 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/thevoice"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-focus",
@@ -1439,7 +1443,19 @@ window.STATIONS = [
     "streams": [
       "https://focusradio.dataserv.cc/1?station=focus"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "fm-fm-plus",
+    "name": "Радио FM+ (FM Plus)",
+    "category": "music",
+    "streams": [
+      "https://pulsar.atlantis.bg:8443/fmplusnew?station=fmplus"
+    ],
+    "added": "2026-12-19"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

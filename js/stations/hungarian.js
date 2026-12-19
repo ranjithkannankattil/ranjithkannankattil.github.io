@@ -163,9 +163,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "cool-fm-xbeat",
@@ -427,9 +425,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.rockradio.hu/"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "jazzy-groove",
@@ -1700,7 +1696,9 @@ window.STATIONS = [
       "https://stream.lazaradio.com/live.mp3"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "magyar-vandor-radio",
@@ -1711,7 +1709,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      224
+      256
     ]
   },
   {
@@ -1723,7 +1721,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      160
+      192
     ]
   },
   {
@@ -1751,4 +1749,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

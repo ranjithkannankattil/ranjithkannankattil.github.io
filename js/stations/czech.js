@@ -440,9 +440,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
-    "br": [
-      3174
-    ]
+    "offline": true
   },
   {
     "id": "frekvence-1",
@@ -1067,7 +1065,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3588
+      3400
     ]
   },
   {
@@ -1372,7 +1370,8 @@ window.STATIONS = [
     "streams": [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w627639048.m3u8"
     ],
-    "added": "2026-11-04"
+    "added": "2026-11-04",
+    "offline": true
   },
   {
     "id": "skyrock",
@@ -1743,4 +1742,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

@@ -793,7 +793,10 @@ window.STATIONS = [
     "streams": [
       "https://aud-stream-jouluradio05.nm-elemental.nelonenmedia.fi/master.m3u8"
     ],
-    "added": "2026-12-18"
+    "added": "2026-12-18",
+    "br": [
+      138
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";

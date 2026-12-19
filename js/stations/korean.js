@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      138
+      108
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      153
+      140
     ]
   },
   {
@@ -52,6 +52,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mediaworks.dema.mil.kr/live_edge/audio.sdp/playlist.m3u8"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -60,9 +63,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -280,7 +280,9 @@ window.STATIONS = [
       "https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      37
+    ]
   },
   {
     "id": "mbc-fm",
@@ -338,7 +340,9 @@ window.STATIONS = [
       "https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      37
+    ]
   },
   {
     "id": "ebs-tv-kids",
@@ -350,7 +354,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1158
+      1152
     ]
   },
   {
@@ -363,7 +367,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1251
+      1280
     ]
   },
   {
@@ -376,7 +380,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1112
+      1149
     ]
   },
   {
@@ -413,7 +417,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1145
+      1143
     ]
   },
   {
@@ -426,7 +430,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4411
+      4427
     ]
   },
   {
@@ -496,7 +500,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      613
+      615
     ]
   },
   {
@@ -518,10 +522,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
-    "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "gugakfm",
@@ -540,8 +541,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/20324/64k.mp3"
     ],
-    "added": "2026-10-27",
-    "offline": true
+    "added": "2026-10-27"
   },
   {
     "id": "gukak",
@@ -620,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1111
+      1130
     ]
   },
   {
@@ -633,7 +633,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1112
+      1143
     ]
   },
   {
@@ -655,7 +655,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1110
+      1155
     ]
   },
   {
@@ -821,7 +821,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2300
+      2344
     ]
   },
   {
@@ -895,4 +895,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-18T18:59Z";
+window.STATIONS_CHECKED = "2026-12-19T06:20Z";
