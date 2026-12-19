@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -108,6 +109,28 @@ def tags(coll: str = "tags", sep: bool = True) -> dict[str, list]:
             return out
 
 
+def station_names(keys) -> dict[str, str]:
+    """Station names for the public statistics page (radio-stats.html), read from js/stations/<collection>.js."""
+    want: dict[str, set] = {}
+    for k in keys:
+        if ":" in k:
+            c, i = k.split(":", 1); want.setdefault(c, set()).add(i)
+    out: dict[str, str] = {}
+    for c, ids in want.items():
+        f = ROOT / "js" / "stations" / f"{c}.js"
+        if not f.exists():
+            continue
+        t = f.read_text(encoding="utf-8")
+        try:
+            arr = json.loads(t[t.index("window.STATIONS =") + len("window.STATIONS ="):].split("];", 1)[0].strip() + "]")
+        except Exception:
+            continue
+        for st in arr:
+            if st.get("id") in ids:
+                out[f"{c}:{st['id']}"] = st.get("name", st["id"])
+    return out
+
+
 def main() -> None:
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     today = dt.datetime.now(dt.timezone.utc).date()
@@ -133,9 +156,16 @@ def main() -> None:
             "perday": dict(sorted(perday.items())[-800:]),
             "hearts": dict(sorted(hearts().items())), "tags": dict(sorted(tags().items())),
             "moodsExtra": dict(sorted(tags("moodlist", sep=False).items()))}
+    data["names"] = dict(sorted(station_names(set(data["week"]) | set(data["total"]) | set(data["hearts"])).items()))
     OUT.write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False) + "\n")
     print(f"{len(week)} stations heard this week, {len(data['ratings'])} rated")
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except urllib.error.HTTPError as e:
+        if e.code != 429:
+            raise
+        # Firestore's free daily allowance is used up; it renews at midnight Pacific time (08:00 UK). The later run retries.
+        print("The database's free daily allowance is used up for now; the next scheduled run will try again.")

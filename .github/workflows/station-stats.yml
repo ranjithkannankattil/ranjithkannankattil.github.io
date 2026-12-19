@@ -3,7 +3,10 @@ name: Radio station stats (Most heard, Top rated)
 # Every night: add up anonymous listening minutes and star ratings into js/station-stats.json.
 on:
   schedule:
-    - cron: "40 1 * * *"
+    # after Firestore's free daily allowance renews (midnight Pacific = 08:00 UTC): the old 01:40 run was started by
+    # GitHub around 07:00, before the renewal, and failed with "Too many requests" on 17-19 Dec 2026. A second try later.
+    - cron: "25 8 * * *"
+    - cron: "10 14 * * *"
   workflow_dispatch: {}
 
 permissions:

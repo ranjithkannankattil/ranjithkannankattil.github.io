@@ -1,0 +1,38 @@
+/* Radio Velvet in numbers (radio-stats.html): the public listening statistics page. Site tokens, Radio's plum accent. */
+.rs .radio-head{ align-items:flex-end; }
+.rs-listen{ font-family:var(--f-display); font-weight:600; color:var(--accent); border:1px solid var(--accent); padding:.7rem 1.1rem; min-height:44px; display:inline-flex; align-items:center; text-decoration:none; }
+.rs-listen:hover{ background:var(--accent-soft); }
+.rs-hero{ margin-top:2.2rem; padding:1.6rem 0 1.2rem; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.rs-big{ display:flex; flex-wrap:wrap; align-items:baseline; gap:.4rem .9rem; }
+.rs-big span{ font-family:var(--f-display); font-weight:700; font-size:clamp(3rem,12vw,5.6rem); line-height:1; color:var(--accent); letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+.rs-big small{ font-family:var(--f-body); font-size:1.25rem; color:var(--ink); }
+.rs-since{ margin:.6rem 0 0; color:var(--ink-soft); }
+.rs-tiles{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); margin-top:1.6rem; }
+.rs-tile{ background:var(--paper); padding:1rem 1rem .9rem; display:flex; flex-direction:column; gap:.25rem; }
+.rs-tile b{ font-family:var(--f-display); font-weight:600; font-size:1.7rem; color:var(--ink); font-variant-numeric:tabular-nums; }
+.rs-tile span{ font-size:.9rem; color:var(--ink-soft); line-height:1.3; }
+.rs-tile.live b::before{ content:""; display:inline-block; width:.55rem; height:.55rem; border-radius:50%; background:var(--accent); margin-right:.5rem; vertical-align:middle; animation:rsPulse 2s ease-in-out infinite; }
+@keyframes rsPulse{ 50%{ opacity:.35; } }
+.rs-sec{ margin-top:2.4rem; }
+.rs-sec h2{ font-family:var(--f-display); font-weight:600; font-size:1.15rem; margin:0 0 .8rem; padding-bottom:.4rem; border-bottom:1px solid var(--line); }
+.rs-sec h2::before{ content:"◆ "; color:var(--accent); font-size:.8em; }
+.rs-chart svg{ display:block; width:100%; height:auto; overflow:visible; }
+.rs-chart .bar{ fill:var(--accent); opacity:.85; }
+.rs-chart .bar.top{ opacity:1; }
+.rs-chart .ax{ fill:var(--ink-soft); font-family:var(--f-mono); font-size:11px; }
+.rs-chart .grid{ stroke:var(--line); stroke-width:1; }
+.rs-cap{ color:var(--ink-soft); font-size:.88rem; margin:.5rem 0 0; }
+.rs-cols{ display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); column-gap:2.5rem; }
+.rs-list{ list-style:none; margin:0; padding:0; counter-reset:n; }
+.rs-list li{ counter-increment:n; display:grid; grid-template-columns:1.8rem 1fr auto; align-items:center; column-gap:.6rem; padding:.5rem 0; border-bottom:1px dotted var(--line); position:relative; min-height:44px; }
+.rs-list li::before{ content:counter(n); font-family:var(--f-mono); font-size:.85rem; color:var(--ink-soft); }
+.rs-list .nm{ min-width:0; }
+.rs-list .nm b{ display:block; font-family:var(--f-display); font-weight:500; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.rs-list .nm i{ font-style:normal; font-size:.82rem; color:var(--ink-soft); }
+.rs-list .v{ font-family:var(--f-mono); font-size:.88rem; color:var(--ink); white-space:nowrap; }
+.rs-list .meter{ position:absolute; left:2.4rem; right:0; bottom:-1px; height:2px; background:var(--accent); opacity:.55; transform-origin:left; }
+.rs-list a{ color:inherit; text-decoration:none; }
+.rs-list a:hover b{ color:var(--accent); }
+.rs-list .empty{ grid-template-columns:1fr; color:var(--ink-soft); }
+.rs-list .empty::before{ content:none; }
+@media (prefers-reduced-motion:reduce){ .rs-tile.live b::before{ animation:none; } }

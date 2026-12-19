@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radio Velvet in numbers — Ranjith Kannankattil</title>
+<meta name="description" content="How much Radio Velvet's listeners have listened: hours of radio, the most heard and most loved stations, languages and who is listening now. Counted anonymously.">
+<link rel="canonical" href="https://ranjithkb.com/radio-stats.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ranjith Kannankattil">
+<meta property="og:title" content="Radio Velvet in numbers">
+<meta property="og:description" content="Hours of radio, the most heard and most loved stations, and who is listening now. Counted anonymously.">
+<meta property="og:url" content="https://ranjithkb.com/radio-stats.html">
+<meta property="og:image" content="https://media.ranjithkb.com/sections/radio-674c1fe8.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icons/radio-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/icons/radio-180.png">
+<meta name="theme-color" content="#F0EDE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16161A" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Manjari:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=19">
+<link rel="stylesheet" href="css/radio.css?v=49">
+<link rel="stylesheet" href="css/radio-stats.css?v=1">
+</head>
+<body data-section="radio" class="wide">
+
+<header class="titleblock">
+  <div>
+    <div class="id">RANJITH KANNANKATTIL</div>
+    <div class="name">Radio Velvet</div>
+  </div>
+  <nav class="tabs" data-root="" data-active="radio" aria-label="Site">
+    <a href="index.html">Home</a>
+    <a href="photography/">Photography</a>
+    <a href="writings.html">Writings</a>
+    <a href="publications.html">Publications</a>
+    <!-- hidden for now: <a href="cv.html">The Work</a> -->
+    <a href="radio.html" class="active">Radio</a>
+    <a href="productivity/">Workbench</a>
+  </nav>
+</header>
+
+<main class="rs">
+  <div class="radio-head">
+    <div>
+      <h1 class="radio-title"><img class="rv-mark" src="assets/icons/radio-velvet-192.png" width="56" height="56" alt="">Radio Velvet in numbers</h1>
+      <p class="radio-tag"><em>Everyone's listening, added up</em></p>
+      <p class="radio-intro">How much listeners on the website and the app have listened, which stations they love, and who is listening right now.</p>
+    </div>
+    <a class="rs-listen" href="radio.html">Listen now →</a>
+  </div>
+
+  <section class="rs-hero" aria-label="All time">
+    <div class="rs-big"><span id="allHours">…</span><small>hours of radio listened</small></div>
+    <p class="rs-since" id="since"></p>
+  </section>
+
+  <section class="rs-tiles" aria-label="This week">
+    <div class="rs-tile live"><b id="liveNow">…</b><span>listening now</span></div>
+    <div class="rs-tile"><b id="weekHours">…</b><span>hours this week</span></div>
+    <div class="rs-tile"><b id="weekStations">…</b><span>stations heard this week</span></div>
+    <div class="rs-tile"><b id="weekLangs">…</b><span>languages heard this week</span></div>
+    <div class="rs-tile"><b id="loves">…</b><span>favourites saved by listeners</span></div>
+    <div class="rs-tile"><b id="best">…</b><span id="bestDay">busiest day</span></div>
+  </section>
+
+  <section class="rs-sec">
+    <h2>Hours listened each day</h2>
+    <div class="rs-chart" id="chart"></div>
+    <p class="rs-cap" id="chartCap"></p>
+  </section>
+
+  <div class="rs-cols">
+    <section class="rs-sec"><h2>Listening now</h2><ol class="rs-list" id="liveList"></ol><p class="rs-cap">In the last 10 minutes, on the website and the app.</p></section>
+    <section class="rs-sec"><h2>Most heard this week</h2><ol class="rs-list" id="topWeek"></ol></section>
+    <section class="rs-sec"><h2>Languages this week</h2><ol class="rs-list" id="langs"></ol></section>
+    <section class="rs-sec"><h2>Most loved</h2><ol class="rs-list" id="loved"></ol><p class="rs-cap">How many listeners have the station in their favourites.</p></section>
+    <section class="rs-sec"><h2>Most heard of all time</h2><ol class="rs-list" id="topAll"></ol></section>
+  </div>
+
+  <p class="radio-note">Counted anonymously: the website and the app add up minutes per station per day, and nothing about who listened. Hours and lists are added up every morning (UK time); "listening now" is live. <span id="updated"></span></p>
+  <p class="radio-note"><a href="radio.html">Back to Radio Velvet</a> · <a href="privacy.html">Privacy details</a></p>
+</main>
+
+<footer>
+  <div class="cheart">♡ <span id="year"></span> Ranjith Kannankattil · What I created here is free to copy — <a href="https://copyheart.org/" rel="noopener">copying is an act of love</a>. Others' work keeps its own terms.</div>
+  <div class="foot-r"><span class="visits" id="visits" hidden></span><a href="mailto:hello@ranjithkb.com">hello@ranjithkb.com</a><a href="privacy.html">Privacy</a></div>
+</footer>
+
+<script src="js/collections.js?v=2"></script>
+<script src="js/radio-stats.js?v=1" defer></script>
+<script src="js/nav.js?v=28" defer></script>
+<script src="js/visits.js?v=2" defer></script>
+</body>
+</html>
