@@ -27,6 +27,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -440,19 +441,8 @@ fun App(c: MediaController?) {
                 Column {
                     val stState = rememberLazyListState()
                     // the language row and the filter line fold away while you scroll down, and come back on the way up
-                    var headShown by remember { mutableStateOf(true) }
-                    LaunchedEffect(stState) {
-                        var li = 0; var lo = 0
-                        snapshotFlow { stState.firstVisibleItemIndex to stState.firstVisibleItemScrollOffset }.collect { (i, o) ->
-                            when {
-                                i == 0 && o < 60 -> headShown = true
-                                i > li || (i == li && o > lo + 24) -> headShown = false
-                                i < li || (i == li && o < lo - 24) -> headShown = true
-                            }
-                            li = i; lo = o
-                        }
-                    }
-                    androidx.compose.animation.AnimatedVisibility(headShown || tourStep >= 0,
+                    val fold = rememberFoldingHead(stState)
+                    androidx.compose.animation.AnimatedVisibility(fold.shown || tourStep >= 0,
                         enter = androidx.compose.animation.expandVertically() + androidx.compose.animation.fadeIn(),
                         exit = androidx.compose.animation.shrinkVertically() + androidx.compose.animation.fadeOut()) {
                     Column {
@@ -490,7 +480,7 @@ fun App(c: MediaController?) {
                     val saving = remember(DataSaver.mode) { DataSaver.refresh(ctx) }
                     val curSort = if (colId == PICKS) picksSort else sort
                     val top3 = remember(shown, curSort, stats) { if (curSort == "heard") Stats.top3(shown, stats) else emptySet() }
-                    Box(Modifier.fillMaxSize()) {
+                    Box(Modifier.fillMaxSize().nestedScroll(fold.connection)) {
                         LazyColumn(state = stState, contentPadding = PaddingValues(bottom = 16.dp)) {
                             items(shown, key = { it.key }) { s ->
                                 val base = if (colId == PICKS || colId == ALL || colId == MYLANGS) langOf(s) else col?.cats?.find { it.first == s.category }?.second ?: ""
@@ -1366,4 +1356,43 @@ fun isTv(ctx: android.content.Context): Boolean {
         pm.hasSystemFeature("amazon.hardware.fire_tv") ||
         (ctx.getSystemService(android.content.Context.UI_MODE_SERVICE) as? android.app.UiModeManager)?.currentModeType ==
             android.content.res.Configuration.UI_MODE_TYPE_TELEVISION
+}
+
+
+/**
+ * The Stations tab's folding header (language row + filter line). It follows the finger: a scroll down folds it, a
+ * scroll up brings it back, and it's always shown at the top of the list.
+ *
+ * It used to follow the list's position, and at the very bottom that looped (reported 19 Dec 2026: "the next station
+ * below the one I tap plays"): folding the header made the list taller, the list slid back to fill the gap, that slide
+ * read as "scrolling up", the header came back, and round again, so the rows kept jumping by the header's height
+ * under the finger. Only real scrolling (the finger or a fling) moves it now, never the list settling.
+ */
+class FoldingHead(private val density: Float) {
+    var shown by mutableStateOf(true)
+    private var run = 0f
+    /** A scroll of [dy] pixels (negative = the content moving up, i.e. scrolling down the list). */
+    fun scrolled(dy: Float) {
+        if (dy == 0f) return
+        run = if (run == 0f || (run < 0) == (dy < 0)) run + dy else dy
+        if (run < -24f * density) { shown = false; run = 0f }
+        else if (run > 24f * density) { shown = true; run = 0f }
+    }
+    fun atTop() { shown = true; run = 0f }
+    val connection = object : androidx.compose.ui.input.nestedscroll.NestedScrollConnection {
+        override fun onPreScroll(available: androidx.compose.ui.geometry.Offset,
+                                 source: androidx.compose.ui.input.nestedscroll.NestedScrollSource): androidx.compose.ui.geometry.Offset {
+            scrolled(available.y); return androidx.compose.ui.geometry.Offset.Zero
+        }
+    }
+}
+
+@Composable
+fun rememberFoldingHead(state: androidx.compose.foundation.lazy.LazyListState): FoldingHead {
+    val d = androidx.compose.ui.platform.LocalDensity.current.density
+    val f = remember { FoldingHead(d) }
+    LaunchedEffect(state) {
+        snapshotFlow { state.firstVisibleItemIndex == 0 && state.firstVisibleItemScrollOffset < 60 }.collect { if (it) f.atTop() }
+    }
+    return f
 }

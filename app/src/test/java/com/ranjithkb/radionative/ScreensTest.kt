@@ -19,6 +19,9 @@ import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.foundation.clickable
+import androidx.compose.ui.platform.testTag
 import androidx.media3.common.MediaMetadata
 import org.junit.Rule
 import org.junit.Assert.*
@@ -966,4 +969,70 @@ class ScreensTest {
     @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real08() { shot("real08-standard", false, viz = "bars", animated = true) { RealPlayer() }; shareOnScreen() }
     @Test @Config(qualifiers = "w360dp-h640dp-xxhdpi") fun real09() { shot("real09-receiver-small", false, look = "receiver", animated = true) { RealPlayer() }; shareOnScreen() }
     @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real10() { shot("real10-receiver-dark", true, look = "receiver", animated = true) { RealPlayer() }; shareOnScreen() }
+
+    // 19 Dec 2026: at the bottom of a long list the folding header looped, the rows jumped, and a tap played the station below
+    @Test fun fold01_bottom_of_the_list_stays_still() {
+        lateinit var st: androidx.compose.foundation.lazy.LazyListState
+        lateinit var fold: FoldingHead
+        var tapped = -1
+        rule.setContent {
+            st = androidx.compose.foundation.lazy.rememberLazyListState(); fold = rememberFoldingHead(st)
+            Column(Modifier.fillMaxSize()) {
+                androidx.compose.animation.AnimatedVisibility(fold.shown) { Box(Modifier.fillMaxWidth().height(120.dp).background(androidx.compose.ui.graphics.Color.Gray)) }
+                Box(Modifier.fillMaxWidth().weight(1f).nestedScroll(fold.connection).testTag("list")) {
+                    LazyColumn(state = st) { items(80) { i ->
+                        Text("Station $i", Modifier.fillMaxWidth().height(64.dp).testTag("row$i").clickable { tapped = i }) } }
+                }
+            }
+        }
+        rule.waitForIdle()
+        // scroll down to the very end with the finger, then keep pushing at the end as people do
+        repeat(14) { rule.onNodeWithTag("list").performTouchInput { swipeUp(durationMillis = 120) }; rule.waitForIdle() }
+        assertFalse("can't scroll further", st.canScrollForward)
+        assertFalse("the header folded away", fold.shown)
+        repeat(4) { rule.onNodeWithTag("list").performTouchInput { swipeUp(startY = centerY, endY = centerY - 80f, durationMillis = 200) }; rule.waitForIdle() }
+        // left alone, nothing moves: no header coming and going, no rows jumping
+        rule.mainClock.autoAdvance = false
+        val pos = st.firstVisibleItemIndex to st.firstVisibleItemScrollOffset
+        var flips = 0; var last = fold.shown
+        repeat(90) { rule.mainClock.advanceTimeByFrame(); if (fold.shown != last) { flips++; last = fold.shown } }
+        assertEquals("the header stays put at the bottom", 0, flips)
+        assertEquals("the rows stay put at the bottom", pos, st.firstVisibleItemIndex to st.firstVisibleItemScrollOffset)
+        rule.mainClock.autoAdvance = true
+        rule.onNodeWithTag("row78").performClick(); rule.waitForIdle()
+        assertEquals("the tapped station is the one chosen", 78, tapped)
+        // and a scroll up brings the header back
+        rule.onNodeWithTag("list").performTouchInput { swipeDown(startY = centerY - 100f, endY = centerY + 100f, durationMillis = 200) }; rule.waitForIdle()
+        assertTrue("header back on the way up", fold.shown)
+    }
+
+    // The old way (header following the list's position), kept only to show in the test log whether it looped. Never fails.
+    @Test fun fold00_old_way_for_the_record() {
+        lateinit var st: androidx.compose.foundation.lazy.LazyListState
+        val shown = androidx.compose.runtime.mutableStateOf(true)
+        rule.setContent {
+            st = androidx.compose.foundation.lazy.rememberLazyListState()
+            androidx.compose.runtime.LaunchedEffect(st) {
+                var li = 0; var lo = 0
+                androidx.compose.runtime.snapshotFlow { st.firstVisibleItemIndex to st.firstVisibleItemScrollOffset }.collect { (i, o) ->
+                    when { i == 0 && o < 60 -> shown.value = true
+                        i > li || (i == li && o > lo + 24) -> shown.value = false
+                        i < li || (i == li && o < lo - 24) -> shown.value = true }
+                    li = i; lo = o }
+            }
+            Column(Modifier.fillMaxSize()) {
+                androidx.compose.animation.AnimatedVisibility(shown.value) { Box(Modifier.fillMaxWidth().height(120.dp)) }
+                Box(Modifier.fillMaxWidth().weight(1f).testTag("list")) {
+                    LazyColumn(state = st) { items(80) { i -> Text("Station $i", Modifier.fillMaxWidth().height(64.dp)) } } }
+            }
+        }
+        rule.waitForIdle()
+        repeat(14) { rule.onNodeWithTag("list").performTouchInput { swipeUp(durationMillis = 120) }; rule.waitForIdle() }
+        repeat(4) { rule.onNodeWithTag("list").performTouchInput { swipeUp(startY = centerY, endY = centerY - 80f, durationMillis = 200) } }
+        rule.mainClock.autoAdvance = false
+        var flips = 0; var last = shown.value; val moves = mutableSetOf<Int>()
+        repeat(90) { rule.mainClock.advanceTimeByFrame(); if (shown.value != last) { flips++; last = shown.value }; moves += st.firstVisibleItemScrollOffset }
+        rule.mainClock.autoAdvance = true
+        println("OLD-WAY header flips=$flips, list offsets seen=${moves.size}")
+    }
 }
