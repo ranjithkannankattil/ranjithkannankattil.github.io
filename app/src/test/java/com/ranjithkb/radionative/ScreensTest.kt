@@ -1042,7 +1042,10 @@ class ScreensTest {
             tops += runCatching { rule.onNodeWithTag("row78").fetchSemanticsNode().boundsInRoot.top }.getOrDefault(-1f)
         }
         repeat(4) {
-            rule.onNodeWithTag("list").performTouchInput { down(center); repeat(8) { moveBy(androidx.compose.ui.geometry.Offset(0f, -12f)); advanceEventTime(16) }; up() }
+            // a little way back up (the header comes back), then down to the end again, as when looking for a station
+            rule.onNodeWithTag("list").performTouchInput { down(center); repeat(8) { moveBy(androidx.compose.ui.geometry.Offset(0f, 14f)); advanceEventTime(16) }; up() }
+            frames(30)
+            rule.onNodeWithTag("list").performTouchInput { down(center); repeat(8) { moveBy(androidx.compose.ui.geometry.Offset(0f, -14f)); advanceEventTime(16) }; up() }
             frames(30)
         }
         val jumps = tops.zipWithNext().count { (a, b) -> kotlin.math.abs(a - b) > 20f }
