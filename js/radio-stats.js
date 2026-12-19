@@ -72,10 +72,17 @@
     catch { $("allHours").textContent = "–"; return; }
     names = j.names || {};
     const perday = j.perday || {};
-    const allMin = Math.max(sum(j.total), sum(perday));
+    // the headline is the same all-time total as the Radio page: the live counter (begun 9 Nov 2026, also fed by older
+    // app versions that don't send per-station minutes), or the nightly file if that says more or the counter can't be read
+    let allMin = Math.max(sum(j.total), sum(perday));
     $("allHours").textContent = fmt(allMin / 60);
-    const first = Object.keys(perday).sort()[0];
-    if (first) $("since").textContent = `Since counting began on ${day(first, { day: "numeric", month: "long", year: "numeric" })}.`;
+    $("since").textContent = "Since counting began on 9 November 2026.";
+    const KEY = (window.FIREBASE_CONFIG || {}).apiKey;
+    if (KEY) fetch(`https://firestore.googleapis.com/v1/projects/ranjithkb-radio/databases/(default)/documents/stats/listening?key=${KEY}`)
+      .then((r) => (r.ok ? r.json() : null)).then((d) => {
+        const live = +(((d || {}).fields || {}).minutes || {}).integerValue || 0;
+        if (live > allMin) { allMin = live; $("allHours").textContent = fmt(allMin / 60); }
+      }).catch(() => {});
     const wk = j.week || {};
     $("weekHours").textContent = fmt(sum(wk) / 60);
     const heard = Object.keys(wk).filter((k) => wk[k] > 0 && cols[colOf(k)]);
