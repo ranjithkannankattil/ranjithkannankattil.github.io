@@ -205,9 +205,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://rblive.it:8170/radio.mp3"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -415,7 +412,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1765,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

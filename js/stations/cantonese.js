@@ -8,7 +8,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qtfm.cn/live/20500149/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "station-2",
@@ -87,7 +88,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qtfm.cn/live/1262/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "fm90-6-radio-chinese",
@@ -190,6 +192,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qingting.fm/live/1277/64k.mp3"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -198,7 +203,8 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qtfm.cn/live/20212427/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "station-14",
@@ -282,6 +288,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qtfm.cn/live/1254/64k.mp3"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -290,8 +299,7 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qingting.fm/live/4848/64k.mp3"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "station-19",
@@ -300,7 +308,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/471/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "cnr-14",
@@ -371,7 +381,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/5022062/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "station-22",
@@ -475,7 +486,9 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/1278/64k.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-26",
@@ -484,7 +497,10 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/468/64k.mp3"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-27",
@@ -502,7 +518,8 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/20500163/64k.mp3"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "offline": true
   },
   {
     "id": "cnr-7",
@@ -562,7 +579,8 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/20071/64k.mp3"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "offline": true
   },
   {
     "id": "station-30",
@@ -611,7 +629,8 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/20500213/64k.mp3"
     ],
-    "added": "2026-10-25"
+    "added": "2026-10-25",
+    "offline": true
   },
   {
     "id": "station-34",
@@ -650,7 +669,8 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/1263/64k.mp3"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "offline": true
   },
   {
     "id": "station-37",
@@ -659,8 +679,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/20701/64k.mp3"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "956",
@@ -670,7 +689,9 @@ window.STATIONS = [
       "https://lhttp-hw.qtfm.cn/live/5037/64k.mp3"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "kradio",
@@ -691,7 +712,8 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/15318429/64k.mp3"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "offline": true
   },
   {
     "id": "station-39",
@@ -709,8 +731,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/20211602/64k.mp3"
     ],
-    "added": "2026-10-27",
-    "offline": true
+    "added": "2026-10-27"
   },
   {
     "id": "station-41",
@@ -729,9 +750,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/20211702/64k.mp3"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "90-1-nbc-fm-narwee-90-1-fm",
@@ -761,4 +780,4 @@ window.STATIONS = [
     "added": "2026-11-15"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

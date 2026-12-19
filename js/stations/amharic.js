@@ -189,9 +189,7 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebEtiopia"
     ],
     "added": "2026-12-02",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "antenna-web-gondar",
@@ -201,9 +199,7 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebGondar"
     ],
     "added": "2026-12-02",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "gn-radio-ethiopia",
@@ -261,9 +257,7 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebEritrea"
     ],
     "added": "2026-12-03",
-    "br": [
-      320
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

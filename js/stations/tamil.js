@@ -108,7 +108,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/r2gn1pgm4qruv"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -348,9 +348,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://psrlive4.listenon.in/mohan?station=mohanradio"
-    ],
-    "br": [
-      48
     ]
   },
   {
@@ -361,7 +358,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8"
     ],
     "br": [
-      78
+      79
     ]
   },
   {
@@ -372,7 +369,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
     ],
     "br": [
-      79
+      80
     ]
   },
   {
@@ -554,7 +551,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      78
+      79
     ]
   },
   {
@@ -805,7 +802,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      78
+      79
     ]
   },
   {
@@ -1756,7 +1753,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-puducherry",
@@ -1840,4 +1838,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

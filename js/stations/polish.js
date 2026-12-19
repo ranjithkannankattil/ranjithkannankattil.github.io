@@ -334,7 +334,9 @@ window.STATIONS = [
     "streams": [
       "https://s1.slotex.pl/shoutcast/7102/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-rmf-classic",
@@ -1220,7 +1222,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1761,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

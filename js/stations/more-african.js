@@ -147,10 +147,7 @@ window.STATIONS = [
     "streams": [
       "https://a9.asurahosting.com/listen/fiderana/radio.mp3"
     ],
-    "added": "2026-11-12",
-    "br": [
-      192
-    ]
+    "added": "2026-11-12"
   },
   {
     "id": "antenna-web-harare",
@@ -160,9 +157,7 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebHarare"
     ],
     "added": "2026-12-02",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "antenna-web-mogadiscio",
@@ -172,9 +167,7 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebSomalia"
     ],
     "added": "2026-12-02",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "cevam-radio",
@@ -208,9 +201,7 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebMadagascar"
     ],
     "added": "2026-12-02",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "mre-webradio",
@@ -306,4 +297,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

@@ -286,7 +286,7 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -373,7 +373,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      192
+    ]
   },
   {
     "id": "times-radio",
@@ -408,7 +411,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "where": "US",
     "br": [
-      162
+      168
     ]
   },
   {
@@ -606,7 +609,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "where": "UK",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-poland",
@@ -630,9 +635,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "where": "Ghana",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rokit-radio-comedy-gold",
@@ -719,7 +722,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "where": "UK",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1225,7 +1228,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "where": "UK",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "conspiracy-radio",
@@ -1443,7 +1448,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "where": "UK",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "2gb-sydney-873-am",
@@ -1467,7 +1474,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "where": "UK",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "salem-news-channel-audio-stream",
@@ -1591,10 +1600,7 @@ window.STATIONS = [
       "https://stream.perspektiveausland.app/listen/fumba_town_radio/radio.mp3"
     ],
     "added": "2026-11-07",
-    "where": "United Republic Of Tanzania",
-    "br": [
-      128
-    ]
+    "where": "United Republic Of Tanzania"
   },
   {
     "id": "radio-tambrin-92-7-scarborough",
@@ -1732,7 +1738,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-09",
     "where": "UK",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "red-state-talk-radio-encore",
@@ -1871,4 +1879,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

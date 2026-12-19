@@ -331,7 +331,8 @@ window.STATIONS = [
       "https://eu4.fastcast4u.com/proxy/makiemaxradio?mp=/1"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-ssese-101-9-fm",
@@ -427,7 +428,9 @@ window.STATIONS = [
       "https://usa9-vn.mixstream.net:8084/;"
     ],
     "added": "2026-11-13",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "kizazi-radio",
@@ -819,9 +822,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/449xd1stlsqtv"
     ],
     "added": "2026-12-07",
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "sdn-radio",
@@ -1467,9 +1468,7 @@ window.STATIONS = [
       "https://tinyurl.com/Antenna-Web-Nairobi"
     ],
     "added": "2026-12-16",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "osiepe-fm",
@@ -1610,7 +1609,8 @@ window.STATIONS = [
     "streams": [
       "https://surefm.radioca.st/stream"
     ],
-    "added": "2026-12-19"
+    "added": "2026-12-19",
+    "offline": true
   },
   {
     "id": "voice-of-tabora-fm",
@@ -1619,7 +1619,10 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/voicefm/voice"
     ],
-    "added": "2026-12-19"
+    "added": "2026-12-19",
+    "br": [
+      192
+    ]
   },
   {
     "id": "xtra-radio-uganda",
@@ -1628,7 +1631,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/xnkrclewfviuv"
     ],
+    "added": "2026-12-19",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "mulembe-fm",
+    "name": "Mulembe FM",
+    "category": "music",
+    "streams": [
+      "https://mulembefm-atunwadigital.streamguys1.com/mulembefm"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "id": "north-rift-radio",
+    "name": "North Rift Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.northriftradio.fynradio.com/"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "id": "kgt-radio",
+    "name": "KGT Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/p46rpn6cyy8uv"
+    ],
     "added": "2026-12-19"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

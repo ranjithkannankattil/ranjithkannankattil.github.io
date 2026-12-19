@@ -183,9 +183,7 @@ window.STATIONS = [
     "streams": [
       "https://sapircast.caster.fm:17039/aRsGW"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "tp-tv-channel-digital-tv-channel-10",
@@ -249,7 +247,7 @@ window.STATIONS = [
       "https://radio10.plathong.net/7590/;stream.mp3"
     ],
     "br": [
-      185
+      192
     ]
   },
   {
@@ -351,7 +349,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2424
+      2405
     ]
   },
   {
@@ -373,9 +371,7 @@ window.STATIONS = [
       "https://lb-media.mcot.net/RegionRadio/ChumphonLangsuan.stream_aac/playlist.m3u8"
     ],
     "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krb-radio-2",
@@ -397,9 +393,7 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -422,7 +416,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      144
+      160
     ]
   },
   {
@@ -781,9 +775,7 @@ window.STATIONS = [
       "https://radio-org-01-ott.prd.go.th/pre_fm91"
     ],
     "added": "2026-12-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "thespot-fm",
@@ -882,4 +874,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

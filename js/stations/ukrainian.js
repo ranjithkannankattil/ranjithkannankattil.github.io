@@ -206,9 +206,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -559,10 +556,7 @@ window.STATIONS = [
     "streams": [
       "https://a9.asurahosting.com:7390/radio.mp3"
     ],
-    "added": "2026-10-23",
-    "br": [
-      192
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "station-8",
@@ -1317,7 +1311,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1689,7 +1683,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -1749,7 +1743,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      88
+      93
     ]
   },
   {
@@ -1777,4 +1771,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      192
+      191
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      192
+      191
     ]
   },
   {
@@ -361,7 +361,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -447,6 +447,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.radiorakel.no/radiorakel_hq"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -1206,4 +1209,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

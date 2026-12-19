@@ -434,7 +434,9 @@ window.STATIONS = [
       "https://cast2.my-control-panel.com/proxy/kissdoog/stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "naxi-clubbing-radio",
@@ -1148,7 +1150,9 @@ window.STATIONS = [
       "https://cast2.asurahosting.com/proxy/kissdoog/stream"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-s-classic",
@@ -1721,4 +1725,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

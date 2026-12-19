@@ -104,8 +104,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radioanisoara.ro:8080/stream"
     ],
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "rockfm",
@@ -137,7 +136,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -344,9 +343,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio-romantic.ro/stream"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -1758,4 +1754,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

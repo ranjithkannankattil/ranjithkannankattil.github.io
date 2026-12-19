@@ -655,7 +655,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1032,7 +1032,8 @@ window.STATIONS = [
       "https://air.dnbfm.ru/listen/player/play"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "maximum-2",
@@ -1543,9 +1544,7 @@ window.STATIONS = [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
     "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "89-1fm",
@@ -1693,4 +1692,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

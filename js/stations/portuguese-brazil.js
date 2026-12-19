@@ -1098,7 +1098,9 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_POAAAC.aac"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-atlantida-94-3-fm-porto-alegre",
@@ -1248,10 +1250,7 @@ window.STATIONS = [
     "streams": [
       "https://s11.w3bserver.com/listen/urbaniaunderground_a93984/radio.mp3"
     ],
-    "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "radio-lideranca-fm",
@@ -1757,9 +1756,7 @@ window.STATIONS = [
       "https://stm17.painelcast.com:7442/stream"
     ],
     "added": "2026-11-09",
-    "br": [
-      64
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

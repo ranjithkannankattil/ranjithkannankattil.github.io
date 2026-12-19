@@ -163,7 +163,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "cool-fm-xbeat",
@@ -425,7 +427,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.rockradio.hu/"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "jazzy-groove",
@@ -742,7 +746,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      256
+      320
     ]
   },
   {
@@ -836,10 +840,7 @@ window.STATIONS = [
     "streams": [
       "https://a9.asurahosting.com/listen/passion_radio_hungary/radio.mp3"
     ],
-    "added": "2026-10-29",
-    "br": [
-      192
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "zalan-radio",
@@ -1089,7 +1090,9 @@ window.STATIONS = [
       "https://clubflashh.streammachine.co.uk/stream/clubflashh"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "szent-korona-radio",
@@ -1539,10 +1542,7 @@ window.STATIONS = [
     "streams": [
       "https://www.radiogroove.hu/cafe.mp3"
     ],
-    "added": "2026-11-20",
-    "br": [
-      192
-    ]
+    "added": "2026-11-20"
   },
   {
     "id": "groove-city",
@@ -1551,10 +1551,7 @@ window.STATIONS = [
     "streams": [
       "https://www.radiogroove.hu/city.mp3/"
     ],
-    "added": "2026-11-21",
-    "br": [
-      192
-    ]
+    "added": "2026-11-21"
   },
   {
     "id": "club-dance-online",
@@ -1696,9 +1693,7 @@ window.STATIONS = [
       "https://stream.lazaradio.com/live.mp3"
     ],
     "added": "2026-12-03",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "magyar-vandor-radio",
@@ -1721,7 +1716,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      192
+      160
     ]
   },
   {
@@ -1749,4 +1744,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

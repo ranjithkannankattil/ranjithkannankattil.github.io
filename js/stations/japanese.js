@@ -283,7 +283,9 @@ window.STATIONS = [
     "streams": [
       "https://s10.webradio-hosting.com/proxy/fredradiojp/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "big-b-radio",
@@ -438,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1338
+      1344
     ]
   },
   {
@@ -1280,6 +1282,24 @@ window.STATIONS = [
     ],
     "added": "2026-12-14",
     "offline": true
+  },
+  {
+    "id": "photeo-global-beats-fm",
+    "name": "Photeo Global Beats FM",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/broadcast/photeo-global/playlist.m3u8"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "id": "ai",
+    "name": "ソウルAIラジオ",
+    "category": "news",
+    "streams": [
+      "https://audio.kimkj.com/radio/ja.mp3"
+    ],
+    "added": "2026-12-19"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

@@ -440,7 +440,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
-    "offline": true
+    "br": [
+      3310
+    ]
   },
   {
     "id": "frekvence-1",
@@ -1065,7 +1067,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3400
+      3514
     ]
   },
   {
@@ -1370,8 +1372,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w627639048.m3u8"
     ],
-    "added": "2026-11-04",
-    "offline": true
+    "added": "2026-11-04"
   },
   {
     "id": "skyrock",
@@ -1570,10 +1571,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.slymacks.com/"
     ],
-    "added": "2026-11-09",
-    "br": [
-      192
-    ]
+    "added": "2026-11-09"
   },
   {
     "id": "radio-66",
@@ -1727,7 +1725,9 @@ window.STATIONS = [
       "https://s10.webradio-hosting.com/proxy/fredradiocz/stream/"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "free",
@@ -1742,4 +1742,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

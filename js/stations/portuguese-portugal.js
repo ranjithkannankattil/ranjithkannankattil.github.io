@@ -97,7 +97,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -128,9 +128,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
-    ],
-    "br": [
-      168
     ],
     "offline": true
   },
@@ -211,9 +208,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://proic1.evspt.com/oxigenio_aac"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -280,8 +274,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      170,
-      170
+      181,
+      181
     ]
   },
   {
@@ -314,7 +308,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      173
+      170
     ]
   },
   {
@@ -383,7 +377,8 @@ window.STATIONS = [
     "br": [
       262,
       259
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "rca-radio-clube-de-armamar",
@@ -437,7 +432,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -472,9 +467,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      170
-    ],
-    "offline": true
+      175
+    ]
   },
   {
     "id": "antena-1-acores-portugal",
@@ -485,7 +479,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      166
+      170
     ]
   },
   {
@@ -567,8 +561,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       165
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-observador",
@@ -615,7 +608,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -639,7 +632,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -748,8 +741,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128,
-      128
+      127,
+      127
     ]
   },
   {
@@ -784,7 +777,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -853,7 +846,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -961,7 +954,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1167,7 +1160,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1251,7 +1244,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1455,7 +1448,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      177
+      171
     ]
   },
   {
@@ -1603,7 +1596,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      168
+      175
     ]
   },
   {
@@ -1650,7 +1643,9 @@ window.STATIONS = [
       "https://centova.radio.com.pt/proxy/037?mp=/stream"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radiofutura-pt",
@@ -1767,10 +1762,7 @@ window.STATIONS = [
     "streams": [
       "https://proic1.evspt.com/radar_mp3"
     ],
-    "added": "2026-11-09",
-    "br": [
-      192
-    ]
+    "added": "2026-11-09"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

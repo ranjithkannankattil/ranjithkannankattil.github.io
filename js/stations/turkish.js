@@ -8,7 +8,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "virgin-radio-turkiye",
@@ -66,8 +67,8 @@ window.STATIONS = [
       "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
     ],
     "br": [
-      64,
-      64
+      63,
+      63
     ]
   },
   {
@@ -161,6 +162,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://trt.radyotvonline.net/trthaber"
+    ],
+    "br": [
+      130
     ]
   },
   {
@@ -301,7 +305,7 @@ window.STATIONS = [
       "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -357,9 +361,7 @@ window.STATIONS = [
     "streams": [
       "https://live.powerapp.com.tr/powerturkrap/abr/playlist.m3u8"
     ],
-    "br": [
-      108
-    ]
+    "offline": true
   },
   {
     "id": "trt3",
@@ -432,7 +434,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      312
+      287
     ]
   },
   {
@@ -493,7 +495,8 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "power-dance",
@@ -586,7 +589,9 @@ window.STATIONS = [
       "https://yarenfmn.80.yayin.com.tr//stream"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radyo-7-turku",
@@ -597,7 +602,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -656,7 +661,9 @@ window.STATIONS = [
       "https://radyomar.80.yayin.com.tr/;"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "trt-trabzon",
@@ -1235,7 +1242,8 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "bestefm",
@@ -1734,4 +1742,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

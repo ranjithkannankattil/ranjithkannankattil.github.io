@@ -90,7 +90,9 @@ window.STATIONS = [
     "streams": [
       "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "cadena-dial",
@@ -1459,7 +1461,10 @@ window.STATIONS = [
     "streams": [
       "https://salamanca-copesedes-rrcast.flumotion.com/copesedes/salamanca-low.mp3"
     ],
-    "added": "2026-11-05"
+    "added": "2026-11-05",
+    "br": [
+      56
+    ]
   },
   {
     "id": "esradio-granada",
@@ -1758,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

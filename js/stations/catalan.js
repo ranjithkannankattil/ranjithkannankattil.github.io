@@ -520,9 +520,7 @@ window.STATIONS = [
       "https://enacast.com/radioribarroja/streams/SD"
     ],
     "added": "2026-10-22",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-vilablareix",
@@ -828,10 +826,7 @@ window.STATIONS = [
     "streams": [
       "https://radiohostafrancs.cat/directe.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "radio-l-om",
@@ -994,9 +989,7 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebRansol"
     ],
     "added": "2026-12-02",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "antenna-web-la-vella",
@@ -1006,9 +999,7 @@ window.STATIONS = [
       "https://tinyurl.com/Antenna-Web-la-Vella"
     ],
     "added": "2026-12-03",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "rock-fm-barcelona",
@@ -1169,9 +1160,7 @@ window.STATIONS = [
       "https://streaming.enacast.com/radiocunitHD.mp3"
     ],
     "added": "2026-12-05",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "ser-reus",
@@ -1264,10 +1253,7 @@ window.STATIONS = [
     "streams": [
       "https://ssl.nexuscast.com:8077/stream"
     ],
-    "added": "2026-12-06",
-    "br": [
-      128
-    ]
+    "added": "2026-12-06"
   },
   {
     "id": "u-radio",
@@ -1762,4 +1748,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

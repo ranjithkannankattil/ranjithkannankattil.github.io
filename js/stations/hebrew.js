@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      160
+      80
     ]
   },
   {
@@ -331,9 +331,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.breslevforyou.co.il/listen/halachot/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -342,9 +339,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.breslevforyou.co.il/listen/music-toravezimra/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -386,9 +380,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.breslevforyou.co.il/listen/radiobreslev/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -397,9 +388,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.breslevforyou.co.il/listen/shorts/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -410,7 +398,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      147
+      146
     ]
   },
   {
@@ -489,10 +477,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.breslevforyou.co.il/listen/books/radio.mp3"
     ],
-    "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "ivri-6",
@@ -716,7 +701,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      24
+      96
     ]
   },
   {
@@ -762,10 +747,7 @@ window.STATIONS = [
     "streams": [
       "https://radiokahollavan.com/stream"
     ],
-    "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "kol-galim",
@@ -845,10 +827,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.ereznet.co.il/radio/8030/radio.mp3"
     ],
-    "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "radio-dudi-fm",
@@ -1074,7 +1053,9 @@ window.STATIONS = [
       "https://liveradio.co.il:1100/stream"
     ],
     "added": "2026-12-15",
-    "offline": true
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

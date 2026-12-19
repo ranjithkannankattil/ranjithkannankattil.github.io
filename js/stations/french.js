@@ -1196,7 +1196,9 @@ window.STATIONS = [
       "https://a2.asurahosting.com:6100/radio.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "setif",
@@ -1781,4 +1783,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

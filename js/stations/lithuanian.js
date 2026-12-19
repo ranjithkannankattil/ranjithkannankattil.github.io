@@ -280,7 +280,9 @@ window.STATIONS = [
     "streams": [
       "https://s10.webradio-hosting.com/proxy/fredradiolt/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "geras-fm",
@@ -333,10 +335,7 @@ window.STATIONS = [
     "streams": [
       "https://live.leproradio.com/rocks.ogg"
     ],
-    "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "added": "2026-10-31"
   },
   {
     "id": "criminal-tribe",
@@ -345,10 +344,7 @@ window.STATIONS = [
     "streams": [
       "https://live.leproradio.com/criminal.ogg"
     ],
-    "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "added": "2026-10-31"
   },
   {
     "id": "mrpl-classics",
@@ -402,10 +398,7 @@ window.STATIONS = [
     "streams": [
       "https://radijas.liuteronai.lt/listen/liuteronu_radijas/radio.mp3"
     ],
-    "added": "2026-12-02",
-    "br": [
-      192
-    ]
+    "added": "2026-12-02"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

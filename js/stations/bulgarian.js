@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://lb-hls.cdn.bg/2032/fls/Kardzhali.stream/playlist.m3u8"
     ],
     "br": [
-      70
+      71
     ]
   },
   {
@@ -816,7 +816,9 @@ window.STATIONS = [
       "https://s10.webradio-hosting.com/proxy/fredradiobg/stream"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-fresh-ruse-93-6-fm",
@@ -956,7 +958,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -1039,9 +1041,7 @@ window.STATIONS = [
       "https://tinyurl.com/Antenna-Web-Sofia"
     ],
     "added": "2026-12-01",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "berezka",
@@ -1171,7 +1171,9 @@ window.STATIONS = [
       "https://offbeat.out.airtime.pro/offbeat_a"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-el-shadai",
@@ -1385,7 +1387,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-15",
     "br": [
-      128
+      320
     ]
   },
   {
@@ -1455,7 +1457,10 @@ window.STATIONS = [
     "streams": [
       "https://pulsar.atlantis.bg:8443/fmplusnew?station=fmplus"
     ],
-    "added": "2026-12-19"
+    "added": "2026-12-19",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

@@ -31,9 +31,7 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/angelfm"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "nhyira-104-5-fm",
@@ -43,10 +41,7 @@ window.STATIONS = [
       "https://mmg.streamguys1.com/NhyiraFM-mp3?key=63d8990dfe4438ae984fd70d2d2b4bd31c842c474987bd810ac0e8e0fd62e8cf2015661105cced63ccfdca89a8422ab1",
       "https://mmg.streamguys1.com/NhyiraFM-mp3?key=b37c365ed033b3e65a85fc860f6611ee8562838eeb6e0489764968a4153d826217219cfacc395f2cc2389573fb59870a&awparams=playerid%3ASGplayer%3B&amsparams=playerid%3ASGplayer%3Bskey%3A1609844395217%3B&aw_0_req.gdpr=true&us_privacy=1YNN"
     ],
-    "br": [
-      128,
-      128
-    ]
+    "offline": true
   },
   {
     "id": "ghana-music-radio",
@@ -66,9 +61,7 @@ window.STATIONS = [
     "streams": [
       "https://sunny-radio-server.cloud-ip.cc/radio/sunnyradio?t=1782488511159"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "agoo-96-9-fm",
@@ -154,9 +147,7 @@ window.STATIONS = [
     "streams": [
       "https://opemsuofm-atunwadigital.streamguys1.com/opemsuofm"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "hello-fm",
@@ -265,8 +256,7 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://ssl.nexuscast.com:8060/stream"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "luv-fm",
@@ -539,7 +529,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -649,4 +639,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";

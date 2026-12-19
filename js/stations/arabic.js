@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5"
     ],
     "br": [
-      80
+      64
     ]
   },
   {
@@ -108,7 +108,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/8s5u5tpdtwzuv"
     ],
     "br": [
-      96
+      80
     ]
   },
   {
@@ -418,7 +418,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/u1wbm3k7gxquv"
     ],
     "br": [
-      192
+      96
     ]
   },
   {
@@ -438,8 +438,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.damasradio.fm/radio"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-manarat",
@@ -580,10 +579,7 @@ window.STATIONS = [
     "streams": [
       "https://alifalifjobs.com/radio/8000/AlifAlifLive.mp3"
     ],
-    "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "skyrock-casablanca",
@@ -774,7 +770,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      160
     ]
   },
   {
@@ -917,10 +913,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.avazfarsi.com:8010/radio.mp3"
     ],
-    "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "sawt-el-ghad-tarab",
@@ -1251,7 +1244,9 @@ window.STATIONS = [
       "https://s10.webradio-hosting.com/proxy/fredradioar/stream"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "bbc-arabic-1413-am",
@@ -1766,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T06:20Z";
+window.STATIONS_CHECKED = "2026-12-19T18:30Z";
