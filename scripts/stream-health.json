@@ -319,7 +319,6 @@
     "malayalam:radioutsav": 70,
     "malayalam:radiovatakara": 121,
     "malayalam:ragamradio": 121,
-    "malayalam:soundbox-hashnix": 2,
     "malayalam:tcrliveradio": 119,
     "malayalam:thaalamradio": 121,
     "malayalam:tharangamradio": 121,
@@ -3416,11 +3415,6 @@
   "https://sonicssl.namehost.ro/8790/stream/;": {
     "fails": 2,
     "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-12-19"
-  },
-  "https://soundbox.hashnix.club/radio.mp3": {
-    "fails": 6,
-    "last_reason": "HTTP 200, 41 bytes",
     "since": "2026-12-19"
   },
   "https://ssl.nexuscast.com:8060/stream": {
