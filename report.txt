@@ -1,0 +1,238 @@
+### Cinema build
+```
+anteo.spaziocinema: 11 V.O. films; V.O. shows by day [14, 16, 16, 13, 18, 17, 0]; 26 dubbed
+citylife.spaziocinema: 6 V.O. films; V.O. shows by day [4, 7, 6, 4, 6, 6, 0]; 20 dubbed
+ariosto.spaziocinema: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 7 dubbed
+arlecchino.cinetecadimilano: 52 V.O. films; V.O. shows by day [4, 6, 5, 5, 6, 1, 2]; 17 dubbed
+mic.cinetecadimilano: 9 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 22 dubbed
+capitol.spaziocinema: 1 V.O. films; V.O. shows by day [0, 0, 2, 0, 0, 0, 0]; 19 dubbed
+cinema.barberini: 4 V.O. films; V.O. shows by day [15, 18, 15, 15, 15, 0, 15]; 11 dubbed
+quattrofontane.ccroma: 13 V.O. films; V.O. shows by day [8, 11, 8, 3, 3, 2, 3]; 4 dubbed
+giuliocesare.ccroma: 8 V.O. films; V.O. shows by day [7, 10, 7, 0, 0, 0, 0]; 14 dubbed
+roma.andromeda: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 11 dubbed
+lux.cdr: 6 V.O. films; V.O. shows by day [10, 10, 7, 7, 7, 2, 0]; 21 dubbed
+nazionale.cctorino: 4 V.O. films; V.O. shows by day [0, 1, 0, 0, 0, 0, 0]; 7 dubbed
+arlecchino.popupcinema: 9 V.O. films; V.O. shows by day [3, 2, 1, 3, 3, 1, 1]; 2 dubbed
+medica.popupcinema: 1 V.O. films; V.O. shows by day [2, 2, 2, 2, 2, 2, 2]; 8 dubbed
+odeon.ccb: 11 V.O. films; V.O. shows by day [0, 6, 3, 3, 3, 0, 0]; 8 dubbed
+rialto.ccb: 1 V.O. films; V.O. shows by day [0, 1, 1, 1, 1, 0, 0]; 2 dubbed
+roma.ccb: 1 V.O. films; V.O. shows by day [0, 1, 1, 1, 1, 0, 0]; 1 dubbed
+europa.ccb: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 1 dubbed
+lumiere.cinetecabologna: 2 V.O. films; V.O. shows by day [7, 9, 6, 6, 6, 0, 0]; 1 dubbed
+flora.ccroma: 9 V.O. films; V.O. shows by day [4, 4, 6, 1, 0, 0, 0]; 4 dubbed
+casacinema: 7 V.O. films; V.O. shows by day [10, 9, 6, 6, 6, 0, 0]; 2 dubbed
+corallo.ccgenova: 1 V.O. films; V.O. shows by day [0, 1, 0, 0, 0, 1, 0]; 5 dubbed
+city.ccgenova: 1 V.O. films; V.O. shows by day [0, 1, 0, 0, 0, 0, 0]; 2 dubbed
+carignano.ccgenova: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 5 dubbed
+ariston.ccgenova: 1 V.O. films; V.O. shows by day [0, 1, 0, 0, 0, 1, 0]; 2 dubbed
+lab80: 4 V.O. films; V.O. shows by day [0, 1, 1, 1, 1, 0, 0]; 8 dubbed
+alcione: 0 V.O. film-days
+Milano: 17 films (10 English)
+    + new from arlecchino.cinetecadimilano: Bonnie and Clyde
+    + new from arlecchino.cinetecadimilano: Marketa Lazarova
+    sites: 22 per-show links, 2 times added, 0 Italian times dropped; venues not on MYmovies: ariosto.spaziocinema:Ariosto→Ariosto spazioCinema, mic.cinetecadimilano:Cineteca Di Milano→Cineteca Milano MIC
+    2026-12-20: 14 films (10 English)
+    2026-12-21: 14 films (11 English)
+    2026-12-22: 11 films (7 English)
+    2026-12-23: 14 films (9 English)
+    2026-12-24: 10 films (8 English)
+    2026-12-25: 2 films (2 English)
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 2 links
+    EN Due - Part Three [English via cinema] syn poster ott · 5 links
+    EN Club Kid [English via cinema] syn poster imdb ott · 2 links
+    EN A Talent for Murder [English via cinema] syn poster ott · 2 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 2 links
+    -- L'affaire Marie-Claire [French via cinema] syn poster · 3 links
+    -- Le corset [Original language via country] syn poster · 0 links
+    -- El Ser Querido [Spanish via cinema] syn poster · 1 links
+    EN Fjord [English / Norwegian via cinema] syn poster imdb ott · 1 links
+    EN Behemoth! [English via cinema] syn poster stream · 0 links
+    -- Alice nel Paese dei Coloni [French via cinema] poster · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster stream · 1 links
+    -- La Gradiva [French via cinema] syn poster imdb · 1 links
+    -- Rose [German via cinema] syn poster imdb · 0 links
+    EN Bonnie and Clyde [English via tmdb] syn poster imdb · 1 links
+    -- Marketa Lazarova [Czech via tmdb] syn poster imdb · 1 links
+Roma: 23 films (14 English)
+    + new from lux.cdr: Dune: Part Three
+    + new from lux.cdr: A Talent for Murder
+    sites: 40 per-show links, 4 times added, 4 Italian times dropped
+    2026-12-20: 10 films (8 English)
+    2026-12-21: 9 films (7 English)
+    2026-12-22: 4 films (4 English)
+    2026-12-23: 4 films (4 English)
+    2026-12-24: 2 films (2 English)
+    2026-12-25: 3 films (3 English)
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 15 links
+    EN Due - Part Three [English via cinema] syn poster ott · 10 links
+    EN Club Kid [English via cinema] syn poster imdb ott · 0 links
+    EN A Talent for Murder [English via cinema] syn poster ott · 3 links
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 3 links
+    -- L'affaire Marie-Claire [French via cinema] syn poster · 1 links
+    -- 8-ban deguchi [Japanese via cinema] syn poster imdb ott · 0 links
+    -- El Ser Querido [Spanish via cinema] syn poster · 0 links
+    EN Fjord [English / Norwegian via cinema] syn poster imdb ott · 0 links
+    EN Butterfly Jam [English via cinema] syn poster imdb · 0 links
+    -- Parallel Tales [French via cinema] syn poster imdb · 2 links
+    EN Wild Horse Nine [English via cinema] syn poster stream · 1 links
+    EN The Invite [English via cinema] syn poster imdb ott · 0 links
+    -- Fatherland [German via cinema] syn poster imdb ott · 0 links
+    EN The Apartment [English via tmdb] syn poster imdb stream · 0 links
+    -- Minotaur [Russian via cinema] syn poster imdb · 0 links
+    -- Look Back [Japanese via cinema] syn poster imdb · 0 links
+    EN Gloria [English via tmdb] syn poster imdb · 0 links
+    -- La Gradiva [French via cinema] syn poster imdb · 0 links
+    EN Breathe - Fino all'ultimo respiro [English via tmdb] syn poster imdb stream ott · 0 links
+    -- Radio Praga - Le onde della libertà [Russian via cinema] syn poster · 0 links
+    EN Dune: Part Three [English via cinema] syn poster imdb · 2 links
+    EN A Talent for Murder [English via cinema] syn poster ott · 2 links
+Torino: 10 films (6 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped; venues not on MYmovies: nazionale.cctorino:Nazionale→Nazionale
+    2026-12-20: 1 films (1 English)
+    2026-12-21: 0 films (0 English)
+    2026-12-22: 0 films (0 English)
+    2026-12-23: 0 films (0 English)
+    2026-12-24: 0 films (0 English)
+    2026-12-25: 0 films (0 English)
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 0 links
+    EN Due - Part Three [English via cinema] syn poster ott · 0 links
+    EN Club Kid [English via cinema] syn poster imdb ott · 0 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 0 links
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 0 links
+    -- Le corset [Original language via country] syn poster · 0 links
+    -- El Ser Querido [Spanish via cinema] syn poster · 0 links
+    EN Fjord [English / Norwegian via cinema] syn poster imdb ott · 0 links
+    -- Silent Friend [German / English / Cantonese via wikidata] syn poster · 0 links
+    -- Wind, Talk To Me [sr via tmdb] syn poster imdb · 0 links
+Bologna: 5 films (5 English)
+    sites: 12 per-show links, 0 times added, 0 Italian times dropped; venues not on MYmovies: europa.ccb:Europa→Europa, odeon.ccb:Odeon→Odeon, rialto.ccb:Rialto→Rialto Studios, roma.ccb:Roma→Roma d'Essai
+    2026-12-20: 8 films (7 English)
+    2026-12-21: 7 films (6 English)
+    2026-12-22: 9 films (8 English)
+    2026-12-23: 9 films (8 English)
+    2026-12-24: 2 films (2 English)
+    2026-12-25: 2 films (2 English)
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 2 links
+    EN Due - Part Three [English via cinema] syn poster ott · 3 links
+    EN Club Kid [English via cinema] syn poster imdb ott · 2 links
+    EN A Talent for Murder [English via cinema] syn poster ott · 4 links
+    EN The Hunger Games: Sunrise On the Reaping [English via cinema] syn poster imdb · 1 links
+Firenze: 9 films (6 English)
+    sites: 4 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-20: 4 films (3 English)
+    2026-12-21: 5 films (3 English)
+    2026-12-22: 1 films (1 English)
+    2026-12-23: 0 films (0 English)
+    2026-12-24: 0 films (0 English)
+    2026-12-25: 0 films (0 English)
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 0 links
+    EN Due - Part Three [English via cinema] syn poster ott · 0 links
+    EN A Talent for Murder [English via cinema] syn poster ott · 1 links
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 1 links
+    -- L'affaire Marie-Claire [French via cinema] syn poster · 1 links
+    EN Wild Horse Nine [English via cinema] syn poster stream · 1 links
+    -- Fatherland [German via cinema] syn poster imdb ott · 0 links
+    EN Notorious [English via tmdb] syn poster imdb stream · 0 links
+    -- Look Back [Japanese via cinema] syn poster imdb · 0 links
+Napoli: 7 films (4 English)
+    + new from casacinema: Mary Anning
+    sites: 10 per-show links, 1 times added, 0 Italian times dropped
+    2026-12-20: 5 films (3 English)
+    2026-12-21: 5 films (3 English)
+    2026-12-22: 5 films (3 English)
+    2026-12-23: 4 films (3 English)
+    2026-12-24: 0 films (0 English)
+    2026-12-25: 0 films (0 English)
+    EN Due - Part Three [English via cinema] syn poster ott · 2 links
+    EN Club Kid [English via cinema] syn poster imdb ott · 2 links
+    EN A Talent for Murder [English via cinema] syn poster ott · 2 links
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 1 links
+    -- L'affaire Marie-Claire [French via cinema] syn poster · 1 links
+    -- Radio Praga - Le onde della libertà [Russian via cinema] syn poster · 1 links
+    -- Mary Anning [French via cinema] syn poster · 1 links
+Genova: 2 films (2 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped; venues not on MYmovies: ariston.ccgenova:Ariston→Ariston, carignano.ccgenova:Filmclub→Circuito Filmclub, city.ccgenova:City→City, corallo.ccgenova:Corallo→Corallo
+    2026-12-20: 3 films (2 English)
+    2026-12-21: 0 films (0 English)
+    2026-12-22: 0 films (0 English)
+    2026-12-23: 0 films (0 English)
+    2026-12-24: 2 films (2 English)
+    2026-12-25: 0 films (0 English)
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 0 links
+    EN Due - Part Three [English via cinema] syn poster ott · 0 links
+Venezia: 3 films (3 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-20: 0 films (0 English)
+    2026-12-21: 0 films (0 English)
+    2026-12-22: 0 films (0 English)
+    2026-12-23: 0 films (0 English)
+    2026-12-24: 0 films (0 English)
+    2026-12-25: 0 films (0 English)
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 0 links
+    EN Due - Part Three [English via cinema] syn poster ott · 0 links
+    EN A Talent for Murder [English via cinema] syn poster ott · 0 links
+Padova: 2 films (2 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-20: 0 films (0 English)
+    2026-12-21: 0 films (0 English)
+    2026-12-22: 0 films (0 English)
+    2026-12-23: 0 films (0 English)
+    2026-12-24: 0 films (0 English)
+    2026-12-25: 0 films (0 English)
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 0 links
+    EN Due - Part Three [English via cinema] syn poster ott · 0 links
+Verona: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-20: 0 films (0 English)
+    2026-12-21: 0 films (0 English)
+    2026-12-22: 0 films (0 English)
+    2026-12-23: 0 films (0 English)
+    2026-12-24: 0 films (0 English)
+    2026-12-25: 0 films (0 English)
+Bergamo: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped; venues not on MYmovies: lab80:Cult! Diffusione Culturale→Lab 80, lab80:Lo Schermo Bianco→Lab 80
+    2026-12-20: 1 films (1 English)
+    2026-12-21: 1 films (0 English)
+    2026-12-22: 1 films (1 English)
+    2026-12-23: 1 films (1 English)
+    2026-12-24: 0 films (0 English)
+    2026-12-25: 0 films (0 English)
+Brescia: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-20: 0 films (0 English)
+    2026-12-21: 0 films (0 English)
+    2026-12-22: 0 films (0 English)
+    2026-12-23: 0 films (0 English)
+    2026-12-24: 0 films (0 English)
+    2026-12-25: 0 films (0 English)
+Monza: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped; venues not on MYmovies: capitol.spaziocinema:Capitol Anteo Spazio Cinema→Capitol
+    2026-12-20: 0 films (0 English)
+    2026-12-21: 1 films (1 English)
+    2026-12-22: 0 films (0 English)
+    2026-12-23: 0 films (0 English)
+    2026-12-24: 0 films (0 English)
+    2026-12-25: 0 films (0 English)
+Pisa: 1 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-20: 0 films (0 English)
+    2026-12-21: 0 films (0 English)
+    2026-12-22: 0 films (0 English)
+    2026-12-23: 0 films (0 English)
+    2026-12-24: 0 films (0 English)
+    2026-12-25: 0 films (0 English)
+    -- La Gradiva [French via cinema] syn poster imdb · 0 links
+Trieste: 4 films (3 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2026-12-20: 0 films (0 English)
+    2026-12-21: 0 films (0 English)
+    2026-12-22: 0 films (0 English)
+    2026-12-23: 0 films (0 English)
+    2026-12-24: 0 films (0 English)
+    2026-12-25: 0 films (0 English)
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 0 links
+    EN Due - Part Three [English via cinema] syn poster ott · 0 links
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 0 links
+    -- Il rapimento di Arabella [Italian via wikidata] syn poster · 0 links
+```
