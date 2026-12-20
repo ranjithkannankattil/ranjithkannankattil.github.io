@@ -220,7 +220,8 @@ window.STATIONS = [
     ],
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-usk-1",
@@ -559,9 +560,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -705,8 +704,7 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ],
-    "offline": true
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

@@ -47,7 +47,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -475,9 +475,7 @@ window.STATIONS = [
       "https://stream.tukkerfm.nl/tukkerfm"
     ],
     "added": "2026-10-22",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "classicnl-opera",
@@ -608,7 +606,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -713,7 +711,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1462,7 +1460,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1570,7 +1568,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1792,4 +1790,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

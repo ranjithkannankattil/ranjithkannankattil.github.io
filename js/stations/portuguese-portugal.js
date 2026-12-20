@@ -38,7 +38,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      128
+      127
     ]
   },
   {
@@ -97,7 +97,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      128
+      127
     ]
   },
   {
@@ -129,7 +129,9 @@ window.STATIONS = [
     "streams": [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
-    "offline": true
+    "br": [
+      169
+    ]
   },
   {
     "id": "m80-radio-ballads",
@@ -172,7 +174,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8060.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -208,6 +210,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://proic1.evspt.com/oxigenio_aac"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -229,7 +234,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -274,8 +279,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      181,
-      181
+      173,
+      173
     ]
   },
   {
@@ -308,7 +313,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      170
+      164
     ]
   },
   {
@@ -319,7 +324,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -377,8 +382,7 @@ window.STATIONS = [
     "br": [
       262,
       259
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "rca-radio-clube-de-armamar",
@@ -432,7 +436,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -455,7 +459,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -467,8 +471,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      175
-    ]
+      171
+    ],
+    "offline": true
   },
   {
     "id": "antena-1-acores-portugal",
@@ -479,7 +484,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      170
+      173
     ]
   },
   {
@@ -560,7 +565,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      165
+      170
     ]
   },
   {
@@ -608,7 +613,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -716,7 +721,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -741,8 +746,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127,
-      127
+      128,
+      128
     ]
   },
   {
@@ -789,7 +794,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -870,7 +875,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -906,7 +911,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -990,7 +995,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      40
+      128
     ]
   },
   {
@@ -1160,7 +1165,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1448,7 +1453,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      171
+      166
     ]
   },
   {
@@ -1596,7 +1601,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      175
+      171
     ]
   },
   {
@@ -1762,7 +1767,10 @@ window.STATIONS = [
     "streams": [
       "https://proic1.evspt.com/radar_mp3"
     ],
-    "added": "2026-11-09"
+    "added": "2026-11-09",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

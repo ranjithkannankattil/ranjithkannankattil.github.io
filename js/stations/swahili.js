@@ -65,7 +65,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/5w8y7wcf9x8uv"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -749,10 +749,7 @@ window.STATIONS = [
     "streams": [
       "https://main.smanelcast.com:8030/radio.mp3"
     ],
-    "added": "2026-12-06",
-    "br": [
-      192
-    ]
+    "added": "2026-12-06"
   },
   {
     "id": "ruben-fm",
@@ -822,7 +819,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/449xd1stlsqtv"
     ],
     "added": "2026-12-07",
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "sdn-radio",
@@ -1643,7 +1642,10 @@ window.STATIONS = [
     "streams": [
       "https://mulembefm-atunwadigital.streamguys1.com/mulembefm"
     ],
-    "added": "2026-12-19"
+    "added": "2026-12-19",
+    "br": [
+      66
+    ]
   },
   {
     "id": "north-rift-radio",
@@ -1652,7 +1654,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.northriftradio.fynradio.com/"
     ],
-    "added": "2026-12-19"
+    "added": "2026-12-19",
+    "br": [
+      256
+    ]
   },
   {
     "id": "kgt-radio",
@@ -1661,7 +1666,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/p46rpn6cyy8uv"
     ],
-    "added": "2026-12-19"
+    "added": "2026-12-19",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-254",
+    "name": "Radio 254",
+    "category": "music",
+    "streams": [
+      "https://s4.radio.co/sba1f00abf/listen"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "id": "radio-voice-of-life-fm-100-9-arua",
+    "name": "Radio Voice Of Life FM 100.9 Arua",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/ugm9puqlsdeuv"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "id": "the-guardian-radio",
+    "name": "The Guardian Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/xuapvt8yrzzuv"
+    ],
+    "added": "2026-12-20"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

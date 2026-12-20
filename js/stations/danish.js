@@ -481,7 +481,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.probroadcast.dk/guldjul"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      192
+    ]
   },
   {
     "id": "mix-fm",
@@ -574,7 +577,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.probroadcast.dk/victoria"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-playback",
@@ -595,7 +601,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.probroadcast.dk/guldcountrymp3"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      192
+    ]
   },
   {
     "id": "charlie-tourist-sydvest",
@@ -726,7 +735,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -738,7 +747,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -750,7 +759,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -762,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -976,7 +985,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -998,7 +1007,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.probroadcast.dk/slagelsemp3"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      192
+    ]
   },
   {
     "id": "meditation",
@@ -1020,7 +1032,9 @@ window.STATIONS = [
       "https://str01.fluidstream.net/Fluid01_7210.aac"
     ],
     "added": "2026-12-05",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "tnt-radio",
@@ -1055,7 +1069,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1182,7 +1196,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1194,7 +1208,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1206,7 +1220,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1218,7 +1232,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1266,7 +1280,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1292,4 +1306,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

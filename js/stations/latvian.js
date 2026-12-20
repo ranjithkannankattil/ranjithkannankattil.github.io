@@ -565,10 +565,7 @@ window.STATIONS = [
     "streams": [
       "https://listen.radio7.lv:2053/Radio7"
     ],
-    "added": "2026-10-24",
-    "br": [
-      320
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "ehr-gold",
@@ -657,9 +654,7 @@ window.STATIONS = [
       "https://streams.radioskonto.lv:8443/skonto-hiti"
     ],
     "added": "2026-10-25",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "omh-our-music-history-since-1980",
@@ -776,7 +771,10 @@ window.STATIONS = [
     "streams": [
       "https://a9.asurahosting.com/listen/alise_plus_retro/radio.mp3"
     ],
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

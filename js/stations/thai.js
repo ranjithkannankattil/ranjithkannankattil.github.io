@@ -92,9 +92,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ozone2.javmemory.com/Inter.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -349,7 +346,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2405
+      2416
     ]
   },
   {
@@ -371,7 +368,9 @@ window.STATIONS = [
       "https://lb-media.mcot.net/RegionRadio/ChumphonLangsuan.stream_aac/playlist.m3u8"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "krb-radio-2",
@@ -393,7 +392,9 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -775,7 +776,9 @@ window.STATIONS = [
       "https://radio-org-01-ott.prd.go.th/pre_fm91"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "thespot-fm",
@@ -874,4 +877,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

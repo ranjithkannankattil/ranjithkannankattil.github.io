@@ -163,9 +163,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "cool-fm-xbeat",
@@ -746,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      320
+      256
     ]
   },
   {
@@ -840,7 +838,10 @@ window.STATIONS = [
     "streams": [
       "https://a9.asurahosting.com/listen/passion_radio_hungary/radio.mp3"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      192
+    ]
   },
   {
     "id": "zalan-radio",
@@ -1693,7 +1694,9 @@ window.STATIONS = [
       "https://stream.lazaradio.com/live.mp3"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "magyar-vandor-radio",
@@ -1744,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

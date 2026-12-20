@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      80
+      160
     ]
   },
   {
@@ -331,6 +331,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.breslevforyou.co.il/listen/halachot/radio.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -339,6 +342,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.breslevforyou.co.il/listen/music-toravezimra/radio.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -380,6 +386,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.breslevforyou.co.il/listen/radiobreslev/radio.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -388,6 +397,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.breslevforyou.co.il/listen/shorts/radio.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -398,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      146
+      147
     ]
   },
   {
@@ -477,7 +489,10 @@ window.STATIONS = [
     "streams": [
       "https://cast.breslevforyou.co.il/listen/books/radio.mp3"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ivri-6",
@@ -827,7 +842,10 @@ window.STATIONS = [
     "streams": [
       "https://cast.ereznet.co.il/radio/8030/radio.mp3"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-dudi-fm",
@@ -1058,4 +1076,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

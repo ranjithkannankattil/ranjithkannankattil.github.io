@@ -67,8 +67,8 @@ window.STATIONS = [
       "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
     ],
     "br": [
-      63,
-      63
+      64,
+      64
     ]
   },
   {
@@ -305,7 +305,7 @@ window.STATIONS = [
       "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -434,7 +434,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      287
+      323
     ]
   },
   {
@@ -495,8 +495,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "power-dance",
@@ -602,7 +601,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1013,7 +1012,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1060,7 +1059,8 @@ window.STATIONS = [
       "https://radyo.yayindakiler.com:4078/stream"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "metropol-fm-berlin",
@@ -1242,8 +1242,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "bestefm",
@@ -1715,7 +1714,9 @@ window.STATIONS = [
       "https://yayin.radyomadyo.com:9180/stream"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "dadas-fm-erzurum",
@@ -1742,4 +1743,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

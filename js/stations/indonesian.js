@@ -121,7 +121,9 @@ window.STATIONS = [
     "streams": [
       "https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro2.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "sb-fm-tembang-kenangan",
@@ -193,7 +195,9 @@ window.STATIONS = [
     "streams": [
       "https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro1.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "pas-fm-jakarta",
@@ -268,9 +272,7 @@ window.STATIONS = [
     "streams": [
       "https://i.klikhost.com:9154/stream"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radiks-fm-semarang",
@@ -321,7 +323,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      0
+      64
     ]
   },
   {
@@ -342,7 +344,9 @@ window.STATIONS = [
     "streams": [
       "https://i.klikhost.com:8500/;super.mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "bahtera-yudha-fm-surabaya",
@@ -383,6 +387,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://i.klikhost.com/9604/stream.aac"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -414,7 +421,9 @@ window.STATIONS = [
     "streams": [
       "https://stream-node2.rri.co.id/streaming/14/9314/rrisngliatpro1.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "mosh-head-black-metal-id",
@@ -592,7 +601,9 @@ window.STATIONS = [
       "https://i.klikhost.com:9622/stream"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "rri-pro1-banjarmasin",
@@ -614,9 +625,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9612/stream.aac"
     ],
     "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "kiara-4u",
@@ -710,7 +719,9 @@ window.STATIONS = [
       "https://i.klikhost.com/8228/;radio"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "bandung-death-metal-syndicate",
@@ -843,7 +854,9 @@ window.STATIONS = [
       "https://svara-stream.radioddns.net/bali_voksradio_993fm"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      160
+    ]
   },
   {
     "id": "imelda-fm",
@@ -853,7 +866,9 @@ window.STATIONS = [
       "https://server.radioimeldafm.co.id:8030/imeldafm"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "voks-radio-bali",
@@ -876,10 +891,7 @@ window.STATIONS = [
     "streams": [
       "https://live.tjandrafm.com/listen/tjandrafm/stream"
     ],
-    "added": "2026-10-29",
-    "br": [
-      64
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "mettaswara-slow-rock",
@@ -901,7 +913,9 @@ window.STATIONS = [
       "https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro4.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "jiz-89-5-fm",
@@ -946,10 +960,7 @@ window.STATIONS = [
     "streams": [
       "https://play.bilitonesefm.com/listen/radiohitzfm/stream"
     ],
-    "added": "2026-10-30",
-    "br": [
-      94
-    ]
+    "added": "2026-10-30"
   },
   {
     "id": "galuh-media-streaming-cianjur-indonesia",
@@ -1266,7 +1277,9 @@ window.STATIONS = [
       "https://live.radiostream.id/listen/radiontalagewang/live"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rri-pro-1-jakarta",
@@ -1361,7 +1374,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -1384,9 +1397,7 @@ window.STATIONS = [
       "https://radio.gjfm.my.id/listen/gjfm/siaran"
     ],
     "added": "2026-11-05",
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "radio-cmn",
@@ -1503,10 +1514,7 @@ window.STATIONS = [
     "streams": [
       "https://play.bilitonesefm.com/listen/radiobfm/stream"
     ],
-    "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "added": "2026-11-07"
   },
   {
     "id": "beat-radio-indonesia",
@@ -1631,7 +1639,9 @@ window.STATIONS = [
       "https://pu.klikhost.com/proxy/onixradio/stream"
     ],
     "added": "2026-11-12",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "homebrew-radio",
@@ -1653,7 +1663,9 @@ window.STATIONS = [
       "https://i.klikhost.com:9616/stream"
     ],
     "added": "2026-11-14",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "cybernet-fm-banjarmasin",
@@ -1675,7 +1687,9 @@ window.STATIONS = [
       "https://stream.radiokita.my.id/listen/radiokita/radiokita"
     ],
     "added": "2026-11-24",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "bellasalam-87-6-fm-tasikmalaya",
@@ -1684,7 +1698,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.bellasalamfm.com/listen/radiobellasalam/live"
     ],
-    "added": "2026-11-25"
+    "added": "2026-11-25",
+    "br": [
+      128
+    ]
   },
   {
     "id": "delta-99-2-fm-makassar",
@@ -1697,4 +1714,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

@@ -61,9 +61,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://radio.host247.net/spedafm"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -75,8 +72,7 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "axa-rojava",
@@ -361,4 +357,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

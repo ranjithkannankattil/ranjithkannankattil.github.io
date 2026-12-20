@@ -826,7 +826,10 @@ window.STATIONS = [
     "streams": [
       "https://radiohostafrancs.cat/directe.mp3"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-l-om",
@@ -1253,7 +1256,10 @@ window.STATIONS = [
     "streams": [
       "https://ssl.nexuscast.com:8077/stream"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      128
+    ]
   },
   {
     "id": "u-radio",
@@ -1748,4 +1754,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

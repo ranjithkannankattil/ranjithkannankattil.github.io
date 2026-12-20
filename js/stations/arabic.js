@@ -285,7 +285,7 @@ window.STATIONS = [
       "https://n0e.radiojar.com/8s5u5tpdtwzuv?rj=&rj-tok=AAABg5BDP0EA2ElNLJYUJTsVcg&rj-ttl=5"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -296,7 +296,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/0tpy1h0kxtzuv"
     ],
     "br": [
-      64
+      112
     ]
   },
   {
@@ -770,7 +770,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      160
+      80
     ]
   },
   {
@@ -890,9 +890,7 @@ window.STATIONS = [
       "https://cdna.streamgates.net/Ashams/Live/icecast.audio"
     ],
     "added": "2026-10-28",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-liban",
@@ -1484,7 +1482,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "br": [
       64,
-      160
+      0
     ]
   },
   {
@@ -1761,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

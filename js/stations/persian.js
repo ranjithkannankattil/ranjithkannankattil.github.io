@@ -347,8 +347,8 @@ window.STATIONS = [
     ],
     "added": "2026-12-16",
     "br": [
-      128
+      192
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

@@ -205,6 +205,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://rblive.it:8170/radio.mp3"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -303,9 +306,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://nr8.newradio.it:19574/stream"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -338,7 +338,7 @@ window.STATIONS = [
       "https://icy.unitedradio.it/101Legend.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -412,7 +412,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1175,7 +1175,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1734,7 +1734,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      67
+      66
     ]
   },
   {
@@ -1762,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

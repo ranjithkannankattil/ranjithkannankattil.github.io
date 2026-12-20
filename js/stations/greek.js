@@ -475,8 +475,9 @@ window.STATIONS = [
       "https://netradio.live24.gr/laikos876"
     ],
     "added": "2026-10-22",
-    "offline": true,
-    "hidden": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "balkan-radio",
@@ -1408,8 +1409,9 @@ window.STATIONS = [
       "https://derti.live24.gr/laikos876"
     ],
     "added": "2026-11-04",
-    "offline": true,
-    "hidden": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "cosmoradio-95-1",
@@ -1681,7 +1683,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1757,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";

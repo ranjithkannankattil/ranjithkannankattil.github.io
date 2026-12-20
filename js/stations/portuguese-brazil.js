@@ -690,7 +690,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -1627,9 +1627,7 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac?dist=RadiosNet"
     ],
     "added": "2026-11-07",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "imbe-fm",
@@ -1756,7 +1754,9 @@ window.STATIONS = [
       "https://stm17.painelcast.com:7442/stream"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-19T18:30Z";
+window.STATIONS_CHECKED = "2026-12-20T06:16Z";
