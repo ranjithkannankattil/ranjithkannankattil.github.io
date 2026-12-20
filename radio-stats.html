@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Manjari:wght@400;700&display=swap">
 <link rel="stylesheet" href="css/style.css?v=19">
 <link rel="stylesheet" href="css/radio.css?v=49">
-<link rel="stylesheet" href="css/radio-stats.css?v=1">
+<link rel="stylesheet" href="css/radio-stats.css?v=3">
 </head>
 <body data-section="radio" class="wide">
 
@@ -55,6 +55,7 @@
   <section class="rs-hero" aria-label="All time">
     <div class="rs-big"><span id="allHours">…</span><small>hours of radio listened</small></div>
     <p class="rs-since" id="since"></p>
+    <button class="rs-share" id="shareCard" type="button" disabled>◆ Share these numbers as a picture</button>
   </section>
 
   <section class="rs-tiles" aria-label="This week">
@@ -84,6 +85,15 @@
   <p class="radio-note"><a href="radio.html">Back to Radio Velvet</a> · <a href="privacy.html">Privacy details</a></p>
 </main>
 
+<dialog class="rs-dlg" id="cardDlg" aria-label="Share card">
+  <img id="cardImg" alt="Radio Velvet in numbers: a picture of this page's figures" width="1080" height="1350">
+  <div class="rs-dlg-btns">
+    <button type="button" id="cardShare" class="rs-share" hidden>Share</button>
+    <button type="button" id="cardSave" class="rs-share">Download</button>
+    <button type="button" id="cardClose" class="rs-share quiet">Close</button>
+  </div>
+</dialog>
+
 <footer>
   <div class="cheart">♡ <span id="year"></span> Ranjith Kannankattil · What I created here is free to copy — <a href="https://copyheart.org/" rel="noopener">copying is an act of love</a>. Others' work keeps its own terms.</div>
   <div class="foot-r"><span class="visits" id="visits" hidden></span><a href="mailto:hello@ranjithkb.com">hello@ranjithkb.com</a><a href="privacy.html">Privacy</a></div>
@@ -91,7 +101,7 @@
 
 <script src="js/firebase-config.js?v=3"></script>
 <script src="js/collections.js?v=2"></script>
-<script src="js/radio-stats.js?v=2" defer></script>
+<script src="js/radio-stats.js?v=3" defer></script>
 <script src="js/nav.js?v=29" defer></script>
 <script src="js/visits.js?v=2" defer></script>
 </body>

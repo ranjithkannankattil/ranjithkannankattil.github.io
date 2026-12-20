@@ -36,3 +36,14 @@
 .rs-list .empty{ grid-template-columns:1fr; color:var(--ink-soft); }
 .rs-list .empty::before{ content:none; }
 @media (prefers-reduced-motion:reduce){ .rs-tile.live b::before{ animation:none; } }
+
+/* share card button and preview */
+body[data-section="radio"] .rs-share{ margin-top:1rem; font-family:var(--f-display); font-weight:600; font-size:1rem; min-height:44px; padding:.6rem 1.1rem;
+  background:var(--accent); color:#fff; border:1px solid var(--accent); cursor:pointer; }
+body[data-section="radio"] .rs-share:disabled{ opacity:.45; cursor:default; }
+body[data-section="radio"] .rs-share.quiet{ background:transparent; color:var(--accent); }
+.rs-dlg{ border:none; padding:1rem; background:var(--paper); max-width:min(94vw,560px); width:100%; }
+.rs-dlg::backdrop{ background:rgba(20,12,18,.6); }
+.rs-dlg img{ display:block; width:100%; height:auto; aspect-ratio:1080/1350; background:var(--line); }
+.rs-dlg-btns{ display:flex; flex-wrap:wrap; gap:.6rem; margin-top:.8rem; }
+body[data-section="radio"] .rs-dlg-btns .rs-share{ margin:0; flex:1 1 auto; }

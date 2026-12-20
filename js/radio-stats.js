@@ -16,6 +16,7 @@
   const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
   const day = (iso, opts) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB", opts || { day: "numeric", month: "short" });
   let names = {};
+  const S = { allMin: 0, live: null, perday: {}, top: [], langs: [], loved: [] };   // the figures, for the share card
   const nameOf = (k) => names[k] || k.split(":")[1].replace(/[-_]/g, " ").replace(/\b\w/g, (m) => m.toUpperCase());
   const link = (k) => `radio.html?c=${encodeURIComponent(colOf(k))}&s=${encodeURIComponent(k.split(":")[1])}`;
 
@@ -60,7 +61,7 @@
     try {
       const r = await fetch(LIVE, { cache: "no-store" });
       const c = (await r.json()).counts || {};
-      $("liveNow").textContent = fmt(sum(c));
+      $("liveNow").textContent = fmt(sum(c)); S.live = sum(c);
       list($("liveList"), top(Object.fromEntries(Object.entries(c).filter(([k]) => cols[colOf(k)])), 10, true), (v) => `${v} listening`, { empty: "Nobody at this moment. Be the first: <a href=\"radio.html\">listen now</a>." });
     } catch { $("liveNow").textContent = "–"; $("liveList").innerHTML = '<li class="empty">Couldn\'t reach the live count just now.</li>'; }
   }
@@ -75,13 +76,13 @@
     // the headline is the same all-time total as the Radio page: the live counter (begun 9 Nov 2026, also fed by older
     // app versions that don't send per-station minutes), or the nightly file if that says more or the counter can't be read
     let allMin = Math.max(sum(j.total), sum(perday));
-    $("allHours").textContent = fmt(allMin / 60);
+    $("allHours").textContent = fmt(allMin / 60); S.allMin = allMin;
     $("since").textContent = "Since counting began on 9 November 2026.";
     const KEY = (window.FIREBASE_CONFIG || {}).apiKey;
     if (KEY) fetch(`https://firestore.googleapis.com/v1/projects/ranjithkb-radio/databases/(default)/documents/stats/listening?key=${KEY}`)
       .then((r) => (r.ok ? r.json() : null)).then((d) => {
         const live = +(((d || {}).fields || {}).minutes || {}).integerValue || 0;
-        if (live > allMin) { allMin = live; $("allHours").textContent = fmt(allMin / 60); }
+        if (live > allMin) { allMin = live; S.allMin = live; $("allHours").textContent = fmt(allMin / 60); }
       }).catch(() => {});
     const wk = j.week || {};
     $("weekHours").textContent = fmt(sum(wk) / 60);
@@ -97,10 +98,131 @@
     let rw = innerWidth; addEventListener("resize", () => { if (Math.abs(innerWidth - rw) > 40) { rw = innerWidth; chart(perday); } });
     const wkTotal = heard.reduce((a, k) => a + wk[k], 0) || 1;
     list($("topWeek"), top(wk, 10), hrs);
+    Object.assign(S, { perday, weekMin: sum(wk), stations: heard.length, langCount: Object.keys(byLang).length, loves: sum(j.hearts),
+      best: bestDay, top: top(wk, 5), loved: top(j.hearts, 3),
+      langs: top(byLang, 5, true).map(([l, v]) => [l, v * 100 / wkTotal]) });
+    $("shareCard").disabled = false;
     list($("langs"), top(byLang, 10, true), (v) => { const p = v * 100 / wkTotal; return p >= 1 ? `${Math.round(p)}%` : "under 1%"; }, { lang: true });
     list($("loved"), top(j.hearts, 10), (v) => `♥ ${fmt(v)}`);
     list($("topAll"), top(j.total, 10), hrs);
     if (j.updated) $("updated").textContent = `Last added up ${new Date(j.updated.replace("Z", ":00Z")).toLocaleString("en-GB", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}.`;
   }
+
+  // ---- The share card: one portrait picture (1080 × 1350, fits WhatsApp, Instagram and Facebook) packed with the
+  // page's numbers, in the light poster style (cream, plum, gold). Drawn in the browser from the figures above.
+  const C = { bg: "#F6F1E7", card: "#FFFDF8", plum: "#6B2D5C", plumSoft: "#EDE1E8", gold: "#B8893A", goldSoft: "#E9D9B8", ink: "#2A1F28", soft: "#7A6C74" };
+  const F = { disp: '"Space Grotesk", Manjari, sans-serif', serif: '"Source Serif 4", Manjari, Georgia, serif', mono: '"IBM Plex Mono", monospace' };
+  function fit(x, t, w) { if (x.measureText(t).width <= w) return t; while (t.length > 1 && x.measureText(t + "…").width > w) t = t.slice(0, -1); return t.trimEnd() + "…"; }
+  function diamond(x, cx, cy, r, col) { x.fillStyle = col; x.beginPath(); x.moveTo(cx, cy - r); x.lineTo(cx + r, cy); x.lineTo(cx, cy + r); x.lineTo(cx - r, cy); x.fill(); }
+  function rule(x, y, label) {
+    x.strokeStyle = C.goldSoft; x.lineWidth = 2; x.beginPath(); x.moveTo(72, y); x.lineTo(1008, y); x.stroke();
+    if (label) {
+      x.font = `600 22px ${F.disp}`; x.letterSpacing = "4px"; const w = x.measureText(label).width + 52;
+      x.fillStyle = C.bg; x.fillRect(64, y - 16, w + 8, 32); diamond(x, 80, y, 7, C.gold);
+      x.fillStyle = C.plum; x.textBaseline = "middle"; x.fillText(label, 98, y + 1); x.letterSpacing = "0px";
+    }
+  }
+  async function drawCard() {
+    await Promise.all([`700 200px ${F.disp}`, `600 40px ${F.disp}`, `500 30px ${F.disp}`, `400 30px ${F.serif}`, `italic 400 40px ${F.serif}`,
+      `400 20px ${F.mono}`].map((f) => document.fonts.load(f).catch(() => {})));
+    const logo = await new Promise((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = "assets/icons/radio-velvet-192.png"; });
+    const cv = document.createElement("canvas"); cv.width = 1080; cv.height = 1350;
+    const x = cv.getContext("2d"); x.textBaseline = "alphabetic";
+    x.fillStyle = C.bg; x.fillRect(0, 0, 1080, 1350);
+    // a fine gold frame
+    x.strokeStyle = C.gold; x.lineWidth = 3; x.strokeRect(28, 28, 1024, 1294); x.lineWidth = 1; x.strokeRect(38, 38, 1004, 1274);
+    // header: logo, name, date
+    if (logo) x.drawImage(logo, 72, 70, 92, 92);
+    x.fillStyle = C.plum; x.font = `700 46px ${F.disp}`; x.letterSpacing = "6px"; x.fillText("RADIO VELVET", 186, 118); x.letterSpacing = "0px";
+    x.fillStyle = C.ink; x.font = `italic 400 34px ${F.serif}`; x.fillText("in numbers", 188, 158);
+    const today = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }).toUpperCase();
+    x.textAlign = "right"; x.fillStyle = C.soft; x.font = `400 22px ${F.mono}`; x.fillText(today, 1008, 118);
+    x.fillText(S.live != null ? `${S.live} LISTENING NOW` : "", 1008, 154); x.textAlign = "left";
+    if (S.live) diamond(x, 1008 - x.measureText(`${S.live} LISTENING NOW`).width - 22, 147, 7, C.gold);
+    rule(x, 196);
+    // the big number
+    const big = fmt(S.allMin / 60);
+    x.fillStyle = C.plum; let sz = 210; x.font = `700 ${sz}px ${F.disp}`;
+    while (x.measureText(big).width > 900 && sz > 120) { sz -= 6; x.font = `700 ${sz}px ${F.disp}`; }
+    x.letterSpacing = "-4px"; x.fillText(big, 64, 384); const bigW = x.measureText(big).width; x.letterSpacing = "0px";
+    // what that means: days of radio playing without a break
+    if (bigW < 640) {
+      x.textAlign = "right"; x.fillStyle = C.gold; x.font = `600 64px ${F.disp}`; x.fillText("≈ " + fmt(S.allMin / 60 / 24), 1008, 300);
+      x.fillStyle = C.ink; x.font = `400 28px ${F.serif}`; x.fillText("days of radio,", 1008, 342); x.fillText("playing non-stop", 1008, 376);
+      x.textAlign = "left";
+    }
+    x.fillStyle = C.ink; x.font = `400 40px ${F.serif}`; x.fillText("hours of radio, listened together", 72, 466);
+    x.fillStyle = C.soft; x.font = `400 20px ${F.mono}`; x.fillText("SINCE 9 NOV 2026 · COUNTED ANONYMOUSLY · NO ADS, ALWAYS FREE", 74, 502);
+    // six figures
+    const best = S.best ? [fmt(S.best[1] / 60) + " h", "busiest day, " + day(S.best[0], { day: "numeric", month: "short" })] : ["–", "busiest day"];
+    const tiles = [[fmt((S.weekMin || 0) / 60) + " h", "listened this week"], [fmt(S.stations || 0), "stations heard this week"],
+      [fmt(S.langCount || 0), "languages this week"], [fmt(S.loves || 0), "favourites saved"], best,
+      [S.loved[0] ? fit(x, nameOf(S.loved[0][0]), 280) : "–", "most loved station"]];
+    const tx = [72, 386, 700], ty = [534, 646];
+    tiles.forEach(([v, l], i) => {
+      const X = tx[i % 3], Y = ty[Math.floor(i / 3)];
+      x.fillStyle = C.card; x.fillRect(X, Y, 300, 98); x.strokeStyle = C.goldSoft; x.lineWidth = 1.5; x.strokeRect(X, Y, 300, 98);
+      x.fillStyle = C.ink; x.font = `600 ${i === 5 ? 30 : 44}px ${F.disp}`; x.fillText(fit(x, v, 270), X + 18, Y + (i === 5 ? 50 : 55));
+      x.fillStyle = C.soft; x.font = `400 22px ${F.serif}`; x.fillText(l, X + 18, Y + 84);
+    });
+    // hours per day, the last four weeks
+    rule(x, 790, "HOURS EACH DAY · LAST 4 WEEKS");
+    const days = Object.keys(S.perday).sort().slice(-28), vals = days.map((d) => S.perday[d] / 60);
+    const mx = Math.max(1, ...vals), bw = 936 / Math.max(days.length, 1), base = 946;
+    vals.forEach((v, i) => {
+      const h = 124 * v / mx; x.fillStyle = v === mx ? C.gold : C.plum; x.globalAlpha = v === mx ? 1 : 0.82;
+      x.fillRect(72 + i * bw + bw * 0.16, base - h, bw * 0.68, h);
+    });
+    x.globalAlpha = 1; x.fillStyle = C.soft; x.font = `400 18px ${F.mono}`;
+    if (days.length) { x.fillText(day(days[0]).toUpperCase(), 72, base + 28); x.textAlign = "right"; x.fillText(day(days[days.length - 1]).toUpperCase(), 1008, base + 28); x.textAlign = "left"; }
+    // two lists: most heard this week, languages this week
+    rule(x, 1018, "MOST HEARD THIS WEEK");
+    x.fillStyle = C.bg; x.fillRect(560, 1002, 460, 32); diamond(x, 576, 1018, 7, C.gold);
+    x.font = `600 22px ${F.disp}`; x.letterSpacing = "4px"; x.fillStyle = C.plum; x.textBaseline = "middle"; x.fillText("LANGUAGES", 594, 1019);
+    x.letterSpacing = "0px"; x.textBaseline = "alphabetic";
+    S.top.slice(0, 5).forEach(([k, v], i) => {
+      const y = 1066 + i * 40;
+      x.fillStyle = C.gold; x.font = `500 20px ${F.mono}`; x.fillText(String(i + 1), 72, y);
+      x.fillStyle = C.ink; x.font = `500 26px ${F.disp}`; x.fillText(fit(x, nameOf(k), 330), 104, y);
+      x.textAlign = "right"; x.fillStyle = C.soft; x.font = `400 20px ${F.mono}`; x.fillText(hrs(v), 528, y); x.textAlign = "left";
+    });
+    S.langs.slice(0, 5).forEach(([l, p], i) => {
+      const y = 1066 + i * 40;
+      x.fillStyle = C.ink; x.font = `500 24px ${F.disp}`; x.fillText(fit(x, l, 170), 576, y);
+      x.fillStyle = C.plumSoft; x.fillRect(760, y - 16, 180, 14);
+      x.fillStyle = C.plum; x.fillRect(760, y - 16, Math.max(4, 180 * Math.min(p, 100) / 100), 14);
+      x.textAlign = "right"; x.fillStyle = C.soft; x.font = `400 20px ${F.mono}`; x.fillText(p >= 1 ? Math.round(p) + "%" : "<1%", 1008, y); x.textAlign = "left";
+    });
+    // footer
+    x.strokeStyle = C.goldSoft; x.lineWidth = 2; x.beginPath(); x.moveTo(72, 1252); x.lineTo(1008, 1252); x.stroke();
+    x.fillStyle = C.plum; x.font = `600 24px ${F.disp}`; x.fillText("Elegant sounds, always free", 72, 1290);
+    x.textAlign = "right"; x.fillStyle = C.ink; x.font = `400 22px ${F.mono}`; x.fillText("ranjithkb.com/radio · Google Play", 1008, 1290); x.textAlign = "left";
+    return cv;
+  }
+  let cardBlob = null;
+  async function openCard() {
+    const dlg = $("cardDlg"); $("cardImg").removeAttribute("src"); dlg.showModal();
+    const cv = await drawCard();
+    cardBlob = await new Promise((ok) => cv.toBlob(ok, "image/png"));
+    $("cardImg").src = URL.createObjectURL(cardBlob);
+    const file = new File([cardBlob], "radio-velvet-in-numbers.png", { type: "image/png" });
+    $("cardShare").hidden = !(navigator.canShare && navigator.canShare({ files: [file] }));
+  }
+  function saveCard() {
+    if (!cardBlob) return;
+    const a = document.createElement("a"); a.href = URL.createObjectURL(cardBlob);
+    a.download = `radio-velvet-in-numbers-${new Date().toISOString().slice(0, 10)}.png`; document.body.appendChild(a); a.click(); a.remove();
+  }
+  async function shareCard() {
+    if (!cardBlob) return;
+    const file = new File([cardBlob], "radio-velvet-in-numbers.png", { type: "image/png" });
+    try { await navigator.share({ files: [file], title: "Radio Velvet in numbers", text: "Radio Velvet in numbers: https://ranjithkb.com/radio-stats.html" }); } catch { }
+  }
+  $("shareCard").addEventListener("click", openCard);
+  $("cardSave").addEventListener("click", saveCard);
+  $("cardShare").addEventListener("click", shareCard);
+  $("cardClose").addEventListener("click", () => $("cardDlg").close());
+  $("cardDlg").addEventListener("click", (e) => { if (e.target === $("cardDlg")) $("cardDlg").close(); });
+
   main(); live(); setInterval(live, 60000);
 })();
