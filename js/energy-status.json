@@ -1,0 +1,753 @@
+{
+ "projects": {
+  "golden-pass": "2026-12-20"
+ },
+ "sources": {
+  "iea_lng": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "iea_ggsr": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "iea_ggsr_news": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "iea_gmr_q3": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "iea_gas2025": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "eia_gp": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "eia_us27": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "enr_gp": {
+   "read": "2026-12-20",
+   "hash": "00375cc22c6b419c",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "gasworld_nfe": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "enerdata_nfe": {
+   "read": "2026-12-20",
+   "hash": "856f90e6c77a10b3",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "meed_nfe": {
+   "read": "2026-12-20",
+   "hash": "f9cc077eebe280ea",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "ten_nfs": {
+   "read": "2026-12-20",
+   "hash": "7715b3c8fb3ea257",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "ten_nfw": {
+   "read": "2026-12-20",
+   "hash": "e3b0c44298fc1c14",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "wo_ruwais": {
+   "read": "2026-12-20",
+   "hash": "dd9dbfb1807e51e0",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "xom_rov": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "jpt_rov": {
+   "read": "2026-12-20",
+   "hash": "805c7be5a5b4a9ae",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "enerdata_rov": {
+   "read": "2026-12-20",
+   "hash": "c198636cb77244dd",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "wo_mozlng": {
+   "read": "2026-12-20",
+   "hash": "70d07cb1545b7630",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "he_mozlng": {
+   "read": "2026-12-20",
+   "hash": "471d568a5b17d9dc",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "ms_nlng": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "cd_ccl3": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "enr_ccl89": {
+   "read": "2026-12-20",
+   "hash": "95bd3aa162a8ae64",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "cd_sabine": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "enr_rg": {
+   "read": "2026-12-20",
+   "hash": "444875a0629aebb8",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "bechtel_pa2": {
+   "read": "2026-12-20",
+   "hash": "f341038865f6f382",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "enr_ll": {
+   "read": "2026-12-20",
+   "hash": "085b019d513da545",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "pgj_woodside": {
+   "read": "2026-12-20",
+   "hash": "e630ecb02b7cf920",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "lngind_cw": {
+   "read": "2026-12-20",
+   "hash": "7d2d0e78320e53f7",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "argus_pre": {
+   "read": "2026-12-20",
+   "hash": "e3b0c44298fc1c14",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "rbn_delfin": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "om_delfin": {
+   "read": "2026-12-20",
+   "hash": "21d3b1a279be3f58",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "ogj_cedar": {
+   "read": "2026-12-20",
+   "hash": "116176e8547dc0af",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "pm_lngc2": {
+   "read": "2026-12-20",
+   "hash": "2d846ff50996bdef",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "torys_ksi": {
+   "read": "2026-12-20",
+   "hash": "104cc87f8e5f1da2",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "inp_coral": {
+   "read": "2026-12-20",
+   "hash": "264ce4ee3374feed",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "rigzone_te": {
+   "read": "2026-12-20",
+   "hash": "5be4fcb7fbe95788",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "om_sesa": {
+   "read": "2026-12-20",
+   "hash": "c6d9bd09a39da761",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "jpt_hilli": {
+   "read": "2026-12-20",
+   "hash": "5ad0a9fc50e62bba",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "om_arg": {
+   "read": "2026-12-20",
+   "hash": "e087f85939137fc8",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "ml_arg": {
+   "read": "2026-12-20",
+   "hash": "8ffad41aeb2f3585",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "gmi_flng": {
+   "read": "2026-12-20",
+   "hash": "16389d69e3cc8b64",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "ea_pluto": {
+   "read": "2026-12-20",
+   "hash": "b825e07643ece7aa",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "oe_scarb": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "argus_scarb": {
+   "read": "2026-12-20",
+   "hash": "e3b0c44298fc1c14",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "poten": {
+   "read": "2026-12-20",
+   "hash": "330f9013a7414215",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "sbm_q3": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "om_sbm16": {
+   "read": "2026-12-20",
+   "hash": "7780412a223280b5",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "oe_uaru": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "om_hh": {
+   "read": "2026-12-20",
+   "hash": "3a1e26f57fd18bdf",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "oilnow_modec": {
+   "read": "2026-12-20",
+   "hash": "02bba479a8bb9440",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "om_gato": {
+   "read": "2026-12-20",
+   "hash": "23cf7848d971c780",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "wo_p80": {
+   "read": "2026-12-20",
+   "hash": "134f2363ee1ad295",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "ogj_p80": {
+   "read": "2026-12-20",
+   "hash": "042908b4b31b6a27",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "yf_p79": {
+   "read": "2026-12-20",
+   "hash": "00844b1969561fdd",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "ot_p78": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "om_kaminho": {
+   "read": "2026-12-20",
+   "hash": "da9735a77d719413",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "oe_kaminho": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "om_venus": {
+   "read": "2026-12-20",
+   "hash": "7f17421a88cc1b32",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "star_agogo": {
+   "read": "2026-12-20",
+   "hash": "08621bcd5d25a383",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "barchart_bac": {
+   "read": "2026-12-20",
+   "hash": "e3b0c44298fc1c14",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "spg_2026": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "eia_steo": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "rigzone_dec": {
+   "read": "2026-12-20",
+   "hash": "80e5cc05b7a38905",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "engine_dec": {
+   "read": "2026-12-20",
+   "hash": "77b513d917a9b8e5",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "dmf_dec": {
+   "read": "2026-12-20",
+   "hash": "11cdd6d9e3bbf110",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "ogj_eia_nov": {
+   "read": "2026-12-20",
+   "hash": "15dbb8f489e5ac31",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "eia_permian": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "eia_10b": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "eia_us25": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "iea_coal_ov": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "iea_coal_prod": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "ember_world": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "ember_ger": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "ember_ch3": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "iea_ai26": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "iea_ai25": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "epoch_rank": {
+   "read": "2026-12-20",
+   "hash": "abd982e7c4f949b5",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "epoch_stargate": {
+   "read": "2026-12-20",
+   "hash": "20a198780ec55875",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "epoch_dc": {
+   "read": "2026-12-20",
+   "hash": "2e8d52aec32d6052",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "ieee_hyperion": {
+   "read": "2026-12-20",
+   "hash": "a81c9b21df961b89",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "igu_wlr26": {
+   "read": "2026-12-20",
+   "hash": "e07966d1fca67ff5",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "igu_wlr26_03": {
+   "read": "2026-12-20",
+   "hash": "d84bdfe8554be0b7",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "ogj_igu": {
+   "read": "2026-12-20",
+   "hash": "d4ade3f964b6308c",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "ier_ei26": {
+   "read": "",
+   "hash": "",
+   "changed_on": "",
+   "ok": true,
+   "note": "site blocks robots; not read this week",
+   "changed": false
+  },
+  "oilprice_ei26": {
+   "read": "2026-12-20",
+   "hash": "0fca39c2ab20ed5e",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "bs_refining": {
+   "read": "2026-12-20",
+   "hash": "9b0ba15a683164cc",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "oe_intelatus": {
+   "read": "2026-12-20",
+   "hash": "845b302fc4ad092d",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "irena_rcs26": {
+   "read": "2026-12-20",
+   "hash": "dd66412d49c4fcf6",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "reg_irena": {
+   "read": "2026-12-20",
+   "hash": "4245b8e7bd8c801c",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "pvmag_irena": {
+   "read": "2026-12-20",
+   "hash": "f3b9618bed1ff37c",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "gc_gem": {
+   "read": "2026-12-20",
+   "hash": "a7fea7cc94841419",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "gem_bb26": {
+   "read": "2026-12-20",
+   "hash": "3afc8c6d114843fe",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  },
+  "jll_dc26": {
+   "read": "2026-12-20",
+   "hash": "d2bfd42610a0ed46",
+   "changed_on": "",
+   "ok": true,
+   "note": "",
+   "changed": false
+  }
+ },
+ "checked": "2026-12-20",
+ "updates": []
+}
