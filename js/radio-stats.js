@@ -111,7 +111,18 @@
   // ---- The share card: one portrait picture (1080 × 1350, fits WhatsApp, Instagram and Facebook) packed with the
   // page's numbers, in the light poster style (cream, plum, gold). Drawn in the browser from the figures above.
   const C = { bg: "#F6F1E7", card: "#FFFDF8", plum: "#6B2D5C", plumSoft: "#EDE1E8", gold: "#B8893A", goldSoft: "#E9D9B8", ink: "#2A1F28", soft: "#7A6C74" };
-  const F = { disp: '"Space Grotesk", Manjari, sans-serif', serif: '"Source Serif 4", Manjari, Georgia, serif', mono: '"IBM Plex Mono", monospace' };
+  // Playfair Display (an elegant high-contrast serif with even figures) for the card's numbers and titles, with the site's own fonts
+  // numbers in Bodoni Moda (even "lining" figures; Playfair's old-style ones dip below the line)
+  const F = { num: '"Bodoni Moda", "Playfair Display", Georgia, serif', play: '"Playfair Display", Georgia, serif', disp: '"Space Grotesk", Manjari, sans-serif', serif: '"Source Serif 4", Manjari, Georgia, serif', mono: '"IBM Plex Mono", monospace' };
+  let playfair = null;
+  function loadPlayfair() {
+    if (!playfair) playfair = new Promise((ok) => {
+      const l = document.createElement("link"); l.rel = "stylesheet"; l.onload = l.onerror = () => ok();
+      l.href = "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,500&display=swap";
+      document.head.appendChild(l);
+    });
+    return playfair;
+  }
   function fit(x, t, w) { if (x.measureText(t).width <= w) return t; while (t.length > 1 && x.measureText(t + "…").width > w) t = t.slice(0, -1); return t.trimEnd() + "…"; }
   function diamond(x, cx, cy, r, col) { x.fillStyle = col; x.beginPath(); x.moveTo(cx, cy - r); x.lineTo(cx + r, cy); x.lineTo(cx, cy + r); x.lineTo(cx - r, cy); x.fill(); }
   function rule(x, y, label) {
@@ -123,8 +134,10 @@
     }
   }
   async function drawCard() {
-    await Promise.all([`700 200px ${F.disp}`, `600 40px ${F.disp}`, `500 30px ${F.disp}`, `400 30px ${F.serif}`, `italic 400 40px ${F.serif}`,
-      `400 20px ${F.mono}`].map((f) => document.fonts.load(f).catch(() => {})));
+    await loadPlayfair();
+    await Promise.all([`800 200px ${F.num}`, `700 40px ${F.num}`, `800 200px ${F.play}`, `700 40px ${F.play}`, `600 40px ${F.play}`, `italic 500 30px ${F.play}`, `italic 400 30px ${F.play}`,
+      `600 22px ${F.disp}`, `400 30px ${F.serif}`, `600 30px ${F.serif}`, `400 20px ${F.mono}`, `500 20px ${F.mono}`]
+      .map((f) => document.fonts.load(f, "0123456789,≈ Radio Velvet").catch(() => {})));
     const logo = await new Promise((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = "assets/icons/radio-velvet-192.png"; });
     const cv = document.createElement("canvas"); cv.width = 1080; cv.height = 1350;
     const x = cv.getContext("2d"); x.textBaseline = "alphabetic";
@@ -133,8 +146,8 @@
     x.strokeStyle = C.gold; x.lineWidth = 3; x.strokeRect(28, 28, 1024, 1294); x.lineWidth = 1; x.strokeRect(38, 38, 1004, 1274);
     // header: logo, name, date
     if (logo) x.drawImage(logo, 72, 70, 92, 92);
-    x.fillStyle = C.plum; x.font = `700 46px ${F.disp}`; x.letterSpacing = "6px"; x.fillText("RADIO VELVET", 186, 118); x.letterSpacing = "0px";
-    x.fillStyle = C.ink; x.font = `italic 400 34px ${F.serif}`; x.fillText("in numbers", 188, 158);
+    x.fillStyle = C.plum; x.font = `700 56px ${F.play}`; x.fillText("Radio Velvet", 186, 118);
+    x.fillStyle = C.gold; x.font = `italic 500 34px ${F.play}`; x.fillText("in numbers", 188, 160);
     const today = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }).toUpperCase();
     x.textAlign = "right"; x.fillStyle = C.soft; x.font = `400 22px ${F.mono}`; x.fillText(today, 1008, 118);
     x.fillText(S.live != null ? `${S.live} LISTENING NOW` : "", 1008, 154); x.textAlign = "left";
@@ -142,27 +155,27 @@
     rule(x, 196);
     // the big number
     const big = fmt(S.allMin / 60);
-    x.fillStyle = C.plum; let sz = 210; x.font = `700 ${sz}px ${F.disp}`;
-    while (x.measureText(big).width > 900 && sz > 120) { sz -= 6; x.font = `700 ${sz}px ${F.disp}`; }
-    x.letterSpacing = "-4px"; x.fillText(big, 64, 384); const bigW = x.measureText(big).width; x.letterSpacing = "0px";
+    x.fillStyle = C.plum; let sz = 224; x.font = `800 ${sz}px ${F.num}`;
+    while (x.measureText(big).width > 640 && sz > 120) { sz -= 6; x.font = `800 ${sz}px ${F.num}`; }
+    x.letterSpacing = "-2px"; x.fillText(big, 62, 386); const bigW = x.measureText(big).width; x.letterSpacing = "0px";
     // what that means: days of radio playing without a break
-    if (bigW < 640) {
-      x.textAlign = "right"; x.fillStyle = C.gold; x.font = `600 64px ${F.disp}`; x.fillText("≈ " + fmt(S.allMin / 60 / 24), 1008, 300);
-      x.fillStyle = C.ink; x.font = `400 28px ${F.serif}`; x.fillText("days of radio,", 1008, 342); x.fillText("playing non-stop", 1008, 376);
+    if (bigW < 680) {
+      x.textAlign = "right"; x.fillStyle = C.gold; x.font = `700 70px ${F.num}`; x.fillText("≈ " + fmt(S.allMin / 60 / 24), 1008, 300);
+      x.fillStyle = C.ink; x.font = `italic 400 29px ${F.play}`; x.fillText("days of radio,", 1008, 342); x.fillText("playing non-stop", 1008, 376);
       x.textAlign = "left";
     }
-    x.fillStyle = C.ink; x.font = `400 40px ${F.serif}`; x.fillText("hours of radio, listened together", 72, 466);
+    x.fillStyle = C.ink; x.font = `italic 400 42px ${F.play}`; x.fillText("hours of radio, listened together", 70, 466);
     x.fillStyle = C.soft; x.font = `400 20px ${F.mono}`; x.fillText("SINCE 9 NOV 2026 · COUNTED ANONYMOUSLY · NO ADS, ALWAYS FREE", 74, 502);
     // six figures
     const best = S.best ? [fmt(S.best[1] / 60) + " h", "busiest day, " + day(S.best[0], { day: "numeric", month: "short" })] : ["–", "busiest day"];
     const tiles = [[fmt((S.weekMin || 0) / 60) + " h", "listened this week"], [fmt(S.stations || 0), "stations heard this week"],
       [fmt(S.langCount || 0), "languages this week"], [fmt(S.loves || 0), "favourites saved"], best,
-      [S.loved[0] ? fit(x, nameOf(S.loved[0][0]), 280) : "–", "most loved station"]];
+      [S.loved[0] ? nameOf(S.loved[0][0]) : "–", "most loved station"]];
     const tx = [72, 386, 700], ty = [534, 646];
     tiles.forEach(([v, l], i) => {
       const X = tx[i % 3], Y = ty[Math.floor(i / 3)];
       x.fillStyle = C.card; x.fillRect(X, Y, 300, 98); x.strokeStyle = C.goldSoft; x.lineWidth = 1.5; x.strokeRect(X, Y, 300, 98);
-      x.fillStyle = C.ink; x.font = `600 ${i === 5 ? 30 : 44}px ${F.disp}`; x.fillText(fit(x, v, 270), X + 18, Y + (i === 5 ? 50 : 55));
+      x.fillStyle = i === 5 ? C.plum : C.ink; x.font = i === 5 ? `700 32px ${F.play}` : `700 46px ${F.num}`; x.fillText(fit(x, v, 270), X + 18, Y + (i === 5 ? 50 : 56));
       x.fillStyle = C.soft; x.font = `400 22px ${F.serif}`; x.fillText(l, X + 18, Y + 84);
     });
     // hours per day, the last four weeks
@@ -182,20 +195,20 @@
     x.letterSpacing = "0px"; x.textBaseline = "alphabetic";
     S.top.slice(0, 5).forEach(([k, v], i) => {
       const y = 1066 + i * 40;
-      x.fillStyle = C.gold; x.font = `500 20px ${F.mono}`; x.fillText(String(i + 1), 72, y);
-      x.fillStyle = C.ink; x.font = `500 26px ${F.disp}`; x.fillText(fit(x, nameOf(k), 330), 104, y);
+      x.fillStyle = C.gold; x.font = `700 26px ${F.num}`; x.fillText(String(i + 1), 72, y);
+      x.fillStyle = C.ink; x.font = `600 27px ${F.serif}`; x.fillText(fit(x, nameOf(k), 330), 104, y);
       x.textAlign = "right"; x.fillStyle = C.soft; x.font = `400 20px ${F.mono}`; x.fillText(hrs(v), 528, y); x.textAlign = "left";
     });
     S.langs.slice(0, 5).forEach(([l, p], i) => {
       const y = 1066 + i * 40;
-      x.fillStyle = C.ink; x.font = `500 24px ${F.disp}`; x.fillText(fit(x, l, 170), 576, y);
+      x.fillStyle = C.ink; x.font = `600 26px ${F.serif}`; x.fillText(fit(x, l, 170), 576, y);
       x.fillStyle = C.plumSoft; x.fillRect(760, y - 16, 180, 14);
       x.fillStyle = C.plum; x.fillRect(760, y - 16, Math.max(4, 180 * Math.min(p, 100) / 100), 14);
       x.textAlign = "right"; x.fillStyle = C.soft; x.font = `400 20px ${F.mono}`; x.fillText(p >= 1 ? Math.round(p) + "%" : "<1%", 1008, y); x.textAlign = "left";
     });
     // footer
     x.strokeStyle = C.goldSoft; x.lineWidth = 2; x.beginPath(); x.moveTo(72, 1252); x.lineTo(1008, 1252); x.stroke();
-    x.fillStyle = C.plum; x.font = `600 24px ${F.disp}`; x.fillText("Elegant sounds, always free", 72, 1290);
+    x.fillStyle = C.plum; x.font = `italic 500 30px ${F.play}`; x.fillText("Elegant sounds, always free", 72, 1291);
     x.textAlign = "right"; x.fillStyle = C.ink; x.font = `400 22px ${F.mono}`; x.fillText("ranjithkb.com/radio · Google Play", 1008, 1290); x.textAlign = "left";
     return cv;
   }
