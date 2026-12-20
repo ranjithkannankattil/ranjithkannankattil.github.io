@@ -227,7 +227,8 @@ class DeviceTest {
         log("next alarm clock: ${next?.triggerTime}")
         assertNotNull("alarm is set with Android", next)
         Alarm.save(ctx, Alarm.load(ctx).copy(on = false))
-        assertNull("alarm off clears it", ctx.getSystemService(android.app.AlarmManager::class.java).nextAlarmClock)
+        // Android updates its "next alarm" a moment after the cancel, so give it up to 5 s (failed once without, 20 Dec 2026)
+        assertTrue("alarm off clears it", waitFor(5_000, "alarm cleared") { ctx.getSystemService(android.app.AlarmManager::class.java).nextAlarmClock == null })
     }
 
     // ---- 2.7: several alarms and the safety net
