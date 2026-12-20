@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      191,
+      192,
       128
     ]
   },
@@ -45,7 +45,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h"
     ],
     "br": [
-      158
+      159
     ]
   },
   {
@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      192
+      191
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      191
+      192
     ]
   },
   {
@@ -361,7 +361,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -383,7 +383,7 @@ window.STATIONS = [
       "https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h"
     ],
     "br": [
-      159
+      158
     ]
   },
   {
@@ -554,7 +554,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-15",
     "br": [
-      158
+      159
     ]
   },
   {
@@ -1206,4 +1206,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

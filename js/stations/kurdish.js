@@ -61,6 +61,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://radio.host247.net/spedafm"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -282,7 +285,8 @@ window.STATIONS = [
       "https://halkinse.80.yayin.com.tr/;"
     ],
     "added": "2026-11-16",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "babylon-fm",
@@ -357,4 +361,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

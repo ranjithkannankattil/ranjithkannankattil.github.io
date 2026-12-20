@@ -318,9 +318,7 @@ window.STATIONS = [
     "streams": [
       "https://s7.yesstreaming.net/stream/8000"
     ],
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "disco-net",
@@ -537,7 +535,8 @@ window.STATIONS = [
       "https://loki.mental-media.gr:8038/index.html"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "station-5",
@@ -1759,4 +1758,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

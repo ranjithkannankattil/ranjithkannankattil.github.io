@@ -206,6 +206,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -390,9 +393,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.mediaonline.net.ua/chillout320"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -480,13 +480,13 @@ window.STATIONS = [
     "name": "Lounge FM",
     "category": "music",
     "streams": [
-      "https://cast.mediaonline.net.ua/chillout320",
-      "https://cast.mediaonline.net.ua/loungefm320"
+      "https://cast.mediaonline.net.ua/loungefm320",
+      "https://cast.mediaonline.net.ua/chillout320"
     ],
     "added": "2026-10-22",
     "br": [
       320,
-      320
+      0
     ]
   },
   {
@@ -544,10 +544,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/radiopyatnica320"
     ],
-    "added": "2026-10-23",
-    "br": [
-      320
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "station-7",
@@ -1746,7 +1743,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      93
+      96
     ]
   },
   {
@@ -1774,4 +1771,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

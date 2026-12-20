@@ -744,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      256
+      320
     ]
   },
   {
@@ -1091,9 +1091,7 @@ window.STATIONS = [
       "https://clubflashh.streammachine.co.uk/stream/clubflashh"
     ],
     "added": "2026-11-02",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "szent-korona-radio",
@@ -1543,7 +1541,10 @@ window.STATIONS = [
     "streams": [
       "https://www.radiogroove.hu/cafe.mp3"
     ],
-    "added": "2026-11-20"
+    "added": "2026-11-20",
+    "br": [
+      192
+    ]
   },
   {
     "id": "groove-city",
@@ -1552,7 +1553,10 @@ window.STATIONS = [
     "streams": [
       "https://www.radiogroove.hu/city.mp3/"
     ],
-    "added": "2026-11-21"
+    "added": "2026-11-21",
+    "br": [
+      192
+    ]
   },
   {
     "id": "club-dance-online",
@@ -1747,4 +1751,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

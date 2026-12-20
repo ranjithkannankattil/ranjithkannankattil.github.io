@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      137
+      132
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      172
+      135
     ]
   },
   {
@@ -52,6 +52,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mediaworks.dema.mil.kr/live_edge/audio.sdp/playlist.m3u8"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -232,10 +235,7 @@ window.STATIONS = [
       "https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTczOTAwMDQsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjJjYzNhNmM5LWI3NWEtNDcwMy04OGYwLTdkMGUxYWY2MGQwOSIsImlhdCI6MTc5NzM0NjgwNH0.n7gIJFk6iJ9UskgbHbj2qsuZIaOktFzCFQSd2-lKWes"
     ],
     "added": "2026-10-22",
-    "br": [
-      147,
-      0
-    ]
+    "offline": true
   },
   {
     "id": "kbs-1radio",
@@ -355,7 +355,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1157
+      1153
     ]
   },
   {
@@ -368,7 +368,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1298
+      1258
     ],
     "offline": true
   },
@@ -382,7 +382,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1147
+      1112
     ]
   },
   {
@@ -394,7 +394,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      99
+      98
     ]
   },
   {
@@ -419,7 +419,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1138
+      1141
     ]
   },
   {
@@ -432,7 +432,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4428
+      4429
     ]
   },
   {
@@ -504,7 +504,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      614
+      613
     ]
   },
   {
@@ -624,7 +624,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1160
+      1110
     ]
   },
   {
@@ -637,7 +637,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1140
+      1111
     ]
   },
   {
@@ -659,7 +659,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1152
+      1110
     ]
   },
   {
@@ -717,11 +717,7 @@ window.STATIONS = [
       "https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcyMDE3NDAsInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiZDgzNGZjNzUtMGQ3Mi00OTQxLWEzN2EtZDc0M2U3OTFmNjhjIiwiaWF0IjoxNzk3MTU4NTQwfQ.W81pcXmCgyeFEJN3NImAH-UKc_m22DZa47BriYcZpfA"
     ],
     "added": "2026-11-01",
-    "br": [
-      147,
-      0,
-      0
-    ]
+    "offline": true
   },
   {
     "id": "cpbc",
@@ -734,12 +730,7 @@ window.STATIONS = [
       "https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcyMzY1NDUsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI3OTVmZDQ5OC1hOGIwLTQyZTctYTBmYi01MGFkODNmMDhjMzAiLCJpYXQiOjE3OTcxOTMzNDV9.P7d8aSRwkeGiBIl-yDYgUfKsZ0Qdks_4ZfUMzoEvxfc"
     ],
     "added": "2026-11-01",
-    "br": [
-      192,
-      0,
-      0,
-      0
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-korean",
@@ -834,7 +825,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2359
+      2224
     ]
   },
   {
@@ -929,4 +920,4 @@ window.STATIONS = [
     "added": "2026-12-19"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

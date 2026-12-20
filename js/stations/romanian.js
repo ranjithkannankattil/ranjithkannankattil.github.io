@@ -40,10 +40,8 @@ window.STATIONS = [
     "name": "Radio Zu",
     "category": "music",
     "streams": [
-      "https://live7digi.antenaplay.ro/radiozu/radiozu-48000.m3u8"
-    ],
-    "offline": true,
-    "hidden": true
+      "https://live14digi.antenaplay.ro/radiozu/radiozu-48000.m3u8"
+    ]
   },
   {
     "id": "play-90-s",
@@ -344,6 +342,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio-romantic.ro/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -536,7 +537,10 @@ window.STATIONS = [
     "streams": [
       "https://asculta.muzicaok.de:8002/stream"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-liberty-muzica-romaneasca-bucurest",
@@ -687,7 +691,9 @@ window.STATIONS = [
       "https://sonicssl.namehost.ro/8790/stream/;"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-oradea",
@@ -1752,4 +1758,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

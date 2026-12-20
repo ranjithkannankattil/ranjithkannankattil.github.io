@@ -433,7 +433,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.rcs.revma.com/q18ty3qhwzzuv"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "paranormalium",
@@ -1014,7 +1016,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.g-news.pl:8040/rzeszow"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "polskie-radio-dwojka-2",
@@ -1108,9 +1113,7 @@ window.STATIONS = [
       "https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-misiek",
@@ -1440,7 +1443,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radioff.com/stream.mp3"
     ],
-    "added": "2026-11-07"
+    "added": "2026-11-07",
+    "br": [
+      128
+    ]
   },
   {
     "id": "beat-city-gdansk",
@@ -1755,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

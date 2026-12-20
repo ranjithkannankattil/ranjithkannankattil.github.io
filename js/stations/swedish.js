@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      280
+      128
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -160,7 +160,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      172
+      112
     ]
   },
   {
@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      88
+      98
     ]
   },
   {
@@ -321,7 +321,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      144
+      164
     ]
   },
   {
@@ -398,7 +398,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      32
+      128
     ]
   },
   {
@@ -617,7 +617,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      128
     ]
   },
   {
@@ -1178,7 +1178,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "br": [
-      110
+      184
     ]
   },
   {
@@ -1204,6 +1204,24 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-hope-classic",
+    "name": "Radio Hope Classic",
+    "category": "devotional",
+    "streams": [
+      "https://s5.radio.co/sf8ef6db2b/listen"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "id": "radio-lff",
+    "name": "Radio LFF",
+    "category": "devotional",
+    "streams": [
+      "https://lff.radiotaajuus.fi:9042/lff"
+    ],
+    "added": "2026-12-20"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

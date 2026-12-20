@@ -119,9 +119,7 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/skonto-70-80-90"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-tev-lv",
@@ -218,7 +216,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_67.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "european-hit-radio-superhits-hiphop-rnb",
@@ -238,7 +238,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_32.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "ehr-fresh",
@@ -247,7 +249,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_25.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "ehr-darbam",
@@ -256,7 +260,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_23.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "radio-liepaja",
@@ -510,7 +516,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_12.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "europa",
@@ -532,7 +540,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_78.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "your-city-padio",
@@ -565,7 +575,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radio7.lv:2053/Radio7"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      320
+    ]
   },
   {
     "id": "ehr-gold",
@@ -575,7 +588,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_64.mp3"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "latvijas-radio-lr6-naba",
@@ -597,7 +612,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_36.mp3"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "ehr-festivalu-hiti",
@@ -654,7 +671,9 @@ window.STATIONS = [
       "https://streams.radioskonto.lv:8443/skonto-hiti"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "omh-our-music-history-since-1980",
@@ -777,4 +796,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

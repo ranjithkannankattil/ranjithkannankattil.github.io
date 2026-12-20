@@ -655,7 +655,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      320
     ]
   },
   {
@@ -1346,9 +1346,7 @@ window.STATIONS = [
       "https://stream.purewave.ru:8443/live128.mp3"
     ],
     "added": "2026-11-04",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-unistar",
@@ -1544,7 +1542,9 @@ window.STATIONS = [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "89-1fm",
@@ -1692,4 +1692,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

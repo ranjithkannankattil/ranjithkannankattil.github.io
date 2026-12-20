@@ -214,7 +214,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4560
+      4200
     ]
   },
   {
@@ -227,7 +227,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2832
+      2440
     ]
   },
   {
@@ -430,4 +430,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

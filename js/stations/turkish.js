@@ -8,8 +8,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "virgin-radio-turkiye",
@@ -273,7 +272,9 @@ window.STATIONS = [
     "streams": [
       "https://sslyayin.netyayin.net:1215/stream"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radyo-35",
@@ -305,7 +306,7 @@ window.STATIONS = [
       "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -361,7 +362,9 @@ window.STATIONS = [
     "streams": [
       "https://live.powerapp.com.tr/powerturkrap/abr/playlist.m3u8"
     ],
-    "offline": true
+    "br": [
+      108
+    ]
   },
   {
     "id": "trt3",
@@ -434,7 +437,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      323
+      322
     ]
   },
   {
@@ -554,7 +557,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      150
+      149
     ]
   },
   {
@@ -601,7 +604,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -846,7 +849,8 @@ window.STATIONS = [
       "https://yayin.turkhosted.com:6068/stream?/;stream.mp3"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "mekke-fm",
@@ -1012,7 +1016,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1743,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

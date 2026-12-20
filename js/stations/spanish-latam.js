@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      69
+      67
     ]
   },
   {
@@ -281,10 +281,12 @@ window.STATIONS = [
     "name": "Radio Exitosa",
     "category": "news",
     "streams": [
+      "https://audio3.tustreaming.cl/7330/stream",
       "https://neptuno-2-audio.mediaserver.digital/79525baf-b0f5-4013-a8bd-3c5c293c6561"
     ],
     "br": [
-      128
+      64,
+      0
     ]
   },
   {
@@ -1767,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

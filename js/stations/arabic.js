@@ -108,7 +108,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/8s5u5tpdtwzuv"
     ],
     "br": [
-      80
+      64
     ]
   },
   {
@@ -272,9 +272,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -285,7 +282,7 @@ window.STATIONS = [
       "https://n0e.radiojar.com/8s5u5tpdtwzuv?rj=&rj-tok=AAABg5BDP0EA2ElNLJYUJTsVcg&rj-ttl=5"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -296,7 +293,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/0tpy1h0kxtzuv"
     ],
     "br": [
-      112
+      96
     ]
   },
   {
@@ -330,7 +327,7 @@ window.STATIONS = [
       "https://fm.alarabiya.net/fm/myStream/playlist.m3u8"
     ],
     "br": [
-      128
+      129
     ]
   },
   {
@@ -438,6 +435,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.damasradio.fm/radio"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -579,7 +579,10 @@ window.STATIONS = [
     "streams": [
       "https://alifalifjobs.com/radio/8000/AlifAlifLive.mp3"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "skyrock-casablanca",
@@ -770,7 +773,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      112
     ]
   },
   {
@@ -795,7 +798,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -890,7 +893,9 @@ window.STATIONS = [
       "https://cdna.streamgates.net/Ashams/Live/icecast.audio"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-liban",
@@ -911,7 +916,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.avazfarsi.com:8010/radio.mp3"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      128
+    ]
   },
   {
     "id": "sawt-el-ghad-tarab",
@@ -1196,7 +1204,9 @@ window.STATIONS = [
       "https://sslyayin.netyayin.net:1215/stream"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "tamanrasset",
@@ -1482,7 +1492,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "br": [
       64,
-      0
+      160
     ]
   },
   {
@@ -1759,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

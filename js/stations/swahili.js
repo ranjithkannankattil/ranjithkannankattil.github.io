@@ -65,7 +65,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/5w8y7wcf9x8uv"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -749,7 +749,10 @@ window.STATIONS = [
     "streams": [
       "https://main.smanelcast.com:8030/radio.mp3"
     ],
-    "added": "2026-12-06"
+    "added": "2026-12-06",
+    "br": [
+      192
+    ]
   },
   {
     "id": "ruben-fm",
@@ -830,10 +833,7 @@ window.STATIONS = [
     "streams": [
       "https://radios.solumedia.com/6432/stream"
     ],
-    "added": "2026-12-07",
-    "br": [
-      32
-    ]
+    "added": "2026-12-07"
   },
   {
     "id": "jambo-fm",
@@ -1059,9 +1059,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/3aorzyvpaymuv"
     ],
     "added": "2026-12-10",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "vos-fm-radio",
@@ -1513,9 +1511,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/grw4n0p49xjvv"
     ],
     "added": "2026-12-17",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "iftiin-fm",
@@ -1609,7 +1605,9 @@ window.STATIONS = [
       "https://surefm.radioca.st/stream"
     ],
     "added": "2026-12-19",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "voice-of-tabora-fm",
@@ -1678,7 +1676,10 @@ window.STATIONS = [
     "streams": [
       "https://s4.radio.co/sba1f00abf/listen"
     ],
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-voice-of-life-fm-100-9-arua",
@@ -1687,7 +1688,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/ugm9puqlsdeuv"
     ],
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "br": [
+      128
+    ]
   },
   {
     "id": "the-guardian-radio",
@@ -1696,7 +1700,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/xuapvt8yrzzuv"
     ],
+    "added": "2026-12-20",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "muuga-fm",
+    "name": "Muuga FM",
+    "category": "music",
+    "streams": [
+      "https://muugafm-atunwadigital.streamguys1.com/muugafm"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "id": "nyamasaria-fm-radio",
+    "name": "Nyamasaria FM Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/5pyefbubf8utv"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "id": "umoja-radio",
+    "name": "Umoja Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/gifgb1bkcysvv"
+    ],
     "added": "2026-12-20"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

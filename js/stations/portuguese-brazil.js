@@ -1250,7 +1250,10 @@ window.STATIONS = [
     "streams": [
       "https://s11.w3bserver.com/listen/urbaniaunderground_a93984/radio.mp3"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-lideranca-fm",
@@ -1521,7 +1524,11 @@ window.STATIONS = [
       "https://stream.radiogospelhits.com.br/listen/gospelhits/live",
       "https://webradio.bsoundradio.com.br/listen/gospelhits/live"
     ],
-    "added": "2026-11-06"
+    "added": "2026-11-06",
+    "br": [
+      96,
+      0
+    ]
   },
   {
     "id": "012-rock-news",
@@ -1627,7 +1634,9 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac?dist=RadiosNet"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "imbe-fm",
@@ -1759,4 +1768,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

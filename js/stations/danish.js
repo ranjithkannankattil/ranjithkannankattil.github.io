@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -723,7 +723,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -735,7 +735,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -759,7 +759,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -771,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -829,7 +829,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -901,7 +901,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -937,7 +937,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -985,7 +985,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1102,7 +1102,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1196,7 +1196,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1220,7 +1220,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1232,7 +1232,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1292,7 +1292,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-11",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1304,6 +1304,15 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "offline": true
+  },
+  {
+    "id": "dr-p4-trekanten",
+    "name": "DR P4 Trekanten",
+    "category": "music",
+    "streams": [
+      "https://drliveradio2.akamaized.net/hls/live/2118698/p4trekanten/masterab.m3u8"
+    ],
+    "added": "2026-12-20"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

@@ -41,7 +41,10 @@ window.STATIONS = [
       "https://mmg.streamguys1.com/NhyiraFM-mp3?key=63d8990dfe4438ae984fd70d2d2b4bd31c842c474987bd810ac0e8e0fd62e8cf2015661105cced63ccfdca89a8422ab1",
       "https://mmg.streamguys1.com/NhyiraFM-mp3?key=b37c365ed033b3e65a85fc860f6611ee8562838eeb6e0489764968a4153d826217219cfacc395f2cc2389573fb59870a&awparams=playerid%3ASGplayer%3B&amsparams=playerid%3ASGplayer%3Bskey%3A1609844395217%3B&aw_0_req.gdpr=true&us_privacy=1YNN"
     ],
-    "offline": true
+    "br": [
+      128,
+      128
+    ]
   },
   {
     "id": "ghana-music-radio",
@@ -149,7 +152,9 @@ window.STATIONS = [
     "streams": [
       "https://opemsuofm-atunwadigital.streamguys1.com/opemsuofm"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "hello-fm",
@@ -192,7 +197,7 @@ window.STATIONS = [
       "https://atlfm1005.radioca.st/stream?type=http&nocache=231"
     ],
     "br": [
-      56
+      128
     ]
   },
   {
@@ -359,7 +364,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/249ba9e1q0quv"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -534,7 +539,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -644,4 +649,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

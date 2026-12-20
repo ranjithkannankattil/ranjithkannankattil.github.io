@@ -220,8 +220,7 @@ window.STATIONS = [
     ],
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio-usk-1",
@@ -704,7 +703,8 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

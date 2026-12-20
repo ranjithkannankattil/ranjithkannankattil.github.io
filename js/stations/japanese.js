@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      970
+      1236
     ]
   },
   {
@@ -532,7 +532,9 @@ window.STATIONS = [
       "https://radio.gjfm.my.id/listen/gjfm/siaran"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "j-club-powerplay-hiphop-asia-dream-radio",
@@ -883,7 +885,10 @@ window.STATIONS = [
     "streams": [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-gambaru",
@@ -1000,7 +1005,9 @@ window.STATIONS = [
       "https://aisa.radioalps.com/radio"
     ],
     "added": "2026-11-22",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "93-radio",
@@ -1300,4 +1307,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

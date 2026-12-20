@@ -547,9 +547,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      96
-    ],
-    "offline": true
+      97
+    ]
   },
   {
     "id": "ta3",
@@ -739,7 +738,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -909,6 +908,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "max-music-radio-kolarovo",
+    "name": "MAX MUSIC RADIO Kolárovo",
+    "category": "music",
+    "streams": [
+      "https://max-music-radio.djmacikak.workers.dev/stream"
+    ],
+    "added": "2026-12-20"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";

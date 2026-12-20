@@ -86,20 +86,22 @@ window.STATIONS = [
       "https://radio.fdvi.org/live"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "alefamusic",
     "name": "Alefamusic",
     "category": "music",
     "streams": [
-      "https://listen.radioking.com/radio/20/stream/635",
-      "https://www.radioking.com/play/alefamusic"
+      "https://www.radioking.com/play/alefamusic",
+      "https://listen.radioking.com/radio/20/stream/635"
     ],
     "added": "2026-10-22",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -298,4 +300,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T06:16Z";
+window.STATIONS_CHECKED = "2026-12-20T18:31Z";
