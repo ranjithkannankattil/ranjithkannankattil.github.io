@@ -184,6 +184,11 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   the phone after the car is off, the song-info crash (3 users on 2.10.4), mood tags not saving, pasted links; Listening now via the
   velvet-live Worker and listening minutes in 10-minute batches (the Firestore free allowance ran out on 11 and 12 Dec).
   The smoke test now reacts to the welcome / in-app notes whenever they appear (both had blocked it).
+- **2.12.0** (sent to Google 20 Dec 2026, code 2040, production + both test tracks): the big player fits one screen (no scrolling
+  on phones >= 560 dp tall; the picture takes the room left), song titles scroll on one line (basicMarquee), realistic radios
+  (walnut grain, brushed aluminium, spun-metal knobs, back-lit meters under glass; Skin.material), station icons A+B
+  (Settings -> Station icons: Original colours / Theme colour, logos fill their tiles), "????" dropped from titles (Titles.unmangle),
+  everyone's hours fixed, and the visualiser's sound analysis only while the app is in front (WatchViz; Samsung battery warning).
 - **Android TV** (on `radio-native-dev`, not released yet): `TvActivity.kt` (rows of stations for the remote, big player, always dark),
   its own LEANBACK launcher entry and banner. `tv-test.yml` drives it on an Android TV emulator (screenshots + video to branch
   `velvet-tv-results`). Play Console: Android TV form factor added by him 20 Nov 2026; TV screenshots + 1280×720 banner are on R2 at
