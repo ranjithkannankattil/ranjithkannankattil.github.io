@@ -293,7 +293,6 @@
     "latvian:european-hit-radio-fitness": 66,
     "luganda:foundation-of-truth-radio": 121,
     "malay:myfriends-station": 79,
-    "malayalam:airdevikulam": 1,
     "malayalam:greenradio": 121,
     "malayalam:keralafm": 121,
     "malayalam:mazhavilfm": 121,
@@ -3157,11 +3156,6 @@
     "since": "2026-12-19"
   },
   "https://radio.wavespb.com/live/e82b2584f0277bda/e82b2584f0277bda.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-19"
-  },
-  "https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-19"

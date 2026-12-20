@@ -199,8 +199,7 @@ window.STATIONS = [
     "akv": "Akashvani Devikulam",
     "exclude": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "airkozhikodefm",
@@ -1589,4 +1588,4 @@ window.STATIONS = [
     "added": "2026-12-14"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T00:27Z";
+window.STATIONS_CHECKED = "2026-12-20T03:27Z";
