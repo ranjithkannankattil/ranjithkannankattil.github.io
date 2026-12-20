@@ -174,6 +174,11 @@ class EqEngine(private val ctx: Context) {
 object Viz {
     const val N = 32
     @Volatile var watching = false
+    private val watchers = java.util.concurrent.atomic.AtomicInteger(0)
+    /** A visualiser or radio picture on screen asks for the sound data only while the app is actually in front:
+     *  locking the phone or going to the home screen with the player open used to keep the sound analysis running
+     *  30 times a second in the background (Samsung's "using too much battery in the background", 20 Dec 2026). */
+    fun watch(on: Boolean) { watching = (if (on) watchers.incrementAndGet() else watchers.decrementAndGet().coerceAtLeast(0)) > 0 }
     @Volatile var bands = FloatArray(N)
     @Volatile var peak = 0f                   // loudest sample in the last frame (0..1), for checks
     @Volatile var stamp = 0L                  // when the last real sound frame came in (0 = never; casting has none)
@@ -316,4 +321,18 @@ class ResumeWatcher(private val ctx: Context, private val scope: CoroutineScope,
     }
     /** The listener paused, chose another station or closed: forget about resuming. */
     fun cancel() { job?.cancel(); job = null }
+}
+
+
+/** Ask for the sound data while this is on screen and the app is in front (see [Viz.watch]). */
+@androidx.compose.runtime.Composable
+fun WatchViz() {
+    val owner = androidx.compose.ui.platform.LocalLifecycleOwner.current
+    androidx.compose.runtime.DisposableEffect(owner) {
+        var on = false
+        fun set(v: Boolean) { if (v != on) { on = v; Viz.watch(v) } }
+        val obs = androidx.lifecycle.LifecycleEventObserver { _, _ -> set(owner.lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)) }
+        owner.lifecycle.addObserver(obs)
+        onDispose { owner.lifecycle.removeObserver(obs); set(false) }
+    }
 }

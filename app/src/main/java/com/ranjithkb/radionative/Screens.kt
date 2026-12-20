@@ -524,7 +524,7 @@ fun VisualiserScreen(close: () -> Unit) {
 @Composable
 fun VizView(style: String, playing: Boolean, modifier: Modifier, demo: Boolean = false) {
     if (style == "off") return
-    DisposableEffect(Unit) { Viz.watching = true; onDispose { Viz.watching = false } }
+    WatchViz()
     var t by remember { mutableFloatStateOf(0f) }
     var shown by remember { mutableStateOf(FloatArray(Viz.N)) }
     LaunchedEffect(playing) {
@@ -539,6 +539,8 @@ fun VizView(style: String, playing: Boolean, modifier: Modifier, demo: Boolean =
                         .let { it * (1f - i / (Viz.N * 1.6f)) } }
                 shown = FloatArray(Viz.N) { i -> shown[i] + (target[i] - shown[i]) * (if (!playing) 0.08f else 0.35f) }
             }
+            // paused: once the bars have settled, stop drawing frames (saves battery)
+            if (!playing && shown.all { kotlin.math.abs(it - 0.04f) < 0.004f }) break
         }
     }
     val a = AccentText; val g = GoldC

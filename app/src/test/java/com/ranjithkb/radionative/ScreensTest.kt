@@ -966,4 +966,18 @@ class ScreensTest {
     @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real08() { shot("real08-standard", false, viz = "bars", animated = true) { RealPlayer() }; shareOnScreen() }
     @Test @Config(qualifiers = "w360dp-h640dp-xxhdpi") fun real09() { shot("real09-receiver-small", false, look = "receiver", animated = true) { RealPlayer() }; shareOnScreen() }
     @Test @Config(qualifiers = "w412dp-h840dp-xxhdpi") fun real10() { shot("real10-receiver-dark", true, look = "receiver", animated = true) { RealPlayer() }; shareOnScreen() }
+
+    // 20 Dec 2026: Samsung said Radio Velvet used too much battery in the background; the sound analysis for the
+    // visualiser kept running with the player left open behind the lock screen or home screen
+    @Test fun viz01_sound_analysis_stops_when_the_app_goes_to_the_background() {
+        rule.setContent { WatchViz(); Text("player") }
+        rule.waitForIdle()
+        assertTrue("on while the app is in front", Viz.watching)
+        rule.activityRule.scenario.moveToState(androidx.lifecycle.Lifecycle.State.CREATED)   // home screen / phone locked
+        rule.waitForIdle()
+        assertFalse("off in the background", Viz.watching)
+        rule.activityRule.scenario.moveToState(androidx.lifecycle.Lifecycle.State.RESUMED)
+        rule.waitForIdle()
+        assertTrue("back on when the app comes back", Viz.watching)
+    }
 }

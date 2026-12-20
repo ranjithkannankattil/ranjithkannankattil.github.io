@@ -225,7 +225,7 @@ class RadioVals(val levels: FloatArray, val t: Float, val playing: Boolean, val 
 /** The moving parts: the visualiser's sound data when there is some, a gentle made-up movement otherwise, still when paused. */
 @Composable
 private fun rememberLevels(playing: Boolean): Motion {
-    DisposableEffect(Unit) { Viz.watching = true; onDispose { Viz.watching = false } }
+    WatchViz()
     val m = remember { Motion() }
     var t by m.t
     var shown by m.shown
