@@ -1193,8 +1193,24 @@ window.STATIONS = [
     "name": "Peace Radio",
     "category": "devotional",
     "streams": [
-      "https://peaceradio.out.airtime.pro/peaceradio_a"
+      "https://peaceradio.out.airtime.pro/peaceradio_a",
+      "https://peaceradio.out.airtime.pro/peaceradio_b",
+      "https://peaceradio.com/api/stream/high"
     ],
+    "br": [
+      96,
+      64,
+      96
+    ]
+  },
+  {
+    "id": "peaceradio-quran",
+    "name": "Peace Radio Qur'an",
+    "category": "devotional",
+    "streams": [
+      "https://peaceradioquran.out.airtime.pro/peaceradioquran_a"
+    ],
+    "added": "2026-12-20",
     "br": [
       96
     ]
