@@ -51,6 +51,8 @@ SECTIONS = [
      "Merge, split, reorder, sign and shrink PDFs in your browser. Files never leave your device.", "#5C4D7D", None),
     ("passport", ["productivity/passport.html"], "Productivity · Passport photos", "Passport photo maker",
      "UK, Schengen, US, India, China and more, with print sheets for any paper.", "#5C4D7D", None),
+    ("poster", ["productivity/poster.html"], "Workbench · Poster Studio", "Poster Studio",
+     "Posters with every SMC and RIT Malayalam font, for WhatsApp, Facebook, clubs and art fests.", "#5C4D7D", None),
     ("units", ["productivity/units.html"], "Productivity · Units", "Oil & gas unit converter",
      "MTPA to MMscfd, barrels to m³, psig to bara, °API to density, MMBtu to MWh.", "#5C4D7D", None),
     ("energy", ["productivity/energy.html"], "Workbench · Energy projects monitor", "Global energy projects monitor",

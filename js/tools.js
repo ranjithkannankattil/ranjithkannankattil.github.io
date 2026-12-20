@@ -77,6 +77,15 @@ window.TOOLS = [
     keys: 'passport visa photo id picture 35x45 2x2 print sheet 4x6 a4 crop resize biometric'
   },
   {
+    id: 'poster', group: 'docs',
+    name: 'Poster Studio',
+    short: 'Posters',
+    href: 'poster.html',
+    blurb: 'A simple poster designer with every SMC and RIT Malayalam font, sorted into ornamental, traditional, modern and handwritten, plus elegant English fonts. Templates, kasavu frames, photos and QR codes, in sizes from WhatsApp status to A2 posters and stage banners. Save, reuse and share your designs.',
+    meta: 'Malayalam fonts · Templates · PNG · JPG · PDF',
+    keys: 'poster flyer notice design canva malayalam font smc rit whatsapp status facebook instagram banner flex art fest kalolsavam onam greeting invitation template'
+  },
+  {
     id: 'units', group: 'eng',
     name: 'Oil & gas unit converter',
     short: 'Units',

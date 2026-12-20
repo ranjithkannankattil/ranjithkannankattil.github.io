@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Poster Studio — Malayalam poster maker — Workbench — Ranjith Kannankattil</title>
+<meta name="description" content="Free, simple poster designer with every SMC and RIT Malayalam font plus elegant English fonts. Templates, drag-and-drop text and photos, kasavu frames, QR codes, sizes for WhatsApp and Facebook up to A2 posters and stage banners. Save and reuse your designs. Nothing is uploaded.">
+<link rel="canonical" href="https://ranjithkb.com/productivity/poster.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ranjith Kannankattil">
+<meta property="og:title" content="Poster Studio — Malayalam poster maker">
+<meta property="og:description" content="Free, simple poster designer with every SMC and RIT Malayalam font plus elegant English fonts. Posters for WhatsApp, Facebook, clubs and art fests.">
+<meta property="og:url" content="https://ranjithkb.com/productivity/poster.html">
+<meta property="og:image" content="https://media.ranjithkb.com/sections/poster-e0c3aa81.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="icon" href="/assets/icons/site-32.png?v=3" sizes="32x32">
+<link rel="icon" href="/assets/icons/site.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icons/site-180.png?v=3">
+<meta name="theme-color" content="#F0EDE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16161A" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="../css/style.css?v=19">
+<link rel="stylesheet" href="../css/productivity.css?v=4">
+<link rel="stylesheet" href="../css/tool-poster.css?v=1">
+</head>
+<body data-section="productivity" class="wide">
+
+<header class="titleblock">
+  <div>
+    <div class="id">RANJITH KANNANKATTIL</div>
+    <div class="name">Workbench</div>
+  </div>
+  <nav class="tabs" data-root="../" data-active="productivity" aria-label="Site">
+    <a href="../index.html">Home</a>
+    <a href="../radio.html">Radio</a>
+    <a href="./" class="active">Workbench</a>
+  </nav>
+</header>
+
+<main data-tool="poster">
+  <div data-tool-nav></div>
+  <div class="tool-head">
+    <div class="tool-eyebrow" data-tool-eyebrow>Tool</div>
+    <h1 class="tool-title">Poster Studio <span class="ps-ml">പോസ്റ്റർ</span></h1>
+    <p class="tool-intro">Make posters for WhatsApp, Facebook, clubs and art fests with every SMC and RIT Malayalam font. Start from a template, tap any text to change it, and drag things where you want them. Your designs stay in this browser. Save one as a file to reuse it or send it to a friend.</p>
+  </div>
+
+  <section class="ps" id="ps" aria-label="Poster editor">
+    <div class="ps-top">
+      <button type="button" class="ps-btn ps-strong" id="psDesigns">My designs</button>
+      <input type="text" id="psName" class="ps-name" aria-label="Design name" maxlength="80">
+      <span class="ps-status" id="psStatus" role="status"></span>
+      <span class="ps-sp"></span>
+      <div class="ps-grp">
+        <button type="button" class="ps-btn ps-ico" id="psUndo" title="Undo" aria-label="Undo"><svg viewBox="0 0 20 20"><path d="M7 5 3 9l4 4M3 9h9a5 5 0 0 1 0 10h-2"/></svg></button>
+        <button type="button" class="ps-btn ps-ico" id="psRedo" title="Redo" aria-label="Redo"><svg viewBox="0 0 20 20"><path d="m13 5 4 4-4 4M17 9H8a5 5 0 0 0 0 10h2"/></svg></button>
+      </div>
+      <div class="ps-grp ps-zoom">
+        <button type="button" class="ps-btn ps-ico" id="psZoomOut" aria-label="Zoom out">−</button>
+        <button type="button" class="ps-btn ps-zv" id="psZoomV" title="Fit to screen">100%</button>
+        <button type="button" class="ps-btn ps-ico" id="psZoomIn" aria-label="Zoom in">+</button>
+      </div>
+      <button type="button" class="ps-btn ps-focusbtn" id="psFocus">Full screen</button>
+      <button type="button" class="ps-btn ps-primary" id="psDownload">Download</button>
+    </div>
+
+    <div class="ps-body">
+      <nav class="ps-rail" aria-label="Add to poster">
+        <button type="button" data-p="templates"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="10"/><rect x="13" y="3" width="8" height="6"/><rect x="13" y="11" width="8" height="10"/><rect x="3" y="15" width="8" height="6"/></svg><span>Templates</span></button>
+        <button type="button" data-p="text"><svg viewBox="0 0 24 24"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></svg><span>Text</span></button>
+        <button type="button" data-p="photos"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg><span>Photos</span></button>
+        <button type="button" data-p="elements"><svg viewBox="0 0 24 24"><path d="M12 3l3 6-3 6-3-6zM4 19h16"/></svg><span>Elements</span></button>
+        <button type="button" data-p="background"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18"/><path d="M3 15l6-6 12 12"/></svg><span>Background</span></button>
+        <button type="button" data-p="size"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M4 4l7 7M20 20l-7-7"/></svg><span>Size</span></button>
+        <button type="button" data-p="layers"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5"/></svg><span>Layers</span></button>
+      </nav>
+      <aside class="ps-panel" id="psPanel" aria-label="Panel"></aside>
+      <div class="ps-wrap" id="psWrap">
+        <div class="ps-pad">
+          <div class="ps-stage" id="psStage">
+            <canvas id="psCanvas" aria-label="Your poster"></canvas>
+            <div class="ps-over" id="psOver"></div>
+          </div>
+        </div>
+      </div>
+      <div class="ps-selbar" id="psSelbar" aria-label="Quick actions"></div>
+      <aside class="ps-props" id="psProps" aria-label="Selected item"></aside>
+    </div>
+
+    <input type="file" id="psFileImg" accept="image/*" multiple hidden>
+    <input type="file" id="psFileReplace" accept="image/*" hidden>
+    <input type="file" id="psFileBg" accept="image/*" hidden>
+    <input type="file" id="psFileDesign" accept=".json,application/json" hidden>
+
+    <dialog class="ps-dlg ps-fontdlg" id="psFontDlg" aria-label="Choose a font">
+      <div class="ps-dlg-head"><b>Fonts</b><button type="button" class="ps-btn ps-primary" id="psFontDone">Done</button></div>
+      <div class="ps-tabs" id="psFontTabs"><button type="button" data-l="ml">മലയാളം</button><button type="button" data-l="en">English</button></div>
+      <div class="ps-fontbar">
+        <input type="search" class="ps-input" id="psFontSearch" placeholder="Find a font" aria-label="Find a font">
+        <input type="text" class="ps-input" id="psFontSample" placeholder="Preview text" aria-label="Preview text">
+      </div>
+      <div class="ps-fontlist" id="psFontList"></div>
+    </dialog>
+
+    <dialog class="ps-dlg" id="psDesignsDlg" aria-label="My designs">
+      <div class="ps-dlg-head"><b>My designs</b><button type="button" class="ps-btn" data-close>Close</button></div>
+      <div class="ps-dlg-acts">
+        <button type="button" class="ps-btn ps-strong" id="psNew">New blank design</button>
+        <button type="button" class="ps-btn" id="psSaveTpl">Keep this one as a template</button>
+        <button type="button" class="ps-btn" id="psImport">Open a design file</button>
+      </div>
+      <p class="ps-hint">Designs are kept in this browser on this device. To use one on another phone or computer, or to send it to someone, save it as a <b>File</b> and open it there.</p>
+      <div class="ps-dlist" id="psDesignList"></div>
+    </dialog>
+
+    <dialog class="ps-dlg ps-exdlg" id="psExportDlg" aria-label="Download">
+      <div class="ps-dlg-head"><b>Download</b><button type="button" class="ps-btn" data-close>Close</button></div>
+      <label class="ps-field"><span>Type</span>
+        <select class="ps-input" id="psExFmt">
+          <option value="png">PNG — best for WhatsApp and Facebook</option>
+          <option value="jpg">JPG — smaller file</option>
+          <option value="pdf">PDF — for the printer</option>
+        </select>
+      </label>
+      <label class="ps-field"><span>Quality</span><select class="ps-input" id="psExSize"></select></label>
+      <div class="ps-dlg-acts">
+        <button type="button" class="ps-btn ps-primary" id="psExGo">Download</button>
+        <button type="button" class="ps-btn ps-strong" id="psExShare" hidden>Share to WhatsApp…</button>
+      </div>
+      <p class="ps-hint">For a flex banner, ask the printer what they want; 72–100 dpi is normal for big banners seen from a distance.</p>
+      <div class="ps-dlg-foot"><button type="button" class="ps-btn" id="psExFile">Save design file (to reuse or send)</button></div>
+    </dialog>
+  </section>
+
+  <p class="tool-note">Fonts: Malayalam fonts by <a href="https://smc.org.in/fonts/" rel="noopener">Swathanthra Malayalam Computing</a> and <a href="https://rachana.org.in/" rel="noopener">Rachana Institute of Typography</a>, under their free licences (OFL / GPL with font exception); English fonts from Google Fonts. Photos never leave your device. On a phone, <i>Full screen</i> gives you the most room.</p>
+  <div class="diamond-rule"><span class="diamond-mark">◆</span></div>
+</main>
+<footer>
+  <div class="cheart">♡ <span id="year"></span> Ranjith Kannankattil · What I created here is free to copy — <a href="https://copyheart.org/" rel="noopener">copying is an act of love</a>. Others' work keeps its own terms.</div>
+  <div class="foot-r"><span class="visits" id="visits" hidden></span><a href="mailto:hello@ranjithkb.com">hello@ranjithkb.com</a><a href="../privacy.html">Privacy</a></div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="../js/tools.js?v=18"></script>
+<script src="../js/poster-fonts.js?v=1"></script>
+<script src="../js/poster-templates.js?v=1"></script>
+<script src="../js/tool-poster.js?v=1"></script>
+<script src="../js/nav.js?v=29" defer></script>
+<script src="../js/visits.js?v=2" defer></script>
+</body>
+</html>

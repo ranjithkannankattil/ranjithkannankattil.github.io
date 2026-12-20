@@ -265,6 +265,22 @@ re-reads all sources into `js/energy-status.json` (403/429 = not read, only 404/
 (free key) proposes newer project news; a change is saved only if the page it names, read from GitHub,
 contains the exact quote with the new year. `sw.js` never caches `/js/energy-*`.
 
+## Poster Studio (productivity/poster.html, js/tool-poster.js, js/poster-fonts.js, js/poster-templates.js)
+His ask of 20 Dec 2026: a free, simple Canva-style poster designer, Malayalam first, every SMC and RIT font, fonts grouped
+(Ornamental & display · Traditional script · Modern · Handwritten; English: Ornamental · Elegant serif · Modern sans · Script),
+for WhatsApp/Facebook posters up to club and art-fest posters and banners. Elegance and simplicity are the brief.
+- Rendering is our own canvas code: each text line goes to `fillText` whole, so the browser shapes Malayalam (don't switch to
+  Fabric.js or per-character drawing — conjuncts break). Handles, snapping and the inline text box are DOM over the canvas.
+- **Fonts are the one exception to "media goes to R2"**: the woff2 files live in `fonts/ml/` (same origin, so canvas export
+  works with no CORS setup). SMC fonts come from Debian's fonts-smc-* packages (converted to woff2, licences in
+  `fonts/ml/SMC-licences/`); RIT/Nupuram/Malini/Manjari/Gayathri/Chilanka from the npm package `malayalam-fonts`. Each is
+  registered as "PS <id>" with FontFace only when shown or picked. English fonts load from Google Fonts on demand.
+- Designs autosave to IndexedDB (`poster-studio` / `designs`), last one in localStorage `ps-last`; "Template" stars a design
+  as a reusable starting point; design files (`.poster.json`, images inlined) move designs between devices or people.
+- Templates are light theme (cream / plum / gold), his standing poster choice. Sizes: social presets, A5–A2, banners;
+  print sizes keep `phys` (unit + size) and export at a chosen dpi, capped at ~16.7 MP on iPhones.
+- jsPDF and qrcode-generator load from cdnjs only when PDF / QR is used.
+
 ## Adding a Workbench tool
 See "Adding a productivity tool" in README.md (registry in `js/tools.js`, page in `productivity/`,
 `js/tool-<id>.js` + `css/tool-<id>.css`, nav entry, link-preview card, sitemap).

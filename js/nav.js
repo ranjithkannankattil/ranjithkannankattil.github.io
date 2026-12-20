@@ -10,6 +10,7 @@
     { id: "orgchart", label: "Org chart generator", desc: "Table to PowerPoint or Word", href: "productivity/orgchart.html" },
     { id: "pdf", label: "PDF toolkit", desc: "Merge, split, sign, OCR", href: "productivity/pdf.html" },
     { id: "passport", label: "Passport photo maker", desc: "Visa photos and print sheets", href: "productivity/passport.html" },
+    { id: "poster", label: "Poster Studio", desc: "Posters with Malayalam fonts", href: "productivity/poster.html" },
     { id: "units", label: "Oil & gas units", desc: "LNG, gas, oil and energy", href: "productivity/units.html" },
     { id: "energy", label: "Energy projects monitor", desc: "LNG, FPSO, oil, power dashboards", href: "productivity/energy.html" },
     { id: "map", label: "Map colourer", desc: "Colour countries and regions", href: "productivity/map.html" },
