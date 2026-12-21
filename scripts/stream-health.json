@@ -270,14 +270,10 @@
     "malay:sandakan-fm": 1,
     "malayalam:air-kavaratti-lakshadweep": 1,
     "malayalam:airdevikulam": 1,
-    "malayalam:airkannur": 1,
     "malayalam:akashvanithrissur": 1,
-    "malayalam:fmrainbowkochi": 1,
     "malayalam:greenradio": 125,
-    "malayalam:junefm": 1,
     "malayalam:karunasairadio": 1,
     "malayalam:keralafm": 125,
-    "malayalam:kochifm": 1,
     "malayalam:manjerifm": 1,
     "malayalam:mazhavilfm": 125,
     "malayalam:menorahradio": 125,
@@ -2248,11 +2244,6 @@
     "last_reason": "HTTP 404 error page",
     "since": "2026-11-20"
   },
-  "https://onair.junefm.in/live": {
-    "fails": 1,
-    "last_reason": "HTTP 404 error page",
-    "since": "2026-12-21"
-  },
   "https://onair.pulsefm.cloud/listen/pulsefm/pulsefm": {
     "fails": 27,
     "last_reason": "HTTP 0, 0 bytes",
@@ -2723,11 +2714,6 @@
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-21"
   },
-  "https://radio.wavespb.com/live/70400e7510e87cdf/70400e7510e87cdf.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-21"
-  },
   "https://radio.wavespb.com/live/71d3cbef594e01a9/71d3cbef594e01a9.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
@@ -2774,11 +2760,6 @@
     "since": "2026-12-21"
   },
   "https://radio.wavespb.com/live/77aa8f10f47897a3/77aa8f10f47897a3.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-21"
-  },
-  "https://radio.wavespb.com/live/7df6f2a8c3c4d33b/7df6f2a8c3c4d33b.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-21"
@@ -2974,11 +2955,6 @@
     "since": "2026-12-21"
   },
   "https://radio.wavespb.com/live/b60eae3df5a29197/b60eae3df5a29197.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-21"
-  },
-  "https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-21"
