@@ -1183,12 +1183,14 @@ window.STATIONS = [
   },
   {
     "id": "muthnabiradio",
-    "name": "Muthnabi",
+    "name": "Muthnabi Radio",
     "category": "devotional",
     "streams": [
+      "https://cast4.asurahosting.com/proxy/muthnabi/stream",
       "https://cast4.my-control-panel.com/proxy/muthnabi/stream"
     ],
     "br": [
+      128,
       128
     ]
   },
