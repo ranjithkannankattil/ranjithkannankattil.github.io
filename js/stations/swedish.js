@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -291,7 +291,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      98
+      88
     ]
   },
   {
@@ -398,7 +398,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      32
+      128
     ]
   },
   {
@@ -431,7 +431,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      312
+      288
     ]
   },
   {
@@ -523,7 +523,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      114
+      102
     ]
   },
   {
@@ -617,7 +617,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      160
     ]
   },
   {
@@ -686,7 +686,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      248
+      312
     ]
   },
   {
@@ -1178,7 +1178,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "br": [
-      110
+      184
     ]
   },
   {
@@ -1225,9 +1225,16 @@ window.STATIONS = [
       "https://lff.radiotaajuus.fi:9042/lff"
     ],
     "added": "2026-12-20",
-    "br": [
-      128
-    ]
+    "offline": true
+  },
+  {
+    "id": "world-music-radio-wmr",
+    "name": "World Music Radio (WMR)",
+    "category": "music",
+    "streams": [
+      "https://radioserver.dk/wmr"
+    ],
+    "added": "2026-12-21"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

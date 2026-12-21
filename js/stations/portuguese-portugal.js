@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -97,7 +97,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      128
+      127
     ]
   },
   {
@@ -130,7 +130,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      168
+      169
     ],
     "offline": true
   },
@@ -142,7 +142,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80ballads.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -164,7 +164,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -257,7 +257,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -280,8 +280,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      178,
-      178
+      174,
+      174
     ]
   },
   {
@@ -314,7 +314,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      164
+      185
     ]
   },
   {
@@ -325,7 +325,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -425,7 +425,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.streamaudio.de:8000/radio-dom-bosco-fm"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "smoothfm-soul",
@@ -458,7 +460,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -470,7 +472,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      167
+      199
     ],
     "offline": true
   },
@@ -483,7 +485,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      189
+      196
     ]
   },
   {
@@ -565,7 +567,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      165
+      167
     ]
   },
   {
@@ -613,7 +615,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -637,7 +639,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -747,7 +749,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "br": [
       127,
-      127
+      128
     ]
   },
   {
@@ -782,7 +784,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -794,7 +796,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -875,7 +877,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -911,7 +913,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -959,7 +961,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -995,7 +997,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -1249,7 +1251,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1453,7 +1455,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      169
+      168
     ]
   },
   {
@@ -1533,7 +1535,9 @@ window.STATIONS = [
       "https://ice.ether.esr.li/esr-ch1.aac"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-metropolitana-portugal",
@@ -1601,7 +1605,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      173
+      174
     ]
   },
   {
@@ -1648,9 +1652,7 @@ window.STATIONS = [
       "https://centova.radio.com.pt/proxy/037?mp=/stream"
     ],
     "added": "2026-11-08",
-    "br": [
-      112
-    ]
+    "offline": true
   },
   {
     "id": "radiofutura-pt",
@@ -1773,4 +1775,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

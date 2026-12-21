@@ -27,7 +27,7 @@ window.STATIONS = [
       128,
       192,
       24,
-      128
+      96
     ]
   },
   {
@@ -463,7 +463,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.bigfm.de/deutschland/mp3-128/radio-browser"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "orf-hitradio-o3",
@@ -1785,4 +1788,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

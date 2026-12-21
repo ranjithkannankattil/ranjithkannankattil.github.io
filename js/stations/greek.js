@@ -363,7 +363,7 @@ window.STATIONS = [
       "https://best.live24.gr/best1222"
     ],
     "br": [
-      194
+      256
     ]
   },
   {
@@ -1094,9 +1094,7 @@ window.STATIONS = [
       "https://sp1.19cloudsnetwork.gr/8008/stream?1701442520261"
     ],
     "added": "2026-10-31",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "sokfm-104-8",
@@ -1352,7 +1350,8 @@ window.STATIONS = [
       "https://stream.crete.ovh:8443/1"
     ],
     "added": "2026-11-03",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "d-code-96-2",
@@ -1503,9 +1502,7 @@ window.STATIONS = [
       "https://sp1.19cloudsnetwork.gr/8008/stream"
     ],
     "added": "2026-11-05",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "aktina-104-7",
@@ -1588,7 +1585,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      194
+      256
     ]
   },
   {
@@ -1684,7 +1681,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1760,4 +1757,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

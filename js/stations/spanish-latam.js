@@ -97,9 +97,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.freepi.io:8200/stream"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "la-popu",
@@ -742,7 +740,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1769,4 +1767,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

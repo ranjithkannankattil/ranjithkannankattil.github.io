@@ -331,8 +331,9 @@ window.STATIONS = [
       "https://eu4.fastcast4u.com/proxy/makiemaxradio?mp=/1"
     ],
     "added": "2026-10-23",
-    "offline": true,
-    "hidden": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-ssese-101-9-fm",
@@ -464,9 +465,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/c7wmzug90rhvv"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "biblia-husema",
@@ -1750,7 +1749,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/00t5d3169f0uv"
     ],
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "br": [
+      128
+    ]
   },
   {
     "id": "westcoast-radio",
@@ -1759,7 +1761,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/xmehkg2smd0uv"
     ],
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "br": [
+      128
+    ]
   },
   {
     "id": "nuru-naiangaze-radio-kenya",
@@ -1768,7 +1773,10 @@ window.STATIONS = [
     "streams": [
       "https://a2.asurahosting.com/hls/nuru_naiangaze_radio/live.m3u8"
     ],
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "br": [
+      53
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

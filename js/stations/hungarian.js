@@ -163,9 +163,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "cool-fm-xbeat",
@@ -745,9 +743,7 @@ window.STATIONS = [
       "https://s03.diazol.hu:35150/live"
     ],
     "added": "2026-10-27",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "fm90-campus-radio",
@@ -1379,9 +1375,7 @@ window.STATIONS = [
       "https://a5.asurahosting.com:6680/radio.mp3"
     ],
     "added": "2026-11-06",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-brand",
@@ -1753,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

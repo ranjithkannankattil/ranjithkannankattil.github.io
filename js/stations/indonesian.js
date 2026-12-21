@@ -279,10 +279,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9620/;",
       "https://i.klikhost.com:9620/stream"
     ],
-    "br": [
-      64,
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-music-indonesia",
@@ -387,9 +384,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://i.klikhost.com/9604/stream.aac"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -585,10 +579,7 @@ window.STATIONS = [
     "streams": [
       "https://i.klikhost.com/9618/stream"
     ],
-    "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "bimasakti-fm-kebumen",
@@ -853,9 +844,7 @@ window.STATIONS = [
       "https://svara-stream.radioddns.net/bali_voksradio_993fm"
     ],
     "added": "2026-10-28",
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "imelda-fm",
@@ -1135,8 +1124,7 @@ window.STATIONS = [
       "https://live.radioistara.com/listen/radioistara/radioistara"
     ],
     "added": "2026-11-02",
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "rri-pro-2-yogyakarta",
@@ -1206,9 +1194,7 @@ window.STATIONS = [
       "https://ssg.streamingmurah.com:8078/;"
     ],
     "added": "2026-11-03",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "wawa-radio-101-2-fm",
@@ -1278,9 +1264,7 @@ window.STATIONS = [
       "https://live.radiostream.id/listen/radiontalagewang/live"
     ],
     "added": "2026-11-04",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro-1-jakarta",
@@ -1350,9 +1334,7 @@ window.STATIONS = [
       "https://stream.swadesifm.com/radio/8130/radio.mp3"
     ],
     "added": "2026-11-05",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "nusa-fm",
@@ -1483,7 +1465,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      44
+      43
     ]
   },
   {
@@ -1635,9 +1617,7 @@ window.STATIONS = [
       "https://s2.free-shoutcast.com/stream/18096"
     ],
     "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "onix-radio",
@@ -1647,9 +1627,7 @@ window.STATIONS = [
       "https://pu.klikhost.com/proxy/onixradio/stream"
     ],
     "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "homebrew-radio",
@@ -1695,9 +1673,7 @@ window.STATIONS = [
       "https://stream.radiokita.my.id/listen/radiokita/radiokita"
     ],
     "added": "2026-11-24",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "bellasalam-87-6-fm-tasikmalaya",
@@ -1707,9 +1683,7 @@ window.STATIONS = [
       "https://listen.bellasalamfm.com/listen/radiobellasalam/live"
     ],
     "added": "2026-11-25",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "delta-99-2-fm-makassar",
@@ -1724,4 +1698,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

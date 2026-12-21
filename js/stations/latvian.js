@@ -107,9 +107,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.radiotev.lv:8443/radiov"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -798,4 +795,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

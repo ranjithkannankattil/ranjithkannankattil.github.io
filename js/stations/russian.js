@@ -206,7 +206,8 @@ window.STATIONS = [
     "streams": [
       "https://chanson.hostingradio.ru:8041/chanson-uncensored256.mp3"
     ],
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "anon-fm",
@@ -700,7 +701,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      320
+      308
     ]
   },
   {
@@ -747,7 +748,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-ultra",
@@ -841,7 +844,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "russian-chinese-music-radio",
@@ -1342,7 +1347,9 @@ window.STATIONS = [
       "https://stream.purewave.ru:8443/live128.mp3"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-unistar",
@@ -1688,4 +1695,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

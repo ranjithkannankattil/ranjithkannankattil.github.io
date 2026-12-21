@@ -447,7 +447,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8651d3d0c2021750/8651d3d0c2021750.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "fm-rainbow-jalandhar",
@@ -465,7 +466,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8d1636496b33c77e/8d1636496b33c77e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-ludhiana",
@@ -483,7 +485,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.fanvancouver.com/listen/fanvancouver/radio.mp3"
     ],
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

@@ -177,7 +177,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/vvsqe5qk7yzuv"
     ],
     "br": [
-      64
+      48
     ]
   },
   {
@@ -614,7 +614,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -959,10 +959,7 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8050/radio.mp3"
     ],
-    "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "guimaraskiss-fm",
@@ -971,10 +968,7 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8010/radio.mp3"
     ],
-    "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "radio-lvdl",
@@ -1157,4 +1151,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

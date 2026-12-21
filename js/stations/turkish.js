@@ -350,6 +350,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://yayin5.radyohizmeti.com/9982/stream"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -413,6 +416,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://yayin5.radyohizmeti.com/8090/stream;"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -431,7 +437,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      320
+      318
     ]
   },
   {
@@ -563,7 +569,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -851,7 +857,10 @@ window.STATIONS = [
     "streams": [
       "https://radyodinle.cansuyufm.com/17175/stream;"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      128
+    ]
   },
   {
     "id": "dinamo-fm-smog",
@@ -1736,4 +1745,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

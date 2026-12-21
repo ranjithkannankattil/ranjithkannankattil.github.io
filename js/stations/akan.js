@@ -31,7 +31,9 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/angelfm"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "nhyira-104-5-fm",
@@ -364,7 +366,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/249ba9e1q0quv"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -539,7 +541,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -573,8 +575,9 @@ window.STATIONS = [
       "https://atunwadigital.streamguys1.com/neatfm"
     ],
     "added": "2026-10-23",
-    "offline": true,
-    "hidden": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "kobbyros-radio",
@@ -649,4 +652,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

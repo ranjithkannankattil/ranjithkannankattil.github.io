@@ -42,7 +42,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/yv2k0dp18vzuv"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "vrishti",
@@ -56,4 +58,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

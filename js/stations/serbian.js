@@ -620,7 +620,9 @@ window.STATIONS = [
       "https://media.srb-streaming.com/stream/radio-sumadinac-juzni"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-021-100-domace",
@@ -1066,10 +1068,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.bigfm.de/balkan/mp3-128/onlineradiobox"
     ],
-    "added": "2026-11-01",
-    "br": [
-      128
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "radio-sumadinac",
@@ -1079,7 +1078,9 @@ window.STATIONS = [
       "https://media.srb-streaming.com/stream/radio-sumadinac-uzivo"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "hit-radio-istok",
@@ -1365,7 +1366,9 @@ window.STATIONS = [
       "https://media.srb-streaming.com/stream/radio-sumadinac-narodna"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "3",
@@ -1504,7 +1507,9 @@ window.STATIONS = [
       "https://media.srb-streaming.com/stream/radio-sumadinac-krajiska"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "wtf-radio",
@@ -1583,7 +1588,9 @@ window.STATIONS = [
       "https://media.srb-streaming.com/stream/radio-sumadija"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "play-radio-urban",
@@ -1718,4 +1725,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

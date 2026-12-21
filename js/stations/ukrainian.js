@@ -206,9 +206,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -328,9 +325,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/newshanson_main_public_mp3_hq"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radivo",
@@ -383,9 +378,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/djfmdance_main_public_mp3_hq"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "loungefm-chill-out",
@@ -1100,9 +1093,7 @@ window.STATIONS = [
       "https://cast.brg.ua/businessradio_main_public_mp3_hq"
     ],
     "added": "2026-10-31",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "west-pole",
@@ -1779,4 +1770,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

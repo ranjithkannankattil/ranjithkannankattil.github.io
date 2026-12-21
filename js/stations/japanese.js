@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1314
+      948
     ]
   },
   {
@@ -1269,10 +1269,7 @@ window.STATIONS = [
     "streams": [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
-    "added": "2026-12-12",
-    "br": [
-      192
-    ]
+    "added": "2026-12-12"
   },
   {
     "id": "soundbox-hashnix",
@@ -1314,7 +1311,37 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-main.mp3"
     ],
+    "added": "2026-12-21",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "photeo-thermal-spa-sleep-fm",
+    "name": "Photeo Thermal Spa & Sleep FM",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/stream/photeo-spa.mp3"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "id": "photeo-ski-powder-apres-fm",
+    "name": "Photeo Ski, Powder & Apres FM",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/stream/photeo-ski.mp3"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "id": "photeo-deep-work-coding-fm",
+    "name": "Photeo Deep Work & Coding FM",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/stream/photeo-focus.mp3"
+    ],
     "added": "2026-12-21"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

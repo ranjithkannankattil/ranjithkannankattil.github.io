@@ -217,7 +217,9 @@ window.STATIONS = [
     "streams": [
       "https://classichitsradio.streamingmedia.it/play"
     ],
-    "offline": true
+    "br": [
+      194
+    ]
   },
   {
     "id": "rtl-102-5-disco",
@@ -905,7 +907,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      134
+      128
     ]
   },
   {
@@ -917,7 +919,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      130
+      250
     ]
   },
   {
@@ -1176,7 +1178,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1735,7 +1737,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      66
+      67
     ]
   },
   {
@@ -1763,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

@@ -276,9 +276,7 @@ window.STATIONS = [
       "https://zas3.ndx.co.za:8016/stream"
     ],
     "added": "2026-12-04",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "bay-fm",
@@ -317,8 +315,7 @@ window.STATIONS = [
     "streams": [
       "https://edge.iono.fm/xice/70_medium.aac"
     ],
-    "added": "2026-12-05",
-    "offline": true
+    "added": "2026-12-05"
   },
   {
     "id": "sikanye-nawe",
@@ -363,4 +360,4 @@ window.STATIONS = [
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";

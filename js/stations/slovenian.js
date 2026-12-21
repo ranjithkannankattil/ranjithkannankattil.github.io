@@ -540,7 +540,10 @@ window.STATIONS = [
     "streams": [
       "https://vmi1571066.contaboserver.net:8000/radio.mp3"
     ],
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T06:58Z";
+window.STATIONS_CHECKED = "2026-12-21T22:27Z";
