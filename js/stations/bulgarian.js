@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://nova-radio.neterra.tv/veselinaretro"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "badrock-hard-heavy",
@@ -1410,9 +1408,7 @@ window.STATIONS = [
       "https://nova-radio.neterra.tv/magicfm"
     ],
     "added": "2026-12-18",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "e-volutionmedia",
@@ -1434,9 +1430,7 @@ window.STATIONS = [
       "https://nova-radio.neterra.tv/thevoice"
     ],
     "added": "2026-12-18",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-focus",
@@ -1461,6 +1455,24 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "badrock-90s-rock",
+    "name": "BadRock 90s Rock",
+    "category": "music",
+    "streams": [
+      "https://streams.badrockradio.net/90s-rock"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "id": "badrock-681-rock",
+    "name": "BadRock 681 ROCK",
+    "category": "music",
+    "streams": [
+      "https://streams.badrockradio.net/681-rock"
+    ],
+    "added": "2026-12-21"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

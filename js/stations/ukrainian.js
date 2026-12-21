@@ -393,6 +393,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.mediaonline.net.ua/chillout320"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -486,7 +489,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       320,
-      0
+      320
     ]
   },
   {
@@ -544,7 +547,10 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/radiopyatnica320"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-7",
@@ -1394,7 +1400,9 @@ window.STATIONS = [
       "https://online-novodnistrovsk.pp.ua:8443/playHD"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-30",
@@ -1771,4 +1779,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

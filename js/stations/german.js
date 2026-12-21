@@ -441,7 +441,9 @@ window.STATIONS = [
     "streams": [
       "https://0n-classicrock.radionetz.de/0n-classicrock.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "0r-90s-90s-pop-90s-hits-eurodance-hip-ho",
@@ -532,7 +534,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      192
+      256
     ]
   },
   {
@@ -1382,7 +1384,11 @@ window.STATIONS = [
       "https://0n-christmas.radionetz.de/0n-christmas.aac",
       "https://0n-christmas.radionetz.de/0n-christmas.mp3"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "br": [
+      64,
+      128
+    ]
   },
   {
     "id": "jazz-radio-swiss",
@@ -1557,7 +1563,10 @@ window.STATIONS = [
     "streams": [
       "https://radiobzlive.rai.it/RAIBZ_Livestream"
     ],
-    "added": "2026-11-06"
+    "added": "2026-11-06",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-paloma",
@@ -1776,4 +1785,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

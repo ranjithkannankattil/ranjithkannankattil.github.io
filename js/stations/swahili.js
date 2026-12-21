@@ -1511,7 +1511,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/grw4n0p49xjvv"
     ],
     "added": "2026-12-17",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "iftiin-fm",
@@ -1712,7 +1714,10 @@ window.STATIONS = [
     "streams": [
       "https://muugafm-atunwadigital.streamguys1.com/muugafm"
     ],
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "br": [
+      66
+    ]
   },
   {
     "id": "nyamasaria-fm-radio",
@@ -1721,7 +1726,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/5pyefbubf8utv"
     ],
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "br": [
+      128
+    ]
   },
   {
     "id": "umoja-radio",
@@ -1730,7 +1738,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/gifgb1bkcysvv"
     ],
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "uiguithanio-fm",
+    "name": "Uiguithanio FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/00t5d3169f0uv"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "id": "westcoast-radio",
+    "name": "Westcoast Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/xmehkg2smd0uv"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "id": "nuru-naiangaze-radio-kenya",
+    "name": "Nuru Naiangaze Radio (Kenya)",
+    "category": "music",
+    "streams": [
+      "https://a2.asurahosting.com/hls/nuru_naiangaze_radio/live.m3u8"
+    ],
+    "added": "2026-12-21"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

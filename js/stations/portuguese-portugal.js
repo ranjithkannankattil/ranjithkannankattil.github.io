@@ -60,7 +60,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -130,8 +130,9 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      172
-    ]
+      168
+    ],
+    "offline": true
   },
   {
     "id": "m80-radio-ballads",
@@ -141,7 +142,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80ballads.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -163,7 +164,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -174,7 +175,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8060.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -279,8 +280,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      174,
-      171
+      178,
+      178
     ]
   },
   {
@@ -313,9 +314,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      176
-    ],
-    "offline": true
+      164
+    ]
   },
   {
     "id": "cidade-fm-2",
@@ -325,7 +325,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -382,7 +382,7 @@ window.STATIONS = [
     ],
     "br": [
       262,
-      260
+      259
     ]
   },
   {
@@ -425,9 +425,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.streamaudio.de:8000/radio-dom-bosco-fm"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "smoothfm-soul",
@@ -460,7 +458,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -472,7 +470,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      173
+      167
     ],
     "offline": true
   },
@@ -485,9 +483,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      173
-    ],
-    "offline": true
+      189
+    ]
   },
   {
     "id": "radio-festival-madeira-98-4-fm",
@@ -520,7 +517,8 @@ window.STATIONS = [
     "streams": [
       "https://radioparalelo.indymedia.pt/listen/paralelo/radio.mp3"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "rfm-latinas",
@@ -639,7 +637,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -748,8 +746,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128,
-      128
+      127,
+      127
     ]
   },
   {
@@ -853,7 +851,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -913,7 +911,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1167,7 +1165,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1251,7 +1249,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1301,7 +1299,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1455,7 +1453,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      172
+      169
     ]
   },
   {
@@ -1603,7 +1601,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      171
+      173
     ]
   },
   {
@@ -1650,7 +1648,9 @@ window.STATIONS = [
       "https://centova.radio.com.pt/proxy/037?mp=/stream"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "radiofutura-pt",
@@ -1773,4 +1773,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

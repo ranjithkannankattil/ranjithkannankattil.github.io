@@ -372,7 +372,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
     ],
     "br": [
-      80
+      79
     ]
   },
   {
@@ -554,7 +554,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      79
+      78
     ]
   },
   {
@@ -1754,8 +1754,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-puducherry",
@@ -1839,4 +1838,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1236
+      1314
     ]
   },
   {
@@ -452,7 +452,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1426
+      1435
     ]
   },
   {
@@ -462,7 +462,8 @@ window.STATIONS = [
     "streams": [
       "https://channel_2.waveani.fun/stream"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "animenfo-radio",
@@ -665,7 +666,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -1305,6 +1306,15 @@ window.STATIONS = [
     "br": [
       96
     ]
+  },
+  {
+    "id": "photeo-fm-worldwide-open-radio",
+    "name": "Photeo FM - Worldwide Open Radio",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/stream/photeo-main.mp3"
+    ],
+    "added": "2026-12-21"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

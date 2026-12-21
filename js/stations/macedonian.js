@@ -77,9 +77,7 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/worldretro.php"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "sky-folk",
@@ -162,9 +160,7 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/starlive.php"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "star-radio-boemi-skopje-macedonia",
@@ -206,9 +202,7 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/narodna.php"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "star-radio-plus-skopje-macedonia",
@@ -314,4 +308,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

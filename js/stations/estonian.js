@@ -31,7 +31,6 @@ window.STATIONS = [
     "streams": [
       "https://edge03.cdn.bitflip.ee:8888/NRJdnb"
     ],
-    "offline": true,
     "hidden": true
   },
   {
@@ -64,9 +63,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://edge03.cdn.bitflip.ee:8888/NRJ"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -96,12 +92,12 @@ window.STATIONS = [
     "name": "Kiss FM",
     "category": "music",
     "streams": [
-      "https://edge02.cdn.bitflip.ee:8888/KISS",
-      "https://stream.skymedia.ee/live/KISS"
+      "https://stream.skymedia.ee/live/KISS",
+      "https://edge02.cdn.bitflip.ee:8888/KISS"
     ],
     "br": [
       320,
-      320
+      0
     ]
   },
   {
@@ -243,9 +239,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://edge01.cdn.bitflip.ee:8888/NRJ?_i=5b8169cb"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -315,9 +308,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://edge05.cdn.bitflip.ee:8888/R7"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -440,7 +430,6 @@ window.STATIONS = [
       "https://edge04.cdn.bitflip.ee:8888/rckmetal"
     ],
     "added": "2026-10-22",
-    "offline": true,
     "hidden": true
   },
   {
@@ -717,4 +706,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

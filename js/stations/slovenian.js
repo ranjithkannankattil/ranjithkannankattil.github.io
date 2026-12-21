@@ -532,6 +532,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "infire",
+    "name": "Infire",
+    "category": "music",
+    "streams": [
+      "https://vmi1571066.contaboserver.net:8000/radio.mp3"
+    ],
+    "added": "2026-12-21"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

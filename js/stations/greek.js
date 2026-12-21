@@ -318,7 +318,9 @@ window.STATIONS = [
     "streams": [
       "https://s7.yesstreaming.net/stream/8000"
     ],
-    "offline": true
+    "br": [
+      160
+    ]
   },
   {
     "id": "disco-net",
@@ -361,7 +363,7 @@ window.STATIONS = [
       "https://best.live24.gr/best1222"
     ],
     "br": [
-      256
+      194
     ]
   },
   {
@@ -1586,7 +1588,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      256
+      194
     ]
   },
   {
@@ -1682,7 +1684,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      320
     ]
   },
   {
@@ -1758,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

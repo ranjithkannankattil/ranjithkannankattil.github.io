@@ -119,9 +119,7 @@ window.STATIONS = [
     "streams": [
       "https://fire.doscast.com:8064/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "ora-news",
@@ -460,7 +458,9 @@ window.STATIONS = [
       "https://live.radio-zemra.eu/folklor"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "prime-gold",
@@ -874,4 +874,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

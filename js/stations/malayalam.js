@@ -186,7 +186,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
     ],
     "br": [
-      94
+      95
     ]
   },
   {
@@ -333,6 +333,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://s2.myradiostream.com/5538/listen.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -386,6 +389,9 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -411,7 +417,7 @@ window.STATIONS = [
     ],
     "br": [
       0,
-      128
+      32
     ]
   },
   {
@@ -464,9 +470,7 @@ window.STATIONS = [
     "streams": [
       "https://443-1.autopo.st/183/stream"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radiokochi",
@@ -484,7 +488,7 @@ window.STATIONS = [
       "https://a5.asurahosting.com:7450/radio.mp3"
     ],
     "br": [
-      192
+      320
     ]
   },
   {
@@ -1610,4 +1614,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T03:51Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

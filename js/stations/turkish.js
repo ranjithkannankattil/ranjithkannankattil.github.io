@@ -66,8 +66,8 @@ window.STATIONS = [
       "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
     ],
     "br": [
-      64,
-      64
+      63,
+      63
     ]
   },
   {
@@ -350,9 +350,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://yayin5.radyohizmeti.com/9982/stream"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -416,9 +413,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://yayin5.radyohizmeti.com/8090/stream;"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -437,7 +431,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      322
+      320
     ]
   },
   {
@@ -557,7 +551,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      149
+      150
     ]
   },
   {
@@ -591,9 +585,7 @@ window.STATIONS = [
       "https://yarenfmn.80.yayin.com.tr//stream"
     ],
     "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radyo-7-turku",
@@ -859,10 +851,7 @@ window.STATIONS = [
     "streams": [
       "https://radyodinle.cansuyufm.com/17175/stream;"
     ],
-    "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "dinamo-fm-smog",
@@ -1016,7 +1005,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1747,4 +1736,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";

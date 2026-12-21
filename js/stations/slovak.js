@@ -339,9 +339,7 @@ window.STATIONS = [
     "streams": [
       "https://radioserver.online/proxy/radiosuita/radiosuita.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-7",
@@ -547,8 +545,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      97
-    ]
+      96
+    ],
+    "offline": true
   },
   {
     "id": "ta3",
@@ -726,7 +725,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -916,7 +915,10 @@ window.STATIONS = [
     "streams": [
       "https://max-music-radio.djmacikak.workers.dev/stream"
     ],
-    "added": "2026-12-20"
+    "added": "2026-12-20",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-20T18:31Z";
+window.STATIONS_CHECKED = "2026-12-21T06:58Z";
