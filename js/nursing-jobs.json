@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "sources": [
   {
    "id": "norka",
@@ -31,7 +31,7 @@
    "by": "UK National Health Service",
    "url": "https://www.jobs.nhs.uk/",
    "ok": true,
-   "notices": 57
+   "notices": 71
   },
   {
    "id": "jobbank",
@@ -39,7 +39,7 @@
    "by": "Government of Canada",
    "url": "https://www.jobbank.gc.ca/",
    "ok": true,
-   "notices": 14
+   "notices": 13
   }
  ],
  "jobs": [
@@ -49,24 +49,24 @@
    "url": "https://odepc.kerala.gov.in/job/free-recruitment-of-assistant-nurse-to-uae-homecare/2026-12-31%2000%3A00%3A00",
    "title": {
     "en": "Assistant Nurses (Female) for UAE Homecare",
-    "ml": "യു.എ.ഇ.യിലേക്ക് അസിസ്റ്റന്റ് നഴ്സ് (വനിതകൾ - ഹോംകെയർ)"
+    "ml": "യുഎഇ ഹോംകെയറിലേക്ക് അസിസ്റ്റന്റ് നഴ്സുമാർ (വനിതകൾ)"
    },
    "country": {
     "en": "UAE",
-    "ml": "യു.എ.ഇ."
+    "ml": "യുഎഇ"
    },
    "employer": null,
    "who": {
-    "en": "Female B.Sc Nursing or GNM candidates aged 20–40 with MOH, DHA, or SHA license as Assistant Nurse (or ongoing Dataflow). At least 1 year of experience in a hospital, clinic, or homecare and good English communication are required.",
-    "ml": "MOH, DHA അല്ലെങ്കിൽ SHA ലൈസൻസോ ഡാറ്റാഫ്ലോയോ ഉള്ള B.Sc Nursing അല്ലെങ്കിൽ GNM കഴിഞ്ഞ വനിതകൾക്ക് അപേക്ഷിക്കാം. 20 മുതൽ 40 വയസ്സ് വരെ പ്രായവും ഹോസ്പിറ്റൽ, ക്ലിനിക് അല്ലെങ്കിൽ ഹോംകെയറിൽ കുറഞ്ഞത് 1 വർഷത്തെ പ്രവൃത്തിപരിചയവും ഇംഗ്ലീഷ് പരിജ്ഞാനവും വേണം."
+    "en": "Female candidates aged 20-40 with B.Sc Nursing or GNM, MOH/DHA/SHA Assistant Nurse license (or completed/ongoing DataFlow), at least 1 year of experience, minimum 5 feet height, and good English skills.",
+    "ml": "20-40 വയസ്സ് പ്രായമുള്ള വനിതകൾക്ക് അപേക്ഷിക്കാം. B.Sc Nursing അല്ലെങ്കിൽ GNM, MOH/DHA/SHA അസിസ്റ്റന്റ് നഴ്സ് ലൈസൻസ് (അല്ലെങ്കിൽ DataFlow ഉള്ളവർ), കുറഞ്ഞത് 1 വർഷത്തെ പ്രവൃത്തിപരിചയം, ചുരുങ്ങിയത് 5 അടി ഉയരം, നല്ല ഇംഗ്ലീഷ് സംസാരിക്കാനുള്ള കഴിവ് എന്നിവ ഉണ്ടായിരിക്കണം."
    },
    "pay": {
-    "en": "Monthly salary is AED 4,000 for GNM and AED 4,500 for B.Sc Nurses, plus rent-free accommodation, transportation, and medical insurance.",
-    "ml": "പ്രതിമാസം GNM നഴ്സുമാർക്ക് 4,000 ദിർഹവും B.Sc Nursing കഴിഞ്ഞവർക്ക് 4,500 ദിർഹവും ശമ്പളം ലഭിക്കും; ഒപ്പം സൗജന്യ താമസം, യാത്രാസൗകര്യം, മെഡിക്കൽ ഇൻഷുറൻസ് എന്നിവയും നൽകും."
+    "en": "Monthly salary is AED 4,000 for GNM and AED 4,500 for B.Sc Nurses, along with free accommodation, transportation, and medical insurance.",
+    "ml": "പ്രതിമാസം GNM നഴ്സുമാർക്ക് 4,000 AED-യും B.Sc നഴ്സുമാർക്ക് 4,500 AED-യും ശമ്പളം ലഭിക്കും; കൂടാതെ സൗജന്യ താമസസൗകര്യം, യാത്രാസൗകര്യം, മെഡിക്കൽ ഇൻഷുറൻസ് എന്നിവ നൽകും."
    },
    "how": {
-    "en": "Send your CV, passport, and all certificates to recruit@odepc.in with the subject line \"Assistant Nurse to UAE\" on or before 31 December 2026.",
-    "ml": "\"Assistant Nurse to UAE\" എന്ന സബ്ജക്റ്റോടെ നിങ്ങളുടെ CV, പാസ്‌പോർട്ട്, സർട്ടിഫിക്കറ്റുകൾ എന്നിവ 2026 ഡിസംബർ 31-നകം recruit@odepc.in എന്ന ഇമെയിലിലേക്ക് അയക്കുക."
+    "en": "Send your CV, passport, and all certificates to recruit@odepc.in with the subject line 'Assistant Nurse to UAE' on or before 31st December 2026.",
+    "ml": "2026 ഡിസംബർ 31-നകം 'Assistant Nurse to UAE' എന്ന് സബ്ജക്റ്റ് രേഖപ്പെടുത്തി നിങ്ങളുടെ CV, പാസ്‌പോർട്ട്, സർട്ടിഫിക്കറ്റുകൾ എന്നിവ recruit@odepc.in എന്ന ഇമെയിലിലേക്ക് അയക്കുക."
    },
    "free": true,
    "fee": null,
@@ -74,9 +74,9 @@
    "closes": "2026-12-31",
    "posted": null,
    "kind": "nurse",
-   "hash": "312ed65aa3b90648",
+   "hash": "9476c4e055b23c78",
    "first_seen": "2026-12-17",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "11c54e2c0a1d",
@@ -110,40 +110,7 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "b0b8b8576874",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9040-26-00107",
-   "title": {
-    "en": "Community Childrens Health Care Support Worker",
-    "ml": "കമ്മ്യൂണിറ്റി ചിൽഡ്രൻസ് ഹെൽത്ത് കെയർ സപ്പോർട്ട് വർക്കർ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Aneurin Bevan University Health Board",
-    "ml": null
-   },
-   "place": "Risca Health Centre Cromwell Road Risca",
-   "pay": {
-    "en": "£26,813 to £27,890 a year · Band 3",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-21",
-   "posted": null,
-   "kind": "care",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "22b1e6078987",
@@ -176,7 +143,7 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "dc5d9755be0f",
@@ -209,73 +176,7 @@
    "kind": "care",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "af7863ef1489",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9203-26-00056",
-   "title": {
-    "en": "Public Health Lead Midwife",
-    "ml": "പബ്ലിക് ഹെൽത്ത് ലീഡ് മിഡ്വൈഫ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "South Warwickshire University NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Warwick Hospital Lakin Road Warwick",
-   "pay": {
-    "en": "£49,387 to £56,515 a year · Band 7",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-21",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "1c4f7a55e113",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9163-0389ER-12-26",
-   "title": {
-    "en": "0389 - Antenatal and Newborn Screening Coordinator",
-    "ml": "ആന്റനൈറ്റൽ ആൻഡ് ന്യൂബോൺ സ്ക്രീനിങ് കോർഡിനേറ്റർ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Barnsley Hospital NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Pogmoor Road Barnsley South Yorkshire",
-   "pay": {
-    "en": "£49,387 to £56,515 a year · Band 6",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-22",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "f450ca31611b",
@@ -309,7 +210,73 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "52da2e4a3df9",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9100-26-00078",
+   "title": {
+    "en": "Frailty Support Worker",
+    "ml": "ഫ്രെയിൽറ്റി സപ്പോർട്ട് വർക്കർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Hywel Dda University Health Board",
+    "ml": null
+   },
+   "place": "Llandovery Hospital Heol Llanfair Llandovery",
+   "pay": {
+    "en": "£26,813 to £27,890 a year · Band 3",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": null,
+   "kind": "care",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "b9517744e305",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9846-26-00085",
+   "title": {
+    "en": "Health Visitor",
+    "ml": "ഹെൽത്ത് വിസിറ്റർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Kent Community Health NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Willow Family Hub, Halstow Way Ashford",
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 6",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-23",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "d41370a6f0b5",
@@ -343,7 +310,7 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "c42cb5eba1b1",
@@ -377,7 +344,7 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "fb141b121231",
@@ -411,7 +378,7 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "96dac4411c41",
@@ -445,7 +412,7 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "238d7523150d",
@@ -479,37 +446,7 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "442994c5ad7a",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9349-26-00412",
-   "title": {
-    "en": "Senior LED in Cardiac Intervention and Patent Foramen Ovale Closure",
-    "ml": "സീനിയർ LED ഇൻ കാർഡിയാക് ഇന്റർവെൻഷൻ ആൻഡ് പേറ്റന്റ് ഫൊറാമെൻ ഒവേൽ ക്ലോഷർ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Manchester University NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Manchester Royal Infirmary Oxford Road Manchester",
-   "pay": null,
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-25",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "d22540114f44",
@@ -543,37 +480,7 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "a9dc91ee47ee",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00302",
-   "title": {
-    "en": "Domestic Assistant - Glan Clwyd Hospital",
-    "ml": "ഡൊമസ്റ്റിക് അസിസ്റ്റന്റ് - ഗ്ലാൻ ക്ലൂയിഡ് ഹോസ്പിറ്റൽ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Betsi Cadwaladr University Health Board",
-    "ml": null
-   },
-   "place": "Glan Clwyd Hospital Sarn Lane Bodelwyddan",
-   "pay": null,
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-27",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "36d8ef9badb9",
@@ -606,7 +513,7 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "3890d81700e5",
@@ -639,45 +546,12 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
-   "id": "a961bc74d942",
+   "id": "017f24883221",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9418-26-00081",
-   "title": {
-    "en": "Delivery Suite Coordinator",
-    "ml": "ഡെലിവറി സ്യൂട്ട് കോർഡിനേറ്റർ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Bedfordshire Hospitals NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Luton & Dunstable University Hospital Lewsey Road Luton",
-   "pay": {
-    "en": "£49,387 to £56,515 a year · Band 7",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-28",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "29bffeb325ca",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00301",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00320",
    "title": {
     "en": "Domestic Assistant - Glan Clwyd Hospital",
     "ml": "ഡൊമസ്റ്റിക് അസിസ്റ്റന്റ് - ഗ്ലാൻ ക്ലൂയിഡ് ഹോസ്പിറ്റൽ"
@@ -701,28 +575,28 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "63a4179f99aa",
-   "source": "jobbank",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50722105",
+   "id": "b07559fa3dea",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9345-26-00062",
    "title": {
-    "en": "Live-in caregiver - seniors",
-    "ml": "ലൈവ്-ഇൻ കെയർഗിവർ - സീനിയേഴ്സ്"
+    "en": "Healthcare Science Support Worker (Higher Level)",
+    "ml": "ഹെൽത്കെയർ സയൻസ് സപ്പോർട്ട് വർക്കർ (ഹയർ ലെവൽ)"
    },
    "country": {
-    "en": "Canada",
-    "ml": "കാനഡ"
+    "en": "United Kingdom",
+    "ml": "യുകെ"
    },
    "employer": {
-    "en": "Helen Fernando",
+    "en": "North Tees & Hartlepool NHS Foundation Trust",
     "ml": null
    },
-   "place": "Hamilton, ON",
+   "place": "University Hospital of North Tees Hardwick Road Stockton on Tees",
    "pay": {
-    "en": "$23.00 an hour (CAD)",
+    "en": "£25,760 to £27,476 a year · Band 3",
     "ml": null
    },
    "who": null,
@@ -731,12 +605,11 @@
    "fee": null,
    "vacancies": null,
    "closes": "2026-12-28",
-   "posted": "2026-11-13",
+   "posted": null,
    "kind": "care",
-   "flag": "lmia",
-   "abroad": true,
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "d410df4c99f8",
@@ -769,40 +642,7 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "37aee2089105",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9418-26-00080",
-   "title": {
-    "en": "Midwifery Led Birthing Unit Lead Midwife",
-    "ml": "മിഡ്വൈഫറി ലെഡ് ബർത്തിങ് യൂണിറ്റ് ലീഡ് മിഡ്വൈഫ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Bedfordshire Hospitals NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Luton and Dunstable University Hospital Lewsey Road Luton",
-   "pay": {
-    "en": "£49,387 to £56,515 a year · Band 7",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2026-12-28",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "17d88ed98775",
@@ -836,27 +676,27 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
-   "id": "0e5da7440cc3",
+   "id": "160417f890c3",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9349-26-00414",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9345-26-00063",
    "title": {
-    "en": "Operating Department Practitioner",
-    "ml": "ഓപ്പറേറ്റിംഗ് ഡിപ്പാർട്ട്മെന്റ് പ്രാക്ടീഷണർ"
+    "en": "Senior Biomedical Scientist, Cellular Pathology",
+    "ml": "സീനിയർ ബയോമെഡിക്കൽ സയന്റിസ്റ്റ്, സെല്ലുലാർ പത്തോളജി"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Manchester University NHS Foundation Trust",
+    "en": "North Tees & Hartlepool NHS Foundation Trust",
     "ml": null
    },
-   "place": "Manchester Royal Infirmary Oxford Road Manchester",
+   "place": "University Hospital of North Tees Stockton on Tees",
    "pay": {
-    "en": "£32,073 to £39,043 a year · Band 5",
+    "en": "£49,387 to £56,515 a year · Band 7",
     "ml": null
    },
    "who": null,
@@ -868,28 +708,28 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "b296713dc4e1",
+   "id": "d65e643ce59e",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9349-26-00415",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9164-26-00110",
    "title": {
-    "en": "Scrub Theatre Practitioner",
-    "ml": "സ്ക്രബ് തിയേറ്റർ പ്രാക്ടീഷണർ"
+    "en": "Specialist Physiotherapist: Paediatric MSK and Rheumatology rotation",
+    "ml": "സ്പെഷ്യലിസ്റ്റ് ഫിസിയോതെറാപ്പിസ്റ്റ്: പീഡിയാട്രിക് MSK ആന്റ് റ്യൂമറ്റോളജി റൊട്ടേഷൻ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Manchester University NHS Foundation Trust",
+    "en": "Nottingham University Hospitals NHS Trusts",
     "ml": null
    },
-   "place": "Manchester Royal Infirmary Main Theatres Manchester",
+   "place": "QMC Derby Road Nottingham",
    "pay": {
-    "en": "£32,073 to £39,043 a year · Band 5",
+    "en": "£39,959 to £48,117 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -901,30 +741,27 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "6a5e189b0aba",
+   "id": "30baff6ce393",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9349-26-00417",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9309-26-00117",
    "title": {
-    "en": "Theatre Recovery Practitioner",
-    "ml": "തിയേറ്റർ റിക്കവറി പ്രാക്ടീഷണർ"
+    "en": "Theatre Housekeeper",
+    "ml": "തിയേറ്റർ ഹൗസ്കീപ്പർ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Manchester University NHS Foundation Trust",
+    "en": "University College London Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Manchester Royal Infirmary Oxford road Manchester",
-   "pay": {
-    "en": "£32,073 to £39,043 a year · Band 5",
-    "ml": null
-   },
+   "place": "University College London Hospitals 235 Euston Road London",
+   "pay": null,
    "who": null,
    "how": null,
    "free": null,
@@ -934,8 +771,8 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "9ab929de5137",
@@ -968,7 +805,7 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "0bd73731f3c5",
@@ -1002,7 +839,7 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "820c36552d6a",
@@ -1035,7 +872,40 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "f99aaf861423",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00202",
+   "title": {
+    "en": "Associate Practitioner - Immunology",
+    "ml": "അസോസിയേറ്റ് പ്രാക്ടീഷണർ - ഇമ്മ്യൂണോളജി"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Liverpool Clinical Laboratories Liverpool",
+   "pay": {
+    "en": "£28,392 to £31,157 a year · Band 4",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-30",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "00cbbccf7ad1",
@@ -1068,27 +938,27 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
-   "id": "de47c287c4ee",
+   "id": "7bcdb6dbe4f4",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9381-26-00059",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00203",
    "title": {
-    "en": "Midwife Band 5/6",
-    "ml": "മിഡ്വൈഫ് Band 5/6"
+    "en": "Medical Laboratory Assistant - Histopathology",
+    "ml": "മെഡിക്കൽ ലബോറട്ടറി അസിസ്റ്റന്റ് - ഹിസ്റ്റോപത്തോളജി"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Sandwell and West Birmingham NHS Trust",
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "SWB NHS Trust MMUH Birmingham",
+   "place": "Liverpool Clinical Laboratories Liverpool",
    "pay": {
-    "en": "£32,073 to £48,117 a year · Band 5",
+    "en": "£25,760 to £27,476 a year · Band 3",
     "ml": null
    },
    "who": null,
@@ -1100,8 +970,8 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "ead0af8014e2",
@@ -1134,7 +1004,7 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "5507bb5d7730",
@@ -1168,27 +1038,27 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
-   "id": "c6701f6b2dbc",
+   "id": "a6a0ff2e51a2",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/K0005-26-00017",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00204",
    "title": {
-    "en": "Advanced Critical Care Practitioner",
-    "ml": "അഡ്വാൻസ്ഡ് ക്രിട്ടിക്കൽ കെയർ പ്രാക്ടീഷണർ"
+    "en": "Clinical Nurse Specialist - Colorectal",
+    "ml": "ക്ലിനിക്കൽ നഴ്സ് സ്പെഷ്യലിസ്റ്റ് - കൊളോറെക്ടൽ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "States of Guernsey",
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Princess Elizabeth Hospital Le Vauquiedor ST. MARTIN GY4 6UU Guernsey",
+   "place": "Aintree Hospital Longmoor Lane, Liverpool",
    "pay": {
-    "en": "£73,340 to £87,888 a year · Band 8a",
+    "en": "£39,959 to £48,117 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -1200,8 +1070,98 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "fc7397eb4f14",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00210",
+   "title": {
+    "en": "Domestic Assistant (Part time, various shifts)",
+    "ml": "ഡൊമസ്റ്റിക് അസിസ്റ്റന്റ് (പാർട്ട് ടൈം, വിവിധ ഷിഫ്റ്റുകൾ)"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Aintree University Hospital Lower Lane Liverpool",
+   "pay": null,
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-31",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "7fa0979d7320",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00205",
+   "title": {
+    "en": "Domestic Assistant (Part time, various shifts)",
+    "ml": "ഡൊമസ്റ്റിക് അസിസ്റ്റന്റ് (പാർട്ട് ടൈം, വിവിധ ഷിഫ്റ്റുകൾ)"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Aintree University Hospital Lower Lane Liverpool",
+   "pay": null,
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-31",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "b0fcf3b2eb03",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00209",
+   "title": {
+    "en": "Healthcare Assistant -  Gastroenterology 4D",
+    "ml": "ഹെൽത്കെയർ അസിസ്റ്റന്റ് - ഗ്യാസ്ട്രോഎന്ററോളജി 4D"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Royal Liverpool University Hospital Mount Vernon Street Liverpool",
+   "pay": null,
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-31",
+   "posted": null,
+   "kind": "care",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "8b70ba8c4949",
@@ -1235,27 +1195,27 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
-   "id": "adcde953a754",
+   "id": "cb8c94aafb47",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9384-26-00101",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00206",
    "title": {
-    "en": "Junior Sister",
-    "ml": "ജൂനിയർ സിസ്റ്റർ"
+    "en": "Medical Secretary - Respiratory Medicine",
+    "ml": "മെഡിക്കൽ സെക്രട്ടറി - റെസ്പിറേറ്ററി മെഡിസിൻ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Royal Surrey NHS Foundation Trust",
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Milford Hospital Godalming",
+   "place": "Royal Liverpool University Hospital Mount Vernon Street Liverpool",
    "pay": {
-    "en": "£41,957 to £50,387 a year · Band 6",
+    "en": "£28,392 to £31,157 a year · Band 4",
     "ml": null
    },
    "who": null,
@@ -1267,8 +1227,41 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "56a0cf5dc67f",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00211",
+   "title": {
+    "en": "Radiographer",
+    "ml": "റേഡിയോഗ്രാഫർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Aintree University Hospital Lower Lane Liverpool",
+   "pay": {
+    "en": "£32,073 to £39,043 a year · Band 5",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2026-12-31",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "6230f4d2319b",
@@ -1302,7 +1295,7 @@
    "flag": "lmia",
    "abroad": true,
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "fe772fb445e7",
@@ -1335,40 +1328,7 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "785e602d4e57",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9321-26-00240",
-   "title": {
-    "en": "CENTRALISED ADVERT - Band 5 Cath Lab Staff Nurse",
-    "ml": "സെൻട്രലൈസ്ഡ് പരസ്യം - Band 5 Cath Lab സ്റ്റാഫ് നഴ്സ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Oxford University Hospitals NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "John Radcliffe Hospital Headley Way Oxford",
-   "pay": {
-    "en": "£31,049 to £37,796 a year · Band 5",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-01",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "613bf4a3f36b",
@@ -1401,27 +1361,27 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
-   "id": "07e594be9bac",
+   "id": "2c5920f02c01",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9363-26-00164",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00215",
    "title": {
-    "en": "Junior Clinical Fellow in Forensic Psychiatry",
-    "ml": "ജൂനിയർ ക്ലിനിക്കൽ ഫെല്ലോ ഇൻ ഫോറൻസിക് സൈക്യാട്രി"
+    "en": "Domestic Supervisor - Part Time",
+    "ml": "ഡൊമസ്റ്റിക് സൂപ്പർവൈസർ - പാർട്ട് ടൈം"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "East London NHS Foundation Trust",
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Wolfson House 311-315 Green Lanes London",
+   "place": "Broadgreen Hospital Thomas Drive Liverpool",
    "pay": {
-    "en": "£49,909 to £61,825 a year",
+    "en": "£25,760 to £27,476 a year · Band 3",
     "ml": null
    },
    "who": null,
@@ -1433,28 +1393,28 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "183b17bcc93c",
+   "id": "f0220d20d19e",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9387-26-00372",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00217",
    "title": {
-    "en": "Senior Medical Secretary",
-    "ml": "സീനിയർ മെഡിക്കൽ സെക്രട്ടറി"
+    "en": "Senior Pharmacy Technician - Medicines Safety",
+    "ml": "സീനിയർ ഫാർമസി ടെക്നീഷ്യൻ - മെഡിസിൻസ് സേഫ്റ്റി"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Bristol NHS Foundation Trust",
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Bristol Dental Hospital Lower Maudlin Street Bristol",
+   "place": "Aintree or Royal Liverpool",
    "pay": {
-    "en": "£28,392 to £31,157 a year · Band 4",
+    "en": "£39,959 to £48,117 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -1466,28 +1426,28 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "aaee5c1a17c1",
+   "id": "3a4e7d8b8b06",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9363-26-00157",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00218",
    "title": {
-    "en": "Specialty Doctor - Community Recovery Team",
-    "ml": "സ്പെഷ്യാലിറ്റി ഡോക്ടർ - കമ്മ്യൂണിറ്റി റിക്കവറി ടീം"
+    "en": "Maintenance Assistant",
+    "ml": "മെയിന്റനൻസ് അസിസ്റ്റന്റ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "East London NHS Foundation Trust",
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Community Recovery Teams Newham East Ham Memorial Hospital London",
+   "place": "Royal Liverpool University Hospital Mount Vernon Street Liverpool",
    "pay": {
-    "en": "£63,696 to £102,689 a year",
+    "en": "£25,760 to £27,476 a year · Band 3",
     "ml": null
    },
    "who": null,
@@ -1495,45 +1455,12 @@
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2027-01-01",
+   "closes": "2027-01-02",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "834eb01a6a8f",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9321-26-00238",
-   "title": {
-    "en": "Upper Limb Specialist Physiotherapist",
-    "ml": "അപ്പർ ലിംബ് സ്പെഷ്യലിസ്റ്റ് ഫിസിയോതെറാപ്പിസ്റ്റ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Oxford University Hospitals NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Nuffield Orthopaedic Centre Windmill Road Oxford",
-   "pay": {
-    "en": "£49,387 to £56,515 a year · Band 7",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-01",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "d7a50c3443d0",
@@ -1563,27 +1490,27 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
-   "id": "863c6ba99b99",
+   "id": "7bf5616e13a3",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9342-26-00116",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9334-26-00118",
    "title": {
-    "en": "Band 6 Specialist Intensive Practitioner - Devizes",
-    "ml": "Band 6 സ്പെഷ്യലിസ്റ്റ് ഇന്റൻസീവ് പ്രാക്ടീഷണർ - ഡിവിസസ്"
+    "en": "Asset, Quality and Contracts Officer",
+    "ml": "അസറ്റ്, ക്വാളിറ്റി ആന്റ് കോൺട്രാക്ട്സ് ഓഫീസർ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Avon & Wiltshire Mental Health Partnership NHS Trust",
+    "en": "South London and Maudsley NHS Foundation Trust",
     "ml": null
    },
-   "place": "Green Lane Hospital Marshall Road Devizes",
+   "place": "St Paul's House Edison Road Bromley",
    "pay": {
-    "en": "£39,959 to £48,117 a year · Band 6",
+    "en": "£45,953 to £54,254 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -1595,41 +1522,8 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "e8e9df100118",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9342-26-00115",
-   "title": {
-    "en": "Band 6 Specialist Liaison Practitioner - Weston-super-Mare",
-    "ml": "Band 6 സ്പെഷ്യലിസ്റ്റ് ലെയ്സൺ പ്രാക്ടീഷണർ - വെസ്റ്റൺ-സൂപ്പർ-മേയർ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Avon & Wiltshire Mental Health Partnership NHS Trust",
-    "ml": null
-   },
-   "place": "Long Fox Unit Grange Road Weston-super-Mare",
-   "pay": {
-    "en": "£39,959 to £48,117 a year · Band 6",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-03",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "1055a3ffafae",
@@ -1662,27 +1556,27 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
-   "id": "7eae38b3313d",
+   "id": "73b3ad91be04",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C8192-26-00076",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9334-26-00116",
    "title": {
-    "en": "CT/MRI Radiographer",
-    "ml": "CT/MRI റേഡിയോഗ്രാഫർ"
+    "en": "Business Manager / Executive Assistant",
+    "ml": "ബിസിനസ് മാനേജർ / എക്സിക്യൂട്ടീവ് അസിസ്റ്റന്റ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Portsmouth Hospitals University NHS Trust",
+    "en": "South London and Maudsley NHS Foundation Trust",
     "ml": null
    },
-   "place": "Queen Alexandra Hospital Southwick Hill Road Cosham",
+   "place": "Maudsley Hospital Maudsley Hospital, Denmark Hill, Camberwell, SE5 8AZ Camberwell",
    "pay": {
-    "en": "£39,959 - £48,117 · Band 6",
+    "en": "£47,951 to £56,863 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -1694,16 +1588,181 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "0ebb5d4cc660",
+   "id": "a723d3a73ad5",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9290-26-00120",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9334-26-00119",
    "title": {
-    "en": "Endoscopy Staff Nurse",
-    "ml": "എൻഡോസ്കോപ്പി സ്റ്റാഫ് നഴ്സ്"
+    "en": "CAMHS Assessment Clinic Administrator",
+    "ml": "CAMHS അസസ്മെന്റ് ക്ലിനിക്ക് അഡ്മിനിസ്ട്രേറ്റർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "South London and Maudsley NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "William Geoffrey House 35 Black Prince Road London",
+   "pay": {
+    "en": "£34,186 to £37,389 a year · Band 4",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "36bad37ed64e",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9334-26-00120",
+   "title": {
+    "en": "CAMHS Senior Administrator",
+    "ml": "CAMHS സീനിയർ അഡ്മിനിസ്ട്രേറ്റർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "South London and Maudsley NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Kaleidoscope 32 Rushey Green London",
+   "pay": {
+    "en": "£34,186 to £37,389 a year · Band 4",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "c44d20265f0d",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9246-26-00099",
+   "title": {
+    "en": "Clinical Psychologist",
+    "ml": "ക്ലിനിക്കൽ സൈക്കോളജിസ്റ്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Norfolk & Suffolk Foundation NHS Trust",
+    "ml": null
+   },
+   "place": "Mary Chapman House Hotblack Rd Norwich",
+   "pay": {
+    "en": "£49,387 to £64,750 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dc9418e2e3c9",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9334-26-00117",
+   "title": {
+    "en": "Deputy Head of Digital Assurance",
+    "ml": "ഡെപ്യൂട്ടി ഹെഡ് ഓഫ് ഡിജിറ്റൽ അഷ്വറൻസ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "South London and Maudsley NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "IOPPN (Denmark Hill)/St Pauls (Bromley) South London and Maudsley nhs trust London",
+   "pay": {
+    "en": "£66,274 to £73,496 a year · Band 8a",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "b05e8c42e93b",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9246-26-00098",
+   "title": {
+    "en": "Mental Health Practitioner",
+    "ml": "മെന്റൽ ഹെൽത്ത് പ്രാക്ടീഷണർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Norfolk & Suffolk Foundation NHS Trust",
+    "ml": null
+   },
+   "place": null,
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 6",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "4e3098009afa",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9290-26-00127",
+   "title": {
+    "en": "Nursing Associate  -  Integrated Sexual Health and HIV",
+    "ml": "നഴ്സിങ് അസോസിയേറ്റ് - ഇന്റഗ്രേറ്റഡ് സെക്ഷ്വൽ ഹെൽത്ത് ആന്റ് എച്ച്ഐവി"
    },
    "country": {
     "en": "United Kingdom",
@@ -1713,9 +1772,9 @@
     "en": "Imperial College Healthcare NHS Trust",
     "ml": null
    },
-   "place": "Charing Cross Hospital London",
+   "place": "St Mary's Hospital London",
    "pay": {
-    "en": "£38,488 to £46,852 a year · Band 5",
+    "en": "£34,186 to £37,389 a year · Band 4",
     "ml": null
    },
    "who": null,
@@ -1727,89 +1786,26 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "2497be7a79d3",
+   "id": "f57f2743d46f",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9448-26-00043",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9184-26-00157",
    "title": {
-    "en": "Highly Specialist Speech & Language Therapist - BEDFORD",
-    "ml": "ഹൈലി സ്പെഷ്യലിസ്റ്റ് സ്പീച്ച് & ലാംഗ്വേജ് തെറാപ്പിസ്റ്റ് - ബെഡ്ഫോർഡ്"
+    "en": "Registered Mental Health Nurse - Rowan Ward 1",
+    "ml": "രജിസ്റ്റേർഡ് മെന്റൽ ഹെൽത്ത് നഴ്സ് - റൊവാൻ വാർഡ് 1"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "East of England Community Health and Care NHS Trust (Cambridge)",
+    "en": "Somerset NHS Foundation Trust",
     "ml": null
    },
-   "place": "Child Development Centre Hill Rise Kempston Bedford",
-   "pay": null,
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-03",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "02fc89bfa8cf",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00300",
-   "title": {
-    "en": "Lung Cancer Specialist Nurse",
-    "ml": "ലങ് കാൻസർ സ്പെഷ്യലിസ്റ്റ് നഴ്സ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Betsi Cadwaladr University Health Board",
-    "ml": null
-   },
-   "place": "Ysbyty Gwynedd Penrhos Road Bangor",
-   "pay": {
-    "en": "£40,559 to £48,841 a year · Band 6",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-03",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "7a1e14b837d7",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9418-26-00090",
-   "title": {
-    "en": "Newly Qualified Midwife",
-    "ml": "ന്യൂലി ക്വാളിഫൈഡ് മിഡ്‌വൈഫ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Bedfordshire Hospitals NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Luton & Dunstable Hospital Lewsey Road Luton",
+   "place": "Rowan Ward 56 Preston Road Yeovil Somerset",
    "pay": {
     "en": "£32,073 to £39,043 a year · Band 5",
     "ml": null
@@ -1823,8 +1819,41 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "2f228b13deb2",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9184-26-00156",
+   "title": {
+    "en": "Registered Mental Health Nurse - Rowan Ward 1",
+    "ml": "രജിസ്റ്റേർഡ് മെന്റൽ ഹെൽത്ത് നഴ്സ് - റൊവാൻ വാർഡ് 1"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Somerset NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Rowan Ward 56 Preston Road Yeovil Somerset",
+   "pay": {
+    "en": "£32,073 to £39,043 a year · Band 5",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-03",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "47d89b52200e",
@@ -1857,7 +1886,7 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "f5e55fdac114",
@@ -1890,27 +1919,27 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
-   "id": "1522cc3c1784",
+   "id": "96f487b615d1",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9384-26-00104",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9213-26-00103",
    "title": {
-    "en": "Senior Biomedical Scientist",
-    "ml": "സീനിയർ ബയോമെഡിക്കൽ സയന്റിസ്റ്റ്"
+    "en": "Senior ACC Clinical Coding Analyst ACC",
+    "ml": "സീനിയർ ACC ക്ലിനിക്കൽ കോഡിങ് അനലിസ്റ്റ് ACC"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Royal Surrey NHS Foundation Trust",
+    "en": "King's College Hospital NHS Foundation Trust",
     "ml": null
    },
-   "place": "Royal Surrey NHS Foundation Trust Guildford",
+   "place": "Orpington Hospital Sevenoaks Road Orpington, Kent",
    "pay": {
-    "en": "£51,657 to £58,785 a year · Band 7",
+    "en": "£45,953 to £54,254 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -1922,8 +1951,8 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "c0a5cf196832",
@@ -1956,27 +1985,27 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
-   "id": "4f83ff955258",
+   "id": "3b23eed87f6c",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9427-26-00040",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9203-26-00059",
    "title": {
-    "en": "Lead Pharmacist - SACT Clinical Trials",
-    "ml": "ലീഡ് ഫാർമസിസ്റ്റ് - SACT ക്ലിനിക്കൽ ട്രയൽസ്"
+    "en": "Speech and Language Therapist",
+    "ml": "സ്പീച്ച് ആൻഡ് ലാംഗ്വേജ് തെറാപ്പിസ്റ്റ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Royal United Hospitals Bath NHS Foundation Trust",
+    "en": "South Warwickshire University NHS Foundation Trust",
     "ml": null
    },
-   "place": "Royal United Hospitals Bath Combe Park Bath",
+   "place": "George Eliot Hospital College St Nuneaton",
    "pay": {
-    "en": "£57,528 to £64,750 a year · Band 8a",
+    "en": "£39,959 to £48,117 a year · Band 7",
     "ml": null
    },
    "who": null,
@@ -1984,32 +2013,32 @@
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2027-01-04",
+   "closes": "2027-01-03",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "29344d4b19a3",
+   "id": "6243c3dae4af",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9321-26-00236",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9334-26-00115",
    "title": {
-    "en": "Trial Administrator- Haematology Trials Unit",
-    "ml": "ട്രയൽ അഡ്മിനിസ്ട്രേറ്റർ - ഹെമറ്റോളജി ട്രയൽസ് യൂണിറ്റ്"
+    "en": "Therapeutic Senior Security Support Assistant - Band 4",
+    "ml": "തെറാപ്യൂട്ടിക് സീനിയർ സെക്യൂരിറ്റി സപ്പോർട്ട് അസിസ്റ്റന്റ് - Band 4"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Oxford University Hospitals NHS Foundation Trust",
+    "en": "South London and Maudsley NHS Foundation Trust",
     "ml": null
    },
-   "place": "Churchill Hospital Old Road , Headington, Oxford",
+   "place": "River House Reception - Bethlem Royal Hospital Monks Orchard Road, Beckenham London",
    "pay": {
-    "en": "£28,392 to £39,043 a year · Band 4",
+    "en": "£33,262 to £36,027 a year · Band 4",
     "ml": null
    },
    "who": null,
@@ -2017,31 +2046,493 @@
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2027-01-04",
+   "closes": "2027-01-03",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "1b6c61e3c7a4",
+   "id": "983864070f45",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9205-26-00165",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9213-26-00113",
    "title": {
-    "en": "Advanced Training Fellow Cardiology",
-    "ml": "അഡ്വാൻസ്ഡ് ട്രെയിനിംഗ് ഫെല്ലോ കാർഡിയോളജി"
+    "en": "Clinical Fellow - EPU",
+    "ml": "ക്ലിനിക്കൽ ഫെല്ലോ - EPU"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "University Hospital of North Midlands NHS Trust",
+    "en": "King's College Hospital NHS Foundation Trust",
     "ml": null
    },
-   "place": "University Hospitals of North Midlands NHS Trust UHNM Newcastle-under-Lyme",
+   "place": "King's College Hospital NHS Foundation Trust Denmark hill Camberwell",
    "pay": null,
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "729de926c9ab",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9309-26-00120",
+   "title": {
+    "en": "Clinical Scientist / GI Physiologist",
+    "ml": "ക്ലിനിക്കൽ സയന്റിസ്റ്റ് / ജിഐ ഫിസിയോളജിസ്റ്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "University College London Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "University College London Hospitals 235 Euston Road London",
+   "pay": {
+    "en": "£58,133 to £65,261 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "baf68fd77cd2",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9434-26-00104",
+   "title": {
+    "en": "Community Midwives Team Leader",
+    "ml": "കമ്മ്യൂണിറ്റി മിഡ്വൈവ്സ് ടീം ലീഡർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Buckinghamshire Healthcare NHS Trust",
+    "ml": null
+   },
+   "place": "Aylesbury Claydon Wing Maternity, Stoke mandeville Hospital Aylesbury",
+   "pay": {
+    "en": "£49,387 to £56,515 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "82582650de2a",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00225",
+   "title": {
+    "en": "Complex Polyp Clinical Nurse Specialist",
+    "ml": "കോംപ്ലക്സ് പോളിപ് ക്ലിനിക്കൽ നഴ്സ് സ്പെഷ്യലിസ്റ്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Aintree Liverpool",
+   "pay": {
+    "en": "£49,387 to £56,515 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "c367898f3fbf",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00221",
+   "title": {
+    "en": "Consultant Geriatrician",
+    "ml": "കൺസൾട്ടന്റ് ജെറിയാട്രീഷ്യൻ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Aintree University Hospital Lower Lane Liverpool",
+   "pay": {
+    "en": "£113,565 to £150,569 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "65b78baf7134",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00223",
+   "title": {
+    "en": "Hepatology Clinical Nurse Specialist",
+    "ml": "ഹെപ്പറ്റോളജി ക്ലിനിക്കൽ നഴ്സ് സ്പെഷ്യലിസ്റ്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Aintree Liverpool",
+   "pay": {
+    "en": "£49,387 to £56,515 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "0174bf88ecdb",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9213-26-00108",
+   "title": {
+    "en": "Junior Clinical Fellow in Paediatric medicine and  Neurosciences",
+    "ml": "ജൂനിയർ ക്ലിനിക്കൽ ഫെല്ലോ ഇൻ പീഡിയാട്രിക് മെഡിസിൻ ആന്റ് ന്യൂറോസയൻസസ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "King's College Hospital NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Denmark Hill Denmark Hill London",
+   "pay": {
+    "en": "£47,610 to £55,355 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "7482c3e9f023",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9289-PC-347",
+   "title": {
+    "en": "Locum Paediatric Consultant Anaesthetist CW",
+    "ml": "ലോകം പീഡിയാട്രിക് കൺസൾട്ടന്റ് അനസ്തെറ്റിസ്റ്റ് CW"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Chelsea and Westminster Hospital NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Chelsea site Twickenham Road London",
+   "pay": {
+    "en": "£105,504 to £139,882 a year",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "ae77d005960a",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9309-26-00119",
+   "title": {
+    "en": "Radiotherapy Physics Dosimetrist",
+    "ml": "റേഡിയോതെറാപ്പി ഫിസിക്സ് ഡോസിമെട്രിസ്റ്റ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "University College London Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "University College London Hospitals 250 Euston Road London",
+   "pay": {
+    "en": "£58,133 to £65,261 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "37e34b08846d",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9277-26-00140",
+   "title": {
+    "en": "Regional Medicine Management Operations Manager",
+    "ml": "റീജിയണൽ മെഡിസിൻ മാനേജ്മെന്റ് ഓപ്പറേഷൻസ് മാനേജർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Oxleas NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "HMP Bristol Bristol",
+   "pay": {
+    "en": "£49,387 to £56,515 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "4f8eb37a3449",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00224",
+   "title": {
+    "en": "Registered Nurse - Head and Neck Ward 28",
+    "ml": "രജിസ്റ്റേർഡ് നഴ്സ് - ഹെഡ് ആന്റ് നെക്ക് വാർഡ് 28"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Aintree University Hospital Lower Lane Liverpool",
+   "pay": {
+    "en": "£32,073 to £39,043 a year · Band 5",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "bd1eff7d4e1a",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/H9050-26-00321",
+   "title": {
+    "en": "Senior Business Analyst (Enterprise Architecture)",
+    "ml": "സീനിയർ ബിസിനസ് അനലിസ്റ്റ് (എന്റർപ്രൈസ് ആർക്കിടെക്ചർ)"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Betsi Cadwaladr University Health Board",
+    "ml": null
+   },
+   "place": "Bangor, Abergele, Wrexham Bangor, Abergele, Wrexham",
+   "pay": {
+    "en": "£50,129 to £57,365 a year · Band 7",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "8e4a62998c35",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9232-26-00036",
+   "title": {
+    "en": "Senior Mental Health Nurse",
+    "ml": "സീനിയർ മെന്റൽ ഹെൽത്ത് നഴ്സ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "North Staffordshire Combined Healthcare Trust",
+    "ml": null
+   },
+   "place": "Crisis Care Centre, Harplands Hospital Stoke-on-Trent",
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 6",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "0d7adc07fce4",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9287-26-00220",
+   "title": {
+    "en": "Staff Nurse - Infectious Diseases (Ward 8D)",
+    "ml": "സ്റ്റാഫ് നഴ്സ് - ഇൻഫെക്ഷ്യസ് ഡിസീസസ് (വാർഡ് 8D)"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Liverpool University Hospitals NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "RLH Mount Vernon Street Liverpool",
+   "pay": {
+    "en": "£32,073 to £39,043 a year · Band 5",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-04",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "72bfce26c06e",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9434-26-00102",
+   "title": {
+    "en": "Deputy Service Lead - CYP Public Health Nursing Services",
+    "ml": "ഡെപ്യൂട്ടി സർവീസ് ലീഡ് - CYP പബ്ലിക് ഹെൽത്ത് നഴ്സിങ് സർവീസസ്"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Buckinghamshire Healthcare NHS Trust",
+    "ml": null
+   },
+   "place": "Haleacre unit, Amersham Hospital Whielden Street Amersham",
+   "pay": {
+    "en": "£49,387 to £56,515 a year · Band 7",
+    "ml": null
+   },
    "who": null,
    "how": null,
    "free": null,
@@ -2051,58 +2542,28 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "a399ab5a669f",
+   "id": "a8a693f1ae5f",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9279-26-00055",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9434-26-00101",
    "title": {
-    "en": "Locally Employed Doctor in Anaesthetics/ICU (CT3+ equivalent)",
-    "ml": "അനസ്തെറ്റിക്സ്/ICU ലോക്കലി എംപ്ലോയ്ഡ് ഡോക്ടർ (CT3+ തുല്യം)"
+    "en": "Practice Development Nurse",
+    "ml": "പ്രാക്ടീസ് ഡെവലപ്മെന്റ് നഴ്സ്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "University Hospitals Sussex NHS Foundation Trust (279)",
+    "en": "Buckinghamshire Healthcare NHS Trust",
     "ml": null
    },
-   "place": "Worthing Hospital Lyndhurst Road Worthing",
-   "pay": null,
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-06",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "7d682e28f39d",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9427-26-00038",
-   "title": {
-    "en": "Clinical Safety Officer",
-    "ml": "ക്ലിനിക്കൽ സേഫ്റ്റി ഓഫീസർ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Royal United Hospitals Bath NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "GWH, RUH, SFT Commonhead Offices Swindon",
+   "place": "Haleacre unit, Amersham Hospital Whielden Street Amersham",
    "pay": {
-    "en": "£57,528 to £64,750 a year · Band 8a",
+    "en": "£49,387 to £56,515 a year · Band 7",
     "ml": null
    },
    "who": null,
@@ -2110,12 +2571,45 @@
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2027-01-08",
+   "closes": "2027-01-05",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "b9fa3ad095a9",
+   "source": "nhs",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9327-26-00093",
+   "title": {
+    "en": "Specialist Community Public Health Nurse - Health Visitor",
+    "ml": "സ്പെഷ്യലിസ്റ്റ് കമ്മ്യൂണിറ്റി പബ്ലിക് ഹെൽത്ത് നഴ്സ് - ഹെൽത്ത് വിസിറ്റർ"
+   },
+   "country": {
+    "en": "United Kingdom",
+    "ml": "യുകെ"
+   },
+   "employer": {
+    "en": "Gloucestershire Health and Care NHS Foundation Trust",
+    "ml": null
+   },
+   "place": "Rikenel Montpellier Gloucester",
+   "pay": {
+    "en": "£39,959 to £48,117 a year · Band 6",
+    "ml": null
+   },
+   "who": null,
+   "how": null,
+   "free": null,
+   "fee": null,
+   "vacancies": null,
+   "closes": "2027-01-05",
+   "posted": null,
+   "kind": "nurse",
+   "flag": "sponsor",
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "b7b250a1df87",
@@ -2148,40 +2642,7 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "dcb742186793",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/K9919-26-00041",
-   "title": {
-    "en": "Meningococcal Reference Unit Biomedical Scientist",
-    "ml": "മെനിഞ്ചോകോക്കൽ റഫറൻസ് യൂണിറ്റ് ബയോമെഡിക്കൽ സയന്റിസ്റ്റ്"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "UK Health Security Agency",
-    "ml": null
-   },
-   "place": "Manchester Manchester",
-   "pay": {
-    "en": "£39,959 to £48,117 a year · Band 6",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-08",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
    "id": "451a84e6fb9a",
@@ -2214,27 +2675,27 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   },
   {
-   "id": "97f0a5e0a1e3",
+   "id": "a306b6e6c24b",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9342-26-00114",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9323-26-00056",
    "title": {
-    "en": "Band 6 Mental Health Liaison Practitioner - Swindon",
-    "ml": "Band 6 മെന്റൽ ഹെൽത്ത് ലെയ്സൺ പ്രാക്ടീഷണർ - സ്വിൻഡൻ"
+    "en": "Highly Specialist Speech and Language Therapist (Acute/Critical Care)",
+    "ml": "ഹൈലി സ്പെഷ്യലിസ്റ്റ് സ്പീച്ച് ആന്റ് ലാംഗ്വേജ് തെറാപ്പിസ്റ്റ് (അക്യൂട്ട്/ക്രിട്ടിക്കൽ കെയർ)"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Avon & Wiltshire Mental Health Partnership NHS Trust",
+    "en": "Ashford & St. Peter's Hospitals NHS Foundation Trust",
     "ml": null
    },
-   "place": "Victoria Centre Downs Way Swindon",
+   "place": "St Peter's Hospital Guildford Road Chertsey",
    "pay": {
-    "en": "£39,959 to £48,117 a year · Band 6",
+    "en": "£51,657 to £58,785 a year · Band 2",
     "ml": null
    },
    "who": null,
@@ -2246,61 +2707,28 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "cb0cd7b96425",
+   "id": "616a842ce54c",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9176-26-00115",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9365-26-00092",
    "title": {
-    "en": "Locum Consultant General Surgeon",
-    "ml": "ലൊക്കം കൺസൾട്ടന്റ് ജനറൽ സർജൻ"
+    "en": "Locum Consultant Stroke and Neurology",
+    "ml": "ലോകം കൺസൾട്ടന്റ് സ്ട്രോക്ക് ആന്റ് ന്യൂറോളജി"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "North West Anglia NHS Foundation Trust",
+    "en": "Worcestershire Acute Hospitals NHS Trust",
     "ml": null
    },
-   "place": "Hinchingbrooke Hospital Hinchingbrooke Park Huntingdon",
+   "place": "Worcestershire Royal Hospital Charles Hastings Way Worcester",
    "pay": {
     "en": "£113,565 to £150,569 a year",
-    "ml": null
-   },
-   "who": null,
-   "how": null,
-   "free": null,
-   "fee": null,
-   "vacancies": null,
-   "closes": "2027-01-10",
-   "posted": null,
-   "kind": "nurse",
-   "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
-  },
-  {
-   "id": "5ea13dd4030d",
-   "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9427-26-00039",
-   "title": {
-    "en": "Deputy Blood Sciences Laboratory Manager",
-    "ml": "ഡെപ്യൂട്ടി ബ്ലഡ് സയൻസസ് ലബോറട്ടറി മാനേജർ"
-   },
-   "country": {
-    "en": "United Kingdom",
-    "ml": "യുകെ"
-   },
-   "employer": {
-    "en": "Royal United Hospitals Bath NHS Foundation Trust",
-    "ml": null
-   },
-   "place": "Pathology Department (B38) Royal United Hospitals Bath NHS Foundation Trust Combe Park, Bath",
-   "pay": {
-    "en": "£66,582 to £77,368 a year · Band 8b",
     "ml": null
    },
    "who": null,
@@ -2312,26 +2740,26 @@
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "8b27b1f0de51",
+   "id": "41b98dbdb8d2",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9363-26-00158",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9407-26-00033",
    "title": {
-    "en": "Consultant Child and Adolescent Psychiatrist & CTL (EB1 Pathway)",
-    "ml": "കൺസൾട്ടന്റ് ചൈൽഡ് ആൻഡ് അഡോളസന്റ് സൈക്യാട്രിസ്റ്റ് & CTL (EB1 പാത്ത്‌വേ)"
+    "en": "Consultant in Elderly Care",
+    "ml": "കൺസൾട്ടന്റ് ഇൻ എൽഡർലി കെയർ"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "East London NHS Foundation Trust",
+    "en": "Walsall Healthcare NHS Trust",
     "ml": null
    },
-   "place": "Tower Hamlets CAMHS 18 Greatorex Street London",
+   "place": "Walsall Healthcare NHS Trust Moat Road Walsall",
    "pay": {
     "en": "£113,565 to £150,569 a year",
     "ml": null
@@ -2341,32 +2769,32 @@
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2027-01-15",
+   "closes": "2027-01-18",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
-   "id": "20d1af9210e6",
+   "id": "c5df85c4b19a",
    "source": "nhs",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9346-CYPS-163M2",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9163-0795-12-26",
    "title": {
-    "en": "Consultant Psychiatrist in CYPS - Northallerton",
-    "ml": "കൺസൾട്ടന്റ് സൈക്യാട്രിസ്റ്റ് ഇൻ CYPS - നോർത്തല്ലർട്ടൺ"
+    "en": "Consultant in Ear, Nose and Throat",
+    "ml": "കൺസൾട്ടന്റ് ഇൻ ഇയർ, നോസ് ആന്റ് ത്രോട്ട്"
    },
    "country": {
     "en": "United Kingdom",
     "ml": "യുകെ"
    },
    "employer": {
-    "en": "Tees Esk and Wear Valleys NHS Foundation Trust",
+    "en": "Barnsley Hospital NHS Foundation Trust",
     "ml": null
    },
-   "place": "North Moor House North Moor Road NORTHALLERTON North Yorkshire",
+   "place": "Pogmoor Road Barnsley South Yorkshire",
    "pay": {
-    "en": "£113,565 to £150,569 a year",
+    "en": "£113,565 to £150,568.99 a year · Band 6",
     "ml": null
    },
    "who": null,
@@ -2374,12 +2802,12 @@
    "free": null,
    "fee": null,
    "vacancies": null,
-   "closes": "2027-01-15",
+   "closes": "2027-01-21",
    "posted": null,
    "kind": "nurse",
    "flag": "sponsor",
-   "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "first_seen": "2026-12-21",
+   "checked": "2026-12-21"
   },
   {
    "id": "cc432bab4787",
@@ -2412,7 +2840,7 @@
    "kind": "nurse",
    "flag": "sponsor",
    "first_seen": "2026-12-18",
-   "checked": "2026-12-18"
+   "checked": "2026-12-21"
   }
  ],
  "seen": {},
@@ -2553,6 +2981,53 @@
   "Specialty Doctor - Community Recovery Team": "സ്പെഷ്യാലിറ്റി ഡോക്ടർ - കമ്മ്യൂണിറ്റി റിക്കവറി ടീം",
   "Theatre Recovery Practitioner": "തിയേറ്റർ റിക്കവറി പ്രാക്ടീഷണർ",
   "Trial Administrator- Haematology Trials Unit": "ട്രയൽ അഡ്മിനിസ്ട്രേറ്റർ - ഹെമറ്റോളജി ട്രയൽസ് യൂണിറ്റ്",
-  "Upper Limb Specialist Physiotherapist": "അപ്പർ ലിംബ് സ്പെഷ്യലിസ്റ്റ് ഫിസിയോതെറാപ്പിസ്റ്റ്"
+  "Upper Limb Specialist Physiotherapist": "അപ്പർ ലിംബ് സ്പെഷ്യലിസ്റ്റ് ഫിസിയോതെറാപ്പിസ്റ്റ്",
+  "Asset, Quality and Contracts Officer": "അസറ്റ്, ക്വാളിറ്റി ആന്റ് കോൺട്രാക്ട്സ് ഓഫീസർ",
+  "Associate Practitioner - Immunology": "അസോസിയേറ്റ് പ്രാക്ടീഷണർ - ഇമ്മ്യൂണോളജി",
+  "Business Manager / Executive Assistant": "ബിസിനസ് മാനേജർ / എക്സിക്യൂട്ടീവ് അസിസ്റ്റന്റ്",
+  "CAMHS Assessment Clinic Administrator": "CAMHS അസസ്മെന്റ് ക്ലിനിക്ക് അഡ്മിനിസ്ട്രേറ്റർ",
+  "CAMHS Senior Administrator": "CAMHS സീനിയർ അഡ്മിനിസ്ട്രേറ്റർ",
+  "Clinical Fellow - EPU": "ക്ലിനിക്കൽ ഫെല്ലോ - EPU",
+  "Clinical Nurse Specialist - Colorectal": "ക്ലിനിക്കൽ നഴ്സ് സ്പെഷ്യലിസ്റ്റ് - കൊളോറെക്ടൽ",
+  "Clinical Psychologist": "ക്ലിനിക്കൽ സൈക്കോളജിസ്റ്റ്",
+  "Clinical Scientist / GI Physiologist": "ക്ലിനിക്കൽ സയന്റിസ്റ്റ് / ജിഐ ഫിസിയോളജിസ്റ്റ്",
+  "Community Midwives Team Leader": "കമ്മ്യൂണിറ്റി മിഡ്വൈവ്സ് ടീം ലീഡർ",
+  "Complex Polyp Clinical Nurse Specialist": "കോംപ്ലക്സ് പോളിപ് ക്ലിനിക്കൽ നഴ്സ് സ്പെഷ്യലിസ്റ്റ്",
+  "Consultant Geriatrician": "കൺസൾട്ടന്റ് ജെറിയാട്രീഷ്യൻ",
+  "Consultant in Ear, Nose and Throat": "കൺസൾട്ടന്റ് ഇൻ ഇയർ, നോസ് ആന്റ് ത്രോട്ട്",
+  "Consultant in Elderly Care": "കൺസൾട്ടന്റ് ഇൻ എൽഡർലി കെയർ",
+  "Deputy Head of Digital Assurance": "ഡെപ്യൂട്ടി ഹെഡ് ഓഫ് ഡിജിറ്റൽ അഷ്വറൻസ്",
+  "Deputy Service Lead - CYP Public Health Nursing Services": "ഡെപ്യൂട്ടി സർവീസ് ലീഡ് - CYP പബ്ലിക് ഹെൽത്ത് നഴ്സിങ് സർവീസസ്",
+  "Domestic Assistant (Part time, various shifts)": "ഡൊമസ്റ്റിക് അസിസ്റ്റന്റ് (പാർട്ട് ടൈം, വിവിധ ഷിഫ്റ്റുകൾ)",
+  "Domestic Supervisor - Part Time": "ഡൊമസ്റ്റിക് സൂപ്പർവൈസർ - പാർട്ട് ടൈം",
+  "Frailty Support Worker": "ഫ്രെയിൽറ്റി സപ്പോർട്ട് വർക്കർ",
+  "Healthcare Assistant -  Gastroenterology 4D": "ഹെൽത്കെയർ അസിസ്റ്റന്റ് - ഗ്യാസ്ട്രോഎന്ററോളജി 4D",
+  "Healthcare Science Support Worker (Higher Level)": "ഹെൽത്കെയർ സയൻസ് സപ്പോർട്ട് വർക്കർ (ഹയർ ലെവൽ)",
+  "Hepatology Clinical Nurse Specialist": "ഹെപ്പറ്റോളജി ക്ലിനിക്കൽ നഴ്സ് സ്പെഷ്യലിസ്റ്റ്",
+  "Highly Specialist Speech and Language Therapist (Acute/Critical Care)": "ഹൈലി സ്പെഷ്യലിസ്റ്റ് സ്പീച്ച് ആന്റ് ലാംഗ്വേജ് തെറാപ്പിസ്റ്റ് (അക്യൂട്ട്/ക്രിട്ടിക്കൽ കെയർ)",
+  "Junior Clinical Fellow in Paediatric medicine and  Neurosciences": "ജൂനിയർ ക്ലിനിക്കൽ ഫെല്ലോ ഇൻ പീഡിയാട്രിക് മെഡിസിൻ ആന്റ് ന്യൂറോസയൻസസ്",
+  "Locum Consultant Stroke and Neurology": "ലോകം കൺസൾട്ടന്റ് സ്ട്രോക്ക് ആന്റ് ന്യൂറോളജി",
+  "Locum Paediatric Consultant Anaesthetist CW": "ലോകം പീഡിയാട്രിക് കൺസൾട്ടന്റ് അനസ്തെറ്റിസ്റ്റ് CW",
+  "Maintenance Assistant": "മെയിന്റനൻസ് അസിസ്റ്റന്റ്",
+  "Medical Laboratory Assistant - Histopathology": "മെഡിക്കൽ ലബോറട്ടറി അസിസ്റ്റന്റ് - ഹിസ്റ്റോപത്തോളജി",
+  "Medical Secretary - Respiratory Medicine": "മെഡിക്കൽ സെക്രട്ടറി - റെസ്പിറേറ്ററി മെഡിസിൻ",
+  "Mental Health Practitioner": "മെന്റൽ ഹെൽത്ത് പ്രാക്ടീഷണർ",
+  "Nursing Associate  -  Integrated Sexual Health and HIV": "നഴ്സിങ് അസോസിയേറ്റ് - ഇന്റഗ്രേറ്റഡ് സെക്ഷ്വൽ ഹെൽത്ത് ആന്റ് എച്ച്ഐവി",
+  "Practice Development Nurse": "പ്രാക്ടീസ് ഡെവലപ്മെന്റ് നഴ്സ്",
+  "Radiographer": "റേഡിയോഗ്രാഫർ",
+  "Radiotherapy Physics Dosimetrist": "റേഡിയോതെറാപ്പി ഫിസിക്സ് ഡോസിമെട്രിസ്റ്റ്",
+  "Regional Medicine Management Operations Manager": "റീജിയണൽ മെഡിസിൻ മാനേജ്മെന്റ് ഓപ്പറേഷൻസ് മാനേജർ",
+  "Registered Mental Health Nurse - Rowan Ward 1": "രജിസ്റ്റേർഡ് മെന്റൽ ഹെൽത്ത് നഴ്സ് - റൊവാൻ വാർഡ് 1",
+  "Registered Nurse - Head and Neck Ward 28": "രജിസ്റ്റേർഡ് നഴ്സ് - ഹെഡ് ആന്റ് നെക്ക് വാർഡ് 28",
+  "Senior ACC Clinical Coding Analyst ACC": "സീനിയർ ACC ക്ലിനിക്കൽ കോഡിങ് അനലിസ്റ്റ് ACC",
+  "Senior Biomedical Scientist, Cellular Pathology": "സീനിയർ ബയോമെഡിക്കൽ സയന്റിസ്റ്റ്, സെല്ലുലാർ പത്തോളജി",
+  "Senior Business Analyst (Enterprise Architecture)": "സീനിയർ ബിസിനസ് അനലിസ്റ്റ് (എന്റർപ്രൈസ് ആർക്കിടെക്ചർ)",
+  "Senior Mental Health Nurse": "സീനിയർ മെന്റൽ ഹെൽത്ത് നഴ്സ്",
+  "Senior Pharmacy Technician - Medicines Safety": "സീനിയർ ഫാർമസി ടെക്നീഷ്യൻ - മെഡിസിൻസ് സേഫ്റ്റി",
+  "Specialist Community Public Health Nurse - Health Visitor": "സ്പെഷ്യലിസ്റ്റ് കമ്മ്യൂണിറ്റി പബ്ലിക് ഹെൽത്ത് നഴ്സ് - ഹെൽത്ത് വിസിറ്റർ",
+  "Specialist Physiotherapist: Paediatric MSK and Rheumatology rotation": "സ്പെഷ്യലിസ്റ്റ് ഫിസിയോതെറാപ്പിസ്റ്റ്: പീഡിയാട്രിക് MSK ആന്റ് റ്യൂമറ്റോളജി റൊട്ടേഷൻ",
+  "Staff Nurse - Infectious Diseases (Ward 8D)": "സ്റ്റാഫ് നഴ്സ് - ഇൻഫെക്ഷ്യസ് ഡിസീസസ് (വാർഡ് 8D)",
+  "Theatre Housekeeper": "തിയേറ്റർ ഹൗസ്കീപ്പർ",
+  "Therapeutic Senior Security Support Assistant - Band 4": "തെറാപ്യൂട്ടിക് സീനിയർ സെക്യൂരിറ്റി സപ്പോർട്ട് അസിസ്റ്റന്റ് - Band 4"
  }
 }
