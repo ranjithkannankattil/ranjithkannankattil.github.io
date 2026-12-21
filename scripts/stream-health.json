@@ -292,7 +292,6 @@
     "latvian:radio-skonto-70-s-80-s-90-s": 1,
     "luganda:foundation-of-truth-radio": 123,
     "malay:myfriends-station": 81,
-    "malayalam:airdevikulam": 1,
     "malayalam:greenradio": 123,
     "malayalam:keralafm": 123,
     "malayalam:mazhavilfm": 123,
@@ -3159,11 +3158,6 @@
     "since": "2026-12-20"
   },
   "https://radio.wavespb.com/live/e82b2584f0277bda/e82b2584f0277bda.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-20"
-  },
-  "https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-20"
