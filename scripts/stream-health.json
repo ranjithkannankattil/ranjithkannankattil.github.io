@@ -309,7 +309,6 @@
     "malayalam:radiomallu": 123,
     "malayalam:radiomangalam": 123,
     "malayalam:radionellika": 123,
-    "malayalam:radioneythal": 1,
     "malayalam:radioutsav": 70,
     "malayalam:radiovatakara": 123,
     "malayalam:ragamradio": 123,
@@ -3328,11 +3327,6 @@
     "fails": 3,
     "last_reason": "HTTP 502 error page",
     "since": "2026-12-19"
-  },
-  "https://s2.myradiostream.com/5538/listen.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 401 error page",
-    "since": "2026-12-20"
   },
   "https://s6.citrus3.com:8396/stream": {
     "fails": 38,
