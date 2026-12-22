@@ -1,7 +1,7 @@
 {
 "http://admissions.cornell.edu/apply/international-students/tata-scholarship": {
-"changed": "2026-12-19",
-"checked": "2026-12-21",
+"changed": "2026-12-22",
+"checked": "2026-12-22",
 "lines": [
 "Cornell University will be closed December 24 through January 3, 2027; our team looks forward to assisting you when we return on January 4. Regular Decision applicants, be sure to review important information before the January 2 application deadline.",
 "You'll apply as a first-year applicant if you've never taken college courses, took dual or concurrent enrollment college courses while in high school, or have graduated from high school but earned fewer than 12 credits. Review the process outlined below and check out our FAQs for more information.",
@@ -15,7 +15,9 @@
 "Admission decisions for ED applicants will be available mid-December.",
 "Regular Decision (RD) is a non-binding decision plan, meaning you can apply to Cornell along with other universities. This application plan is a good fit for students who have a strong interest in Cornell but are considering multiple options.",
 "January 2 Application; application fee or fee waiver",
-"January 2 Aid application deadline for international students",
+"March 1, 2027",
+"Priority aid application date for domestic and international students.",
+"* Fall 2028 application deadlines will be updated in summer 2027.",
 "Admission decisions for RD applicants will be available in late March.",
 "Applying through QuestBridge?",
 "At Cornell, you'll apply directly to one of our colleges or schools; be sure to explore your options to choose your best fit. Once you've made your decision, review unique application requirements for that college or school by clicking the appropriate link below.",
@@ -52,7 +54,7 @@
 "misses": 0
 },
 "https://admissions.kaust.edu.sa/study/ms-phd-degree": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Our MS and Ph.D. programs span 17 subjects and are fully funded, allowing you to focus entirely on your studies. Due to high competition, strong academic performance is essential, and we encourage you to apply early.",
 "Application deadlines: Read more",
@@ -62,7 +64,7 @@
 "misses": 0
 },
 "https://ambnewdelhi.esteri.it/en/italia-e-india/diplomazia-culturale/studiare-in-italia/scholarships/scholarships-2026-2027/": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Scholarships 2026-2027 – Ambasciata d'Italia New Delhi",
 "Final Ranking | MAECI SCHOLARSHIP 2026-2027",
@@ -80,7 +82,7 @@
 "misses": 0
 },
 "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "pdf:529b996865ba18d6e8f9fa1fc389fefd84171861870efa24908eecdd1bc8980d"
 ],
@@ -92,14 +94,14 @@
 "The scholarship program aims to support and strengthen educational ties between Kazakhstan and other countries. In 2024, 11,293 applications were received from 83 countries, reflecting the growing interest in the program.",
 "In March 2024, JSC Center for International Programs became the operator of the program and successfully organized the entire process, including the development of an online platform for accepting applications and conducting competitive procedures."
 ],
-"misses": 9
+"misses": 10
 },
 "https://cdn.auckland.ac.nz/assets/Scholarships/regulations/university-of-auckland-india-high-achievers-scholarship.pdf": {
 "lines": [],
-"misses": 51
+"misses": 52
 },
 "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "by Alumni Team | Sep 15, 2020",
 "How to apply",
@@ -171,7 +173,7 @@
 "misses": 0
 },
 "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships-for-least-developed-countries-and-vulnerable-states/": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "by Alumni Team | Aug 2, 2022",
 "How to apply",
@@ -250,10 +252,10 @@
 },
 "https://darmasiswa.kemdikbud.go.id/": {
 "lines": [],
-"misses": 51
+"misses": 52
 },
 "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Apply for an Erasmus Mundus Joint Master. Students from all over the world are welcome. You will study at several universities in Europe and beyond. Full scholarships are available for the best students.",
 "Search and apply",
@@ -274,7 +276,7 @@
 "misses": 0
 },
 "https://future.utoronto.ca/scholarships-international-students": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "During the admissions review process, international applicants are automatically considered for most of our admission awards. These merit-based awards celebrate your achievements without requiring a separate application.",
 "Approximately 150 of the most highly qualified students applying to first year of direct-entry, undergraduate studies will be distinguished as President's Scholars of Excellence (PSEP). Outstanding domestic and international secondary school students are considered automatically for the President's Scholars of Excellence Program upon admission.",
@@ -286,7 +288,7 @@
 "misses": 0
 },
 "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "pdf:bec1aa41ed9fcd4f7d1c10e3e0481bd7b4be3cc565fd5af6857fabb2497176b4"
 ],
@@ -294,7 +296,7 @@
 },
 "https://inlaksfoundation.org/opportunities/scholarship/": {
 "changed": "2026-12-16",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "2026 Inlaks Scholars",
 "Applications Closed",
@@ -337,7 +339,7 @@
 "misses": 0
 },
 "https://knight-hennessy.stanford.edu/admission": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Application Deadlines",
 "The KHS application to join the 2027 cohort is now closed. The KHS application to join the 2028 cohort will open in June 2027.",
@@ -355,7 +357,7 @@
 "misses": 0
 },
 "https://mbzuai.ac.ae/study/undergraduate-program/": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Candidates for MBZUAI's undergraduate program must have successfully completed, or be in the final year of completing, a recognized secondary/high school qualification with a minimum overall average of 90% or equivalent, depending on the curriculum and competitiveness of the admissions cycle."
 ],
@@ -364,7 +366,7 @@
 },
 "https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme": {
 "changed": "2026-12-05",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "The Programme does not provide for a call for applications for fields of study offered by the HEIs supervised by other ministries.",
 "The gen. Anders Programme Calls for proposals 2026 Bachelor Studies Call for applications",
@@ -396,7 +398,7 @@
 },
 "https://nusgs.nus.edu.sg/scholarships/nus-research-scholarship": {
 "changed": "2026-11-16",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "2022 NUS Graduate Students Survey",
 "Eligibility Who can apply",
@@ -425,11 +427,10 @@
 },
 "https://overseas.tribal.gov.in/": {
 "changed": "2026-12-17",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Last Date Extended! Apply for National Overseas Scholarship (NOS) for ST Candidates 2026-27.",
 "New Deadline: 15th July 2026, 5:30 PM.",
-"Ministry invites online application for the National Overseas Scholarship Scheme (NOS) for ST candidates for the selection year 2026-27.",
 "The portal is open till 30-06-2026"
 ],
 "misses": 0,
@@ -437,25 +438,33 @@
 },
 "https://socialjustice.gov.in/schemes/28": {
 "lines": [],
-"misses": 51
+"misses": 52
 },
 "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "pdf:3e6c44716f3dfb0972f17e92e3d29cd16abf408ceab6ec139f98306b89d32649"
 ],
 "misses": 0
 },
 "https://study.unimelb.edu.au/connect-with-us/international/india": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
-"Eligibility is typically based on academic merit, with some awards also considering financial need or course-specific criteria."
+"Students from India may be eligible for a 20% tuition fee remission through the Melbourne International Scholarship.",
+"The Melbourne International Scholarship is available to eligible students applying for undergraduate and graduate coursework programs.",
+"Learn more about our international scholarships for students from India including full eligibility criteria.",
+"You may be eligible to apply to the University of Melbourne as a sponsored student through support from a Indian government agency, employer or other sponsoring organisation.",
+"If you've completed prior study at another institution, you may be eligible for credit (advanced standing) towards your degree.",
+"Eligibility is assessed during the application process.",
+"Deadlines vary by course and level of study.",
+"For undergraduate programs, see application dates.",
+"For graduate coursework, you'll find application deadlines on the 'How to apply' tab of each course page."
 ],
 "misses": 0,
 "via": "gemini"
 },
 "https://the.akdn/en/what-we-do/developing-human-capacity/education/international-scholarships": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Award recipients are selected through a global, annual, and competitive application process. The AKF ISP offers a limited number of new awards in each cycle. The 2026-2027 application cycle is now closed. The next cycle will open in early 2027.",
 "Eligibility Criteria",
@@ -471,7 +480,7 @@
 },
 "https://uct.ac.za/students/fees-funding-postgraduate-degree-funding/postgraduate-degree-funding-noticeboard": {
 "changed": "2026-12-21",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Applications & admissions FAQ",
 "Open Day 2026",
@@ -501,7 +510,7 @@
 "misses": 0
 },
 "https://vanier.gc.ca/en/eligibility-admissibilite.html": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Nomination process: eligibility - Vanier Canada Graduate Scholarships",
 "The Vanier Canada Graduate Scholarships is no longer accepting applications. Please refer to the Canada Graduate Research Scholarship - Doctoral program web page for information regarding the new Tri-agency doctoral scholarship program.",
@@ -561,16 +570,16 @@
 "Grades obtained in postgraduate studies will not be valid for the purpose of meeting this requirement.",
 "7. Health condition: The applicant must certify good physical and mental health through a medical certificate issued by a licensed general physician."
 ],
-"misses": 0,
+"misses": 1,
 "via": "gemini"
 },
 "https://www.campuschina.org/": {
 "lines": [],
-"misses": 51
+"misses": 52
 },
 "https://www.campusfrance.org/en/actu/call-for-france-excellence-eiffel-applications-2027": {
 "changed": "2026-12-16",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Call for France Excellence Eiffel applications 2027 | Campus France",
 "Call for France Excellence Eiffel applications 2027",
@@ -586,9 +595,10 @@
 "misses": 0
 },
 "https://www.chevening.org/scholarship/india/": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Applications for 2027-2028 Chevening Scholarships are now closed.",
+"Keep an eye on our channels to be the first to know when applications open again",
 "To meet our eligibility criteria"
 ],
 "misses": 0,
@@ -600,11 +610,11 @@
 "Any eligible individual can apply for these.",
 "2 years of work experience is mandatory"
 ],
-"misses": 24,
+"misses": 25,
 "via": "gemini"
 },
 "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "This page lists countries that are eligible for Australia Awards Scholarships, and country-specific eligibility criteria."
 ],
@@ -612,7 +622,7 @@
 "via": "gemini"
 },
 "https://www.felixscholarship.org/": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Who is eligible?",
 "Ready to apply?",
@@ -623,7 +633,7 @@
 },
 "https://www.gatescambridge.org/apply/timeline/": {
 "changed": "2026-11-19",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Cambridge University Scholarship Deadlines | Gates Cambridge",
 "How to apply",
@@ -659,10 +669,10 @@
 "lines": [
 "Publicado em 11/09/2023 11:09 Modificado em 25/10/2026 10:35 Compartilhe :"
 ],
-"misses": 0
+"misses": 1
 },
 "https://www.gov.il/en/service/scholarships_application_for_academic_studies_in_israel": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "MFA Scholarships for international students academic year 2027-2028 | Ministry of Foreign Affairs",
 "MFA Scholarships for international students academic year 2027-2028",
@@ -695,7 +705,7 @@
 "misses": 0
 },
 "https://www.hisf.or.jp/en/scholarship/foreigner/": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "This scholarship is open to foreign students who study or plan to study in a Japanese graduate school for a doctoral or master’s degree. Applications can be submitted from abroad if applicants are accepted to a Japanese graduate school. All nationalities and research fields are welcome. Applicants may directly apply to the foundation without pre-selection by the university.",
 "Application Period September 1 – October 31 (2026)",
@@ -721,10 +731,10 @@
 },
 "https://www.in.emb-japan.go.jp/education/Research_Student.html": {
 "changed": "2026-12-13",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Type Research Students Level Graduate school level",
-"(Master's Course/Ph.D. Course) Age Under 35 years old (Applicants, in principle, must have been born on or after April 2, 1992)",
+"(Master's Course/Ph.D. Course) Age Under 35 years old (Applicants, in principle, must have been born on or after April 2, 1992) Fields of study (A)Humanities",
 "Qualifications and Conditions In addition to the Qualifications and Eligibility Criteria listed in the Guidelines, the following would apply:",
 "1.For Master's course / Doctoral course (first phase)",
 "Bachelor's Degree in the relevant field with minimum 70% marks. The candidates should obtain their mark sheet and degree on or before September 30, 2027 for the October 2027 batch.",
@@ -740,7 +750,7 @@
 },
 "https://www.in.emb-japan.go.jp/education/undergraduate_student.html": {
 "changed": "2026-12-21",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Age Applicants, in principle, must have been born on or after April 2, 2002.",
 "Qualifications and conditions In addition to the qualifications and conditions listed in the Guidelines, the following conditions must be fulfilled:",
@@ -752,8 +762,8 @@
 "via": "gemini"
 },
 "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students": {
-"changed": "2026-12-16",
-"checked": "2026-12-21",
+"changed": "2026-12-22",
+"checked": "2026-12-22",
 "lines": [
 "June 13, 2023",
 "Full coverage of tuition fees.",
@@ -771,8 +781,8 @@
 "Monthly stipend of 4,000 AED.",
 "Monthly stipend of 2,000 AED.",
 "25% waiver of tuition fees.",
-"Khalifa University contributes to international research and youth initiatives to advance global water security at 2026 UN Water Conference",
-"Khalifa University, Zayed Education Foundation and International Partners Establish UAE-Led Global University Water Alliance at 2026 UN Water Conference"
+"Physics Team Takes Top Prize at DYNAMIQ Competition 2026",
+"Khalifa University Hosts First Symposium on Cryo-EM Applications"
 ],
 "misses": 0
 },
@@ -781,12 +791,12 @@
 "lines": [
 "For a complete list of scholarships offered by Monash University, including honors and research scholarships, scholarships for current students, faculty scholarships, and scholarships provided by external providers, visit the Monash Scholarship website."
 ],
-"misses": 5,
+"misses": 6,
 "via": "gemini"
 },
 "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/india/": {
 "changed": "2026-11-17",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "The Rhodes Scholarships for India | Rhodes Trust Thinking about applying for the Rhodes Scholarship, or supporting someone who is? Sign up for our Rhodes Scholarship application advice mailing list.",
 "You are here : Applications > India",
@@ -801,7 +811,7 @@
 "misses": 0
 },
 "https://www.roc-taiwan.org/in_en/post/7920.html": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "We are pleased to announce that the application period for the 2026 MOE Taiwan Scholarship will officially open on the 1st of February, 2026.",
 "The application deadline is the 31th of March, 2026."
@@ -810,7 +820,7 @@
 "via": "gemini"
 },
 "https://www.rug.nl/education/scholarships/eric-bleumink-fund": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Eligible candidates:",
 "Be provisionally admitted to a Master's programme at the University of Groningen before 1 February. (NB: This means that Master's programmes where admission is conditional on a selection procedure taking place after 1 February are not eligible for this scholarship).",
@@ -829,7 +839,7 @@
 "misses": 0
 },
 "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Swiss Government Excellence Scholarships 2027 – 2028 Service",
 "Swiss Government Excellence Scholarships 2027 – 2028",
@@ -849,7 +859,7 @@
 "misses": 0
 },
 "https://www.schwarzmanscholars.org/admissions/application-instructions/": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Application Instructions - Schwarzman Scholars",
 "Application Home Page",
@@ -894,7 +904,7 @@
 "misses": 0
 },
 "https://www.studyaustralia.gov.au/en/plan-your-studies/scholarships": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "The Australian Government Research Training Program (RTP) supports domestic and international students undertaking research doctorate and research masters level degrees. Find out more about the Research Training Program at the Department of Education website. Applications for these scholarships are made directly to a participating university .",
 "Australian education providers regularly offer scholarships to qualifying international students, based on academic merit. You can search for education provider scholarships on our Course Search tool . If you can’t find what you’re looking for, it’s always a good idea to contact the admissions team or international office at the provider you are applying to for more information.",
@@ -906,7 +916,7 @@
 "misses": 0
 },
 "https://www.studyinfinland.fi/scholarships/finland-scholarships": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Heard about fully funded Finnish government scholarships? Be cautious - those claims are misleading. While Finland doesn’t offer any governmental study scholarships, some universities do provide their own tuition fee waivers.",
 "You may have seen posts and ads promoting “Fully funded Finland government scholarships” that would cover everything from university tuition fees to travel and living costs in Finland. Sounds almost too good to be true, doesn’t it?",
@@ -923,7 +933,7 @@
 },
 "https://www.studyinflanders.be/scholarships/master-mind-scholarships": {
 "changed": "2026-12-09",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "are necessary for technical reasons. Without them, this website may not function properly.",
 "are necessary for specific functionality on the website. Without them, some features may be disabled.",
@@ -939,8 +949,8 @@
 "misses": 0
 },
 "https://www.studyinkorea.go.kr/": {
-"changed": "2026-12-10",
-"checked": "2026-12-21",
+"changed": "2026-12-22",
+"checked": "2026-12-22",
 "lines": [
 "Reviewing Each University's Admission Guidelines and Application Schedule",
 "Applying for Admission",
@@ -950,7 +960,6 @@
 "Application for University",
 "2026 경남 글로벌 혁신 페스타(G-NEX) 외국인 유학생 채용박람회 안내 [Notice on 2026 Gyeongnam Global Innovation Festa (G-NEX) – Job Fair for International Students]",
 "2026년 한국유학 홍보 숏폼 영상 공모전 결과 발표 / 2026 Study in Korea Promotion Short-form Video Contest Announcement",
-"2026 Seoul Global Job Fair [2026 서울 외국인 취업채용박람회]",
 "PIKO and Hanpass Open the Office Doors at K-Career Connect 2026",
 "2026 태국 유학생 체육대회 개최",
 "Celebrating Community: PIKO 2026 Summer General Assembly",
@@ -960,7 +969,7 @@
 "misses": 0
 },
 "https://www.studywithnewzealand.govt.nz/en/study-options/scholarships": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Most scholarships have non-negotiable criteria and requirements.",
 "Check that you fit all the criteria before you take the time to apply.",
@@ -972,7 +981,7 @@
 "via": "gemini"
 },
 "https://www.sydney.edu.au/scholarships/e/sydney-scholars-india-scholarship-program.html": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Value Eligibility Open date Close date",
 "1 April 2026 24 May 2026",
@@ -1001,7 +1010,7 @@
 },
 "https://www.turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121": {
 "changed": "2026-12-17",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Türkiye Scholarships 2026 Applications",
 "12/29/2025 8:38:43 AM",
@@ -1023,7 +1032,7 @@
 "misses": 0
 },
 "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Open for application now! Please refer to call circular.",
 "How to Apply",
@@ -1037,7 +1046,7 @@
 "misses": 0
 },
 "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "1 December 2026",
 "Applicants for all Master's programme at Leiden University starting in September , with the exception of :",
@@ -1072,7 +1081,7 @@
 "misses": 0
 },
 "https://www.uom.ac.mu/index.php/scholarships": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Application Process",
 "Apply Online",
@@ -1081,7 +1090,7 @@
 "misses": 0
 },
 "https://www.usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/fulbright-nehru-doctoral-research-fellowships/": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "2027-2028 Fulbright-Nehru Doctoral Research Fellowships - Welcome to",
 "2027-2028 Fulbright-Nehru Doctoral Research Fellowships",
@@ -1113,7 +1122,7 @@
 "misses": 0
 },
 "https://www.usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/fulbright-nehru-masters-fellowships/": {
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "2026-2027 Fulbright-Nehru Master's Fellowships - Welcome to",
 "2026-2027 Fulbright-Nehru Master's Fellowships",
@@ -1190,11 +1199,11 @@
 "„Country“ is the country in which you are living and from which you are applying. If you come from another country, please contact us to find out whether you are eligible for the programme of your choice. More Information",
 "If your status and/or country is not included in the list, you cannot apply for this scholarship programme. To ensure that only scholarship programmes for which you are eligible to apply are shown, please select your status and your country in the results list (left-hand column)."
 ],
-"misses": 43
+"misses": 44
 },
 "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm": {
 "changed": "2026-11-10",
-"checked": "2026-12-21",
+"checked": "2026-12-22",
 "lines": [
 "Minimum of a Bachelor’s degree in any field, or be currently enrolled in a Bachelor's program with the expectation of receiving their diploma in August of the intended enrollment year*;",
 "Candidates may apply through Yenching Academy's online application portal. Each applicant will create an account on the Yenching Academy admissions portal and submit the following materials in English:",
