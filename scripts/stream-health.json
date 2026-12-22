@@ -273,7 +273,6 @@
     "malayalam:keralafm": 125,
     "malayalam:mazhavilfm": 125,
     "malayalam:menorahradio": 125,
-    "malayalam:myradio90fm": 1,
     "malayalam:njanmalayalibhakthi": 125,
     "malayalam:omrradio": 125,
     "malayalam:quranradiomalayalam": 125,
@@ -285,7 +284,6 @@
     "malayalam:radiolemonbengaluru": 80,
     "malayalam:radiomallu": 125,
     "malayalam:radiomangalam": 125,
-    "malayalam:radiomediavillage": 2,
     "malayalam:radionellika": 125,
     "malayalam:radioutsav": 70,
     "malayalam:radiovatakara": 125,
@@ -1544,11 +1542,6 @@
     "last_reason": "HTTP 0, 0 bytes",
     "since": "2026-12-15"
   },
-  "https://443-1.autopo.st/183/stream": {
-    "fails": 2,
-    "last_reason": "HTTP 503 error page",
-    "since": "2026-12-21"
-  },
   "https://8214.brasilstream.com.br/stream": {
     "fails": 13,
     "last_reason": "HTTP 404 error page",
@@ -1693,11 +1686,6 @@
     "fails": 109,
     "last_reason": "HTTP 404, 16 bytes",
     "since": "2026-10-29"
-  },
-  "https://cast1.my-control-panel.com/proxy/myradio90fm/stream": {
-    "fails": 1,
-    "last_reason": "HTTP 401, 0 bytes",
-    "since": "2026-12-21"
   },
   "https://cast3.asurahosting.com/proxy/myfriend/stream": {
     "fails": 83,

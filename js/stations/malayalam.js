@@ -259,8 +259,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "airkannur",
@@ -459,8 +458,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://443-1.autopo.st/183/stream"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radiokochi",
@@ -1603,4 +1601,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T00:35Z";
+window.STATIONS_CHECKED = "2026-12-22T01:35Z";
