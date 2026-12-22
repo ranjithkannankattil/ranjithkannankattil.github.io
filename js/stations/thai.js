@@ -126,9 +126,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ozone2.javmemory.com/Looktung.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -351,7 +348,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2415
+      2432
     ]
   },
   {
@@ -397,9 +394,7 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -481,9 +476,7 @@ window.STATIONS = [
       "https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;"
     ],
     "added": "2026-11-13",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "green-wave-106-5",
@@ -781,9 +774,7 @@ window.STATIONS = [
       "https://radio-org-01-ott.prd.go.th/pre_fm91"
     ],
     "added": "2026-12-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "thespot-fm",
@@ -841,9 +832,7 @@ window.STATIONS = [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8895"
     ],
     "added": "2026-12-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "farclubradio",
@@ -879,4 +868,4 @@ window.STATIONS = [
     "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

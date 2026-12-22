@@ -65,8 +65,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://edge.iono.fm/xice/301_low.aac"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "amapiano-fm",
@@ -277,7 +276,9 @@ window.STATIONS = [
       "https://zas3.ndx.co.za:8016/stream"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "bay-fm",
@@ -361,4 +362,4 @@ window.STATIONS = [
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

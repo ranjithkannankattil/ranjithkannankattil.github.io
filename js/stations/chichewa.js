@@ -42,7 +42,9 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/btsynod"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "angoni-radio",
@@ -84,7 +86,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/umunthu"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -472,9 +474,7 @@ window.STATIONS = [
       "https://radioalinafe.live/stream"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "love-fm",
@@ -549,4 +549,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

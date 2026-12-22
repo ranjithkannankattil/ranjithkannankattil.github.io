@@ -135,7 +135,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -342,9 +342,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio-romantic.ro/stream"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -982,7 +979,10 @@ window.STATIONS = [
     "streams": [
       "https://alexwolfradio.com:1040/stream"
     ],
-    "added": "2026-10-31"
+    "added": "2026-10-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "stil-mix-manele-107-9-mhz-fm",
@@ -1753,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

@@ -272,9 +272,7 @@ window.STATIONS = [
     "streams": [
       "https://sslyayin.netyayin.net:1215/stream"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radyo-35",
@@ -437,7 +435,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      327
+      331
     ]
   },
   {
@@ -569,7 +567,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -591,7 +589,9 @@ window.STATIONS = [
       "https://yarenfmn.80.yayin.com.tr//stream"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radyo-7-turku",
@@ -1745,4 +1745,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

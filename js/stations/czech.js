@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3257
+      3210
     ]
   },
   {
@@ -1067,7 +1067,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3813
+      3798
     ]
   },
   {
@@ -1571,10 +1571,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.slymacks.com/"
     ],
-    "added": "2026-11-09",
-    "br": [
-      192
-    ]
+    "added": "2026-11-09"
   },
   {
     "id": "radio-66",
@@ -1745,4 +1742,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

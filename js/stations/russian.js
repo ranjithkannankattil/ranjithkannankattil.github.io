@@ -22,7 +22,9 @@ window.STATIONS = [
     "streams": [
       "https://pub0201.101.ru/stream/trust/mp3/128/24?"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rock-fm",
@@ -654,7 +656,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -746,7 +748,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-ultra",
@@ -840,7 +844,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "russian-chinese-music-radio",
@@ -961,7 +967,9 @@ window.STATIONS = [
       "https://pub0201.101.ru/stream/trust/mp3/128/31?"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-30",
@@ -1225,7 +1233,9 @@ window.STATIONS = [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/161"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "station-36",
@@ -1685,4 +1695,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

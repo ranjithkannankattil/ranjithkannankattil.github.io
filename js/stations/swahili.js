@@ -1070,9 +1070,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/1iyvqiofnrxtv"
     ],
     "added": "2026-12-11",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "80svibe",
@@ -1334,9 +1332,7 @@ window.STATIONS = [
       "https://a5.asurahosting.com:7290/Kenya"
     ],
     "added": "2026-12-14",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "shammah-fm",
@@ -1488,9 +1484,7 @@ window.STATIONS = [
       "https://a5.asurahosting.com:7290/radio.mp3"
     ],
     "added": "2026-12-16",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "hali-radio",
@@ -1512,9 +1506,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/grw4n0p49xjvv"
     ],
     "added": "2026-12-17",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "iftiin-fm",
@@ -1781,4 +1773,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

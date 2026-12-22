@@ -547,8 +547,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       48
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "kiss-fm-sao-paulo",
@@ -1249,10 +1248,7 @@ window.STATIONS = [
     "streams": [
       "https://s11.w3bserver.com/listen/urbaniaunderground_a93984/radio.mp3"
     ],
-    "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "radio-lideranca-fm",
@@ -1762,9 +1758,7 @@ window.STATIONS = [
       "https://stm17.painelcast.com:7442/stream"
     ],
     "added": "2026-11-09",
-    "br": [
-      64
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

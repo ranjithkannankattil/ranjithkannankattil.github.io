@@ -425,9 +425,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.rockradio.hu/"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "jazzy-groove",
@@ -836,10 +834,7 @@ window.STATIONS = [
     "streams": [
       "https://a9.asurahosting.com/listen/passion_radio_hungary/radio.mp3"
     ],
-    "added": "2026-10-29",
-    "br": [
-      192
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "zalan-radio",
@@ -909,9 +904,7 @@ window.STATIONS = [
       "https://stream.nextfm.hu/radio/8000/nextfmhu.mp3?1590416039"
     ],
     "added": "2026-10-30",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "sarvar-radio",
@@ -1159,9 +1152,7 @@ window.STATIONS = [
       "https://stream2.radiotransilvania.ro/Margitta"
     ],
     "added": "2026-11-02",
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "elo-viz-radio-living-water-radio",
@@ -1537,10 +1528,7 @@ window.STATIONS = [
     "streams": [
       "https://www.radiogroove.hu/cafe.mp3"
     ],
-    "added": "2026-11-20",
-    "br": [
-      192
-    ]
+    "added": "2026-11-20"
   },
   {
     "id": "groove-city",
@@ -1549,10 +1537,7 @@ window.STATIONS = [
     "streams": [
       "https://www.radiogroove.hu/city.mp3/"
     ],
-    "added": "2026-11-21",
-    "br": [
-      192
-    ]
+    "added": "2026-11-21"
   },
   {
     "id": "club-dance-online",
@@ -1747,4 +1732,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

@@ -20,9 +20,7 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/FM999_56.mp3"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "smooth-jazz-sax-piano-guitarra-y-voz-coo",
@@ -97,7 +95,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.freepi.io:8200/stream"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "la-popu",
@@ -214,7 +214,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      66
+      68
     ]
   },
   {
@@ -740,7 +740,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1188,10 +1188,7 @@ window.STATIONS = [
     "streams": [
       "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F"
     ],
-    "added": "2026-11-01",
-    "br": [
-      64
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "tropical-100-mix",
@@ -1767,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

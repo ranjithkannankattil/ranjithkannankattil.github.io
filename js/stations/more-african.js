@@ -147,10 +147,7 @@ window.STATIONS = [
     "streams": [
       "https://a9.asurahosting.com/listen/fiderana/radio.mp3"
     ],
-    "added": "2026-11-12",
-    "br": [
-      192
-    ]
+    "added": "2026-11-12"
   },
   {
     "id": "antenna-web-harare",
@@ -300,4 +297,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

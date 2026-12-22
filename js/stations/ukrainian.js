@@ -129,6 +129,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.mediaonline.net.ua/nrj320"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -203,8 +206,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "24-breaking-live",
@@ -480,7 +482,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       320,
-      0
+      320
     ]
   },
   {
@@ -526,10 +528,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/avtoradio320"
     ],
-    "added": "2026-10-23",
-    "br": [
-      320
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "station-6",
@@ -550,10 +549,7 @@ window.STATIONS = [
     "streams": [
       "https://a9.asurahosting.com:7390/radio.mp3"
     ],
-    "added": "2026-10-23",
-    "br": [
-      192
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "station-8",
@@ -1306,7 +1302,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      128
+      320
     ]
   },
   {
@@ -1740,7 +1736,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      320
     ]
   },
   {
@@ -1768,4 +1764,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

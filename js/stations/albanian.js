@@ -119,7 +119,9 @@ window.STATIONS = [
     "streams": [
       "https://fire.doscast.com:8064/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "ora-news",
@@ -201,9 +203,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://a9.asurahosting.com/listen/radio_marimanga/radio.mp3"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -213,7 +212,9 @@ window.STATIONS = [
     "streams": [
       "https://live.radio-zemra.eu/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radionatyra",
@@ -408,8 +409,7 @@ window.STATIONS = [
     "streams": [
       "https://onair.pulsefm.cloud/listen/pulsefm/pulsefm"
     ],
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "radio-ngjallja",
@@ -453,7 +453,9 @@ window.STATIONS = [
       "https://live.radio-zemra.eu/folklor"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "prime-gold",
@@ -585,10 +587,7 @@ window.STATIONS = [
     "streams": [
       "https://play.4plusmedia.tv/radio.mp3"
     ],
-    "added": "2026-10-24",
-    "br": [
-      192
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "lefutur-radio",
@@ -864,4 +863,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

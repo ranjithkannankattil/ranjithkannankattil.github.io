@@ -396,7 +396,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      97
+      96
     ]
   },
   {
@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1251
+      1276
     ]
   },
   {
@@ -1005,10 +1005,7 @@ window.STATIONS = [
     "streams": [
       "https://aisa.radioalps.com/radio"
     ],
-    "added": "2026-11-22",
-    "br": [
-      192
-    ]
+    "added": "2026-11-22"
   },
   {
     "id": "93-radio",
@@ -1359,7 +1356,10 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-charts.mp3"
     ],
-    "added": "2026-12-22"
+    "added": "2026-12-22",
+    "br": [
+      192
+    ]
   },
   {
     "id": "photeo-trails-hikes-mtb-fm",
@@ -1368,7 +1368,10 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-trails.mp3"
     ],
-    "added": "2026-12-22"
+    "added": "2026-12-22",
+    "br": [
+      192
+    ]
   },
   {
     "id": "photeo-yacht-beach-surf-fm",
@@ -1377,7 +1380,28 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-coastal.mp3"
     ],
+    "added": "2026-12-22",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "beacon-fm",
+    "name": "Beacon FM",
+    "category": "music",
+    "streams": [
+      "https://cast5.asurahosting.com/proxy/sunesis/stream"
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "id": "photeo-bistro-food-wine-fm",
+    "name": "Photeo Bistro, Food & Wine FM",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/stream/photeo-bistro.mp3"
+    ],
     "added": "2026-12-22"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";

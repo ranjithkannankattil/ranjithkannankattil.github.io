@@ -409,9 +409,7 @@ window.STATIONS = [
       "https://cast4.my-control-panel.com/proxy/ekogeado/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-brezice-eu",
@@ -546,4 +544,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T07:39Z";
+window.STATIONS_CHECKED = "2026-12-22T20:38Z";
