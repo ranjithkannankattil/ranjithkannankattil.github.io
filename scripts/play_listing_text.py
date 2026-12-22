@@ -5,9 +5,11 @@
            are on the listing; changes nothing.
   tv-text  adds one paragraph about Android TV to the full description (only where "Android TV" isn't there yet)
            and sends the listing to Google for review.
+  stations:<n>  sets "more than <n> live radio stations" in the full description (e.g. stations:6,000; 22 Dec 2026)
+           and sends the listing to Google for review.
 Run by hand from Actions ("Play store screenshots" with read or tv-text); needs the PLAY_SERVICE_ACCOUNT secret.
 """
-import json, os, sys
+import json, os, re, sys
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
 
@@ -32,9 +34,15 @@ for l in listings:
         full = (l.get("fullDescription", "").rstrip() + TV)[:4000]
         edits.listings().patch(packageName=PKG, editId=edit, language=lang, body={"fullDescription": full}).execute()
         changed.append(lang)
+    elif mode.startswith("stations:"):
+        old = l.get("fullDescription", "")
+        new = re.sub(r"more than [\d,]+ live radio stations", f"more than {mode.split(':', 1)[1]} live radio stations", old)
+        if new != old:
+            edits.listings().patch(packageName=PKG, editId=edit, language=lang, body={"fullDescription": new}).execute()
+            changed.append(lang); print(lang, "now:", re.search(r"more than [\d,]+ live radio stations", new).group(0))
 if changed:
     edits.commit(packageName=PKG, editId=edit).execute()
-    print("Added the Android TV paragraph for", ", ".join(changed), "- sent to Google for review")
+    print("Changed the description for", ", ".join(changed), "- sent to Google for review")
 else:
     edits.delete(packageName=PKG, editId=edit).execute()
-    if mode != "read": print("Nothing to change: the description already mentions Android TV.")
+    if mode != "read": print("Nothing to change.")
