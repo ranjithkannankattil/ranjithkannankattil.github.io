@@ -1,25 +1,15 @@
 ## Alexa stream check
 
-Malayalam: **97 of 114** play the way an Echo needs.
-All checked: 170 of 189.
+Malayalam: **96 of 103** play the way an Echo needs.
+All checked: 170 of 178.
 
 | Station | Language | Result |
 |---|---|---|
-| AIR Devikulam | malayalam | ❌ HTTPError: HTTP Error 404: Not Found |
-| AIR FM Rainbow Kochi | malayalam | ❌ HTTPError: HTTP Error 404: Not Found |
-| AIR Kannur | malayalam | ❌ HTTPError: HTTP Error 404: Not Found |
-| AIR Kavaratti (Lakshadweep) | malayalam | ❌ HTTPError: HTTP Error 404: Not Found |
-| AIR Kochi FM | malayalam | ❌ HTTPError: HTTP Error 404: Not Found |
-| AIR Manjeri FM | malayalam | ❌ HTTPError: HTTP Error 404: Not Found |
-| AIR Thrissur | malayalam | ❌ HTTPError: HTTP Error 404: Not Found |
-| Benziger FM | malayalam | ❌ HTTPError: HTTP Error 404: Not Found |
 | Deshavani FM | malayalam | ❌ URLError: <urlopen error timed out> |
 | Hit 96.7 (AE only) | malayalam | ❌ HTTPError: HTTP Error 401: Unauthorized |
-| June FM | malayalam | ❌ HTTPError: HTTP Error 404: Not Found |
-| Karunasai Radio | malayalam | ❌ HTTPError: HTTP Error 404: Not Found |
+| My Radio FM | malayalam | ❌ HTTPError: HTTP Error 401: Unauthorized |
 | Paattupetti | malayalam | ❌ HTTPError: HTTP Error 403: Station config not found (Redis) |
 | Puthiyerushalem | malayalam | ❌ HTTPError: HTTP Error 403: Station config not found (Redis) |
-| Radio Macfast 90.4 | malayalam | ❌ HTTPError: HTTP Error 404: Not Found |
 | Radio Wind | malayalam | ❌ HTTPError: HTTP Error 403: Station config not found (Redis) |
 | Shalom Radio | malayalam | ❌ HTTPError: HTTP Error 403: Station config not found (Redis) |
 | 98.6 FM | malayalam | ✅ 200 audio/mpeg 16384B |
@@ -70,7 +60,6 @@ All checked: 170 of 189.
 | Mohanlal Hits | malayalam | ✅ 200 audio/mpeg 16384B |
 | Music FM | malayalam | ✅ 200 audio/mpeg 16384B |
 | Muthnabi Radio | malayalam | ✅ 200 audio/mpeg 16384B |
-| My Radio FM | malayalam | ✅ 200 audio/mpeg 16384B |
 | N Devotional | malayalam | ✅ 200 audio/mpeg 16384B |
 | Naadan Chaaya Radio (Ireland) | malayalam | ✅ 200 audio/aac 16384B |
 | Nammude UK | malayalam | ✅ 200 audio/aac 16384B |
@@ -93,7 +82,7 @@ All checked: 170 of 189.
 | Radio Kochi | malayalam | ✅ 200 application/x-mpegurl 205B |
 | Radio Lemon New Zealand | malayalam | ✅ 200 audio/aac 16384B |
 | Radio Lime | malayalam | ✅ 200 audio/mpeg 16384B |
-| Radio Malabar | malayalam | ✅ 200 application/x-mpegurl 207B |
+| Radio Malabar | malayalam | ✅ 200 application/x-mpegurl 208B |
 | Radio Malayalam | malayalam | ✅ 200 audio/mpeg 16384B |
 | Radio Maria | malayalam | ✅ 200 audio/aacp 16384B |
 | Radio Mattoli | malayalam | ✅ 200 audio/mpeg 16384B |
@@ -119,6 +108,5 @@ All checked: 170 of 189.
 | Vividh Bharati Thiruvananthapuram | malayalam | ✅ 200 application/vnd.apple.mpegurl 93B |
 | World to World | malayalam | ✅ 200 audio/aac 16384B |
 | Zone Malayalam Radio | malayalam | ✅ 200 audio/mpeg 16384B |
-| AIR Kodai FM | tamil | ❌ HTTPError: HTTP Error 404: Not Found |
 | Tamil Sun FM | tamil | ❌ BadStatusLine: ICY 200 OK
  |
