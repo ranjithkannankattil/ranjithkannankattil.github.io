@@ -5,10 +5,10 @@
     "en-IN": {
      "name": "Radio Velvet",
      "summary": "Live radio from Kerala, the Gulf and the world, Malayalam first.",
-     "description": "Radio Velvet plays thousands of live radio stations: Malayalam first, plus Tamil, Hindi, Arabic, English and 70 more languages. Say \"Alexa, ask Radio Velvet to play Radio Mango\", \"Alexa, ask Radio Velvet to play Malayalam radio\", or \"Alexa, open Radio Velvet\". Free, no ads. Same stations as ranjithkb.com/radio and the Radio Velvet Android app.",
+     "description": "Radio Velvet plays thousands of live radio stations: Malayalam first, plus Tamil, Hindi, Arabic, English and 70 more languages. Say \"Alexa, ask Radio Velvet to play Ahalia FM\", \"Alexa, ask Radio Velvet to play Malayalam radio\", or \"Alexa, open Radio Velvet\". Free, no ads. Same stations as ranjithkb.com/radio and the Radio Velvet Android app.",
      "examplePhrases": [
       "Alexa, open Radio Velvet",
-      "Alexa, ask Radio Velvet to play Radio Mango",
+      "Alexa, ask Radio Velvet to play Ahalia FM",
       "Alexa, ask Radio Velvet to play Malayalam radio"
      ],
      "keywords": [
@@ -24,10 +24,10 @@
     "en-GB": {
      "name": "Radio Velvet",
      "summary": "Live radio from Kerala, the Gulf and the world, Malayalam first.",
-     "description": "Radio Velvet plays thousands of live radio stations: Malayalam first, plus Tamil, Hindi, Arabic, English and 70 more languages. Say \"Alexa, ask Radio Velvet to play Radio Mango\", \"Alexa, ask Radio Velvet to play Malayalam radio\", or \"Alexa, open Radio Velvet\". Free, no ads. Same stations as ranjithkb.com/radio and the Radio Velvet Android app.",
+     "description": "Radio Velvet plays thousands of live radio stations: Malayalam first, plus Tamil, Hindi, Arabic, English and 70 more languages. Say \"Alexa, ask Radio Velvet to play Ahalia FM\", \"Alexa, ask Radio Velvet to play Malayalam radio\", or \"Alexa, open Radio Velvet\". Free, no ads. Same stations as ranjithkb.com/radio and the Radio Velvet Android app.",
      "examplePhrases": [
       "Alexa, open Radio Velvet",
-      "Alexa, ask Radio Velvet to play Radio Mango",
+      "Alexa, ask Radio Velvet to play Ahalia FM",
       "Alexa, ask Radio Velvet to play Malayalam radio"
      ],
      "keywords": [
@@ -43,10 +43,10 @@
     "en-US": {
      "name": "Radio Velvet",
      "summary": "Live radio from Kerala, the Gulf and the world, Malayalam first.",
-     "description": "Radio Velvet plays thousands of live radio stations: Malayalam first, plus Tamil, Hindi, Arabic, English and 70 more languages. Say \"Alexa, ask Radio Velvet to play Radio Mango\", \"Alexa, ask Radio Velvet to play Malayalam radio\", or \"Alexa, open Radio Velvet\". Free, no ads. Same stations as ranjithkb.com/radio and the Radio Velvet Android app.",
+     "description": "Radio Velvet plays thousands of live radio stations: Malayalam first, plus Tamil, Hindi, Arabic, English and 70 more languages. Say \"Alexa, ask Radio Velvet to play Ahalia FM\", \"Alexa, ask Radio Velvet to play Malayalam radio\", or \"Alexa, open Radio Velvet\". Free, no ads. Same stations as ranjithkb.com/radio and the Radio Velvet Android app.",
      "examplePhrases": [
       "Alexa, open Radio Velvet",
-      "Alexa, ask Radio Velvet to play Radio Mango",
+      "Alexa, ask Radio Velvet to play Ahalia FM",
       "Alexa, ask Radio Velvet to play Malayalam radio"
      ],
      "keywords": [
@@ -62,10 +62,10 @@
     "en-AU": {
      "name": "Radio Velvet",
      "summary": "Live radio from Kerala, the Gulf and the world, Malayalam first.",
-     "description": "Radio Velvet plays thousands of live radio stations: Malayalam first, plus Tamil, Hindi, Arabic, English and 70 more languages. Say \"Alexa, ask Radio Velvet to play Radio Mango\", \"Alexa, ask Radio Velvet to play Malayalam radio\", or \"Alexa, open Radio Velvet\". Free, no ads. Same stations as ranjithkb.com/radio and the Radio Velvet Android app.",
+     "description": "Radio Velvet plays thousands of live radio stations: Malayalam first, plus Tamil, Hindi, Arabic, English and 70 more languages. Say \"Alexa, ask Radio Velvet to play Ahalia FM\", \"Alexa, ask Radio Velvet to play Malayalam radio\", or \"Alexa, open Radio Velvet\". Free, no ads. Same stations as ranjithkb.com/radio and the Radio Velvet Android app.",
      "examplePhrases": [
       "Alexa, open Radio Velvet",
-      "Alexa, ask Radio Velvet to play Radio Mango",
+      "Alexa, ask Radio Velvet to play Ahalia FM",
       "Alexa, ask Radio Velvet to play Malayalam radio"
      ],
      "keywords": [
@@ -81,10 +81,10 @@
     "en-CA": {
      "name": "Radio Velvet",
      "summary": "Live radio from Kerala, the Gulf and the world, Malayalam first.",
-     "description": "Radio Velvet plays thousands of live radio stations: Malayalam first, plus Tamil, Hindi, Arabic, English and 70 more languages. Say \"Alexa, ask Radio Velvet to play Radio Mango\", \"Alexa, ask Radio Velvet to play Malayalam radio\", or \"Alexa, open Radio Velvet\". Free, no ads. Same stations as ranjithkb.com/radio and the Radio Velvet Android app.",
+     "description": "Radio Velvet plays thousands of live radio stations: Malayalam first, plus Tamil, Hindi, Arabic, English and 70 more languages. Say \"Alexa, ask Radio Velvet to play Ahalia FM\", \"Alexa, ask Radio Velvet to play Malayalam radio\", or \"Alexa, open Radio Velvet\". Free, no ads. Same stations as ranjithkb.com/radio and the Radio Velvet Android app.",
      "examplePhrases": [
       "Alexa, open Radio Velvet",
-      "Alexa, ask Radio Velvet to play Radio Mango",
+      "Alexa, ask Radio Velvet to play Ahalia FM",
       "Alexa, ask Radio Velvet to play Malayalam radio"
      ],
      "keywords": [
@@ -99,7 +99,7 @@
     }
    },
    "isAvailableWorldwide": true,
-   "testingInstructions": "Say: open Radio Velvet, then: play Radio Mango. Next / previous change station.",
+   "testingInstructions": "Say: open Radio Velvet, then: play Ahalia FM. Next / previous change station.",
    "category": "MUSIC_AND_AUDIO",
    "distributionCountries": []
   },

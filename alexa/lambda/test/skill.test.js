@@ -10,7 +10,7 @@ const { norm, Radio, makeToken, readToken } = require("../radio-core");
 const skill = require("../index");
 const R = new Radio(DATA, STATS);
 const ML = R.byCol.get("malayalam");
-let PICKS = ["malayalam:radiomango", "malayalam:ahaliafm", "malayalam:homefm"];
+let PICKS = ["malayalam:ahaliafm", "malayalam:homefm", "malayalam:radiosunomalayalam"];
 let failNext = false;
 skill._test.setLoader(async (url) => {
   if (failNext) throw new Error("offline");
@@ -55,7 +55,7 @@ test("every secure Malayalam station is found by its own name", () => {
   }
 });
 test("Malayalam stations as people say them", () => {
-  const cases = { "mango": "radiomango", "radio mango": "radiomango", "radio mangoes": "radiomango", "home f m": "homefm",
+  const cases = { "home f m": "homefm",
     "hit ninety six point seven": "hit967", "suno": "radiosunomalayalam", "radio suno": "radiosunomalayalam", "suno bahrain": "radiosunobahrain",
     "all india radio kochi": "kochifm", "akashvani thrissur": "akashvanithrissur", "ahalia": "ahaliafm", "ahalia f m": "ahaliafm",
     "k s chitra hits": "chitrahitsmalayalam", "yesudas hits": "kjyesudas", "mohanlal hits": "mohanlalhits", "radio keralam": "radiokeralam",
@@ -80,7 +80,7 @@ test("languages", () => {
   assert.equal(R.findLanguage("arabic"), "arabic");
   assert.equal(R.findLanguage("english"), "english-music");
   assert.equal(R.findLanguage("english news"), "english-news");
-  assert.equal(R.findLanguage("radio mango"), null);
+  assert.equal(R.findLanguage("ahalia fm"), null);
 });
 test("next / previous wrap round and skip country-locked stations", () => {
   const l = R.byCol.get("malayalam");
@@ -88,7 +88,7 @@ test("next / previous wrap round and skip country-locked stations", () => {
   assert.equal(R.step("malayalam", l[l.length - 1].key, +1).key, l[0].key);
   assert.equal(R.step("malayalam", l[0].key, -1).key, l[l.length - 1].key);
   assert.equal(R.step("malayalam", "malayalam:homefm", +1).key, "malayalam:radiosunomalayalam"); // Hit 96.7 (UAE only) skipped
-  assert.equal(R.step("picks", "malayalam:homefm", +1, PICKS).key, "malayalam:radiomango");      // picks wrap
+  assert.equal(R.step("picks", "malayalam:radiosunomalayalam", +1, PICKS).key, "malayalam:ahaliafm"); // picks wrap
   assert.equal(R.step("malayalam", "nope:x", +1).key, l[0].key);
 });
 test("language picks the most heard station, country-locked last", () => {
@@ -97,8 +97,8 @@ test("language picks the most heard station, country-locked last", () => {
   for (let i = 1; i < r.length; i++) if (!r[i].g && !r[i - 1].g) assert.ok(R.minutes(r[i - 1].key) >= R.minutes(r[i].key));
 });
 test("tokens", () => {
-  const t = readToken(makeToken("picks", "malayalam:radiomango", 1, 2));
-  assert.deepEqual(t, { list: "picks", key: "malayalam:radiomango", si: 1, skips: 2 });
+  const t = readToken(makeToken("picks", "malayalam:ahaliafm", 1, 2));
+  assert.deepEqual(t, { list: "picks", key: "malayalam:ahaliafm", si: 1, skips: 2 });
   assert.equal(readToken("garbage"), null); assert.equal(readToken(""), null);
 });
 test("every stream Alexa gets is https on port 443", () => {
@@ -110,14 +110,14 @@ test("open Radio Velvet: asks which station and waits", async () => {
   const r = await run(env("LaunchRequest"));
   assert.match(speech(r), /Which station/); assert.ok(r.response.reprompt); assert.notEqual(r.response.shouldEndSession, true);
 });
-test("play Radio Mango (Alexa matched the name)", async () => {
-  const r = await run(env("IntentRequest", intent("PlayStationIntent", slot("station", "Radio Mango", "malayalam:radiomango"))));
+test("play Ahalia FM (Alexa matched the name)", async () => {
+  const r = await run(env("IntentRequest", intent("PlayStationIntent", slot("station", "Ahalia FM", "malayalam:ahaliafm"))));
   const d = playDir(r); assert.equal(d.playBehavior, "REPLACE_ALL");
-  assert.equal(d.audioItem.stream.url, R.station("malayalam:radiomango").u[0]);
-  assert.equal(d.audioItem.metadata.title, "Radio Mango");
+  assert.equal(d.audioItem.stream.url, R.station("malayalam:ahaliafm").u[0]);
+  assert.equal(d.audioItem.metadata.title, "Ahalia FM");
   assert.match(d.audioItem.metadata.art.sources[0].url, /^https:\/\/ranjithkb\.com\/assets\/icons\/radio-velvet-512\.png$/);
-  assert.deepEqual({ ...tokOf(r), si: 0 }, { list: "malayalam", key: "malayalam:radiomango", si: 0, skips: 0 });
-  assert.match(speech(r), /Radio Mango/); assert.equal(r.response.shouldEndSession, true);
+  assert.deepEqual({ ...tokOf(r), si: 0 }, { list: "malayalam", key: "malayalam:ahaliafm", si: 0, skips: 0 });
+  assert.match(speech(r), /Ahalia FM/); assert.equal(r.response.shouldEndSession, true);
 });
 test("play a name Alexa didn't match: found by the skill", async () => {
   const r = await run(env("IntentRequest", intent("PlayStationIntent", slot("station", "all india radio kochi"))));
@@ -145,22 +145,22 @@ test("play English (no exact match) plays English music", async () => {
 });
 test("play the Velvet Selection, in his order; empty selection falls back to Malayalam", async () => {
   let r = await run(env("IntentRequest", intent("PlaySelectionIntent")));
-  assert.equal(tokOf(r).list, "picks"); assert.equal(tokOf(r).key, "malayalam:radiomango"); assert.match(speech(r), /Velvet Selection/);
+  assert.equal(tokOf(r).list, "picks"); assert.equal(tokOf(r).key, "malayalam:ahaliafm"); assert.match(speech(r), /Velvet Selection/);
   const keep = PICKS; PICKS = []; skill._test.cache.picks = null;
   r = await run(env("IntentRequest", intent("PlaySelectionIntent")));
   assert.equal(tokOf(r).list, "malayalam");
   PICKS = keep; skill._test.cache.picks = null;
 });
 test("Alexa, next / previous (voice) and the Echo's buttons (no speech)", async () => {
-  const t = makeToken("malayalam", "malayalam:radiomango");
+  const t = makeToken("malayalam", "malayalam:ahaliafm");
   let r = await run(env("IntentRequest", intent("AMAZON.NextIntent"), t));
-  assert.equal(tokOf(r).key, R.step("malayalam", "malayalam:radiomango", +1).key); assert.ok(speech(r));
+  assert.equal(tokOf(r).key, R.step("malayalam", "malayalam:ahaliafm", +1).key); assert.ok(speech(r));
   r = await run(env("PlaybackController.NextCommandIssued", {}, t, "PLAYING", false));
-  assert.equal(tokOf(r).key, R.step("malayalam", "malayalam:radiomango", +1).key); assert.equal(r.response.outputSpeech, undefined);
+  assert.equal(tokOf(r).key, R.step("malayalam", "malayalam:ahaliafm", +1).key); assert.equal(r.response.outputSpeech, undefined);
   r = await run(env("PlaybackController.PreviousCommandIssued", {}, t, "PLAYING", false));
-  assert.equal(tokOf(r).key, R.step("malayalam", "malayalam:radiomango", -1).key); assert.equal(r.response.outputSpeech, undefined);
-  r = await run(env("IntentRequest", intent("AMAZON.NextIntent"), makeToken("picks", "malayalam:homefm")));
-  assert.equal(tokOf(r).key, "malayalam:radiomango");  // the selection wraps
+  assert.equal(tokOf(r).key, R.step("malayalam", "malayalam:ahaliafm", -1).key); assert.equal(r.response.outputSpeech, undefined);
+  r = await run(env("IntentRequest", intent("AMAZON.NextIntent"), makeToken("picks", "malayalam:radiosunomalayalam")));
+  assert.equal(tokOf(r).key, "malayalam:ahaliafm");  // the selection wraps
 });
 test("next with nothing playing", async () => {
   const r = await run(env("IntentRequest", intent("AMAZON.NextIntent")));
@@ -180,8 +180,8 @@ test("pause stops; resume and the play button start the same station again", asy
   assert.equal(tokOf(r).key, "malayalam:ahaliafm"); assert.equal(r.response.outputSpeech, undefined);
 });
 test("what's playing", async () => {
-  let r = await run(env("IntentRequest", intent("WhatsPlayingIntent"), makeToken("picks", "malayalam:radiomango")));
-  assert.match(speech(r), /This is Radio Mango, from Malayalam, in the Velvet Selection/);
+  let r = await run(env("IntentRequest", intent("WhatsPlayingIntent"), makeToken("picks", "malayalam:ahaliafm")));
+  assert.match(speech(r), /This is Ahalia FM, from Malayalam, in the Velvet Selection/);
   r = await run(env("IntentRequest", intent("WhatsPlayingIntent")));
   assert.match(speech(r), /Nothing is playing/);
 });
@@ -191,22 +191,22 @@ test("a stream that fails: the station's next link, then the next station, then 
   assert.equal(tokOf(r).key, two.key); assert.equal(tokOf(r).si, 1); assert.equal(playDir(r).audioItem.stream.url, two.u[1]);
   r = await run(env("AudioPlayer.PlaybackFailed", { token: makeToken("malayalam", two.key, 1) }, undefined, "STOPPED", false));
   assert.notEqual(tokOf(r).key, two.key); assert.equal(tokOf(r).skips, 1);
-  r = await run(env("AudioPlayer.PlaybackFailed", { token: makeToken("malayalam", "malayalam:radiomango", 0, 3) }, undefined, "STOPPED", false));
+  r = await run(env("AudioPlayer.PlaybackFailed", { token: makeToken("malayalam", "malayalam:ahaliafm", 0, 3) }, undefined, "STOPPED", false));
   assert.equal(playDir(r), undefined);
 });
 test("a live stream that ends is queued again", async () => {
-  const tok = makeToken("malayalam", "malayalam:radiomango");
+  const tok = makeToken("malayalam", "malayalam:ahaliafm");
   const r = await run(env("AudioPlayer.PlaybackNearlyFinished", { token: tok }, undefined, "PLAYING", false));
   const d = playDir(r); assert.equal(d.playBehavior, "ENQUEUE"); assert.equal(d.audioItem.stream.expectedPreviousToken, tok);
 });
 test("stop, cancel, loop, help, fallback, quiet events", async () => {
   let r = await run(env("IntentRequest", intent("AMAZON.StopIntent"), undefined));
   assert.match(speech(r), /Goodbye/); assert.ok(r.response.directives.some((d) => d.type === "AudioPlayer.Stop"));
-  r = await run(env("IntentRequest", intent("AMAZON.CancelIntent"), makeToken("malayalam", "malayalam:radiomango"), "PLAYING"));
+  r = await run(env("IntentRequest", intent("AMAZON.CancelIntent"), makeToken("malayalam", "malayalam:ahaliafm"), "PLAYING"));
   assert.equal(speech(r), ""); assert.ok(r.response.directives.some((d) => d.type === "AudioPlayer.Stop"));
   r = await run(env("IntentRequest", intent("AMAZON.LoopOnIntent"))); assert.match(speech(r), /live radio/);
   r = await run(env("IntentRequest", intent("AMAZON.ShuffleOnIntent"))); assert.match(speech(r), /live radio/);
-  r = await run(env("IntentRequest", intent("AMAZON.HelpIntent"))); assert.match(speech(r), /Radio Mango/); assert.ok(r.response.reprompt);
+  r = await run(env("IntentRequest", intent("AMAZON.HelpIntent"))); assert.match(speech(r), /Ahalia FM/); assert.ok(r.response.reprompt);
   r = await run(env("IntentRequest", intent("AMAZON.FallbackIntent"))); assert.ok(r.response.reprompt);
   for (const t of ["AudioPlayer.PlaybackStarted", "AudioPlayer.PlaybackStopped", "AudioPlayer.PlaybackFinished", "System.ExceptionEncountered"]) {
     r = await run(env(t, { token: "x" }, undefined, "IDLE", false)); assert.equal(r.response.outputSpeech, undefined); assert.equal(playDir(r), undefined);

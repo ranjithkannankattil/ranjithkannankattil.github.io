@@ -1,6 +1,6 @@
 # Radio Velvet for Alexa
 
-"Alexa, open Radio Velvet" · "Alexa, ask Radio Velvet to play Radio Mango" · "… to play Malayalam radio" ·
+"Alexa, open Radio Velvet" · "Alexa, ask Radio Velvet to play Ahalia FM" · "… to play Malayalam radio" ·
 "… to play the Velvet Selection" · then "Alexa, next", "previous", "pause", "resume", "what's playing".
 
 - `lambda/` — the skill's code (Node.js, Alexa-hosted). `radio-core.js` matches spoken names, `index.js` answers Alexa.

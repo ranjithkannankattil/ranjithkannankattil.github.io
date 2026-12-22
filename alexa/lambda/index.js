@@ -1,5 +1,5 @@
 /* Radio Velvet for Alexa.
-   "Alexa, open Radio Velvet" · "Alexa, ask Radio Velvet to play Radio Mango" · "… to play Malayalam radio" ·
+   "Alexa, open Radio Velvet" · "Alexa, ask Radio Velvet to play Ahalia FM" · "… to play Malayalam radio" ·
    "… to play the Velvet Selection" · then "Alexa, next / previous / pause / resume / what's playing".
    Stations come from the live site (js/alexa-stations.json), refreshed every hour; nothing about the listener is stored. */
 "use strict";
@@ -61,7 +61,7 @@ function play(h, R, list, st, { si = 0, skips = 0, speak = "", behavior = "REPLA
 }
 const geoNote = (st) => (st.g ? ` It may only play in ${st.g === "AE" ? "the U.A.E." : st.g === "US" ? "the U.S." : st.g === "GB" ? "the U.K." : st.g}.` : "");
 const say = (s) => String(s).replace(/&/g, " and ").replace(/[<>]/g, " ");
-const HELP = "You can say a station, like: play Radio Mango. Or a language, like: play Malayalam radio. Or say: play the Velvet Selection. While it plays, say Alexa, next, or Alexa, previous, to change station.";
+const HELP = "You can say a station, like: play Ahalia FM. Or a language, like: play Malayalam radio. Or say: play the Velvet Selection. While it plays, say Alexa, next, or Alexa, previous, to change station.";
 const slotOf = (h, name) => {
   const s = Alexa.getSlot(h.requestEnvelope, name);
   if (!s) return { raw: "", id: null };
@@ -82,7 +82,7 @@ async function startLanguage(h, R, col, intro = true) {
 const Launch = {
   canHandle: isType("LaunchRequest"),
   handle(h) {
-    return h.responseBuilder.speak("Radio Velvet. Which station would you like? Say a name, like Radio Mango, or a language, like Malayalam.")
+    return h.responseBuilder.speak("Radio Velvet. Which station would you like? Say a name, like Ahalia FM, or a language, like Malayalam.")
       .reprompt("Say a station, or a language like Malayalam.").getResponse();
   },
 };
@@ -197,7 +197,7 @@ const NotForRadio = {
 const Help = { canHandle: isIntent("AMAZON.HelpIntent"), handle: (h) => h.responseBuilder.speak(HELP).reprompt("Which station would you like?").getResponse() };
 const Fallback = {
   canHandle: isIntent("AMAZON.FallbackIntent"),
-  handle: (h) => h.responseBuilder.speak("Sorry, I didn't catch that. Say a station, like Radio Mango, or a language, like Malayalam.").reprompt("Which station?").getResponse(),
+  handle: (h) => h.responseBuilder.speak("Sorry, I didn't catch that. Say a station, like Ahalia FM, or a language, like Malayalam.").reprompt("Which station?").getResponse(),
 };
 
 // ---- the Echo tells the skill how playback is going
