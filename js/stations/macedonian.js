@@ -275,7 +275,10 @@ window.STATIONS = [
     "streams": [
       "https://live.playfm.mk:8046/live"
     ],
-    "added": "2026-11-12"
+    "added": "2026-11-12",
+    "br": [
+      128
+    ]
   },
   {
     "id": "90-1-nbc-fm-narwee-90-1-fm",
@@ -317,7 +320,10 @@ window.STATIONS = [
     "streams": [
       "https://vod-c57.interspace.com/channel_abr/48/playlist.m3u8"
     ],
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "br": [
+      288
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

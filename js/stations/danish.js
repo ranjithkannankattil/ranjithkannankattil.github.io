@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -723,7 +723,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -759,7 +759,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -815,10 +815,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s8367afdd8/listen"
     ],
-    "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "go-nova-i-dgndrift",
@@ -829,7 +826,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -973,7 +970,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      128
+      256
     ]
   },
   {
@@ -985,7 +982,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1021,7 +1018,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1208,7 +1205,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1232,7 +1229,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1324,7 +1321,10 @@ window.STATIONS = [
     "streams": [
       "https://radioserver.dk/wmr"
     ],
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

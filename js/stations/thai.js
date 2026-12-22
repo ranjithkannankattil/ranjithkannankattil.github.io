@@ -351,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2399
+      2415
     ]
   },
   {
@@ -397,7 +397,9 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -839,7 +841,9 @@ window.STATIONS = [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8895"
     ],
     "added": "2026-12-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "farclubradio",
@@ -875,4 +879,4 @@ window.STATIONS = [
     "added": "2026-12-12"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

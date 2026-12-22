@@ -57,10 +57,12 @@ window.STATIONS = [
     "name": "M80 Rádio – 80s",
     "category": "music",
     "streams": [
+      "https://stream-icy.rayo.pt/m8080.aac",
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      128
+      127,
+      0
     ]
   },
   {
@@ -97,7 +99,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -130,9 +132,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      169
-    ],
-    "offline": true
+      167
+    ]
   },
   {
     "id": "m80-radio-ballads",
@@ -164,7 +165,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -235,7 +236,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -257,7 +258,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -280,8 +281,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      174,
-      174
+      170,
+      170
     ]
   },
   {
@@ -325,7 +326,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -437,7 +438,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -460,7 +461,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -472,9 +473,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      199
-    ],
-    "offline": true
+      169
+    ]
   },
   {
     "id": "antena-1-acores-portugal",
@@ -485,8 +485,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      196
-    ]
+      181
+    ],
+    "offline": true
   },
   {
     "id": "radio-festival-madeira-98-4-fm",
@@ -519,8 +520,7 @@ window.STATIONS = [
     "streams": [
       "https://radioparalelo.indymedia.pt/listen/paralelo/radio.mp3"
     ],
-    "added": "2026-10-22",
-    "offline": true
+    "added": "2026-10-22"
   },
   {
     "id": "rfm-latinas",
@@ -567,8 +567,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      167
-    ]
+      165
+    ],
+    "offline": true
   },
   {
     "id": "radio-observador",
@@ -723,7 +724,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -748,7 +749,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127,
+      128,
       128
     ]
   },
@@ -772,7 +773,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -784,7 +785,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -853,7 +854,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1070,7 +1071,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      127,
+      128,
       128
     ]
   },
@@ -1251,7 +1252,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1455,7 +1456,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      168
+      189
     ]
   },
   {
@@ -1605,7 +1606,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      174
+      176
     ]
   },
   {
@@ -1775,4 +1776,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

@@ -107,6 +107,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.radiotev.lv:8443/radiov"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -171,9 +174,7 @@ window.STATIONS = [
     "streams": [
       "https://streams.radiotev.lv:8443/dance"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "ehr-latviesu-hiti",
@@ -795,4 +796,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

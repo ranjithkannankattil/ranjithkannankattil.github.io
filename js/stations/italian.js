@@ -100,7 +100,7 @@ window.STATIONS = [
       "https://icecast.unitedradio.it/r101"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -838,7 +838,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1082,7 +1082,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1178,7 +1178,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1737,7 +1737,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      67
+      66
     ]
   },
   {
@@ -1765,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

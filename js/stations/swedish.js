@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      0
+      312
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -194,7 +194,7 @@ window.STATIONS = [
       "https://sverigesradio.se/topsy/direkt/213-lo-mp3.m3u"
     ],
     "br": [
-      86,
+      188,
       0
     ]
   },
@@ -246,7 +246,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      304,
+      328,
       128
     ]
   },
@@ -311,6 +311,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
+    ],
+    "br": [
+      164
     ]
   },
   {
@@ -321,7 +324,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      144
+      164
     ]
   },
   {
@@ -617,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      160
+      96
     ]
   },
   {
@@ -1225,7 +1228,9 @@ window.STATIONS = [
       "https://lff.radiotaajuus.fi:9042/lff"
     ],
     "added": "2026-12-20",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "world-music-radio-wmr",
@@ -1234,7 +1239,10 @@ window.STATIONS = [
     "streams": [
       "https://radioserver.dk/wmr"
     ],
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

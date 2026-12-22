@@ -547,7 +547,8 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       48
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "kiss-fm-sao-paulo",
@@ -1098,10 +1099,7 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_POAAAC.aac"
     ],
-    "added": "2026-10-31",
-    "br": [
-      64
-    ]
+    "added": "2026-10-31"
   },
   {
     "id": "radio-atlantida-94-3-fm-porto-alegre",
@@ -1251,7 +1249,10 @@ window.STATIONS = [
     "streams": [
       "https://s11.w3bserver.com/listen/urbaniaunderground_a93984/radio.mp3"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-lideranca-fm",
@@ -1596,7 +1597,9 @@ window.STATIONS = [
       "https://radio.saopaulo01.com.br/8300/stream/"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "gold-classic",
@@ -1764,4 +1767,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

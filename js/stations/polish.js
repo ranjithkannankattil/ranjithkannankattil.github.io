@@ -944,10 +944,7 @@ window.STATIONS = [
     "streams": [
       "https://play.radiofest.pl:8443/fest"
     ],
-    "added": "2026-10-31",
-    "br": [
-      192
-    ]
+    "added": "2026-10-31"
   },
   {
     "id": "antyradio-katowice",
@@ -1016,10 +1013,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.g-news.pl:8040/rzeszow"
     ],
-    "added": "2026-11-01",
-    "br": [
-      128
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "polskie-radio-dwojka-2",
@@ -1113,7 +1107,9 @@ window.STATIONS = [
       "https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-misiek",
@@ -1761,4 +1757,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

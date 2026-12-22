@@ -286,7 +286,7 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -411,7 +411,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "where": "US",
     "br": [
-      168
+      162
     ]
   },
   {
@@ -1602,7 +1602,10 @@ window.STATIONS = [
       "https://stream.perspektiveausland.app/listen/fumba_town_radio/radio.mp3"
     ],
     "added": "2026-11-07",
-    "where": "United Republic Of Tanzania"
+    "where": "United Republic Of Tanzania",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-tambrin-92-7-scarborough",
@@ -1881,4 +1884,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

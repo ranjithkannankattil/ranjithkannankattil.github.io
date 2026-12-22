@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      948
+      1251
     ]
   },
   {
@@ -666,7 +666,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      256
     ]
   },
   {
@@ -1323,7 +1323,10 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-spa.mp3"
     ],
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "br": [
+      192
+    ]
   },
   {
     "id": "photeo-ski-powder-apres-fm",
@@ -1332,7 +1335,10 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-ski.mp3"
     ],
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "br": [
+      192
+    ]
   },
   {
     "id": "photeo-deep-work-coding-fm",
@@ -1341,7 +1347,37 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-focus.mp3"
     ],
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "photeo-us-chart-hits-pop-rap-r-b-fm",
+    "name": "Photeo US Chart Hits Pop, Rap & R&B FM",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/stream/photeo-charts.mp3"
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "id": "photeo-trails-hikes-mtb-fm",
+    "name": "Photeo Trails, Hikes & MTB FM",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/stream/photeo-trails.mp3"
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "id": "photeo-yacht-beach-surf-fm",
+    "name": "Photeo Yacht, Beach & Surf FM",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/stream/photeo-coastal.mp3"
+    ],
+    "added": "2026-12-22"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

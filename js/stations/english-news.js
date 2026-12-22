@@ -431,7 +431,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "where": "Malawi",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "ujyaalo-90-network",
@@ -1484,7 +1486,10 @@ window.STATIONS = [
       "https://stream.perspektiveausland.app/listen/fumba_town_radio/radio.mp3"
     ],
     "added": "2026-11-08",
-    "where": "United Republic Of Tanzania"
+    "where": "United Republic Of Tanzania",
+    "br": [
+      128
+    ]
   },
   {
     "id": "99-5-dzyw-koolfm",
@@ -1900,4 +1905,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

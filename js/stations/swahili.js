@@ -465,7 +465,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/c7wmzug90rhvv"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "biblia-husema",
@@ -1779,4 +1781,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

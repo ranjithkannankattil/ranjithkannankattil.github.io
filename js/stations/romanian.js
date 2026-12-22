@@ -892,9 +892,7 @@ window.STATIONS = [
       "https://shout.realitatea.net:8001/rfmweb"
     ],
     "added": "2026-10-29",
-    "br": [
-      141
-    ]
+    "offline": true
   },
   {
     "id": "radio-plai",
@@ -984,10 +982,7 @@ window.STATIONS = [
     "streams": [
       "https://alexwolfradio.com:1040/stream"
     ],
-    "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "added": "2026-10-31"
   },
   {
     "id": "stil-mix-manele-107-9-mhz-fm",
@@ -1758,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

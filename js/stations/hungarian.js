@@ -130,9 +130,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.phost.hu:8004/retro"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "jazzy-soul",
@@ -163,7 +161,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "cool-fm-xbeat",
@@ -1747,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

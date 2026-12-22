@@ -333,9 +333,7 @@ window.STATIONS = [
       "https://zas3.ndx.co.za:8056/stream"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "good-news-community",
@@ -557,7 +555,10 @@ window.STATIONS = [
     "streams": [
       "https://cast3.my-control-panel.com/proxy/overvaalstereo/stream"
     ],
-    "added": "2026-12-21"
+    "added": "2026-12-21",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

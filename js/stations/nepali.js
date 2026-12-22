@@ -42,7 +42,9 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10828/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "ujyaalo-90-network",
@@ -169,7 +171,9 @@ window.STATIONS = [
       "https://stream.hamropatro.com/8112"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-harpal-90-9-mhz",
@@ -256,4 +260,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";

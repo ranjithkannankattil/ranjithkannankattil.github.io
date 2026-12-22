@@ -170,7 +170,9 @@ window.STATIONS = [
     "streams": [
       "https://securestream.casthost.net:8617/fm99"
     ],
-    "offline": true
+    "br": [
+      170
+    ]
   },
   {
     "id": "laluna",
@@ -224,7 +226,7 @@ window.STATIONS = [
       "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8"
     ],
     "br": [
-      90
+      89
     ]
   },
   {
@@ -358,7 +360,9 @@ window.STATIONS = [
       "https://mrpl.babrai.com/classics.mp3"
     ],
     "added": "2026-11-20",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-znad-wilii",
@@ -400,7 +404,10 @@ window.STATIONS = [
     "streams": [
       "https://radijas.liuteronai.lt/listen/liuteronu_radijas/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-21T22:27Z";
+window.STATIONS_CHECKED = "2026-12-22T07:39Z";
