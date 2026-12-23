@@ -256,6 +256,15 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "kool-fm-90-3",
+    "name": "Kool FM 90.3",
+    "category": "music",
+    "streams": [
+      "https://streaming.softnep.net:10944/;stream.nsv&type=mp3&volume=70"
+    ],
+    "added": "2026-12-23"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-23T20:18Z";

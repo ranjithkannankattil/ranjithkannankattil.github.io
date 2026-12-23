@@ -390,6 +390,69 @@ window.STATIONS = [
     "br": [
       96
     ]
+  },
+  {
+    "id": "galaxy-fm-100-2",
+    "name": "Galaxy FM 100.2",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/ahtmyttw5mftv"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "bukedde-fm",
+    "name": "Bukedde FM",
+    "category": "music",
+    "streams": [
+      "https://stream.hydeinnovations.com:2020/stream/bukeddefm/stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "crooze-fm-91-2",
+    "name": "Crooze FM 91.2",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/vyxwdk08apxtv"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "capital-fm-91-3-kampala",
+    "name": "Capital FM 91.3 Kampala",
+    "category": "music",
+    "streams": [
+      "https://capitalfm.cloudrad.io/stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "xfm-94-8-kampala",
+    "name": "XFM 94.8 Kampala",
+    "category": "music",
+    "streams": [
+      "https://stream.hydeinnovations.com:2020/stream/xfm/stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "sanyu-fm-88-2",
+    "name": "Sanyu FM 88.2",
+    "category": "music",
+    "streams": [
+      "https://s44.myradiostream.com:8138/stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "nrg-radio-uganda",
+    "name": "NRG Radio Uganda",
+    "category": "music",
+    "streams": [
+      "https://dc4.serverse.com/proxy/nrgugstream/stream"
+    ],
+    "added": "2026-12-23"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-23T20:18Z";

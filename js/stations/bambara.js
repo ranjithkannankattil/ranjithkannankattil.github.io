@@ -135,6 +135,51 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "radio-mali-infos",
+    "name": "Radio Mali Infos",
+    "category": "news",
+    "streams": [
+      "https://stream.zeno.fm/0t2nbk252k8uv"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "radio-dambe-bamako",
+    "name": "Radio Dambe Bamako",
+    "category": "music",
+    "streams": [
+      "https://stream.zenolive.com/pynbqy45xreuv"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "radio-star-fm-mali",
+    "name": "Radio Star FM Mali",
+    "category": "music",
+    "streams": [
+      "https://stream.zenolive.com/kfm9pwfskfeuv"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "web-radio-yafouke",
+    "name": "Web Radio Yafouke",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/62v1f6u70mzuv"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "beledougou-fm-2",
+    "name": "Beledougou FM 2",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/d0w1y213ry8uv"
+    ],
+    "added": "2026-12-23"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-23T20:18Z";

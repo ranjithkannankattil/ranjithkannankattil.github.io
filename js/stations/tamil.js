@@ -1843,6 +1843,69 @@ window.STATIONS = [
       "https://radio.wavespb.com/live/a8b9f00a52568fbd/a8b9f00a52568fbd.m3u8"
     ],
     "added": "2026-12-08"
+  },
+  {
+    "id": "tamil-catholic-radio",
+    "name": "Tamil Catholic Radio",
+    "category": "devotional",
+    "streams": [
+      "https://listen.radioking.com/radio/224683/stream/268186"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "ss-radio-natham",
+    "name": "SS Radio Natham",
+    "category": "music",
+    "streams": [
+      "https://cast6.asurahosting.com/proxy/ssradio/stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "thirudan-fm",
+    "name": "ThirudaN FM",
+    "category": "music",
+    "streams": [
+      "https://usa3.fastcast4u.com/proxy/thirudanfm?mp=/1"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "vijay-fm",
+    "name": "Vijay FM",
+    "category": "music",
+    "streams": [
+      "https://vijayfm-prabak78.radioca.st/stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "isai-fm-tamil",
+    "name": "Isai FM Tamil",
+    "category": "music",
+    "streams": [
+      "https://stream.tamilocean.com/isailive/"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "pothikai-fm",
+    "name": "Pothikai FM",
+    "category": "music",
+    "streams": [
+      "https://pothikaifm-unicast2u.radioca.st/stream.mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "theophony-tamil-christian-radio",
+    "name": "Theophony Tamil Christian Radio",
+    "category": "devotional",
+    "streams": [
+      "https://stream.theophony.com/listen/theophony_tamil_radio/radio.aac"
+    ],
+    "added": "2026-12-23"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-23T20:18Z";

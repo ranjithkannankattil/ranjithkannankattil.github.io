@@ -205,6 +205,69 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "offline": true
+  },
+  {
+    "id": "cherry-radio-music-24-7",
+    "name": "Cherry Radio Music 24/7",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/umt5gqmg3reuv"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "cherry-radio-nhac-tru-tinh",
+    "name": "Cherry Radio Nhạc Trữ Tình",
+    "category": "music",
+    "streams": [
+      "https://a11.asurahosting.com:6750/radio.mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "little-saigon-radio",
+    "name": "Little Saigon Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/kxynzu2qe7duv"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "bolsa-radio",
+    "name": "Bolsa Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zenolive.com/ueychbrzv9duv"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "rva-vietnamese",
+    "name": "RVA Vietnamese",
+    "category": "devotional",
+    "streams": [
+      "https://livestream.rvasia.org:8443/Vietnamese.mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "radio-ong-thap",
+    "name": "Radio Đồng Tháp",
+    "category": "news",
+    "streams": [
+      "https://618b88f69e53b.streamlock.net/THDTR/thdtradio/playlist.m3u8"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "tnt-atlanta-radio",
+    "name": "TNT Atlanta Radio",
+    "category": "music",
+    "streams": [
+      "https://cast4.servcast.net/proxy/longpham2/stream"
+    ],
+    "added": "2026-12-23"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-23T20:18Z";

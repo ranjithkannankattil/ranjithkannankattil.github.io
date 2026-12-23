@@ -489,6 +489,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "akashvani-punjabi",
+    "name": "Akashvani Punjabi",
+    "category": "news",
+    "streams": [
+      "https://radio.wavespb.com/live/5adc4acbbdd1f6cf/5adc4acbbdd1f6cf.m3u8"
+    ],
+    "added": "2026-12-23"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-23T20:18Z";

@@ -322,6 +322,88 @@ window.STATIONS = [
     "br": [
       288
     ]
+  },
+  {
+    "id": "antenna-5",
+    "name": "Antenna 5",
+    "category": "music",
+    "streams": [
+      "https://fms.off.net.mk:8000/antenna5.stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "retro-sky-radio-102-5",
+    "name": "Retro Sky Radio 102.5",
+    "category": "music",
+    "streams": [
+      "https://s1.skyradio.com.mk/retro.mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "jazz-fm-macedonia",
+    "name": "Jazz FM Macedonia",
+    "category": "music",
+    "streams": [
+      "https://radio.jazzfm.mk/listen/jazzfm/live"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "kanal-77",
+    "name": "Kanal 77",
+    "category": "music",
+    "streams": [
+      "https://radiocnd.mms.mk/proxy/offnet/stream",
+      "https://radiocnd.mms.mk/proxy/player/stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "stereolab-radio",
+    "name": "StereoLab Radio",
+    "category": "music",
+    "streams": [
+      "https://radiostream.neotel.mk/stereolab"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "urban-fm-90-8-skopje",
+    "name": "Urban FM 90.8 Skopje",
+    "category": "music",
+    "streams": [
+      "https://securestreams4.autopo.st:1668/stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "bum-kumanovo",
+    "name": "Bum Kumanovo",
+    "category": "music",
+    "streams": [
+      "https://iandonov.radioca.st/;stream/1"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "vink-radio",
+    "name": "Vink Radio",
+    "category": "music",
+    "streams": [
+      "https://eu10.fastcast4u.com/vinkradio"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "radiobar",
+    "name": "RadioBar",
+    "category": "music",
+    "streams": [
+      "https://visual.shoutca.st:8122/stream"
+    ],
+    "added": "2026-12-23"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-23T20:18Z";

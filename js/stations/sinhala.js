@@ -337,6 +337,33 @@ window.STATIONS = [
       "https://fahada-tv.aktharcrash.workers.dev/fahada-fm-sinhala.m3u8"
     ],
     "added": "2026-12-23"
+  },
+  {
+    "id": "neth-fm",
+    "name": "Neth FM",
+    "category": "music",
+    "streams": [
+      "https://cp11.serverse.com/proxy/nethfm/stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "tikiri-radio",
+    "name": "Tikiri Radio",
+    "category": "music",
+    "streams": [
+      "https://radio-station.widhura.lk/listen/tikiri-radio/radio.mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "dreamzlanka-fm",
+    "name": "DreamzLanka FM",
+    "category": "music",
+    "streams": [
+      "https://radio-station.hadawatha.lk/listen/dreamzlanka-fm/radio.mp3"
+    ],
+    "added": "2026-12-23"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-23T20:18Z";

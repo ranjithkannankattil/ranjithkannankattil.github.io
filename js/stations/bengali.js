@@ -420,6 +420,60 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "rajshahi-fm",
+    "name": "Rajshahi FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/nxfshdayjrdvv"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "radio-jkkniu",
+    "name": "Radio JKKNIU",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/risgdzpf1cxtv"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "radio-today-89-6",
+    "name": "Radio Today 89.6",
+    "category": "news",
+    "streams": [
+      "https://stream-285.surfernetwork.com/8wv4d8g4344tv"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "s-radio",
+    "name": "S-Radio",
+    "category": "music",
+    "streams": [
+      "https://as1.digitalsynapsebd.com/proxy/zkpnarpg/stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "radio-din-raat-93-6-fm",
+    "name": "Radio Din Raat 93.6 FM",
+    "category": "music",
+    "streams": [
+      "https://mtv.sunplex.live/Radio-dinraat/tracks-a1/mono.m3u8"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "radio-ullash",
+    "name": "Radio Ullash",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/gpgkgp9mp18uv.mp3"
+    ],
+    "added": "2026-12-23"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-23T20:18Z";

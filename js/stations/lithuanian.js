@@ -402,6 +402,106 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "radio-lietus",
+    "name": "Radio Lietus",
+    "category": "music",
+    "streams": [
+      "https://stream.m-1.fm/lietus/mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "m-1",
+    "name": "M-1",
+    "category": "music",
+    "streams": [
+      "https://stream.m-1.fm/m1/mp3",
+      "https://stream.m-1.fm/m1/aacp64"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "radiocentras",
+    "name": "Radiocentras",
+    "category": "music",
+    "streams": [
+      "https://stream2.rc.lt/rc128.mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "lrt-radijas",
+    "name": "LRT Radijas",
+    "category": "news",
+    "streams": [
+      "https://stream-live.lrt.lt/radijas/master.m3u8"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "m-1-dance",
+    "name": "M-1 Dance",
+    "category": "music",
+    "streams": [
+      "https://radio.m-1.fm/m-1dance/aac"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "top-fm",
+    "name": "TOP FM",
+    "category": "music",
+    "streams": [
+      "https://radio.topfm.lt/listen/topfm/topfm-320"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "mega-fm-taurage",
+    "name": "Mega FM Tauragė",
+    "category": "music",
+    "streams": [
+      "https://manoservas.synology.me:1443/listen/mega_fm/radio.mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "neringa-fm",
+    "name": "Neringa FM",
+    "category": "music",
+    "streams": [
+      "https://cast5.my-control-panel.com/proxy/mbadvent/neringafmnew_live"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "palanga-street-radio",
+    "name": "Palanga Street Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.palanga.live:8443/palanga128.mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "pulsas",
+    "name": "Pulsas",
+    "category": "music",
+    "streams": [
+      "https://pulsas.lt/stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "gold-fm",
+    "name": "Gold FM",
+    "category": "music",
+    "streams": [
+      "https://stream.goldfm.lt/goldfm.mp3"
+    ],
+    "added": "2026-12-23"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-23T20:18Z";

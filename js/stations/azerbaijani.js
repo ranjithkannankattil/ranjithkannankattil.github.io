@@ -430,6 +430,53 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "araz-fm-103-3",
+    "name": "Araz FM 103.3",
+    "category": "music",
+    "streams": [
+      "https://s39.myradiostream.com/5458/listen.mp3",
+      "https://s14.myradiostream.com/30454/listen.mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "media-fm-relax",
+    "name": "Media FM Relax",
+    "category": "music",
+    "streams": [
+      "https://icecast.livetv.az/mediarelax"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "anti-radio",
+    "name": "Anti Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.antiradio.net/radio/8000/mp3",
+      "https://stream.antiradio.net/listen/anti_radio/mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "saglam-radio",
+    "name": "Sağlam Radio",
+    "category": "music",
+    "streams": [
+      "https://s24.myradiostream.com/:17446/listen.mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "baku-jazz-radio",
+    "name": "Baku Jazz Radio",
+    "category": "music",
+    "streams": [
+      "https://a9.asurahosting.com/listen/bakujazzredio/radio.mp3"
+    ],
+    "added": "2026-12-23"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-23T20:18Z";
