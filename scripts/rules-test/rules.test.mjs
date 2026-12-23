@@ -226,7 +226,8 @@ test("listening: per-device map on your own account; anonymous total grows by at
 });
 
 test("listens: anonymous minutes per station per day, 1-30 at a time, nothing else", async () => {
-  const d = (u) => doc(db(u), "listens/2026-11-14/s/malayalam:radiomango");
+  const today = new Date().toISOString().slice(0, 10);
+  const d = (u) => doc(db(u), `listens/${today}/s/malayalam:radiomango`);
   await assertSucceeds(setDoc(d(null), { m: 3 }));
   await assertSucceeds(getDoc(d(null)));
   await assertSucceeds(setDoc(d(null), { m: 30 }));
@@ -234,7 +235,9 @@ test("listens: anonymous minutes per station per day, 1-30 at a time, nothing el
   await assertFails(setDoc(d(null), { m: 20 }));
   await assertFails(setDoc(d(null), { m: 31, who: "x" }));
   await assertFails(setDoc(doc(db(null), "listens/yesterday/s/malayalam:radiomango"), { m: 1 }));
-  await assertFails(setDoc(doc(db(null), "listens/2026-11-14/s/nocolon"), { m: 1 }));
+  await assertFails(setDoc(doc(db(null), `listens/${today}/s/nocolon`), { m: 1 }));
+  await assertFails(setDoc(doc(db(null), "listens/2026-11-14/s/malayalam:radiomango"), { m: 1 }));   // an old day
+  await assertFails(setDoc(doc(db(null), "listens/2099-01-01/s/malayalam:radiomango"), { m: 1 }));   // a future day
 });
 
 test("votes: one collection-group read for the nightly stats; still nobody else's to write", async () => {
