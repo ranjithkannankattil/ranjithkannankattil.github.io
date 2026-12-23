@@ -72,6 +72,10 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   `listens/<day>/s/<collection:station>`; every night `station-stats.yml` runs `scripts/build_station_stats.py` (no Claude)
   and writes `js/station-stats.json` (this week's minutes, star averages). Both read that file; `sw.js` never caches it.
   Runs at 08:25 and 14:10 UTC, after Firestore's free daily allowance renews (08:00 UTC); the old early run failed 17-19 Dec 2026.
+- **Station audit** (23 Dec 2026): `python3 scripts/audit_stations.py [collections] [--json f] [--fail-on kinds]` reports dead, duplicate,
+  misfiled, http-only and untidy stations offline from the repo's files; `scripts/fix_station_names.py [--write]` makes only safe name
+  tidy-ups (ids never change). Station names for the stats page live in `js/station-names.json` (nightly), not in station-stats.json.
+  Pending app fix on `radio-native-dev` (Dev build + device tests passed 23 Dec): only the app itself may send alarm/resume/close.
 - **Radio Velvet in numbers** (`radio-stats.html`, his ask 19 Dec 2026): public page of everyone's listening from station-stats.json
   (incl. `names`) + the velvet-live Worker counts only; no Firestore reads. Linked from the Radio page's Info. Listeners' own links (`mine:`) and removed stations aren't listed.
 - **Settings** (page: `js/radio-settings.js`, localStorage `rv-settings`; app: Settings.kt): 15 colour themes with Malayalam
