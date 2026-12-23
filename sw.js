@@ -19,7 +19,7 @@ self.addEventListener("fetch", (e) => {
   const same = url.origin === location.origin;
   if (!same && !fonts.test(req.url)) return;
   if (same && url.pathname.startsWith("/downloads/")) return; // app downloads: always fresh, never cached
-  if (same && url.pathname === "/js/station-stats.json") return; // nightly radio stats: changes daily, never cached here
+  if (same && (url.pathname === "/js/station-stats.json" || url.pathname === "/js/station-names.json")) return; // nightly radio stats: never cached here
   if (same && url.pathname.startsWith("/js/energy-")) return; // energy dashboard data: refreshed weekly, never cached here
   if (same && url.pathname.startsWith("/js/nursing-")) return; // nursing jobs: refreshed twice a week, never cached here
   if (same && (url.pathname.startsWith("/__/") || url.pathname.startsWith("/js/stations/"))) {

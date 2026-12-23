@@ -31,7 +31,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
             python3 scripts/build_station_stats.py | tee -a "$GITHUB_STEP_SUMMARY"
-            git add js/station-stats.json
+            git add js/station-stats.json js/station-names.json
             if git diff --cached --quiet; then echo "No change."; exit 0; fi
             git commit -qm "Radio: station stats $(TZ=Asia/Kolkata date "+%F") (most heard, top rated)"
             if git push -q origin HEAD:main; then exit 0; fi

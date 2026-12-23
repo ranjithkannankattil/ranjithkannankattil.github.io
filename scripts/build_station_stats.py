@@ -18,6 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "js" / "station-stats.json"
+NAMES = ROOT / "js" / "station-names.json"   # only the public statistics page needs names; kept out of the Radio page's file
 KEY = "AIzaSyDGsaqqamWbS6RCtyU9v54o-oqZqYzdDEo"   # public web key (already in js/firebase-config.js)
 DOCS = "https://firestore.googleapis.com/v1/projects/ranjithkb-radio/databases/(default)/documents"
 
@@ -156,8 +157,9 @@ def main() -> None:
             "perday": dict(sorted(perday.items())[-800:]),
             "hearts": dict(sorted(hearts().items())), "tags": dict(sorted(tags().items())),
             "moodsExtra": dict(sorted(tags("moodlist", sep=False).items()))}
-    data["names"] = dict(sorted(station_names(set(data["week"]) | set(data["total"]) | set(data["hearts"])).items()))
+    names = dict(sorted(station_names(set(data["week"]) | set(data["total"]) | set(data["hearts"])).items()))
     OUT.write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False) + "\n")
+    NAMES.write_text(json.dumps(names, separators=(",", ":"), ensure_ascii=False) + "\n")
     print(f"{len(week)} stations heard this week, {len(data['ratings'])} rated")
 
 

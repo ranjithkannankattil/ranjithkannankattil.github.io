@@ -69,9 +69,13 @@
   async function main() {
     $("year").textContent = new Date().getFullYear();
     let j;
-    try { const r = await fetch("js/station-stats.json", { cache: "no-cache" }); j = await r.json(); }
+    try {
+      const [r, n] = await Promise.all([fetch("js/station-stats.json", { cache: "no-cache" }),
+        fetch("js/station-names.json", { cache: "no-cache" }).catch(() => null)]);
+      j = await r.json();
+      names = (n && n.ok ? await n.json().catch(() => null) : null) || j.names || {};   // j.names: files built before the split
+    }
     catch { $("allHours").textContent = "–"; return; }
-    names = j.names || {};
     const perday = j.perday || {};
     // the headline is the same all-time total as the Radio page: the live counter (begun 9 Nov 2026, also fed by older
     // app versions that don't send per-station minutes), or the nightly file if that says more or the counter can't be read
