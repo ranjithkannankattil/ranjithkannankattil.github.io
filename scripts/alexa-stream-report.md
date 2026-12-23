@@ -1,24 +1,31 @@
 ## Alexa stream check
 
-Malayalam: **96 of 103** play the way an Echo needs.
-All checked: 170 of 178.
+Malayalam: **106 of 114** play the way an Echo needs.
+All checked: 180 of 189.
 
 | Station | Language | Result |
 |---|---|---|
+| AIR Alappuzha | malayalam | ❌ URLError: <urlopen error _ssl.c:994: The handshake operation timed out> |
 | Deshavani FM | malayalam | ❌ URLError: <urlopen error timed out> |
 | Hit 96.7 (AE only) | malayalam | ❌ HTTPError: HTTP Error 401: Unauthorized |
-| My Radio FM | malayalam | ❌ HTTPError: HTTP Error 401: Unauthorized |
 | Paattupetti | malayalam | ❌ HTTPError: HTTP Error 403: Station config not found (Redis) |
 | Puthiyerushalem | malayalam | ❌ HTTPError: HTTP Error 403: Station config not found (Redis) |
+| Raagam AIR 24*7 | malayalam | ❌ URLError: <urlopen error _ssl.c:994: The handshake operation timed out> |
 | Radio Wind | malayalam | ❌ HTTPError: HTTP Error 403: Station config not found (Redis) |
 | Shalom Radio | malayalam | ❌ HTTPError: HTTP Error 403: Station config not found (Redis) |
 | 98.6 FM | malayalam | ✅ 200 audio/mpeg 16384B |
 | AIR Akashvani Malayalam | malayalam | ✅ 200 application/vnd.apple.mpegurl 371B |
-| AIR Alappuzha | malayalam | ✅ 200 application/vnd.apple.mpegurl 93B |
 | AIR Ananthapuri FM | malayalam | ✅ 200 application/vnd.apple.mpegurl 93B |
-| AIR Kozhikode (Calicut) | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
+| AIR Devikulam | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
+| AIR FM Rainbow Kochi | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
+| AIR Kannur | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
+| AIR Kavaratti (Lakshadweep) | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
+| AIR Kochi FM | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
+| AIR Kozhikode (Calicut) | malayalam | ✅ 200 application/vnd.apple.mpegurl 369B |
 | AIR Kozhikode FM | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
 | AIR Malayalam | malayalam | ✅ 200 application/vnd.apple.mpegurl 371B |
+| AIR Manjeri FM | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
+| AIR Thrissur | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
 | AR Radio | malayalam | ✅ 200 audio/mpeg 16384B |
 | AVE FM (Mananthavady) | malayalam | ✅ 200 audio/mpeg 16384B |
 | Aaha FM | malayalam | ✅ 200 audio/mpeg 16384B |
@@ -31,6 +38,7 @@ All checked: 170 of 178.
 | Aural Oldies | malayalam | ✅ 200 audio/mpeg 16384B |
 | Aural Radio | malayalam | ✅ 200 audio/mpeg 16384B |
 | Bafa Radio | malayalam | ✅ 200 audio/mpeg 16384B |
+| Benziger FM | malayalam | ✅ 200 audio/mpeg 16384B |
 | Bhakthi Radio | malayalam | ✅ 200 audio/mpeg 16384B |
 | DVN Radio | malayalam | ✅ 200 audio/mpeg 16384B |
 | Devotional Radio | malayalam | ✅ 200 audio/mpeg 16384B |
@@ -38,18 +46,20 @@ All checked: 170 of 178.
 | Ente Radio | malayalam | ✅ 200 audio/mpeg 16384B |
 | Ephphatha | malayalam | ✅ 200 audio/mpeg 16384B |
 | FM City 100.1 | malayalam | ✅ 200 audio/mpeg 16384B |
-| Global Radio | malayalam | ✅ 200 audio/mpeg 16384B |
+| Global Radio | malayalam | ✅ 200 audio/aac 16384B |
 | Hallos Radio | malayalam | ✅ 200 audio/aacp 16384B |
 | Hello Radio | malayalam | ✅ 200 audio/mpeg 16384B |
 | Home FM | malayalam | ✅ 200 audio/mpeg 16384B |
 | Ilmussalaf Radio | malayalam | ✅ 200 audio/mpeg 16384B |
 | Jesus Radio Malayalam | malayalam | ✅ 200 audio/mpeg 16384B |
+| June FM | malayalam | ✅ 200 audio/mpeg 16384B |
 | KJ Yesudas Hits | malayalam | ✅ 200 audio/mpeg 16384B |
 | KS Chitra Hits | malayalam | ✅ 200 audio/mpeg 16384B |
 | Kaathoram | malayalam | ✅ 200 audio/mpeg 16384B |
 | Kairali News | malayalam | ✅ 200 application/vnd.apple.mpegurl 370B |
 | Kairaly TV | malayalam | ✅ 200 application/vnd.apple.mpegurl 182B |
 | Kalabhavan Mani Radio | malayalam | ✅ 200 audio/mpeg 16384B |
+| Karunasai Radio | malayalam | ✅ 200 application/x-mpegurl 217B |
 | Live FM 1072 | malayalam | ✅ 200 audio/aac 16384B |
 | Luminous FM | malayalam | ✅ 200 audio/mpeg 16384B |
 | Mala90 | malayalam | ✅ 200 audio/mpeg 16384B |
@@ -60,6 +70,7 @@ All checked: 170 of 178.
 | Mohanlal Hits | malayalam | ✅ 200 audio/mpeg 16384B |
 | Music FM | malayalam | ✅ 200 audio/mpeg 16384B |
 | Muthnabi Radio | malayalam | ✅ 200 audio/mpeg 16384B |
+| My Radio FM | malayalam | ✅ 200 audio/mpeg 16384B |
 | N Devotional | malayalam | ✅ 200 audio/mpeg 16384B |
 | Naadan Chaaya Radio (Ireland) | malayalam | ✅ 200 audio/aac 16384B |
 | Nammude UK | malayalam | ✅ 200 audio/aac 16384B |
@@ -68,11 +79,10 @@ All checked: 170 of 178.
 | Oye Radio | malayalam | ✅ 200 audio/mpeg 16384B |
 | Peace Radio | malayalam | ✅ 200 audio/mpeg 16384B |
 | Peace Radio Qur'an | malayalam | ✅ 200 audio/mpeg 16384B |
-| Planet FM 104.6 (NZ) | malayalam | ✅ 200 application/vnd.apple.mpegurl 106B |
+| Planet FM 104.6 (NZ) | malayalam | ✅ 200 application/vnd.apple.mpegurl 105B |
 | Planet black | malayalam | ✅ 200 audio/aacp 16384B |
 | Pranayam Radio | malayalam | ✅ 200 audio/mpeg 16384B |
 | Premam FM | malayalam | ✅ 200 audio/mpeg 16384B |
-| Raagam AIR 24*7 | malayalam | ✅ 200 application/vnd.apple.mpegurl 263B |
 | Radio 90 FM | malayalam | ✅ 200 audio/aacp 16384B |
 | Radio Beats | malayalam | ✅ 200 audio/mpeg 16384B |
 | Radio CU (University of Calicut) | malayalam | ✅ 200 audio/mpeg 16384B |
@@ -82,7 +92,8 @@ All checked: 170 of 178.
 | Radio Kochi | malayalam | ✅ 200 application/x-mpegurl 205B |
 | Radio Lemon New Zealand | malayalam | ✅ 200 audio/aac 16384B |
 | Radio Lime | malayalam | ✅ 200 audio/mpeg 16384B |
-| Radio Malabar | malayalam | ✅ 200 application/x-mpegurl 208B |
+| Radio Macfast 90.4 | malayalam | ✅ 200 audio/mpeg 16384B |
+| Radio Malabar | malayalam | ✅ 200 application/x-mpegurl 207B |
 | Radio Malayalam | malayalam | ✅ 200 audio/mpeg 16384B |
 | Radio Maria | malayalam | ✅ 200 audio/aacp 16384B |
 | Radio Mattoli | malayalam | ✅ 200 audio/mpeg 16384B |
