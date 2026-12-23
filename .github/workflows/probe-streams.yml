@@ -13,4 +13,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q imageio-ffmpeg || true
-      - run: python3 scripts/probe_stream.py ${{ inputs.urls }}
+      # the links come in as data, never as part of the command: a "&" or ";" in a link can't run anything
+      - env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          set -f
+          read -ra LINKS <<< "$URLS"
+          python3 scripts/probe_stream.py "${LINKS[@]}"
