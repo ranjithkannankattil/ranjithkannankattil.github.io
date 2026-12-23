@@ -1487,12 +1487,10 @@ window.STATIONS = [
     "name": "Radio Hala",
     "category": "news",
     "streams": [
-      "https://listen-halafm.sharp-stream.com/halafmlow.mp3",
       "https://hala-alrayamedia.radioca.st/;"
     ],
     "added": "2026-11-05",
     "br": [
-      64,
       160
     ]
   },

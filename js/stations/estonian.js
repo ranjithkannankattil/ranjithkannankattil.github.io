@@ -18,9 +18,11 @@ window.STATIONS = [
     "name": "Võmba FM",
     "category": "music",
     "streams": [
-      "https://c4.radioboss.fm:18123/stream"
+      "https://c4.radioboss.fm:18123/stream",
+      "https://c4.radioboss.fm:18123/live"
     ],
     "br": [
+      320,
       320
     ]
   },
@@ -287,19 +289,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://icecast.err.ee/raadio2.opus"
-    ]
-  },
-  {
-    "id": "vomba-fm-2",
-    "name": "Vömba FM",
-    "category": "music",
-    "streams": [
-      "https://c4.radioboss.fm:18123/live",
-      "https://c4.radioboss.fm:18123/stream"
-    ],
-    "br": [
-      320,
-      320
     ]
   },
   {

@@ -630,18 +630,6 @@ window.STATIONS = [
     ]
   },
   {
-    "id": "antena-1-porto-alegre",
-    "name": "Antena 1 - Porto Alegre",
-    "category": "music",
-    "streams": [
-      "https://antenaone.crossradio.com.br/stream/1"
-    ],
-    "added": "2026-10-24",
-    "br": [
-      96
-    ]
-  },
-  {
     "id": "radio-joli-mpb",
     "name": "Rádio Joli MPB",
     "category": "music",
@@ -993,18 +981,6 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "hidden": true
-  },
-  {
-    "id": "radio-grenal",
-    "name": "Rádio Grenal",
-    "category": "news",
-    "streams": [
-      "https://grenal.audiostream.com.br:20000/aac"
-    ],
-    "added": "2026-10-29",
-    "br": [
-      48
-    ]
   },
   {
     "id": "radio-dance-music-anos-2000",

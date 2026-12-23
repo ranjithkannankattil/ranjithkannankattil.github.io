@@ -476,12 +476,10 @@ window.STATIONS = [
     "name": "Lounge FM",
     "category": "music",
     "streams": [
-      "https://cast.mediaonline.net.ua/chillout320",
       "https://cast.mediaonline.net.ua/loungefm320"
     ],
     "added": "2026-10-22",
     "br": [
-      320,
       320
     ]
   },
@@ -1532,7 +1530,8 @@ window.STATIONS = [
     "name": "1000 HITS 80s",
     "category": "music",
     "streams": [
-      "https://c2.auracast.net:8048/stream"
+      "https://c2.auracast.net:8048/stream",
+      "https://stream.laut.fm/hits_80s"
     ],
     "added": "2026-12-01"
   },
@@ -1606,20 +1605,6 @@ window.STATIONS = [
     "added": "2026-12-02",
     "br": [
       128
-    ]
-  },
-  {
-    "id": "hits-80s",
-    "name": "HITS 80s",
-    "category": "music",
-    "streams": [
-      "https://stream.laut.fm/hits_80s",
-      "https://c2.auracast.net:8048/stream"
-    ],
-    "added": "2026-12-02",
-    "br": [
-      128,
-      0
     ]
   },
   {

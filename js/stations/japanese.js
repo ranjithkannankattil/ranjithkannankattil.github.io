@@ -288,17 +288,6 @@ window.STATIONS = [
     ]
   },
   {
-    "id": "big-b-radio",
-    "name": "Big B Radio亚洲音乐台",
-    "category": "music",
-    "streams": [
-      "https://antares.dribbcast.com/proxy/apop?mp=/s"
-    ],
-    "br": [
-      128
-    ]
-  },
-  {
     "id": "real-love-music-radio-future-funk",
     "name": "Real Love Music - Radio Future Funk",
     "category": "music",

@@ -230,9 +230,11 @@ window.STATIONS = [
     "name": "VOKS Radio Bali 102 FM",
     "category": "music",
     "streams": [
-      "https://a3.alhastream.com:4010/radio"
+      "https://a3.alhastream.com:4010/radio",
+      "https://a3.alhastream.com:4000/radio"
     ],
     "br": [
+      128,
       128
     ]
   },
@@ -864,20 +866,6 @@ window.STATIONS = [
     "added": "2026-10-28",
     "br": [
       160
-    ]
-  },
-  {
-    "id": "voks-radio-bali",
-    "name": "VOKS Radio Bali",
-    "category": "music",
-    "streams": [
-      "https://a3.alhastream.com:4010/radio",
-      "https://a3.alhastream.com:4000/radio"
-    ],
-    "added": "2026-10-28",
-    "br": [
-      128,
-      128
     ]
   },
   {

@@ -722,18 +722,6 @@ window.STATIONS = [
     ]
   },
   {
-    "id": "latvijas-kristigais-radio-2",
-    "name": "Latvijas Kristigais Radio",
-    "category": "music",
-    "streams": [
-      "https://radio.lkr.lv/"
-    ],
-    "added": "2026-12-02",
-    "br": [
-      128
-    ]
-  },
-  {
     "id": "alise-plus",
     "name": "ALISE PLUS - КАЧАЕМ",
     "category": "music",

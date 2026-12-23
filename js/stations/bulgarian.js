@@ -7,10 +7,12 @@ window.STATIONS = [
     "name": "Energy NRJ Bulgaria",
     "category": "music",
     "streams": [
-      "https://play.global.audio/nrj128"
+      "https://play.global.audio/nrj128",
+      "https://29003.live.streamtheworld.com/RADIO_ENERGYAAC_L.aac?dist=WEBSITEBG&dist=DESKTOP"
     ],
     "br": [
-      128
+      128,
+      48
     ]
   },
   {
@@ -1208,20 +1210,6 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      48
-    ]
-  },
-  {
-    "id": "radio-energy-nrj-bulgaria",
-    "name": "Radio Energy NRJ Bulgaria",
-    "category": "music",
-    "streams": [
-      "https://play.global.audio/nrj128",
-      "https://29003.live.streamtheworld.com/RADIO_ENERGYAAC_L.aac?dist=WEBSITEBG&dist=DESKTOP"
-    ],
-    "added": "2026-12-04",
-    "br": [
-      128,
       48
     ]
   },

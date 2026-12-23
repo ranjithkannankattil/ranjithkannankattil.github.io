@@ -238,20 +238,6 @@ window.STATIONS = [
     ]
   },
   {
-    "id": "cape-talk",
-    "name": "Cape Talk",
-    "category": "world",
-    "streams": [
-      "https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC?dist=CapeTalkWeb&pname=TDSdk",
-      "https://22733.live.streamtheworld.com/CAPE_TALK_SC"
-    ],
-    "where": "South Africa",
-    "br": [
-      32,
-      64
-    ]
-  },
-  {
     "id": "702-johannesburg",
     "name": "702 Johannesburg",
     "category": "world",
@@ -1560,12 +1546,14 @@ window.STATIONS = [
     "name": "Cape Talk 567",
     "category": "world",
     "streams": [
-      "https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC?dist=CapeTalkWeb&pname=TDSdk"
+      "https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC?dist=CapeTalkWeb&pname=TDSdk",
+      "https://22733.live.streamtheworld.com/CAPE_TALK_SC"
     ],
     "added": "2026-11-06",
     "where": "South Africa",
     "br": [
-      32
+      32,
+      64
     ]
   },
   {

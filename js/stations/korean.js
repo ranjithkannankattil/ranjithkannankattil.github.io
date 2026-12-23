@@ -272,18 +272,6 @@ window.STATIONS = [
     ]
   },
   {
-    "id": "mbc-fm4u",
-    "name": "MBC FM4U",
-    "category": "music",
-    "streams": [
-      "https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8"
-    ],
-    "added": "2026-10-23",
-    "br": [
-      37
-    ]
-  },
-  {
     "id": "mbc-fm",
     "name": "MBC FM",
     "category": "music",
@@ -311,18 +299,6 @@ window.STATIONS = [
     "id": "fm105-2",
     "name": "평양FM105.2",
     "category": "music",
-    "streams": [
-      "https://listen7.myradio24.com/69366"
-    ],
-    "added": "2026-10-23",
-    "br": [
-      128
-    ]
-  },
-  {
-    "id": "fm-2",
-    "name": "평양FM",
-    "category": "news",
     "streams": [
       "https://listen7.myradio24.com/69366"
     ],
@@ -738,18 +714,6 @@ window.STATIONS = [
       "https://serverkw.quran-uni.com:8136/;"
     ],
     "added": "2026-11-03",
-    "br": [
-      128
-    ]
-  },
-  {
-    "id": "big-b-radio",
-    "name": "Big B Radio亚洲音乐台",
-    "category": "music",
-    "streams": [
-      "https://antares.dribbcast.com/proxy/apop?mp=/s"
-    ],
-    "added": "2026-11-13",
     "br": [
       128
     ]

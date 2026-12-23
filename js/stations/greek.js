@@ -1495,16 +1495,6 @@ window.STATIONS = [
     ]
   },
   {
-    "id": "blue-space",
-    "name": "Blue Space",
-    "category": "music",
-    "streams": [
-      "https://sp1.19cloudsnetwork.gr/8008/stream"
-    ],
-    "added": "2026-11-05",
-    "offline": true
-  },
-  {
     "id": "aktina-104-7",
     "name": "Aktina 104.7 Της Καρδιάς σου Λαϊκά",
     "category": "music",
@@ -1608,18 +1598,6 @@ window.STATIONS = [
       "https://rdst.win:48198/live"
     ],
     "added": "2026-11-06",
-    "br": [
-      192
-    ]
-  },
-  {
-    "id": "deejay-97-5-greece-corfu",
-    "name": "DeeJay 97.5 Greece Corfu",
-    "category": "music",
-    "streams": [
-      "https://sh.onweb.gr:7083/stream"
-    ],
-    "added": "2026-11-07",
     "br": [
       192
     ]

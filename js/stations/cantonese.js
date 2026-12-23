@@ -267,19 +267,6 @@ window.STATIONS = [
     ]
   },
   {
-    "id": "bridge-radio-hits-2",
-    "name": "Bridge Radio - 华语 HITS （2）",
-    "category": "music",
-    "streams": [
-      "https://das-edge14-live365-dal02.cdnstream.com/a57743_2",
-      "https://streaming.live365.com/a57743_2"
-    ],
-    "br": [
-      320,
-      320
-    ]
-  },
-  {
     "id": "station-17",
     "name": "广东新闻广播",
     "category": "news",
@@ -400,10 +387,12 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://das-edge14-live365-dal02.cdnstream.com/a57743_2",
-      "https://das-edge11-live365-dal03.cdnstream.com/a57743_2"
+      "https://das-edge11-live365-dal03.cdnstream.com/a57743_2",
+      "https://streaming.live365.com/a57743_2"
     ],
     "added": "2026-10-22",
     "br": [
+      320,
       320,
       320
     ]

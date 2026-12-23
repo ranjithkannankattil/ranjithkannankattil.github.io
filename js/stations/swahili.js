@@ -376,12 +376,10 @@ window.STATIONS = [
     "name": "Radio Jambo",
     "category": "news",
     "streams": [
-      "https://cast3.asurahosting.com/proxy/jambocom/stream",
       "https://radiojambo-atunwadigital.streamguys1.com/radiojambo"
     ],
     "added": "2026-10-27",
     "br": [
-      96,
       64
     ]
   },

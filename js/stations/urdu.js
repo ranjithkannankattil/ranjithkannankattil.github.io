@@ -156,17 +156,6 @@ window.STATIONS = [
     ]
   },
   {
-    "id": "fm-101-islamabad",
-    "name": "FM 101 Islamabad",
-    "category": "music",
-    "streams": [
-      "https://whmsonic.radio.gov.pk:7008/stream"
-    ],
-    "br": [
-      128
-    ]
-  },
-  {
     "id": "love-islam-radio",
     "name": "Love Islam Radio",
     "category": "devotional",

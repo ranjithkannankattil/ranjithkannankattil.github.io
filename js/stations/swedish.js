@@ -79,17 +79,6 @@ window.STATIONS = [
     ]
   },
   {
-    "id": "mix-megapol",
-    "name": "Mix Megapol",
-    "category": "music",
-    "streams": [
-      "https://live-bauerse-fm.sharp-stream.com/mixmegapol_instream_se_mp3"
-    ],
-    "br": [
-      128
-    ]
-  },
-  {
     "id": "pirate-rock-vastkustens-basta-rock",
     "name": "Pirate Rock Västkustens bästa rock",
     "category": "music",
