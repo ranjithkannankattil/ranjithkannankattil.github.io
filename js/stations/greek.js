@@ -1093,8 +1093,7 @@ window.STATIONS = [
     "streams": [
       "https://sp1.19cloudsnetwork.gr/8008/stream?1701442520261"
     ],
-    "added": "2026-10-31",
-    "offline": true
+    "added": "2026-10-31"
   },
   {
     "id": "sokfm-104-8",
@@ -1733,6 +1732,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "adn-fm",
+    "name": "ADN FM",
+    "category": "devotional",
+    "streams": [
+      "https://s5.citrus3.com:8828/stream"
+    ],
+    "added": "2026-12-23"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

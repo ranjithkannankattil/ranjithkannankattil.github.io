@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -361,7 +361,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -447,6 +447,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.radiorakel.no/radiorakel_hq"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -1010,7 +1013,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-07",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1206,4 +1209,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

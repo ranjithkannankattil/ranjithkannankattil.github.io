@@ -68,6 +68,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://astreaming.edi.ro:8443/EuropaFM_aac"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -130,6 +133,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -1589,9 +1595,7 @@ window.STATIONS = [
       "https://gold.streamguys1.com/softrock.mp3"
     ],
     "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "west-city-radio",
@@ -1750,4 +1754,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

@@ -409,7 +409,9 @@ window.STATIONS = [
       "https://cast4.my-control-panel.com/proxy/ekogeado/stream"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-brezice-eu",
@@ -542,6 +544,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "radio-fox-velenje-slovenija",
+    "name": "Radio FOX Velenje (Slovenija)",
+    "category": "music",
+    "streams": [
+      "https://a7.asurahosting.com/listen/radio_fox_velenje/radio.mp3"
+    ],
+    "added": "2026-12-23"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

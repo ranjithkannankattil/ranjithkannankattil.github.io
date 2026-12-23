@@ -86,7 +86,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/umunthu"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -162,7 +162,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/yetu"
     ],
     "br": [
-      120
+      64
     ]
   },
   {
@@ -215,8 +215,9 @@ window.STATIONS = [
     "streams": [
       "https://host2.streamafrica.net/listen/mzati_radio/radio.mp3"
     ],
-    "offline": true,
-    "hidden": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "police-fm-malawi",
@@ -301,7 +302,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/mlimi"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -388,9 +389,7 @@ window.STATIONS = [
     "streams": [
       "https://lbsradio-dexterity.radioca.st/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "marweltan-radio59",
@@ -549,4 +548,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

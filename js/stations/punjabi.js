@@ -414,10 +414,7 @@ window.STATIONS = [
     "streams": [
       "https://s8.voscast.com/cdn/?k=67baed255b875&m=;stream1740303687963/1"
     ],
-    "added": "2026-10-24",
-    "br": [
-      32
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "translation-of-the-quran-in-punjabi",
@@ -450,7 +447,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8651d3d0c2021750/8651d3d0c2021750.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "fm-rainbow-jalandhar",
@@ -468,7 +466,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8d1636496b33c77e/8d1636496b33c77e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-ludhiana",
@@ -492,4 +491,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

@@ -47,7 +47,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -84,7 +84,7 @@ window.STATIONS = [
       "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3"
     ],
     "br": [
-      95,
+      96,
       128,
       128
     ]
@@ -220,7 +220,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      95
+      96
     ]
   },
   {
@@ -276,7 +276,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/willy.mp3"
     ],
     "br": [
-      96,
+      95,
       128
     ]
   },
@@ -607,9 +607,7 @@ window.STATIONS = [
       "https://stream.qmusic.nl/fouteuur/aac"
     ],
     "added": "2026-10-23",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "538",
@@ -713,7 +711,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1369,7 +1367,9 @@ window.STATIONS = [
       "https://server-27.stream-server.nl:8192/stream"
     ],
     "added": "2026-11-03",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-continu",
@@ -1463,7 +1463,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1523,7 +1523,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1793,4 +1793,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

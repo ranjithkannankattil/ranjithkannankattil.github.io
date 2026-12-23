@@ -53,7 +53,6 @@ window.STATIONS = [
     "streams": [
       "https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8"
     ],
-    "offline": true,
     "br": [
       138
     ]
@@ -802,4 +801,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

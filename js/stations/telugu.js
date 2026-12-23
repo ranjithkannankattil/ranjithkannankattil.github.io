@@ -37,10 +37,12 @@ window.STATIONS = [
     "name": "AIR Telugu",
     "category": "music",
     "streams": [
+      "https://stream-151.zeno.fm/7kbt507d3qzuv",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio032/playlist.m3u8"
     ],
     "br": [
-      95
+      64,
+      0
     ]
   },
   {
@@ -60,7 +62,8 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://radio.wavespb.com/live/1c701f7b70df2568/1c701f7b70df2568.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "universal-health-radio",
@@ -90,7 +93,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.wavespb.com/live/3a02c5c035815bb9/3a02c5c035815bb9.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "fm-rainbow-vijayawada",
@@ -107,7 +111,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/89969ad91f106dde/89969ad91f106dde.m3u8"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "akashvani-nizamabad",
@@ -116,7 +121,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/5d9989b5189a8f4a/5d9989b5189a8f4a.m3u8"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "akashvani-tirupati",
@@ -125,7 +131,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/1119aa26b4e9f653/1119aa26b4e9f653.m3u8"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "fm-rainbow-visakhapatnam",
@@ -134,7 +141,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/147314c8aedf4389/147314c8aedf4389.m3u8"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "live-fm",
@@ -155,7 +163,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/b11784e3b37b7620/b11784e3b37b7620.m3u8"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "offline": true
   },
   {
     "id": "akashvani-visakhapatnam",
@@ -164,7 +173,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8362d532bd498fd0/8362d532bd498fd0.m3u8"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "offline": true
   },
   {
     "id": "fm-simhapuri-nellore",
@@ -173,7 +183,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8bc9175bb717c13b/8bc9175bb717c13b.m3u8"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "offline": true
   },
   {
     "id": "voice-of-truth-radio-telugu",
@@ -227,7 +238,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/deae7120a205bfff/deae7120a205bfff.m3u8"
     ],
-    "added": "2026-11-13"
+    "added": "2026-11-13",
+    "offline": true
   },
   {
     "id": "akashvani-anantapur",
@@ -236,7 +248,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/3bcd83926d6c3cca/3bcd83926d6c3cca.m3u8"
     ],
-    "added": "2026-11-13"
+    "added": "2026-11-13",
+    "offline": true
   },
   {
     "id": "akashvani-aadilabad",
@@ -245,7 +258,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/e47c5f0cec4af335/e47c5f0cec4af335.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-kadapa",
@@ -254,7 +268,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/26ec521ec4f7c684/26ec521ec4f7c684.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-kurnool",
@@ -263,7 +278,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/57d77b93b7580e24/57d77b93b7580e24.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-andhra-pradesh",
@@ -275,4 +291,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

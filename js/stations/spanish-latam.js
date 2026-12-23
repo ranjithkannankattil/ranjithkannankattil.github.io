@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      68
+      67
     ]
   },
   {
@@ -340,7 +340,9 @@ window.STATIONS = [
     "streams": [
       "https://chino.republicahosting.com:2316/live"
     ],
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "radio-veronica",
@@ -1299,9 +1301,7 @@ window.STATIONS = [
       "https://lakalle.egostreaming.pe/radio/a7b9c3e4567f8d0123456789/"
     ],
     "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rumba-98-1-fm",
@@ -1767,4 +1767,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

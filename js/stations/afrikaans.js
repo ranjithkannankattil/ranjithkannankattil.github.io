@@ -84,9 +84,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s5.radio.co/s68c6f4028/listen"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -229,7 +226,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -333,9 +330,7 @@ window.STATIONS = [
       "https://zas3.ndx.co.za:8056/stream"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "good-news-community",
@@ -563,6 +558,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "moxx-radio",
+    "name": "MOXX Radio",
+    "category": "news",
+    "streams": [
+      "https://pstnet3.shoutcastnet.com:10364/stream"
+    ],
+    "added": "2026-12-23"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

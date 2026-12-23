@@ -66,8 +66,8 @@ window.STATIONS = [
       "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
     ],
     "br": [
-      63,
-      63
+      64,
+      64
     ]
   },
   {
@@ -272,7 +272,9 @@ window.STATIONS = [
     "streams": [
       "https://sslyayin.netyayin.net:1215/stream"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radyo-35",
@@ -323,12 +325,12 @@ window.STATIONS = [
     "name": "RadioTEDU Jazz",
     "category": "music",
     "streams": [
-      "https://stream.radiotedu.com/cazz-flac",
-      "https://stream.radiotedu.com/cazz"
+      "https://stream.radiotedu.com/cazz",
+      "https://stream.radiotedu.com/cazz-flac"
     ],
     "br": [
       320,
-      320
+      0
     ]
   },
   {
@@ -435,7 +437,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      319
+      306
     ]
   },
   {
@@ -567,7 +569,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -602,7 +604,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -675,8 +677,7 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "dinamo-fm-legacy",
@@ -697,10 +698,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiotedu.com/lofi"
     ],
-    "added": "2026-10-26",
-    "br": [
-      320
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "canliradyo-tr-canl-radyo-mac-dinle",
@@ -1015,7 +1013,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1170,7 +1168,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -1193,11 +1191,7 @@ window.STATIONS = [
       "https://stream.radiotedu.com/classic",
       "https://stream.radiotedu.com/classic-flac"
     ],
-    "added": "2026-11-02",
-    "br": [
-      320,
-      320
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "lp-roman-fm",
@@ -1746,4 +1740,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

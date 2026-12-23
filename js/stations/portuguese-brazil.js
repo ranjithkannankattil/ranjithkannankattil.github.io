@@ -393,7 +393,9 @@ window.STATIONS = [
     "streams": [
       "https://server01.ouvir.radio.br:8018/stream?1771866095421"
     ],
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "fita-cassete",
@@ -402,7 +404,9 @@ window.STATIONS = [
     "streams": [
       "https://server01.ouvir.radio.br:8018/stream"
     ],
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "radio-energia-97-fm",
@@ -674,7 +678,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -861,8 +865,7 @@ window.STATIONS = [
     "streams": [
       "https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br"
     ],
-    "added": "2026-10-27",
-    "offline": true
+    "added": "2026-10-27"
   },
   {
     "id": "clube-fm-99-1",
@@ -1161,7 +1164,9 @@ window.STATIONS = [
       "https://server01.ouvir.radio.br:8006/stream"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-nova-paradiso-rio",
@@ -1489,13 +1494,11 @@ window.STATIONS = [
     "name": "Rádio Gospel Hits",
     "category": "devotional",
     "streams": [
-      "https://stream.radiogospelhits.com.br/listen/gospelhits/live",
-      "https://webradio.bsoundradio.com.br/listen/gospelhits/live"
+      "https://stream.radiogospelhits.com.br/listen/gospelhits/live"
     ],
     "added": "2026-11-06",
     "br": [
-      96,
-      0
+      96
     ]
   },
   {
@@ -1736,4 +1739,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

@@ -360,9 +360,7 @@ window.STATIONS = [
       "https://isb.power99.live/stream"
     ],
     "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-urdu",
@@ -421,7 +419,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -504,9 +502,7 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "dostii4ever-fm",
@@ -694,6 +690,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "fm-101-islamabad",
+    "name": "FM 101 Islamabad",
+    "category": "music",
+    "streams": [
+      "https://whmsonic.radio.gov.pk:7008/stream"
+    ],
+    "added": "2026-12-23"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

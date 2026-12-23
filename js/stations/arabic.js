@@ -108,7 +108,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/8s5u5tpdtwzuv"
     ],
     "br": [
-      112
+      64
     ]
   },
   {
@@ -285,7 +285,7 @@ window.STATIONS = [
       "https://n0e.radiojar.com/8s5u5tpdtwzuv?rj=&rj-tok=AAABg5BDP0EA2ElNLJYUJTsVcg&rj-ttl=5"
     ],
     "br": [
-      80
+      64
     ]
   },
   {
@@ -296,7 +296,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/0tpy1h0kxtzuv"
     ],
     "br": [
-      80
+      160
     ]
   },
   {
@@ -776,7 +776,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      96
     ]
   },
   {
@@ -979,10 +979,7 @@ window.STATIONS = [
     "streams": [
       "https://usa19.fastcast4u.com/adeem"
     ],
-    "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "radio-helmna",
@@ -1207,7 +1204,9 @@ window.STATIONS = [
       "https://sslyayin.netyayin.net:1215/stream"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "tamanrasset",
@@ -1768,4 +1767,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

@@ -328,6 +328,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "fahada-fm-sinhala",
+    "name": "Fahada FM Sinhala",
+    "category": "devotional",
+    "streams": [
+      "https://fahada-tv.aktharcrash.workers.dev/fahada-fm-sinhala.m3u8"
+    ],
+    "added": "2026-12-23"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

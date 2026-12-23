@@ -469,7 +469,10 @@ window.STATIONS = [
     "streams": [
       "https://globalic.stream:1810/stream"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      320
+    ]
   },
   {
     "id": "lounge-fm",
@@ -1533,7 +1536,11 @@ window.STATIONS = [
       "https://c2.auracast.net:8048/stream",
       "https://stream.laut.fm/hits_80s"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      128,
+      128
+    ]
   },
   {
     "id": "aw-kiev",
@@ -1752,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

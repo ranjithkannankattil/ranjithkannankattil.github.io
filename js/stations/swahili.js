@@ -488,7 +488,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      128
+      32
     ]
   },
   {
@@ -1509,7 +1509,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/grw4n0p49xjvv"
     ],
     "added": "2026-12-17",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "iftiin-fm",
@@ -1776,4 +1778,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

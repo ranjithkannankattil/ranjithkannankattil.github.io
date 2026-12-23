@@ -174,7 +174,9 @@ window.STATIONS = [
     "streams": [
       "https://streams.radiotev.lv:8443/dance"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "ehr-latviesu-hiti",
@@ -780,6 +782,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "latvijas-kristigais-radio-2",
+    "name": "Latvijas Kristigais Radio",
+    "category": "music",
+    "streams": [
+      "https://radio.lkr.lv/"
+    ],
+    "added": "2026-12-23"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3236
+      3072
     ]
   },
   {
@@ -1067,7 +1067,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3395
+      3666
     ]
   },
   {
@@ -1584,7 +1584,9 @@ window.STATIONS = [
       "https://ice3.abradio.cz/route128.mp3"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "dwg-radio-cesky",
@@ -1743,4 +1745,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

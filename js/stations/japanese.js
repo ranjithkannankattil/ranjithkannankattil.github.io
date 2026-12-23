@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1313
+      964
     ]
   },
   {
@@ -1258,7 +1258,8 @@ window.STATIONS = [
     "streams": [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "offline": true
   },
   {
     "id": "soundbox-hashnix",
@@ -1400,6 +1401,24 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "big-b-radio",
+    "name": "Big B Radio亚洲音乐台",
+    "category": "music",
+    "streams": [
+      "https://antares.dribbcast.com/proxy/apop?mp=/s"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "photeo-select-masterpieces-fm",
+    "name": "Photeo Select Masterpieces FM",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/stream/photeo-select.mp3"
+    ],
+    "added": "2026-12-23"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

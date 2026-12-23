@@ -1155,7 +1155,9 @@ window.STATIONS = [
       "https://stream2.radiotransilvania.ro/Margitta"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      160
+    ]
   },
   {
     "id": "elo-viz-radio-living-water-radio",
@@ -1688,9 +1690,7 @@ window.STATIONS = [
       "https://stream.lazaradio.com/live.mp3"
     ],
     "added": "2026-12-03",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "magyar-vandor-radio",
@@ -1713,7 +1713,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      192
+      160
     ]
   },
   {
@@ -1741,4 +1741,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";

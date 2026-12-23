@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      312
+      0
     ]
   },
   {
@@ -247,7 +247,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      172
+      112
     ]
   },
   {
@@ -300,9 +300,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
-    ],
-    "br": [
-      208
     ]
   },
   {
@@ -609,7 +606,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      64
+      160
     ]
   },
   {
@@ -678,7 +675,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      312
+      248
     ]
   },
   {
@@ -845,9 +842,7 @@ window.STATIONS = [
       "https://stream.k103.se/webradio.mp3"
     ],
     "added": "2026-12-03",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "leon-fm",
@@ -1276,7 +1271,10 @@ window.STATIONS = [
     "streams": [
       "https://953.narradio.se/;stream.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-vattervag",
@@ -1285,7 +1283,10 @@ window.STATIONS = [
     "streams": [
       "https://uk5.internet-radio.com/proxy/radiovattervag?mp=/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "vasteras-narradio",
@@ -1294,7 +1295,28 @@ window.STATIONS = [
     "streams": [
       "https://sstream.ueteknik.se/listen/fmiv/radio.mp3"
     ],
+    "added": "2026-12-23",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "radio-ockero",
+    "name": "Radio Öckerö",
+    "category": "devotional",
+    "streams": [
+      "https://radio.darub.se/ockero.mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "orkelljunga-narradio",
+    "name": "Örkelljunga Närradio",
+    "category": "music",
+    "streams": [
+      "https://deb.patrikmalmgrenrask.se:8445/;"
+    ],
     "added": "2026-12-23"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T07:10Z";
+window.STATIONS_CHECKED = "2026-12-23T20:18Z";
