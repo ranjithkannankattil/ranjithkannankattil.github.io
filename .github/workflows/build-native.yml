@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
-      APP_VERSION: "2.12.0"
+      APP_VERSION: "2.12.1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -49,6 +49,7 @@ jobs:
             echo "Version ${APP_VERSION} · released $(TZ=Europe/Rome date '+%-d %b %Y, %H:%M %Z')"
             echo
             echo "What's new:"
+            echo "- Safer: other apps on your phone can no longer ring alarms or close Radio Velvet"
             echo "- The player fits on one screen, and long song names scroll"
             echo "- Radios that look real: wood, brushed metal, glowing dials"
             echo "- Station logos fill their tiles, in your theme colour if you like"
