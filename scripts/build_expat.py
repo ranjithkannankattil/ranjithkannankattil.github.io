@@ -156,7 +156,7 @@ def head(title, desc, canonical, root, card="expat"):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="{FONTS}" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="{FONTS}"></noscript>
-<link rel="stylesheet" href="{root}css/style.css?v=19">
+<link rel="stylesheet" href="{root}css/style.css?v=20">
 <link rel="stylesheet" href="{root}css/expat.css?v={CSS_V}">
 </head>
 <body data-section="expat">
