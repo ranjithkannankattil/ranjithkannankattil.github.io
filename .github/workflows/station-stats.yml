@@ -25,6 +25,7 @@ jobs:
           python-version: "3.12"
       - name: Build the stats and save them
         run: |
+          set -o pipefail   # without this, "| tee" hides a failed build and the run shows green
           git config user.name "github-actions[bot]"
           git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3; do
