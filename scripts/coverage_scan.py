@@ -34,7 +34,8 @@ PLACES = {
     "bengali":  [{"countrycode": "IN", "state": "West Bengal"}, {"countrycode": "BD"}],
     "odia":     [{"countrycode": "IN", "state": "Odisha"}, {"countrycode": "IN", "state": "Orissa"}],
     "bhojpuri": [{"countrycode": "IN", "state": "Bihar"}],
-    "malayalam": [{"countrycode": "IN", "state": "Kerala"}],
+    "malayalam": [{"countrycode": "IN", "state": "Kerala"}, {"name": "malayalam"}, {"tag": "malayalam"}, {"name": "kerala"},
+                  {"tag": "kerala"}, {"language": "malayalam"}, {"name": "malabar"}, {"name": "kochi"}, {"name": "thrissur"}],
     "tamil":    [{"countrycode": "IN", "state": "Tamil Nadu"}],
     "punjabi":  [{"countrycode": "IN", "state": "Punjab"}],
     "nepali":   [{"countrycode": "NP"}],
@@ -134,7 +135,7 @@ def main() -> None:
         for r in rows:
             c = candidate(r, urls, names.get(col, set()))
             if c and c["url"] not in seen:
-                seen.add(c["url"]); plan.append((col, "radio-browser by place", c)); n += 1
+                seen.add(c["url"]); plan.append((col, "radio-browser by place or name", c)); n += 1
                 if n >= PER_SOURCE:
                     break
 
