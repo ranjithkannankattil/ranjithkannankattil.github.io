@@ -77,6 +77,11 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   tidy-ups (ids never change). Station names for the stats page live in `js/station-names.json` (nightly), not in station-stats.json.
   Same day: 17 same-stream duplicates merged in 14 languages (kept the name the stream gives itself); still doubled: CGTN/China Radio-1,
   NCAC/Radio Pakistan Lahore, Adoro Flashback/Fita Cassete, CCTV-2/CNR-1 (unclear) and the two Malayalam pairs (his call).
+- **Station coverage scan** (his ask 23 Dec 2026, by hand only): "Station coverage scan" workflow runs `scripts/coverage_scan.py`
+  (Radio Browser by Indian state / single-language country + the Icecast directory; tests each stream; report in the run summary,
+  changes nothing). Open directories only: never copy Radio Garden, TuneIn or SHOUTcast lists (their terms), and never add
+  radio.garden/api links. First run added 69 stations in 12 languages after a by-hand language check. Unofficial openstream.co copies
+  of Radio Mirchi / Radio City / Hello FM were left out (like Radio Mango: commercial FM, permission first).
 - **Radio Velvet in numbers** (`radio-stats.html`, his ask 19 Dec 2026): public page of everyone's listening from station-stats.json
   (incl. `names`) + the velvet-live Worker counts only; no Firestore reads. Linked from the Radio page's Info. Listeners' own links (`mine:`) and removed stations aren't listed.
 - **Settings** (page: `js/radio-settings.js`, localStorage `rv-settings`; app: Settings.kt): 15 colour themes with Malayalam
