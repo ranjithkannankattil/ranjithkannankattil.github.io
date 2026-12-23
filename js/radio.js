@@ -414,12 +414,13 @@
         : [REGIONS.has(s.category) ? "" : catLabel(s.category),
            s.freq || s.where || (s.streams.length > 1 ? s.streams.length + " sources" : "Live")].filter(Boolean).join(" · ");
       li.innerHTML = `
-        <button class="hit" aria-label="Play ${s.name}">
+        <button class="hit">
           <span class="tile">${initials(s.name)}<span class="pl"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span></span>
           <span class="txt"><div class="nm"></div><div class="sub"></div></span>
         </button>
         <button class="fav" aria-label="Favourite" aria-pressed="${favs.has(key(s))}"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2Z"/></svg></button>`;
       li.querySelector(".nm").textContent = s.name;      // names come from a public directory: never as HTML
+      li.querySelector(".hit").setAttribute("aria-label", "Play " + s.name);
       const extra = [s.offline || col.id === "picks" ? "" : sortBy === "heard" ? heardAllLabel(heardAll(key(s))) : sortBy === "loved" ? lovedLabel(hearts(key(s))) : "",
         s.offline || !(saving() || sortBy === "light") ? "" : weightLabel(s)].filter(Boolean).join(" · ");
       li.querySelector(".sub").textContent = [extra, sub].filter(Boolean).join(" · ");
