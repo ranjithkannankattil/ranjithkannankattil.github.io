@@ -721,15 +721,20 @@ class PlaybackService : MediaLibraryService() {
                 && strayPlay("button:" + c.packageName)) return true
             PlayLog.who = "button:" + c.packageName; return super.onMediaButtonEvent(s, c, intent)
         }
-        override fun onConnect(s: MediaSession, c: MediaSession.ControllerInfo): MediaSession.ConnectionResult =
-            MediaSession.ConnectionResult.AcceptedResultBuilder(s)
+        // Close / alarm / resume are only for Radio Velvet's own screens and alarm: another app on the phone
+        // (or a car / watch) gets the normal play-pause-skip commands and nothing more.
+        override fun onConnect(s: MediaSession, c: MediaSession.ControllerInfo): MediaSession.ConnectionResult {
+            if (c.packageName != packageName) return MediaSession.ConnectionResult.AcceptedResultBuilder(s).build()
+            return MediaSession.ConnectionResult.AcceptedResultBuilder(s)
                 .setAvailableSessionCommands(MediaSession.ConnectionResult.DEFAULT_SESSION_AND_LIBRARY_COMMANDS.buildUpon()
                     .add(SessionCommand(CLOSE, Bundle.EMPTY)).add(SessionCommand(ALARM, Bundle.EMPTY)).add(SessionCommand(ALARM_STOP, Bundle.EMPTY))
                     .add(SessionCommand(RESUME, Bundle.EMPTY)).build())
                 .build()
+        }
 
         override fun onCustomCommand(s: MediaSession, c: MediaSession.ControllerInfo, cmd: SessionCommand, args: Bundle)
                 : ListenableFuture<SessionResult> {
+            if (c.packageName != packageName) return super.onCustomCommand(s, c, cmd, args)
             if (cmd.customAction == CLOSE) { closeAll(); return Futures.immediateFuture(SessionResult(SessionResult.RESULT_SUCCESS)) }
             if (cmd.customAction == ALARM) { ring(args); return Futures.immediateFuture(SessionResult(SessionResult.RESULT_SUCCESS)) }
             if (cmd.customAction == ALARM_STOP) { stopRing(pause = true); return Futures.immediateFuture(SessionResult(SessionResult.RESULT_SUCCESS)) }
