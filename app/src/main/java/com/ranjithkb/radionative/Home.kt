@@ -5,6 +5,7 @@ import android.content.Context
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.indication
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -388,13 +389,18 @@ internal fun mostLoved(list: List<Station>, d: Stats.Data?) =
 
 /** A tiny chip at the top of Home: Mine, All, or one language. The chosen one is filled. */
 @Composable
-private fun ScopeChip(text: String, on: Boolean, label: String, mod: Modifier = Modifier, onClick: () -> Unit) =
-    Box(mod.heightIn(min = 44.dp).clickable(onClickLabel = label, onClick = onClick).semantics { contentDescription = label; selected = on },
+private fun ScopeChip(text: String, on: Boolean, label: String, mod: Modifier = Modifier, onClick: () -> Unit) {
+    // the whole 44 dp row takes the tap, but the press ripple shows only inside the pill (a rectangle behind it
+    // looked like a shadow box; his report, 23 Dec 2026)
+    val src = androidx.compose.runtime.remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
+    Box(mod.heightIn(min = 44.dp).clickable(src, null, onClickLabel = label, onClick = onClick).semantics { contentDescription = label; selected = on },
         contentAlignment = Alignment.Center) {
-        Box(Modifier.clip(RoundedCornerShape(16.dp)).background(if (on) AccentText else androidx.compose.ui.graphics.Color.Transparent)
+        Box(Modifier.clip(RoundedCornerShape(16.dp)).indication(src, androidx.compose.material3.ripple())
+            .background(if (on) AccentText else androidx.compose.ui.graphics.Color.Transparent)
             .border(1.dp, if (on) AccentText else Line, RoundedCornerShape(16.dp)).padding(horizontal = 12.dp, vertical = 6.dp)) {
             Text(text, fontSize = 13.sp, maxLines = 1, color = if (!on) Title else if (Palettes.luma(AccentText) < 0.5f) androidx.compose.ui.graphics.Color.White else Paper) }
     }
+}
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
