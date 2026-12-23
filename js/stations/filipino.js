@@ -52,10 +52,7 @@ window.STATIONS = [
       "https://stream-42.zeno.fm/1noxhem5qpkuv",
       "https://stream.zeno.fm/1noxhem5qpkuv"
     ],
-    "br": [
-      128,
-      128
-    ]
+    "offline": true
   },
   {
     "id": "imix-radio",
@@ -709,7 +706,10 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      96,
+      96
+    ]
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -731,7 +731,9 @@ window.STATIONS = [
       "https://gvamaudio.tail160f79.ts.net/stream"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "99-5-dzyw-koolfm",
@@ -778,7 +780,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      96
+      128
     ]
   },
   {
@@ -954,7 +956,10 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8050/radio.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "guimaraskiss-fm",
@@ -963,7 +968,10 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8010/radio.mp3"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-lvdl",
@@ -1146,4 +1154,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

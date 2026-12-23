@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      133
+      138
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      151
+      149
     ]
   },
   {
@@ -353,7 +353,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1142
+      1150
     ]
   },
   {
@@ -366,7 +366,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1257
+      1253
     ]
   },
   {
@@ -379,7 +379,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1157
+      1146
     ]
   },
   {
@@ -391,7 +391,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      97
+      96
     ]
   },
   {
@@ -416,7 +416,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1151
+      1135
     ]
   },
   {
@@ -429,7 +429,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4415
+      4433
     ]
   },
   {
@@ -501,7 +501,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      614
+      627
     ]
   },
   {
@@ -523,8 +523,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "gugakfm",
@@ -543,10 +542,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/20324/64k.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "gukak",
@@ -580,7 +576,8 @@ window.STATIONS = [
       "https://2radio-ad.gscdn.kbs.co.kr/2radio_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ycmFkaW8tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMzI5MzR9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Owr90L0sJl3I8~TKaWlaL0LHsmfNwsemhF5Gam4KaTVsVl93ZvK2xJ42ICEvbYLGTSAiorIZDO8hrgxGN7saON6wqCCCAq2pvqaAbKO702BilsvvLTCU9KMUJFpjCglJnDRXk03kCwj7Kv5URNHyyS9rpmnUBjD8wbgTcwsyDp3zBFYCwULffHIcYN5O9dH-pnaTjqXPGZdYYLBzY8kFxYipRRMH2LsZOSo6WQc6xvzQQ6Vt2HNY0Qsp6I1veeKy6hN8DCttqE050Kerhuj3aZTWQH810V7JM0VOyHYs4qXWzsc6N39iolDlE-pYfOnSvFhKYYsW7fX07gDDeXJXQg__"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "station-4",
@@ -625,7 +622,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1112
+      1136
     ]
   },
   {
@@ -638,7 +635,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1110
+      1154
     ]
   },
   {
@@ -660,7 +657,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1110
+      1147
     ]
   },
   {
@@ -826,7 +823,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2224
+      2229
     ]
   },
   {
@@ -1009,7 +1006,10 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-coastal.mp3"
     ],
-    "added": "2026-12-22"
+    "added": "2026-12-22",
+    "br": [
+      192
+    ]
   },
   {
     "id": "photeo-bistro-food-wine-fm",
@@ -1018,7 +1018,10 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-bistro.mp3"
     ],
-    "added": "2026-12-22"
+    "added": "2026-12-22",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

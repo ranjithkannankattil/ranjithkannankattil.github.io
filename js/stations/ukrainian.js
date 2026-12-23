@@ -206,6 +206,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -466,10 +469,7 @@ window.STATIONS = [
     "streams": [
       "https://globalic.stream:1810/stream"
     ],
-    "added": "2026-10-22",
-    "br": [
-      320
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "lounge-fm",
@@ -528,7 +528,10 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/avtoradio320"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-6",
@@ -549,7 +552,10 @@ window.STATIONS = [
     "streams": [
       "https://a9.asurahosting.com:7390/radio.mp3"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      192
+    ]
   },
   {
     "id": "station-8",
@@ -1528,10 +1534,7 @@ window.STATIONS = [
     "streams": [
       "https://c2.auracast.net:8048/stream"
     ],
-    "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "added": "2026-12-01"
   },
   {
     "id": "aw-kiev",
@@ -1616,7 +1619,7 @@ window.STATIONS = [
     "added": "2026-12-02",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1764,4 +1767,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

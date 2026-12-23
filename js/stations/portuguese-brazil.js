@@ -393,9 +393,7 @@ window.STATIONS = [
     "streams": [
       "https://server01.ouvir.radio.br:8018/stream?1771866095421"
     ],
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "fita-cassete",
@@ -404,9 +402,7 @@ window.STATIONS = [
     "streams": [
       "https://server01.ouvir.radio.br:8018/stream"
     ],
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "radio-energia-97-fm",
@@ -1189,9 +1185,7 @@ window.STATIONS = [
       "https://server01.ouvir.radio.br:8006/stream"
     ],
     "added": "2026-11-01",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-nova-paradiso-rio",
@@ -1248,7 +1242,10 @@ window.STATIONS = [
     "streams": [
       "https://s11.w3bserver.com/listen/urbaniaunderground_a93984/radio.mp3"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-lideranca-fm",
@@ -1758,7 +1755,9 @@ window.STATIONS = [
       "https://stm17.painelcast.com:7442/stream"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

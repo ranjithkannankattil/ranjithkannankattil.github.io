@@ -8,9 +8,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://a3.asurahosting.com/listen/ranfm/radio.mp3"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -333,4 +330,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

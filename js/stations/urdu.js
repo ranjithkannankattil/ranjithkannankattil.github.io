@@ -432,7 +432,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -491,7 +491,9 @@ window.STATIONS = [
       "https://cast6.asurahosting.com/proxy/lifestyleradio/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "funcafe",
@@ -513,7 +515,9 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "dostii4ever-fm",
@@ -703,4 +707,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

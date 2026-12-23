@@ -298,9 +298,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://c2.auracast.net:8048/stream"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -324,7 +321,8 @@ window.STATIONS = [
     ],
     "br": [
       1155
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "esradio-principal",
@@ -1763,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

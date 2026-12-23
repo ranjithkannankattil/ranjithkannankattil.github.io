@@ -1165,7 +1165,9 @@ window.STATIONS = [
       "https://streaming.enacast.com/radiocunitHD.mp3"
     ],
     "added": "2026-12-05",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "ser-reus",
@@ -1756,4 +1758,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

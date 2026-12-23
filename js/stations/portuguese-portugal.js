@@ -38,7 +38,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      128
+      127
     ]
   },
   {
@@ -132,7 +132,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      176
+      170
     ]
   },
   {
@@ -143,7 +143,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80ballads.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -165,7 +165,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -281,8 +281,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      169,
-      169
+      184,
+      184
     ]
   },
   {
@@ -315,8 +315,9 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      191
-    ]
+      183
+    ],
+    "offline": true
   },
   {
     "id": "cidade-fm-2",
@@ -326,7 +327,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -382,7 +383,7 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR"
     ],
     "br": [
-      259,
+      260,
       262
     ]
   },
@@ -461,7 +462,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -473,8 +474,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      176
-    ]
+      182
+    ],
+    "offline": true
   },
   {
     "id": "antena-1-acores-portugal",
@@ -485,7 +487,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      181
+      184
     ],
     "offline": true
   },
@@ -567,7 +569,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      173
+      163
     ]
   },
   {
@@ -615,7 +617,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -639,7 +641,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -796,7 +798,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -877,7 +879,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -961,7 +963,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1070,7 +1072,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      127,
+      128,
       128
     ]
   },
@@ -1251,7 +1253,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1455,7 +1457,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      178
+      168
     ]
   },
   {
@@ -1605,9 +1607,8 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      168
-    ],
-    "offline": true
+      179
+    ]
   },
   {
     "id": "radio-quantica",
@@ -1654,7 +1655,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -1778,4 +1779,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

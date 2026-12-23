@@ -440,7 +440,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1276
+      1313
     ]
   },
   {
@@ -452,7 +452,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1435
+      1437
     ]
   },
   {
@@ -1005,7 +1005,10 @@ window.STATIONS = [
     "streams": [
       "https://aisa.radioalps.com/radio"
     ],
-    "added": "2026-11-22"
+    "added": "2026-11-22",
+    "br": [
+      192
+    ]
   },
   {
     "id": "93-radio",
@@ -1392,7 +1395,10 @@ window.STATIONS = [
     "streams": [
       "https://cast5.asurahosting.com/proxy/sunesis/stream"
     ],
-    "added": "2026-12-22"
+    "added": "2026-12-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "photeo-bistro-food-wine-fm",
@@ -1401,7 +1407,10 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-bistro.mp3"
     ],
-    "added": "2026-12-22"
+    "added": "2026-12-22",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

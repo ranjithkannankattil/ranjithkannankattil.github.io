@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://lb-hls.cdn.bg/2032/fls/Kardzhali.stream/playlist.m3u8"
     ],
     "br": [
-      70
+      71
     ]
   },
   {
@@ -1410,9 +1410,7 @@ window.STATIONS = [
       "https://nova-radio.neterra.tv/magicfm"
     ],
     "added": "2026-12-18",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "e-volutionmedia",
@@ -1487,4 +1485,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

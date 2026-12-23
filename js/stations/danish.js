@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -481,7 +481,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.probroadcast.dk/guldjul"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      192
+    ]
   },
   {
     "id": "mix-fm",
@@ -574,7 +577,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.probroadcast.dk/victoria"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-playback",
@@ -595,7 +601,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.probroadcast.dk/guldcountrymp3"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      192
+    ]
   },
   {
     "id": "charlie-tourist-sydvest",
@@ -726,7 +735,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -738,7 +747,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -762,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -889,7 +898,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -973,7 +982,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -995,7 +1004,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.probroadcast.dk/slagelsemp3"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      192
+    ]
   },
   {
     "id": "meditation",
@@ -1075,7 +1087,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1087,7 +1099,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1265,7 +1277,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1321,7 +1333,10 @@ window.STATIONS = [
     "streams": [
       "https://netradio.blra.dk/"
     ],
-    "added": "2026-12-22"
+    "added": "2026-12-22",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

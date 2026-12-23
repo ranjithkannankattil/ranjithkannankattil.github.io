@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      80
+      64
     ]
   },
   {
@@ -620,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -762,7 +762,10 @@ window.STATIONS = [
     "streams": [
       "https://radiokahollavan.com/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kol-galim",
@@ -1076,4 +1079,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

@@ -86,7 +86,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/umunthu"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -162,7 +162,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/yetu"
     ],
     "br": [
-      64
+      120
     ]
   },
   {
@@ -236,9 +236,7 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/vol"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "kasupe-radio",
@@ -292,7 +290,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/8shobxsbmnuvv"
     ],
     "br": [
-      112
+      160
     ]
   },
   {
@@ -303,7 +301,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/mlimi"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -474,7 +472,9 @@ window.STATIONS = [
       "https://radioalinafe.live/stream"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "love-fm",
@@ -549,4 +549,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

@@ -490,7 +490,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      32
+      128
     ]
   },
   {
@@ -834,7 +834,10 @@ window.STATIONS = [
     "streams": [
       "https://radios.solumedia.com/6432/stream"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      32
+    ]
   },
   {
     "id": "jambo-fm",
@@ -1070,7 +1073,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/1iyvqiofnrxtv"
     ],
     "added": "2026-12-11",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "80svibe",
@@ -1773,4 +1778,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

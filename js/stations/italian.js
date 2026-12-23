@@ -9,19 +9,19 @@ window.STATIONS = [
     "streams": [
       "https://icestreaming.rai.it/1.mp3"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "rai-radio-2",
     "name": "Rai Radio 2",
     "category": "music",
     "streams": [
+      "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S35942484/yp5F67151K92/icecast",
       "https://icestreaming.rai.it/2.mp3"
     ],
     "br": [
-      256
+      256,
+      0
     ]
   },
   {
@@ -29,10 +29,12 @@ window.STATIONS = [
     "name": "Rai Radio 3",
     "category": "music",
     "streams": [
+      "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S56630579/yEbkcBtIoSwd/icecast",
       "https://icestreaming.rai.it/3.mp3"
     ],
     "br": [
-      320
+      320,
+      0
     ]
   },
   {
@@ -172,9 +174,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://onair.armisa.it/listen/armisa/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -633,9 +632,7 @@ window.STATIONS = [
       "https://icestreaming.rai.it/13.mp3"
     ],
     "added": "2026-10-25",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radio-swiss-pop",
@@ -753,9 +750,7 @@ window.STATIONS = [
       "https://icestreaming.rai.it/5.mp3"
     ],
     "added": "2026-10-27",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radio-marte",
@@ -919,7 +914,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      130
+      131
     ]
   },
   {
@@ -1082,7 +1077,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1178,7 +1173,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1222,11 +1217,13 @@ window.STATIONS = [
     "name": "Rai Isoradio",
     "category": "music",
     "streams": [
+      "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S3822289/9T4F68Q3TT4m/icecast",
       "https://icestreaming.rai.it/6.mp3"
     ],
     "added": "2026-11-03",
     "br": [
-      256
+      256,
+      0
     ]
   },
   {
@@ -1497,9 +1494,7 @@ window.STATIONS = [
       "https://icestreaming.rai.it/11.mp3"
     ],
     "added": "2026-11-07",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radio-60-70-80",
@@ -1765,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

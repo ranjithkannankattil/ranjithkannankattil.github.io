@@ -20,7 +20,9 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/FM999_56.mp3"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "smooth-jazz-sax-piano-guitarra-y-voz-coo",
@@ -338,9 +340,7 @@ window.STATIONS = [
     "streams": [
       "https://chino.republicahosting.com:2316/live"
     ],
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "radio-veronica",
@@ -1188,7 +1188,10 @@ window.STATIONS = [
     "streams": [
       "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "tropical-100-mix",
@@ -1764,4 +1767,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

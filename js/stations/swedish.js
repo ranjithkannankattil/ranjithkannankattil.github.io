@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      0
+      312
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -138,7 +138,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -160,7 +160,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -246,7 +246,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      304,
+      328,
       128
     ]
   },
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      112
+      172
     ]
   },
   {
@@ -311,6 +311,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
+    ],
+    "br": [
+      208
     ]
   },
   {
@@ -321,7 +324,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      164
+      144
     ]
   },
   {
@@ -398,7 +401,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      128
+      32
     ]
   },
   {
@@ -431,7 +434,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      312
+      288
     ]
   },
   {
@@ -617,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      64
     ]
   },
   {
@@ -686,7 +689,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      248
+      312
     ]
   },
   {
@@ -853,7 +856,9 @@ window.STATIONS = [
       "https://stream.k103.se/webradio.mp3"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "leon-fm",
@@ -1176,7 +1181,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "br": [
-      184
+      110
     ]
   },
   {
@@ -1246,7 +1251,10 @@ window.STATIONS = [
     "streams": [
       "https://s16.myradiostream.com:5302/listen.mp3"
     ],
-    "added": "2026-12-22"
+    "added": "2026-12-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "vaxjo-narradio",
@@ -1255,7 +1263,10 @@ window.STATIONS = [
     "streams": [
       "https://deb.patrikmalmgrenrask.se:8446/;"
     ],
-    "added": "2026-12-22"
+    "added": "2026-12-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-lidkoping",
@@ -1264,7 +1275,37 @@ window.STATIONS = [
     "streams": [
       "https://radio.fnf.nu/lidkoping.mp3"
     ],
-    "added": "2026-12-22"
+    "added": "2026-12-22",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "stockholm-narradio-fm-95-3",
+    "name": "Stockholm Närradio FM 95.3",
+    "category": "music",
+    "streams": [
+      "https://953.narradio.se/;stream.mp3"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "radio-vattervag",
+    "name": "Radio Vättervåg",
+    "category": "music",
+    "streams": [
+      "https://uk5.internet-radio.com/proxy/radiovattervag?mp=/stream"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "id": "vasteras-narradio",
+    "name": "Västerås Närradio",
+    "category": "music",
+    "streams": [
+      "https://sstream.ueteknik.se/listen/fmiv/radio.mp3"
+    ],
+    "added": "2026-12-23"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

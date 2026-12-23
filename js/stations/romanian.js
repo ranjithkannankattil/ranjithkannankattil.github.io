@@ -68,9 +68,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://astreaming.edi.ro:8443/EuropaFM_aac"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -133,9 +130,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -342,6 +336,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio-romantic.ro/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -1753,4 +1750,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";

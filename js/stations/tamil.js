@@ -87,8 +87,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8",
       "https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "89-4-tamil-fm",
@@ -109,7 +108,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/r2gn1pgm4qruv"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -119,7 +118,9 @@ window.STATIONS = [
     "streams": [
       "https://a9oldhits-a9media.radioca.st/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "ks-chitra",
@@ -362,7 +363,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8"
     ],
     "br": [
-      78
+      79
     ]
   },
   {
@@ -925,7 +926,9 @@ window.STATIONS = [
       "https://a9newhits-a9media.radioca.st/stream"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "lifefmkarur",
@@ -1066,7 +1069,9 @@ window.STATIONS = [
       "https://tamilmurasam.radioca.st/live"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      160
+    ]
   },
   {
     "id": "universal-health-radio",
@@ -1160,7 +1165,9 @@ window.STATIONS = [
       "https://a9radio1-a9media.radioca.st/stream"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "ilayaraja-radio",
@@ -1169,8 +1176,7 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f"
     ],
-    "added": "2026-11-01",
-    "offline": true
+    "added": "2026-11-01"
   },
   {
     "id": "kannadasan-radio",
@@ -1179,8 +1185,7 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/kavi?station=kaviyarasarradio"
     ],
-    "added": "2026-11-01",
-    "offline": true
+    "added": "2026-11-01"
   },
   {
     "id": "isaiyaruvi-fm",
@@ -1757,8 +1762,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-puducherry",
@@ -1821,8 +1825,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/bd8f073da8cde368/bd8f073da8cde368.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-tiruchirappalli-fm",
@@ -1831,8 +1834,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/340834aaac8e1081/340834aaac8e1081.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "fm-rainbow-tirunelveli",
@@ -1844,4 +1846,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-22T20:38Z";
+window.STATIONS_CHECKED = "2026-12-23T07:10Z";
