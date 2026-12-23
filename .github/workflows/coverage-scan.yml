@@ -1,0 +1,37 @@
+name: Station coverage scan
+
+# By hand only. Looks in open directories (Radio Browser by place, the Icecast directory) for working stations we
+# don't list yet and reports them; it changes no station file. Input: collections to scan (blank = all it knows).
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Collections, space-separated (blank = all)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          set -f
+          read -ra COLS <<< "$ONLY"
+          python3 scripts/coverage_scan.py "${COLS[@]}"
+          cat scripts/coverage-scan.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coverage-scan
+          path: |
+            scripts/coverage-scan.json
+            scripts/coverage-scan.md
