@@ -3,7 +3,7 @@
    velvet-live Worker. No Firestore reads, so the page costs nothing however many people open it. */
 (() => {
   const $ = (id) => document.getElementById(id);
-  const LIVE = "https://velvet-live.ranjeethkkb.workers.dev/counts";
+  const LIVE = "https://live.ranjithkb.com/counts";
   const cols = {};
   (window.RADIO_COLLECTIONS || []).forEach((c) => { cols[c.id] = c; });
   const fmt = (n) => Math.round(n).toLocaleString("en-GB");

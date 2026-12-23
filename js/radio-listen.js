@@ -8,7 +8,7 @@
   if (!audio) return;
   // "Listening now": an anonymous id + the station, at most every 8 minutes, to the velvet-live Worker
   // (worker/velvet-live.js, 11 Dec 2026). Nothing else is sent. text/plain avoids a CORS preflight.
-  const LIVE = "https://velvet-live.ranjeethkkb.workers.dev";
+  const LIVE = "https://live.ranjithkb.com";
   const STATION = /^[a-z0-9-]+:[^/~\s]{1,200}$/;
   let beatKey = null, beatAt = 0, counts = null, countsAt = 0;
   const KEY = (window.FIREBASE_CONFIG || {}).apiKey || "";

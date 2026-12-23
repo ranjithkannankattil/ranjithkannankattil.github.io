@@ -548,7 +548,7 @@ def merge_city(cid, city_name, films, blocks, report, known=()):
 
 
 # ---------------------------------------------------------------------- film details
-WORKER = "https://movies-api.ranjeethkkb.workers.dev"
+WORKER = "https://api.ranjithkb.com"
 FILM_CACHE = {}
 WD_LANG = {"Q1860": "English", "Q150": "French", "Q188": "German", "Q7737": "Russian", "Q9288": "Hebrew",
            "Q652": "Italian", "Q1321": "Spanish", "Q5146": "Portuguese", "Q13955": "Arabic", "Q5287": "Japanese",

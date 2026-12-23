@@ -65,7 +65,7 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   Try a day without publishing: run the workflow with mode `try`.
   **Paused by him on 19 Dec 2026** (workflow disabled in GitHub Actions); turn it back on only when he says to resume.
 - **Listening now** (11 Dec 2026): Cloudflare Worker `velvet-live` (worker/velvet-live.js, free plan, D1 database `velvet-live`
-  bound as DB; set up from his dashboard that day) at https://velvet-live.ranjeethkkb.workers.dev: POST /beat {id,key}, POST /stop {id},
+  bound as DB; set up from his dashboard that day) at https://live.ranjithkb.com (the app uses https://velvet-live.ranjeethkkb.workers.dev, so keep that address on): POST /beat {id,key}, POST /stop {id},
   GET /counts (last 10 min, cached 1 min). The Radio page uses it now; the app from 2.10.5 (until then the app still reads Firestore,
   whose free daily allowance ran out on 11 Dec). Never go back to a per-listener Firestore query.
 - **Most heard / Top rated**: the page and the app add anonymous minutes per station per day to Firestore

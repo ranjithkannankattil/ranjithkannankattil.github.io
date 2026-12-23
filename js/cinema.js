@@ -269,7 +269,7 @@
     e.preventDefault();
     const win = window.open("", "_blank");
     const go = (url) => { if (win) { win.opener = null; win.location.href = url; } else location.href = url; };
-    const api = window.MOVIES_API || "https://movies-api.ranjeethkkb.workers.dev";
+    const api = window.MOVIES_API || "https://api.ranjithkb.com";
     fetch(`${api}/match?title=${encodeURIComponent(a.dataset.t)}&year=${encodeURIComponent(a.dataset.y)}`)
       .then((r) => (r.ok ? r.json() : null))
       .then((m) => go(m && m.id ? `../movies.html#/m/${m.id}` : a.href))

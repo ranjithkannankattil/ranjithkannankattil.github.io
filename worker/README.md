@@ -60,5 +60,5 @@ cached for a minute. Free plan: 100,000 Worker requests a day; D1: 100,000 rows 
    replace everything with the contents of `velvet-live.js` → **Deploy**.
 3. In the Worker: **Settings** → **Bindings** → **Add** → **D1 database** → Variable name `DB`, database
    `velvet-live` → **Deploy**.
-4. Open `https://velvet-live.ranjeethkkb.workers.dev/counts`: it should answer `{"counts":{},...}`.
+4. Open `https://live.ranjithkb.com/counts` (custom domain; the workers.dev address stays on for the app): it should answer `{"counts":{},...}`.
    The Radio page already uses that address (js/radio-listen.js); the app uses it from 2.10.5.
