@@ -954,6 +954,15 @@ class LogicTest {
         assertTrue(OwnStations.looksLikeLink(OwnStations.cleanLink("\u200E" + l)))
     }
 
+    @Test fun a_link_typed_key_by_key_keeps_its_dots() {
+        val l = "https://radio.example.com/live.mp3"
+        var box = ""
+        for (c in l) box = OwnStations.typed(box, box + c)
+        assertEquals(l, box)
+        assertEquals(l, OwnStations.typed("", "\u200E" + l + ". "))   // a paste is still cleaned
+        assertTrue(OwnStations.looksLikeLink(box))
+    }
+
     @org.junit.Test fun song_titles_drop_question_marks_sent_for_malayalam() {
         assertEquals("Udane Jumailath | Shahaja Malappuram | Moyeenkutty Vaidyar", Titles.unmangle("Udane Jumailath | ???? ????????? | Shahaja Malappuram | Moyeenkutty Vaidyar"))
         assertEquals("JB RagaMix - Sambrani Penthiri (Remix) | Alvakannale", Titles.unmangle("JB RagaMix ?? - Sambrani Penthiri (Remix) | Alvakannale"))

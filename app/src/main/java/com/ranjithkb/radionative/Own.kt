@@ -69,6 +69,11 @@ object OwnStations {
         val t = s.replace(Regex("[\\p{Cf}\\u00A0]"), " ")
         return Regex("https?://[^\\s<>\"'`]+", RegexOption.IGNORE_CASE).find(t)?.value?.trimEnd('.', ',', ')', ';') ?: t.trim()
     }
+    /** The link box as it changes. A paste (several letters at once) is cleaned as above; a key press only loses
+     *  invisible marks, so a dot or comma typed at the end stays (cleaning each key press removed every dot as it
+     *  was typed, so "radio.example.com" could not be typed; his report, 23 Dec 2026). */
+    fun typed(before: String, now: String): String =
+        if (now.length - before.length > 1) cleanLink(now) else now.replace(Regex("[\\p{Cf}\\u00A0]"), "")
 }
 
 /** Settings → Favourites → Your own stations, and Favourites → + Add your own station. */
@@ -99,17 +104,18 @@ fun OwnStationsScreen(close: () -> Unit, changed: () -> Unit) {
             Column(Modifier.padding(16.dp)) {
                 OutlinedTextField(name, { name = it }, Modifier.fillMaxWidth(), label = { Text(t("Name")) }, singleLine = true)
                 Spacer(Modifier.height(10.dp))
-                OutlinedTextField(link, { link = OwnStations.cleanLink(it); msg = null }, Modifier.fillMaxWidth(), label = { Text(t("Stream link")) },
+                OutlinedTextField(link, { link = OwnStations.typed(link, it); msg = null }, Modifier.fillMaxWidth(), label = { Text(t("Stream link")) },
                     placeholder = { Text("https://…") }, singleLine = true,
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
-                    isError = link.isNotBlank() && !OwnStations.looksLikeLink(link))
+                    isError = link.isNotBlank() && !OwnStations.looksLikeLink(OwnStations.cleanLink(link)))
             }
             RowLine()
             ToggleItem(t("Also suggest it for everyone"), suggest, sub = t("Ranjith may add it to the lists")) { suggest = it }
         }
         msg?.let { InfoText(it) }
         ActionButton(if (busy) t("Checking…") else t("Check and add"), Icons.Outlined.Add, Modifier.padding(top = 18.dp),
-            enabled = !busy && OwnStations.looksLikeLink(link)) {
+            enabled = !busy && OwnStations.looksLikeLink(OwnStations.cleanLink(link))) {
+            link = OwnStations.cleanLink(link)
             busy = true
             scope.launch {
                 when (OwnStations.check(link)) {
