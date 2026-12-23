@@ -1564,7 +1564,7 @@
   /* ---------- remove background ---------- */
   const cutDlg = $('#psCutDlg'), cutStage = $('#psCutStage'), cutCv = $('#psCutCv'), cutOv = $('#psCutOv'), cutCtl = $('#psCutCtl');
   let CUT = null;
-  const MAXCUT = /iP(hone|ad|od)/.test(navigator.userAgent) ? 1400 : 2000;
+  const MAXCUT = (/iP(hone|ad|od)|Android/.test(navigator.userAgent) || navigator.maxTouchPoints > 1) ? 1100 : 1800;
 
   function restoreCut(it) {
     if (!it.orig) return;
@@ -1582,18 +1582,25 @@
     const W = Math.max(2, Math.round(im.naturalWidth * k)), H = Math.max(2, Math.round(im.naturalHeight * k));
     const work = document.createElement('canvas'); work.width = W; work.height = H;
     const wc = work.getContext('2d', { willReadFrequently: true }); wc.drawImage(im, 0, 0, W, H);
-    const src = wc.getImageData(0, 0, W, H), grid = PP.buildGrid(work, 700);
+    const src = wc.getImageData(0, 0, W, H), grid = PP.buildGrid(work, 420);
     const mk = () => { const c = document.createElement('canvas'); c.width = grid.gw; c.height = grid.gh; return c; };
     CUT = { it, key, W, H, src, grid, mask: new Uint8Array(W * H).fill(255), undo: [], mode: 'keep', brush: 0.05, zoom: 1,
       tol: 18, erode: 1, soft: 1.5, keepCv: mk(), remCv: mk(), marks: false, out: new ImageData(new Uint8ClampedArray(src.data), W, H), alpha: null };
     cutCv.width = cutOv.width = W; cutCv.height = cutOv.height = H;
-    const bc = PP.borderColour(src);
-    if (bc.cover > 0.55) { CUT.mask = PP.autoCut(src, CUT.tol, bc.rgb); CUT.mode = 'erase'; CUT.auto = true; }
-    CUT.bg = bc.rgb;
+    CUT.bg = [255, 255, 255];
     buildCutCtl(); cutFit(); cutPaint();
     cutDlg.showModal ? cutDlg.showModal() : cutDlg.setAttribute('open', '');
     requestAnimationFrame(cutFit);
+    cutBusy('Looking for a plain background…');
+    setTimeout(() => {
+      if (!CUT || CUT.src !== src) return;
+      const bc = PP.borderColour(src); CUT.bg = bc.rgb;
+      if (bc.cover > 0.55) { CUT.mask = PP.autoCut(src, CUT.tol, bc.rgb); CUT.mode = 'erase'; CUT.auto = true; buildCutCtl(); }
+      cutPaint(); cutBusy('');
+    }, 40);
   }
+  /* small "working" note so a slow phone never looks frozen */
+  function cutBusy(t) { const n = $('#psCutAiNote') && $('#psCutBusy'); const b = $('#psCutBusy'); if (b) b.textContent = t; }
 
   function cutFit() {
     if (!CUT) return;
@@ -1610,15 +1617,24 @@
     if (CUT.soft > 0.3) { const c = new Uint8ClampedArray(a); PP.blurPlane(c, CUT.W, CUT.H, CUT.soft); a = c; }
     return a;
   }
-  function cutPaint(fast) {
+  let cutRaf = 0;
+  function cutPaint(fast, r) {
     if (!CUT) return;
-    const a = fast ? CUT.mask : (CUT.alpha = cutAlpha(CUT.mask)), d = CUT.out.data;
-    for (let i = 0, n = CUT.W * CUT.H; i < n; i++) d[i * 4 + 3] = a[i];
-    cutCv.getContext('2d').putImageData(CUT.out, 0, 0);
+    const W = CUT.W, H = CUT.H, a = fast ? CUT.mask : (CUT.alpha = cutAlpha(CUT.mask)), d = CUT.out.data;
+    let x0 = 0, y0 = 0, x1 = W - 1, y1 = H - 1;
+    if (fast && r) { x0 = Math.max(0, r.x0 | 0); y0 = Math.max(0, r.y0 | 0); x1 = Math.min(W - 1, Math.ceil(r.x1)); y1 = Math.min(H - 1, Math.ceil(r.y1)); }
+    for (let y = y0; y <= y1; y++) for (let i = y * W + x0, e = y * W + x1; i <= e; i++) d[i * 4 + 3] = a[i];
+    cutCv.getContext('2d').putImageData(CUT.out, 0, 0, x0, y0, x1 - x0 + 1, y1 - y0 + 1);
+    if (CUT.marks && (!fast || r === 'marks')) {
+      const o = cutOv.getContext('2d'); o.clearRect(0, 0, W, H);
+      o.globalAlpha = 0.6; o.drawImage(CUT.keepCv, 0, 0, W, H); o.drawImage(CUT.remCv, 0, 0, W, H); o.globalAlpha = 1;
+    } else if (!fast || !CUT.marks) cutOv.getContext('2d').clearRect(0, 0, W, H);
+  }
+  /* sliders: at most one repaint per screen frame */
+  const cutPaintSoon = () => { if (!cutRaf) cutRaf = requestAnimationFrame(() => { cutRaf = 0; cutPaint(); }); };
+  function cutOverlay() {
     const o = cutOv.getContext('2d'); o.clearRect(0, 0, CUT.W, CUT.H);
-    if (CUT.marks) {
-      o.globalAlpha = 0.6; o.drawImage(CUT.keepCv, 0, 0, CUT.W, CUT.H); o.drawImage(CUT.remCv, 0, 0, CUT.W, CUT.H); o.globalAlpha = 1;
-    }
+    o.globalAlpha = 0.6; o.drawImage(CUT.keepCv, 0, 0, CUT.W, CUT.H); o.drawImage(CUT.remCv, 0, 0, CUT.W, CUT.H); o.globalAlpha = 1;
   }
   const cutSave = () => { CUT.undo.push({ m: Uint8Array.from(CUT.mask) }); if (CUT.undo.length > 12) CUT.undo.shift(); };
 
@@ -1649,7 +1665,7 @@
     let tolT = 0;
     const acts = el('div', { class: 'ps-dlg-acts' }, [
       btn('Undo', () => { const u = CUT.undo.pop(); if (u) { CUT.mask = u.m; cutPaint(); } }, 'ps-mini'),
-      btn('Auto: plain background', () => { cutSave(); CUT.mask = PP.autoCut(CUT.src, CUT.tol, CUT.bg); cutPaint(); }, 'ps-mini', 'Removes a plain-colour background around the edge'),
+      btn('Auto: plain background', () => { cutBusy('Working…'); setTimeout(() => { if (!CUT) return; cutSave(); CUT.mask = PP.autoCut(CUT.src, CUT.tol, CUT.bg); CUT.auto = true; cutPaint(); cutBusy(''); }, 20); }, 'ps-mini', 'Removes a plain-colour background around the edge'),
       btn('Start again', () => { cutSave(); CUT.mask.fill(255); [CUT.keepCv, CUT.remCv].forEach(c => c.getContext('2d').clearRect(0, 0, c.width, c.height)); CUT.marks = false; cutPaint(); }, 'ps-mini'),
       btn('Whole picture back', () => { cutSave(); CUT.mask.fill(255); cutPaint(); }, 'ps-mini')
     ]);
@@ -1658,8 +1674,8 @@
     cutCtl.append(mbox, hint,
       sl('Brush', 1, 15, 0.5, CUT.brush * 100, v => Math.round(v) + '%', v => { CUT.brush = v / 100; }),
       sl('Colour match', 2, 60, 1, CUT.tol, v => v, v => { CUT.tol = v; clearTimeout(tolT); tolT = setTimeout(() => { if (CUT.auto) { cutSave(); CUT.mask = PP.autoCut(CUT.src, CUT.tol, CUT.bg); cutPaint(); } }, 120); }),
-      sl('Trim edge', 0, 4, 1, CUT.erode, v => v, v => { CUT.erode = v; cutPaint(); }),
-      sl('Soft edge', 0, 6, 0.5, CUT.soft, v => v, v => { CUT.soft = v; cutPaint(); }),
+      sl('Trim edge', 0, 4, 1, CUT.erode, v => v, v => { CUT.erode = v; cutPaintSoon(); }),
+      sl('Soft edge', 0, 6, 0.5, CUT.soft, v => v, v => { CUT.soft = v; cutPaintSoon(); }),
       el('div', { class: 'ps-row' }, [el('span', { class: 'ps-k', text: 'Zoom' }), el('div', { class: 'ps-v' }, [zbox])]),
       el('div', { class: 'ps-dlg-acts' }, [el('button', { type: 'button', class: 'ps-btn ps-mini ps-strong ps-aibtn', id: 'psCutAi', onclick: aiCut, html: 'Smart cut-out (AI)' }), el('span', { class: 'ps-hint', id: 'psCutAiNote', text: 'Finds the person or object for you. Needs to download a model (about 45 MB) the first time. Your photo stays on this device.' })]),
       acts);
@@ -1689,12 +1705,12 @@
           const x0 = Math.max(0, Math.floor(cx - rad)), x1 = Math.min(CUT.W - 1, Math.ceil(cx + rad)), y0 = Math.max(0, Math.floor(cy - rad)), y1 = Math.min(CUT.H - 1, Math.ceil(cy + rad));
           for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) if ((x - cx) * (x - cx) + (y - cy) * (y - cy) <= rad * rad) CUT.mask[y * CUT.W + x] = v;
         }
-        cutPaint(true);
+        cutPaint(true, { x0: Math.min(a.x, b.x) - rad - 1, y0: Math.min(a.y, b.y) - rad - 1, x1: Math.max(a.x, b.x) + rad + 1, y1: Math.max(a.y, b.y) + rad + 1 });
       } else {
         const c = (m === 'keep' ? CUT.keepCv : CUT.remCv), g = c.getContext('2d'), sx = c.width / CUT.W;
         g.strokeStyle = g.fillStyle = m === 'keep' ? '#1E9E4A' : '#C0392B'; g.lineCap = g.lineJoin = 'round'; g.lineWidth = Math.max(2, rad * 0.7 * sx * 2);
         g.beginPath(); g.moveTo(a.x * sx, a.y * sx); g.lineTo(b.x * sx + 0.01, b.y * sx); g.stroke();
-        CUT.marks = true; cutPaint(true);
+        CUT.marks = true; cutOverlay();
       }
     };
     cutOv.addEventListener('pointerdown', e => {
@@ -1702,7 +1718,7 @@
       e.preventDefault(); const p = pos(e);
       if (CUT.mode === 'pick') {
         const x = Math.min(CUT.W - 1, Math.max(0, p.x | 0)), y = Math.min(CUT.H - 1, Math.max(0, p.y | 0)), j = (y * CUT.W + x) * 4, d = CUT.src.data;
-        CUT.bg = [d[j], d[j + 1], d[j + 2]]; cutSave(); CUT.mask = PP.autoCut(CUT.src, CUT.tol, CUT.bg, [y * CUT.W + x]); CUT.auto = true; cutPaint(); return;
+        CUT.bg = [d[j], d[j + 1], d[j + 2]]; cutBusy('Working…'); setTimeout(() => { if (!CUT) return; cutSave(); CUT.mask = PP.autoCut(CUT.src, CUT.tol, CUT.bg, [y * CUT.W + x]); CUT.auto = true; cutPaint(); cutBusy(''); }, 20); return;
       }
       down = true; stroked = false; last = p; cutOv.setPointerCapture(e.pointerId);
       if (CUT.mode === 'erase' || CUT.mode === 'restore') cutSave();
@@ -1711,8 +1727,9 @@
     cutOv.addEventListener('pointermove', e => { if (!down) return; e.preventDefault(); const p = pos(e); dab(last, p); last = p; });
     const end = () => {
       if (!down) return; down = false;
-      if (CUT.mode === 'keep' || CUT.mode === 'remove') { if (cutRunScribble()) { CUT.auto = false; } }
-      cutPaint();
+      const scr = CUT.mode === 'keep' || CUT.mode === 'remove';
+      if (scr) cutBusy('Working…');
+      setTimeout(() => { if (!CUT) return; if (scr && cutRunScribble()) CUT.auto = false; cutPaint(); if (scr) cutBusy(''); }, 20);
     };
     cutOv.addEventListener('pointerup', end); cutOv.addEventListener('pointercancel', end);
     window.addEventListener('resize', () => { if (CUT && cutDlg.open) cutFit(); });

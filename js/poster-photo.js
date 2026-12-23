@@ -223,7 +223,7 @@
       return 1 + (dr * dr + dg * dg + db * db) / 64;
     };
     const SQ = 1.4142;
-    for (let it = 0; it < 14; it++) {
+    for (let it = 0; it < 10; it++) {
       let ch = false;
       for (let y = 0; y < gh; y++) for (let x = 0; x < gw; x++) {
         const i = y * gw + x; let v = d[i], t;
