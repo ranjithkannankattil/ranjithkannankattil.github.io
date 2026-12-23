@@ -499,7 +499,7 @@
 
   function usedAssets(d) {
     const a = new Set();
-    d.items.forEach(i => { if (i.type === 'image') { if (i.asset) a.add(i.asset); if (i.orig) a.add(i.orig); } });
+    d.items.forEach(i => { if (i.type === 'image') { if (i.asset) a.add(i.asset); if (i.orig) a.add(i.orig); if (i.rasterOf) a.add(i.rasterOf); } });
     if (d.bg && d.bg.asset) a.add(d.bg.asset);
     return a;
   }
@@ -1158,7 +1158,15 @@
         el('p', { class: 'ps-hint', text: it.orig ? 'The background is removed. Use “Remove background” again to touch it up.' : 'Cuts the person or object out so the poster shows behind it. Works on this device.' })
       ], true));
     }
-    if (svg) vectorProps(it);
+    if (it.asset && !svg) props.appendChild(section('Convert to SVG', [
+      row('', btn('Convert to SVG…', () => openSvg(it), 'ps-mini ps-strong')),
+      el('p', { class: 'ps-hint', text: 'Turns a picture, logo or drawing into a vector you can recolour and download as an .svg file.' })
+    ], true));
+    if (svg) {
+      vectorProps(it);
+      props.appendChild(row('SVG file', btn('Download SVG', () => downloadSvg(PP.svgRecolour(PP.svgText(imgs[it.asset].src), it.vc || {}), 'poster-drawing'), 'ps-mini'),
+        it.rasterOf ? btn('Back to the picture', () => backToPicture(it), 'ps-mini') : null));
+    }
     if (it.asset) {
       props.appendChild(section('Arrange', [
         row('Zoom', slider(1, 4, 0.01, it.zoom || 1, v => { it.zoom = v; }, v => v.toFixed(2) + '×')),
@@ -1653,6 +1661,7 @@
       sl('Trim edge', 0, 4, 1, CUT.erode, v => v, v => { CUT.erode = v; cutPaint(); }),
       sl('Soft edge', 0, 6, 0.5, CUT.soft, v => v, v => { CUT.soft = v; cutPaint(); }),
       el('div', { class: 'ps-row' }, [el('span', { class: 'ps-k', text: 'Zoom' }), el('div', { class: 'ps-v' }, [zbox])]),
+      el('div', { class: 'ps-dlg-acts' }, [el('button', { type: 'button', class: 'ps-btn ps-mini ps-strong ps-aibtn', id: 'psCutAi', onclick: aiCut, html: 'Smart cut-out (AI)' }), el('span', { class: 'ps-hint', id: 'psCutAiNote', text: 'Finds the person or object for you. Needs to download a model (about 45 MB) the first time. Your photo stays on this device.' })]),
       acts);
     cutOv.style.touchAction = cutCv.style.touchAction = CUT.mode === 'pan' ? 'auto' : 'none';
     cutHint();
@@ -1709,6 +1718,44 @@
     window.addEventListener('resize', () => { if (CUT && cutDlg.open) cutFit(); });
   })();
 
+  /* ---------- smart (AI) cut-out: runs in the browser, the photo is never uploaded ---------- */
+  let aiModel = null;
+  async function aiLoad(say) {
+    if (aiModel) return aiModel;
+    const T = await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.3.3/+esm');
+    T.env.allowLocalModels = false;
+    const id = 'briaai/RMBG-1.4';
+    const cb = d => { if (d && d.status === 'progress' && d.total) say('Downloading the AI model (first time only)… ' + Math.round(d.loaded / d.total * 100) + '%'); };
+    say('Downloading the AI model (about 45 MB, first time only)…');
+    let model;
+    try { model = await T.AutoModel.from_pretrained(id, { config: { model_type: 'custom' }, dtype: 'q8', progress_callback: cb }); }
+    catch (e) { model = await T.AutoModel.from_pretrained(id, { config: { model_type: 'custom' }, progress_callback: cb }); }
+    const processor = await T.AutoProcessor.from_pretrained(id, { config: { do_normalize: true, do_pad: false, do_rescale: true, do_resize: true,
+      image_mean: [0.5, 0.5, 0.5], feature_extractor_type: 'ImageFeatureExtractor', image_std: [1, 1, 1], resample: 2, rescale_factor: 0.00392156862745098, size: { width: 1024, height: 1024 } } });
+    return (aiModel = { T, model, processor });
+  }
+  async function aiCut() {
+    const note = $('#psCutAiNote'), btnAi = $('#psCutAi'); if (!CUT) return;
+    const say = t => { note.textContent = t; };
+    btnAi.disabled = true;
+    try {
+      const { T, model, processor } = await aiLoad(say);
+      say('Finding the subject…');
+      const c = document.createElement('canvas'); c.width = CUT.W; c.height = CUT.H;
+      c.getContext('2d').putImageData(CUT.src, 0, 0);
+      const image = await T.RawImage.fromCanvas(c);
+      const { pixel_values } = await processor(image);
+      const { output } = await model({ input: pixel_values });
+      const m = await T.RawImage.fromTensor(output[0].mul(255).to('uint8')).resize(CUT.W, CUT.H);
+      if (!CUT) return;
+      cutSave();
+      for (let i = 0, n = CUT.W * CUT.H; i < n; i++) CUT.mask[i] = m.data[i] > 127 ? 255 : 0;
+      CUT.auto = false; cutPaint(); say('Done. Touch it up with Erase / Bring back if needed.');
+    } catch (e) {
+      say('The AI cut-out could not run (' + String((e && e.message) || e).slice(0, 80) + '). It needs a connection the first time. The Keep / Remove tools work without one.');
+    } finally { btnAi.disabled = false; }
+  }
+
   function applyCut() {
     if (!CUT) return;
     const { W, H, src, it } = CUT, a = CUT.alpha || cutAlpha(CUT.mask);
@@ -1735,6 +1782,75 @@
   }
   $('#psCutApply').addEventListener('click', applyCut);
   $('#psCutCancel').addEventListener('click', () => { cutDlg.close ? cutDlg.close() : cutDlg.removeAttribute('open'); CUT = null; });
+
+  /* ---------- convert a picture to SVG ---------- */
+  const svgDlg = $('#psSvgDlg'), svgPrev = $('#psSvgPrev'), svgCtl = $('#psSvgCtl'), svgInfo = $('#psSvgInfo');
+  let SV = null;
+  function openSvg(it) {
+    const im = imgs[it.asset];
+    if (!im || !im.complete || !im.naturalWidth) { alert('The picture is still loading. Try again in a moment.'); return; }
+    SV = { it, im, mode: 'colour', colours: 6, detail: 500, threshold: 128, invert: false, speckle: 8, text: '' };
+    buildSvgCtl(); runSvg();
+    svgDlg.showModal ? svgDlg.showModal() : svgDlg.setAttribute('open', '');
+  }
+  let svT = 0;
+  function runSvg() {
+    clearTimeout(svT);
+    svgInfo.textContent = 'Working…';
+    svT = setTimeout(() => {
+      if (!SV) return;
+      const k = Math.min(1, SV.detail / Math.max(SV.im.naturalWidth, SV.im.naturalHeight));
+      const W = Math.max(8, Math.round(SV.im.naturalWidth * k)), H = Math.max(8, Math.round(SV.im.naturalHeight * k));
+      const c = document.createElement('canvas'); c.width = W; c.height = H;
+      const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(SV.im, 0, 0, W, H);
+      try {
+        SV.text = PP.traceSvg(g.getImageData(0, 0, W, H), { mode: SV.mode, colours: SV.colours, threshold: SV.threshold, invert: SV.invert, speckle: SV.speckle * (W / 500) });
+      } catch (e) { svgInfo.textContent = 'Could not convert this picture.'; return; }
+      svgPrev.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(SV.text);
+      svgInfo.textContent = 'Size of the SVG: ' + (SV.text.length / 1024 < 10 ? (SV.text.length / 1024).toFixed(1) : Math.round(SV.text.length / 1024)) + ' KB. Every colour in it can be changed afterwards.';
+    }, 60);
+  }
+  function buildSvgCtl() {
+    svgCtl.textContent = '';
+    const sl = (label, min, max, step, val, fmt, on) => {
+      const out = el('span', { class: 'ps-num', text: fmt(val) }), r = el('input', { type: 'range', min, max, step, value: val, 'aria-label': label });
+      r.addEventListener('input', () => { const v = parseFloat(r.value); out.textContent = fmt(v); on(v); runSvg(); });
+      return el('div', { class: 'ps-row' }, [el('span', { class: 'ps-k', text: label }), el('div', { class: 'ps-v' }, [el('div', { class: 'ps-slider' }, [r, out])])]);
+    };
+    const mbox = el('div', { class: 'ps-seg' });
+    [['colour', 'Colours', 'Keeps the colours, like a flat illustration'], ['line', 'Black line art', 'One colour, good for logos, signatures and drawings']].forEach(([m, l, t]) => {
+      const b = btn(l, () => { SV.mode = m; [...mbox.children].forEach(c => c.classList.toggle('on', c === b)); buildSvgCtl(); runSvg(); }, SV.mode === m ? 'on' : '', t); mbox.appendChild(b);
+    });
+    svgCtl.appendChild(el('div', { class: 'ps-row' }, [el('span', { class: 'ps-k', text: 'Style' }), el('div', { class: 'ps-v' }, [mbox])]));
+    if (SV.mode === 'colour') svgCtl.appendChild(sl('Colours', 2, 12, 1, SV.colours, v => v, v => { SV.colours = v; }));
+    else {
+      svgCtl.appendChild(sl('Darkness', 40, 215, 1, SV.threshold, v => Math.round((v - 40) / 175 * 100) + '%', v => { SV.threshold = v; }));
+      const ib = btn('Light on dark (swap)', () => { SV.invert = !SV.invert; ib.classList.toggle('on', SV.invert); runSvg(); }, SV.invert ? 'on' : ''); 
+      svgCtl.appendChild(el('div', { class: 'ps-row' }, [el('span', { class: 'ps-k', text: 'Swap' }), el('div', { class: 'ps-v' }, [ib])]));
+    }
+    svgCtl.appendChild(sl('Detail', 250, 900, 10, SV.detail, v => v < 400 ? 'Simple' : v < 650 ? 'Medium' : 'Fine', v => { SV.detail = v; }));
+    svgCtl.appendChild(sl('Ignore specks', 0, 60, 1, SV.speckle, v => v, v => { SV.speckle = v; }));
+  }
+  const svgClose = () => { svgDlg.close ? svgDlg.close() : svgDlg.removeAttribute('open'); SV = null; };
+  $('#psSvgCancel').addEventListener('click', svgClose);
+  $('#psSvgDownload').addEventListener('click', () => { if (SV && SV.text) downloadSvg(SV.text, 'poster-picture'); });
+  $('#psSvgApply').addEventListener('click', () => {
+    if (!SV || !SV.text) return; const it = SV.it, text = SV.text;
+    const url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(PP.svgPrepare(text));
+    addAsset(url).then(k => {
+      if (!it.rasterOf) it.rasterOf = it.asset;
+      it.asset = k; it.fit = 'contain'; it.zoom = 1; it.ox = 0; it.oy = 0; it.vc = {};
+      svgClose(); commit(); schedule(); refreshProps();
+    });
+  });
+  function downloadSvg(text, name) {
+    const a = el('a', { href: URL.createObjectURL(new Blob([text], { type: 'image/svg+xml' })), download: name + '.svg' });
+    document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+  function backToPicture(it) {
+    if (!it.rasterOf) return; it.asset = it.rasterOf; delete it.rasterOf; delete it.vc; it.fit = 'cover';
+    commit(); schedule(); refreshProps();
+  }
 
   function pickFile(sel) { const f = $(sel); f.value = ''; f.click(); }
   $('#psFileImg').addEventListener('change', e => addImages(e.target.files));

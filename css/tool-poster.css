@@ -270,3 +270,6 @@ html.ps-locked, html.ps-locked body{ overflow:hidden; }
 .ps .ps-sw-mini{ width:36px; height:36px; display:inline-block; cursor:pointer; overflow:hidden; }
 .ps .ps-sw-mini input{ opacity:0; width:100%; height:100%; cursor:pointer; }
 @media (max-width:560px){ .ps-cutstage{ height:40dvh; } }
+.ps-svgstage{ align-items:center; justify-content:center; }
+.ps-svgstage img{ max-width:100%; max-height:100%; margin:auto; display:block; }
+.ps-aibtn{ border-color:var(--accent) !important; }

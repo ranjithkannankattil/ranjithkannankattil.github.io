@@ -393,9 +393,119 @@
     return new XMLSerializer().serializeToString(root);
   }
 
+  /* ---------------- picture → SVG (tracing) ---------------- */
+  /* Closed outlines of a 0/255 plane, smoothed a little first. Returns arrays of [x,y] loops. */
+  function contours(mask, W, H) {
+    const w = W + 2, h = H + 2, f = new Uint8ClampedArray(w * h);
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) f[(y + 1) * w + x + 1] = mask[y * W + x];
+    blurPlane(f, w, h, 0.7);
+    const T = 128, nb = new Map(), pt = new Map();
+    const hk = (x, y) => (y * (w + 1) + x) * 2, vk = (x, y) => (y * (w + 1) + x) * 2 + 1;
+    const hp = (x, y) => { const k = hk(x, y); if (!pt.has(k)) { const a = f[y * w + x], b = f[y * w + x + 1]; pt.set(k, [x + (T - a) / ((b - a) || 1), y]); } return k; };
+    const vp = (x, y) => { const k = vk(x, y); if (!pt.has(k)) { const a = f[y * w + x], b = f[(y + 1) * w + x]; pt.set(k, [x, y + (T - a) / ((b - a) || 1)]); } return k; };
+    const link = (p, q) => { (nb.get(p) || nb.set(p, []).get(p)).push(q); (nb.get(q) || nb.set(q, []).get(q)).push(p); };
+    for (let y = 0; y < h - 1; y++) for (let x = 0; x < w - 1; x++) {
+      const a = f[y * w + x], b = f[y * w + x + 1], c = f[(y + 1) * w + x + 1], d = f[(y + 1) * w + x];
+      const i = (a >= T ? 8 : 0) | (b >= T ? 4 : 0) | (c >= T ? 2 : 0) | (d >= T ? 1 : 0);
+      if (i === 0 || i === 15) continue;
+      const Tp = () => hp(x, y), Bp = () => hp(x, y + 1), Lp = () => vp(x, y), Rp = () => vp(x + 1, y);
+      switch (i) {
+        case 1: case 14: link(Lp(), Bp()); break;
+        case 2: case 13: link(Bp(), Rp()); break;
+        case 3: case 12: link(Lp(), Rp()); break;
+        case 4: case 11: link(Tp(), Rp()); break;
+        case 6: case 9: link(Tp(), Bp()); break;
+        case 7: case 8: link(Tp(), Lp()); break;
+        case 5: if ((a + b + c + d) / 4 >= T) { link(Tp(), Lp()); link(Bp(), Rp()); } else { link(Tp(), Rp()); link(Lp(), Bp()); } break;
+        case 10: if ((a + b + c + d) / 4 >= T) { link(Tp(), Rp()); link(Lp(), Bp()); } else { link(Tp(), Lp()); link(Bp(), Rp()); } break;
+      }
+    }
+    const seen = new Set(), loops = [];
+    nb.forEach((_, start) => {
+      if (seen.has(start)) return;
+      const loop = []; let prev = -1, cur = start;
+      while (cur !== undefined && !seen.has(cur)) {
+        seen.add(cur); const p = pt.get(cur); loop.push([p[0] - 1, p[1] - 1]);
+        const n = nb.get(cur); const nx = n[0] !== prev && !seen.has(n[0]) ? n[0] : (n[1] !== undefined && !seen.has(n[1]) ? n[1] : undefined);
+        prev = cur; cur = nx;
+      }
+      if (loop.length > 2) loops.push(loop);
+    });
+    return loops;
+  }
+  function rdp(p, eps) {
+    const n = p.length; if (n < 4) return p;
+    const keep = new Uint8Array(n); keep[0] = keep[n - 1] = 1;
+    const st = [[0, n - 1]];
+    while (st.length) {
+      const [s, e] = st.pop(); let md = 0, mi = -1;
+      const [x1, y1] = p[s], [x2, y2] = p[e], dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy) || 1e-9;
+      for (let i = s + 1; i < e; i++) { const d = Math.abs(dy * p[i][0] - dx * p[i][1] + x2 * y1 - y2 * x1) / L; if (d > md) { md = d; mi = i; } }
+      if (md > eps && mi > 0) { keep[mi] = 1; st.push([s, mi], [mi, e]); }
+    }
+    return p.filter((_, i) => keep[i]);
+  }
+  const areaOf = l => { let a = 0; for (let i = 0, n = l.length; i < n; i++) { const [x1, y1] = l[i], [x2, y2] = l[(i + 1) % n]; a += x1 * y2 - x2 * y1; } return Math.abs(a) / 2; };
+  const r1 = v => Math.round(v * 10) / 10;
+  function loopPath(l) {
+    const n = l.length; if (n < 3) return '';
+    const mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], m0 = mid(l[n - 1], l[0]);
+    let d = 'M' + r1(m0[0]) + ' ' + r1(m0[1]);
+    for (let i = 0; i < n; i++) { const m = mid(l[i], l[(i + 1) % n]); d += 'Q' + r1(l[i][0]) + ' ' + r1(l[i][1]) + ' ' + r1(m[0]) + ' ' + r1(m[1]); }
+    return d + 'Z';
+  }
+  function maskPath(mask, W, H, minArea) {
+    return contours(mask, W, H).map(l => ({ l: rdp(l, 0.4), a: areaOf(l) })).filter(o => o.a >= minArea && o.l.length > 2).map(o => loopPath(o.l)).join('');
+  }
+  /* k-means colours (on a sample), returns {centres, label} */
+  function quantise(img, k) {
+    const d = img.data, N = img.width * img.height, step = Math.max(1, Math.floor(N / 16000)), s = [];
+    for (let i = 0; i < N; i += step) if (d[i * 4 + 3] >= 128) s.push([d[i * 4], d[i * 4 + 1], d[i * 4 + 2]]);
+    if (!s.length) return { centres: [], label: new Int16Array(N).fill(-1) };
+    const c = [s[0].slice()];
+    while (c.length < Math.min(k, s.length)) {          // farthest-point start
+      let best = null, bd = -1;
+      for (const p of s) { let m = 1e9; for (const q of c) { const dd = (p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2 + (p[2] - q[2]) ** 2; if (dd < m) m = dd; } if (m > bd) { bd = m; best = p; } }
+      if (bd < 30) break; c.push(best.slice());
+    }
+    for (let it = 0; it < 8; it++) {
+      const sum = c.map(() => [0, 0, 0, 0]);
+      for (const p of s) { let bi = 0, bd = 1e9; c.forEach((q, i) => { const dd = (p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2 + (p[2] - q[2]) ** 2; if (dd < bd) { bd = dd; bi = i; } }); const a = sum[bi]; a[0] += p[0]; a[1] += p[1]; a[2] += p[2]; a[3]++; }
+      sum.forEach((a, i) => { if (a[3]) c[i] = [a[0] / a[3], a[1] / a[3], a[2] / a[3]]; });
+    }
+    const label = new Int16Array(N);
+    for (let i = 0; i < N; i++) {
+      if (d[i * 4 + 3] < 128) { label[i] = -1; continue; }
+      let bi = 0, bd = 1e9; for (let j = 0; j < c.length; j++) { const q = c[j], dd = (d[i * 4] - q[0]) ** 2 + (d[i * 4 + 1] - q[1]) ** 2 + (d[i * 4 + 2] - q[2]) ** 2; if (dd < bd) { bd = dd; bi = j; } }
+      label[i] = bi;
+    }
+    return { centres: c, label };
+  }
+  /* opts: {mode:'colour'|'line', colours, threshold (0-255, line), speckle (px area), invert}. Returns SVG text. */
+  function traceSvg(img, opts) {
+    const W = img.width, H = img.height, N = W * H, d = img.data, o = opts || {}, minA = o.speckle == null ? 6 : o.speckle;
+    const head = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '">';
+    if (o.mode === 'line') {
+      const m = new Uint8Array(N), th = o.threshold == null ? 128 : o.threshold;
+      for (let i = 0; i < N; i++) { const a = d[i * 4 + 3] / 255, lum = (0.299 * d[i * 4] + 0.587 * d[i * 4 + 1] + 0.114 * d[i * 4 + 2]) * a + 255 * (1 - a); m[i] = (o.invert ? lum >= th : lum < th) && d[i * 4 + 3] > 40 ? 255 : 0; }
+      return head + '<path fill="#1a1a1a" fill-rule="evenodd" d="' + maskPath(m, W, H, minA) + '"/></svg>';
+    }
+    const q = quantise(img, o.colours || 6), n = q.centres.length, area = new Array(n).fill(0);
+    for (let i = 0; i < N; i++) if (q.label[i] >= 0) area[q.label[i]]++;
+    const order = q.centres.map((_, i) => i).sort((a, b) => area[b] - area[a]);
+    let out = head;
+    order.forEach((ci, rank) => {
+      const m = new Uint8Array(N);
+      for (let i = 0; i < N; i++) m[i] = (rank === 0 ? q.label[i] >= 0 : q.label[i] === ci) ? 255 : 0;
+      const p = maskPath(m, W, H, minA); if (!p) return;
+      out += '<path fill="' + '#' + q.centres[ci].map(v => ('0' + Math.round(v).toString(16)).slice(-2)).join('') + '" fill-rule="evenodd" d="' + p + '"/>';
+    });
+    return out + '</svg>';
+  }
+
   global.PosterPhoto = {
     SHAPES, shapePath, fadeMask, blurPlane, erodePlane,
     borderColour, autoCut, buildGrid, scribbleProb, probToMask,
-    toHex, isSvgUrl, svgUrl, svgText, svgPrepare, svgColours, svgRecolour
+    toHex, isSvgUrl, svgUrl, svgText, svgPrepare, svgColours, svgRecolour, traceSvg
   };
 })(window);

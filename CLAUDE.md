@@ -302,7 +302,12 @@ for WhatsApp/Facebook posters up to club and art-fest posters and banners. Elega
   (`#psCutDlg`) is built in-house and works offline, nothing is uploaded: auto plain-colour background removal (flood fill from the
   edges), Keep / Remove scribbles (geodesic distance on a small grid), Pick colour, Erase / Bring back brushes, Trim edge + Soft edge.
   The cut-out is a new PNG asset; the original stays in `it.orig` ("Restore original", old box in `it.cutPrev`). No AI model on
-  purpose (IMG.LY's is AGPL and a 40 MB+ download; couldn't be tested here), offer it only if he asks.
+  purpose as the main path; at his ask (23 Dec 2026) a "Smart cut-out (AI)" button was added: it loads transformers.js 3.3.3 from jsDelivr and
+  the `briaai/RMBG-1.4` model (~45 MB, only when tapped, runs in the browser; that model's licence is non-commercial, fine for this free
+  personal site, revisit if the site is ever monetised). Written from the documented API but never run against the live CDN (the build
+  sandbox blocks it): check it once on a phone, and if it fails the dialog says so and the manual tools still work.
+  *Convert to SVG* (dialog `#psSvgDlg`): in-browser tracing (`PosterPhoto.traceSvg`: k-means colours or black line art, marching-squares
+  outlines) → an SVG asset (`it.rasterOf` keeps the picture for "Back to the picture"), downloadable as .svg.
   *Fade edges*: `it.fade = {shape, amt, sides}` (frame, oval, diamond, heart, star, arch, hexagon, triangle, blob), drawn through an
   offscreen canvas + mask. *Vectors*: SVG uploads are sanitised (`svgPrepare`, no scripts/external links) and every line / fill colour
   can be changed (`it.vc`); PNG/JPG are not vectors, so only SVG gets colour controls. Also free position sliders, Stretch fit,
