@@ -28,7 +28,7 @@
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
 <link rel="stylesheet" href="../css/style.css?v=20">
 <link rel="stylesheet" href="../css/productivity.css?v=4">
-<link rel="stylesheet" href="../css/tool-poster.css?v=1">
+<link rel="stylesheet" href="../css/tool-poster.css?v=2">
 </head>
 <body data-section="productivity" class="wide">
 
@@ -94,8 +94,8 @@
       <aside class="ps-props" id="psProps" aria-label="Selected item"></aside>
     </div>
 
-    <input type="file" id="psFileImg" accept="image/*" multiple hidden>
-    <input type="file" id="psFileReplace" accept="image/*" hidden>
+    <input type="file" id="psFileImg" accept="image/*,.svg" multiple hidden>
+    <input type="file" id="psFileReplace" accept="image/*,.svg" hidden>
     <input type="file" id="psFileBg" accept="image/*" hidden>
     <input type="file" id="psFileDesign" accept=".json,application/json" hidden>
 
@@ -107,6 +107,13 @@
         <input type="text" class="ps-input" id="psFontSample" placeholder="Preview text" aria-label="Preview text">
       </div>
       <div class="ps-fontlist" id="psFontList"></div>
+    </dialog>
+
+    <dialog class="ps-dlg ps-cutdlg" id="psCutDlg" aria-label="Remove background">
+      <div class="ps-dlg-head"><b>Remove background</b><button type="button" class="ps-btn" id="psCutCancel">Cancel</button><button type="button" class="ps-btn ps-primary" id="psCutApply">Use this</button></div>
+      <div class="ps-cutstage" id="psCutStage"><div class="ps-cutwrap"><canvas id="psCutCv"></canvas><canvas id="psCutOv" class="ps-cutov"></canvas></div></div>
+      <div class="ps-cutctl" id="psCutCtl"></div>
+      <p class="ps-hint">Your photo stays on this device. Nothing is uploaded.</p>
     </dialog>
 
     <dialog class="ps-dlg" id="psDesignsDlg" aria-label="My designs">
@@ -150,7 +157,8 @@
 <script src="../js/tools.js?v=18"></script>
 <script src="../js/poster-fonts.js?v=1"></script>
 <script src="../js/poster-templates.js?v=1"></script>
-<script src="../js/tool-poster.js?v=1"></script>
+<script src="../js/poster-photo.js?v=1"></script>
+<script src="../js/tool-poster.js?v=2"></script>
 <script src="../js/nav.js?v=29" defer></script>
 <script src="../js/visits.js?v=2" defer></script>
 </body>

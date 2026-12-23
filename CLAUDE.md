@@ -298,6 +298,15 @@ for WhatsApp/Facebook posters up to club and art-fest posters and banners. Elega
 - Templates are light theme (cream / plum / gold), his standing poster choice. Sizes: social presets, A5–A2, banners;
   print sizes keep `phys` (unit + size) and export at a chosen dpi, capped at ~16.7 MP on iPhones.
 - jsPDF and qrcode-generator load from cdnjs only when PDF / QR is used.
+- **Photo tools** (his ask of 23 Dec 2026; `js/poster-photo.js` = pure helpers, UI in tool-poster.js): *Remove background* dialog
+  (`#psCutDlg`) is built in-house and works offline, nothing is uploaded: auto plain-colour background removal (flood fill from the
+  edges), Keep / Remove scribbles (geodesic distance on a small grid), Pick colour, Erase / Bring back brushes, Trim edge + Soft edge.
+  The cut-out is a new PNG asset; the original stays in `it.orig` ("Restore original", old box in `it.cutPrev`). No AI model on
+  purpose (IMG.LY's is AGPL and a 40 MB+ download; couldn't be tested here), offer it only if he asks.
+  *Fade edges*: `it.fade = {shape, amt, sides}` (frame, oval, diamond, heart, star, arch, hexagon, triangle, blob), drawn through an
+  offscreen canvas + mask. *Vectors*: SVG uploads are sanitised (`svgPrepare`, no scripts/external links) and every line / fill colour
+  can be changed (`it.vc`); PNG/JPG are not vectors, so only SVG gets colour controls. Also free position sliders, Stretch fit,
+  flip upside-down, "Stretch freely" corners (`it.free`).
 
 ## Adding a Workbench tool
 See "Adding a productivity tool" in README.md (registry in `js/tools.js`, page in `productivity/`,

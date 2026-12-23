@@ -174,21 +174,60 @@
     return o;
   }
 
-  function drawImageItem(c, it, forExport) {
-    const w = it.w, h = it.h, x0 = -w / 2, y0 = -h / 2;
-    const r = (it.radius || 0) * Math.min(w, h);
-    c.save();
-    rr(c, x0, y0, w, h, r); c.clip();
-    const src = it.asset && filtered(it.asset, it.f);
+  /* ---- vector pictures: recoloured copies are cached, the original SVG is never changed ---- */
+  const PP = window.PosterPhoto;
+  const vcache = {}, vkeys = [], lastVec = {};
+  const isSvg = k => !!(k && imgs[k] && PP.isSvgUrl(imgs[k].src));
+  const hasVc = it => it.vc && Object.keys(it.vc).length > 0;
+  function vecEntry(k, vc) {
+    const key = k + '|' + Object.keys(vc).sort().map(x => x + '=' + vc[x]).join(',');
+    let im = vcache[key];
+    if (!im) {
+      const t = PP.svgText(imgs[k].src); if (!t) return null;
+      im = vcache[key] = new Image();
+      im.onload = () => { lastVec[k] = im; schedule(); };
+      im.src = PP.svgUrl(PP.svgRecolour(t, vc));
+      vkeys.push(key); if (vkeys.length > 40) delete vcache[vkeys.shift()];
+    }
+    return im;
+  }
+  function vecImage(k, vc) {
+    const im = vecEntry(k, vc);
+    return im && im.complete && im.naturalWidth ? im : (lastVec[k] || null);
+  }
+  /* before saving or downloading: wait until every recoloured vector has finished drawing */
+  function vectorsReady(d) {
+    return Promise.all(d.items.filter(i => i.type === 'image' && i.asset && isSvg(i.asset) && hasVc(i)).map(i => {
+      const im = vecEntry(i.asset, i.vc);
+      return !im || (im.complete && im.naturalWidth) ? null : new Promise(res => { im.addEventListener('load', res); im.addEventListener('error', res); });
+    }));
+  }
+  /* what to draw for a photo item: the picture, recoloured if it is a vector, or with its colour adjustments */
+  function imgFor(it) {
+    if (!it.asset) return null;
+    if (isSvg(it.asset)) {
+      if (hasVc(it)) { const v = vecImage(it.asset, it.vc); if (v) return v; }
+      const im = imgs[it.asset]; return im && im.complete && im.naturalWidth ? im : null;
+    }
+    return filtered(it.asset, it.f);
+  }
+  const fadeOf = it => { const f = it.fade; return f && PP.SHAPES.includes(f.shape) ? { shape: f.shape, amt: clamp(f.amt || 0, 0, 0.3), sides: typeof f.sides === 'string' ? f.sides : 'tblr' } : null; };
+
+  /* the picture itself inside its frame (origin at the item's centre) */
+  function paintPhoto(c, it, w, h, src, forExport) {
+    const x0 = -w / 2, y0 = -h / 2, r = (it.radius || 0) * Math.min(w, h);
     if (src) {
-      const iw = src.naturalWidth || src.width, ih = src.naturalHeight || src.height;
-      const sc = (it.fit === 'contain' ? Math.min(w / iw, h / ih) : Math.max(w / iw, h / ih)) * (it.zoom || 1);
-      const dw = iw * sc, dh = ih * sc;
+      const iw = src.naturalWidth || src.width, ih = src.naturalHeight || src.height, z = it.zoom || 1;
+      let dw, dh;
+      if (it.fit === 'stretch') { dw = w * z; dh = h * z; }
+      else { const sc = (it.fit === 'contain' ? Math.min(w / iw, h / ih) : Math.max(w / iw, h / ih)) * z; dw = iw * sc; dh = ih * sc; }
       const dx = -dw / 2 + (it.ox || 0) * Math.max(0, (dw - w) / 2);
       const dy = -dh / 2 + (it.oy || 0) * Math.max(0, (dh - h) / 2);
+      c.save();
       c.imageSmoothingEnabled = !it.pixel; c.imageSmoothingQuality = 'high';
-      if (it.flip) { c.scale(-1, 1); }
+      if (it.flip || it.flipV) c.scale(it.flip ? -1 : 1, it.flipV ? -1 : 1);
       c.drawImage(src, dx, dy, dw, dh);
+      c.restore();
     } else if (!forExport) {
       c.fillStyle = 'rgba(184,137,46,.12)'; c.fillRect(x0, y0, w, h);
       c.strokeStyle = 'rgba(90,42,78,.45)'; c.setLineDash([Math.min(w, h) * 0.04, Math.min(w, h) * 0.03]);
@@ -199,10 +238,42 @@
       c.font = Math.min(w, h) * 0.055 + 'px "Space Grotesk", sans-serif';
       c.fillText('Double-tap to add a photo', 0, Math.min(w, h) * 0.07);
     }
+  }
+
+  let offCv = null;
+  /* a photo whose edges fade into whatever is behind it */
+  function drawFaded(c, it, w, h, src, fd, forExport) {
+    let ow = Math.max(2, Math.ceil(w * curScale)), oh = Math.max(2, Math.ceil(h * curScale));
+    const cap = Math.min(1, Math.sqrt(MAX_AREA / 3 / (ow * oh)));
+    ow = Math.max(2, Math.floor(ow * cap)); oh = Math.max(2, Math.floor(oh * cap));
+    if (!offCv) offCv = document.createElement('canvas');
+    if (offCv.width !== ow || offCv.height !== oh) { offCv.width = ow; offCv.height = oh; }
+    const g = offCv.getContext('2d');
+    g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'source-over'; g.clearRect(0, 0, ow, oh);
+    g.save(); g.scale(ow / w, oh / h); g.translate(w / 2, h / 2);
+    paintPhoto(g, it, w, h, src, forExport);
+    g.restore();
+    g.globalCompositeOperation = 'destination-in';
+    g.drawImage(PP.fadeMask(w, h, fd, (it.radius || 0) * Math.min(w, h)), 0, 0, ow, oh);
+    g.globalCompositeOperation = 'source-over';
+    c.drawImage(offCv, -w / 2, -h / 2, w, h);
+  }
+
+  function drawImageItem(c, it, forExport) {
+    const w = it.w, h = it.h, x0 = -w / 2, y0 = -h / 2;
+    const r = (it.radius || 0) * Math.min(w, h);
+    const fd = fadeOf(it), custom = fd && fd.shape !== 'frame', soft = fd && fd.amt > 0.004 && fd.sides.length > 0;
+    const src = imgFor(it);
+    if (soft && src) { drawFaded(c, it, w, h, src, fd, forExport); return; }
+    c.save();
+    if (custom) PP.shapePath(c, fd.shape, x0, y0, w, h, r); else rr(c, x0, y0, w, h, r);
+    c.clip();
+    paintPhoto(c, it, w, h, src, forExport);
     c.restore();
     if (it.bw > 0) {
-      c.save(); c.strokeStyle = it.bc; c.lineWidth = it.bw;
-      rr(c, x0 + it.bw / 2, y0 + it.bw / 2, w - it.bw, h - it.bw, Math.max(0, r - it.bw / 2)); c.stroke(); c.restore();
+      c.save(); c.strokeStyle = it.bc; c.lineWidth = it.bw; c.lineJoin = 'round';
+      if (custom) PP.shapePath(c, fd.shape, x0 + it.bw / 2, y0 + it.bw / 2, w - it.bw, h - it.bw, r); else rr(c, x0 + it.bw / 2, y0 + it.bw / 2, w - it.bw, h - it.bw, Math.max(0, r - it.bw / 2));
+      c.stroke(); c.restore();
     }
   }
 
@@ -428,7 +499,7 @@
 
   function usedAssets(d) {
     const a = new Set();
-    d.items.forEach(i => { if (i.type === 'image' && i.asset) a.add(i.asset); });
+    d.items.forEach(i => { if (i.type === 'image') { if (i.asset) a.add(i.asset); if (i.orig) a.add(i.orig); } });
     if (d.bg && d.bg.asset) a.add(d.bg.asset);
     return a;
   }
@@ -536,7 +607,17 @@
       sw: /frame/.test(shape) ? Math.max(2, b * 0.003) : 0, radius: 0, rot: 0, opacity: 1 }, o || {}));
   }
 
+  const isSvgFile = f => f.type === 'image/svg+xml' || /\.svg$/i.test(f.name || '');
+  function readSvgFile(file) {
+    return new Promise((res, rej) => {
+      const fr = new FileReader();
+      fr.onload = () => { try { res(PP.svgUrl(PP.svgPrepare(String(fr.result)))); } catch (e) { rej(e); } };
+      fr.onerror = () => rej(fr.error);
+      fr.readAsText(file);
+    });
+  }
   function readImageFile(file, maxSide) {
+    if (isSvgFile(file)) return readSvgFile(file);
     return new Promise((res, rej) => {
       const fr = new FileReader();
       fr.onload = () => {
@@ -563,20 +644,20 @@
     return new Promise(res => { const im = new Image(); im.onload = () => res(k); im.onerror = () => res(k); im.src = dataUrl; imgs[k] = im; });
   }
   function addImages(files) {
-    [...files].filter(f => /^image\//.test(f.type)).forEach(f => {
+    [...files].filter(f => /^image\//.test(f.type) || isSvgFile(f)).forEach(f => {
       readImageFile(f).then(addAsset).then(k => {
         const im = imgs[k], b = base() * 0.6;
         const r = im.naturalWidth / im.naturalHeight || 1;
         const w = r >= 1 ? b : b * r, h = r >= 1 ? b / r : b;
         const p = centreBox(w, h);
         addItem({ id: uid(), type: 'image', asset: k, x: p.x, y: p.y, w, h, zoom: 1, ox: 0, oy: 0, radius: 0, bw: 0, bc: '#B8892E',
-          f: { b: 0, c: 0, s: 0, w: 0, g: 0 }, flip: false, rot: 0, opacity: 1 });
+          f: { b: 0, c: 0, s: 0, w: 0, g: 0 }, flip: false, rot: 0, opacity: 1, fit: isSvg(k) ? 'contain' : 'cover' });
         if (panelName === 'photos') showPanel('photos');
       }).catch(e => alert(e.message));
     });
   }
   function replaceImage(it, file) {
-    readImageFile(file).then(addAsset).then(k => { it.asset = k; it.zoom = 1; it.ox = 0; it.oy = 0; commit(); schedule(); refreshProps(); });
+    readImageFile(file).then(addAsset).then(k => { it.asset = k; it.zoom = 1; it.ox = 0; it.oy = 0; delete it.orig; delete it.cutPrev; delete it.vc; if (isSvg(k)) it.fit = 'contain'; commit(); schedule(); refreshProps(); });
   }
 
   /* ---------------- selection & editing ---------------- */
@@ -705,11 +786,11 @@
     } else if (m === 'pan') {
       const im = it.asset && imgs[it.asset];
       if (im) {
-        const sc = Math.max(it.w / im.naturalWidth, it.h / im.naturalHeight) * (it.zoom || 1);
+        const sc = (it.fit === 'contain' ? Math.min(it.w / im.naturalWidth, it.h / im.naturalHeight) : Math.max(it.w / im.naturalWidth, it.h / im.naturalHeight)) * (it.zoom || 1);
         const ex = Math.max(1, (im.naturalWidth * sc - it.w) / 2), ey = Math.max(1, (im.naturalHeight * sc - it.h) / 2);
         const l0 = local(Object.assign({}, it, { x: s.x, y: s.y }), drag.p0), l1 = local(Object.assign({}, it, { x: s.x, y: s.y }), p);
         it.ox = clamp(s.ox + (l1.x - l0.x) / ex * (it.flip ? -1 : 1), -1, 1);
-        it.oy = clamp(s.oy + (l1.y - l0.y) / ey, -1, 1);
+        it.oy = clamp(s.oy + (l1.y - l0.y) / ey * (it.flipV ? -1 : 1), -1, 1);
       }
     } else if (m === 'rot') {
       const cx = s.x + s.w / 2, cy = s.y + s.h / 2;
@@ -783,7 +864,8 @@
     const lx = vx * cos + vy * sin, ly = -vx * sin + vy * cos;
     const minS = 12 / zoom;
     let nw = s.w, nh = s.h;
-    if (fx && fy) {                            // corner: keep proportions
+    if (fx && fy && it.free) { nw = Math.max(minS, lx * fx); nh = Math.max(minS, ly * fy); }   // corner, stretch freely
+    else if (fx && fy) {                       // corner: keep proportions
       const f = Math.max(0.05, (lx * fx * s.w + ly * fy * s.h) / (s.w * s.w + s.h * s.h));
       nw = Math.max(minS, s.w * f); nh = Math.max(minS, s.h * f);
       if (it.type === 'text') { it.size = Math.max(4, Math.round(s.size * nw / s.w * 10) / 10); if (s.sw) it.sw = s.sw * nw / s.w; }
@@ -994,23 +1076,109 @@
   }
   let rpT = 0; const refreshPropsSoon = () => { clearTimeout(rpT); rpT = setTimeout(refreshProps, 50); };
 
+  const SHAPE_NAMES = { frame: 'Frame', ellipse: 'Oval', diamond: 'Diamond', heart: 'Heart', star: 'Star', arch: 'Arch', hex: 'Hexagon', triangle: 'Triangle', blob: 'Blob' };
+  const anCache = {};
+  const colourInfo = k => anCache[k] || (anCache[k] = PP.svgColours(PP.svgText(imgs[k].src)));
+
+  function miniColour(label, cur, onIn) {
+    const inp = el('input', { type: 'color', class: 'ps-pick', value: cur, 'aria-label': label });
+    const sw = el('label', { class: 'ps-sw ps-sw-mini', title: label, style: 'background:' + cur }, [inp]);
+    inp.addEventListener('input', () => { sw.style.background = inp.value; onIn(inp.value); schedule(); });
+    inp.addEventListener('change', commit);
+    return { box: sw, set(v) { sw.style.background = v; inp.value = v; } };
+  }
+
+  /* colours of a vector picture: every line colour and fill colour it uses can be changed */
+  function vectorProps(it) {
+    const info = colourInfo(it.asset), vc = it.vc || (it.vc = {});
+    const kids = [];
+    const group = (title, kind, list, allLabel) => {
+      if (!list.length) return;
+      const minis = [];
+      const cur = h => vc[kind + ':' + h] || h;
+      kids.push(row(allLabel, colorCtl(cur(list[0]), v => { list.forEach((h, i) => { vc[kind + ':' + h] = v; minis[i].set(v); }); })));
+      if (list.length > 1) {
+        const box = el('div', { class: 'ps-minis' });
+        list.forEach(h => { const m = miniColour(title + ' ' + h, cur(h), v => { vc[kind + ':' + h] = v; }); minis.push(m); box.appendChild(m.box); });
+        kids.push(row('Each ' + title.toLowerCase(), box));
+      } else {
+        const m = miniColour(title, cur(list[0]), v => { vc[kind + ':' + list[0]] = v; }); minis.push(m);
+      }
+    };
+    group('Line', 's', info.strokes, 'Lines');
+    const fills = info.fills.slice();
+    if (info.dflt && !fills.includes('#000000')) fills.push('#000000');
+    if (fills.length) {
+      const minis = [], key = h => (h === '#000000' && info.dflt && !info.fills.includes('#000000') ? 'f:default' : 'f:' + h);
+      const cur = h => vc[key(h)] || h;
+      kids.push(row('Fills', colorCtl(cur(fills[0]), v => { fills.forEach((h, i) => { vc[key(h)] = v; if (minis[i]) minis[i].set(v); }); })));
+      if (fills.length > 1) {
+        const box = el('div', { class: 'ps-minis' });
+        fills.forEach(h => { const m = miniColour('Fill ' + h, cur(h), v => { vc[key(h)] = v; }); minis.push(m); box.appendChild(m.box); });
+        kids.push(row('Each fill', box));
+      }
+    }
+    if (!kids.length) kids.push(el('p', { class: 'ps-hint', text: 'This drawing has no colours that can be changed here.' }));
+    kids.push(row('', btn('Original colours', () => { it.vc = {}; commit(); schedule(); refreshProps(); }, 'ps-mini')));
+    props.appendChild(section('Colours of this drawing', kids, true));
+  }
+
+  function fadeProps(it) {
+    const cur = (it.fade && it.fade.shape) || 'frame';
+    const set = patch => { it.fade = Object.assign({ shape: 'frame', amt: 0, sides: 'tblr' }, it.fade || {}, patch); };
+    const grid = el('div', { class: 'ps-shapes' });
+    PP.SHAPES.forEach(sh => {
+      const cv = el('canvas', { width: 40, height: 40 }), g = cv.getContext('2d');
+      g.fillStyle = 'rgba(184,137,46,.35)'; g.strokeStyle = '#9A7224'; g.lineWidth = 1.5;
+      PP.shapePath(g, sh, 4, 4, 32, 32, 7); g.fill(); g.stroke();
+      grid.appendChild(el('button', { type: 'button', class: 'ps-shp' + (sh === cur ? ' on' : ''), title: SHAPE_NAMES[sh], 'aria-label': SHAPE_NAMES[sh],
+        onclick: () => { set({ shape: sh, amt: sh !== 'frame' && !(it.fade && it.fade.amt) ? 0.1 : (it.fade && it.fade.amt) || 0 }); commit(); schedule(); refreshProps(); } }, [cv, el('small', { text: SHAPE_NAMES[sh] })]));
+    });
+    const sides = (it.fade && typeof it.fade.sides === 'string') ? it.fade.sides : 'tblr';
+    const side = (label, ch) => toggle(label, sides.includes(ch), v => {
+      const now = (it.fade && typeof it.fade.sides === 'string') ? it.fade.sides : 'tblr';
+      set({ sides: v ? [...new Set((now + ch).split(''))].join('') : now.replace(ch, '') });
+    }, 'Fade the ' + label.toLowerCase() + ' edge');
+    props.appendChild(section('Shape and faded edges', [
+      el('p', { class: 'ps-hint', text: 'Pick a shape, then raise Softness: the edges melt away so the poster’s colour shows through.' }),
+      grid,
+      row('Softness', slider(0, 100, 1, Math.round(((it.fade && it.fade.amt) || 0) / 0.3 * 100), v => { set({ amt: v * 0.003 }); }, v => v + '%')),
+      row('Fade', side('Top', 't'), side('Bottom', 'b'), side('Left', 'l'), side('Right', 'r')),
+      row('', btn('Hard edges again', () => { delete it.fade; commit(); schedule(); refreshProps(); }, 'ps-mini'))
+    ], true));
+  }
+
   function imageProps(it) {
+    const svg = isSvg(it.asset);
     props.appendChild(row('Photo', btn('Replace', () => pickFile('#psFileReplace'), 'ps-mini'),
       it.asset ? btn(cropId === it.id ? 'Done moving' : 'Move inside frame', () => toggleCrop(it), 'ps-mini' + (cropId === it.id ? ' on' : '')) : null));
-    if (it.asset) {
-      props.appendChild(row('Zoom', slider(1, 4, 0.01, it.zoom || 1, v => { it.zoom = v; }, v => v.toFixed(2) + '×')));
-      props.appendChild(row('Fit', seg([['cover', 'Fill frame'], ['contain', 'Whole photo']], it.fit || 'cover', v => { it.fit = v; })));
+    if (it.asset && !svg) {
+      props.appendChild(section('Background', [
+        row('', btn('Remove background', () => openCut(it), 'ps-mini ps-strong'), it.orig ? btn('Restore original', () => restoreCut(it), 'ps-mini') : null),
+        el('p', { class: 'ps-hint', text: it.orig ? 'The background is removed. Use “Remove background” again to touch it up.' : 'Cuts the person or object out so the poster shows behind it. Works on this device.' })
+      ], true));
     }
-    props.appendChild(row('Shape', seg([[0, 'Square'], [0.08, 'Soft'], [0.5, 'Round']], [0, 0.08, 0.5].includes(it.radius) ? it.radius : -1, v => { it.radius = v; refreshPropsSoon(); })));
+    if (svg) vectorProps(it);
+    if (it.asset) {
+      props.appendChild(section('Arrange', [
+        row('Zoom', slider(1, 4, 0.01, it.zoom || 1, v => { it.zoom = v; }, v => v.toFixed(2) + '×')),
+        row('Fit', seg([['cover', 'Fill frame'], ['contain', 'Whole'], ['stretch', 'Stretch']], it.fit || 'cover', v => { it.fit = v; })),
+        row('Flip', toggle('↔ Sideways', !!it.flip, v => { it.flip = v; }), toggle('↕ Upside down', !!it.flipV, v => { it.flipV = v; })),
+        row('Corners', toggle('Stretch freely', !!it.free, v => { it.free = v; }, 'Drag a corner to change width and height separately')),
+        row('', btn('Reset picture', () => { it.zoom = 1; it.ox = 0; it.oy = 0; commit(); schedule(); refreshProps(); }, 'ps-mini'))
+      ], true));
+    }
+    fadeProps(it);
+    props.appendChild(row('Frame', seg([[0, 'Square'], [0.08, 'Soft'], [0.5, 'Round']], [0, 0.08, 0.5].includes(it.radius) ? it.radius : -1, v => { it.radius = v; refreshPropsSoon(); })));
     props.appendChild(row('Corners', slider(0, 0.5, 0.01, it.radius || 0, v => { it.radius = v; }, v => Math.round(v * 200) + '%')));
     const f = it.f || (it.f = { b: 0, c: 0, s: 0, w: 0, g: 0 });
-    props.appendChild(section('Adjust', [
+    if (!svg) props.appendChild(section('Adjust', [
       row('Brightness', slider(-60, 60, 1, f.b, v => { f.b = v; })),
       row('Contrast', slider(-50, 60, 1, f.c, v => { f.c = v; })),
       row('Colour', slider(-100, 80, 1, f.s, v => { f.s = v; })),
       row('Warmth', slider(-40, 40, 1, f.w, v => { f.w = v; })),
-      row('', toggle('Black & white', !!f.g, v => { f.g = v ? 1 : 0; }), toggle('Flip', !!it.flip, v => { it.flip = v; }))
-    ], true));
+      row('', toggle('Black & white', !!f.g, v => { f.g = v ? 1 : 0; }))
+    ]));
     props.appendChild(section('Border', [
       row('Colour', colorCtl(it.bc, v => { it.bc = v; if (!it.bw) { it.bw = Math.max(2, base() * 0.006); refreshPropsSoon(); } })),
       row('Thickness', slider(0, Math.round(base() * 0.04), 1, it.bw || 0, v => { it.bw = v; }))
@@ -1031,14 +1199,21 @@
 
   function commonProps(it) {
     props.appendChild(row('See-through', slider(0.05, 1, 0.01, it.opacity == null ? 1 : it.opacity, v => { it.opacity = v; }, v => Math.round(v * 100) + '%')));
+    const free = it.type !== 'text', ar = it.h / Math.max(1, it.w);
+    const nudge = (dx, dy) => () => { if (it.locked) return; it.x += dx * base() * 0.01; it.y += dy * base() * 0.01; commit(); schedule(); refreshPropsSoon(); };
     props.appendChild(section('Position', [
+      row('Across', slider(-20, 120, 0.5, +((it.x + it.w / 2) / doc.w * 100).toFixed(1), v => { it.x = v / 100 * doc.w - it.w / 2; }, v => Math.round(v) + '%')),
+      row('Down', slider(-20, 120, 0.5, +((it.y + it.h / 2) / doc.h * 100).toFixed(1), v => { it.y = v / 100 * doc.h - it.h / 2; }, v => Math.round(v) + '%')),
+      row('Nudge', btn('◀', nudge(-1, 0), 'ps-mini', 'Left'), btn('▲', nudge(0, -1), 'ps-mini', 'Up'), btn('▼', nudge(0, 1), 'ps-mini', 'Down'), btn('▶', nudge(1, 0), 'ps-mini', 'Right')),
+      free ? row('Size', slider(3, 200, 1, Math.round(it.w / doc.w * 100), v => { const cx = it.x + it.w / 2, cy = it.y + it.h / 2; it.w = v / 100 * doc.w; it.h = it.w * ar; it.x = cx - it.w / 2; it.y = cy - it.h / 2; }, v => v + '%')) : null,
       row('On page', seg([['l', ICON.alL, 'Left'], ['c', ICON.alC, 'Centre'], ['r', ICON.alR, 'Right']], '', v => alignPage(it, v)),
         seg([['t', ICON.alT, 'Top'], ['m', ICON.alM, 'Middle'], ['b', ICON.alB, 'Bottom']], '', v => alignPage(it, v))),
       row('Layer', btn('To front', () => arrange(it, 'front'), 'ps-mini'), btn('Forward', () => arrange(it, 'up'), 'ps-mini'),
         btn('Back', () => arrange(it, 'down'), 'ps-mini'), btn('To back', () => arrange(it, 'back'), 'ps-mini')),
       row('Turn', slider(0, 359, 1, Math.round(it.rot || 0), v => { it.rot = v; }, v => v + '°')),
-      row('', toggle(it.locked ? 'Locked' : 'Lock', !!it.locked, v => { it.locked = v; refreshPropsSoon(); }, 'Stop it moving by accident'))
-    ]));
+      row('', btn('↺ 90°', () => { it.rot = ((it.rot || 0) + 270) % 360; commit(); schedule(); refreshProps(); }, 'ps-mini'), btn('↻ 90°', () => { it.rot = ((it.rot || 0) + 90) % 360; commit(); schedule(); refreshProps(); }, 'ps-mini'),
+        toggle(it.locked ? 'Locked' : 'Lock', !!it.locked, v => { it.locked = v; refreshPropsSoon(); }, 'Stop it moving by accident'))
+    ].filter(Boolean), true));
   }
 
   function buildSelbar(it) {
@@ -1049,6 +1224,8 @@
     } else if (it.type === 'image') {
       add(it.asset ? 'Replace' : 'Add photo', () => pickFile('#psFileReplace'));
       if (it.asset) add(cropId === it.id ? 'Done' : 'Move photo', () => toggleCrop(it));
+      if (it.asset && !isSvg(it.asset)) add('Remove background', () => openCut(it));
+      if (it.asset) add('Flip', () => { it.flip = !it.flip; commit(); schedule(); });
     } else add('Colour', () => openProps());
     add('More', () => openProps(), 'ps-strong');
     add('Copy', () => duplicate(it)); add('Delete', () => removeItem(it), 'ps-danger');
@@ -1376,6 +1553,189 @@
   }
 
   /* ---------------- files ---------------- */
+  /* ---------- remove background ---------- */
+  const cutDlg = $('#psCutDlg'), cutStage = $('#psCutStage'), cutCv = $('#psCutCv'), cutOv = $('#psCutOv'), cutCtl = $('#psCutCtl');
+  let CUT = null;
+  const MAXCUT = /iP(hone|ad|od)/.test(navigator.userAgent) ? 1400 : 2000;
+
+  function restoreCut(it) {
+    if (!it.orig) return;
+    const p = it.cutPrev || {};
+    it.asset = it.orig; delete it.orig;
+    if (p.w) { it.x = p.x; it.y = p.y; it.w = p.w; it.h = p.h; it.fit = p.fit; it.radius = p.radius; it.bw = p.bw; }
+    delete it.cutPrev; it.zoom = 1; it.ox = 0; it.oy = 0;
+    commit(); schedule(); refreshProps();
+  }
+
+  function openCut(it) {
+    const key = it.orig || it.asset, im = imgs[key];
+    if (!im || !im.complete || !im.naturalWidth) { alert('The picture is still loading. Try again in a moment.'); return; }
+    const k = Math.min(1, MAXCUT / Math.max(im.naturalWidth, im.naturalHeight));
+    const W = Math.max(2, Math.round(im.naturalWidth * k)), H = Math.max(2, Math.round(im.naturalHeight * k));
+    const work = document.createElement('canvas'); work.width = W; work.height = H;
+    const wc = work.getContext('2d', { willReadFrequently: true }); wc.drawImage(im, 0, 0, W, H);
+    const src = wc.getImageData(0, 0, W, H), grid = PP.buildGrid(work, 700);
+    const mk = () => { const c = document.createElement('canvas'); c.width = grid.gw; c.height = grid.gh; return c; };
+    CUT = { it, key, W, H, src, grid, mask: new Uint8Array(W * H).fill(255), undo: [], mode: 'keep', brush: 0.05, zoom: 1,
+      tol: 18, erode: 1, soft: 1.5, keepCv: mk(), remCv: mk(), marks: false, out: new ImageData(new Uint8ClampedArray(src.data), W, H), alpha: null };
+    cutCv.width = cutOv.width = W; cutCv.height = cutOv.height = H;
+    const bc = PP.borderColour(src);
+    if (bc.cover > 0.55) { CUT.mask = PP.autoCut(src, CUT.tol, bc.rgb); CUT.mode = 'erase'; CUT.auto = true; }
+    CUT.bg = bc.rgb;
+    buildCutCtl(); cutFit(); cutPaint();
+    cutDlg.showModal ? cutDlg.showModal() : cutDlg.setAttribute('open', '');
+    requestAnimationFrame(cutFit);
+  }
+
+  function cutFit() {
+    if (!CUT) return;
+    const r = cutStage.getBoundingClientRect(), pad = 12;
+    const s = Math.min((r.width - pad) / CUT.W, (r.height - pad) / CUT.H, 1.5);
+    const w = Math.max(60, CUT.W * s * CUT.zoom), h = Math.max(60, CUT.H * s * CUT.zoom);
+    cutCv.style.width = cutOv.style.width = w + 'px'; cutCv.style.height = cutOv.style.height = h + 'px';
+  }
+
+  /* the see-through result: shrink the edge a little, then soften it */
+  function cutAlpha(hard) {
+    let a = Uint8Array.from(hard);
+    if (CUT.erode > 0) a = PP.erodePlane(a, CUT.W, CUT.H, CUT.erode) || a;
+    if (CUT.soft > 0.3) { const c = new Uint8ClampedArray(a); PP.blurPlane(c, CUT.W, CUT.H, CUT.soft); a = c; }
+    return a;
+  }
+  function cutPaint(fast) {
+    if (!CUT) return;
+    const a = fast ? CUT.mask : (CUT.alpha = cutAlpha(CUT.mask)), d = CUT.out.data;
+    for (let i = 0, n = CUT.W * CUT.H; i < n; i++) d[i * 4 + 3] = a[i];
+    cutCv.getContext('2d').putImageData(CUT.out, 0, 0);
+    const o = cutOv.getContext('2d'); o.clearRect(0, 0, CUT.W, CUT.H);
+    if (CUT.marks) {
+      o.globalAlpha = 0.6; o.drawImage(CUT.keepCv, 0, 0, CUT.W, CUT.H); o.drawImage(CUT.remCv, 0, 0, CUT.W, CUT.H); o.globalAlpha = 1;
+    }
+  }
+  const cutSave = () => { CUT.undo.push({ m: Uint8Array.from(CUT.mask) }); if (CUT.undo.length > 12) CUT.undo.shift(); };
+
+  function cutRunScribble() {
+    const g = CUT.grid, n = g.gw * g.gh, lab = new Uint8Array(n);
+    const k = CUT.keepCv.getContext('2d').getImageData(0, 0, g.gw, g.gh).data, r = CUT.remCv.getContext('2d').getImageData(0, 0, g.gw, g.gh).data;
+    for (let i = 0; i < n; i++) lab[i] = r[i * 4 + 3] > 127 ? 2 : k[i * 4 + 3] > 127 ? 1 : 0;
+    const p = PP.scribbleProb(g, lab);
+    if (!p) return false;
+    cutSave(); CUT.mask = PP.probToMask(p, g.gw, g.gh, CUT.W, CUT.H);
+    for (let i = 0; i < CUT.mask.length; i++) CUT.mask[i] = CUT.mask[i] > 127 ? 255 : 0;
+    return true;
+  }
+
+  function buildCutCtl() {
+    cutCtl.textContent = '';
+    const modes = [['keep', 'Keep', 'Scribble over what you want to keep'], ['remove', 'Remove', 'Scribble over what to throw away'],
+      ['erase', 'Erase', 'Rub parts out'], ['restore', 'Bring back', 'Rub parts back in'], ['pick', 'Pick colour', 'Tap the background colour'], ['pan', 'Move', 'Scroll the picture']];
+    const mbox = el('div', { class: 'ps-seg ps-cutmodes' });
+    modes.forEach(([m, l, t]) => { const b = btn(l, () => { CUT.mode = m; [...mbox.children].forEach(c => c.classList.toggle('on', c === b)); cutHint(); cutOv.style.touchAction = cutCv.style.touchAction = m === 'pan' ? 'auto' : 'none'; }, CUT.mode === m ? 'on' : '', t); mbox.appendChild(b); });
+    const hint = el('p', { class: 'ps-hint', id: 'psCutHint' });
+    const sl = (label, min, max, step, val, fmt, on) => {
+      const out = el('span', { class: 'ps-num', text: fmt(val) });
+      const r = el('input', { type: 'range', min, max, step, value: val, 'aria-label': label });
+      r.addEventListener('input', () => { const v = parseFloat(r.value); out.textContent = fmt(v); on(v); });
+      return el('div', { class: 'ps-row' }, [el('span', { class: 'ps-k', text: label }), el('div', { class: 'ps-v' }, [el('div', { class: 'ps-slider' }, [r, out])])]);
+    };
+    let tolT = 0;
+    const acts = el('div', { class: 'ps-dlg-acts' }, [
+      btn('Undo', () => { const u = CUT.undo.pop(); if (u) { CUT.mask = u.m; cutPaint(); } }, 'ps-mini'),
+      btn('Auto: plain background', () => { cutSave(); CUT.mask = PP.autoCut(CUT.src, CUT.tol, CUT.bg); cutPaint(); }, 'ps-mini', 'Removes a plain-colour background around the edge'),
+      btn('Start again', () => { cutSave(); CUT.mask.fill(255); [CUT.keepCv, CUT.remCv].forEach(c => c.getContext('2d').clearRect(0, 0, c.width, c.height)); CUT.marks = false; cutPaint(); }, 'ps-mini'),
+      btn('Whole picture back', () => { cutSave(); CUT.mask.fill(255); cutPaint(); }, 'ps-mini')
+    ]);
+    const zbox = el('div', { class: 'ps-seg' });
+    [1, 2, 3].forEach(z => { const b = btn(z + '×', () => { CUT.zoom = z; [...zbox.children].forEach(c => c.classList.toggle('on', c === b)); cutFit(); }, z === CUT.zoom ? 'on' : ''); zbox.appendChild(b); });
+    cutCtl.append(mbox, hint,
+      sl('Brush', 1, 15, 0.5, CUT.brush * 100, v => Math.round(v) + '%', v => { CUT.brush = v / 100; }),
+      sl('Colour match', 2, 60, 1, CUT.tol, v => v, v => { CUT.tol = v; clearTimeout(tolT); tolT = setTimeout(() => { if (CUT.auto) { cutSave(); CUT.mask = PP.autoCut(CUT.src, CUT.tol, CUT.bg); cutPaint(); } }, 120); }),
+      sl('Trim edge', 0, 4, 1, CUT.erode, v => v, v => { CUT.erode = v; cutPaint(); }),
+      sl('Soft edge', 0, 6, 0.5, CUT.soft, v => v, v => { CUT.soft = v; cutPaint(); }),
+      el('div', { class: 'ps-row' }, [el('span', { class: 'ps-k', text: 'Zoom' }), el('div', { class: 'ps-v' }, [zbox])]),
+      acts);
+    cutOv.style.touchAction = cutCv.style.touchAction = CUT.mode === 'pan' ? 'auto' : 'none';
+    cutHint();
+  }
+  function cutHint() {
+    const h = $('#psCutHint'); if (!h) return;
+    h.textContent = ({
+      keep: 'Draw a line over the person or thing you want to keep. Then draw over the background with “Remove”.',
+      remove: 'Draw a line over the background you want gone. Do “Keep” first, then this.',
+      erase: 'Rub away anything left over.', restore: 'Rub to bring back anything cut by mistake.',
+      pick: 'Tap the colour you want removed (sky, wall, backdrop).', pan: 'Drag to look around when zoomed in.'
+    })[CUT.mode] + (CUT.auto && CUT.mode !== 'pan' ? ' A plain background was found and removed already.' : '');
+  }
+
+  /* drawing on the picture */
+  (function () {
+    let down = false, last = null, stroked = false;
+    const pos = e => { const r = cutOv.getBoundingClientRect(); return { x: (e.clientX - r.left) / r.width * CUT.W, y: (e.clientY - r.top) / r.height * CUT.H }; };
+    const dab = (a, b) => {
+      const m = CUT.mode, rad = Math.max(2, CUT.brush * Math.max(CUT.W, CUT.H) / 2);
+      if (m === 'erase' || m === 'restore') {
+        const v = m === 'restore' ? 255 : 0, n = Math.max(1, Math.ceil(Math.hypot(b.x - a.x, b.y - a.y) / (rad / 3)));
+        for (let s = 0; s <= n; s++) {
+          const cx = a.x + (b.x - a.x) * s / n, cy = a.y + (b.y - a.y) * s / n;
+          const x0 = Math.max(0, Math.floor(cx - rad)), x1 = Math.min(CUT.W - 1, Math.ceil(cx + rad)), y0 = Math.max(0, Math.floor(cy - rad)), y1 = Math.min(CUT.H - 1, Math.ceil(cy + rad));
+          for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) if ((x - cx) * (x - cx) + (y - cy) * (y - cy) <= rad * rad) CUT.mask[y * CUT.W + x] = v;
+        }
+        cutPaint(true);
+      } else {
+        const c = (m === 'keep' ? CUT.keepCv : CUT.remCv), g = c.getContext('2d'), sx = c.width / CUT.W;
+        g.strokeStyle = g.fillStyle = m === 'keep' ? '#1E9E4A' : '#C0392B'; g.lineCap = g.lineJoin = 'round'; g.lineWidth = Math.max(2, rad * 0.7 * sx * 2);
+        g.beginPath(); g.moveTo(a.x * sx, a.y * sx); g.lineTo(b.x * sx + 0.01, b.y * sx); g.stroke();
+        CUT.marks = true; cutPaint(true);
+      }
+    };
+    cutOv.addEventListener('pointerdown', e => {
+      if (!CUT || CUT.mode === 'pan') return;
+      e.preventDefault(); const p = pos(e);
+      if (CUT.mode === 'pick') {
+        const x = Math.min(CUT.W - 1, Math.max(0, p.x | 0)), y = Math.min(CUT.H - 1, Math.max(0, p.y | 0)), j = (y * CUT.W + x) * 4, d = CUT.src.data;
+        CUT.bg = [d[j], d[j + 1], d[j + 2]]; cutSave(); CUT.mask = PP.autoCut(CUT.src, CUT.tol, CUT.bg, [y * CUT.W + x]); CUT.auto = true; cutPaint(); return;
+      }
+      down = true; stroked = false; last = p; cutOv.setPointerCapture(e.pointerId);
+      if (CUT.mode === 'erase' || CUT.mode === 'restore') cutSave();
+      dab(p, p); stroked = true;
+    });
+    cutOv.addEventListener('pointermove', e => { if (!down) return; e.preventDefault(); const p = pos(e); dab(last, p); last = p; });
+    const end = () => {
+      if (!down) return; down = false;
+      if (CUT.mode === 'keep' || CUT.mode === 'remove') { if (cutRunScribble()) { CUT.auto = false; } }
+      cutPaint();
+    };
+    cutOv.addEventListener('pointerup', end); cutOv.addEventListener('pointercancel', end);
+    window.addEventListener('resize', () => { if (CUT && cutDlg.open) cutFit(); });
+  })();
+
+  function applyCut() {
+    if (!CUT) return;
+    const { W, H, src, it } = CUT, a = CUT.alpha || cutAlpha(CUT.mask);
+    let x0 = W, y0 = H, x1 = -1, y1 = -1;
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (a[y * W + x] > 8) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    if (x1 < 0) { alert('Nothing is left of the picture. Use “Whole picture back” and try again.'); return; }
+    x0 = Math.max(0, x0 - 2); y0 = Math.max(0, y0 - 2); x1 = Math.min(W - 1, x1 + 2); y1 = Math.min(H - 1, y1 + 2);
+    const cw = x1 - x0 + 1, ch = y1 - y0 + 1, out = document.createElement('canvas'); out.width = cw; out.height = ch;
+    const full = document.createElement('canvas'); full.width = W; full.height = H;
+    const id = new ImageData(new Uint8ClampedArray(src.data), W, H);
+    for (let i = 0, n = W * H; i < n; i++) id.data[i * 4 + 3] = Math.round(id.data[i * 4 + 3] * a[i] / 255);
+    full.getContext('2d').putImageData(id, 0, 0);
+    out.getContext('2d').drawImage(full, x0, y0, cw, ch, 0, 0, cw, ch);
+    const url = out.toDataURL('image/png');
+    addAsset(url).then(k => {
+      if (!it.orig) { it.orig = CUT.key; it.cutPrev = { x: it.x, y: it.y, w: it.w, h: it.h, fit: it.fit, radius: it.radius, bw: it.bw }; }
+      const cx = it.x + it.w / 2, cy = it.y + it.h / 2, box = it.cutPrev || { w: it.w, h: it.h }, r = cw / ch;
+      let nw = box.w, nh = nw / r; if (nh > box.h) { nh = box.h; nw = nh * r; }
+      it.asset = k; it.w = nw; it.h = nh; it.x = cx - nw / 2; it.y = cy - nh / 2;
+      it.fit = 'contain'; it.radius = 0; it.bw = 0; it.zoom = 1; it.ox = 0; it.oy = 0;
+      cutDlg.close ? cutDlg.close() : cutDlg.removeAttribute('open'); CUT = null;
+      commit(); schedule(); refreshProps();
+    });
+  }
+  $('#psCutApply').addEventListener('click', applyCut);
+  $('#psCutCancel').addEventListener('click', () => { cutDlg.close ? cutDlg.close() : cutDlg.removeAttribute('open'); CUT = null; });
+
   function pickFile(sel) { const f = $(sel); f.value = ''; f.click(); }
   $('#psFileImg').addEventListener('change', e => addImages(e.target.files));
   $('#psFileReplace').addEventListener('change', e => { const it = sel(); if (it && it.type === 'image' && e.target.files[0]) replaceImage(it, e.target.files[0]); });
@@ -1487,6 +1847,7 @@
     await Promise.all(fontsOf(doc).map(PosterFonts.load));
     if (document.fonts && document.fonts.ready) await document.fonts.ready;
     await loadAssetImgs(doc.assets);
+    await vectorsReady(doc);
     const c = document.createElement('canvas'); c.width = o.w; c.height = o.h;
     renderDoc(c.getContext('2d'), doc, o.w / doc.w, { exporting: true });
     return c;
