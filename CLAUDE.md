@@ -75,7 +75,8 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
 - **Station audit** (23 Dec 2026): `python3 scripts/audit_stations.py [collections] [--json f] [--fail-on kinds]` reports dead, duplicate,
   misfiled, http-only and untidy stations offline from the repo's files; `scripts/fix_station_names.py [--write]` makes only safe name
   tidy-ups (ids never change). Station names for the stats page live in `js/station-names.json` (nightly), not in station-stats.json.
-  Pending app fix on `radio-native-dev` (Dev build + device tests passed 23 Dec): only the app itself may send alarm/resume/close.
+  Same day: 17 same-stream duplicates merged in 14 languages (kept the name the stream gives itself); still doubled: CGTN/China Radio-1,
+  NCAC/Radio Pakistan Lahore, Adoro Flashback/Fita Cassete, CCTV-2/CNR-1 (unclear) and the two Malayalam pairs (his call).
 - **Radio Velvet in numbers** (`radio-stats.html`, his ask 19 Dec 2026): public page of everyone's listening from station-stats.json
   (incl. `names`) + the velvet-live Worker counts only; no Firestore reads. Linked from the Radio page's Info. Listeners' own links (`mine:`) and removed stations aren't listed.
 - **Settings** (page: `js/radio-settings.js`, localStorage `rv-settings`; app: Settings.kt): 15 colour themes with Malayalam
@@ -193,6 +194,9 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   (walnut grain, brushed aluminium, spun-metal knobs, back-lit meters under glass; Skin.material), station icons A+B
   (Settings -> Station icons: Original colours / Theme colour, logos fill their tiles), "????" dropped from titles (Titles.unmangle),
   everyone's hours fixed, and the visualiser's sound analysis only while the app is in front (WatchViz; Samsung battery warning).
+- **2.12.1** (sent to Google 23 Dec 2026, code 2042, production + both test tracks, replacing 2.12.0 in review if not yet approved):
+  only the app itself may send the alarm / resume / close commands (`onConnect` checks the package), typed dots stay in Your own
+  stations' link box (`OwnStations.typed`; only pastes are cleaned), and the Mine / All / language pills on Home ripple inside the pill.
 - **Android TV** (on `radio-native-dev`, not released yet): `TvActivity.kt` (rows of stations for the remote, big player, always dark),
   its own LEANBACK launcher entry and banner. `tv-test.yml` drives it on an Android TV emulator (screenshots + video to branch
   `velvet-tv-results`). Play Console: Android TV form factor added by him 20 Nov 2026; TV screenshots + 1280×720 banner are on R2 at
