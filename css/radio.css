@@ -725,6 +725,7 @@ body[data-rv-space="2"] .radio-card .hit{ min-height:78px; padding-top:1.2rem; p
   font-family:var(--f-mono); font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; cursor:pointer; }
 .faq-lang button[aria-pressed="true"]{ color:var(--ink); border-bottom-color:var(--accent); }
 .faq-intro{ color:var(--ink-soft); margin:.75rem 0 1rem; max-width:44rem; }
+.faq-intro a{ text-decoration:underline; text-underline-offset:.15em; }   /* a link must not be told apart by colour alone */
 .faq-search{ display:block; }
 .faq-search input{ width:100%; min-height:48px; font:inherit; font-size:1rem; padding:.6rem .2rem; background:transparent; color:var(--ink);
   border:0; border-bottom:1px solid var(--line); }
