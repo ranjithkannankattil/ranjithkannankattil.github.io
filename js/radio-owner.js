@@ -88,7 +88,7 @@
         var head = kind === "Station" ? esc(r.name) + (r.place ? " · " + esc(r.place) : "") : (r.place ? esc(r.place) : "");
         return '<li><p><span class="ow-kind">' + kind + "</span> " + esc(when) + " · " + esc(r.from || "") + "</p>" +
           (head ? "<p><b>" + head + "</b></p>" : "") + (r.note ? "<p>" + esc(r.note) + "</p>" : "") +
-          (r.link ? '<p><a href="' + esc(r.link) + '" rel="noopener">' + esc(r.link) + "</a></p>" : "") + "</li>";
+          (r.link && /^https?:\/\//i.test(r.link) ? '<p><a href="' + esc(r.link) + '" rel="noopener">' + esc(r.link) + "</a></p>" : r.link ? "<p>" + esc(r.link) + "</p>" : "") + "</li>";
       }).join("") || "<li>Nothing waiting.</li>";
     } catch (e) { console.warn(e); $("#owReq").innerHTML = "<li>Couldn't read the requests.</li>"; }
   }
