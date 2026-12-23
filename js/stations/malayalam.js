@@ -781,10 +781,12 @@ window.STATIONS = [
     "name": "Radio Beats",
     "category": "online",
     "streams": [
-      "https://listen.openstream.co/6761/audio"
+      "https://listen.openstream.co/6761/audio",
+      "https://listen.openstream.co/3372/audio"
     ],
     "br": [
-      192
+      192,
+      0
     ]
   },
   {
