@@ -42,12 +42,12 @@ for p in posts:
 (out / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 print(len(index), "posts")
 
-# sitemap: public pages, then every post (same address js/post.js links to)
+# sitemap: only the post entries belong to this script. Other builders (padolpathi, photography)
+# add their own entries, and hand-listed pages stay as they are, so keep every entry that is not a post.
 SITE = "https://ranjithkb.com/"
-PAGES = ["", "photography.html", "writings.html", "publications.html", "radio.html", "news.html", "trip.html",
-         "productivity/", "productivity/meeting.html", "productivity/timeline.html", "productivity/keyboard.html", "privacy.html"]
-urls = [f"  <url><loc>{SITE}{u}</loc></url>" for u in PAGES]
-urls += [f"  <url><loc>{SITE}writing-post.html?slug={quote(p['s'], safe="-_.!~*'()")}</loc><lastmod>{p['d']}</lastmod></url>"
-         for p in reversed(index)]
-(ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
-                                  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n", encoding="utf-8")
+sm = ROOT / "sitemap.xml"
+kept = re.findall(r"  <url><loc>(?!" + re.escape(SITE) + r"writing-post\.html)[^\n]*</url>", sm.read_text(encoding="utf-8")) if sm.exists() else [f"  <url><loc>{SITE}</loc></url>"]
+urls = kept + [f"  <url><loc>{SITE}writing-post.html?slug={quote(p['s'], safe="-_.!~*'()")}</loc><lastmod>{p['d']}</lastmod></url>"
+               for p in reversed(index)]
+sm.write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n", encoding="utf-8")
