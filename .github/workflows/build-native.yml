@@ -50,6 +50,7 @@ jobs:
             echo
             echo "What's new:"
             echo "- Type your own station's link: dots no longer disappear"
+            echo "- Tidier Mine and All buttons on Home"
             echo "- Safer: other apps on your phone can no longer ring alarms or close Radio Velvet"
             echo "- The player fits on one screen, and long song names scroll"
             echo "- Radios that look real: wood, brushed metal, glowing dials"
