@@ -1088,7 +1088,7 @@ window.STATIONS = [
   },
   {
     "id": "blue-space-107-2-fm-athens",
-    "name": "Blue Space 107,2 FM Athens",
+    "name": "Blue Space 107.2 FM Athens",
     "category": "music",
     "streams": [
       "https://sp1.19cloudsnetwork.gr/8008/stream?1701442520261"
@@ -1332,7 +1332,7 @@ window.STATIONS = [
   },
   {
     "id": "91-4-fm",
-    "name": "Στο Κόκκινο ΘΕΣΣΑΛΟΝΙΚΗ 91,4 FM",
+    "name": "Στο Κόκκινο ΘΕΣΣΑΛΟΝΙΚΗ 91.4 FM",
     "category": "music",
     "streams": [
       "https://n09.radiojar.com/275p8ssmb?rj-ttl=5&rj-tok=AAABe5KoPq0A-SETCU2cfsnBjA"

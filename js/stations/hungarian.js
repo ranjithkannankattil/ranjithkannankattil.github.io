@@ -365,7 +365,7 @@ window.STATIONS = [
   },
   {
     "id": "bdpst-rock-96-kbit-s",
-    "name": "BDPST ROCK - 96 kbit/s;",
+    "name": "BDPST ROCK - 96 kbit/s",
     "category": "music",
     "streams": [
       "https://s2.audiostream.hu/bdpstrock_96k"
@@ -1409,7 +1409,7 @@ window.STATIONS = [
   },
   {
     "id": "agnus-radio-cluj-napoca-88-3-fm",
-    "name": "Agnus Rádió -Cluj Napoca 88,3 FM",
+    "name": "Agnus Rádió -Cluj Napoca 88.3 FM",
     "category": "music",
     "streams": [
       "https://agnusradio.ro/radio-stream/"

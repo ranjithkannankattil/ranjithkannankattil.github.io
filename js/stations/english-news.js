@@ -810,7 +810,7 @@ window.STATIONS = [
   },
   {
     "id": "ahenfie-fm-106-1mhz",
-    "name": "Ahenfie FM 106.1MHz",
+    "name": "Ahenfie FM 106.1",
     "category": "world",
     "streams": [
       "https://radio.localstreamgh.com/listen/ahenfie_radio_/radio.mp3"

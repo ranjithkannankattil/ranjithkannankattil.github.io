@@ -103,7 +103,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-rocks-kyiv-103-6fm-hd",
-    "name": "Radio ROCKS Kyiv 103.6FM HD",
+    "name": "Radio ROCKS Kyiv 103.6 FM HD",
     "category": "music",
     "streams": [
       "https://online.radioroks.ua/RadioROKS_HD"
@@ -354,7 +354,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-rocks-103-6fm-hd",
-    "name": "Radio ROCKS Новий Рок 103.6FM HD",
+    "name": "Radio ROCKS Новий Рок 103.6 FM HD",
     "category": "music",
     "streams": [
       "https://online.radioroks.ua/RadioROKS_NewRock_HD"

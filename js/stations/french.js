@@ -1037,7 +1037,7 @@ window.STATIONS = [
   },
   {
     "id": "meme-dans-les-orties",
-    "name": "* Meme dans les orties *",
+    "name": "Meme dans les orties",
     "category": "music",
     "streams": [
       "https://radio.sk8ter.org:8443/stream"

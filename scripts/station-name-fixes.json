@@ -1,0 +1,435 @@
+{
+ "akan": [
+  {
+   "id": "ahenfie-fm-106-1mhz",
+   "old": "Ahenfie FM 106.1MHz",
+   "new": "Ahenfie FM 106.1"
+  },
+  {
+   "id": "sompa-106-5fm-accra",
+   "old": "Sompa 106.5FM Accra",
+   "new": "Sompa 106.5 FM Accra"
+  },
+  {
+   "id": "asaase-radio-99-5fm-accra",
+   "old": "Asaase Radio 99.5FM Accra",
+   "new": "Asaase Radio 99.5 FM Accra"
+  }
+ ],
+ "arabic": [
+  {
+   "id": "mx2",
+   "old": "_MX2✨",
+   "new": "MX2✨"
+  }
+ ],
+ "azerbaijani": [
+  {
+   "id": "106-3-fm-az",
+   "old": "106.3 fm.az",
+   "new": "106.3 FM.az"
+  }
+ ],
+ "bulgarian": [
+  {
+   "id": "radio-fresh-ruse-93-6-fm",
+   "old": "Radio Fresh -Ruse 93,6 FM",
+   "new": "Radio Fresh -Ruse 93.6 FM"
+  }
+ ],
+ "catalan": [
+  {
+   "id": "radio-santvi-107-4fm",
+   "old": "Radio SantVi 107.4FM",
+   "new": "Radio SantVi 107.4 FM"
+  },
+  {
+   "id": "radio-santpedor-90-0fm",
+   "old": "Ràdio Santpedor 90.0FM",
+   "new": "Ràdio Santpedor 90.0 FM"
+  }
+ ],
+ "chinese": [
+  {
+   "id": "fm-24",
+   "old": ".听梦想FM（原态度电台）24小时音乐不打烊",
+   "new": "听梦想FM（原态度电台）24小时音乐不打烊"
+  }
+ ],
+ "croatian": [
+  {
+   "id": "radio-drnis-89-0-mhz",
+   "old": "Radio Drniš 89,0 MHz",
+   "new": "Radio Drniš 89.0"
+  }
+ ],
+ "czech": [
+  {
+   "id": "free-radio-107-0-fm-brno",
+   "old": "Free Rádio 107,0 FM Brno",
+   "new": "Free Rádio 107.0 FM Brno"
+  },
+  {
+   "id": "netro-life-radio-100-8-fm",
+   "old": "Netro Life Radio 100,8 FM",
+   "new": "Netro Life Radio 100.8 FM"
+  },
+  {
+   "id": "rock-radio-stage",
+   "old": "Rock Radio Stage:",
+   "new": "Rock Radio Stage"
+  }
+ ],
+ "english-music": [
+  {
+   "id": "1-oldies",
+   "old": "__1 Oldies",
+   "new": "1 Oldies"
+  },
+  {
+   "id": "80-hits",
+   "old": "__80 HITS",
+   "new": "80 HITS"
+  }
+ ],
+ "english-news": [
+  {
+   "id": "ahenfie-fm-106-1mhz",
+   "old": "Ahenfie FM 106.1MHz",
+   "new": "Ahenfie FM 106.1"
+  }
+ ],
+ "english-talk": [
+  {
+   "id": "ahenfie-fm-106-1mhz",
+   "old": "Ahenfie FM 106.1MHz",
+   "new": "Ahenfie FM 106.1"
+  },
+  {
+   "id": "rense-radio-https-surfernetwork-com",
+   "old": "Rense Radio (https) (surfernetwork.com)",
+   "new": "Rense Radio"
+  }
+ ],
+ "filipino": [
+  {
+   "id": "dxbh-hope-radio-103-7mhz",
+   "old": "DXBH Hope Radio 103.7Mhz",
+   "new": "DXBH Hope Radio 103.7"
+  }
+ ],
+ "french": [
+  {
+   "id": "meme-dans-les-orties",
+   "old": "* Meme dans les orties *",
+   "new": "Meme dans les orties"
+  }
+ ],
+ "german": [
+  {
+   "id": "deejay-remixe-your-radio-for-finest-hous",
+   "old": "_DEEJAY REMIXE_ Your Radio for finest House, EDM, Electro, Dance, Mashup, Hypertechno, Techno, Bootleg, Charts, Top40, Chillout, Lounge, HipHop, Urban & Latin Party DJ Remixes!",
+   "new": "DEEJAY REMIXE_ Your Radio for finest House, EDM, Electro, Dance, Mashup, Hypertechno, Techno, Bootleg, Charts, Top40, Chillout, Lounge, HipHop, Urban & Latin Party DJ Remixes!"
+  },
+  {
+   "id": "trance-by-rautemusik-rm-fm",
+   "old": "__TRANCE__ by rautemusik (rm.fm)",
+   "new": "TRANCE__ by rautemusik"
+  },
+  {
+   "id": "techno-by-rautemusik-fm",
+   "old": "__TECHNO__ by rautemusik.fm",
+   "new": "TECHNO__ by rautemusik.fm"
+  },
+  {
+   "id": "lounge-by-rautemusik-rm-fm",
+   "old": "__LOUNGE__ by rautemusik (rm.fm)",
+   "new": "LOUNGE__ by rautemusik"
+  },
+  {
+   "id": "sex-by-rautemusik-rm-fm",
+   "old": "__SEX__ by rautemusik (rm.fm)",
+   "new": "SEX__ by rautemusik"
+  }
+ ],
+ "greek": [
+  {
+   "id": "blue-space-107-2-fm-athens",
+   "old": "Blue Space 107,2 FM Athens",
+   "new": "Blue Space 107.2 FM Athens"
+  },
+  {
+   "id": "91-4-fm",
+   "old": "Στο Κόκκινο ΘΕΣΣΑΛΟΝΙΚΗ 91,4 FM",
+   "new": "Στο Κόκκινο ΘΕΣΣΑΛΟΝΙΚΗ 91.4 FM"
+  }
+ ],
+ "hebrew": [
+  {
+   "id": "radio-darom-95-8fm-97fm",
+   "old": "Radio Darom 95.8fm 97fm",
+   "new": "Radio Darom 95.8 FM 97fm"
+  },
+  {
+   "id": "101-5fm",
+   "old": "101.5fm רדיו התחנה",
+   "new": "101.5 FM רדיו התחנה"
+  },
+  {
+   "id": "101-5fm-2",
+   "old": "101.5fm נותנים למוזיקה לדבר רדיו דרום",
+   "new": "101.5 FM נותנים למוזיקה לדבר רדיו דרום"
+  },
+  {
+   "id": "104-5fm-radio",
+   "old": "104.5fm radio זשכםמ",
+   "new": "104.5 FM radio זשכםמ"
+  }
+ ],
+ "hindi": [
+  {
+   "id": "suno-sharda-90-8fm",
+   "old": "Suno Sharda - 90.8FM",
+   "new": "Suno Sharda - 90.8 FM"
+  },
+  {
+   "id": "radio-welcome-90-8fm",
+   "old": "Radio Welcome 90.8fm",
+   "new": "Radio Welcome 90.8 FM"
+  }
+ ],
+ "hungarian": [
+  {
+   "id": "bdpst-rock-96-kbit-s",
+   "old": "BDPST ROCK - 96 kbit/s;",
+   "new": "BDPST ROCK - 96 kbit/s"
+  },
+  {
+   "id": "agnus-radio-cluj-napoca-88-3-fm",
+   "old": "Agnus Rádió -Cluj Napoca 88,3 FM",
+   "new": "Agnus Rádió -Cluj Napoca 88.3 FM"
+  }
+ ],
+ "indonesian": [
+  {
+   "id": "radio-losta-fm-blitar-89-2-mhz",
+   "old": "Radio Losta FM Blitar 89.2 MHz",
+   "new": "Radio Losta FM Blitar 89.2"
+  },
+  {
+   "id": "rri-pro-4-101-3-fm-tanjungpinang",
+   "old": "RRI Pro 4 101,3 FM Tanjungpinang",
+   "new": "RRI Pro 4 101.3 FM Tanjungpinang"
+  },
+  {
+   "id": "wawa-radio-101-2-fm",
+   "old": "_Wawa Radio 101.2 FM",
+   "new": "Wawa Radio 101.2 FM"
+  }
+ ],
+ "japanese": [
+  {
+   "id": "j-pop-powerplay-kawaii-http",
+   "old": "J-Pop Powerplay Kawaii (http)",
+   "new": "J-Pop Powerplay Kawaii"
+  }
+ ],
+ "lithuanian": [
+  {
+   "id": "start-fm-94-2-mhz-vilnius",
+   "old": "Start FM 94.2 MHz Vilnius",
+   "new": "Start FM 94.2 Vilnius"
+  }
+ ],
+ "malay": [
+  {
+   "id": "klasik-fm-101-1-mhz",
+   "old": "Klasik FM 101,1 MHz",
+   "new": "Klasik FM 101.1"
+  },
+  {
+   "id": "nasional-fm-88-5-mhz",
+   "old": "Nasional FM 88,5 MHz",
+   "new": "Nasional FM 88.5"
+  }
+ ],
+ "more-african": [
+  {
+   "id": "nomad-radio-92-2fm",
+   "old": "Nomad Radio 92.2FM",
+   "new": "Nomad Radio 92.2 FM"
+  }
+ ],
+ "nepali": [
+  {
+   "id": "dhadkan-fm-91-8-mhz",
+   "old": "Dhadkan FM 91.8 MHz",
+   "new": "Dhadkan FM 91.8"
+  },
+  {
+   "id": "radio-harpal-90-9-mhz",
+   "old": "Radio Harpal 90.9 MHz",
+   "new": "Radio Harpal 90.9"
+  }
+ ],
+ "polish": [
+  {
+   "id": "radio-super-fm-97-5-fm-szczecin",
+   "old": "Radio Super FM 97,5 FM - Szczecin",
+   "new": "Radio Super FM 97.5 FM - Szczecin"
+  }
+ ],
+ "portuguese-brazil": [
+  {
+   "id": "alpha-fm-101-7-mhz-sao-paulo-sp",
+   "old": "Alpha FM 101.7 MHz (São Paulo - SP)",
+   "new": "Alpha FM 101.7 (São Paulo - SP)"
+  },
+  {
+   "id": "99-5-fm-goiania-go",
+   "old": "99,5 FM Goiânia GO",
+   "new": "99.5 FM Goiânia GO"
+  },
+  {
+   "id": "bh-fm-102-1-mhz-zyc690",
+   "old": "BH FM 102,1 MHz ZYC690",
+   "new": "BH FM 102.1 ZYC690"
+  },
+  {
+   "id": "alvorada-fm-94-9-mhz-zyc708",
+   "old": "Alvorada FM 94,9 Mhz ZYC708",
+   "new": "Alvorada FM 94.9 ZYC708"
+  },
+  {
+   "id": "jovem-pan-fm-belo-horizonte-mg-99-1-mhz",
+   "old": "Jovem Pan FM - Belo Horizonte - MG - 99.1 Mhz",
+   "new": "Jovem Pan FM - Belo Horizonte - MG - 99.1"
+  }
+ ],
+ "romanian": [
+  {
+   "id": "bitter-sweet-music-braila-128-0-fm",
+   "old": "Bitter Sweet Music -Braila 128,0 FM",
+   "new": "Bitter Sweet Music -Braila 128.0 FM"
+  },
+  {
+   "id": "radio-somes-bistrita-96-6-fm",
+   "old": "Radio Someș -Bistrița 96,6 FM",
+   "new": "Radio Someș -Bistrița 96.6 FM"
+  },
+  {
+   "id": "super-fm-brasov-93-8-fm",
+   "old": "Super FM -Brașov 93,8 FM",
+   "new": "Super FM -Brașov 93.8 FM"
+  },
+  {
+   "id": "stil-mix-manele-107-9-mhz-fm",
+   "old": "Stil Mix Manele 107.9 MHz FM",
+   "new": "Stil Mix Manele 107.9 FM"
+  },
+  {
+   "id": "pro-fm-statia-cluj-napoca-99-8-fm",
+   "old": "Pro FM -stația Cluj Napoca 99,8 FM",
+   "new": "Pro FM -stația Cluj Napoca 99.8 FM"
+  },
+  {
+   "id": "radio-brasov-87-8-fm",
+   "old": "Radio Brașov -87,8 FM",
+   "new": "Radio Brașov -87.8 FM"
+  }
+ ],
+ "russian": [
+  {
+   "id": "96-2fm",
+   "old": "Мелодии Века 96.2fm",
+   "new": "Мелодии Века 96.2 FM"
+  },
+  {
+   "id": "89-1fm",
+   "old": "Радио Джаз 89,1FM",
+   "new": "Радио Джаз 89.1 FM"
+  }
+ ],
+ "slovenian": [
+  {
+   "id": "radio-antena-105-2mhz",
+   "old": "Radio Antena (105.2MHz)",
+   "new": "Radio Antena (105.2)"
+  }
+ ],
+ "spanish-latam": [
+  {
+   "id": "1-oldies",
+   "old": "__1 Oldies",
+   "new": "1 Oldies"
+  },
+  {
+   "id": "80s-hits",
+   "old": "__80s HITS",
+   "new": "80s HITS"
+  },
+  {
+   "id": "radio-globo-88-5-mhz",
+   "old": "Radio Globo 88.5 MHZ",
+   "new": "Radio Globo 88.5"
+  }
+ ],
+ "spanish-spain": [
+  {
+   "id": "80-exitos",
+   "old": "_80 EXITOS",
+   "new": "80 EXITOS"
+  },
+  {
+   "id": "funky-corner-radio-spain",
+   "old": "_Funky Corner Radio (Spain)",
+   "new": "Funky Corner Radio (Spain)"
+  }
+ ],
+ "swahili": [
+  {
+   "id": "kyela-fm-radio-96-1-mhz-mbeya",
+   "old": "Kyela FM Radio 96.1 Mhz Mbeya",
+   "new": "Kyela FM Radio 96.1 Mbeya"
+  }
+ ],
+ "thai": [
+  {
+   "id": "fm-92-5-mhz",
+   "old": "สถานีวิทยุกระจายเสียงแห่งประเทศไทย (FM 92.5 MHz)",
+   "new": "สถานีวิทยุกระจายเสียงแห่งประเทศไทย (FM 92.5)"
+  },
+  {
+   "id": "fm-100-5-mhz-mcot-news-network",
+   "old": "FM 100.5 MHz MCOT news network",
+   "new": "FM 100.5 MCOT news network"
+  },
+  {
+   "id": "fm-93-50-mhz",
+   "old": "FM 93.50 MHz บ้านใหม่ เรดิโอ",
+   "new": "FM 93.50 บ้านใหม่ เรดิโอ"
+  },
+  {
+   "id": "best-radio-fm-89-0-mhz",
+   "old": "Best Radio FM. 89.0 MHz.",
+   "new": "Best Radio FM. 89.0"
+  },
+  {
+   "id": "mjuradio-fm-95-50-mhz",
+   "old": "MjuRadio FM 95.50 MHz",
+   "new": "MjuRadio FM 95.50"
+  }
+ ],
+ "ukrainian": [
+  {
+   "id": "radio-rocks-kyiv-103-6fm-hd",
+   "old": "Radio ROCKS Kyiv 103.6FM HD",
+   "new": "Radio ROCKS Kyiv 103.6 FM HD"
+  },
+  {
+   "id": "radio-rocks-103-6fm-hd",
+   "old": "Radio ROCKS Новий Рок 103.6FM HD",
+   "new": "Radio ROCKS Новий Рок 103.6 FM HD"
+  }
+ ]
+}

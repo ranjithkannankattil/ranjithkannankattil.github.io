@@ -59,7 +59,7 @@ window.STATIONS = [
   },
   {
     "id": "alpha-fm-101-7-mhz-sao-paulo-sp",
-    "name": "Alpha FM 101.7 MHz (São Paulo - SP)",
+    "name": "Alpha FM 101.7 (São Paulo - SP)",
     "category": "music",
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac"
@@ -475,7 +475,7 @@ window.STATIONS = [
   },
   {
     "id": "99-5-fm-goiania-go",
-    "name": "99,5 FM Goiânia GO",
+    "name": "99.5 FM Goiânia GO",
     "category": "music",
     "streams": [
       "https://ssl.zoeweb.net/proxy/serradourada?mp=/stream"
@@ -487,7 +487,7 @@ window.STATIONS = [
   },
   {
     "id": "bh-fm-102-1-mhz-zyc690",
-    "name": "BH FM 102,1 MHz ZYC690",
+    "name": "BH FM 102.1 ZYC690",
     "category": "music",
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/BHFMAAC.aac"
@@ -583,7 +583,7 @@ window.STATIONS = [
   },
   {
     "id": "alvorada-fm-94-9-mhz-zyc708",
-    "name": "Alvorada FM 94,9 Mhz ZYC708",
+    "name": "Alvorada FM 94.9 ZYC708",
     "category": "music",
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALVORADAAAC.aac"
@@ -703,7 +703,7 @@ window.STATIONS = [
   },
   {
     "id": "jovem-pan-fm-belo-horizonte-mg-99-1-mhz",
-    "name": "Jovem Pan FM - Belo Horizonte - MG - 99.1 Mhz",
+    "name": "Jovem Pan FM - Belo Horizonte - MG - 99.1",
     "category": "music",
     "streams": [
       "https://8062.brasilstream.com.br/stream?origem=task_site"

@@ -289,7 +289,7 @@ window.STATIONS = [
   },
   {
     "id": "nomad-radio-92-2fm",
-    "name": "Nomad Radio 92.2FM",
+    "name": "Nomad Radio 92.2 FM",
     "category": "music",
     "streams": [
       "https://artemis.streamerr.co/listen/nomad_radio/radio.mp3"

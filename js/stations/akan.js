@@ -446,7 +446,7 @@ window.STATIONS = [
   },
   {
     "id": "ahenfie-fm-106-1mhz",
-    "name": "Ahenfie FM 106.1MHz",
+    "name": "Ahenfie FM 106.1",
     "category": "news",
     "streams": [
       "https://radio.localstreamgh.com/listen/ahenfie_radio_/radio.mp3"
@@ -458,7 +458,7 @@ window.STATIONS = [
   },
   {
     "id": "sompa-106-5fm-accra",
-    "name": "Sompa 106.5FM Accra",
+    "name": "Sompa 106.5 FM Accra",
     "category": "news",
     "streams": [
       "https://stream.zeno.fm/55sg1lh4pqquv"
@@ -508,7 +508,7 @@ window.STATIONS = [
   },
   {
     "id": "asaase-radio-99-5fm-accra",
-    "name": "Asaase Radio 99.5FM Accra",
+    "name": "Asaase Radio 99.5 FM Accra",
     "category": "news",
     "streams": [
       "https://stream.radiojar.com/cyg76xcvp0hvv"

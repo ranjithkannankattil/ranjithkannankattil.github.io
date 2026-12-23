@@ -26,7 +26,7 @@ window.STATIONS = [
   },
   {
     "id": "klasik-fm-101-1-mhz",
-    "name": "Klasik FM 101,1 MHz",
+    "name": "Klasik FM 101.1",
     "category": "music",
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3"
@@ -81,7 +81,7 @@ window.STATIONS = [
   },
   {
     "id": "nasional-fm-88-5-mhz",
-    "name": "Nasional FM 88,5 MHz",
+    "name": "Nasional FM 88.5",
     "category": "music",
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FM.mp3"

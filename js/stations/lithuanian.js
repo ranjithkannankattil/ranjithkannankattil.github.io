@@ -187,7 +187,7 @@ window.STATIONS = [
   },
   {
     "id": "start-fm-94-2-mhz-vilnius",
-    "name": "Start FM 94.2 MHz Vilnius",
+    "name": "Start FM 94.2 Vilnius",
     "category": "music",
     "streams": [
       "https://eteris.startfm.lt/startfm.mp3"

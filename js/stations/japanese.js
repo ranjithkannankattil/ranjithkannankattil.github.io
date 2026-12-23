@@ -845,7 +845,7 @@ window.STATIONS = [
   },
   {
     "id": "j-pop-powerplay-kawaii-http",
-    "name": "J-Pop Powerplay Kawaii (http)",
+    "name": "J-Pop Powerplay Kawaii",
     "category": "music",
     "streams": [
       "https://kathy.torontocast.com:3060/;"

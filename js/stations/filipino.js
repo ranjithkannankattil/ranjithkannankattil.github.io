@@ -581,7 +581,7 @@ window.STATIONS = [
   },
   {
     "id": "dxbh-hope-radio-103-7mhz",
-    "name": "DXBH Hope Radio 103.7Mhz",
+    "name": "DXBH Hope Radio 103.7",
     "category": "devotional",
     "streams": [
       "https://stream.dxbh.net/main_mp3"

@@ -165,7 +165,7 @@ window.STATIONS = [
   },
   {
     "id": "dhadkan-fm-91-8-mhz",
-    "name": "Dhadkan FM 91.8 MHz",
+    "name": "Dhadkan FM 91.8",
     "category": "music",
     "streams": [
       "https://stream.hamropatro.com/8112"
@@ -177,7 +177,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-harpal-90-9-mhz",
-    "name": "Radio Harpal 90.9 MHz",
+    "name": "Radio Harpal 90.9",
     "category": "music",
     "streams": [
       "https://online.net.np/8040/stream"

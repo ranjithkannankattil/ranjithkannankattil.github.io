@@ -359,7 +359,7 @@ window.STATIONS = [
   },
   {
     "id": "deejay-remixe-your-radio-for-finest-hous",
-    "name": "_DEEJAY REMIXE_ Your Radio for finest House, EDM, Electro, Dance, Mashup, Hypertechno, Techno, Bootleg, Charts, Top40, Chillout, Lounge, HipHop, Urban & Latin Party DJ Remixes!",
+    "name": "DEEJAY REMIXE_ Your Radio for finest House, EDM, Electro, Dance, Mashup, Hypertechno, Techno, Bootleg, Charts, Top40, Chillout, Lounge, HipHop, Urban & Latin Party DJ Remixes!",
     "category": "music",
     "streams": [
       "https://breakz-high.rautemusik.fm/?ref=radiobrowser-deejay-remixes-radio"
@@ -818,7 +818,7 @@ window.STATIONS = [
   },
   {
     "id": "trance-by-rautemusik-rm-fm",
-    "name": "__TRANCE__ by rautemusik (rm.fm)",
+    "name": "TRANCE__ by rautemusik",
     "category": "music",
     "streams": [
       "https://trance-high.rautemusik.fm/?ref=radiobrowser"
@@ -1012,7 +1012,7 @@ window.STATIONS = [
   },
   {
     "id": "techno-by-rautemusik-fm",
-    "name": "__TECHNO__ by rautemusik.fm",
+    "name": "TECHNO__ by rautemusik.fm",
     "category": "music",
     "streams": [
       "https://streams.rautemusik.fm/techno/mp3-192/?ref=radiobrowser"
@@ -1048,7 +1048,7 @@ window.STATIONS = [
   },
   {
     "id": "lounge-by-rautemusik-rm-fm",
-    "name": "__LOUNGE__ by rautemusik (rm.fm)",
+    "name": "LOUNGE__ by rautemusik",
     "category": "music",
     "streams": [
       "https://lounge-high.rautemusik.fm/?ref=radiobrowser"
@@ -1261,7 +1261,7 @@ window.STATIONS = [
   },
   {
     "id": "sex-by-rautemusik-rm-fm",
-    "name": "__SEX__ by rautemusik (rm.fm)",
+    "name": "SEX__ by rautemusik",
     "category": "music",
     "streams": [
       "https://sex-high.rautemusik.fm/?ref=radiobrowser"

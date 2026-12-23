@@ -392,7 +392,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-losta-fm-blitar-89-2-mhz",
-    "name": "Radio Losta FM Blitar 89.2 MHz",
+    "name": "Radio Losta FM Blitar 89.2",
     "category": "news",
     "streams": [
       "https://stream.zeno.fm/ar3nv92ahfhvv"
@@ -906,7 +906,7 @@ window.STATIONS = [
   },
   {
     "id": "rri-pro-4-101-3-fm-tanjungpinang",
-    "name": "RRI Pro 4 101,3 FM Tanjungpinang",
+    "name": "RRI Pro 4 101.3 FM Tanjungpinang",
     "category": "news",
     "streams": [
       "https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro4.mp3"
@@ -1211,7 +1211,7 @@ window.STATIONS = [
   },
   {
     "id": "wawa-radio-101-2-fm",
-    "name": "_Wawa Radio 101.2 FM",
+    "name": "Wawa Radio 101.2 FM",
     "category": "music",
     "streams": [
       "https://xn--tmz.xn--6frz82g/streams"

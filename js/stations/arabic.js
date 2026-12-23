@@ -878,7 +878,7 @@ window.STATIONS = [
   },
   {
     "id": "mx2",
-    "name": "_MX2✨",
+    "name": "MX2✨",
     "category": "music",
     "streams": [
       "https://stream.zeno.fm/66gp9qukxaquv"

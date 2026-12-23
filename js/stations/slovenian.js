@@ -28,7 +28,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-antena-105-2mhz",
-    "name": "Radio Antena (105.2MHz)",
+    "name": "Radio Antena (105.2)",
     "category": "music",
     "streams": [
       "https://live.radio.si/Antena"

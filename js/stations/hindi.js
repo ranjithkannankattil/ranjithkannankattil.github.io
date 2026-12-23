@@ -1267,7 +1267,7 @@ window.STATIONS = [
   },
   {
     "id": "suno-sharda-90-8fm",
-    "name": "Suno Sharda - 90.8FM",
+    "name": "Suno Sharda - 90.8 FM",
     "category": "news",
     "streams": [
       "https://streamasiacdn.atc-labs.com/shardaradio.aac"
@@ -1728,7 +1728,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-welcome-90-8fm",
-    "name": "Radio Welcome 90.8fm",
+    "name": "Radio Welcome 90.8 FM",
     "category": "music",
     "streams": [
       "https://stream.zeno.fm/2tm4yz0pvxhvv"

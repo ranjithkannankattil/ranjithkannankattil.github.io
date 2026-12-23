@@ -36,7 +36,7 @@ window.STATIONS = [
   },
   {
     "id": "fm-92-5-mhz",
-    "name": "สถานีวิทยุกระจายเสียงแห่งประเทศไทย (FM 92.5 MHz)",
+    "name": "สถานีวิทยุกระจายเสียงแห่งประเทศไทย (FM 92.5)",
     "category": "music",
     "streams": [
       "https://cdn-edge.iiptvcdn.com/radio_edge/45d4-d521-cbfc-d686-0123/playlist.m3u8"
@@ -47,7 +47,7 @@ window.STATIONS = [
   },
   {
     "id": "fm-100-5-mhz-mcot-news-network",
-    "name": "FM 100.5 MHz MCOT news network",
+    "name": "FM 100.5 MCOT news network",
     "category": "news",
     "streams": [
       "https://play-fm1005.mcot.net/fm1005/fm1005.m3u8"
@@ -243,7 +243,7 @@ window.STATIONS = [
   },
   {
     "id": "fm-93-50-mhz",
-    "name": "FM 93.50 MHz บ้านใหม่ เรดิโอ",
+    "name": "FM 93.50 บ้านใหม่ เรดิโอ",
     "category": "music",
     "streams": [
       "https://radio10.plathong.net/7590/;stream.mp3"
@@ -475,7 +475,7 @@ window.STATIONS = [
   },
   {
     "id": "best-radio-fm-89-0-mhz",
-    "name": "Best Radio FM. 89.0 MHz.",
+    "name": "Best Radio FM. 89.0",
     "category": "music",
     "streams": [
       "https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;"
@@ -667,7 +667,7 @@ window.STATIONS = [
   },
   {
     "id": "mjuradio-fm-95-50-mhz",
-    "name": "MjuRadio FM 95.50 MHz",
+    "name": "MjuRadio FM 95.50",
     "category": "music",
     "streams": [
       "https://hp2.hostpleng.cloud/9000/stream"

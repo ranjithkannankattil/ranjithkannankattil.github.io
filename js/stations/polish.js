@@ -1167,7 +1167,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-super-fm-97-5-fm-szczecin",
-    "name": "Radio Super FM 97,5 FM - Szczecin",
+    "name": "Radio Super FM 97.5 FM - Szczecin",
     "category": "music",
     "streams": [
       "https://stream.super.fm:8443/superfm.mp3?1703660705890"

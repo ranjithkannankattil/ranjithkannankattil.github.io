@@ -628,7 +628,7 @@ window.STATIONS = [
   },
   {
     "id": "96-2fm",
-    "name": "Мелодии Века 96.2fm",
+    "name": "Мелодии Века 96.2 FM",
     "category": "music",
     "streams": [
       "https://radiorecord.hostingradio.ru/sd9096.aacp"
@@ -1547,7 +1547,7 @@ window.STATIONS = [
   },
   {
     "id": "89-1fm",
-    "name": "Радио Джаз 89,1FM",
+    "name": "Радио Джаз 89.1 FM",
     "category": "music",
     "streams": [
       "https://jazz.streamr.ru/jazz-128.mp3"

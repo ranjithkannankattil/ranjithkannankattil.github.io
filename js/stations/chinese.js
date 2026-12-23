@@ -1291,7 +1291,7 @@ window.STATIONS = [
   },
   {
     "id": "fm-24",
-    "name": ".听梦想FM（原态度电台）24小时音乐不打烊",
+    "name": "听梦想FM（原态度电台）24小时音乐不打烊",
     "category": "music",
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/4917/64k.mp3"

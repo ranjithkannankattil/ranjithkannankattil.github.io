@@ -631,7 +631,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-santvi-107-4fm",
-    "name": "Radio SantVi 107.4FM",
+    "name": "Radio SantVi 107.4 FM",
     "category": "music",
     "streams": [
       "https://dhits.frilab.com:8443/santvi"
@@ -1195,7 +1195,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-santpedor-90-0fm",
-    "name": "Ràdio Santpedor 90.0FM",
+    "name": "Ràdio Santpedor 90.0 FM",
     "category": "music",
     "streams": [
       "https://radiosantpedor.radioca.st/stream"

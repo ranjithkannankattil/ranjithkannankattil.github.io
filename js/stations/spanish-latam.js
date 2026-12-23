@@ -518,7 +518,7 @@ window.STATIONS = [
   },
   {
     "id": "1-oldies",
-    "name": "__1 Oldies",
+    "name": "1 Oldies",
     "category": "music",
     "streams": [
       "https://80sexitos.stream.laut.fm/80sexitos"
@@ -1207,7 +1207,7 @@ window.STATIONS = [
   },
   {
     "id": "80s-hits",
-    "name": "__80s HITS",
+    "name": "80s HITS",
     "category": "music",
     "streams": [
       "https://stream.laut.fm/80sexitos"
@@ -1696,7 +1696,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-globo-88-5-mhz",
-    "name": "Radio Globo 88.5 MHZ",
+    "name": "Radio Globo 88.5",
     "category": "news",
     "streams": [
       "https://api.condoristream.com/stream/radioglobo"

@@ -264,7 +264,7 @@ window.STATIONS = [
   },
   {
     "id": "80-exitos",
-    "name": "_80 EXITOS",
+    "name": "80 EXITOS",
     "category": "music",
     "streams": [
       "https://80sexitos.stream.laut.fm/80sexitos"
@@ -735,7 +735,7 @@ window.STATIONS = [
   },
   {
     "id": "funky-corner-radio-spain",
-    "name": "_Funky Corner Radio (Spain)",
+    "name": "Funky Corner Radio (Spain)",
     "category": "music",
     "streams": [
       "https://ais-sa2.cdnstream1.com/2447_96.aac"

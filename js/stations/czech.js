@@ -170,7 +170,7 @@ window.STATIONS = [
   },
   {
     "id": "free-radio-107-0-fm-brno",
-    "name": "Free Rádio 107,0 FM Brno",
+    "name": "Free Rádio 107.0 FM Brno",
     "category": "music",
     "streams": [
       "https://icecast8.play.cz/freeradio128.mp3"
@@ -989,7 +989,7 @@ window.STATIONS = [
   },
   {
     "id": "netro-life-radio-100-8-fm",
-    "name": "Netro Life Radio 100,8 FM",
+    "name": "Netro Life Radio 100.8 FM",
     "category": "music",
     "streams": [
       "https://icecast9.play.cz/netro-life-radio.mp3"
@@ -1648,7 +1648,7 @@ window.STATIONS = [
   },
   {
     "id": "rock-radio-stage",
-    "name": "Rock Radio Stage:",
+    "name": "Rock Radio Stage",
     "category": "music",
     "streams": [
       "https://ice2.radia.cz/rockzabava128.aac?1"

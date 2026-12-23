@@ -822,7 +822,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-fresh-ruse-93-6-fm",
-    "name": "Radio Fresh -Ruse 93,6 FM",
+    "name": "Radio Fresh -Ruse 93.6 FM",
     "category": "news",
     "streams": [
       "https://streamer2.atlantis.bg:8443/fresh"

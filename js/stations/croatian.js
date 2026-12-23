@@ -239,7 +239,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-drnis-89-0-mhz",
-    "name": "Radio Drniš 89,0 MHz",
+    "name": "Radio Drniš 89.0",
     "category": "music",
     "streams": [
       "https://ec2s.crolive.com.hr:2415/stream"

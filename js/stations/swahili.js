@@ -1425,7 +1425,7 @@ window.STATIONS = [
   },
   {
     "id": "kyela-fm-radio-96-1-mhz-mbeya",
-    "name": "Kyela FM Radio 96.1 Mhz Mbeya",
+    "name": "Kyela FM Radio 96.1 Mbeya",
     "category": "music",
     "streams": [
       "https://edge.mixlr.com/channel/ehipp"

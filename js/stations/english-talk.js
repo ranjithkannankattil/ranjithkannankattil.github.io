@@ -677,7 +677,7 @@ window.STATIONS = [
   },
   {
     "id": "ahenfie-fm-106-1mhz",
-    "name": "Ahenfie FM 106.1MHz",
+    "name": "Ahenfie FM 106.1",
     "category": "sport",
     "streams": [
       "https://radio.localstreamgh.com/listen/ahenfie_radio_/radio.mp3"
@@ -1827,7 +1827,7 @@ window.STATIONS = [
   },
   {
     "id": "rense-radio-https-surfernetwork-com",
-    "name": "Rense Radio (https) (surfernetwork.com)",
+    "name": "Rense Radio",
     "category": "us",
     "streams": [
       "https://stream-289.surfernetwork.com/k75y6e0k4ehvv"

@@ -234,7 +234,7 @@ window.STATIONS = [
   },
   {
     "id": "106-3-fm-az",
-    "name": "106.3 fm.az",
+    "name": "106.3 FM.az",
     "category": "news",
     "streams": [
       "https://audiostr.atv.az/106.3fm"

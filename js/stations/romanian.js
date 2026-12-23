@@ -787,7 +787,7 @@ window.STATIONS = [
   },
   {
     "id": "bitter-sweet-music-braila-128-0-fm",
-    "name": "Bitter Sweet Music -Braila 128,0 FM",
+    "name": "Bitter Sweet Music -Braila 128.0 FM",
     "category": "music",
     "streams": [
       "https://sonicssl.namehost.ro/8520/stream"
@@ -938,7 +938,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-somes-bistrita-96-6-fm",
-    "name": "Radio Someș -Bistrița 96,6 FM",
+    "name": "Radio Someș -Bistrița 96.6 FM",
     "category": "news",
     "streams": [
       "https://radio.mediacp.eu/stream/radiosomes"
@@ -950,7 +950,7 @@ window.STATIONS = [
   },
   {
     "id": "super-fm-brasov-93-8-fm",
-    "name": "Super FM -Brașov 93,8 FM",
+    "name": "Super FM -Brașov 93.8 FM",
     "category": "music",
     "streams": [
       "https://live.superfm.ro/stream.mp3"
@@ -983,7 +983,7 @@ window.STATIONS = [
   },
   {
     "id": "stil-mix-manele-107-9-mhz-fm",
-    "name": "Stil Mix Manele 107.9 MHz FM",
+    "name": "Stil Mix Manele 107.9 FM",
     "category": "music",
     "streams": [
       "https://stream.zeno.fm/zt84vax7ptzuv"
@@ -1607,7 +1607,7 @@ window.STATIONS = [
   },
   {
     "id": "pro-fm-statia-cluj-napoca-99-8-fm",
-    "name": "Pro FM -stația Cluj Napoca 99,8 FM",
+    "name": "Pro FM -stația Cluj Napoca 99.8 FM",
     "category": "music",
     "streams": [
       "https://radioendirect.net/stream/125928"
@@ -1631,7 +1631,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-brasov-87-8-fm",
-    "name": "Radio Brașov -87,8 FM",
+    "name": "Radio Brașov -87.8 FM",
     "category": "news",
     "streams": [
       "https://live.radiobrasov.ro/stream.mp3"

@@ -609,7 +609,7 @@ window.STATIONS = [
   },
   {
     "id": "1-oldies",
-    "name": "__1 Oldies",
+    "name": "1 Oldies",
     "category": "rock",
     "streams": [
       "https://80sexitos.stream.laut.fm/80sexitos"
@@ -1822,7 +1822,7 @@ window.STATIONS = [
   },
   {
     "id": "80-hits",
-    "name": "__80 HITS",
+    "name": "80 HITS",
     "category": "rock",
     "streams": [
       "https://stream.laut.fm/80sexitos"

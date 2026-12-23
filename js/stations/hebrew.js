@@ -250,7 +250,7 @@ window.STATIONS = [
   },
   {
     "id": "radio-darom-95-8fm-97fm",
-    "name": "Radio Darom 95.8fm 97fm",
+    "name": "Radio Darom 95.8 FM 97fm",
     "category": "news",
     "streams": [
       "https://cdn.cybercdn.live/Darom_97FM/Live/icecast.audio"
@@ -261,7 +261,7 @@ window.STATIONS = [
   },
   {
     "id": "101-5fm",
-    "name": "101.5fm רדיו התחנה",
+    "name": "101.5 FM רדיו התחנה",
     "category": "music",
     "streams": [
       "https://cdn.cybercdn.live/Hatahana_1015/Live_Audio/icecast.audio"
@@ -371,7 +371,7 @@ window.STATIONS = [
   },
   {
     "id": "101-5fm-2",
-    "name": "101.5fm נותנים למוזיקה לדבר רדיו דרום",
+    "name": "101.5 FM נותנים למוזיקה לדבר רדיו דרום",
     "category": "music",
     "streams": [
       "https://cdn.cybercdn.live/Darom_1015FM/Live/icecast.audio"
@@ -437,7 +437,7 @@ window.STATIONS = [
   },
   {
     "id": "104-5fm-radio",
-    "name": "104.5fm radio זשכםמ",
+    "name": "104.5 FM radio זשכםמ",
     "category": "news",
     "streams": [
       "https://radio.streamgates.net/stream/1045fm"
