@@ -1914,6 +1914,18 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "punnagai-vaanoli",
+    "name": "Punnagai Vaanoli",
+    "category": "music",
+    "streams": [
+      "https://stream.punnagaivaanoli.com/live/"
+    ],
+    "br": [
+      320
+    ],
+    "added": "2026-12-24"
   }
 ];
 window.STATIONS_CHECKED = "2026-12-24T07:24Z";
