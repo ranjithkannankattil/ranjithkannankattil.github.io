@@ -29,11 +29,13 @@ window.STATIONS = [
     "name": "HRT HR 2 - Drugi program",
     "category": "music",
     "streams": [
-      "https://29344.live.streamtheworld.com/PROGRAM2AAC_SC",
-      "https://27743.live.streamtheworld.com/PROGRAM2AAC_SC"
+      "https://25633.live.streamtheworld.com/PROGRAM2AAC_SC",
+      "https://27743.live.streamtheworld.com/PROGRAM2AAC_SC",
+      "https://29344.live.streamtheworld.com/PROGRAM2AAC_SC"
     ],
     "br": [
       64,
+      0,
       0
     ]
   },
@@ -419,7 +421,7 @@ window.STATIONS = [
     "added": "2026-10-24",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -519,11 +521,13 @@ window.STATIONS = [
     "name": "HRT Radio Pula",
     "category": "music",
     "streams": [
+      "https://25683.live.streamtheworld.com/PULAAAC_SC",
       "https://29341.live.streamtheworld.com/PULAAAC_SC"
     ],
     "added": "2026-10-27",
     "br": [
-      64
+      64,
+      0
     ]
   },
   {
@@ -615,13 +619,15 @@ window.STATIONS = [
     "name": "HRT Radio Knin",
     "category": "music",
     "streams": [
+      "https://23543.live.streamtheworld.com/KNINAAC_SC",
       "https://29334.live.streamtheworld.com/KNINAAC_SC",
       "https://28033.live.streamtheworld.com/KNINAAC_SC"
     ],
     "added": "2026-10-28",
     "br": [
       64,
-      64
+      0,
+      0
     ]
   },
   {
@@ -869,7 +875,7 @@ window.STATIONS = [
     "added": "2026-11-01",
     "br": [
       64,
-      64
+      0
     ]
   },
   {
@@ -1214,7 +1220,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-deejay",
@@ -1511,7 +1519,8 @@ window.STATIONS = [
     "streams": [
       "https://29053.live.streamtheworld.com/HR_CHRISTMASAAC.aac?dist=bozic-program&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&gdpr=0&burst-time=15&sbmid=4b5fd00b-9cbc-4d84-9a18-520e9212fd47"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "offline": true
   },
   {
     "id": "hr-hrvatski-radio-tambure",
@@ -1520,7 +1529,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/HR_ETNOAAC.m3u8?rp_source=1"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

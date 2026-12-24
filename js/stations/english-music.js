@@ -449,10 +449,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      192
-    ]
+    "where": "US"
   },
   {
     "id": "bbc-radio-2",
@@ -897,14 +894,14 @@ window.STATIONS = [
     "name": "CBC Music Atlantic (Halifax) MP3 Stream",
     "category": "jazz",
     "streams": [
-      "https://26183.live.streamtheworld.com/CBH_CBC_SC",
-      "https://17813.live.streamtheworld.com/CBH_CBC_SC"
+      "https://17813.live.streamtheworld.com/CBH_CBC_SC",
+      "https://26183.live.streamtheworld.com/CBH_CBC_SC"
     ],
     "added": "2026-10-28",
     "where": "Canada",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1585,10 +1582,7 @@ window.STATIONS = [
       "https://streamer.radio.co/s81d30349a/low"
     ],
     "added": "2026-11-03",
-    "where": "US",
-    "br": [
-      64
-    ]
+    "where": "US"
   },
   {
     "id": "heart-london-106-2",
@@ -1911,4 +1905,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

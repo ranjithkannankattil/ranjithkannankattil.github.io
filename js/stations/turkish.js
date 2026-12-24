@@ -21,8 +21,8 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      64,
-      64
+      0,
+      0
     ]
   },
   {
@@ -330,7 +330,7 @@ window.STATIONS = [
     ],
     "br": [
       320,
-      0
+      320
     ]
   },
   {
@@ -437,7 +437,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      306
+      323
     ]
   },
   {
@@ -569,7 +569,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -604,7 +604,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -698,7 +698,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiotedu.com/lofi"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      320
+    ]
   },
   {
     "id": "canliradyo-tr-canl-radyo-mac-dinle",
@@ -1013,7 +1016,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1191,7 +1194,11 @@ window.STATIONS = [
       "https://stream.radiotedu.com/classic",
       "https://stream.radiotedu.com/classic-flac"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      320,
+      320
+    ]
   },
   {
     "id": "lp-roman-fm",
@@ -1382,13 +1389,13 @@ window.STATIONS = [
     "name": "JoyTürk Rock",
     "category": "music",
     "streams": [
-      "https://21633.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac?/;stream.mp3",
-      "https://23613.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac"
+      "https://23613.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac",
+      "https://21633.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac?/;stream.mp3"
     ],
     "added": "2026-11-04",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1499,11 +1506,13 @@ window.STATIONS = [
     "name": "Tüm Zamanların En İyileri",
     "category": "music",
     "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/GHOAT_TR128AAC.aac",
       "https://25453.live.streamtheworld.com:443/GHOAT_TR128AAC.aac"
     ],
     "added": "2026-11-06",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1740,4 +1749,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

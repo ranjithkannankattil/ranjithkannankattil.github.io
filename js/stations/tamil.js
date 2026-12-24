@@ -85,10 +85,9 @@ window.STATIONS = [
     "name": "AIR Kodai FM",
     "category": "music",
     "streams": [
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8",
-      "https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8"
-    ],
-    "offline": true
+      "https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8",
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8"
+    ]
   },
   {
     "id": "89-4-tamil-fm",
@@ -225,8 +224,8 @@ window.STATIONS = [
     "name": "AIR Tirunelveli FM",
     "category": "music",
     "streams": [
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8",
-      "https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8"
+      "https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8",
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8"
     ]
   },
   {
@@ -257,9 +256,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -373,9 +369,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
-    ],
-    "br": [
-      79
     ]
   },
   {
@@ -394,9 +387,7 @@ window.STATIONS = [
     "streams": [
       "https://cast4.asurahosting.com/proxy/neville/stream"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "minnal-fm",
@@ -555,10 +546,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8"
     ],
-    "added": "2026-10-23",
-    "br": [
-      79
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "mellisai-fm",
@@ -758,7 +746,10 @@ window.STATIONS = [
     "streams": [
       "https://usa19.fastcast4u.com/swiss"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      128
+    ]
   },
   {
     "id": "tubetamilfm",
@@ -803,10 +794,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8"
     ],
-    "added": "2026-10-26",
-    "br": [
-      79
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "oli-968",
@@ -1760,8 +1748,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-puducherry",
@@ -1851,7 +1838,10 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/224683/stream/268186"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ss-radio-natham",
@@ -1860,7 +1850,10 @@ window.STATIONS = [
     "streams": [
       "https://cast6.asurahosting.com/proxy/ssradio/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      64
+    ]
   },
   {
     "id": "thirudan-fm",
@@ -1869,7 +1862,10 @@ window.STATIONS = [
     "streams": [
       "https://usa3.fastcast4u.com/proxy/thirudanfm?mp=/1"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "vijay-fm",
@@ -1878,7 +1874,10 @@ window.STATIONS = [
     "streams": [
       "https://vijayfm-prabak78.radioca.st/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "isai-fm-tamil",
@@ -1887,7 +1886,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.tamilocean.com/isailive/"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      96
+    ]
   },
   {
     "id": "pothikai-fm",
@@ -1896,7 +1898,10 @@ window.STATIONS = [
     "streams": [
       "https://pothikaifm-unicast2u.radioca.st/stream.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "theophony-tamil-christian-radio",
@@ -1905,7 +1910,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.theophony.com/listen/theophony_tamil_radio/radio.aac"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

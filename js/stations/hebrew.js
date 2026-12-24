@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      192
+      160
     ]
   },
   {
@@ -620,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      112
+      96
     ]
   },
   {
@@ -1076,4 +1076,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

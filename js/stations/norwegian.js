@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      192
+      191
     ]
   },
   {
@@ -760,9 +760,7 @@ window.STATIONS = [
       "https://listen.radioking.com/radio/139750/stream/179842"
     ],
     "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "nrk-alltid-nyheter",
@@ -1013,7 +1011,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-07",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1209,4 +1207,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

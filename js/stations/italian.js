@@ -23,7 +23,7 @@ window.STATIONS = [
     ],
     "br": [
       256,
-      256
+      0
     ]
   },
   {
@@ -36,7 +36,7 @@ window.STATIONS = [
     ],
     "br": [
       320,
-      320
+      0
     ]
   },
   {
@@ -176,6 +176,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://onair.armisa.it/listen/armisa/radio.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -342,7 +345,7 @@ window.STATIONS = [
       "https://icy.unitedradio.it/101Legend.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -754,9 +757,7 @@ window.STATIONS = [
       "https://icestreaming.rai.it/5.mp3"
     ],
     "added": "2026-10-27",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radio-marte",
@@ -1740,7 +1741,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      66
+      67
     ]
   },
   {
@@ -1768,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

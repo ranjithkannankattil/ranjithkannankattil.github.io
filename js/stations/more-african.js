@@ -298,6 +298,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "ndule-vibe",
+    "name": "Ndulé Vibe",
+    "category": "music",
+    "streams": [
+      "https://manager11.streamradio.fr:3125/radio"
+    ],
+    "added": "2026-12-24"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

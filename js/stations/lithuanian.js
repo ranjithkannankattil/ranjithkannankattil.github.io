@@ -335,7 +335,10 @@ window.STATIONS = [
     "streams": [
       "https://live.leproradio.com/rocks.ogg"
     ],
-    "added": "2026-10-31"
+    "added": "2026-10-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "criminal-tribe",
@@ -344,7 +347,10 @@ window.STATIONS = [
     "streams": [
       "https://live.leproradio.com/criminal.ogg"
     ],
-    "added": "2026-10-31"
+    "added": "2026-10-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "mrpl-classics",
@@ -410,7 +416,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.m-1.fm/lietus/mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      192
+    ]
   },
   {
     "id": "m-1",
@@ -420,7 +429,11 @@ window.STATIONS = [
       "https://stream.m-1.fm/m1/mp3",
       "https://stream.m-1.fm/m1/aacp64"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      192,
+      192
+    ]
   },
   {
     "id": "radiocentras",
@@ -429,7 +442,10 @@ window.STATIONS = [
     "streams": [
       "https://stream2.rc.lt/rc128.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "lrt-radijas",
@@ -438,7 +454,10 @@ window.STATIONS = [
     "streams": [
       "https://stream-live.lrt.lt/radijas/master.m3u8"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      1419
+    ]
   },
   {
     "id": "m-1-dance",
@@ -447,7 +466,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.m-1.fm/m-1dance/aac"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      256
+    ]
   },
   {
     "id": "top-fm",
@@ -456,7 +478,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.topfm.lt/listen/topfm/topfm-320"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      320
+    ]
   },
   {
     "id": "mega-fm-taurage",
@@ -465,7 +490,10 @@ window.STATIONS = [
     "streams": [
       "https://manoservas.synology.me:1443/listen/mega_fm/radio.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      192
+    ]
   },
   {
     "id": "neringa-fm",
@@ -474,7 +502,10 @@ window.STATIONS = [
     "streams": [
       "https://cast5.my-control-panel.com/proxy/mbadvent/neringafmnew_live"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "palanga-street-radio",
@@ -483,7 +514,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.palanga.live:8443/palanga128.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "pulsas",
@@ -492,7 +526,10 @@ window.STATIONS = [
     "streams": [
       "https://pulsas.lt/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      320
+    ]
   },
   {
     "id": "gold-fm",
@@ -501,7 +538,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.goldfm.lt/goldfm.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

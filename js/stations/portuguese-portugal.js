@@ -61,8 +61,8 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      128,
-      128
+      127,
+      127
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      64
+      0
     ]
   },
   {
@@ -132,9 +132,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      169
-    ],
-    "offline": true
+      166
+    ]
   },
   {
     "id": "m80-radio-ballads",
@@ -144,7 +143,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80ballads.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -177,7 +176,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8060.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -213,6 +212,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://proic1.evspt.com/oxigenio_aac"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -256,7 +258,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -279,8 +281,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      176,
-      176
+      190,
+      190
     ]
   },
   {
@@ -313,7 +315,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      182
+      167
     ]
   },
   {
@@ -324,7 +326,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -382,7 +384,8 @@ window.STATIONS = [
     "br": [
       262,
       259
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "rca-radio-clube-de-armamar",
@@ -459,7 +462,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -471,7 +474,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      184
+      172
     ]
   },
   {
@@ -483,7 +486,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      188
+      171
     ]
   },
   {
@@ -612,7 +615,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -636,7 +639,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -720,7 +723,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -769,7 +772,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -850,7 +853,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1067,7 +1070,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128,
+      127,
       128
     ]
   },
@@ -1127,9 +1130,7 @@ window.STATIONS = [
       "https://25453.live.streamtheworld.com/DANCEONTHEFLOORAAC.aac"
     ],
     "added": "2026-11-01",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "posto-emissor-do-funchal-pef-canal-2-fm",
@@ -1164,7 +1165,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1248,7 +1249,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1391,9 +1392,7 @@ window.STATIONS = [
       "https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac"
     ],
     "added": "2026-11-04",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-alto-minho",
@@ -1452,7 +1451,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      170
+      169
     ]
   },
   {
@@ -1602,7 +1601,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      179
+      164
     ]
   },
   {
@@ -1774,4 +1773,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

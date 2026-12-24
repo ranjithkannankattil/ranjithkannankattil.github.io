@@ -1093,7 +1093,8 @@ window.STATIONS = [
     "streams": [
       "https://sp1.19cloudsnetwork.gr/8008/stream?1701442520261"
     ],
-    "added": "2026-10-31"
+    "added": "2026-10-31",
+    "offline": true
   },
   {
     "id": "sokfm-104-8",
@@ -1277,9 +1278,7 @@ window.STATIONS = [
       "https://i.streams.ovh:9519/stream?type=http&nocache=5"
     ],
     "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "1st-greek-folk-flac-radio-mp3",
@@ -1740,7 +1739,10 @@ window.STATIONS = [
     "streams": [
       "https://s5.citrus3.com:8828/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

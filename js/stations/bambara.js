@@ -54,7 +54,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/s8ng63k4tchvv"
     ],
     "br": [
-      320
+      128
     ]
   },
   {
@@ -143,7 +143,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/0t2nbk252k8uv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-dambe-bamako",
@@ -152,7 +155,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zenolive.com/pynbqy45xreuv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-star-fm-mali",
@@ -161,7 +167,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zenolive.com/kfm9pwfskfeuv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "web-radio-yafouke",
@@ -170,7 +179,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/62v1f6u70mzuv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "beledougou-fm-2",
@@ -179,7 +191,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/d0w1y213ry8uv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

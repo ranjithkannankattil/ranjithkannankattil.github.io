@@ -105,9 +105,7 @@ window.STATIONS = [
     "streams": [
       "https://22243.live.streamtheworld.com/TERENGGANU_FMAAC_SC"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "myfriends-station",
@@ -409,4 +407,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

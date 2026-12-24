@@ -84,6 +84,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s5.radio.co/s68c6f4028/listen"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -415,7 +418,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -566,7 +569,10 @@ window.STATIONS = [
     "streams": [
       "https://pstnet3.shoutcastnet.com:10364/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

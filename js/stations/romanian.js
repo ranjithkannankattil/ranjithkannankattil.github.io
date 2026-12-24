@@ -561,10 +561,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radiotranquila.net:8032/stream"
     ],
-    "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "clasic-radio-bach-bucuresti",
@@ -1127,10 +1124,7 @@ window.STATIONS = [
     "streams": [
       "https://mp3.radiostill.ro:8888/stream"
     ],
-    "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "fun-radio-romania",
@@ -1595,7 +1589,9 @@ window.STATIONS = [
       "https://gold.streamguys1.com/softrock.mp3"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "west-city-radio",
@@ -1700,10 +1696,7 @@ window.STATIONS = [
     "streams": [
       "https://popular.radiostill.ro/8176/stream"
     ],
-    "added": "2026-11-09",
-    "br": [
-      128
-    ]
+    "added": "2026-11-09"
   },
   {
     "id": "radio-galati",
@@ -1754,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

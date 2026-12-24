@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      73
+      202
     ]
   },
   {
@@ -204,7 +204,9 @@ window.STATIONS = [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
     "added": "2026-12-12",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "cherry-radio-music-24-7",
@@ -213,7 +215,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/umt5gqmg3reuv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "cherry-radio-nhac-tru-tinh",
@@ -222,7 +227,10 @@ window.STATIONS = [
     "streams": [
       "https://a11.asurahosting.com:6750/radio.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "little-saigon-radio",
@@ -231,7 +239,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/kxynzu2qe7duv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "bolsa-radio",
@@ -240,7 +251,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zenolive.com/ueychbrzv9duv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "rva-vietnamese",
@@ -249,7 +263,10 @@ window.STATIONS = [
     "streams": [
       "https://livestream.rvasia.org:8443/Vietnamese.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-ong-thap",
@@ -258,7 +275,10 @@ window.STATIONS = [
     "streams": [
       "https://618b88f69e53b.streamlock.net/THDTR/thdtradio/playlist.m3u8"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      699
+    ]
   },
   {
     "id": "tnt-atlanta-radio",
@@ -267,7 +287,8 @@ window.STATIONS = [
     "streams": [
       "https://cast4.servcast.net/proxy/longpham2/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

@@ -195,7 +195,9 @@ window.STATIONS = [
     "streams": [
       "https://s2.stationplaylist.com:9280/macedonia.aac"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "star-radio-urban-folk-skopje-macedonia",
@@ -273,10 +275,7 @@ window.STATIONS = [
     "streams": [
       "https://live.playfm.mk:8046/live"
     ],
-    "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "added": "2026-11-12"
   },
   {
     "id": "90-1-nbc-fm-narwee-90-1-fm",
@@ -330,7 +329,10 @@ window.STATIONS = [
     "streams": [
       "https://fms.off.net.mk:8000/antenna5.stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      192
+    ]
   },
   {
     "id": "retro-sky-radio-102-5",
@@ -339,7 +341,10 @@ window.STATIONS = [
     "streams": [
       "https://s1.skyradio.com.mk/retro.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      192
+    ]
   },
   {
     "id": "jazz-fm-macedonia",
@@ -348,7 +353,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.jazzfm.mk/listen/jazzfm/live"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      320
+    ]
   },
   {
     "id": "kanal-77",
@@ -358,7 +366,11 @@ window.STATIONS = [
       "https://radiocnd.mms.mk/proxy/offnet/stream",
       "https://radiocnd.mms.mk/proxy/player/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128,
+      128
+    ]
   },
   {
     "id": "stereolab-radio",
@@ -367,7 +379,10 @@ window.STATIONS = [
     "streams": [
       "https://radiostream.neotel.mk/stereolab"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      320
+    ]
   },
   {
     "id": "urban-fm-90-8-skopje",
@@ -376,7 +391,10 @@ window.STATIONS = [
     "streams": [
       "https://securestreams4.autopo.st:1668/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "bum-kumanovo",
@@ -385,7 +403,10 @@ window.STATIONS = [
     "streams": [
       "https://iandonov.radioca.st/;stream/1"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "vink-radio",
@@ -394,7 +415,10 @@ window.STATIONS = [
     "streams": [
       "https://eu10.fastcast4u.com/vinkradio"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radiobar",
@@ -403,7 +427,10 @@ window.STATIONS = [
     "streams": [
       "https://visual.shoutca.st:8122/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      320
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

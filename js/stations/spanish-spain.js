@@ -324,7 +324,8 @@ window.STATIONS = [
     ],
     "br": [
       1155
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "esradio-principal",
@@ -554,9 +555,7 @@ window.STATIONS = [
       "https://20043.live.streamtheworld.com/RADIOLE.mp3"
     ],
     "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "los-40-catalunya",
@@ -589,10 +588,7 @@ window.STATIONS = [
     "streams": [
       "https://punkirratia.net:8443/punk"
     ],
-    "added": "2026-10-23",
-    "br": [
-      192
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "rac105",
@@ -981,9 +977,7 @@ window.STATIONS = [
       "https://25453.live.streamtheworld.com/SER_MAS_MADRID_SC"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "cadena-dial-arahal",
@@ -1603,7 +1597,7 @@ window.STATIONS = [
     "added": "2026-11-07",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1763,4 +1757,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

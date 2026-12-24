@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4240
+      4620
     ]
   },
   {
@@ -229,7 +229,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2269
+      2781
     ]
   },
   {
@@ -439,7 +439,11 @@ window.STATIONS = [
       "https://s39.myradiostream.com/5458/listen.mp3",
       "https://s14.myradiostream.com/30454/listen.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128,
+      160
+    ]
   },
   {
     "id": "media-fm-relax",
@@ -448,7 +452,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast.livetv.az/mediarelax"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "anti-radio",
@@ -458,7 +465,11 @@ window.STATIONS = [
       "https://stream.antiradio.net/radio/8000/mp3",
       "https://stream.antiradio.net/listen/anti_radio/mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128,
+      128
+    ]
   },
   {
     "id": "saglam-radio",
@@ -467,7 +478,10 @@ window.STATIONS = [
     "streams": [
       "https://s24.myradiostream.com/:17446/listen.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      192
+    ]
   },
   {
     "id": "baku-jazz-radio",
@@ -476,7 +490,19 @@ window.STATIONS = [
     "streams": [
       "https://a9.asurahosting.com/listen/bakujazzredio/radio.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "rakevet",
+    "name": "Rakevet",
+    "category": "music",
+    "streams": [
+      "https://s0.radioheart.ru:8000/RH20728"
+    ],
+    "added": "2026-12-24"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

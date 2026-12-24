@@ -40,7 +40,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/spqbxkqxdf9uv"
     ],
     "br": [
-      48
+      96
     ]
   },
   {
@@ -346,8 +346,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/47a45f818dd9203b/47a45f818dd9203b.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-shantiniketan",
@@ -356,8 +355,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/66249dfecaf80241/66249dfecaf80241.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-siliguri",
@@ -366,8 +364,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/165856ba98ca031a/165856ba98ca031a.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-agartala",
@@ -376,8 +373,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8e8696f98500ad60/8e8696f98500ad60.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "fm-ujjayanta-agartala",
@@ -386,8 +382,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/d65912ef9829b8c9/d65912ef9829b8c9.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-belonia",
@@ -396,8 +391,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/00ff79c493fe8353/00ff79c493fe8353.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-kailashahar",
@@ -406,8 +400,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c84f390b94a07703/c84f390b94a07703.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "oye-radio",
@@ -428,7 +421,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/nxfshdayjrdvv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-jkkniu",
@@ -437,7 +433,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/risgdzpf1cxtv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-today-89-6",
@@ -446,7 +445,10 @@ window.STATIONS = [
     "streams": [
       "https://stream-285.surfernetwork.com/8wv4d8g4344tv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "s-radio",
@@ -455,7 +457,10 @@ window.STATIONS = [
     "streams": [
       "https://as1.digitalsynapsebd.com/proxy/zkpnarpg/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-din-raat-93-6-fm",
@@ -473,7 +478,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/gpgkgp9mp18uv.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

@@ -154,9 +154,7 @@ window.STATIONS = [
     "streams": [
       "https://opemsuofm-atunwadigital.streamguys1.com/opemsuofm"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "hello-fm",
@@ -541,7 +539,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      112
+      64
     ]
   },
   {
@@ -652,4 +650,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

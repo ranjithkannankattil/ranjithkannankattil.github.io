@@ -8,7 +8,8 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://agidigbostream.com.ng/radio/8000/radio.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "ajisebi-oyo-radio",
@@ -254,4 +255,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

@@ -351,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2416
+      2417
     ]
   },
   {
@@ -397,7 +397,9 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -479,7 +481,9 @@ window.STATIONS = [
       "https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;"
     ],
     "added": "2026-11-13",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "green-wave-106-5",
@@ -777,7 +781,9 @@ window.STATIONS = [
       "https://radio-org-01-ott.prd.go.th/pre_fm91"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "thespot-fm",
@@ -835,7 +841,9 @@ window.STATIONS = [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8895"
     ],
     "added": "2026-12-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "farclubradio",
@@ -869,7 +877,18 @@ window.STATIONS = [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
     "added": "2026-12-12",
-    "offline": true
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "96-5-fm-thinking-radio",
+    "name": "96.5 FM Thinking Radio",
+    "category": "news",
+    "streams": [
+      "https://play-fm965.mcot.net/fm965/fm965.m3u8"
+    ],
+    "added": "2026-12-24"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

@@ -865,7 +865,8 @@ window.STATIONS = [
     "streams": [
       "https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "offline": true
   },
   {
     "id": "clube-fm-99-1",
@@ -1557,9 +1558,7 @@ window.STATIONS = [
       "https://24253.live.streamtheworld.com/RADIO_ELDORADOAAC/HLS/playlist.m3u8"
     ],
     "added": "2026-11-06",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-roquette-pinto",
@@ -1674,9 +1673,7 @@ window.STATIONS = [
       "https://27393.live.streamtheworld.com:443/ATL_FLO.mp3"
     ],
     "added": "2026-11-08",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "lightness-of-rock",
@@ -1739,4 +1736,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

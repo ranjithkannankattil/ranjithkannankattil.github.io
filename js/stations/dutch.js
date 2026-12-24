@@ -220,7 +220,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      96
+      95
     ]
   },
   {
@@ -276,7 +276,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/willy.mp3"
     ],
     "br": [
-      95,
+      96,
       128
     ]
   },
@@ -535,9 +535,7 @@ window.STATIONS = [
       "https://21223.live.streamtheworld.com/VERONICAAAC.aac"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "slam-housuh-in-de-pauzuh",
@@ -607,7 +605,9 @@ window.STATIONS = [
       "https://stream.qmusic.nl/fouteuur/aac"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "538",
@@ -662,9 +662,7 @@ window.STATIONS = [
       "https://25243.live.streamtheworld.com/KINK_SC"
     ],
     "added": "2026-10-24",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "omroep-zeeland-radio",
@@ -687,7 +685,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -711,7 +709,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -815,9 +813,7 @@ window.STATIONS = [
       "https://22723.live.streamtheworld.com/SRGSTR03AAC_SC"
     ],
     "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "pinguin-classics",
@@ -851,9 +847,7 @@ window.STATIONS = [
       "https://22663.live.streamtheworld.com/KINK_90S_SC"
     ],
     "added": "2026-10-27",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "only-80-s-radio",
@@ -1017,7 +1011,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1103,7 +1097,7 @@ window.STATIONS = [
     "added": "2026-10-31",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1117,7 +1111,7 @@ window.STATIONS = [
     "added": "2026-10-31",
     "br": [
       192,
-      192
+      0
     ]
   },
   {
@@ -1152,9 +1146,7 @@ window.STATIONS = [
       "https://29043.live.streamtheworld.com/KINK_DNA_SC"
     ],
     "added": "2026-11-01",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "pinguin-on-the-rocks",
@@ -1213,10 +1205,7 @@ window.STATIONS = [
       "https://22673.live.streamtheworld.com/SRGSTR15AAC_SC"
     ],
     "added": "2026-11-01",
-    "br": [
-      64,
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-veronica-de-beste-90-s",
@@ -1226,9 +1215,7 @@ window.STATIONS = [
       "https://21633.live.streamtheworld.com/DAB02_AAC.aac"
     ],
     "added": "2026-11-02",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "q-foute-radio",
@@ -1463,7 +1450,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1522,9 +1509,7 @@ window.STATIONS = [
       "https://stream.qmusic.nl/10s/aac"
     ],
     "added": "2026-11-05",
-    "br": [
-      95
-    ]
+    "offline": true
   },
   {
     "id": "br6-radio",
@@ -1571,7 +1556,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1656,9 +1641,7 @@ window.STATIONS = [
       "https://22713.live.streamtheworld.com/TLPSTR21_SC"
     ],
     "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "bnr-business-beats",
@@ -1716,9 +1699,7 @@ window.STATIONS = [
       "https://21633.live.streamtheworld.com/DAB01_AAC.aac"
     ],
     "added": "2026-11-08",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "sinterklaas-radio",
@@ -1793,4 +1774,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

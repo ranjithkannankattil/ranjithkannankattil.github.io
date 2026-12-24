@@ -137,9 +137,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10988/;stream.nsv&type=mp3"
     ],
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "napho-radio-fm-88-25",
@@ -171,7 +169,9 @@ window.STATIONS = [
       "https://stream.hamropatro.com/8112"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-harpal-90-9-mhz",
@@ -264,7 +264,37 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10944/;stream.nsv&type=mp3&volume=70"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "radio-buddha-awaaz",
+    "name": "Radio Buddha Awaaz",
+    "category": "music",
+    "streams": [
+      "https://live.itech.host:9358/stream"
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "id": "radio-resunga",
+    "name": "Radio Resunga",
+    "category": "music",
+    "streams": [
+      "https://live.itech.host:3260/stream"
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "id": "krishnasar-fm",
+    "name": "Krishnasar FM",
+    "category": "music",
+    "streams": [
+      "https://live.itech.host:8434/stream"
+    ],
+    "added": "2026-12-24"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

@@ -131,6 +131,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ic2326.c1261.fastserv.com/rm128"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -140,9 +143,7 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/526993/stream/585379"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-ava-turkiye",
@@ -348,4 +349,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

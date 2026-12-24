@@ -266,7 +266,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zenolive.com/y91n1vtbaw5tv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "bisrat-fm-101-1-addis-ababa",
@@ -275,7 +278,10 @@ window.STATIONS = [
     "streams": [
       "https://bisratfm-atunwadigital.streamguys1.com/bisratfm"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ahadu-radio",
@@ -284,7 +290,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/txxpndf1wwzuv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "arada-fm-95-1",
@@ -293,7 +302,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/6immfxu3d5lvv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "tirita-97-6-fm",
@@ -302,7 +314,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/x751reg18zhvv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ebc-radio-104-7-addis-ababa",
@@ -311,7 +326,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/2xguamap7yzuv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "mirt-internet-radio",
@@ -320,7 +338,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/akmuznguawzuv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

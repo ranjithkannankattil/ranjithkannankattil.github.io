@@ -546,9 +546,7 @@ window.STATIONS = [
       "https://server1.tnt.ba/proxy/tnttuzla?mp=/stream1"
     ],
     "added": "2026-11-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "jajce",
@@ -558,7 +556,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "krajiski-radio-dubica",
@@ -702,8 +702,7 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ],
-    "offline": true
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

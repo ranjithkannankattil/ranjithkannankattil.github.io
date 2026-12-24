@@ -544,9 +544,7 @@ window.STATIONS = [
       "https://streaming.enacast.com/radiolaselva56.mp3"
     ],
     "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-valencianismo",
@@ -1188,10 +1186,7 @@ window.STATIONS = [
     "streams": [
       "https://streamer.radio.co/s39e9c768a/listen"
     ],
-    "added": "2026-12-05",
-    "br": [
-      128
-    ]
+    "added": "2026-12-05"
   },
   {
     "id": "radio-santpedor-90-0fm",
@@ -1758,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -208,9 +208,7 @@ window.STATIONS = [
       "https://27033.live.streamtheworld.com/CBU2FM_CBC_SC"
     ],
     "where": "Canada",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "wnyc-93-9-fm",
@@ -616,14 +614,14 @@ window.STATIONS = [
     "name": "WBBR 1130 \"Bloomberg Radio\" New York, NY",
     "category": "us",
     "streams": [
-      "https://18863.live.streamtheworld.com/WBBRAMAAC_SC",
-      "https://29308.live.streamtheworld.com/WBBRAMAAC_SC"
+      "https://29308.live.streamtheworld.com/WBBRAMAAC_SC",
+      "https://18863.live.streamtheworld.com/WBBRAMAAC_SC"
     ],
     "added": "2026-10-27",
     "where": "US",
     "br": [
       32,
-      32
+      0
     ]
   },
   {
@@ -667,14 +665,14 @@ window.STATIONS = [
     "name": "CBC Radio One - Toronto, ON",
     "category": "canada",
     "streams": [
-      "https://26183.live.streamtheworld.com/CBLAFM_CBC_SC",
-      "https://17813.live.streamtheworld.com/CBLAFM_CBC_SC"
+      "https://17813.live.streamtheworld.com/CBLAFM_CBC_SC",
+      "https://26183.live.streamtheworld.com/CBLAFM_CBC_SC"
     ],
     "added": "2026-10-28",
     "where": "Canada",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -737,7 +735,8 @@ window.STATIONS = [
       "https://agidigbostream.com.ng/radio/8000/radio.mp3"
     ],
     "added": "2026-10-29",
-    "where": "Nigeria"
+    "where": "Nigeria",
+    "offline": true
   },
   {
     "id": "wrko-am-680",
@@ -829,10 +828,7 @@ window.STATIONS = [
       "https://streamer.radio.co/s81d30349a/low"
     ],
     "added": "2026-10-31",
-    "where": "US",
-    "br": [
-      64
-    ]
+    "where": "US"
   },
   {
     "id": "radio-vaticana-english",
@@ -928,9 +924,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "where": "Malaysia",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "talksport",
@@ -1214,7 +1208,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "Qatar",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -1248,14 +1242,14 @@ window.STATIONS = [
     "name": "CBC North - Iqaluit, NU",
     "category": "canada",
     "streams": [
-      "https://27033.live.streamtheworld.com/CFFBAM_CBC_SC",
-      "https://22983.live.streamtheworld.com/CFFBAM_CBC_SC"
+      "https://22983.live.streamtheworld.com/CFFBAM_CBC_SC",
+      "https://27033.live.streamtheworld.com/CFFBAM_CBC_SC"
     ],
     "added": "2026-11-05",
     "where": "Canada",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1635,12 +1629,14 @@ window.STATIONS = [
     "name": "CBC Radio One - Prince George, BC",
     "category": "canada",
     "streams": [
+      "https://26373.live.streamtheworld.com/CBYGFM_CBC_SC",
       "https://27033.live.streamtheworld.com/CBYGFM_CBC_SC"
     ],
     "added": "2026-11-10",
     "where": "Canada",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1726,12 +1722,14 @@ window.STATIONS = [
     "name": "CJAD 800",
     "category": "canada",
     "streams": [
+      "https://29308.live.streamtheworld.com/CJADAM_SC",
       "https://26113.live.streamtheworld.com/CJADAM_SC"
     ],
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      48
+      48,
+      0
     ]
   },
   {
@@ -1744,7 +1742,7 @@ window.STATIONS = [
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1796,7 +1794,10 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "where": "The Philippines",
-    "offline": true
+    "br": [
+      96,
+      96
+    ]
   },
   {
     "id": "info-radio-ghana",
@@ -1902,4 +1903,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

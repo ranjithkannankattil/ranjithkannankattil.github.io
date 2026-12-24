@@ -552,7 +552,10 @@ window.STATIONS = [
     "streams": [
       "https://a7.asurahosting.com/listen/radio_fox_velenje/radio.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

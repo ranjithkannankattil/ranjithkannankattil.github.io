@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      67
+      66
     ]
   },
   {
@@ -452,9 +452,7 @@ window.STATIONS = [
       "https://27403.live.streamtheworld.com/BLURADIO_SC"
     ],
     "added": "2026-10-22",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "caracol-radio-colombia",
@@ -464,9 +462,7 @@ window.STATIONS = [
       "https://24253.live.streamtheworld.com/CARACOL_RADIOAAC_SC"
     ],
     "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "jesus-is-lord-radio",
@@ -810,9 +806,7 @@ window.STATIONS = [
       "https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?"
     ],
     "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-la-romantica",
@@ -997,13 +991,13 @@ window.STATIONS = [
     "name": "Rock and Pop",
     "category": "music",
     "streams": [
-      "https://27323.live.streamtheworld.com/ROCK_AND_POPAAC_SC",
-      "https://26453.live.streamtheworld.com/ROCK_AND_POPAAC_SC"
+      "https://26453.live.streamtheworld.com/ROCK_AND_POPAAC_SC",
+      "https://27323.live.streamtheworld.com/ROCK_AND_POPAAC_SC"
     ],
     "added": "2026-10-29",
     "br": [
       56,
-      56
+      0
     ]
   },
   {
@@ -1301,7 +1295,9 @@ window.STATIONS = [
       "https://lakalle.egostreaming.pe/radio/a7b9c3e4567f8d0123456789/"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rumba-98-1-fm",
@@ -1767,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

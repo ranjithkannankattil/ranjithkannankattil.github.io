@@ -345,7 +345,10 @@ window.STATIONS = [
     "streams": [
       "https://cp11.serverse.com/proxy/nethfm/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "tikiri-radio",
@@ -354,7 +357,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-station.widhura.lk/listen/tikiri-radio/radio.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "dreamzlanka-fm",
@@ -363,7 +369,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-station.hadawatha.lk/listen/dreamzlanka-fm/radio.mp3"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

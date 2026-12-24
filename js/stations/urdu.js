@@ -54,7 +54,7 @@ window.STATIONS = [
       "https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12"
     ],
     "br": [
-      256
+      96
     ]
   },
   {
@@ -251,10 +251,7 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "all4masti",
@@ -360,7 +357,9 @@ window.STATIONS = [
       "https://isb.power99.live/stream"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-urdu",
@@ -502,7 +501,9 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "dostii4ever-fm",
@@ -549,7 +550,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      256
+      96
     ]
   },
   {
@@ -592,8 +593,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "lyca-radio-midlands",
@@ -698,7 +698,10 @@ window.STATIONS = [
     "streams": [
       "https://whmsonic.radio.gov.pk:7008/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";

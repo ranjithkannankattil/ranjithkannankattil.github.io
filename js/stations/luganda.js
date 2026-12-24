@@ -398,7 +398,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/ahtmyttw5mftv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "bukedde-fm",
@@ -407,7 +410,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.hydeinnovations.com:2020/stream/bukeddefm/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "crooze-fm-91-2",
@@ -416,7 +422,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/vyxwdk08apxtv"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "capital-fm-91-3-kampala",
@@ -425,7 +434,10 @@ window.STATIONS = [
     "streams": [
       "https://capitalfm.cloudrad.io/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "xfm-94-8-kampala",
@@ -434,7 +446,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.hydeinnovations.com:2020/stream/xfm/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "sanyu-fm-88-2",
@@ -443,7 +458,10 @@ window.STATIONS = [
     "streams": [
       "https://s44.myradiostream.com:8138/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      48
+    ]
   },
   {
     "id": "nrg-radio-uganda",
@@ -452,7 +470,10 @@ window.STATIONS = [
     "streams": [
       "https://dc4.serverse.com/proxy/nrgugstream/stream"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-23T20:18Z";
+window.STATIONS_CHECKED = "2026-12-24T07:24Z";
