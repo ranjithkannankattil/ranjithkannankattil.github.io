@@ -199,7 +199,7 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   (walnut grain, brushed aluminium, spun-metal knobs, back-lit meters under glass; Skin.material), station icons A+B
   (Settings -> Station icons: Original colours / Theme colour, logos fill their tiles), "????" dropped from titles (Titles.unmangle),
   everyone's hours fixed, and the visualiser's sound analysis only while the app is in front (WatchViz; Samsung battery warning).
-- **2.12.1** (sent to Google 23 Dec 2026, code 2042, production + both test tracks, replacing 2.12.0 in review if not yet approved):
+- **2.12.1** (sent to Google 23 Dec 2026, code 2042, production + both test tracks; live on Google Play 24 Dec 2026):
   only the app itself may send the alarm / resume / close commands (`onConnect` checks the package), typed dots stay in Your own
   stations' link box (`OwnStations.typed`; only pastes are cleaned), and the Mine / All / language pills on Home ripple inside the pill.
 - **Android TV** (on `radio-native-dev`, not released yet): `TvActivity.kt` (rows of stations for the remote, big player, always dark),
