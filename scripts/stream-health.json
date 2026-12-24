@@ -286,7 +286,6 @@
     "luganda:foundation-of-truth-radio": 129,
     "macedonian:radio-logos-mk": 1,
     "malay:myfriends-station": 87,
-    "malayalam:airdevikulam": 1,
     "malayalam:greenradio": 129,
     "malayalam:keralafm": 129,
     "malayalam:mazhavilfm": 129,
@@ -3207,11 +3206,6 @@
     "since": "2026-12-23"
   },
   "https://radio.wavespb.com/live/e82b2584f0277bda/e82b2584f0277bda.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-23"
-  },
-  "https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-23"
