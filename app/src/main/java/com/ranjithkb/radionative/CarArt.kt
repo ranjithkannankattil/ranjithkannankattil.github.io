@@ -53,9 +53,13 @@ object CarArt {
     /** The station's logo link if the list is already loaded (never waits for the network; safe anywhere). */
     fun cachedLogoUrl(key: String): String? = logos?.get(key)
 
+    private val listLock = Any()
     fun logoUrl(ctx: Context, key: String): String? {
         val now = System.currentTimeMillis()
-        if (logos == null || now - loadedAt > 86_400_000L) {
+        if (logos == null || now - loadedAt > 86_400_000L) synchronized(listLock) {
+            // the first rows on screen all ask at once: only one of them reads and parses the 300 KB list (the stutter on
+            // the first scroll, his report 25 Dec 2026); the others wait for it and then use it
+            if (logos != null && System.currentTimeMillis() - loadedAt <= 86_400_000L) return logos?.get(key)
             val f = File(ctx.cacheDir, "station-logos.json")
             val text = try {
                 if (f.exists() && now - f.lastModified() < 86_400_000L) f.readText()
@@ -64,7 +68,7 @@ object CarArt {
             } catch (e: Exception) { if (f.exists()) f.readText() else null }
             logos = text?.let { t -> runCatching { JSONObject(t).optJSONObject("logos")?.let { o -> o.keys().asSequence().associateWith { o.getString(it) } } }.getOrNull() }
                 ?: emptyMap()
-            loadedAt = now
+            loadedAt = System.currentTimeMillis()
         }
         return logos?.get(key)
     }

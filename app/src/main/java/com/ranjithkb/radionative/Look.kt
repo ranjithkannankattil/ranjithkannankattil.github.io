@@ -266,7 +266,10 @@ object NowControl { var toggle: () -> Unit = {} }
 
 /** Station logos for the rows: the list from the website, pictures kept in memory and on the phone. */
 object RowLogos {
-    private val mem = android.util.LruCache<String, androidx.compose.ui.graphics.ImageBitmap>(160)
+    // by size, not count (about 24 MB): a whole language list of tile-sized logos stays in memory while you scroll
+    private val mem = object : android.util.LruCache<String, androidx.compose.ui.graphics.ImageBitmap>(24 * 1024) {
+        override fun sizeOf(key: String, value: androidx.compose.ui.graphics.ImageBitmap) = maxOf(1, value.width * value.height * 4 / 1024)
+    }
     /** Each logo's edge colour, so a logo that doesn't cover its whole picture still fills the tile edge to edge. */
     private val edge = android.util.LruCache<String, Int>(400)
     fun edgeColour(key: String): Int? = edge.get(key)
@@ -281,12 +284,18 @@ object RowLogos {
             val url = CarArt.logoUrl(ctx, key) ?: run { none += key; return@withContext null }
             val f = java.io.File(java.io.File(ctx.cacheDir, "row-logos").apply { mkdirs() }, key.replace(Regex("[^a-zA-Z0-9._-]"), "_") + ".png")
             val bmp = try {
-                if (!f.exists()) java.net.URL(url).openStream().use { inp -> f.outputStream().use { inp.copyTo(it) } }
+                // downloaded to a side file first: a half-finished download never becomes a broken logo
+                if (!f.exists()) { val tmp = java.io.File(f.path + ".part")
+                    java.net.URL(url).openStream().use { inp -> tmp.outputStream().use { inp.copyTo(it) } }; tmp.renameTo(f) }
                 android.graphics.BitmapFactory.decodeFile(f.path, android.graphics.BitmapFactory.Options().apply { inSampleSize = 2 })
             } catch (e: Exception) { null }
             bmp?.let { b -> edge.put(key, edgeOf(b)) }
-            bmp?.asImageBitmap()?.also { mem.put(key, it) } ?: run { none += key; null }
+            // made ready for the screen here, off the main thread, so a row coming into view doesn't wait for it
+            bmp?.asImageBitmap()?.also { it.prepareToDraw(); mem.put(key, it) } ?: run { none += key; null }
         }
+
+    /** Fetch the logos of the rows just below the screen while you scroll, so they are there when they arrive. */
+    suspend fun prefetch(ctx: android.content.Context, keys: List<String>) { for (k in keys) if (mem.get(k) == null && k !in none) load(ctx, k) }
 }
 
 /** The colour around a logo: the most common of its four corners (transparent corners count as white). Pure-ish. */
@@ -367,7 +376,7 @@ fun StationRow(s: Station, sub: String, fav: Boolean, current: Boolean, playing:
     val scale by androidx.compose.animation.core.animateFloatAsState(if (pressed) 0.985f else 1f, label = "press")
     val bg by androidx.compose.animation.animateColorAsState(if (current) AccentSoft else CardBg, label = "cardBg")
     Box(Modifier.padding(start = 16.dp, end = 16.dp, bottom = gap.dp)) {
-        Row(Modifier.fillMaxWidth().scale(scale).heightIn(min = minH.dp)
+        Row(Modifier.fillMaxWidth().graphicsLayer { scaleX = scale; scaleY = scale }.heightIn(min = minH.dp)
             .then(if (current) Modifier.border(1.5.dp, Accent, shape) else Modifier.shadow(2.dp, shape, ambientColor = Accent.copy(alpha = 0.18f), spotColor = Accent.copy(alpha = 0.12f)))
             .clip(shape).background(bg)
             .clickable(src, androidx.compose.material3.ripple(), onClickLabel = "Play ${s.name}", onClick = onPlay)

@@ -70,6 +70,7 @@ import com.google.common.util.concurrent.MoreExecutors
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.withContext
 import java.net.URL
 
@@ -490,6 +491,11 @@ fun App(c: MediaController?) {
                     val saving = remember(DataSaver.mode) { DataSaver.refresh(ctx) }
                     val curSort = if (colId == PICKS) picksSort else sort
                     val top3 = remember(shown, curSort, stats) { if (curSort == "heard") Stats.top3(shown, stats) else emptySet() }
+                    // logos for the next rows are fetched while you scroll (not with Data saver on: no extra data)
+                    LaunchedEffect(shown, saving) {
+                        if (!saving) androidx.compose.runtime.snapshotFlow { stState.firstVisibleItemIndex }.collectLatest { i ->
+                            RowLogos.prefetch(ctx, shown.drop(i).take(24).map { it.key }) }
+                    }
                     Box(Modifier.fillMaxSize()) {
                         LazyColumn(state = stState, contentPadding = PaddingValues(bottom = 16.dp)) {
                             items(shown, key = { it.key }) { s ->
