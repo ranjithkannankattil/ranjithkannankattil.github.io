@@ -46,8 +46,36 @@ def test_china_has_dates_without_platforms():
     assert r == {"CN": {"cinema": "2026-12-19"}}
 
 
+def test_money_from_wikipedia():
+    ok = {"{{estimation}} {{INR}}50 crore<ref name=a>x</ref>": "est. ₹50 crore", "{{INRConvert|32.5|c}}": "₹32.5 crore",
+          "$150–170 million<ref>a|b</ref>": "$150–170 million", "{{est.}} [[Indian rupee|₹]]8 crore": "est. ₹8 crore",
+          "₹12 crore<br>(India only)": "₹12 crore", "{{INR|7}} crore": "₹7 crore"}
+    for raw, want in ok.items():
+        assert b.plain_money(raw) == want
+    for raw in ("", "<!-- do not add without a source -->", "{{unknown|5}} crore", "TBA"):
+        assert b.plain_money(raw) is None
+
+
+def test_infobox_takes_only_its_own_field():
+    t = "{{Infobox film\n| budget         = \n| gross          = {{INR}}20 crore\n| caption = x\n}}\nIt cost ₹3 crore"
+    assert b.infobox(t, "gross") == "₹20 crore" and b.infobox(t, "budget") is None
+
+
+def test_ratings_survive_the_daily_limit():
+    m = {"ratings": {"imdb": None, "rt": None, "mc": None}, "ratingsNote": "Request limit reached!", "overview": "A story."}
+    x = b.details(m, {"imdb": {"v": 7.1, "n": 900}, "gross": "₹5 crore"}, T)
+    assert x["imdb"]["v"] == 7.1 and x["gross"] == "₹5 crore" and x["plot"] == "A story."
+
+
+def test_due():
+    assert b.due({"d": T}, T)
+    assert not b.due({"d": T, "x": {"at": "2026-12-24"}}, T) and b.due({"d": T, "x": {"at": "2026-12-23"}}, T)
+    assert not b.due({"d": "2026-06-01", "x": {"at": "2026-12-20"}}, T)
+
+
 def run(monkeypatch, tmp_path, answer):
     monkeypatch.setattr(b, "get", answer)
+    monkeypatch.setattr(b, "add_wikipedia", lambda films: 0)
     monkeypatch.setattr(b.time, "sleep", lambda s: None)
     monkeypatch.setattr(sys, "argv", ["x", "--out", str(tmp_path / "out"), "--prev", str(tmp_path / "out")])
     b.main()
@@ -62,10 +90,13 @@ def test_two_runs_end_to_end(monkeypatch, tmp_path):
             base = 100 if "ml" in path else 200
             return {"ids": list(range(base, base + 12))}
         i = int(path.split("/")[-1])
+        if path.startswith("/movie"):
+            return {"directors": [{"name": "Dir"}], "overview": "Story."}
         if i == 105:
             raise b.Gone(path)
         return film(where, id=i, l="ml" if i < 200 else "en", d="1994-09-23" if i == 205 else b.dt.date.today().isoformat())
     d = run(monkeypatch, tmp_path, answer)
+    assert d["films"][0]["x"]["dir"] == ["Dir"]
     assert len(d["films"]) == 22 and d["films"][0]["r"] == {}
     where["IN"] = {"stream": ["ManoramaMAX"]}
     d = run(monkeypatch, tmp_path, answer)

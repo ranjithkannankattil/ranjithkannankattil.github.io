@@ -318,7 +318,9 @@ His ask of 25 Dec 2026: Malayalam and English films out in cinemas and on OTT, w
 and China, updated daily. `build-releases.yml` runs `scripts/build_releases.py` twice a day (no Claude, no Gemini): it reads
 `/releases` and `/release/{id}` on the movies-api Worker and publishes to the `releases-data` branch. `seen.json` there keeps the
 first day each film was seen on a platform (OTT dates marked *): never delete that branch, those dates can't be rebuilt. JustWatch doesn't cover
-China, so China shows dates and a Douban search link, no platforms. Changes to `worker/movies-api.js` must be pasted into Cloudflare by hand.
+China, so China shows dates and a Douban search link, no platforms. Film details (`x` in the list: director, cast, story, ratings) are
+read from `/movie/{id}` every 2 days for new films and weekly for older ones, to stay inside OMDb's 1,000 a day; budget and gross
+come from the Wikipedia infobox, matched by IMDb id. Changes to `worker/movies-api.js` must be pasted into Cloudflare by hand.
 
 ## Adding a Workbench tool
 See "Adding a productivity tool" in README.md (registry in `js/tools.js`, page in `productivity/`,
