@@ -737,9 +737,11 @@ def details(f, cache, today):
         time.sleep(0.4)
     mm = c.get("mm") or {}
     title = mm.get("orig") or f.get("orig") or f["t"]
-    if "tmdb" not in c:
+    # not found: look again once a day, as films get added and cinema_overrides.json gets corrected
+    if not c.get("tmdb") and c.get("tried") != today + (f.get("_ovtitle") or ""):
         try:
             c["tmdb"] = tmdb_match(f, mm)
+            c["tried"] = today + (f.get("_ovtitle") or "")
         except Exception:  # noqa: BLE001
             pass  # try again next run
     if c.get("tmdb"):
