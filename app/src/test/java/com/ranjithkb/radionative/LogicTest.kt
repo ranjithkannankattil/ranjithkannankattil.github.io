@@ -969,4 +969,15 @@ class LogicTest {
         assertEquals("", Titles.unmangle("???? ?????"))
         assertEquals("Who? - Me?", Titles.unmangle("Who? - Me?"))
     }
+
+    @Test fun switched_off_stations_are_left_out_of_the_lists() {
+        val a = org.json.JSONArray("""[
+            {"id":"ok","name":"Plays","streams":["https://a.example/x"]},
+            {"id":"quiet","name":"Not working today","streams":["https://b.example/x"],"offline":true},
+            {"id":"dead","name":"Dead for weeks","streams":["https://c.example/x"],"offline":true,"hidden":true},
+            {"id":"empty","name":"No link","streams":[]}]""")
+        val l = Repo.listed(a, "malayalam")
+        assertEquals(listOf("ok", "quiet"), l.map { it.id })
+        assertTrue(l.first { it.id == "quiet" }.offline)
+    }
 }

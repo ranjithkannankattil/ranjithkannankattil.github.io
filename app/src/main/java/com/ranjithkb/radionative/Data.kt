@@ -150,9 +150,15 @@ object Repo {
     suspend fun stations(ctx: Context, col: String, fresh: Boolean = false): List<Station> {
         if (col == MINE) return OwnStations.list(ctx)
         val js = cached(ctx, "st-$col.js", "$SITE/js/stations/$col.js?d=${System.currentTimeMillis() / 3600_000}", fresh) ?: return emptyList()
-        val a = arrayIn(js, "STATIONS")
-        return List(a.length()) { Station.fromJson(a.getJSONObject(it), col) }.filter { it.streams.isNotEmpty() }
+        return listed(arrayIn(js, "STATIONS"), col)
     }
+
+    /** Pure: the stations a list shows. A station the stream checks have switched off for good ("hidden": silent for
+     *  weeks) is left out, as on the website; it comes back by itself once it plays again. Favourites keep their own
+     *  copy, so a favourite that goes quiet stays in Favourites. (Njan Malayali Bhakthi, his report 25 Dec 2026.) */
+    fun listed(a: JSONArray, col: String): List<Station> =
+        (0 until a.length()).map { a.getJSONObject(it) }.filter { !it.optBoolean("hidden") }
+            .map { Station.fromJson(it, col) }.filter { it.streams.isNotEmpty() }
 
     /** Every station from every language, in language order (loaded in parallel, cached like the rest). */
     suspend fun allStations(ctx: Context, cols: List<Collection>): List<Station> = kotlinx.coroutines.coroutineScope {
