@@ -15,6 +15,8 @@
 //   /person/{id}?role=cast|crew|director|writer|composer|dop   a person and their films
 //   /home?region=IT                   rows for the opening page
 //   /match?imdb=tt0816692 | ?title=Interstellar&year=2014      one film id, for CSV imports
+//   /releases?lang=ml                 ids of new and coming films (used by scripts/build_releases.py)
+//   /release/{id}                     cinema + OTT dates and platforms for India, UK, Italy, China
 //   /lite/{id}                        the small film summary saved with each logged watch
 //   /img/{size}/{file}                TMDB poster/photo, proxied so visitors' IPs stay here
 
@@ -569,6 +571,53 @@ export async function match({ imdb, title, year: yr }) {
   return { id: top.m.id, t: top.m.title, y: year(top.m.release_date), how: "title", s: Math.round(top.s * 100) / 100 };
 }
 
+// ---------------------------------------------------------------- new releases (cinema + OTT)
+// Read once or twice a day by scripts/build_releases.py, never by visitors. No OMDb calls here.
+// JustWatch (TMDB's streaming source) does not cover China, so China has dates but no platforms.
+const NEW_IN = ["IN", "GB", "IT", "CN"];
+const plusDays = (n) => new Date(Date.now() + n * DAY * 1000).toISOString().slice(0, 10);
+
+export async function newReleases(lang) {
+  const ask = async (params, pages) => (await Promise.all(Array.from({ length: pages }, (_, i) =>
+    tmdb("/discover/movie", { include_adult: false, with_original_language: lang, ...params, page: i + 1 }, 6 * 3600)))).flatMap((r) => r?.results || []);
+  let list;
+  if (lang === "ml") {
+    // few enough to take them all; many have hardly any votes, so no popularity floor
+    list = await ask({ "primary_release_date.gte": plusDays(-240), "primary_release_date.lte": plusDays(90), sort_by: "primary_release_date.desc" }, 12);
+  } else {
+    // English films: the best-known ones per country, by cinema date and by digital date
+    const parts = await Promise.all(NEW_IN.flatMap((region) => [
+      ask({ region, with_release_type: "2|3", "release_date.gte": plusDays(-120), "release_date.lte": plusDays(60), sort_by: "popularity.desc" }, 2),
+      ask({ region, with_release_type: "4", "release_date.gte": plusDays(-60), "release_date.lte": plusDays(60), sort_by: "popularity.desc" }, 2),
+    ]));
+    // old films back in cinemas for an anniversary are not new releases
+    list = parts.flat().filter((m) => m.release_date && m.release_date >= plusDays(-400));
+  }
+  return { lang, ids: [...new Set(list.map((m) => m.id))] };
+}
+
+export async function releaseFacts(id) {
+  const m = await tmdb(`/movie/${id}`, { append_to_response: "release_dates,watch/providers" }, 3 * 3600);
+  if (!m) return null;
+  const where = {};
+  for (const c of NEW_IN) {
+    const dates = ((m.release_dates?.results || []).find((x) => x.iso_3166_1 === c) || {}).release_dates || [];
+    const first = (...types) => dates.filter((x) => types.includes(x.type) && x.release_date).sort((a, b) => a.release_date.localeCompare(b.release_date))[0];
+    const cin = first(2, 3), dig = first(4), p = m["watch/providers"]?.results?.[c];
+    const names = (...lists) => [...new Set(lists.flatMap((l) => l || []).map((x) => x.provider_name))];
+    const o = {};
+    if (cin) o.cinema = cin.release_date.slice(0, 10);
+    if (dig) { o.digital = dig.release_date.slice(0, 10); if ((dig.note || "").trim()) o.note = dig.note.trim(); }
+    if (p) { o.stream = names(p.flatrate, p.free, p.ads); o.rent = names(p.rent, p.buy); o.link = p.link; }
+    if (Object.keys(o).length) where[c] = o;
+  }
+  return {
+    id: m.id, t: m.title, ot: m.original_title !== m.title ? m.original_title : undefined, l: m.original_language,
+    d: m.release_date || null, p: m.poster_path || null, g: (m.genres || []).slice(0, 2).map((g) => g.name),
+    v: m.vote_count >= 5 ? Math.round(m.vote_average * 10) / 10 : undefined, where,
+  };
+}
+
 // ---------------------------------------------------------------- entry point
 
 const SIZES = new Set(["w92", "w154", "w185", "w342", "w500", "w780", "w1280", "h632", "original"]);
@@ -600,6 +649,8 @@ export default {
 
       if (parts[0] === "search") return json(await search(qp("q") || "", { correct: qp("exact") !== "1" }), cors, 3600);
       if (parts[0] === "movie" && id) { const d = await movie(id); return d ? json(d, cors, 3600) : json({ error: "not found" }, cors, 0, 404); }
+      if (parts[0] === "releases" && ["ml", "en"].includes(qp("lang"))) return json(await newReleases(qp("lang")), cors, 3600);
+      if (parts[0] === "release" && id) { const d = await releaseFacts(id); return d ? json(d, cors, 3600) : json({ error: "not found" }, cors, 0, 404); }
       if (parts[0] === "lite" && id) { const d = await lite(id, qp("r") === "1"); return d ? json(d, cors, 3600) : json({ error: "not found" }, cors, 0, 404); }
       if (parts[0] === "row" && id && parts[2]) { const d = await row(id, parts[2], { lang: qp("lang"), page: qp("page") }); return d ? json(d, cors, 3600) : json({ error: "unknown row" }, cors, 0, 404); }
       if (parts[0] === "person" && id) { const d = await person(id, qp("role")); return d ? json(d, cors, 3600) : json({ error: "not found" }, cors, 0, 404); }

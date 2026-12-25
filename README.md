@@ -12,6 +12,7 @@ radio.html              Live Malayalam radio
 movies.html             Movies: fuzzy film search, all ratings, similar-film rows, people pages; plus the
                         owner-only diary, watchlist and dashboard (js/movies.js, js/movies-log.js,
                         js/movies-dash.js, css/movies.css; settings in js/movies-config.js).
+                        New releases (#/new, js/movies-new.js): list built daily by scripts/build_releases.py.
                         Data from the movies-api Worker (worker/movies-api.js — setup in worker/README.md);
                         the private log is in Firestore under movielog/{owner uid}/ (rules in firestore.rules)
 productivity/           Productivity tools hub (index.html) + one page per tool

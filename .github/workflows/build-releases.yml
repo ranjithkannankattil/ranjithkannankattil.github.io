@@ -1,0 +1,58 @@
+name: Build new film releases
+
+on:
+  schedule:
+    # twice a day, because GitHub sometimes drops a scheduled run
+    - cron: "37 3,14 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - scripts/build_releases.py
+      - .github/workflows/build-releases.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: releases
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Is there a list from last time?
+        id: last
+        run: |
+          # a network error here must stop the run: starting afresh would lose the first-seen dates
+          if git ls-remote --exit-code --heads origin releases-data; then echo "yes=1" >> "$GITHUB_OUTPUT"
+          elif [ $? -eq 2 ]; then echo "First run"; else exit 1; fi
+
+      - name: Last published list
+        if: steps.last.outputs.yes
+        uses: actions/checkout@v4
+        with:
+          ref: releases-data
+          path: prev
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build
+        run: python3 -u scripts/build_releases.py --out out --prev prev
+
+      - name: Publish to the releases-data branch (single commit, history not kept)
+        run: |
+          cat out/report.txt >> "$GITHUB_STEP_SUMMARY"
+          cd out
+          git init -q -b releases-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "New releases $(date -u '+%F %H:%M') UTC"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" releases-data

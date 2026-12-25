@@ -313,6 +313,13 @@ for WhatsApp/Facebook posters up to club and art-fest posters and banners. Elega
   can be changed (`it.vc`); PNG/JPG are not vectors, so only SVG gets colour controls. Also free position sliders, Stretch fit,
   flip upside-down, "Stretch freely" corners (`it.free`).
 
+## New releases (movies.html#/new, js/movies-new.js)
+His ask of 25 Dec 2026: Malayalam and English films out in cinemas and on OTT, with dates and platforms for India, the UK, Italy
+and China, updated daily. `build-releases.yml` runs `scripts/build_releases.py` twice a day (no Claude, no Gemini): it reads
+`/releases` and `/release/{id}` on the movies-api Worker and publishes to the `releases-data` branch. `seen.json` there keeps the
+first day each film was seen on a platform (OTT dates marked *): never delete that branch, those dates can't be rebuilt. JustWatch doesn't cover
+China, so China shows dates and a Douban search link, no platforms. Changes to `worker/movies-api.js` must be pasted into Cloudflare by hand.
+
 ## Adding a Workbench tool
 See "Adding a productivity tool" in README.md (registry in `js/tools.js`, page in `productivity/`,
 `js/tool-<id>.js` + `css/tool-<id>.css`, nav entry, link-preview card, sitemap).

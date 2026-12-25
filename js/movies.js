@@ -6,6 +6,7 @@
    Views (in the address after #):
      /                 home rows          /s/<words>[?exact]   search results
      /m/<id>           a film             /p/<id>[/<role>]     a person
+     /new[?l=&t=&c=]   new releases (js/movies-new.js)
      /diary  /watchlist  /dash[?filters]  owner only
    ============================================================ */
 (function () {
@@ -428,11 +429,13 @@
     var parts = path.split('/');
     current.view = parts[0] || 'home';
     $$('#mine a').forEach(function (a) { a.toggleAttribute('aria-current', a.getAttribute('data-v') === parts[0]); });
+    $('#newLink').toggleAttribute('aria-current', parts[0] === 'new');
     closeSugg();
     if (parts[0] !== 's') $('#q').value = '';
     if (parts[0] === 'm' && /^\d+$/.test(parts[1])) viewFilm(parts[1]);
     else if (parts[0] === 'p' && /^\d+$/.test(parts[1])) viewPerson(parts[1], ROLES[parts[2]] ? parts[2] : '');
     else if (parts[0] === 's' && parts[1]) viewSearch(parts.slice(1).join('/'), /(^|&)exact/.test(qs));
+    else if (parts[0] === 'new') { setTitle('New releases'); view.innerHTML = ''; window.MoviesNew.render(view, qs); }
     else if (parts[0] === 'newsletter') viewNewsletter(qs);
     else if (parts[0] === 'diary' || parts[0] === 'watchlist' || parts[0] === 'dash') viewPrivate(parts[0], qs);
     else { current.view = 'home'; $('#q').value = ''; viewHome(); }
