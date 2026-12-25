@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
-      APP_VERSION: "2.12.1"
+      APP_VERSION: "2.12.2"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -49,6 +49,7 @@ jobs:
             echo "Version ${APP_VERSION} · released $(TZ=Europe/Rome date '+%-d %b %Y, %H:%M %Z')"
             echo
             echo "What's new:"
+            echo "- Smoother scrolling through long station lists"
             echo "- Type your own station's link: dots no longer disappear"
             echo "- Tidier Mine and All buttons on Home"
             echo "- Safer: other apps on your phone can no longer ring alarms or close Radio Velvet"
