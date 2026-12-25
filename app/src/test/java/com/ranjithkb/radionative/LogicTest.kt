@@ -980,4 +980,13 @@ class LogicTest {
         assertEquals(listOf("ok", "quiet"), l.map { it.id })
         assertTrue(l.first { it.id == "quiet" }.offline)
     }
+
+    @Test fun note_pictures_come_only_from_his_media_address() {
+        fun u(x: String) = NotePicture.url(org.json.JSONObject().put("image", x))
+        assertEquals("https://media.ranjithkb.com/radio/notes/xmas.png", u("https://media.ranjithkb.com/radio/notes/xmas.png"))
+        assertEquals(null, u("http://media.ranjithkb.com/radio/notes/xmas.png"))
+        assertEquals(null, u("https://example.com/x.png"))
+        assertEquals(null, u("https://media.ranjithkb.com.evil.example/x.png"))
+        assertEquals(null, NotePicture.url(org.json.JSONObject()))
+    }
 }

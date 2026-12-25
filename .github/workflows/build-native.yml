@@ -51,6 +51,7 @@ jobs:
             echo "What's new:"
             echo "- Smoother scrolling through long station lists"
             echo "- Stations that stopped working weeks ago no longer clutter the lists"
+            echo "- Notes from Radio Velvet can now show pictures and posters you can share"
             echo "- Type your own station's link: dots no longer disappear"
             echo "- Tidier Mine and All buttons on Home"
             echo "- Safer: other apps on your phone can no longer ring alarms or close Radio Velvet"

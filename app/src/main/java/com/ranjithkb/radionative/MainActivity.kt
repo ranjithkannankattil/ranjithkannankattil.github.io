@@ -1294,12 +1294,17 @@ fun ListeningSection() {
  * may show, once per app start), optional "until" (yyyy-mm-dd) and "sayTimes" (adds "shown N times").
  * A link "whatsapp:<message>" opens a WhatsApp chat with the owner; the number comes from a private
  * build secret, never from the code or the website. One note shows per app start, the first one due.
+ * Pictures (his ask, 25 Dec 2026): "image" = a picture on media.ranjithkb.com (a poster, any size; shown whole above the
+ * text), "imageAlt" = what it shows, for screen readers; "share": true adds "Share picture" (with "shareText" as the
+ * caption). A note may be a picture only (no text). If the picture can't be fetched in 15 s the note shows without it,
+ * or waits for the next start when it has no text.
  */
 @Composable
 fun AppNote() {
     val ctx = LocalContext.current
     val prefs = remember { ctx.getSharedPreferences("notes", Context.MODE_PRIVATE) }
     var note by remember { mutableStateOf<org.json.JSONObject?>(null) }
+    var pic by remember { mutableStateOf<Pair<java.io.File, androidx.compose.ui.graphics.ImageBitmap>?>(null) }
     var n by remember { mutableStateOf(0) }
     LaunchedEffect(Unit) {
         if (Session.noteShown) return@LaunchedEffect
@@ -1313,6 +1318,9 @@ fun AppNote() {
             val until = o.optString("until"); if (until.isNotBlank() && today > until) continue
             val times = o.optInt("times", 1); val seen = prefs.getInt(id, 0); if (seen >= times) continue
             if (o.optString("link").startsWith("whatsapp:") && BuildConfig.WA_NUMBER.isBlank()) continue
+            val img = NotePicture.url(o)
+            if (img != null) pic = NotePicture.fetch(ctx, id, img)
+            if (img != null && pic == null && o.optString("text").isBlank()) continue   // a picture-only note waits for its picture
             n = seen + 1; prefs.edit().putInt(id, n).apply(); Session.noteShown = true; note = o; break
         }
     }
@@ -1320,8 +1328,16 @@ fun AppNote() {
     val close = { note = null }
     val times = o.optInt("times", 1)
     AlertDialog(onDismissRequest = close,
-        title = { Text(o.optString("title")) },
-        text = { Column {
+        title = { if (o.optString("title").isNotBlank()) Text(o.optString("title")) },
+        text = { Column(Modifier.verticalScroll(rememberScrollState())) {
+            pic?.let { (file, bmp) ->
+                androidx.compose.foundation.Image(bmp, o.optString("imageAlt").ifBlank { o.optString("title") },
+                    Modifier.fillMaxWidth().heightIn(max = 460.dp).clip(RoundedCornerShape(12.dp)),
+                    contentScale = androidx.compose.ui.layout.ContentScale.Fit)
+                if (o.optBoolean("share")) TextButton({ NotePicture.share(ctx, file, o.optString("shareText")) },
+                    Modifier.heightIn(min = 44.dp)) { Text(t("Share picture")) }
+                Spacer(Modifier.height(10.dp))
+            }
             o.optString("text").split("\n\n").filter { it.isNotBlank() }.forEachIndexed { i, para ->
                 Text(para, if (i > 0) Modifier.padding(top = 10.dp) else Modifier) }
             if (o.optBoolean("sayTimes")) Text("This note is shown only $times times (this is $n of $times).",
@@ -1340,6 +1356,39 @@ fun AppNote() {
         },
         dismissButton = { if (o.optString("link").isNotBlank() && o.optString("button").isNotBlank())
             TextButton(close, Modifier.heightIn(min = 44.dp)) { Text(t("Not now")) } })
+}
+
+/** Pictures in app notes: only from his own media address, fetched once, kept for sharing. */
+object NotePicture {
+    /** Pure: the note's picture link, or null when it has none or it isn't on media.ranjithkb.com (https). */
+    fun url(o: org.json.JSONObject): String? = o.optString("image").trim()
+        .takeIf { it.startsWith("https://media.ranjithkb.com/") && !it.contains("..") }
+    suspend fun fetch(ctx: Context, id: String, url: String): Pair<java.io.File, androidx.compose.ui.graphics.ImageBitmap>? =
+        withContext(Dispatchers.IO) { runCatching { kotlinx.coroutines.withTimeout(15_000) {
+            val dir = java.io.File(ctx.cacheDir, "cards").apply { mkdirs() }
+            val f = java.io.File(dir, "note-" + id.replace(Regex("[^A-Za-z0-9_-]"), "_") + "." + (url.substringAfterLast('.', "png").substringBefore('?').take(4)))
+            if (!f.exists() || f.length() == 0L) { val tmp = java.io.File(f.path + ".part")
+                val c = java.net.URL(url).openConnection() as java.net.HttpURLConnection
+                c.connectTimeout = 8000; c.readTimeout = 10000; c.setRequestProperty("User-Agent", "RanjithkbRadio-Android")
+                c.inputStream.use { inp -> tmp.outputStream().use { inp.copyTo(it) } }; tmp.renameTo(f) }
+            // posters can be big: shrunk to at most about 1440 px wide for the screen; the shared file stays full size
+            val o = android.graphics.BitmapFactory.Options().apply { inJustDecodeBounds = true }
+            android.graphics.BitmapFactory.decodeFile(f.path, o)
+            var sample = 1; while (o.outWidth / (sample * 2) >= 1080) sample *= 2
+            val b = android.graphics.BitmapFactory.decodeFile(f.path, android.graphics.BitmapFactory.Options().apply { inSampleSize = sample })
+                ?: return@withTimeout null
+            f to b.asImageBitmap().also { it.prepareToDraw() }
+        } }.getOrNull() }
+    fun share(ctx: Context, file: java.io.File, caption: String) {
+        val uri = androidx.core.content.FileProvider.getUriForFile(ctx, ctx.packageName + ".files", file)
+        val type = if (file.name.endsWith(".jpg") || file.name.endsWith(".jpeg")) "image/jpeg" else "image/png"
+        val send = android.content.Intent(android.content.Intent.ACTION_SEND).setType(type)
+            .putExtra(android.content.Intent.EXTRA_STREAM, uri).addFlags(android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION)
+            .apply { if (caption.isNotBlank()) putExtra(android.content.Intent.EXTRA_TEXT, caption)
+                clipData = android.content.ClipData.newRawUri("picture", uri) }
+        try { ctx.startActivity(android.content.Intent.createChooser(send, "Share").addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)) }
+        catch (e: Exception) { }
+    }
 }
 
 /** What the last Back did (player / page / tab / note / leave), for the device check t30. */
