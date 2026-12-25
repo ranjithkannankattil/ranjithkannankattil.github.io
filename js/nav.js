@@ -34,6 +34,7 @@
       { id: "trip", label: "Trip planner", desc: "Day-by-day walking plans, anywhere", href: "trip.html" },
       { id: "expat", label: "Expat Life Saver", desc: "City guides: permits, homes, health, people", href: "expat/" },
       { id: "movies", label: "Movies", desc: "Any film, every rating, what to watch next", href: "movies.html" },
+      { id: "newfilms", label: "New films & OTT", desc: "Malayalam and English releases, updated daily", href: "movies.html#/new" },
       { id: "cinema", label: "English Cinema in Italy", desc: "Original-version films, times and booking", href: "expats/cinema.html" },
     ] },
     { label: "Workbench", hub: { id: "productivity", label: "All workbench tools →", href: "productivity/" }, items: PRODUCTIVITY },
@@ -91,6 +92,20 @@
     document.addEventListener("click", (e) => { if (!nav.contains(e.target)) groups.forEach((g) => (g.open = false)); });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") groups.forEach((g) => (g.open = false)); });
   });
+  // "New films & OTT" is a view of the Movies page: mark whichever of the two is open, now and as the view changes,
+  // and close the menu, because a link within the same page doesn't reload it
+  if (document.body.dataset.section === "movies") {
+    const mark = () => {
+      const isNew = /^#\/new(\?|$)/.test(location.hash);
+      document.querySelectorAll('.nav-menu a[href*="movies.html"], .mnav a[href*="movies.html"]').forEach((a) => {
+        const on = a.getAttribute("href").endsWith("#/new") === isNew;
+        if (a.closest(".nav-menu")) a.classList.toggle("current", on);
+        on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
+      });
+    };
+    addEventListener("hashchange", () => { mark(); document.querySelectorAll(".nav-group").forEach((g) => (g.open = false)); });
+    queueMicrotask(mark);   // after the phone menu below is built
+  }
   // Phones: one "Menu" button that opens a full-screen panel listing every section at once
   // (the dropdowns are hidden under 600px by css/style.css). Built from the same NAV list.
   (function mobileMenu() {

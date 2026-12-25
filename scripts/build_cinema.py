@@ -657,9 +657,42 @@ def mymovies_page(url):
     return info
 
 
+def same_director(a, b):
+    """Do two director credits share a person? True when either is unknown. Tolerates name order and spelling."""
+    if not a or not b:
+        return True
+    words = lambda names: [w for w in norm(" ".join(names)).split() if len(w) >= 3]  # noqa: E731
+    wa, wb = words(a), words(b)
+    return not wa or not wb or any(lev_ratio(x, y) >= 0.8 for x in wa for y in wb)
+
+
+def merge_same_film(films, cache, today):
+    """One card per film: a cinema's own site and MYmovies can spell a title too differently to match earlier."""
+    first = {}
+    for f in list(films):
+        kept = first.setdefault(f["tmdb"], f) if f.get("tmdb") else f
+        if kept is f:
+            continue
+        for s in f["shows"]:
+            same = next((x for x in kept["shows"] if x["cinema"] == s["cinema"]), None)
+            if not same:
+                kept["shows"].append(s)
+                continue
+            same["times"] = sorted(set(same["times"]) | set(s["times"]))
+            for k in ("links", "halls"):
+                if s.get(k):
+                    same[k] = {**s[k], **same.get(k, {})}
+            if s.get("book"):
+                same.setdefault("book", s["book"])
+        if f.get("_k") in cache:
+            cache[f["_k"]]["seen"] = today
+        films.remove(f)
+
+
 def tmdb_match(f, mm):
     """TMDB id via the Worker, accepted only when the title is close and the year agrees,
-    so 'It Ends' (2025) never becomes 'Soneriada 4: It Ends Now'."""
+    so 'It Ends' (2025) never becomes 'Soneriada 4: It Ends Now', and only with the same director, so MYmovies' typo
+    'Due - Part Three' never becomes the Italian film 'Due' (the next title tried, 'Dune', then finds the right one)."""
     cands = []
     for t in (f.get("_ovtitle"), mm.get("orig"), f.get("orig"), f["t"], f.get("it")):
         if t:
@@ -674,7 +707,9 @@ def tmdb_match(f, mm):
         close = max(lev_ratio(norm(hit.get("t")), norm(c)) for c in cands) >= 0.85 or any(norm(hit.get("t")) == norm(c) for c in cands)
         year_ok = not y or not hit.get("y") or abs(int(hit["y"]) - int(y)) <= 1
         if close and year_ok and (hit.get("s") is None or hit["s"] >= 0.85):
-            return hit["id"]
+            found = [p.get("name") or "" for p in worker(f"/movie/{hit['id']}").get("directors") or []]
+            if same_director([f["dir"]] if f.get("dir") else [], found):
+                return hit["id"]
     return None
 
 
@@ -688,10 +723,10 @@ def details(f, cache, today):
     key = film_key(f)
     f["_k"] = key
     c = cache.get(key) or {}
-    if c.get("v") != 4:  # matches made before titles, years and runtimes were checked
+    if c.get("v") != 5:  # matches made before titles, years, runtimes and directors were checked
         for k in ("tmdb", "tm", "day"):
             c.pop(k, None)
-        c["v"] = 4
+        c["v"] = 5
     if c.get("day") == today:
         return c
     if f.get("url") and "mm" not in c:
@@ -940,6 +975,7 @@ def main():
             city_blocks = blocks_by_city.get(cid, [])
             merge_city(cid, name, films, on_day(city_blocks, today), sub)
             enrich(films, cache, overrides, today.isoformat())
+            merge_same_film(films, cache, today.isoformat())
             finish_shows(cid, films, sites)
             mm_pages = {s["cinema"]: s["mm"] for f in films for s in f["shows"] if s.get("mm")}
             known = set(mm_pages)
@@ -950,6 +986,7 @@ def main():
                 dsub = []
                 merge_city(cid, name, seeds, on_day(city_blocks, d), dsub, known=known)
                 enrich(seeds, cache, overrides, today.isoformat())
+                merge_same_film(seeds, cache, today.isoformat())
                 finish_shows(cid, seeds, sites, mm_pages)
                 if seeds:
                     upcoming.append({"date": d.isoformat(), "films": seeds})
