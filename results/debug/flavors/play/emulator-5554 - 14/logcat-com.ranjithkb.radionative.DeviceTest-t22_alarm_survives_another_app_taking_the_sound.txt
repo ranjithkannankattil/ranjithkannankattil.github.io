@@ -1,0 +1,767 @@
+12-25 23:46:01.010  4752  4770 I TestRunner: started: t22_alarm_survives_another_app_taking_the_sound(com.ranjithkb.radionative.DeviceTest)
+12-25 23:46:01.012  4752  4752 I MediaController: Init 2c144c2 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:46:01.058  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=111, buffered position=55368, speed=0.0, updated=368093, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.058  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.059  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=111, buffered position=55368, speed=0.0, updated=368093, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.059  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.083  4752  5979 D CCodecBuffers: [c2.android.mp3.decoder#909:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
+12-25 23:46:01.083  4752  4813 D MediaCodec: keep callback message for reclaim
+12-25 23:46:01.084  4752  5979 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-25 23:46:01.084  4752  5979 D BufferPoolAccessor2.0: bufferpool2 0x7f082e6ee5e8 : 1(8192 size) total buffers - 1(8192 size) used buffers - 1511/1534 (recycle/alloc) - 65/2884 (fetch/transfer)
+12-25 23:46:01.084  4752  5979 W Codec2Client: query -- param skipped: index = 1342179345.
+12-25 23:46:01.085  4752  5979 W Codec2Client: query -- param skipped: index = 2415921170.
+12-25 23:46:01.088   334  6641 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-25 23:46:01.089   334  6642 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 23:46:01.089   334  6642 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70586da42e30
+12-25 23:46:01.089   334  6642 I resolv  : doQuery: rcode=0, ancount=0, return value=112
+12-25 23:46:01.089   334  6643 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 23:46:01.089   334  6643 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70586da44ff0
+12-25 23:46:01.089   334  6643 I resolv  : doQuery: rcode=0, ancount=4, return value=111
+12-25 23:46:01.090  4752  6640 D TrafficStats: tagSocket(140) with statsTag=0xffffffff, statsUid=-1
+12-25 23:46:01.097  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:01.101  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:01.103  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:01.105   397  6368 D audioserver: FGS Logger Transaction failed
+12-25 23:46:01.105   397  6368 D audioserver: -129
+12-25 23:46:01.106  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=368132, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.106  6024  6024 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-25 23:46:01.106  6024  6024 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-25 23:46:01.106  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:01.107  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:01.107  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:01.108  6024  6024 W MediaControlGattService: Feature TRACK_TITLE(BIT 5) support: true
+12-25 23:46:01.108  6024  6024 W MediaControlGattService: Feature TRACK_TITLE(BIT 5) support: true
+12-25 23:46:01.108  6024  6024 W MediaControlGattService: Feature TRACK_TITLE_NOTIFY support: true
+12-25 23:46:01.109  6024  6024 W MediaControlGattService: Feature TRACK_DURATION(BIT 6) support: true
+12-25 23:46:01.109  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:01.109  6024  6024 W MediaControlGattService: Feature TRACK_CHANGED(BIT 4) support: true
+12-25 23:46:01.114  6024  6024 W AudioMediaPlayerWrapper: onMetadataChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.114  4752  4752 I VELVET-PLAY: play by com.ranjithkb.radio
+12-25 23:46:01.115  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:01.118  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:01.119   523  2660 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-25 23:46:01.120  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:01.120  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=368149, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.121  6024  6024 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:46:01.122  6024  6024 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=1 :  play_state=0 :  queue=1
+12-25 23:46:01.122  6024  6024 W AudioMediaPlayerWrapper: onMetadataChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.124  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=368132, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.124  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:01.124  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.125  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=368132, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.125  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:01.125  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.126  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=368147, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.126  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:01.126  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.126  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=368147, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.126  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:01.126  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.126  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=368148, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.126  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:01.127  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.127  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=368148, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.127  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:01.127  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.127  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=368149, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.127  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:01.127  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.127  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=368149, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.127  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:01.127  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.127  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=368158, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.128  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:01.130  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:01.130  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=368158, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.130  6024  6024 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:46:01.130  6024  6024 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-25 23:46:01.130  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=368158, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.132  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:01.133  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:01.133  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=368158, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:01.134  6024  6024 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-25 23:46:01.134  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:01.134  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:01.134  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:01.134  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-25 23:46:01.135  6024  6024 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-25 23:46:01.135  6024  6024 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-25 23:46:01.135  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:01.135  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:01.135  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:01.135  6024  6024 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-25 23:46:01.136  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:01.136  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:01.136  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:01.136  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:01.136  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:01.143   523  1570 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=368179 mSleepTimeMs=0 mIdleTimeMs=368161 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+12-25 23:46:01.154  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:01.156  6024  6024 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.159  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:01.160  6024  6024 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:01.174   334   360 I netd    : tetherGetStats() -> {[]} <0.34ms>
+12-25 23:46:01.342  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:01.342  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:01.353   866   924 D EGL_emulation: app_time_stats: avg=1331.07ms min=1331.07ms max=1331.07ms count=1
+12-25 23:46:01.375   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:01.379  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:01.379  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:01.385   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:01.385   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:01.385   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:01.385   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:01.385   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:01.385   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:01.385   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:01.385   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:01.385   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:01.385   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:01.385   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:01.400   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:01.400   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:01.400   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:01.400   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:01.400   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:01.400   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:01.400   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:01.401   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:01.401   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:01.401   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:01.401   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:01.574   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:01.576   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:01.576   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:01.576   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:01.576   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:01.577   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:01.577   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:01.577   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:01.577   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:01.577   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:01.577   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:01.578   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:02.743  4752  4813 D MediaCodec: keep callback message for reclaim
+12-25 23:46:02.743  4752  5979 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-25 23:46:02.744  4752  5979 W Codec2Client: query -- param skipped: index = 1342179345.
+12-25 23:46:02.744  4752  5979 W Codec2Client: query -- param skipped: index = 2415921170.
+12-25 23:46:02.745   473  6297 D BufferPoolAccessor2.0: bufferpool2 0x721c0f5cb758 : 1(2304 size) total buffers - 0(0 size) used buffers - 1423/1442 (recycle/alloc) - 28/1442 (fetch/transfer)
+12-25 23:46:02.756   397  6368 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+12-25 23:46:02.756   397  6368 D AudioFlinger: Client defaulted notificationFrames to 4384 for frameCount 8768
+12-25 23:46:02.757  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:02.759   397  6368 D AF::TrackHandle: OpPlayAudio: track:78 usage:1 not muted
+12-25 23:46:02.762  6024  6024 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:02.762  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:02.764  6024  6024 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:02.764  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=369791, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.764  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:02.765  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=369791, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.766  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:02.877   397  6368 D audioserver: FGS Logger Transaction failed
+12-25 23:46:02.877   397  6368 D audioserver: -129
+12-25 23:46:02.879  4752  4752 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-25 23:46:02.879  4752  4752 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-25 23:46:02.883  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=5952, speed=1.0, updated=369916, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.884  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:02.885   866   866 D MediaDataManager: State updated outside of notification
+12-25 23:46:02.886  4752  4813 D AudioTrack: getTimestamp_l(38): device stall time corrected using current time 369922195709
+12-25 23:46:02.887  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:02.888  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=4, buffered position=5952, speed=1.0, updated=369921, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.888  6024  6024 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:46:02.889  6024  6024 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-25 23:46:02.889  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=5952, speed=1.0, updated=369916, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.892   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:02.892   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:02.892   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:02.893   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:02.894   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:02.894  4752  4770 I VELVET-TEST: playing BBC World Service
+12-25 23:46:02.894  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:02.895   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:02.895   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:02.896   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:02.896   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:02.896   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:02.896   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:02.898   334  6646 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-25 23:46:02.898  4752  4752 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-25 23:46:02.899  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:02.899  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=14, buffered position=5952, speed=1.0, updated=369931, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.900  6024  6024 D MediaControlGattService: updatePlayerState: playbackState= PLAYING
+12-25 23:46:02.900  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:02.900  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:02.900  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:02.901  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-25 23:46:02.901   334  6648 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 23:46:02.901   334  6648 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70586da43a90
+12-25 23:46:02.901   334  6648 I resolv  : doQuery: rcode=0, ancount=2, return value=85
+12-25 23:46:02.902  6024  6024 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-25 23:46:02.903  6024  6024 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-25 23:46:02.903   334  6647 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 23:46:02.903   334  6647 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70586da41330
+12-25 23:46:02.903   334  6647 I resolv  : doQuery: rcode=0, ancount=2, return value=109
+12-25 23:46:02.903  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.904  4752  6569 D TrafficStats: tagSocket(158) with statsTag=0xffffffff, statsUid=-1
+12-25 23:46:02.904  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:02.904  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:02.904  6024  6024 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-25 23:46:02.904  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.904  6024  6024 D MediaControlGattService: updateMediaStateChar
+12-25 23:46:02.905  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.905  6024  6024 D MediaControlGattService: updateMediaStateChar setting to state= 1
+12-25 23:46:02.905  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.905  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:02.906  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:02.906  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:02.907  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=5952, speed=1.0, updated=369917, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.907  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:02.908  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=5952, speed=1.0, updated=369917, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.908  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:02.909   523  2749 I WifiService: releaseWifiLock uid=10192
+12-25 23:46:02.912  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=5952, speed=0.0, updated=369946, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.913  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:02.915  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:02.915  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=5952, speed=0.0, updated=369946, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.916  6024  6024 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:46:02.916  6024  6024 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-25 23:46:02.916  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=5952, speed=0.0, updated=369946, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.919  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:02.920   866   866 D MediaDataManager: State updated outside of notification
+12-25 23:46:02.921  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:02.923  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=5952, speed=0.0, updated=369946, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.924  6024  6024 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-25 23:46:02.925  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:02.926   397   499 D AudioFlinger: mixer(0x786adfba1930) throttle end: throttle time(33)
+12-25 23:46:02.926  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:02.926  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:02.926  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-25 23:46:02.928  6024  6024 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-25 23:46:02.928  6024  6024 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-25 23:46:02.928  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.929  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.930  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:02.930   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:02.930  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:02.930   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:02.930   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:02.930   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:02.930   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:02.930  6024  6024 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-25 23:46:02.930  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.931  6024  6024 D MediaControlGattService: updateMediaStateChar
+12-25 23:46:02.931  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.931  6024  6024 D MediaControlGattService: updateMediaStateChar setting to state= 2
+12-25 23:46:02.932  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.932   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:02.932   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:02.932  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:02.932   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:02.932   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:02.932   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:02.932   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:02.933  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:02.933  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:02.933  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=5952, speed=0.0, updated=369954, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.934  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:02.934  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=5952, speed=0.0, updated=369954, actions=7339703, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.938  4752  4752 I VELVET-ALARM: ring 1: st|col|english-news>st|english-news:bbc-world-service, 4 backups
+12-25 23:46:02.938  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:02.940  4752  4752 I VELVET-PLAY: player volume 0.80 · even volume on 3.2 dB
+12-25 23:46:02.943  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:02.945  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:02.945  4752  4813 D MediaCodec: keep callback message for reclaim
+12-25 23:46:02.945  4752  5979 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-25 23:46:02.945  4752  5979 W Codec2Client: query -- param skipped: index = 1342179345.
+12-25 23:46:02.945  4752  5979 W Codec2Client: query -- param skipped: index = 2415921170.
+12-25 23:46:02.952  4752  6650 D TrafficStats: tagSocket(203) with statsTag=0xffffffff, statsUid=-1
+12-25 23:46:02.958  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:02.959   866   866 D MediaDataManager: State updated outside of notification
+12-25 23:46:02.959  4752  4752 I VELVET-PLAY: play by app
+12-25 23:46:02.960  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:02.960  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=369994, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.960  6024  6024 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-25 23:46:02.961  6024  6024 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-25 23:46:02.961  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.962  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:02.962  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:02.962  6024  6024 W MediaControlGattService: Feature TRACK_TITLE(BIT 5) support: true
+12-25 23:46:02.962  6024  6024 W MediaControlGattService: Feature TRACK_DURATION(BIT 6) support: true
+12-25 23:46:02.963  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.963   523  2749 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-25 23:46:02.965   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:02.965   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:02.965   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:02.966   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:02.966   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:02.966  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:02.967   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:02.967  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:02.967  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=370000, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.967   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:02.968   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:02.968  6024  6024 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:46:02.968  6024  6024 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=1 :  play_state=1 :  queue=1
+12-25 23:46:02.968   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:02.968   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:02.968   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:02.972  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:02.972  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:02.973  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=369993, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.973  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:02.974  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:02.975  6024  6024 V AudioMediaPlayerWrapper: Trying to update with last sent metadata
+12-25 23:46:02.975  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=369993, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.975  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:02.975  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:02.977  6024  6024 V AudioMediaPlayerWrapper: Trying to update with last sent metadata
+12-25 23:46:02.977  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=369993, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.977  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:02.978  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:02.979  6024  6024 V AudioMediaPlayerWrapper: Trying to update with last sent metadata
+12-25 23:46:02.979  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=369993, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.979  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:02.979  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:02.979  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=369993, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.980  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:02.980  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:02.980  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=369993, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.980  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:02.980  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:02.981  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=369994, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.981  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:02.982  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:02.982  6024  6024 V AudioMediaPlayerWrapper: Trying to update with last sent metadata
+12-25 23:46:02.982  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=369994, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.982  6024  6024 E AudioMediaPlayerWrapper: The callback playback state doesn't match the current state
+12-25 23:46:02.982  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:02.983  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=370000, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.983  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:02.984  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:02.984  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=370000, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.985  6024  6024 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-25 23:46:02.985  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:02.986  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:02.986  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:02.986  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-25 23:46:02.987  6024  6024 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-25 23:46:02.987  6024  6024 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-25 23:46:02.987  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.987  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:02.988  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:02.988  6024  6024 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-25 23:46:02.988  6024  6024 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED_NOTIFY support: true
+12-25 23:46:02.989  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.989  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:02.989  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:02.989  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:02.989  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:02.990  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=BUFFERING(6), position=0, buffered position=0, speed=0.0, updated=370000, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:02.991  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:03.003   866   924 D EGL_emulation: app_time_stats: avg=549.88ms min=46.15ms max=1415.51ms count=3
+12-25 23:46:03.004  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:03.004  6024  6024 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:03.004  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:03.004  6024  6024 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:03.037   397   499 D audioserver: FGS Logger Transaction failed
+12-25 23:46:03.037   397   499 D audioserver: -129
+12-25 23:46:03.050   397   499 D audioserver: FGS Logger Transaction failed
+12-25 23:46:03.050   397   499 D audioserver: -129
+12-25 23:46:03.092  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:03.092  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:03.097   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:03.101   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:03.101   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:03.101   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:03.101   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:03.101   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:03.101   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:03.101   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:03.102   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:03.102   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:03.102   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:03.102   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:03.116   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:03.116   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:03.116   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:03.116   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:03.116   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:03.116   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:03.116   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:03.116   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:03.116   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:03.116   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:03.116   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:03.197  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:03.197  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:03.205   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:03.219  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:03.219  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:03.221   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:03.221   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:03.221   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:03.221   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:03.222   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:03.222   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:03.222   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:03.222   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:03.223   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:03.223   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:03.223   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:03.244   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:03.266   523  2741 I MediaFocusControl: requestAudioFocus() from uid/pid 10192/4752 AA=USAGE_MEDIA/CONTENT_TYPE_UNKNOWN clientId=android.media.AudioManager@9f4d89ccom.ranjithkb.radionative.DeviceTest$$ExternalSyntheticLambda89@350f2d1 callingPack=com.ranjithkb.radio req=1 flags=0x0 sdk=36
+12-25 23:46:03.267  4752  4752 D AudioManager: dispatching onAudioFocusChange(-1) to android.media.AudioManager@da1d45fandroidx.media3.exoplayer.AudioFocusManager$AudioFocusListener@2b9577b
+12-25 23:46:03.268   523  2741 I AudioService.FadeOutManager: unfadeOutUid() uid:10192
+12-25 23:46:03.269   523  2741 I WifiService: releaseWifiLock uid=10192
+12-25 23:46:03.269  4752  4752 I VELVET-PLAY: stopped (another app took the sound)
+12-25 23:46:03.273  4752  4752 I VELVET-ALARM: another app took the sound; the alarm carries on
+12-25 23:46:03.274   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:03.274   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:03.274   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:03.274   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:03.274   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:03.274   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:03.274   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:03.274   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:03.274   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:03.274   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:03.274   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:03.277  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=370313, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:03.278  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:03.279   523  2741 I MediaFocusControl: abandonAudioFocus() from uid/pid 10192/4752 clientId=android.media.AudioManager@da1d45fandroidx.media3.exoplayer.AudioFocusManager$AudioFocusListener@2b9577b
+12-25 23:46:03.279  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:03.280  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=370313, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:03.280  6024  6024 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:46:03.280  6024  6024 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-25 23:46:03.281  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=370313, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:03.281  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:03.282  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:03.282  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=370313, actions=7339671, custom actions=[], active item id=0, error=null}
+12-25 23:46:03.282  6024  6024 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-25 23:46:03.283  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:03.283  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:03.283  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:03.283  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-25 23:46:03.284  6024  6024 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-25 23:46:03.284  6024  6024 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-25 23:46:03.285  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:03.285  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:03.286  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:03.286  6024  6024 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-25 23:46:03.286  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:03.286  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:03.286  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:03.287  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:03.287  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:03.440   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:03.442   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:03.442   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:03.443   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:03.443   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:03.443   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:03.443   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:03.444   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:03.444   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:03.444   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:03.445   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:03.445   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:03.499  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:03.499  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:03.606  4752  4813 D MediaCodec: keep callback message for reclaim
+12-25 23:46:03.606  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:03.607  6024  6024 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:03.607  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:03.607  6024  6024 W AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:03.608  4752  5979 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+12-25 23:46:03.608  4752  5979 W Codec2Client: query -- param skipped: index = 1342179345.
+12-25 23:46:03.609  4752  5979 W Codec2Client: query -- param skipped: index = 2415921170.
+12-25 23:46:03.611  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=370644, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:03.611  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:03.611  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=0, speed=0.0, updated=370644, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:03.611  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:03.615   866   866 D MediaDataManager: State updated outside of notification
+12-25 23:46:03.616   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:03.617   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:03.617   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:03.617   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:03.617   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:03.617   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:03.618   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:03.620   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:03.620   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:03.620   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:03.620   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:03.622   397  6368 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+12-25 23:46:03.623   397  6368 D AudioFlinger: Client defaulted notificationFrames to 4384 for frameCount 8768
+12-25 23:46:03.623   397  6368 D AF::TrackHandle: OpPlayAudio: track:79 usage:1 not muted
+12-25 23:46:03.703   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:03.704   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:03.705   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:03.705   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:03.705   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:03.705   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:03.706   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:03.706   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:03.706   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:03.707   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:03.707   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:03.707   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:03.748  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=5808, speed=0.0, updated=370782, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:03.750  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:03.751  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=5808, speed=0.0, updated=370782, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:03.753  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:03.791  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:03.792  6024  6024 V AudioMediaPlayerWrapper: onQueueChanged(): com.ranjithkb.radio
+12-25 23:46:03.799  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:03.800  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:03.800  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=5808, speed=0.0, updated=370782, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:03.802  6024  6024 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-25 23:46:03.802  6024  6024 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-25 23:46:03.802  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:03.803  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:03.803  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:03.803  6024  6024 W MediaControlGattService: Feature TRACK_TITLE(BIT 5) support: true
+12-25 23:46:03.803  6024  6024 W MediaControlGattService: Feature TRACK_TITLE(BIT 5) support: true
+12-25 23:46:03.803  6024  6024 W MediaControlGattService: Feature TRACK_TITLE_NOTIFY support: true
+12-25 23:46:03.804  6024  6024 W MediaControlGattService: Feature TRACK_DURATION(BIT 6) support: true
+12-25 23:46:03.804  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:03.804  6024  6024 W MediaControlGattService: Feature TRACK_CHANGED(BIT 4) support: true
+12-25 23:46:03.805  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:03.806  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:03.806  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=5808, speed=0.0, updated=370782, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:03.807  6024  6024 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:46:03.807  6024  6024 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=1 :  play_state=0 :  queue=1
+12-25 23:46:03.821  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:03.821  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:03.958  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:03.958  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:03.963   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:03.967   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:03.967   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:03.967   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:03.968   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:03.968   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:03.968   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:03.969   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:03.969   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:03.969   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:03.969   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:03.970   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:03.982   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:03.982   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:03.982   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:03.982   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:03.982   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:03.982   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:03.982   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:03.982   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:03.982   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:03.982   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:03.982   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:04.010  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:04.010  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:04.020   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:04.023   866   924 D EGL_emulation: app_time_stats: avg=113.22ms min=48.63ms max=217.04ms count=9
+12-25 23:46:04.034   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:04.034   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:04.034   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:04.034   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:04.034   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:04.034   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:04.034   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:04.034   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:04.034   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:04.034   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:04.034   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:04.221   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:04.260   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:04.261   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:04.261   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:04.261   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:04.261   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:04.261   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:04.261   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:04.261   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:04.261   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:04.261   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:04.261   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:05.289  4752  4752 I VELVET-PLAY: play by app
+12-25 23:46:05.291   523  2731 I MediaFocusControl: requestAudioFocus() from uid/pid 10192/4752 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@da1d45fandroidx.media3.exoplayer.AudioFocusManager$AudioFocusListener@2b9577b callingPack=com.ranjithkb.radio req=1 flags=0x0 sdk=36
+12-25 23:46:05.291   523  2731 I AudioService.FadeOutManager: unfadeOutUid() uid:10192
+12-25 23:46:05.292   397  6368 D audioserver: FGS Logger Transaction failed
+12-25 23:46:05.293   397  6368 D audioserver: -129
+12-25 23:46:05.293   523  1212 I WifiService: acquireWifiLock uid=10192 lockMode=3
+12-25 23:46:05.297  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=12744, speed=1.0, updated=372332, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:05.297  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:05.298  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:05.298  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=2, buffered position=12744, speed=1.0, updated=372334, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:05.298  6024  6024 D MediaControlGattService: updatePlayerState: playbackState= PLAYING
+12-25 23:46:05.298  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:05.298  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:05.298  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:05.298  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-25 23:46:05.298  6024  6024 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-25 23:46:05.298  6024  6024 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-25 23:46:05.298  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:05.298  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:05.299  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:05.299  6024  6024 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-25 23:46:05.299  6024  6024 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED_NOTIFY support: true
+12-25 23:46:05.299  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:05.299  6024  6024 D MediaControlGattService: updateMediaStateChar
+12-25 23:46:05.299  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:05.299  6024  6024 D MediaControlGattService: updateMediaStateChar setting to state= 1
+12-25 23:46:05.299  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:05.299  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:05.299  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:05.299  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:05.299  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=12744, speed=1.0, updated=372332, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:05.299  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:05.300  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:05.300  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=4, buffered position=12744, speed=1.0, updated=372336, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:05.300  6024  6024 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:46:05.300  6024  6024 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-25 23:46:05.300  4752  4752 I VELVET-ALARM: on air: st|col|english-news>st|english-news:bbc-world-service
+12-25 23:46:05.302  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=12744, speed=1.0, updated=372337, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:05.302  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:05.302  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PLAYING(3), position=0, buffered position=12744, speed=1.0, updated=372337, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:05.302  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:05.302   866   866 D MediaDataManager: State updated outside of notification
+12-25 23:46:05.303  4752  4752 D AudioManager: dispatching onAudioFocusChange(-1) to android.media.AudioManager@9f4d89ccom.ranjithkb.radionative.DeviceTest$$ExternalSyntheticLambda89@350f2d1
+12-25 23:46:05.303  4752  4752 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-25 23:46:05.303  4752  4752 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-25 23:46:05.304  4752  4813 D AudioTrack: getTimestamp_l(39): device stall time corrected using current time 372340945203
+12-25 23:46:05.306   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:05.306   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:05.307   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:05.307   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:05.307   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:05.307   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:05.307   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:05.308   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:05.308   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:05.308   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:05.308   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:05.312   334  6654 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-25 23:46:05.313   334  6656 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 23:46:05.313   334  6656 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70586da43a90
+12-25 23:46:05.313   334  6656 I resolv  : doQuery: rcode=0, ancount=2, return value=85
+12-25 23:46:05.313   334  6655 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 23:46:05.313   334  6655 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70586da41330
+12-25 23:46:05.313   334  6655 I resolv  : doQuery: rcode=0, ancount=2, return value=109
+12-25 23:46:05.314  4752  6569 D TrafficStats: tagSocket(206) with statsTag=0xffffffff, statsUid=-1
+12-25 23:46:05.319  4752  4770 I VELVET-TEST: alarm after another app took the sound: playing=true, log=[25 Dec 23:46:05  on air: st|col|english-news>st|english-news:bbc-world-service, 25 Dec 23:46:03  another app took the sound; the alarm carries on, 25 Dec 23:46:02  ring 1: st|col|english-news>st|english-news:bbc-world-service, 4 backups]
+12-25 23:46:05.320   523  2731 I MediaFocusControl: abandonAudioFocus() from uid/pid 10192/4752 clientId=android.media.AudioManager@9f4d89ccom.ranjithkb.radionative.DeviceTest$$ExternalSyntheticLambda89@350f2d1
+12-25 23:46:05.321  4752  4752 I VELVET-ALARM: stopped
+12-25 23:46:05.322  4752  4752 I VELVET-PLAY: pause by app
+12-25 23:46:05.325   523  1212 I WifiService: releaseWifiLock uid=10192
+12-25 23:46:05.327  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=12744, speed=0.0, updated=372362, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:05.328  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:05.328  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:05.328  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=12744, speed=0.0, updated=372362, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:05.328  6024  6024 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:46:05.328  6024  6024 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=1 :  queue=0
+12-25 23:46:05.328  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=12744, speed=0.0, updated=372362, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:05.329   866   866 D MediaDataManager: State updated outside of notification
+12-25 23:46:05.329  6024  6024 D AudioMediaPlayerWrapper: com.ranjithkb.radio Only Title and Artist info sync for metadata
+12-25 23:46:05.330  6024  6024 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.ranjithkb.radio
+12-25 23:46:05.330  6024  6024 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PAUSED(2), position=0, buffered position=12744, speed=0.0, updated=372362, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:05.330  6024  6024 D MediaControlGattService: updatePlayerState: playbackState= PAUSED
+12-25 23:46:05.330  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:05.330  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:05.330  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED(BIT 8) support: true
+12-25 23:46:05.330  6024  6024 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+12-25 23:46:05.330  6024  6024 W MediaControlGattService: Feature TRACK_POSITION(BIT 7) support: true
+12-25 23:46:05.330  6024  6024 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+12-25 23:46:05.330  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:05.330  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:05.331  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:05.331  6024  6024 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:46:05.331  6024  6024 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED(BIT 19) support: true
+12-25 23:46:05.331  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:05.331  6024  6024 D MediaControlGattService: updateMediaStateChar
+12-25 23:46:05.331  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:05.331  6024  6024 D MediaControlGattService: updateMediaStateChar setting to state= 2
+12-25 23:46:05.331  6024  6024 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:46:05.331  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:05.331  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:05.331  6024  6024 W MediaControlGattService: Feature SEEKING_SPEED(BIT 9) support: true
+12-25 23:46:05.333   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:05.333   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:05.333   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:05.333   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:05.333   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:05.333   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:05.333   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:05.333   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:05.333   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:05.333   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:05.333   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:05.334  4752  4752 I VELVET-PLAY: player volume 1.00 · even volume on 3.1 dB
+12-25 23:46:05.335  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=12744, speed=0.0, updated=372368, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:05.335  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:05.335  6024  6024 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=0, buffered position=12744, speed=0.0, updated=372368, actions=7339655, custom actions=[], active item id=0, error=null}
+12-25 23:46:05.335  6024  6024 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+12-25 23:46:05.346  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:05.346  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:05.347  4752  6651 D TrafficStats: tagSocket(215) with statsTag=0xffffffff, statsUid=-1
+12-25 23:46:05.386   866   924 D EGL_emulation: app_time_stats: avg=681.79ms min=197.67ms max=1165.90ms count=2
+12-25 23:46:05.391  4752  6569 W VELVET-LIVE: not sent: HTTP 400
+12-25 23:46:05.463   397   499 D audioserver: FGS Logger Transaction failed
+12-25 23:46:05.463   397   499 D audioserver: -129
+12-25 23:46:05.512  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:05.512  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:05.520   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:05.533   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:05.533   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:05.533   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:05.533   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:05.533   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:05.533   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:05.533   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:05.533   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:05.533   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:05.533   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:05.533   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:05.560  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:05.560  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:05.560  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:46:05.560  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:46:05.576   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:05.580   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:05.582   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:05.582   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:05.582   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:05.582   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:05.582   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:05.583   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:05.583   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:05.583   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:05.583   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:05.584   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:05.584   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:05.586   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:05.587   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:05.587   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:05.587   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:05.587   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:05.588   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:05.588   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:05.588   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:05.588   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:05.588   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:05.589   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:05.777   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:46:05.779   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:46:05.779   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:46:05.779   866   866 W ConstraintSet: id unknown icon
+12-25 23:46:05.779   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:46:05.779   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:46:05.779   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:46:05.779   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:46:05.780   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:46:05.780   866   866 W ConstraintSet: id unknown settings
+12-25 23:46:05.780   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:46:05.780   866   866 W ConstraintSet: id unknown cancel
+12-25 23:46:06.338  4752  4752 I MediaController: Release 2c144c2 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-25 23:46:06.339  4752  4752 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-25 23:46:06.341  4752  4770 I TestRunner: finished: t22_alarm_survives_another_app_taking_the_sound(com.ranjithkb.radionative.DeviceTest)

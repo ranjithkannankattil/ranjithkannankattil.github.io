@@ -1,0 +1,14 @@
+12-25 23:44:42.506  4752  4770 I TestRunner: started: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)
+12-25 23:44:42.507  4752  4752 I MediaController: Init f4b32e3 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:44:42.535  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:44:42.535  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:44:42.544   866   982 V WallpaperService: Setting wallpaper dimming: 0
+12-25 23:44:42.554  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:44:42.554  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:44:42.561  4752  4770 I VELVET-TEST: next alarm: want Soon Sat Dec 26 02:10:00 UTC 2026, Android has Sat Dec 26 02:10:00 UTC 2026
+12-25 23:44:42.580   866   924 E OpenGLRenderer: Unable to match the desired swap behavior.
+12-25 23:44:42.581   866   982 V WallpaperService: Setting wallpaper dimming: 0
+12-25 23:44:42.595  4752  4752 I MediaController: Release f4b32e3 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-25 23:44:42.597   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:44:42.599  4752  4752 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-25 23:44:42.602  4752  4770 I TestRunner: finished: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)

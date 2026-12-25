@@ -1,0 +1,69 @@
+12-25 23:41:36.589  4752  4770 I TestRunner: started: t01_car_browse_tree(com.ranjithkb.radionative.DeviceTest)
+12-25 23:41:36.613  4752  4752 I MediaController: Init b2cbd83 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:41:36.705  4752  4752 I ExoPlayerImpl: Init a9ef5f5 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:41:36.726  4752  4752 W ranjithkb.radio: Accessing hidden method Landroid/media/AudioTrack;->getLatency()I (unsupported, reflection, allowed)
+12-25 23:41:36.773  4752  4752 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10192; state: ENABLED
+12-25 23:41:36.778  4752  4752 I MediaSessionImpl: Init 9b1235c [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:41:36.789  1062  1062 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-25 23:41:36.790  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-25 23:41:36.795  1062  1062 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-25 23:41:36.795  1062  1062 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=63863, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+12-25 23:41:36.804  1062  1062 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:41:36.804  1062  1062 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:41:36.805  1062  1062 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:41:36.806  1062  1062 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-25 23:41:36.806  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-25 23:41:36.807  1062  1062 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-25 23:41:36.807  1062  1062 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=63863, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+12-25 23:41:36.808  1062  1062 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:41:36.808  1062  1062 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=0 :  queue=0
+12-25 23:41:36.810  1062  1062 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 2
+12-25 23:41:36.811  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-25 23:41:36.813  1062  1062 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-25 23:41:36.813  1062  1062 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=63863, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+12-25 23:41:36.813  1062  1062 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:41:36.813  1062  1062 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:41:36.813  1062  1062 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:41:36.814  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+12-25 23:41:36.814  1062  1062 I MediaPlayerList: Adding wrapped media player: com.ranjithkb.radio at key: 2
+12-25 23:41:36.815  1062  1062 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 2
+12-25 23:41:36.815  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-25 23:41:36.815  1062  1062 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-25 23:41:36.816  1062  1062 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=63863, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+12-25 23:41:36.816  1062  1062 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:41:36.816  1062  1062 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=0 :  queue=0
+12-25 23:41:36.816  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+12-25 23:41:36.816  1062  1062 I MediaPlayerList: Adding wrapped media player: com.ranjithkb.radio at key: 2
+12-25 23:41:36.840  4752  4752 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-25 23:41:36.841  4752  4752 I MediaRouter: Skip setBluetoothA2dpOn(): types=8388615, isPlaybackActive()=false, BT route=null
+12-25 23:41:36.844  4752  4752 I GlobalMediaRouter: Found default route: MediaRouter.RouteInfo{ uniqueId=DEFAULT_ROUTE, name=Phone, description=null, iconUri=null, enabled=true, isSystemRoute=true, connectionState=0, canDisconnect=false, playbackType=0, playbackStream=3, deviceType=0, volumeHandling=1, volume=5, volumeMax=15, presentationDisplayId=-1, extras=null, settingsIntent=null, providerPackageName=android }
+12-25 23:41:36.844  4752  4752 I GlobalMediaRouter: Unselecting the current route because it is no longer selectable: null
+12-25 23:41:36.858  4752  4752 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-25 23:41:36.858  4752  4752 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-25 23:41:36.860  4752  4752 I DynamiteModule: Considering local module com.google.android.gms.cast.framework.dynamite:0 and remote module com.google.android.gms.cast.framework.dynamite:226
+12-25 23:41:36.866  4752  4752 I DynamiteModule: Selected remote version of com.google.android.gms.cast.framework.dynamite, version >= 226
+12-25 23:41:36.866  4752  4752 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+12-25 23:41:36.878  4752  4752 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.dm': No such file or directory
+12-25 23:41:36.878  4752  4752 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.dm': No such file or directory
+12-25 23:41:36.891  4752  4752 I CastDynamiteModuleImpl: vk created by ClassLoader dalvik.system.DelegateLastClassLoader[DexPathList[[zip file "/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk"],nativeLibraryDirectories=[/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk!/lib/x86_64, /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]].
+12-25 23:41:36.915   523   793 D ConnectivityService: NetReassign [no changes] [c 3] [a 2] [i 2]
+12-25 23:41:36.917  4752  4752 W CarApp.Conn: Null response from content provider when checking connection to the car, treating as disconnected
+12-25 23:41:36.920  4752  4752 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+12-25 23:41:36.930  4752  4752 I MediaController: Init d853e66 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:41:36.938  4752  4752 I MediaRouterProxy: Set up output switcher flags: true (from module), true (from CastOptions)
+12-25 23:41:36.938  4752  4752 I MediaRouterProxy: media transfer = false, session transfer = true, transfer to local = false, in-app output switcher = false
+12-25 23:41:36.955   866   866 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-25 23:41:36.959   334  4792 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-25 23:41:36.960   334  4794 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 23:41:36.962   334  4793 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 23:41:37.000   334  4793 I resolv  : res_nsend: used send_dg 87 terrno: 0
+12-25 23:41:37.000   334  4793 I resolv  : doQuery: rcode=0, ancount=2, return value=87
+12-25 23:41:37.010   334  4794 I resolv  : res_nsend: used send_dg 63 terrno: 0
+12-25 23:41:37.010   334  4794 I resolv  : doQuery: rcode=0, ancount=2, return value=63
+12-25 23:41:37.011  4752  4790 D TrafficStats: tagSocket(105) with statsTag=0xffffffff, statsUid=-1
+12-25 23:41:37.111  1699  1699 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-25 23:41:37.209  4752  4770 I VELVET-TEST: top folders: 75 ([Favourites, Velvet Selection, English News, English Talk, English Music])
+12-25 23:41:37.396  4752  4770 I VELVET-TEST: malayalam in the car: 115 stations
+12-25 23:41:37.397  4752  4752 I MediaController: Release b2cbd83 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-25 23:41:37.398  4752  4752 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-25 23:41:37.419  4752  4770 I TestRunner: finished: t01_car_browse_tree(com.ranjithkb.radionative.DeviceTest)

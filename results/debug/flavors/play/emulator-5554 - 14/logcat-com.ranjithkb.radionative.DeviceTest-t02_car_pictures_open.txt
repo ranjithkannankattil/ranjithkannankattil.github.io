@@ -1,0 +1,216 @@
+12-25 23:41:37.421  4752  4770 I TestRunner: started: t02_car_pictures_open(com.ranjithkb.radionative.DeviceTest)
+12-25 23:41:37.425  4752  4752 I SessionManager: End session for com.ranjithkb.radio
+12-25 23:41:37.425  4752  4752 I MediaSessionImpl: Release 9b1235c [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-25 23:41:37.426  4752  4752 I MediaController: Release d853e66 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-25 23:41:37.427  1062  1062 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-25 23:41:37.428  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-25 23:41:37.429  4752  4752 I ExoPlayerImpl: Release a9ef5f5 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-25 23:41:37.430  1062  1062 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-25 23:41:37.433  1062  1062 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=63863, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+12-25 23:41:37.434  1062  1062 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:41:37.434  1062  1062 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:41:37.436  1062  1062 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:41:37.436  1062  1062 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-25 23:41:37.437  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-25 23:41:37.439  1062  1062 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-25 23:41:37.440  1062  1062 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=63863, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+12-25 23:41:37.440  1062  1062 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:41:37.440  1062  1062 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=0 :  queue=0
+12-25 23:41:37.442  4752  4752 I MediaController: Init 9f2299e [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:41:37.446  4752  4752 I ExoPlayerImpl: Init 734344c [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:41:37.460  4752  4752 I MediaSessionImpl: Init 34e5c02 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:41:37.463  1062  1062 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-25 23:41:37.464  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-25 23:41:37.465  1062  1062 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-25 23:41:37.465  1062  1062 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=63863, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+12-25 23:41:37.465  1062  1062 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:41:37.465  1062  1062 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:41:37.465  1062  1062 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:41:37.466  1062  1062 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+12-25 23:41:37.466  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-25 23:41:37.467  1062  1062 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-25 23:41:37.467  1062  1062 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=63863, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+12-25 23:41:37.467  1062  1062 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:41:37.468  1062  1062 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=0 :  queue=0
+12-25 23:41:37.472  1062  1062 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 2
+12-25 23:41:37.472  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-25 23:41:37.474  1062  1062 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-25 23:41:37.474  1062  1062 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=63863, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+12-25 23:41:37.474  1062  1062 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:41:37.474  1062  1062 W MediaControlGattService: Feature PLAYER_NAME(BIT 1) support: true
+12-25 23:41:37.475  1062  1062 W MediaControlGattService: Feature MEDIA_STATE(BIT 17) support: true
+12-25 23:41:37.475  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+12-25 23:41:37.475  1062  1062 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 2
+12-25 23:41:37.475  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+12-25 23:41:37.476  1062  1062 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+12-25 23:41:37.477  1062  1062 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=NONE(0), position=0, buffered position=0, speed=0.0, updated=63863, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+12-25 23:41:37.477  1062  1062 D AvrcpTargetJni: sendMediaUpdateNative
+12-25 23:41:37.477  1062  1062 I bt_stack: [INFO:avrcp_service.cc(515)] virtual void bluetooth::avrcp::AvrcpService::SendMediaUpdate(bool, bool, bool) track_changed=0 :  play_state=0 :  queue=0
+12-25 23:41:37.477  1062  1062 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+12-25 23:41:37.479  4752  4752 W CarApp.Conn: Null response from content provider when checking connection to the car, treating as disconnected
+12-25 23:41:37.480  4752  4752 I MediaController: Init 479136f [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: Could not register for notifications with InnerTube:
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: abqx: zvm: Precondition check failed.
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at yyi.r(PG:5)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at yyi.b(PG:2)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at abqp.d(PG:4)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at agsb.c(PG:63)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at agsb.j(PG:38)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at agsb.d(PG:3)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at smg.run(PG:2)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at snu.run(PG:5)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: Caused by: zvm: Precondition check failed.
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at abpb.e(PG:5)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at zhp.f(PG:1)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at zhp.e(PG:1)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at zgl.run(PG:19)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at aosb.run(PG:3)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at yxr.run(PG:11)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: Caused by: efc
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	at zgl.run(PG:13)
+12-25 23:41:37.586  1728  2527 W YouTubeMusic: 	... 5 more
+12-25 23:41:37.595  1426  3232 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.platform.statsd_java_boot) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-25 23:41:37.601  1426  3220 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.partnersetup) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-25 23:41:37.604  1876  1876 E GooglePartnerSetup: Phenotype client.register: true
+12-25 23:41:37.607  1426  2929 W .gms.persistent: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.PersistentIntentOperationChimeraService-Executor] processing com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener for action com.google.android.chimera.IntentOperation.NEW_MODULE (2921) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 28.925s
+12-25 23:41:37.608  1426  2921 I NewModuleComplete: Received com.google.android.chimera.IntentOperation.NEW_MODULE(com.google.android.gms.chimera.PersistentIntentOperationService,1,true)
+12-25 23:41:37.614  1699  3159 I NewModuleHelper: Received com.google.android.chimera.container.NEW_MODULE_FINALIZE(1/0): com.google.android.gms.chimera.PersistentIntentOperationService,1,true
+12-25 23:41:37.615  1426  3220 W bwft    : Succeeded but not registered: com.google.android.libraries.notifications#com.google.android.contacts [CONTEXT service_id=51 ]
+12-25 23:41:37.627  1426  3220 W bwft    : Succeeded but not registered: com.google.android.gms.inappreach#com.google.android.gms [CONTEXT service_id=51 ]
+12-25 23:41:37.628  1426  3220 W bwft    : Succeeded but not registered: com.google.android.libraries.performance.primes#com.google.android.gm [CONTEXT service_id=51 ]
+12-25 23:41:37.630  1426  3220 W bwft    : Succeeded but not registered: hub_android.device#com.google.android.gm [CONTEXT service_id=51 ]
+12-25 23:41:37.789  1426  2865 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.gms.device_performance#com.google.android.youtube) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-25 23:41:37.790  1426  2865 I HeterodyneSyncer: Removed 0 invalid users [CONTEXT service_id=51 ]
+12-25 23:41:37.795  1699  1699 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.cryptauth.cryptauthservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-25 23:41:37.878   334  4806 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-25 23:41:37.881   334  4807 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 23:41:37.882   334  4808 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 23:41:37.890   334  4807 I resolv  : res_nsend: used send_dg 93 terrno: 0
+12-25 23:41:37.890   334  4807 I resolv  : doQuery: rcode=0, ancount=2, return value=93
+12-25 23:41:37.920   334  4808 I resolv  : res_nsend: used send_dg 69 terrno: 0
+12-25 23:41:37.920   334  4808 I resolv  : doQuery: rcode=0, ancount=2, return value=69
+12-25 23:41:37.921  4752  4770 D TrafficStats: tagSocket(108) with statsTag=0xffffffff, statsUid=-1
+12-25 23:41:37.957   866   866 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: Failed to apply ContentProviderOperation(type=insert uri=content://media/internal/file values={instance_id=null, compilation=null, disc_number=null, duration=1000, is_ringtone=0, album_artist=null, resolution=null, orientation=null, artist=pdx, author=null, height=null, is_drm=0, is_audiobook=0, date_modified=1720722121, writer=null, composer=null, _modifier=3, is_recording=0, datetaken=null, mime_type=audio/ogg, is_notification=1, bitrate=80000, cd_track_number=2dB214a, xmp=[], year=null, _data=/product/media/audio/notifications/arcturus.ogg, _size=7908, album=notifications, genre=null, is_alarm=0, title=Arcturus, track=null, width=null, is_music=0, document_id=null, is_podcast=0, capture_framerate=null, num_tracks=1, original_document_id=null, media_type=2} exceptionAllowed)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.util.DatabaseUtils.executeInsert(DatabaseUtils.java:456)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:611)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.lambda$insert$1(SQLiteQueryBuilder.java:575)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.$r8$lambda$z6PmNgi8nEawad46M5nyYc14aRM(SQLiteQueryBuilder.java:0)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder$$ExternalSyntheticLambda4.apply(R8$$SyntheticClass:0)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:574)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$20(MediaProvider.java:4846)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.$r8$lambda$A8_bSAcDGkyGiCcvRo57xoMQkf8(MediaProvider.java:0)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider$$ExternalSyntheticLambda39.apply(R8$$SyntheticClass:0)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertAllowingUpsert(MediaProvider.java:4836)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:4818)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:5287)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:4980)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:375)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2653)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:5339)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2644)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2246)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:938)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.postVisitDirectory(ModernMediaScanner.java:896)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.postVisitDirectory(ModernMediaScanner.java:319)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2688)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:435)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.runInternal(ModernMediaScanner.java:398)
+12-25 23:41:38.064  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:387)
+12-25 23:41:38.065  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:246)
+12-25 23:41:38.065  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1939)
+12-25 23:41:38.065  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:204)
+12-25 23:41:38.065  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:172)
+12-25 23:41:38.065  1578  2215 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:95)
+12-25 23:41:38.065  1578  2215 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:396)
+12-25 23:41:38.065  1578  2215 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:387)
+12-25 23:41:38.065  1578  2215 W ModernMediaScanner: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+12-25 23:41:38.065  1578  2215 W ModernMediaScanner: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-25 23:41:38.065  1578  2215 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-25 23:41:38.065  1578  2215 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-25 23:41:38.065  1578  2215 W ModernMediaScanner: 	at java.lang.Thread.run(Thread.java:1012)
+12-25 23:41:38.091  1578  2215 I MediaProvider: Scanned internal due to REASON_MOUNTED, found 227 items in 34610ms, 224 inserts 3 updates 0 deletes
+12-25 23:41:38.114  1578  2215 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/ringtones/Ring_Synth_04.ogg)
+12-25 23:41:38.115  1578  2215 I MediaProvider: Open with lower FS for /product/media/audio/ringtones/Ring_Synth_04.ogg. Uid: 10189
+12-25 23:41:38.120  1578  2215 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/notifications/pixiedust.ogg)
+12-25 23:41:38.120  1578  2215 I MediaProvider: Open with lower FS for /product/media/audio/notifications/pixiedust.ogg. Uid: 10189
+12-25 23:41:38.125  1578  2215 W MediaProvider: Didn't find any volume for getVolume(/product/media/audio/alarms/Alarm_Classic.ogg)
+12-25 23:41:38.125  1578  2215 I MediaProvider: Open with lower FS for /product/media/audio/alarms/Alarm_Classic.ogg. Uid: 10189
+12-25 23:41:38.133  1578  2215 W MediaProvider: isAppCloneUserPair for user 0: false
+12-25 23:41:38.134  1578  2215 W MediaProvider: isAppCloneUserPair for user 0: false
+12-25 23:41:38.135  1578  2215 W MediaProvider: isAppCloneUserPair for user 0: false
+12-25 23:41:38.135  1578  2215 W MediaProvider: isAppCloneUserPair for user 0: false
+12-25 23:41:38.139  1578  1817 E StorageManager: Failed to set extended attributes for /storage/emulated/0/Android to set project id.: Operation not permitted
+12-25 23:41:38.140  1578  1817 W MediaProvider: Failed to update quota type for /storage/emulated/0/Android
+12-25 23:41:38.140  1578  1817 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Android
+12-25 23:41:38.140  1578  1817 W MediaProvider: 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2551)
+12-25 23:41:38.140  1578  1817 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:882)
+12-25 23:41:38.140  1578  1817 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:857)
+12-25 23:41:38.140  1578  1817 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
+12-25 23:41:38.140  1578  1817 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onInsert$0(MediaProvider.java:916)
+12-25 23:41:38.140  1578  1817 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$fpXVCCb4tNgN0rBFXazZWCUznbc(MediaProvider.java:0)
+12-25 23:41:38.140  1578  1817 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda1.run(R8$$SyntheticClass:0)
+12-25 23:41:38.140  1578  1817 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-25 23:41:38.140  1578  1817 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-25 23:41:38.140  1578  1817 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-25 23:41:38.140  1578  1817 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
+12-25 23:41:38.140  1578  1817 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-25 23:41:38.146  1578  1817 E StorageManager: Failed to set extended attributes for /storage/emulated/0/Android/media to set project id.: Operation not permitted
+12-25 23:41:38.155  1578  1817 W MediaProvider: Failed to update quota type for /storage/emulated/0/Android/media
+12-25 23:41:38.155  1578  1817 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Android/media
+12-25 23:41:38.155  1578  1817 W MediaProvider: 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2551)
+12-25 23:41:38.155  1578  1817 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:882)
+12-25 23:41:38.155  1578  1817 W MediaProvider: 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:857)
+12-25 23:41:38.155  1578  1817 W MediaProvider: 	at com.android.providers.media.MediaProvider.-$$Nest$mupdateQuotaTypeForUri(MediaProvider.java:0)
+12-25 23:41:38.155  1578  1817 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.lambda$onInsert$0(MediaProvider.java:916)
+12-25 23:41:38.155  1578  1817 W MediaProvider: 	at com.android.providers.media.MediaProvider$5.$r8$lambda$fpXVCCb4tNgN0rBFXazZWCUznbc(MediaProvider.java:0)
+12-25 23:41:38.155  1578  1817 W MediaProvider: 	at com.android.providers.media.MediaProvider$5$$ExternalSyntheticLambda1.run(R8$$SyntheticClass:0)
+12-25 23:41:38.155  1578  1817 W MediaProvider: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-25 23:41:38.155  1578  1817 W MediaProvider: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-25 23:41:38.155  1578  1817 W MediaProvider: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-25 23:41:38.155  1578  1817 W MediaProvider: 	at android.os.Looper.loop(Looper.java:294)
+12-25 23:41:38.155  1578  1817 W MediaProvider: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-25 23:41:38.161  1426  4226 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+12-25 23:41:38.188  1426  4226 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 51 uptime_millis: 51 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+12-25 23:41:38.201  1578  2215 I MediaProvider: Scanned external_primary due to REASON_MOUNTED, found 17 items in 71ms, 4 inserts 0 updates 0 deletes
+12-25 23:41:38.215  1699  2905 I Pay     : Device does not support HCE. [CONTEXT service_id=198 ]
+12-25 23:41:38.216  1426  3687 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+12-25 23:41:38.217  4752  4770 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10192; state: ENABLED
+12-25 23:41:38.219  1426  4226 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:5 result: 2 elapsed_millis: 9 uptime_millis: 9 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+12-25 23:41:38.227  1578  2215 I MediaProvider: End Intent { act=com.android.providers.media.action.SCAN_VOLUME (has extras) }
+12-25 23:41:38.227  1578  2215 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///... flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-25 23:41:38.228  1578  2215 I MediaProvider: Volume MediaVolume name: [external_primary] id: [emulated;0] user: [UserHandle{0}] path: [/storage/emulated/0] externallyManaged: [false] mPublicVolume: [false] already attached
+12-25 23:41:38.228  1578  2215 I MediaProvider: End Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///... flg=0x5000010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+12-25 23:41:38.298  1654  1654 V ContactsProvider: Scheduled notifyChange started.
+12-25 23:41:38.300  1062  1062 D BluetoothPbapService:  onChange on contact uri
+12-25 23:41:38.316  1062  4811 D BluetoothPbapUtils: primaryVersionCounter = 0, secondaryVersionCounter=0
+12-25 23:41:38.322  1426  3687 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService started execution. cause:9 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+12-25 23:41:38.324  1426  2191 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 105 [CONTEXT service_id=218 ]
+12-25 23:41:38.328  1735  2092 W A       : Failed to synchronize UDC preferences to ProtoDataStore.
+12-25 23:41:38.328  1735  2092 W A       : com.google.common.util.concurrent.dv: Timed out: SettableFuture@e235e9a[status=PENDING]
+12-25 23:41:38.535  1699  4539 W PeopleGmsPhenoRgstrIntentOp: Google Api connection failed
+12-25 23:41:38.748  1426  1426 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-25 23:41:38.958  1093  1093 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=105994 mSleepTimeMs=0 mIdleTimeMs=105982 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+12-25 23:41:39.256  4752  4770 I VELVET-TEST: car pictures: 15 logos, 25 badges in the first 40 Malayalam stations
+12-25 23:41:39.257  4752  4752 I MediaController: Release 9f2299e [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+12-25 23:41:39.258  4752  4752 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-25 23:41:39.260  4752  4770 I TestRunner: finished: t02_car_pictures_open(com.ranjithkb.radionative.DeviceTest)

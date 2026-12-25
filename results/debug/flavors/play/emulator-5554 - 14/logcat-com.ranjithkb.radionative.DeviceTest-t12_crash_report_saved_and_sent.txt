@@ -1,0 +1,79 @@
+12-25 23:43:25.971  4752  4770 I TestRunner: started: t12_crash_report_saved_and_sent(com.ranjithkb.radionative.DeviceTest)
+12-25 23:43:25.972  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:43:25.975  4752  4752 I MediaController: Init 477771f [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:43:25.976   334  6402 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-25 23:43:25.978   334  6403 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 23:43:25.979   334  6403 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70586da41330
+12-25 23:43:25.979   334  6403 I resolv  : doQuery: rcode=0, ancount=2, return value=109
+12-25 23:43:25.979   334  6404 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 23:43:25.980   334  6404 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70586da43a90
+12-25 23:43:25.980   334  6404 I resolv  : doQuery: rcode=0, ancount=2, return value=85
+12-25 23:43:25.980  4752  4789 D TrafficStats: tagSocket(234) with statsTag=0xffffffff, statsUid=-1
+12-25 23:43:26.002  4752  4770 I VELVET-ALARM: crash: IllegalStateException: TEST crash from the automated device check — please delete · at com.ranjithkb.radionative.DeviceTest.t12_crash_report_saved_and_sent(DeviceTest.kt:427)
+12-25 23:43:26.003   866   924 D EGL_emulation: app_time_stats: avg=286.04ms min=83.39ms max=1065.93ms count=6
+12-25 23:43:26.007   334  6408 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-25 23:43:26.008   334  6409 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 23:43:26.008   334  6410 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 23:43:26.011   334  6409 I resolv  : res_nsend: used send_dg 272 terrno: 0
+12-25 23:43:26.011   334  6409 I resolv  : doQuery: rcode=0, ancount=8, return value=272
+12-25 23:43:26.012   334  6410 I resolv  : res_nsend: used send_dg 176 terrno: 0
+12-25 23:43:26.012   334  6410 I resolv  : doQuery: rcode=0, ancount=8, return value=176
+12-25 23:43:26.013  4752  4897 D TrafficStats: tagSocket(237) with statsTag=0xffffffff, statsUid=-1
+12-25 23:43:26.047   397   499 D audioserver: FGS Logger Transaction failed
+12-25 23:43:26.047   397   499 D audioserver: -129
+12-25 23:43:26.166  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:43:26.167  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:43:26.169  1587  2132 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-25 23:43:26.170  1587  2132 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-25 23:43:26.174   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:43:26.179   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:43:26.181   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:43:26.181   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:43:26.181   866   866 W ConstraintSet: id unknown icon
+12-25 23:43:26.181   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:43:26.181   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:43:26.181   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:43:26.182   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:43:26.182   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:43:26.182   866   866 W ConstraintSet: id unknown settings
+12-25 23:43:26.182   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:43:26.182   866   866 W ConstraintSet: id unknown cancel
+12-25 23:43:26.185   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:43:26.185   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:43:26.186   866   866 W ConstraintSet: id unknown icon
+12-25 23:43:26.186   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:43:26.186   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:43:26.186   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:43:26.186   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:43:26.186   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:43:26.187   866   866 W ConstraintSet: id unknown settings
+12-25 23:43:26.187   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:43:26.187   866   866 W ConstraintSet: id unknown cancel
+12-25 23:43:26.216   334   360 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.04ms>
+12-25 23:43:26.216   334   360 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.02ms>
+12-25 23:43:26.216   334   360 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.04ms>
+12-25 23:43:26.216   334   360 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.01ms>
+12-25 23:43:26.376   866   923 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+12-25 23:43:26.378   866   866 W ConstraintSet: id unknown center_vertical_guideline
+12-25 23:43:26.379   866   866 W ConstraintSet: id unknown action_button_guideline
+12-25 23:43:26.379   866   866 W ConstraintSet: id unknown icon
+12-25 23:43:26.379   866   866 W ConstraintSet: id unknown media_seamless
+12-25 23:43:26.379   866   866 W ConstraintSet: id unknown media_action_barrier_start
+12-25 23:43:26.379   866   866 W ConstraintSet: id unknown media_action_barrier_end
+12-25 23:43:26.379   866   866 W ConstraintSet: id unknown media_action_barrier_top
+12-25 23:43:26.380   866   866 W ConstraintSet: id unknown remove_text
+12-25 23:43:26.380   866   866 W ConstraintSet: id unknown settings
+12-25 23:43:26.380   866   866 W ConstraintSet: id unknown dismiss
+12-25 23:43:26.380   866   866 W ConstraintSet: id unknown cancel
+12-25 23:43:26.736   334  6411 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-25 23:43:26.737   334  6413 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 23:43:26.737   334  6412 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 23:43:26.739   334  6412 I resolv  : res_nsend: used send_dg 70 terrno: 0
+12-25 23:43:26.740   334  6412 I resolv  : doQuery: rcode=0, ancount=1, return value=70
+12-25 23:43:26.741   334  6413 I resolv  : res_nsend: used send_dg 58 terrno: 0
+12-25 23:43:26.741   334  6413 I resolv  : doQuery: rcode=0, ancount=1, return value=58
+12-25 23:43:26.742  4752  4897 D TrafficStats: tagSocket(234) with statsTag=0xffffffff, statsUid=-1
+12-25 23:43:27.436  4752  4752 I MediaController: Release 34ada40 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-25 23:43:27.759  4752  4752 I MediaController: Release 477771f [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-25 23:43:27.759  4752  4752 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-25 23:43:27.761  4752  4770 I TestRunner: finished: t12_crash_report_saved_and_sent(com.ranjithkb.radionative.DeviceTest)

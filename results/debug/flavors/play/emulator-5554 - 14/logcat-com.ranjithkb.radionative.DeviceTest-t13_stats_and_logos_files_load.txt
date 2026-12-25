@@ -1,0 +1,14 @@
+12-25 23:43:27.762  4752  4770 I TestRunner: started: t13_stats_and_logos_files_load(com.ranjithkb.radionative.DeviceTest)
+12-25 23:43:27.765  4752  4752 I MediaController: Init 4cdd01e [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:43:27.772   334  6415 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+12-25 23:43:27.773   334  6417 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 23:43:27.773   334  6416 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 23:43:27.774   334  6416 I resolv  : res_nsend: used send_dg 87 terrno: 0
+12-25 23:43:27.774   334  6416 I resolv  : doQuery: rcode=0, ancount=2, return value=87
+12-25 23:43:27.776   334  6417 I resolv  : res_nsend: used send_dg 63 terrno: 0
+12-25 23:43:27.776   334  6417 I resolv  : doQuery: rcode=0, ancount=2, return value=63
+12-25 23:43:27.777  4752  4897 D TrafficStats: tagSocket(132) with statsTag=0xffffffff, statsUid=-1
+12-25 23:43:28.480  4752  4770 I VELVET-TEST: stats: 500 heard, 115 rated
+12-25 23:43:28.481  4752  4752 I MediaController: Release 4cdd01e [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-25 23:43:28.482  4752  4752 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-25 23:43:28.484  4752  4770 I TestRunner: finished: t13_stats_and_logos_files_load(com.ranjithkb.radionative.DeviceTest)

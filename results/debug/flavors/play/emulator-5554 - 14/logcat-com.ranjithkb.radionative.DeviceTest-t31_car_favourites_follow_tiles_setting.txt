@@ -1,0 +1,7 @@
+12-25 23:47:58.368  4752  4770 I TestRunner: started: t31_car_favourites_follow_tiles_setting(com.ranjithkb.radionative.DeviceTest)
+12-25 23:47:58.372  4752  4752 I MediaController: Init 74e046 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+12-25 23:47:58.374   134   134 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-25 23:47:58.375  7033  7050 I Gralloc4: mapper 4.x is not supported
+12-25 23:47:58.444  4752  4752 I MediaController: Release 74e046 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+12-25 23:47:58.444  4752  4752 I VELVET-PLAY: pause by com.ranjithkb.radio
+12-25 23:47:58.446  4752  4770 I TestRunner: finished: t31_car_favourites_follow_tiles_setting(com.ranjithkb.radionative.DeviceTest)
