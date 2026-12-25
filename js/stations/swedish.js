@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      280
+      128
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -235,7 +235,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      328,
+      304,
       128
     ]
   },
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://sstream.ueteknik.se/listen/wolffm/radio.mp3"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -280,7 +280,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      98
+      88
     ]
   },
   {
@@ -387,7 +387,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      32
+      128
     ]
   },
   {
@@ -512,7 +512,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      114
+      102
     ]
   },
   {
@@ -606,7 +606,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      160
     ]
   },
   {
@@ -675,7 +675,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      312
+      248
     ]
   },
   {
@@ -1167,7 +1167,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "br": [
-      110
+      184
     ]
   },
   {
@@ -1311,7 +1311,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      112
+      160
     ]
   },
   {
@@ -1325,6 +1325,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "julradion-jouluradio",
+    "name": "Julradion (Jouluradio)",
+    "category": "music",
+    "streams": [
+      "https://aud-stream-jouluradio02.nm-elemental.nelonenmedia.fi/master.m3u8"
+    ],
+    "added": "2026-12-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

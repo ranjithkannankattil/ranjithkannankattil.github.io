@@ -249,8 +249,8 @@ window.STATIONS = [
     "where": "South Africa",
     "br": [
       64,
-      0,
-      0
+      64,
+      64
     ]
   },
   {
@@ -322,10 +322,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/otr"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      64
-    ]
+    "where": "US"
   },
   {
     "id": "walm-2-hd",
@@ -361,7 +358,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      192
+    ]
   },
   {
     "id": "times-radio",
@@ -549,8 +549,8 @@ window.STATIONS = [
     "name": "CJAD 800",
     "category": "canada",
     "streams": [
-      "https://26303.live.streamtheworld.com/CJADAM_SC",
-      "https://26183.live.streamtheworld.com/CJADAM_SC"
+      "https://26183.live.streamtheworld.com/CJADAM_SC",
+      "https://26303.live.streamtheworld.com/CJADAM_SC"
     ],
     "added": "2026-10-24",
     "where": "Canada",
@@ -668,10 +668,7 @@ window.STATIONS = [
       "https://radio.localstreamgh.com/listen/ahenfie_radio_/radio.mp3"
     ],
     "added": "2026-10-26",
-    "where": "Ghana",
-    "br": [
-      192
-    ]
+    "where": "Ghana"
   },
   {
     "id": "rte-radio-1",
@@ -694,7 +691,10 @@ window.STATIONS = [
       "https://streamer.radio.co/s81d30349a/low"
     ],
     "added": "2026-10-26",
-    "where": "US"
+    "where": "US",
+    "br": [
+      64
+    ]
   },
   {
     "id": "gb-news-uk-48k-eaac",
@@ -1044,7 +1044,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "where": "Malaysia",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "cna-938-live-singapore",
@@ -1094,7 +1096,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "where": "US",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-east",
@@ -1546,7 +1550,7 @@ window.STATIONS = [
     "where": "South Africa",
     "br": [
       32,
-      0
+      64
     ]
   },
   {
@@ -1865,4 +1869,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

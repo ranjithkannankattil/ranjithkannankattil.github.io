@@ -385,7 +385,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      96
+      97
     ]
   },
   {
@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      942
+      1296
     ]
   },
   {
@@ -1427,6 +1427,24 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "knob-bear-fm-ambience",
+    "name": "Knob Bear FM - Ambience",
+    "category": "music",
+    "streams": [
+      "https://fm.knobbear.com/listen/knobbear.fm/radio.mp3"
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "id": "touhou-radio",
+    "name": "Touhou Radio",
+    "category": "music",
+    "streams": [
+      "https://touhou.uchuu.top/stream/aac"
+    ],
+    "added": "2026-12-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

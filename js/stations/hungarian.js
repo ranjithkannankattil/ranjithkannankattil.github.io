@@ -161,9 +161,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "cool-fm-xbeat",
@@ -1085,9 +1083,7 @@ window.STATIONS = [
       "https://clubflashh.streammachine.co.uk/stream/clubflashh"
     ],
     "added": "2026-11-02",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "szent-korona-radio",
@@ -1717,7 +1713,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      160
+      192
     ]
   },
   {
@@ -1745,4 +1741,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

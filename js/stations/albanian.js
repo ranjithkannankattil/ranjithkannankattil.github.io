@@ -646,7 +646,9 @@ window.STATIONS = [
       "https://business.playfm.al:8170/paperplay"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-dielli",
@@ -883,7 +885,10 @@ window.STATIONS = [
     "streams": [
       "https://sonicpanel.totalstreaming.net:8016/stream"
     ],
-    "added": "2026-12-24"
+    "added": "2026-12-24",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

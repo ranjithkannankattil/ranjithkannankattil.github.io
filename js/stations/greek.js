@@ -362,9 +362,7 @@ window.STATIONS = [
     "streams": [
       "https://best.live24.gr/best1222"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "100-3",
@@ -1094,7 +1092,9 @@ window.STATIONS = [
       "https://sp1.19cloudsnetwork.gr/8008/stream?1701442520261"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "sokfm-104-8",
@@ -1572,9 +1572,7 @@ window.STATIONS = [
       "https://netradio.live24.gr/best1222"
     ],
     "added": "2026-11-06",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "1st-greek-hits-radio",
@@ -1745,4 +1743,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

@@ -373,6 +373,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "colour-radio",
+    "name": "Colour Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/uo3gmts0ilivv"
+    ],
+    "added": "2026-12-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

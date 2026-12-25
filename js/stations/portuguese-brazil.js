@@ -195,9 +195,7 @@ window.STATIONS = [
     "streams": [
       "https://27583.live.streamtheworld.com/NOVABRASIL_RIOAAC.aac?1771933348412"
     ],
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "kiss-fm-92-5-sao-paulo",
@@ -206,9 +204,7 @@ window.STATIONS = [
     "streams": [
       "https://26593.live.streamtheworld.com/RADIO_KISSFM_ADP.aac"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "super-radio-tupi-96-5",
@@ -228,9 +224,7 @@ window.STATIONS = [
     "streams": [
       "https://26573.live.streamtheworld.com/MELODIAFMAAC.aac?1771864900231"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "smooth-jazz-lounge",
@@ -426,9 +420,7 @@ window.STATIONS = [
     "streams": [
       "https://27573.live.streamtheworld.com/POSITIVIDADE_FM_SC"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "mgt-gospel",
@@ -461,9 +453,7 @@ window.STATIONS = [
       "https://26573.live.streamtheworld.com/JBFMAAC.aac?1771934687401"
     ],
     "added": "2026-10-22",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "radio-motel",
@@ -1558,7 +1548,9 @@ window.STATIONS = [
       "https://24253.live.streamtheworld.com/RADIO_ELDORADOAAC/HLS/playlist.m3u8"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-roquette-pinto",
@@ -1673,7 +1665,9 @@ window.STATIONS = [
       "https://27393.live.streamtheworld.com:443/ATL_FLO.mp3"
     ],
     "added": "2026-11-08",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "lightness-of-rock",
@@ -1736,4 +1730,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

@@ -158,8 +158,9 @@ window.STATIONS = [
       "https://stream1.radionepal.gov.np/live/"
     ],
     "added": "2026-11-13",
-    "offline": true,
-    "hidden": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "dhadkan-fm-91-8-mhz",
@@ -276,7 +277,10 @@ window.STATIONS = [
     "streams": [
       "https://live.itech.host:9358/stream"
     ],
-    "added": "2026-12-24"
+    "added": "2026-12-24",
+    "br": [
+      32
+    ]
   },
   {
     "id": "radio-resunga",
@@ -285,7 +289,10 @@ window.STATIONS = [
     "streams": [
       "https://live.itech.host:3260/stream"
     ],
-    "added": "2026-12-24"
+    "added": "2026-12-24",
+    "br": [
+      32
+    ]
   },
   {
     "id": "krishnasar-fm",
@@ -294,7 +301,35 @@ window.STATIONS = [
     "streams": [
       "https://live.itech.host:8434/stream"
     ],
-    "added": "2026-12-24"
+    "added": "2026-12-24",
+    "offline": true
+  },
+  {
+    "id": "vijaya-fm",
+    "name": "Vijaya FM",
+    "category": "music",
+    "streams": [
+      "https://live.itech.host:3320/stream?1747030952956="
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "id": "radio-amargadhi",
+    "name": "Radio Amargadhi",
+    "category": "music",
+    "streams": [
+      "https://live.itech.host:8927/stream"
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "id": "galyang-fm",
+    "name": "Galyang FM",
+    "category": "music",
+    "streams": [
+      "https://live.itech.host:9107/stream"
+    ],
+    "added": "2026-12-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

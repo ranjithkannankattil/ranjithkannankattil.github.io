@@ -1131,9 +1131,7 @@ window.STATIONS = [
       "https://cast1.my-control-panel.com/proxy/sibukafm/sibuka"
     ],
     "added": "2026-12-11",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "mikwekwe-fm",
@@ -1778,4 +1776,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

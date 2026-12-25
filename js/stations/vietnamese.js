@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      202
+      203
     ]
   },
   {
@@ -277,7 +277,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      699
+      705
     ]
   },
   {
@@ -288,7 +288,9 @@ window.STATIONS = [
       "https://cast4.servcast.net/proxy/longpham2/stream"
     ],
     "added": "2026-12-23",
-    "offline": true
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

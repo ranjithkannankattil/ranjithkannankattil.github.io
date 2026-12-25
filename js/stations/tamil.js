@@ -256,6 +256,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -369,6 +372,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
+    ],
+    "br": [
+      79
     ]
   },
   {
@@ -387,7 +393,9 @@ window.STATIONS = [
     "streams": [
       "https://cast4.asurahosting.com/proxy/neville/stream"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "minnal-fm",
@@ -546,7 +554,10 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      80
+    ]
   },
   {
     "id": "mellisai-fm",
@@ -557,7 +568,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      320
+      96
     ]
   },
   {
@@ -794,7 +805,10 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      78
+    ]
   },
   {
     "id": "oli-968",
@@ -1928,4 +1942,4 @@ window.STATIONS = [
     "added": "2026-12-24"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

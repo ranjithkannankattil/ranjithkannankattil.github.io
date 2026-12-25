@@ -253,6 +253,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "voice-of-grace-gospel-radio",
+    "name": "Voice of Grace Gospel Radio",
+    "category": "devotional",
+    "streams": [
+      "https://voice-of-grace-gospel-radio-40ec2f52.radiocult.fm/stream"
+    ],
+    "added": "2026-12-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

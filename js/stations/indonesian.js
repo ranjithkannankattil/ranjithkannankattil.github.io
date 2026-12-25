@@ -227,6 +227,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streaming.klcbsofficial.com/listen/newage/klcbs-newage"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -249,9 +252,7 @@ window.STATIONS = [
     "streams": [
       "https://a2.siar.us//listen//suarasoneta//radio.mp3"
     ],
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro-3-kbrn",
@@ -520,7 +521,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.klcbsofficial.com/listen/fusion/klcbs-fusion"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      128
+    ]
   },
   {
     "id": "amandit-93-9-fm",
@@ -871,7 +875,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1070,7 +1074,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.klcbsofficial.com/listen/tropical/klcbs-tropical"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "sti-fm-nunukan",
@@ -1710,9 +1717,7 @@ window.STATIONS = [
       "https://stream.radioalikhwan.com/listen/delta_fm_makassar/hd"
     ],
     "added": "2026-11-25",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "voks-radio-bandung",
@@ -1721,7 +1726,10 @@ window.STATIONS = [
     "streams": [
       "https://a7.alhastream.com:4000/radio"
     ],
-    "added": "2026-12-24"
+    "added": "2026-12-24",
+    "br": [
+      128
+    ]
   },
   {
     "id": "candisewu-fm-klaten",
@@ -1730,7 +1738,10 @@ window.STATIONS = [
     "streams": [
       "https://i.klikhost.com:9614/stream"
     ],
-    "added": "2026-12-24"
+    "added": "2026-12-24",
+    "br": [
+      64
+    ]
   },
   {
     "id": "mataram-radio-city",
@@ -1739,7 +1750,10 @@ window.STATIONS = [
     "streams": [
       "https://a12.siar.us/listen/mataramraydionet/stream"
     ],
-    "added": "2026-12-24"
+    "added": "2026-12-24",
+    "br": [
+      48
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

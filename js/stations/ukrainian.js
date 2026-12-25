@@ -479,7 +479,10 @@ window.STATIONS = [
     "streams": [
       "https://cast.mediaonline.net.ua/loungefm320"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-jazz-gold-fm",
@@ -1053,7 +1056,9 @@ window.STATIONS = [
       "https://ponchofm.com/poncho"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-fiorda",
@@ -1723,9 +1728,7 @@ window.STATIONS = [
       "https://listen7.myradio24.com/radiometal"
     ],
     "added": "2026-12-04",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radio-felichita",
@@ -1752,4 +1755,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

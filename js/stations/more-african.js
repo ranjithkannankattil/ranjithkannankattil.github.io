@@ -226,9 +226,7 @@ window.STATIONS = [
       "https://audio-joyradioafricacom.bisericilive.com/joyradioafricacom.mp3"
     ],
     "added": "2026-12-03",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "tiako-be-la-radio",
@@ -306,7 +304,19 @@ window.STATIONS = [
     "streams": [
       "https://manager11.streamradio.fr:3125/radio"
     ],
-    "added": "2026-12-24"
+    "added": "2026-12-24",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "rna-antananarivo",
+    "name": "Rna Antananarivo",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/p1zt1ahsks8uv"
+    ],
+    "added": "2026-12-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

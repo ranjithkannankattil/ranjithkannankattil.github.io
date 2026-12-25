@@ -140,9 +140,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -498,4 +495,4 @@ window.STATIONS = [
     "added": "2026-12-23"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

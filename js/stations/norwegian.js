@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      192,
+      191,
       128
     ]
   },
@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      191
+      192
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      191
+      192
     ]
   },
   {
@@ -760,7 +760,9 @@ window.STATIONS = [
       "https://listen.radioking.com/radio/139750/stream/179842"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "nrk-alltid-nyheter",
@@ -1202,9 +1204,16 @@ window.STATIONS = [
       "https://stream.scansat.no/scansat_hq"
     ],
     "added": "2026-12-10",
-    "br": [
-      256
-    ]
+    "offline": true
+  },
+  {
+    "id": "nrk-p3-norway",
+    "name": "NRK P3 Norway",
+    "category": "music",
+    "streams": [
+      "https://nrk-live-radio-world.akamaized.net/p3/muxed.m3u8"
+    ],
+    "added": "2026-12-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

@@ -163,9 +163,7 @@ window.STATIONS = [
     "streams": [
       "https://27593.live.streamtheworld.com/CARACOL_RADIOAAC_SC"
     ],
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "exa-fm",
@@ -452,7 +450,9 @@ window.STATIONS = [
       "https://27403.live.streamtheworld.com/BLURADIO_SC"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "caracol-radio-colombia",
@@ -462,7 +462,9 @@ window.STATIONS = [
       "https://24253.live.streamtheworld.com/CARACOL_RADIOAAC_SC"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "jesus-is-lord-radio",
@@ -481,13 +483,15 @@ window.STATIONS = [
     "name": "Los 40 Principales México",
     "category": "music",
     "streams": [
+      "https://26183.live.streamtheworld.com/LOS40_MEXICO_SC",
       "https://17813.live.streamtheworld.com/LOS40_MEXICO_SC",
       "https://14843.live.streamtheworld.com/LOS40_MEXICO_SC"
     ],
     "added": "2026-10-22",
     "br": [
       128,
-      128
+      0,
+      0
     ]
   },
   {
@@ -806,7 +810,9 @@ window.STATIONS = [
       "https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-la-romantica",
@@ -997,7 +1003,7 @@ window.STATIONS = [
     "added": "2026-10-29",
     "br": [
       56,
-      0
+      56
     ]
   },
   {
@@ -1248,7 +1254,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1763,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

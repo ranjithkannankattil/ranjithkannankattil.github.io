@@ -132,7 +132,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/3191cc8afa1d559b/3191cc8afa1d559b.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-keonjhar",
@@ -171,4 +172,4 @@ window.STATIONS = [
     "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

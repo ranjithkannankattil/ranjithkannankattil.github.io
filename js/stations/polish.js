@@ -1173,9 +1173,7 @@ window.STATIONS = [
       "https://stream.super.fm:8443/superfm.mp3?1703660705890"
     ],
     "added": "2026-11-03",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "dj-tekness",
@@ -1763,4 +1761,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

@@ -143,7 +143,9 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/526993/stream/585379"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-ava-turkiye",
@@ -349,4 +351,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

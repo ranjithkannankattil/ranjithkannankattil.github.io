@@ -23,7 +23,7 @@ window.STATIONS = [
     ],
     "br": [
       256,
-      0
+      256
     ]
   },
   {
@@ -222,7 +222,7 @@ window.STATIONS = [
       "https://classichitsradio.streamingmedia.it/play"
     ],
     "br": [
-      194
+      195
     ]
   },
   {
@@ -828,7 +828,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      101
+      100
     ]
   },
   {
@@ -909,7 +909,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      128
+      132
     ]
   },
   {
@@ -1230,7 +1230,7 @@ window.STATIONS = [
     "added": "2026-11-03",
     "br": [
       256,
-      256
+      0
     ]
   },
   {
@@ -1741,7 +1741,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      67
+      66
     ]
   },
   {
@@ -1769,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

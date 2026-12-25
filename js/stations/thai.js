@@ -422,7 +422,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      160
+      192
     ]
   },
   {
@@ -889,6 +889,15 @@ window.STATIONS = [
       "https://play-fm965.mcot.net/fm965/fm965.m3u8"
     ],
     "added": "2026-12-24"
+  },
+  {
+    "id": "love-radio-93-fm",
+    "name": "Love Radio 93 FM",
+    "category": "music",
+    "streams": [
+      "https://media.onair.one:8090/onair"
+    ],
+    "added": "2026-12-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

@@ -31,9 +31,7 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/angelfm"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "nhyira-104-5-fm",
@@ -154,7 +152,9 @@ window.STATIONS = [
     "streams": [
       "https://opemsuofm-atunwadigital.streamguys1.com/opemsuofm"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "hello-fm",
@@ -264,9 +264,7 @@ window.STATIONS = [
     "streams": [
       "https://ssl.nexuscast.com:8060/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "luv-fm",
@@ -451,10 +449,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.localstreamgh.com/listen/ahenfie_radio_/radio.mp3"
     ],
-    "added": "2026-10-22",
-    "br": [
-      192
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "sompa-106-5fm-accra",
@@ -539,7 +534,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -650,4 +645,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

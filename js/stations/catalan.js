@@ -544,7 +544,9 @@ window.STATIONS = [
       "https://streaming.enacast.com/radiolaselva56.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-valencianismo",
@@ -683,9 +685,7 @@ window.STATIONS = [
       "https://www.totradio.com:8000/128kbps"
     ],
     "added": "2026-10-25",
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "radio-cornella",
@@ -899,9 +899,7 @@ window.STATIONS = [
       "https://relay.stream.enacast-cloud.com:30400/formenteraradioHD.mp3"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "gum-fm",
@@ -1186,7 +1184,10 @@ window.STATIONS = [
     "streams": [
       "https://streamer.radio.co/s39e9c768a/listen"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-santpedor-90-0fm",
@@ -1753,4 +1754,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

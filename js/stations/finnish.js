@@ -55,7 +55,8 @@ window.STATIONS = [
     ],
     "br": [
       138
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -799,6 +800,24 @@ window.STATIONS = [
     "br": [
       138
     ]
+  },
+  {
+    "id": "lasten-jouluradio",
+    "name": "Lasten jouluradio",
+    "category": "music",
+    "streams": [
+      "https://aud-stream-jouluradio04.nm-elemental.nelonenmedia.fi/master.m3u8"
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "id": "klassinen-joulu-jouluradio",
+    "name": "Klassinen joulu (Jouluradio)",
+    "category": "music",
+    "streams": [
+      "https://aud-stream-jouluradio07.nm-elemental.nelonenmedia.fi/master.m3u8"
+    ],
+    "added": "2026-12-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

@@ -46,7 +46,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/uoscm48onclvv"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -241,7 +241,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -362,4 +362,4 @@ window.STATIONS = [
     "added": "2026-12-06"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

@@ -453,7 +453,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      256
+      320
     ]
   },
   {
@@ -572,7 +572,9 @@ window.STATIONS = [
       "https://29103.live.streamtheworld.com/RADIO_ENERGYAAC_H.aac"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-nova",
@@ -582,7 +584,9 @@ window.STATIONS = [
       "https://25453.live.streamtheworld.com/RADIO_NOVAAAC_H.aac"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "99-7-fm",
@@ -689,7 +693,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      71
+      70
     ]
   },
   {
@@ -850,9 +854,7 @@ window.STATIONS = [
       "https://27913.live.streamtheworld.com/BG_RADIOAAC_H.aac"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "98-6-fm",
@@ -1253,7 +1255,9 @@ window.STATIONS = [
       "https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "bg-radio",
@@ -1469,4 +1473,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

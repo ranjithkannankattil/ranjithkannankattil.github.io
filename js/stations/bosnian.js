@@ -153,7 +153,7 @@ window.STATIONS = [
       "https://zpilipov-geckohost.radioca.st/stream"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -546,7 +546,9 @@ window.STATIONS = [
       "https://server1.tnt.ba/proxy/tnttuzla?mp=/stream1"
     ],
     "added": "2026-11-26",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "jajce",
@@ -705,4 +707,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

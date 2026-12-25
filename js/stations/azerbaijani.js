@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4620
+      3960
     ]
   },
   {
@@ -229,7 +229,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2781
+      2057
     ]
   },
   {
@@ -502,7 +502,10 @@ window.STATIONS = [
     "streams": [
       "https://s0.radioheart.ru:8000/RH20728"
     ],
-    "added": "2026-12-24"
+    "added": "2026-12-24",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

@@ -305,7 +305,7 @@ window.STATIONS = [
     ],
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -449,7 +449,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      192
+    ]
   },
   {
     "id": "bbc-radio-2",
@@ -894,8 +897,8 @@ window.STATIONS = [
     "name": "CBC Music Atlantic (Halifax) MP3 Stream",
     "category": "jazz",
     "streams": [
-      "https://17813.live.streamtheworld.com/CBH_CBC_SC",
-      "https://26183.live.streamtheworld.com/CBH_CBC_SC"
+      "https://26183.live.streamtheworld.com/CBH_CBC_SC",
+      "https://17813.live.streamtheworld.com/CBH_CBC_SC"
     ],
     "added": "2026-10-28",
     "where": "Canada",
@@ -994,14 +997,14 @@ window.STATIONS = [
     "name": "CBC Music Pacific (Vancouver) MP3 Stream",
     "category": "jazz",
     "streams": [
-      "https://17813.live.streamtheworld.com/CBUFM_CBC_SC",
-      "https://26733.live.streamtheworld.com/CBUFM_CBC_SC"
+      "https://26733.live.streamtheworld.com/CBUFM_CBC_SC",
+      "https://17813.live.streamtheworld.com/CBUFM_CBC_SC"
     ],
     "added": "2026-10-30",
     "where": "Canada",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1136,7 +1139,7 @@ window.STATIONS = [
     "added": "2026-11-01",
     "where": "Australia",
     "br": [
-      96
+      97
     ]
   },
   {
@@ -1582,7 +1585,10 @@ window.STATIONS = [
       "https://streamer.radio.co/s81d30349a/low"
     ],
     "added": "2026-11-03",
-    "where": "US"
+    "where": "US",
+    "br": [
+      64
+    ]
   },
   {
     "id": "heart-london-106-2",
@@ -1788,7 +1794,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1888,7 +1894,7 @@ window.STATIONS = [
     "added": "2026-11-07",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1905,4 +1911,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

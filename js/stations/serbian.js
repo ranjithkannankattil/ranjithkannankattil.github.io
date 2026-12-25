@@ -421,6 +421,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streamer.radio.co/s34d2c17d8/listen"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -815,9 +818,7 @@ window.STATIONS = [
       "https://26343.live.streamtheworld.com/SAM10AAC060_SC"
     ],
     "added": "2026-10-28",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "yu-novi-pazar",
@@ -1258,9 +1259,7 @@ window.STATIONS = [
       "https://audio.slobodafm.com:8000/radio.mp3"
     ],
     "added": "2026-11-04",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-s-2000-e",
@@ -1588,7 +1587,9 @@ window.STATIONS = [
       "https://media.srb-streaming.com/stream/radio-sumadija"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "play-radio-urban",
@@ -1723,4 +1724,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

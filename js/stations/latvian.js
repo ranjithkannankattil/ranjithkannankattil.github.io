@@ -325,7 +325,9 @@ window.STATIONS = [
     "streams": [
       "https://29053.live.streamtheworld.com/EHR_SUPERHITS_GOLDAAC.aac"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "true-life-in-god-latvian",
@@ -645,7 +647,9 @@ window.STATIONS = [
       "https://28993.live.streamtheworld.com/EHR_LMT_STRAUMEAAC.aac"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "european-hit-radio-kool-hits",
@@ -792,4 +796,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

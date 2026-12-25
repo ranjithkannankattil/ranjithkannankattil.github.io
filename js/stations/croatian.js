@@ -30,12 +30,12 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://25633.live.streamtheworld.com/PROGRAM2AAC_SC",
-      "https://27743.live.streamtheworld.com/PROGRAM2AAC_SC",
-      "https://29344.live.streamtheworld.com/PROGRAM2AAC_SC"
+      "https://29344.live.streamtheworld.com/PROGRAM2AAC_SC",
+      "https://27743.live.streamtheworld.com/PROGRAM2AAC_SC"
     ],
     "br": [
       64,
-      0,
+      64,
       0
     ]
   },
@@ -421,7 +421,7 @@ window.STATIONS = [
     "added": "2026-10-24",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -527,7 +527,7 @@ window.STATIONS = [
     "added": "2026-10-27",
     "br": [
       64,
-      0
+      64
     ]
   },
   {
@@ -626,8 +626,8 @@ window.STATIONS = [
     "added": "2026-10-28",
     "br": [
       64,
-      0,
-      0
+      64,
+      64
     ]
   },
   {
@@ -647,11 +647,13 @@ window.STATIONS = [
     "name": "HRT Glas Hrvatske",
     "category": "music",
     "streams": [
+      "https://27793.live.streamtheworld.com/VOICEOFCROATIAAAC_SC",
       "https://25693.live.streamtheworld.com/VOICEOFCROATIAAAC_SC"
     ],
     "added": "2026-10-28",
     "br": [
-      64
+      64,
+      0
     ]
   },
   {
@@ -875,7 +877,7 @@ window.STATIONS = [
     "added": "2026-11-01",
     "br": [
       64,
-      0
+      64
     ]
   },
   {
@@ -970,9 +972,7 @@ window.STATIONS = [
       "https://cast5.asurahosting.com/proxy/tvornica_main/stream"
     ],
     "added": "2026-11-12",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-dalmacija",
@@ -1520,7 +1520,9 @@ window.STATIONS = [
       "https://29053.live.streamtheworld.com/HR_CHRISTMASAAC.aac?dist=bozic-program&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&gdpr=0&burst-time=15&sbmid=4b5fd00b-9cbc-4d84-9a18-520e9212fd47"
     ],
     "added": "2026-12-23",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "hr-hrvatski-radio-tambure",
@@ -1535,4 +1537,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

@@ -88,8 +88,8 @@ window.STATIONS = [
       "https://stream.zeno.fm/26ea0anpms8uv"
     ],
     "br": [
-      128,
-      128
+      64,
+      64
     ]
   },
   {
@@ -234,7 +234,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      0
+      320
     ]
   },
   {
@@ -614,7 +614,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -887,10 +887,7 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8040/stream"
     ],
-    "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "102-4-bhestfriend-fm",
@@ -1064,10 +1061,7 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8024/stream"
     ],
-    "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "raudio-bai-fm",
@@ -1100,10 +1094,7 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8094/stream"
     ],
-    "added": "2026-12-05",
-    "br": [
-      96
-    ]
+    "added": "2026-12-05"
   },
   {
     "id": "glitchy-radio",
@@ -1154,4 +1145,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

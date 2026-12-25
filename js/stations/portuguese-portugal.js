@@ -75,7 +75,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      0
+      64
     ]
   },
   {
@@ -132,8 +132,9 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      166
-    ]
+      169
+    ],
+    "offline": true
   },
   {
     "id": "m80-radio-ballads",
@@ -165,7 +166,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -176,7 +177,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8060.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -236,7 +237,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -258,7 +259,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -281,8 +282,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      190,
-      190
+      184,
+      184
     ]
   },
   {
@@ -315,7 +316,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      167
+      168
     ]
   },
   {
@@ -326,7 +327,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -383,9 +384,8 @@ window.STATIONS = [
     ],
     "br": [
       262,
-      259
-    ],
-    "offline": true
+      260
+    ]
   },
   {
     "id": "rca-radio-clube-de-armamar",
@@ -439,7 +439,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -462,7 +462,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -474,7 +474,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      172
+      168
     ]
   },
   {
@@ -486,7 +486,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      171
+      170
     ]
   },
   {
@@ -530,9 +530,7 @@ window.STATIONS = [
       "https://25693.live.streamtheworld.com/RFM_LATINASAAC.aac"
     ],
     "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-nova-era",
@@ -567,7 +565,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      163
+      165
     ]
   },
   {
@@ -615,7 +613,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -749,7 +747,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "br": [
       128,
-      128
+      127
     ]
   },
   {
@@ -772,7 +770,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -853,7 +851,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -913,7 +911,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1070,7 +1068,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      127,
+      128,
       128
     ]
   },
@@ -1130,7 +1128,9 @@ window.STATIONS = [
       "https://25453.live.streamtheworld.com/DANCEONTHEFLOORAAC.aac"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "posto-emissor-do-funchal-pef-canal-2-fm",
@@ -1392,7 +1392,9 @@ window.STATIONS = [
       "https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac"
     ],
     "added": "2026-11-04",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-alto-minho",
@@ -1451,7 +1453,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      169
+      170
     ]
   },
   {
@@ -1461,10 +1463,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sf5c3ab01d/listen"
     ],
-    "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "added": "2026-11-05"
   },
   {
     "id": "jovembsk-dance",
@@ -1565,7 +1564,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1601,7 +1600,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      164
+      165
     ]
   },
   {
@@ -1773,4 +1772,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -208,7 +208,9 @@ window.STATIONS = [
       "https://27033.live.streamtheworld.com/CBU2FM_CBC_SC"
     ],
     "where": "Canada",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "wnyc-93-9-fm",
@@ -621,7 +623,7 @@ window.STATIONS = [
     "where": "US",
     "br": [
       32,
-      0
+      32
     ]
   },
   {
@@ -665,8 +667,8 @@ window.STATIONS = [
     "name": "CBC Radio One - Toronto, ON",
     "category": "canada",
     "streams": [
-      "https://17813.live.streamtheworld.com/CBLAFM_CBC_SC",
-      "https://26183.live.streamtheworld.com/CBLAFM_CBC_SC"
+      "https://26183.live.streamtheworld.com/CBLAFM_CBC_SC",
+      "https://17813.live.streamtheworld.com/CBLAFM_CBC_SC"
     ],
     "added": "2026-10-28",
     "where": "Canada",
@@ -815,10 +817,7 @@ window.STATIONS = [
       "https://radio.localstreamgh.com/listen/ahenfie_radio_/radio.mp3"
     ],
     "added": "2026-10-30",
-    "where": "Ghana",
-    "br": [
-      192
-    ]
+    "where": "Ghana"
   },
   {
     "id": "truckers-radio-usa",
@@ -828,7 +827,10 @@ window.STATIONS = [
       "https://streamer.radio.co/s81d30349a/low"
     ],
     "added": "2026-10-31",
-    "where": "US"
+    "where": "US",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-vaticana-english",
@@ -924,7 +926,9 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "where": "Malaysia",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "talksport",
@@ -1249,7 +1253,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1601,14 +1605,14 @@ window.STATIONS = [
     "name": "CBC Radio One - Ottawa, ON",
     "category": "canada",
     "streams": [
-      "https://17813.live.streamtheworld.com/CBOFM_CBC_SC",
-      "https://26733.live.streamtheworld.com/CBOFM_CBC_SC"
+      "https://26733.live.streamtheworld.com/CBOFM_CBC_SC",
+      "https://17813.live.streamtheworld.com/CBOFM_CBC_SC"
     ],
     "added": "2026-11-09",
     "where": "Canada",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -1629,8 +1633,8 @@ window.STATIONS = [
     "name": "CBC Radio One - Prince George, BC",
     "category": "canada",
     "streams": [
-      "https://26373.live.streamtheworld.com/CBYGFM_CBC_SC",
-      "https://27033.live.streamtheworld.com/CBYGFM_CBC_SC"
+      "https://27033.live.streamtheworld.com/CBYGFM_CBC_SC",
+      "https://26373.live.streamtheworld.com/CBYGFM_CBC_SC"
     ],
     "added": "2026-11-10",
     "where": "Canada",
@@ -1683,12 +1687,14 @@ window.STATIONS = [
     "name": "CBC Radio One - Thunder Bay, ON",
     "category": "canada",
     "streams": [
+      "https://26183.live.streamtheworld.com/CBQTFM_CBC_SC",
       "https://17813.live.streamtheworld.com/CBQTFM_CBC_SC"
     ],
     "added": "2026-11-10",
     "where": "Canada",
     "br": [
-      128
+      128,
+      0
     ]
   },
   {
@@ -1729,7 +1735,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       48,
-      0
+      48
     ]
   },
   {
@@ -1903,4 +1909,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";

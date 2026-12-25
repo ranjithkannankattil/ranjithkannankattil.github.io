@@ -312,9 +312,7 @@ window.STATIONS = [
     "streams": [
       "https://rfe04.akacast.akamaistream.net/7/509/437762/v1/ibb.akacast.akamaistream.net/rfe04.m3u"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "station-13",
@@ -1695,4 +1693,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-24T07:24Z";
+window.STATIONS_CHECKED = "2026-12-25T07:37Z";
