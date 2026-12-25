@@ -46,11 +46,13 @@ def get(path, tries=3):
 
 def tidy(names):
     """One name per platform: 'Netflix' and 'Netflix Standard with Ads' are the same place to a viewer."""
-    out = []
+    out, had = [], set()
     for n in names or []:
         n = re.sub(r"\s+(Standard|Basic)?\s*with Ads$", "", n).strip()
         n = re.sub(r"\s+(Amazon|Apple TV)\s+Channel$", "", n).strip()
-        if n and n not in out:
+        key = re.sub(r"\W", "", n).lower()   # 'Sony Liv' = 'Sonyliv'
+        if n and key not in had:
+            had.add(key)
             out.append(n)
     return out
 

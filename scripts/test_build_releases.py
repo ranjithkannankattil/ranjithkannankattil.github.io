@@ -13,6 +13,7 @@ def film(where, **k):
 
 def test_tidy_joins_variants():
     assert b.tidy(["Netflix", "Netflix Standard with Ads", "MUBI Amazon Channel", "MUBI"]) == ["Netflix", "MUBI"]
+    assert b.tidy(["Sony Liv", "Sonyliv"]) == ["Sony Liv"]
 
 
 def test_first_seen_date_when_followed_film_arrives():
