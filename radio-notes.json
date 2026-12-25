@@ -2,6 +2,16 @@
  "_help": "Messages shown inside the Radio Velvet app (version 2.3.5 and later), one per app start. Fields: id (unique; change it to show a note again), to (web = website app, play = Google Play app, all), times (how many times each person sees it), until (last day, yyyy-mm-dd, optional), title, text (blank line = new paragraph), button + link (optional; a link 'whatsapp:<message>' opens a WhatsApp chat with Ranjith with that message typed in), sayTimes (true adds 'This note is shown only N times').",
  "notes": [
   {
+   "id": "xmas-2026-12-25",
+   "to": "all",
+   "times": 2,
+   "until": "2026-12-31",
+   "title": "ഏറ്റവും പ്രിയപ്പെട്ട ചങ്ങാതീ! 🎄",
+   "text": "ഹൃദയം നിറഞ്ഞ കൃസ്തുമസാശംസകൾ.\n\nRadio Velvet കേൾക്കുന്നതിന് നന്ദി. എന്നോട് WhatsApp-ൽ ബന്ധപ്പെടൂ.",
+   "button": "Connect with me on WhatsApp",
+   "link": "whatsapp:ക്രിസ്തുമസ് ആശംസകൾ, രഞ്ജിത്! 🎄 (Radio Velvet-ൽ നിന്ന്)"
+  },
+  {
    "id": "day-2026-12-19",
    "to": "all",
    "times": 2,
