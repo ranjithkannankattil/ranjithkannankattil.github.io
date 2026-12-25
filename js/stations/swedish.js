@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      0
+      312
     ]
   },
   {
@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      128
+      280
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -149,7 +149,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -247,7 +247,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      172
+      112
     ]
   },
   {
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://sstream.ueteknik.se/listen/wolffm/radio.mp3"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -280,7 +280,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      88
+      98
     ]
   },
   {
@@ -300,6 +300,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
+    ],
+    "br": [
+      208
     ]
   },
   {
@@ -512,7 +515,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      102
+      114
     ]
   },
   {
@@ -606,7 +609,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      160
+      96
     ]
   },
   {
@@ -675,7 +678,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      248
+      312
     ]
   },
   {
@@ -1167,7 +1170,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "br": [
-      184
+      110
     ]
   },
   {
@@ -1311,7 +1314,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1333,7 +1336,19 @@ window.STATIONS = [
     "streams": [
       "https://aud-stream-jouluradio02.nm-elemental.nelonenmedia.fi/master.m3u8"
     ],
+    "added": "2026-12-25",
+    "br": [
+      138
+    ]
+  },
+  {
+    "id": "guldkanalen-70-tal",
+    "name": "Guldkanalen 70-Tal",
+    "category": "music",
+    "streams": [
+      "https://stream.dbmedia.se/gk70talMP3"
+    ],
     "added": "2026-12-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

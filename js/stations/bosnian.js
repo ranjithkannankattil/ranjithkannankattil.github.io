@@ -153,7 +153,7 @@ window.STATIONS = [
       "https://zpilipov-geckohost.radioca.st/stream"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -558,9 +558,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -704,7 +702,8 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

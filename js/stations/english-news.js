@@ -674,7 +674,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -940,7 +940,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1612,7 +1612,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1640,7 +1640,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1694,7 +1694,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1748,7 +1748,7 @@ window.STATIONS = [
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1800,10 +1800,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "where": "The Philippines",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "info-radio-ghana",
@@ -1909,4 +1906,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

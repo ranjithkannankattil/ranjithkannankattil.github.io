@@ -274,7 +274,7 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -358,10 +358,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      192
-    ]
+    "where": "US"
   },
   {
     "id": "times-radio",
@@ -556,7 +553,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       48,
-      0
+      48
     ]
   },
   {
@@ -1869,4 +1866,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

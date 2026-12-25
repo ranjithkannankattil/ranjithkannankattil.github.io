@@ -472,7 +472,10 @@ window.STATIONS = [
     "streams": [
       "https://granada-copesedes-rrcast.flumotion.com/copesedes/granada-low.mp3"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      56
+    ]
   },
   {
     "id": "canal-fiesta-radio",
@@ -1760,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

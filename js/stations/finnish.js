@@ -808,7 +808,10 @@ window.STATIONS = [
     "streams": [
       "https://aud-stream-jouluradio04.nm-elemental.nelonenmedia.fi/master.m3u8"
     ],
-    "added": "2026-12-25"
+    "added": "2026-12-25",
+    "br": [
+      138
+    ]
   },
   {
     "id": "klassinen-joulu-jouluradio",
@@ -817,7 +820,10 @@ window.STATIONS = [
     "streams": [
       "https://aud-stream-jouluradio07.nm-elemental.nelonenmedia.fi/master.m3u8"
     ],
-    "added": "2026-12-25"
+    "added": "2026-12-25",
+    "br": [
+      138
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

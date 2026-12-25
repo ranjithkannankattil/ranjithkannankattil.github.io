@@ -312,7 +312,9 @@ window.STATIONS = [
     "streams": [
       "https://rfe04.akacast.akamaistream.net/7/509/437762/v1/ibb.akacast.akamaistream.net/rfe04.m3u"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-13",
@@ -455,9 +457,7 @@ window.STATIONS = [
       "https://aircast.breaking-bass.ru:8443/air"
     ],
     "added": "2026-10-22",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "101-ru",
@@ -1693,4 +1693,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

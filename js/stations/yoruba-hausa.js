@@ -261,7 +261,10 @@ window.STATIONS = [
     "streams": [
       "https://voice-of-grace-gospel-radio-40ec2f52.radiocult.fm/stream"
     ],
-    "added": "2026-12-25"
+    "added": "2026-12-25",
+    "br": [
+      160
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

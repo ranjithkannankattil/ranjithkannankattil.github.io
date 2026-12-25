@@ -86,9 +86,7 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/lounge-private"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "star-fm",
@@ -207,9 +205,7 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/chill"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "ehr-ice-ice-party",
@@ -683,9 +679,7 @@ window.STATIONS = [
       "https://stream.rcast.net/63684"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "fred-film-radio",
@@ -796,4 +790,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

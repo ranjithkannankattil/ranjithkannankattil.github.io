@@ -163,7 +163,9 @@ window.STATIONS = [
     "streams": [
       "https://27593.live.streamtheworld.com/CARACOL_RADIOAAC_SC"
     ],
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "exa-fm",
@@ -214,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      66
+      67
     ]
   },
   {
@@ -490,8 +492,8 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       128,
-      0,
-      0
+      128,
+      128
     ]
   },
   {
@@ -1254,7 +1256,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1769,4 +1771,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

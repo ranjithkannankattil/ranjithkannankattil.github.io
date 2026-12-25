@@ -362,7 +362,9 @@ window.STATIONS = [
     "streams": [
       "https://best.live24.gr/best1222"
     ],
-    "offline": true
+    "br": [
+      194
+    ]
   },
   {
     "id": "100-3",
@@ -1572,7 +1574,9 @@ window.STATIONS = [
       "https://netradio.live24.gr/best1222"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "1st-greek-hits-radio",
@@ -1743,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

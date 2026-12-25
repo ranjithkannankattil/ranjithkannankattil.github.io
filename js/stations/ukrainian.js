@@ -207,7 +207,9 @@ window.STATIONS = [
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "24-breaking-live",
@@ -1728,7 +1730,9 @@ window.STATIONS = [
       "https://listen7.myradio24.com/radiometal"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-felichita",
@@ -1755,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

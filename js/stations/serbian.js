@@ -818,7 +818,9 @@ window.STATIONS = [
       "https://26343.live.streamtheworld.com/SAM10AAC060_SC"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "yu-novi-pazar",
@@ -1724,4 +1726,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

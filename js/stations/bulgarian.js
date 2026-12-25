@@ -854,7 +854,9 @@ window.STATIONS = [
       "https://27913.live.streamtheworld.com/BG_RADIOAAC_H.aac"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "98-6-fm",
@@ -1473,4 +1475,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

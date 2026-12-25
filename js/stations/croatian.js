@@ -653,7 +653,7 @@ window.STATIONS = [
     "added": "2026-10-28",
     "br": [
       64,
-      0
+      64
     ]
   },
   {
@@ -972,7 +972,9 @@ window.STATIONS = [
       "https://cast5.asurahosting.com/proxy/tvornica_main/stream"
     ],
     "added": "2026-11-12",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-dalmacija",
@@ -1220,9 +1222,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1537,4 +1537,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

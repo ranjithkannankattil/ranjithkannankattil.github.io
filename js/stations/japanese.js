@@ -385,7 +385,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      97
+      96
     ]
   },
   {
@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1296
+      1246
     ]
   },
   {
@@ -441,7 +441,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1437
+      1455
     ]
   },
   {
@@ -451,8 +451,7 @@ window.STATIONS = [
     "streams": [
       "https://channel_2.waveani.fun/stream"
     ],
-    "added": "2026-10-22",
-    "offline": true
+    "added": "2026-10-22"
   },
   {
     "id": "animenfo-radio",
@@ -1258,10 +1257,7 @@ window.STATIONS = [
     "streams": [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
-    "added": "2026-12-12",
-    "br": [
-      192
-    ]
+    "added": "2026-12-12"
   },
   {
     "id": "soundbox-hashnix",
@@ -1435,7 +1431,10 @@ window.STATIONS = [
     "streams": [
       "https://fm.knobbear.com/listen/knobbear.fm/radio.mp3"
     ],
-    "added": "2026-12-25"
+    "added": "2026-12-25",
+    "br": [
+      192
+    ]
   },
   {
     "id": "touhou-radio",
@@ -1447,4 +1446,4 @@ window.STATIONS = [
     "added": "2026-12-25"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

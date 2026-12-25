@@ -195,7 +195,9 @@ window.STATIONS = [
     "streams": [
       "https://27583.live.streamtheworld.com/NOVABRASIL_RIOAAC.aac?1771933348412"
     ],
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "kiss-fm-92-5-sao-paulo",
@@ -204,7 +206,9 @@ window.STATIONS = [
     "streams": [
       "https://26593.live.streamtheworld.com/RADIO_KISSFM_ADP.aac"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "super-radio-tupi-96-5",
@@ -224,7 +228,9 @@ window.STATIONS = [
     "streams": [
       "https://26573.live.streamtheworld.com/MELODIAFMAAC.aac?1771864900231"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "smooth-jazz-lounge",
@@ -420,7 +426,9 @@ window.STATIONS = [
     "streams": [
       "https://27573.live.streamtheworld.com/POSITIVIDADE_FM_SC"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "mgt-gospel",
@@ -429,9 +437,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.mgtradio.net/radio/8040/aac"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "jb-fm",
@@ -453,7 +459,9 @@ window.STATIONS = [
       "https://26573.live.streamtheworld.com/JBFMAAC.aac?1771934687401"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "radio-motel",
@@ -789,7 +797,8 @@ window.STATIONS = [
       "https://8214.brasilstream.com.br/stream"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "98-rock",
@@ -1476,9 +1485,7 @@ window.STATIONS = [
       "https://cast.mgtradio.net/radio/8050/aac"
     ],
     "added": "2026-11-05",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-gospel-hits",
@@ -1730,4 +1737,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

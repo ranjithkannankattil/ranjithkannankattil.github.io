@@ -86,7 +86,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/umunthu"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -162,7 +162,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/yetu"
     ],
     "br": [
-      64
+      120
     ]
   },
   {
@@ -552,4 +552,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

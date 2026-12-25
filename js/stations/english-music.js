@@ -449,10 +449,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      192
-    ]
+    "where": "US"
   },
   {
     "id": "bbc-radio-2",
@@ -904,7 +901,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1004,7 +1001,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1139,7 +1136,7 @@ window.STATIONS = [
     "added": "2026-11-01",
     "where": "Australia",
     "br": [
-      97
+      96
     ]
   },
   {
@@ -1794,7 +1791,7 @@ window.STATIONS = [
     "where": "Canada",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -1894,7 +1891,7 @@ window.STATIONS = [
     "added": "2026-11-07",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1911,4 +1908,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

@@ -31,7 +31,9 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/angelfm"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "nhyira-104-5-fm",
@@ -362,7 +364,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/249ba9e1q0quv"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -534,7 +536,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      56
     ]
   },
   {
@@ -645,4 +647,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      80
+      56
     ]
   },
   {
@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      144
+      148
     ]
   },
   {
@@ -1001,7 +1001,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/1036"
     ],
-    "added": "2026-12-07"
+    "added": "2026-12-07",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-770-jerusalem",
@@ -1071,9 +1074,7 @@ window.STATIONS = [
       "https://liveradio.co.il:1100/stream"
     ],
     "added": "2026-12-15",
-    "br": [
-      128
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

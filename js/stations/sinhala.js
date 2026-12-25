@@ -381,7 +381,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/uo3gmts0ilivv"
     ],
-    "added": "2026-12-25"
+    "added": "2026-12-25",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";

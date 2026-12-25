@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      64
+      63
     ]
   },
   {
@@ -447,9 +447,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://stream.radiorakel.no/radiorakel_hq"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -1213,7 +1210,10 @@ window.STATIONS = [
     "streams": [
       "https://nrk-live-radio-world.akamaized.net/p3/muxed.m3u8"
     ],
-    "added": "2026-12-25"
+    "added": "2026-12-25",
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T07:37Z";
+window.STATIONS_CHECKED = "2026-12-25T20:04Z";
