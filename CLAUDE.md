@@ -128,6 +128,11 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
 - **In-app notes**: the app (2.3.5+) shows messages from `radio-notes.json` on the site (id, to web/play/all, times,
   until, title, text, button, link; `whatsapp:<text>` opens a chat with him). His WhatsApp number comes only from the
   private build secret `RADIO_WA_NUMBER`; never put it in code or on the site.
+- **Pictures in notes** (from 2.12.2, his ask 25 Dec 2026, no app update per picture): add `"image"` (must be
+  `https://media.ranjithkb.com/...`; put the poster in `media-incoming/radio/notes/<name>.png`, the Media upload workflow moves
+  it to R2), `"imageAlt"` (what it shows), and `"share": true` + `"shareText"` for a Share picture button. `title` and `text`
+  may be empty for a picture-only note. Apps before 2.12.2 ignore the picture and show only the text, so give picture notes
+  some text while older versions are around. Posters stay in the light theme (cream / plum / gold).
 - **Player look** (2.6.0+, `Eras.kt`): Settings → Player look draws the big player as a radio from one era (1930s cathedral, 1950s valve,
   1960s transistor, 1970s hi-fi receiver, 1980s boombox, 1990s digital tuner); Standard stays the default. Colours: Original radio
   (period materials, its own light/dark page while the player is open) or My colour theme. Knobs work (tuning = station, volume =
