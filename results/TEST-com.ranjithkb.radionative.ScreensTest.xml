@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ranjithkb.radionative.ScreensTest" tests="206" skipped="0" failures="1" errors="0" timestamp="2026-12-25T23:41:55" hostname="runnervmee2he" time="93.683">
+  <properties/>
+  <testcase name="tv04_favourites" classname="com.ranjithkb.radionative.ScreensTest" time="6.527"/>
+  <testcase name="r103_theme_receiver" classname="com.ranjithkb.radionative.ScreensTest" time="1.094"/>
+  <testcase name="v07_alarm_edit" classname="com.ranjithkb.radionative.ScreensTest" time="0.531"/>
+  <testcase name="r17c_big_player_shows_the_station_logo" classname="com.ranjithkb.radionative.ScreensTest" time="0.322"/>
+  <testcase name="r04_tour_says_you_not_info" classname="com.ranjithkb.radionative.ScreensTest" time="0.066"/>
+  <testcase name="tv03_home_malayalam" classname="com.ranjithkb.radionative.ScreensTest" time="0.385"/>
+  <testcase name="n27_car_pictures" classname="com.ranjithkb.radionative.ScreensTest" time="0.149"/>
+  <testcase name="tv02_player" classname="com.ranjithkb.radionative.ScreensTest" time="0.218"/>
+  <testcase name="n19_every_theme" classname="com.ranjithkb.radionative.ScreensTest" time="7.033"/>
+  <testcase name="n10_player_waves_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.326"/>
+  <testcase name="n25_every_font" classname="com.ranjithkb.radionative.ScreensTest" time="2.474"/>
+  <testcase name="n12_alarm" classname="com.ranjithkb.radionative.ScreensTest" time="0.219"/>
+  <testcase name="x06_ml_you" classname="com.ranjithkb.radionative.ScreensTest" time="0.323"/>
+  <testcase name="v40_data_saver" classname="com.ranjithkb.radionative.ScreensTest" time="0.269"/>
+  <testcase name="r09_player_text_stays_put_small" classname="com.ranjithkb.radionative.ScreensTest" time="1.595"/>
+  <testcase name="s03_simple_settings_has_the_way_back" classname="com.ranjithkb.radionative.ScreensTest" time="0.275"/>
+  <testcase name="w04_player_with_hint_and_look_button" classname="com.ranjithkb.radionative.ScreensTest" time="0.24"/>
+  <testcase name="r12_player_bar_is_slim" classname="com.ranjithkb.radionative.ScreensTest" time="0.365"/>
+  <testcase name="v02_pill_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.293"/>
+  <testcase name="f04_fav_tiles_malayalam" classname="com.ranjithkb.radionative.ScreensTest" time="0.318"/>
+  <testcase name="w03_look_sheet" classname="com.ranjithkb.radionative.ScreensTest" time="0.31"/>
+  <testcase name="r15_home_rows" classname="com.ranjithkb.radionative.ScreensTest" time="0.349"/>
+  <testcase name="v05_alarms_list_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.249"/>
+  <testcase name="v09_add_weekend_alarm_by_touch" classname="com.ranjithkb.radionative.ScreensTest" time="1.62"/>
+  <testcase name="r15c_home_landscape" classname="com.ranjithkb.radionative.ScreensTest" time="0.258"/>
+  <testcase name="r08_player_text_stays_put" classname="com.ranjithkb.radionative.ScreensTest" time="2.205"/>
+  <testcase name="r13_player_landscape_phone" classname="com.ranjithkb.radionative.ScreensTest" time="0.293"/>
+  <testcase name="v23_tour_4" classname="com.ranjithkb.radionative.ScreensTest" time="0.295"/>
+  <testcase name="x02_your_listening_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.326"/>
+  <testcase name="car04_phone_landscape" classname="com.ranjithkb.radionative.ScreensTest" time="0.291"/>
+  <testcase name="v31_velvet_selection" classname="com.ranjithkb.radionative.ScreensTest" time="0.269"/>
+  <testcase name="s01_settings_keeps_its_place_after_a_sub_page" classname="com.ranjithkb.radionative.ScreensTest" time="0.235"/>
+  <testcase name="r16_tag_sheet_has_the_list_and_a_box_for_your_own" classname="com.ranjithkb.radionative.ScreensTest" time="0.48"/>
+  <testcase name="x05_landscape_rail" classname="com.ranjithkb.radionative.ScreensTest" time="0.113"/>
+  <testcase name="x03_listening_card" classname="com.ranjithkb.radionative.ScreensTest" time="0.163"/>
+  <testcase name="n22_force_dark_on_light_phone" classname="com.ranjithkb.radionative.ScreensTest" time="0.442"/>
+  <testcase name="r13c_player_car_wide" classname="com.ranjithkb.radionative.ScreensTest" time="0.112"/>
+  <testcase name="r02_reorder_is_a_small_icon" classname="com.ranjithkb.radionative.ScreensTest" time="0.269"/>
+  <testcase name="r17d_logo_follows_a_new_station_in_the_same_tile" classname="com.ranjithkb.radionative.ScreensTest" time="0.048"/>
+  <testcase name="n32_player_look_settings_dark_theme_colours" classname="com.ranjithkb.radionative.ScreensTest" time="0.317"/>
+  <testcase name="v65_ml_data_saver_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.214"/>
+  <testcase name="r14_list_loading_text" classname="com.ranjithkb.radionative.ScreensTest" time="0.179"/>
+  <testcase name="n07_equaliser" classname="com.ranjithkb.radionative.ScreensTest" time="0.212"/>
+  <testcase name="v12_switch_alarm_off_in_list" classname="com.ranjithkb.radionative.ScreensTest" time="0.264"/>
+  <testcase name="tv04_player_hindi" classname="com.ranjithkb.radionative.ScreensTest" time="0.16"/>
+  <testcase name="n26_settings_fonts" classname="com.ranjithkb.radionative.ScreensTest" time="0.26"/>
+  <testcase name="real01" classname="com.ranjithkb.radionative.ScreensTest" time="0.539"/>
+  <testcase name="real02" classname="com.ranjithkb.radionative.ScreensTest" time="0.469"/>
+  <testcase name="real03" classname="com.ranjithkb.radionative.ScreensTest" time="0.435"/>
+  <testcase name="real04" classname="com.ranjithkb.radionative.ScreensTest" time="0.34"/>
+  <testcase name="real05" classname="com.ranjithkb.radionative.ScreensTest" time="0.406"/>
+  <testcase name="real06" classname="com.ranjithkb.radionative.ScreensTest" time="0.264"/>
+  <testcase name="real07" classname="com.ranjithkb.radionative.ScreensTest" time="0.328"/>
+  <testcase name="real08" classname="com.ranjithkb.radionative.ScreensTest" time="0.24"/>
+  <testcase name="real09" classname="com.ranjithkb.radionative.ScreensTest" time="0.282"/>
+  <testcase name="real10" classname="com.ranjithkb.radionative.ScreensTest" time="0.539"/>
+  <testcase name="r13f_player_portrait_stays_one_column" classname="com.ranjithkb.radionative.ScreensTest" time="0.266"/>
+  <testcase name="r13d_valve_landscape" classname="com.ranjithkb.radionative.ScreensTest" time="0.462"/>
+  <testcase name="v11_delete_alarm" classname="com.ranjithkb.radionative.ScreensTest" time="0.273"/>
+  <testcase name="x04_own_stations" classname="com.ranjithkb.radionative.ScreensTest" time="0.24"/>
+  <testcase name="s02_simple_pick" classname="com.ranjithkb.radionative.ScreensTest" time="0.218"/>
+  <testcase name="v54_info_large_text_360" classname="com.ranjithkb.radionative.ScreensTest" time="0.224"/>
+  <testcase name="r100_theme_cathedral" classname="com.ranjithkb.radionative.ScreensTest" time="0.372"/>
+  <testcase name="n24_player_visualiser_off_switch" classname="com.ranjithkb.radionative.ScreensTest" time="0.201"/>
+  <testcase name="v28_tour_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.235"/>
+  <testcase name="v21_tour_2" classname="com.ranjithkb.radionative.ScreensTest" time="0.232"/>
+  <testcase name="search_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.271"/>
+  <testcase name="w06_up_to_seven_languages" classname="com.ranjithkb.radionative.ScreensTest" time="0.441"/>
+  <testcase name="icons03_home_theme_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.471"/>
+  <testcase name="v68_ml_info_360_large" classname="com.ranjithkb.radionative.ScreensTest" time="0.194"/>
+  <testcase name="n20_every_theme_player" classname="com.ranjithkb.radionative.ScreensTest" time="2.437"/>
+  <testcase name="r01_filter_reads_as_a_sentence" classname="com.ranjithkb.radionative.ScreensTest" time="0.243"/>
+  <testcase name="v26_tour_7" classname="com.ranjithkb.radionative.ScreensTest" time="0.258"/>
+  <testcase name="n34_settings_with_look_row" classname="com.ranjithkb.radionative.ScreensTest" time="0.237"/>
+  <testcase name="tv08_sound_presets" classname="com.ranjithkb.radionative.ScreensTest" time="0.148"/>
+  <testcase name="r112_theme_dark_transistor" classname="com.ranjithkb.radionative.ScreensTest" time="0.332"/>
+  <testcase name="v30_tour_lights_the_right_parts" classname="com.ranjithkb.radionative.ScreensTest" time="0.239"/>
+  <testcase name="promo01" classname="com.ranjithkb.radionative.ScreensTest" time="0.226"/>
+  <testcase name="promo02" classname="com.ranjithkb.radionative.ScreensTest" time="0.166"/>
+  <testcase name="promo03" classname="com.ranjithkb.radionative.ScreensTest" time="0.441"/>
+  <testcase name="promo04" classname="com.ranjithkb.radionative.ScreensTest" time="0.164"/>
+  <testcase name="promo05" classname="com.ranjithkb.radionative.ScreensTest" time="0.183"/>
+  <testcase name="promo06" classname="com.ranjithkb.radionative.ScreensTest" time="0.401"/>
+  <testcase name="promo07" classname="com.ranjithkb.radionative.ScreensTest" time="0.178"/>
+  <testcase name="promo08" classname="com.ranjithkb.radionative.ScreensTest" time="0.18"/>
+  <testcase name="promo09" classname="com.ranjithkb.radionative.ScreensTest" time="0.321"/>
+  <testcase name="promo10" classname="com.ranjithkb.radionative.ScreensTest" time="0.173"/>
+  <testcase name="promo11" classname="com.ranjithkb.radionative.ScreensTest" time="0.215"/>
+  <testcase name="n21_widgets" classname="com.ranjithkb.radionative.ScreensTest" time="0.303"/>
+  <testcase name="v06_alarms_empty" classname="com.ranjithkb.radionative.ScreensTest" time="0.181"/>
+  <testcase name="car02_1024x600" classname="com.ranjithkb.radionative.ScreensTest" time="0.137"/>
+  <testcase name="r13e_receiver_landscape" classname="com.ranjithkb.radionative.ScreensTest" time="0.552"/>
+  <testcase name="r06_settings_has_every_210_switch" classname="com.ranjithkb.radionative.ScreensTest" time="0.224"/>
+  <testcase name="tv05_first_station_has_focus" classname="com.ranjithkb.radionative.ScreensTest" time="0.204"/>
+  <testcase name="r05_station_rows_have_heart_but_no_play_button" classname="com.ranjithkb.radionative.ScreensTest" time="0.246"/>
+  <testcase name="r16b_player_hearts_no_stars" classname="com.ranjithkb.radionative.ScreensTest" time="0.2"/>
+  <testcase name="r15b_home_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.22"/>
+  <testcase name="icons01_home_logos_fill" classname="com.ranjithkb.radionative.ScreensTest" time="0.251"/>
+  <testcase name="n33_era_paused_no_song" classname="com.ranjithkb.radionative.ScreensTest" time="0.383"/>
+  <testcase name="v32_velvet_selection_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.215"/>
+  <testcase name="p01" classname="com.ranjithkb.radionative.ScreensTest" time="0.188"/>
+  <testcase name="p02" classname="com.ranjithkb.radionative.ScreensTest" time="0.199"/>
+  <testcase name="p03" classname="com.ranjithkb.radionative.ScreensTest" time="0.183"/>
+  <testcase name="p04" classname="com.ranjithkb.radionative.ScreensTest" time="0.175"/>
+  <testcase name="p05" classname="com.ranjithkb.radionative.ScreensTest" time="0.307"/>
+  <testcase name="p06" classname="com.ranjithkb.radionative.ScreensTest" time="0.201"/>
+  <testcase name="p07" classname="com.ranjithkb.radionative.ScreensTest" time="0.178"/>
+  <testcase name="p08" classname="com.ranjithkb.radionative.ScreensTest" time="0.176"/>
+  <testcase name="p09" classname="com.ranjithkb.radionative.ScreensTest" time="0.171"/>
+  <testcase name="p10" classname="com.ranjithkb.radionative.ScreensTest" time="0.177"/>
+  <testcase name="p11" classname="com.ranjithkb.radionative.ScreensTest" time="0.16"/>
+  <testcase name="p12" classname="com.ranjithkb.radionative.ScreensTest" time="0.186"/>
+  <testcase name="p13" classname="com.ranjithkb.radionative.ScreensTest" time="0.178"/>
+  <testcase name="p14" classname="com.ranjithkb.radionative.ScreensTest" time="0.179"/>
+  <testcase name="p15" classname="com.ranjithkb.radionative.ScreensTest" time="0.202"/>
+  <testcase name="f02_fav_tiles_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.221"/>
+  <testcase name="n31_player_look_settings" classname="com.ranjithkb.radionative.ScreensTest" time="0.31"/>
+  <testcase name="n15_favourites_recent" classname="com.ranjithkb.radionative.ScreensTest" time="0.207"/>
+  <testcase name="n29_every_era_kadal_theme" classname="com.ranjithkb.radionative.ScreensTest" time="6.574"/>
+  <testcase name="player_light" classname="com.ranjithkb.radionative.ScreensTest" time="0.2"/>
+  <testcase name="player_small" classname="com.ranjithkb.radionative.ScreensTest" time="0.157"/>
+  <testcase name="r114_theme_dark_boombox" classname="com.ranjithkb.radionative.ScreensTest" time="0.24"/>
+  <testcase name="icons04_settings" classname="com.ranjithkb.radionative.ScreensTest" time="0.232"/>
+  <testcase name="v10_back_leaves_alarm_unchanged" classname="com.ranjithkb.radionative.ScreensTest" time="0.222"/>
+  <testcase name="v01_pill_light" classname="com.ranjithkb.radionative.ScreensTest" time="0.238"/>
+  <testcase name="n09_player_bars" classname="com.ranjithkb.radionative.ScreensTest" time="0.214"/>
+  <testcase name="player_paused_nosong" classname="com.ranjithkb.radionative.ScreensTest" time="0.211"/>
+  <testcase name="r13b_player_car_800x480" classname="com.ranjithkb.radionative.ScreensTest" time="0.096"/>
+  <testcase name="n35_swipe_standard_cover_to_a_radio" classname="com.ranjithkb.radionative.ScreensTest" time="0.697"/>
+  <testcase name="n08_visualiser_settings" classname="com.ranjithkb.radionative.ScreensTest" time="0.2"/>
+  <testcase name="n13_request" classname="com.ranjithkb.radionative.ScreensTest" time="0.193"/>
+  <testcase name="r105_theme_digital" classname="com.ranjithkb.radionative.ScreensTest" time="0.28"/>
+  <testcase name="ded01_player_with_dedicate" classname="com.ranjithkb.radionative.ScreensTest" time="0.212">
+    <failure message="java.lang.AssertionError: Semantic Node has no parent layout with a Scroll SemanticsAction" type="java.lang.AssertionError">java.lang.AssertionError: Semantic Node has no parent layout with a Scroll SemanticsAction
+	at androidx.compose.ui.test.ActionsKt.scrollToNode(Actions.kt:92)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:77)
+	at com.ranjithkb.radionative.ScreensTest.ded01_player_with_dedicate(ScreensTest.kt:265)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt:272)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt:271)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.withDisposableContent(ComposeUiTest.android.kt:505)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1$1.invoke(ComposeUiTest.android.kt:333)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withComposeIdlingResource(ComposeUiTest.android.kt:385)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withComposeIdlingResource(ComposeUiTest.android.kt:219)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt:332)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withWindowRecomposer(ComposeUiTest.android.kt:359)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withWindowRecomposer(ComposeUiTest.android.kt:219)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1.invoke(ComposeUiTest.android.kt:331)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withTestCoroutines(ComposeUiTest.android.kt:372)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withTestCoroutines(ComposeUiTest.android.kt:219)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1.invoke(ComposeUiTest.android.kt:330)
+	at androidx.compose.ui.test.IdlingStrategy.withStrategy(IdlingStrategy.android.kt:52)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt:329)
+	at androidx.compose.ui.test.IdlingResourceRegistry.withRegistry(IdlingResourceRegistry.jvm.kt:155)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1.invoke(ComposeUiTest.android.kt:328)
+	at androidx.compose.ui.test.ComposeRootRegistry.withRegistry(ComposeRootRegistry.android.kt:146)
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:327)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:271)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:502)
+	at org.robolectric.internal.SandboxTestRunner$2.lambda$evaluate$2(SandboxTestRunner.java:285)
+	at org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThread$0(Sandbox.java:104)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</failure>
+  </testcase>
+  <testcase name="v51_info_tab_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.246"/>
+  <testcase name="v24_tour_5" classname="com.ranjithkb.radionative.ScreensTest" time="0.313"/>
+  <testcase name="v64_ml_tour" classname="com.ranjithkb.radionative.ScreensTest" time="0.248"/>
+  <testcase name="n01_most_heard" classname="com.ranjithkb.radionative.ScreensTest" time="0.225"/>
+  <testcase name="r17b_home_while_playing_no_continue_card_and_mini_player_has_a_picture" classname="com.ranjithkb.radionative.ScreensTest" time="0.221"/>
+  <testcase name="r102_theme_transistor" classname="com.ranjithkb.radionative.ScreensTest" time="0.297"/>
+  <testcase name="search_empty" classname="com.ranjithkb.radionative.ScreensTest" time="0.197"/>
+  <testcase name="f01_fav_tiles" classname="com.ranjithkb.radionative.ScreensTest" time="0.222"/>
+  <testcase name="n06_themes" classname="com.ranjithkb.radionative.ScreensTest" time="0.202"/>
+  <testcase name="v03_pill_favourites_dark_rosewood" classname="com.ranjithkb.radionative.ScreensTest" time="0.215"/>
+  <testcase name="stations_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.227"/>
+  <testcase name="n17_classic_serif_spacious" classname="com.ranjithkb.radionative.ScreensTest" time="0.212"/>
+  <testcase name="r07_every_new_wording_is_translated" classname="com.ranjithkb.radionative.ScreensTest" time="0.026"/>
+  <testcase name="n02_most_loved" classname="com.ranjithkb.radionative.ScreensTest" time="0.215"/>
+  <testcase name="s01_simple_home_playing" classname="com.ranjithkb.radionative.ScreensTest" time="0.381"/>
+  <testcase name="player_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.2"/>
+  <testcase name="v53_info_about_page" classname="com.ranjithkb.radionative.ScreensTest" time="0.401"/>
+  <testcase name="r113_theme_dark_receiver" classname="com.ranjithkb.radionative.ScreensTest" time="0.44"/>
+  <testcase name="x01_your_listening" classname="com.ranjithkb.radionative.ScreensTest" time="0.228"/>
+  <testcase name="r111_theme_dark_valve" classname="com.ranjithkb.radionative.ScreensTest" time="0.362"/>
+  <testcase name="n23_share_cards" classname="com.ranjithkb.radionative.ScreensTest" time="0.461"/>
+  <testcase name="f03_fav_tiles_360" classname="com.ranjithkb.radionative.ScreensTest" time="0.17"/>
+  <testcase name="n18_settings_large_360" classname="com.ranjithkb.radionative.ScreensTest" time="0.183"/>
+  <testcase name="v67_hi_settings" classname="com.ranjithkb.radionative.ScreensTest" time="0.208"/>
+  <testcase name="n04_settings" classname="com.ranjithkb.radionative.ScreensTest" time="0.201"/>
+  <testcase name="n36_swipe_between_radios" classname="com.ranjithkb.radionative.ScreensTest" time="0.645"/>
+  <testcase name="v29_tour_walk_through_and_skip" classname="com.ranjithkb.radionative.ScreensTest" time="0.273"/>
+  <testcase name="sc01_share_cards_in_the_player_look" classname="com.ranjithkb.radionative.ScreensTest" time="1.51"/>
+  <testcase name="n30_every_era_small_phone" classname="com.ranjithkb.radionative.ScreensTest" time="3.904"/>
+  <testcase name="v08_alarm_edit_large_360" classname="com.ranjithkb.radionative.ScreensTest" time="0.175"/>
+  <testcase name="n05_settings_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.212"/>
+  <testcase name="v50_info_tab" classname="com.ranjithkb.radionative.ScreensTest" time="0.208"/>
+  <testcase name="v66_hi_stations" classname="com.ranjithkb.radionative.ScreensTest" time="0.225"/>
+  <testcase name="viz01_sound_analysis_stops_when_the_app_goes_to_the_background" classname="com.ranjithkb.radionative.ScreensTest" time="2.038"/>
+  <testcase name="w02_welcome_radio_new_install_starts_on_the_1970s" classname="com.ranjithkb.radionative.ScreensTest" time="0.057"/>
+  <testcase name="r17_continue_listening_only_when_nothing_plays" classname="com.ranjithkb.radionative.ScreensTest" time="0.198"/>
+  <testcase name="r110_theme_dark_cathedral" classname="com.ranjithkb.radionative.ScreensTest" time="0.288"/>
+  <testcase name="n28_every_era" classname="com.ranjithkb.radionative.ScreensTest" time="6.54"/>
+  <testcase name="r15e_home_mine_and_all_chips" classname="com.ranjithkb.radionative.ScreensTest" time="0.203"/>
+  <testcase name="car03_800x480" classname="com.ranjithkb.radionative.ScreensTest" time="0.096"/>
+  <testcase name="v41_data_saver_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.179"/>
+  <testcase name="r03_add_own_station_beside_settings" classname="com.ranjithkb.radionative.ScreensTest" time="0.165"/>
+  <testcase name="v22_tour_3" classname="com.ranjithkb.radionative.ScreensTest" time="0.214"/>
+  <testcase name="r15d_home_in_malayalam" classname="com.ranjithkb.radionative.ScreensTest" time="0.213"/>
+  <testcase name="n16_extra_large_text_360" classname="com.ranjithkb.radionative.ScreensTest" time="0.177"/>
+  <testcase name="v04_alarms_list" classname="com.ranjithkb.radionative.ScreensTest" time="0.188"/>
+  <testcase name="f05_fav_tiles_tap_plays_and_heart_removes" classname="com.ranjithkb.radionative.ScreensTest" time="0.061"/>
+  <testcase name="r115_theme_dark_digital" classname="com.ranjithkb.radionative.ScreensTest" time="0.261"/>
+  <testcase name="v27_tour_8" classname="com.ranjithkb.radionative.ScreensTest" time="0.212"/>
+  <testcase name="n14_comments" classname="com.ranjithkb.radionative.ScreensTest" time="0.18"/>
+  <testcase name="v63_ml_alarm_edit" classname="com.ranjithkb.radionative.ScreensTest" time="0.204"/>
+  <testcase name="v62_ml_settings" classname="com.ranjithkb.radionative.ScreensTest" time="0.206"/>
+  <testcase name="tv01_home" classname="com.ranjithkb.radionative.ScreensTest" time="0.147"/>
+  <testcase name="w05_choosing_simple_skips_the_radio_looks" classname="com.ranjithkb.radionative.ScreensTest" time="0.058"/>
+  <testcase name="stations_paused" classname="com.ranjithkb.radionative.ScreensTest" time="0.206"/>
+  <testcase name="v61_ml_info" classname="com.ranjithkb.radionative.ScreensTest" time="0.225"/>
+  <testcase name="r104_theme_boombox" classname="com.ranjithkb.radionative.ScreensTest" time="0.23"/>
+  <testcase name="tv06_info" classname="com.ranjithkb.radionative.ScreensTest" time="0.14"/>
+  <testcase name="w01_welcome_language" classname="com.ranjithkb.radionative.ScreensTest" time="0.195"/>
+  <testcase name="n11_player_circle" classname="com.ranjithkb.radionative.ScreensTest" time="0.219"/>
+  <testcase name="v60_ml_stations" classname="com.ranjithkb.radionative.ScreensTest" time="0.217"/>
+  <testcase name="icons02_home_theme_light" classname="com.ranjithkb.radionative.ScreensTest" time="0.416"/>
+  <testcase name="n03_most_heard_dark" classname="com.ranjithkb.radionative.ScreensTest" time="0.219"/>
+  <testcase name="car01_1280x720" classname="com.ranjithkb.radionative.ScreensTest" time="0.099"/>
+  <testcase name="tv07_back_keeps_your_place" classname="com.ranjithkb.radionative.ScreensTest" time="0.192"/>
+  <testcase name="stations_light" classname="com.ranjithkb.radionative.ScreensTest" time="0.214"/>
+  <testcase name="stations_small" classname="com.ranjithkb.radionative.ScreensTest" time="0.171"/>
+  <testcase name="v20_tour_1" classname="com.ranjithkb.radionative.ScreensTest" time="0.211"/>
+  <testcase name="tv05_settings" classname="com.ranjithkb.radionative.ScreensTest" time="0.16"/>
+  <testcase name="r101_theme_valve" classname="com.ranjithkb.radionative.ScreensTest" time="0.327"/>
+  <testcase name="v52_info_tab_scrolled" classname="com.ranjithkb.radionative.ScreensTest" time="0.379"/>
+  <testcase name="r14b_list_failed_try_again" classname="com.ranjithkb.radionative.ScreensTest" time="0.172"/>
+  <testcase name="v25_tour_6" classname="com.ranjithkb.radionative.ScreensTest" time="0.22"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
