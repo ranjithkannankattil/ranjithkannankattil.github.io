@@ -13,6 +13,14 @@
         "https://listen.openstream.co/4626/audio",
         "https://sp14.instainternet.com/8050/stream"
       ]
+    },
+    "malayalam:njanmalayalibhakthi": {
+      "name": "Njan Malayali Bhakthi",
+      "removed": "2026-12-25",
+      "why": "Its stream stopped working weeks ago (no sound in any check since November 2026). Taken off at Ranjith's request; can come back if it plays again.",
+      "streams": [
+        "https://stream.zeno.fm/w9kku8utuy8uv"
+      ]
     }
   },
   "neverAdd": [

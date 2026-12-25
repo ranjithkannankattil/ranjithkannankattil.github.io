@@ -1301,16 +1301,6 @@ window.STATIONS = [
     ]
   },
   {
-    "id": "njanmalayalibhakthi",
-    "name": "Njan Malayali Bhakthi",
-    "category": "devotional",
-    "streams": [
-      "https://stream.zeno.fm/w9kku8utuy8uv"
-    ],
-    "offline": true,
-    "hidden": true
-  },
-  {
     "id": "raagam-air-24-7",
     "name": "Raagam AIR 24*7",
     "category": "air",
