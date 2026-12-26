@@ -207,6 +207,9 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
 - **2.12.1** (sent to Google 23 Dec 2026, code 2042, production + both test tracks; live on Google Play 24 Dec 2026):
   only the app itself may send the alarm / resume / close commands (`onConnect` checks the package), typed dots stay in Your own
   stations' link box (`OwnStations.typed`; only pastes are cleaned), and the Mine / All / language pills on Home ripple inside the pill.
+- **2.12.2** (sent to Google 26 Dec 2026, code 2044, production + both test tracks): smoother scrolling (logo list parsed once,
+  logos prepared off the main thread, size-based cache, next rows prefetched unless Data saver), stations marked `hidden` left out of
+  every list (`Repo.listed`; favourites keep theirs), and pictures in in-app notes (`NotePicture`; see Pictures in notes).
 - **Android TV** (on `radio-native-dev`, not released yet): `TvActivity.kt` (rows of stations for the remote, big player, always dark),
   its own LEANBACK launcher entry and banner. `tv-test.yml` drives it on an Android TV emulator (screenshots + video to branch
   `velvet-tv-results`). Play Console: Android TV form factor added by him 20 Nov 2026; TV screenshots + 1280×720 banner are on R2 at
