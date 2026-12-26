@@ -1,0 +1,13 @@
+## New releases, 2026-12-26
+313 films followed, 0 could not be read
+1 film pages read, 0 failed; Wikipedia box office: 82
+- ml: 163 films, director 157, cast 153, story 142, IMDb 19, RT 3, Metacritic 0, box office 22
+- en: 150 films, director 143, cast 144, story 149, IMDb 54, RT 73, Metacritic 45, box office 68
+- ml IN: 97 cinema dates, 85 OTT dates, 57 streaming
+- ml GB: 21 cinema dates, 3 OTT dates, 34 streaming
+- ml IT: 0 cinema dates, 1 OTT dates, 12 streaming
+- ml CN: 0 cinema dates, 0 OTT dates, 0 streaming
+- en IN: 45 cinema dates, 32 OTT dates, 42 streaming
+- en GB: 65 cinema dates, 56 OTT dates, 48 streaming
+- en IT: 56 cinema dates, 38 OTT dates, 47 streaming
+- en CN: 28 cinema dates, 9 OTT dates, 0 streaming
