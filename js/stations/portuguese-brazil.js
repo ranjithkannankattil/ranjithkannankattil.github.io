@@ -437,7 +437,9 @@ window.STATIONS = [
     "streams": [
       "https://cast.mgtradio.net/radio/8040/aac"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "jb-fm",
@@ -676,7 +678,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -1485,7 +1487,9 @@ window.STATIONS = [
       "https://cast.mgtradio.net/radio/8050/aac"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-gospel-hits",
@@ -1737,4 +1741,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T20:04Z";
+window.STATIONS_CHECKED = "2026-12-26T07:20Z";

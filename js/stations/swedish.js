@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -127,7 +127,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -149,7 +149,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -235,7 +235,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      304,
+      328,
       128
     ]
   },
@@ -247,7 +247,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      112
+      172
     ]
   },
   {
@@ -280,7 +280,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      98
+      88
     ]
   },
   {
@@ -302,7 +302,7 @@ window.STATIONS = [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
     ],
     "br": [
-      208
+      164
     ]
   },
   {
@@ -313,7 +313,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      144
+      164
     ]
   },
   {
@@ -609,7 +609,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -678,7 +678,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      312
+      248
     ]
   },
   {
@@ -1314,7 +1314,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -1348,7 +1348,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.dbmedia.se/gk70talMP3"
     ],
-    "added": "2026-12-25"
+    "added": "2026-12-25",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T20:04Z";
+window.STATIONS_CHECKED = "2026-12-26T07:20Z";

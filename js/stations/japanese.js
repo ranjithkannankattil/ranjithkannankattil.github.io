@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1246
+      1274
     ]
   },
   {
@@ -1257,7 +1257,10 @@ window.STATIONS = [
     "streams": [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      192
+    ]
   },
   {
     "id": "soundbox-hashnix",
@@ -1444,6 +1447,24 @@ window.STATIONS = [
       "https://touhou.uchuu.top/stream/aac"
     ],
     "added": "2026-12-25"
+  },
+  {
+    "id": "photeo-cinema-movie-soundtracks-fm",
+    "name": "Photeo Cinema & Movie Soundtracks FM",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/stream/photeo-cinema.mp3"
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "id": "photeo-human-arc-fm",
+    "name": "Photeo Human Arc FM",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/stream/photeo-arc.mp3"
+    ],
+    "added": "2026-12-26"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T20:04Z";
+window.STATIONS_CHECKED = "2026-12-26T07:20Z";

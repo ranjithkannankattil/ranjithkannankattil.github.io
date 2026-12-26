@@ -130,7 +130,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.phost.hu:8004/retro"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "jazzy-soul",
@@ -1714,7 +1716,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      160
+      192
     ]
   },
   {
@@ -1742,4 +1744,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T20:04Z";
+window.STATIONS_CHECKED = "2026-12-26T07:20Z";

@@ -518,7 +518,10 @@ window.STATIONS = [
     "streams": [
       "https://sc2.treraadio.ee/xfm-tallinn"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      320
+    ]
   },
   {
     "id": "tagatuba-fm",
@@ -686,7 +689,10 @@ window.STATIONS = [
     "streams": [
       "https://sc2.treraadio.ee/ringfm"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      256
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T20:04Z";
+window.STATIONS_CHECKED = "2026-12-26T07:20Z";

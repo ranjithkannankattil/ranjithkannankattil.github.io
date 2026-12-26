@@ -1103,10 +1103,7 @@ window.STATIONS = [
     "streams": [
       "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8"
     ],
-    "added": "2026-11-01",
-    "br": [
-      143
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "clasic-radio-80-bucuresti",
@@ -1616,10 +1613,7 @@ window.STATIONS = [
     "streams": [
       "https://radioendirect.net/stream/125928"
     ],
-    "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "radio-balkan-romania",
@@ -1751,4 +1745,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T20:04Z";
+window.STATIONS_CHECKED = "2026-12-26T07:20Z";

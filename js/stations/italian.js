@@ -9,9 +9,7 @@ window.STATIONS = [
     "streams": [
       "https://icestreaming.rai.it/1.mp3"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "rai-radio-2",
@@ -23,7 +21,7 @@ window.STATIONS = [
     ],
     "br": [
       256,
-      256
+      0
     ]
   },
   {
@@ -36,7 +34,7 @@ window.STATIONS = [
     ],
     "br": [
       320,
-      320
+      0
     ]
   },
   {
@@ -222,7 +220,7 @@ window.STATIONS = [
       "https://classichitsradio.streamingmedia.it/play"
     ],
     "br": [
-      195
+      194
     ]
   },
   {
@@ -637,9 +635,7 @@ window.STATIONS = [
       "https://icestreaming.rai.it/13.mp3"
     ],
     "added": "2026-10-25",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radio-swiss-pop",
@@ -757,9 +753,7 @@ window.STATIONS = [
       "https://icestreaming.rai.it/5.mp3"
     ],
     "added": "2026-10-27",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radio-marte",
@@ -830,7 +824,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      100
+      102
     ]
   },
   {
@@ -911,7 +905,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      132
+      130
     ]
   },
   {
@@ -923,7 +917,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      130
+      131
     ]
   },
   {
@@ -1086,7 +1080,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1182,7 +1176,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1232,7 +1226,7 @@ window.STATIONS = [
     "added": "2026-11-03",
     "br": [
       256,
-      256
+      0
     ]
   },
   {
@@ -1503,9 +1497,7 @@ window.STATIONS = [
       "https://icestreaming.rai.it/11.mp3"
     ],
     "added": "2026-11-07",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "radio-60-70-80",
@@ -1743,7 +1735,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      66
+      67
     ]
   },
   {
@@ -1771,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T20:04Z";
+window.STATIONS_CHECKED = "2026-12-26T07:20Z";

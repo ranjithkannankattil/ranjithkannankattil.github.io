@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      73
+      198
     ]
   },
   {
@@ -200,7 +200,10 @@ window.STATIONS = [
     "streams": [
       "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3"
     ],
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "br": [
+      192
+    ]
   },
   {
     "id": "cherry-radio-music-24-7",
@@ -269,7 +272,10 @@ window.STATIONS = [
     "streams": [
       "https://618b88f69e53b.streamlock.net/THDTR/thdtradio/playlist.m3u8"
     ],
-    "added": "2026-12-23"
+    "added": "2026-12-23",
+    "br": [
+      687
+    ]
   },
   {
     "id": "tnt-atlanta-radio",
@@ -284,4 +290,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T20:04Z";
+window.STATIONS_CHECKED = "2026-12-26T07:20Z";

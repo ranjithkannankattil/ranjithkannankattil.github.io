@@ -263,9 +263,7 @@ window.STATIONS = [
     "streams": [
       "https://enacast.com/alcudiaradio/streams/HD"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "eixample-barcelona-radio",
@@ -683,7 +681,9 @@ window.STATIONS = [
       "https://www.totradio.com:8000/128kbps"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      160
+    ]
   },
   {
     "id": "radio-cornella",
@@ -1161,9 +1161,7 @@ window.STATIONS = [
       "https://streaming.enacast.com/radiocunitHD.mp3"
     ],
     "added": "2026-12-05",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "ser-reus",
@@ -1754,4 +1752,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-25T20:04Z";
+window.STATIONS_CHECKED = "2026-12-26T07:20Z";
