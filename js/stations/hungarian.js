@@ -862,7 +862,10 @@ window.STATIONS = [
     "streams": [
       "https://radioinside.eu/live.mp3"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      192
+    ]
   },
   {
     "id": "manna-fm-98-6",
@@ -1716,7 +1719,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      192
+      160
     ]
   },
   {
@@ -1744,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

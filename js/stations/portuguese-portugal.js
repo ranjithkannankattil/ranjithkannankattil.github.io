@@ -132,7 +132,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      170
+      165
     ]
   },
   {
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -281,8 +281,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      171,
-      171
+      168,
+      168
     ]
   },
   {
@@ -315,9 +315,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      174
-    ],
-    "offline": true
+      173
+    ]
   },
   {
     "id": "cidade-fm-2",
@@ -379,12 +378,12 @@ window.STATIONS = [
     "name": "Antena 2",
     "category": "music",
     "streams": [
-      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8",
-      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR"
+      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR",
+      "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8"
     ],
     "br": [
-      259,
-      262
+      262,
+      259
     ]
   },
   {
@@ -474,7 +473,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      170
+      178
     ],
     "offline": true
   },
@@ -487,7 +486,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      175
+      170
     ]
   },
   {
@@ -568,7 +567,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      165
+      166
     ]
   },
   {
@@ -616,7 +615,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -724,7 +723,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -785,7 +784,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -878,7 +877,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1032,10 +1031,7 @@ window.STATIONS = [
     "streams": [
       "https://servidor.noite.pt:9002/stream"
     ],
-    "added": "2026-10-30",
-    "br": [
-      320
-    ]
+    "added": "2026-10-30"
   },
   {
     "id": "rio-radio-internacional-odemira",
@@ -1071,7 +1067,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      127,
+      128,
       128
     ]
   },
@@ -1168,7 +1164,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1456,7 +1452,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      168
+      181
     ]
   },
   {
@@ -1603,7 +1599,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      168
+      166
     ]
   },
   {
@@ -1651,7 +1647,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -1775,4 +1771,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

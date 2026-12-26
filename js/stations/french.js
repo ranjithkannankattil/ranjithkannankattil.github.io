@@ -707,9 +707,7 @@ window.STATIONS = [
       "https://rcavliveaudio.akamaized.net/hls/live/2006635/P-2QMTL0_MTL/adaptive_192/master.m3u8"
     ],
     "added": "2026-10-26",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "generations-funk",
@@ -744,7 +742,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1257,7 +1255,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1783,4 +1781,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

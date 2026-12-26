@@ -170,9 +170,7 @@ window.STATIONS = [
       "https://stream.hamropatro.com/8112"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-harpal-90-9-mhz",
@@ -278,9 +276,7 @@ window.STATIONS = [
       "https://live.itech.host:9358/stream"
     ],
     "added": "2026-12-24",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "radio-resunga",
@@ -290,9 +286,7 @@ window.STATIONS = [
       "https://live.itech.host:3260/stream"
     ],
     "added": "2026-12-24",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "krishnasar-fm",
@@ -302,9 +296,7 @@ window.STATIONS = [
       "https://live.itech.host:8434/stream"
     ],
     "added": "2026-12-24",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "vijaya-fm",
@@ -314,9 +306,7 @@ window.STATIONS = [
       "https://live.itech.host:3320/stream?1747030952956="
     ],
     "added": "2026-12-25",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-amargadhi",
@@ -326,9 +316,7 @@ window.STATIONS = [
       "https://live.itech.host:8927/stream"
     ],
     "added": "2026-12-25",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "galyang-fm",
@@ -338,9 +326,7 @@ window.STATIONS = [
       "https://live.itech.host:9107/stream"
     ],
     "added": "2026-12-25",
-    "br": [
-      32
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

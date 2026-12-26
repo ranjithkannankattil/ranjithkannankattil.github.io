@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      160
+      96
     ]
   },
   {
@@ -570,7 +570,10 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      32
+    ]
   },
   {
     "id": "kol-radio",
@@ -1023,7 +1026,9 @@ window.STATIONS = [
       "https://cdn.cybercdn.live/Kessem_Radio/live/icecast.audio"
     ],
     "added": "2026-12-07",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-kol-hakinneret",
@@ -1069,7 +1074,9 @@ window.STATIONS = [
       "https://liveradio.co.il:1100/stream"
     ],
     "added": "2026-12-15",
-    "offline": true
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

@@ -66,8 +66,8 @@ window.STATIONS = [
       "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
     ],
     "br": [
-      63,
-      63
+      64,
+      64
     ]
   },
   {
@@ -217,9 +217,7 @@ window.STATIONS = [
     "streams": [
       "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8"
     ],
-    "br": [
-      141
-    ]
+    "offline": true
   },
   {
     "id": "dinamo-fm-caffe",
@@ -306,7 +304,7 @@ window.STATIONS = [
       "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -328,7 +326,10 @@ window.STATIONS = [
       "https://stream.radiotedu.com/cazz",
       "https://stream.radiotedu.com/cazz-flac"
     ],
-    "offline": true
+    "br": [
+      320,
+      320
+    ]
   },
   {
     "id": "radyo-ilahi",
@@ -434,7 +435,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      274
+      332
     ]
   },
   {
@@ -696,7 +697,9 @@ window.STATIONS = [
       "https://stream.radiotedu.com/lofi"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "canliradyo-tr-canl-radyo-mac-dinle",
@@ -1190,7 +1193,10 @@ window.STATIONS = [
       "https://stream.radiotedu.com/classic-flac"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      320,
+      320
+    ]
   },
   {
     "id": "lp-roman-fm",
@@ -1328,8 +1334,7 @@ window.STATIONS = [
     "added": "2026-11-04",
     "br": [
       106
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "gonul-fm-97-3",
@@ -1689,7 +1694,9 @@ window.STATIONS = [
       "https://stream.radiotedu.com/rock"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "translation-of-the-quran-in-turkish",
@@ -1740,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

@@ -160,7 +160,9 @@ window.STATIONS = [
     "streams": [
       "https://cp1.sednastream.com/proxy/radioemanuel/stream"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-bisedoshqip",
@@ -213,7 +215,9 @@ window.STATIONS = [
     "streams": [
       "https://live.radio-zemra.eu/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radionatyra",
@@ -456,7 +460,9 @@ window.STATIONS = [
       "https://live.radio-zemra.eu/folklor"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "prime-gold",
@@ -885,4 +891,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

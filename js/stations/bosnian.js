@@ -153,7 +153,7 @@ window.STATIONS = [
       "https://zpilipov-geckohost.radioca.st/stream"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -704,7 +704,8 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

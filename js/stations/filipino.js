@@ -289,7 +289,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      73
+      76
     ]
   },
   {
@@ -709,10 +709,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "br": [
-      96,
-      96
-    ]
+    "offline": true
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -783,7 +780,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -1151,7 +1148,10 @@ window.STATIONS = [
     "streams": [
       "https://usa2.server2028.com/listen/nhers_teleradyo_/radio.mp3"
     ],
-    "added": "2026-12-26"
+    "added": "2026-12-26",
+    "br": [
+      128
+    ]
   },
   {
     "id": "reborn-kada-91-3-fm",
@@ -1160,7 +1160,10 @@ window.STATIONS = [
     "streams": [
       "https://usa2.server2028.com/listen/rebornkada_91.3_fm/radio.mp3"
     ],
-    "added": "2026-12-26"
+    "added": "2026-12-26",
+    "br": [
+      128
+    ]
   },
   {
     "id": "spc-s-cool-106-7",
@@ -1169,7 +1172,10 @@ window.STATIONS = [
     "streams": [
       "https://cast.spcscool1067fm.com/listen/cool_106.7_-_fm/radio.mp3"
     ],
-    "added": "2026-12-26"
+    "added": "2026-12-26",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

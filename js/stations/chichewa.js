@@ -74,9 +74,7 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/jojofm/radio.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "umunthu-fm",
@@ -96,9 +94,7 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/mphate/radio.mp3"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "ebs-radio",
@@ -118,9 +114,7 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/lingfm/radio.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "tuntufye-fm",
@@ -139,9 +133,7 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/choicemw/radio.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "beyond-fm",
@@ -204,9 +196,7 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro:3082/radio.mp3?&amp;_ic2=1"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "mzati-radio",
@@ -325,9 +315,7 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/chanco/radio.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "kuwala-fm",
@@ -358,9 +346,7 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/mtcr/radio.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "ggij-radio",
@@ -391,7 +377,9 @@ window.STATIONS = [
     "streams": [
       "https://lbsradio-dexterity.radioca.st/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "marweltan-radio59",
@@ -413,9 +401,7 @@ window.STATIONS = [
       "https://live.netradio.pro/listen/dzimw/radio.mp3"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "adventist-north-malawi-radio-anmr",
@@ -550,4 +536,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

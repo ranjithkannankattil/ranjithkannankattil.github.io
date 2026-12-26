@@ -220,7 +220,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      95
+      96
     ]
   },
   {
@@ -713,7 +713,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1466,7 +1466,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1525,7 +1525,9 @@ window.STATIONS = [
       "https://stream.qmusic.nl/10s/aac"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "br6-radio",
@@ -1794,4 +1796,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

@@ -66,9 +66,7 @@ window.STATIONS = [
     "streams": [
       "https://sunny-radio-server.cloud-ip.cc/radio/sunnyradio?t=1782488511159"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "agoo-96-9-fm",
@@ -404,9 +402,7 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/yfm979takoradi"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "yfm-107-9-accra",
@@ -537,7 +533,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      56
     ]
   },
   {
@@ -648,4 +644,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

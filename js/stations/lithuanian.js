@@ -226,7 +226,7 @@ window.STATIONS = [
       "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8"
     ],
     "br": [
-      89
+      90
     ]
   },
   {
@@ -542,6 +542,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "sviesa-online-sviesos-radijas",
+    "name": "Sviesa.online - šviesos radijas",
+    "category": "music",
+    "streams": [
+      "https://streams.sviesa.online/listen/sviesa.online/radio.mp3?from=radio-browser.info"
+    ],
+    "added": "2026-12-26"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1274
+      1340
     ]
   },
   {
@@ -1455,7 +1455,10 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-cinema.mp3"
     ],
-    "added": "2026-12-26"
+    "added": "2026-12-26",
+    "br": [
+      192
+    ]
   },
   {
     "id": "photeo-human-arc-fm",
@@ -1464,7 +1467,19 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-arc.mp3"
     ],
+    "added": "2026-12-26",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "japanimradio",
+    "name": "Japanimradio",
+    "category": "music",
+    "streams": [
+      "https://streams.create.radio/s16e1141774/listen"
+    ],
     "added": "2026-12-26"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

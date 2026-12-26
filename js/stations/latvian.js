@@ -107,9 +107,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.radiotev.lv:8443/radiov"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -683,7 +680,9 @@ window.STATIONS = [
       "https://stream.rcast.net/63684"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "fred-film-radio",
@@ -794,4 +793,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

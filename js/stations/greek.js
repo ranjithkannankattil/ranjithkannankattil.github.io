@@ -363,7 +363,7 @@ window.STATIONS = [
       "https://best.live24.gr/best1222"
     ],
     "br": [
-      194
+      256
     ]
   },
   {
@@ -1659,7 +1659,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      320
     ]
   },
   {
@@ -1747,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";

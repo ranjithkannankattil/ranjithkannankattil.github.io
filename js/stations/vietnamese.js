@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      198
+      73
     ]
   },
   {
@@ -249,9 +249,7 @@ window.STATIONS = [
       "https://stream.zenolive.com/ueychbrzv9duv"
     ],
     "added": "2026-12-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rva-vietnamese",
@@ -274,7 +272,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      687
+      683
     ]
   },
   {
@@ -290,4 +288,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T07:20Z";
+window.STATIONS_CHECKED = "2026-12-26T18:58Z";
