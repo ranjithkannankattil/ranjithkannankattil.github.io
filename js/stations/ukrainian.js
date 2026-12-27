@@ -746,7 +746,9 @@ window.STATIONS = [
       "https://radio.dobreff.com/ukraine.mp3"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "mj-play-fm",
@@ -1757,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

@@ -131,9 +131,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ic2326.c1261.fastserv.com/rm128"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -357,7 +354,10 @@ window.STATIONS = [
     "streams": [
       "https://streamer.radiocampus.be/stream.mp3"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

@@ -53,9 +53,7 @@ window.STATIONS = [
     "streams": [
       "https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8"
     ],
-    "br": [
-      138
-    ]
+    "offline": true
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -825,4 +823,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

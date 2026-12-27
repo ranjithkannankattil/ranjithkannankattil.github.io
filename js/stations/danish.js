@@ -735,7 +735,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -747,7 +747,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -771,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -826,7 +826,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -934,7 +934,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -970,7 +970,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -1018,7 +1018,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1193,7 +1193,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1205,7 +1205,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1217,7 +1217,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1277,7 +1277,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1289,7 +1289,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-11",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1346,7 +1346,10 @@ window.STATIONS = [
     "streams": [
       "https://radioserver.dk/skive"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      256
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

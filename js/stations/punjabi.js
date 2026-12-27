@@ -29,11 +29,10 @@ window.STATIONS = [
     "name": "AIR Punjabi",
     "category": "news",
     "streams": [
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8",
-      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8"
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/playlist.m3u8",
+      "https://air.pc.cdn.bitgravity.com/air/live/pbaudio138/chunklist.m3u8"
     ],
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "all4masti",
@@ -65,7 +64,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      76
+      81
     ]
   },
   {
@@ -447,7 +446,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8651d3d0c2021750/8651d3d0c2021750.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "fm-rainbow-jalandhar",
@@ -465,7 +465,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8d1636496b33c77e/8d1636496b33c77e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-ludhiana",
@@ -498,4 +499,4 @@ window.STATIONS = [
     "added": "2026-12-23"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

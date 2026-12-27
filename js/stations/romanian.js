@@ -69,9 +69,7 @@ window.STATIONS = [
     "streams": [
       "https://astreaming.edi.ro:8443/EuropaFM_aac"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "magic-party-mix",
@@ -134,9 +132,7 @@ window.STATIONS = [
     "streams": [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "balcan-radio-manele-braila",
@@ -561,7 +557,10 @@ window.STATIONS = [
     "streams": [
       "https://live.radiotranquila.net:8032/stream"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      128
+    ]
   },
   {
     "id": "clasic-radio-bach-bucuresti",
@@ -1100,7 +1099,10 @@ window.STATIONS = [
     "streams": [
       "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      143
+    ]
   },
   {
     "id": "clasic-radio-80-bucuresti",
@@ -1121,7 +1123,8 @@ window.STATIONS = [
     "streams": [
       "https://mp3.radiostill.ro:8888/stream"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "offline": true
   },
   {
     "id": "fun-radio-romania",
@@ -1609,8 +1612,7 @@ window.STATIONS = [
     "streams": [
       "https://radioendirect.net/stream/125928"
     ],
-    "added": "2026-11-08",
-    "offline": true
+    "added": "2026-11-08"
   },
   {
     "id": "radio-balkan-romania",
@@ -1742,4 +1744,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

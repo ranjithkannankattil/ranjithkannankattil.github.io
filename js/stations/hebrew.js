@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      147
+      146
     ]
   },
   {
@@ -620,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      112
+      96
     ]
   },
   {
@@ -1086,7 +1086,10 @@ window.STATIONS = [
     "streams": [
       "https://gb25.streamgates.net/radios-audio/100Dance/icecast.audio"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radios-100fm-100-hiphop",
@@ -1095,7 +1098,10 @@ window.STATIONS = [
     "streams": [
       "https://gb25.streamgates.net/radios-audio/100Hiphop/icecast.audio"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radios-100fm-100-israeli",
@@ -1104,7 +1110,37 @@ window.STATIONS = [
     "streams": [
       "https://gb25.streamgates.net/radios-audio/100Israeli/icecast.audio"
     ],
+    "added": "2026-12-27",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radios-100fm-100-no-1",
+    "name": "Radios 100FM - 100% No.1",
+    "category": "music",
+    "streams": [
+      "https://gb25.streamgates.net/radios-audio/100Number1/icecast.audio"
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "id": "radios-100fm-100-greek",
+    "name": "Radios 100FM - 100% Greek",
+    "category": "music",
+    "streams": [
+      "https://gb25.streamgates.net/radios-audio/100Greek/icecast.audio"
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "id": "radios-100fm-100-hot",
+    "name": "Radios 100FM - 100% Hot",
+    "category": "music",
+    "streams": [
+      "https://gb25.streamgates.net/radios-audio/91Hot/icecast.audio"
+    ],
     "added": "2026-12-27"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

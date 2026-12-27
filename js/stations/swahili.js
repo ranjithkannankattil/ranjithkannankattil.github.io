@@ -488,7 +488,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      128
+      32
     ]
   },
   {
@@ -643,7 +643,8 @@ window.STATIONS = [
       "https://stream.zeno.fm/hg18dkfn1v8uv"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-maria",
@@ -821,7 +822,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/449xd1stlsqtv"
     ],
     "added": "2026-12-07",
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "sdn-radio",
@@ -915,9 +918,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/ndi9k9r4lp9uv"
     ],
     "added": "2026-12-08",
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "sulwe-fm",
@@ -987,7 +988,9 @@ window.STATIONS = [
       "https://dc4.serverse.com/proxy/aqzyrakq/stream"
     ],
     "added": "2026-12-09",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "uptown-radio",
@@ -1772,4 +1775,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

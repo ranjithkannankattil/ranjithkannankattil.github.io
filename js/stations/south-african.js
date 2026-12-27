@@ -165,7 +165,10 @@ window.STATIONS = [
     "streams": [
       "https://edge.iono.fm/xice/155_medium.aac"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      56
+    ]
   },
   {
     "id": "hope-fm",
@@ -360,6 +363,15 @@ window.STATIONS = [
       "https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8"
     ],
     "added": "2026-12-06"
+  },
+  {
+    "id": "zibonele-fm",
+    "name": "Zibonele FM",
+    "category": "music",
+    "streams": [
+      "https://edge.iono.fm/xice/74_medium.aac"
+    ],
+    "added": "2026-12-27"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

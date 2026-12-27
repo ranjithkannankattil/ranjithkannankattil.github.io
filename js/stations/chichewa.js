@@ -162,7 +162,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/yetu"
     ],
     "br": [
-      120
+      64
     ]
   },
   {
@@ -271,7 +271,7 @@ window.STATIONS = [
       "https://play.streamafrica.net/tigabane"
     ],
     "br": [
-      140
+      64
     ]
   },
   {
@@ -552,4 +552,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

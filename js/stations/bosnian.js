@@ -260,12 +260,12 @@ window.STATIONS = [
     "name": "Radio Slobodna Evropa",
     "category": "music",
     "streams": [
-      "https://n08.radiojar.com/bugesa4nn3quv?rj-ttl=5&rj-tok=AAABikFH4NsAib8tua7OjeefLg",
-      "https://n11.radiojar.com/bugesa4nn3quv?rj-ttl=5&rj-tok=AAABihgJBEQA_ptijcBtD6_jYw"
+      "https://n11.radiojar.com/bugesa4nn3quv?rj-ttl=5&rj-tok=AAABihgJBEQA_ptijcBtD6_jYw",
+      "https://n08.radiojar.com/bugesa4nn3quv?rj-ttl=5&rj-tok=AAABikFH4NsAib8tua7OjeefLg"
     ],
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -702,7 +702,17 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ]
+    ],
+    "offline": true
+  },
+  {
+    "id": "pro-fm",
+    "name": "PRO FM",
+    "category": "music",
+    "streams": [
+      "https://stream.leftor.com/proxy/haris2/stream/;stream.mp3"
+    ],
+    "added": "2026-12-27"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

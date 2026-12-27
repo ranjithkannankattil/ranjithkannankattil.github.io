@@ -996,7 +996,8 @@ window.STATIONS = [
       "https://radioimotski.radioca.st/stream"
     ],
     "added": "2026-11-12",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "antena-love",
@@ -1535,6 +1536,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-crash",
+    "name": "Radio Crash",
+    "category": "music",
+    "streams": [
+      "https://live.radiocrash.net/;"
+    ],
+    "added": "2026-12-27"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

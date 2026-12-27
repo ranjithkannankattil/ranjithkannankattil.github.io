@@ -8,6 +8,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8"
+    ],
+    "br": [
+      256
     ]
   },
   {
@@ -45,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      211
+      73
     ]
   },
   {
@@ -155,7 +158,10 @@ window.STATIONS = [
     "streams": [
       "https://str.vov.gov.vn/vovlive/vovgtMeKong.sdp_aac/playlist.m3u8"
     ],
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "br": [
+      256
+    ]
   },
   {
     "id": "m-radio-giai-tri-viet-nam",
@@ -176,7 +182,10 @@ window.STATIONS = [
     "streams": [
       "https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/stream.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "vovgt-tp-ho-chi-minh",
@@ -266,7 +275,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      691
+      682
     ]
   },
   {
@@ -282,4 +291,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

@@ -678,7 +678,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -1423,8 +1423,9 @@ window.STATIONS = [
       "https://ic1.radiosignal.one/vanya-mp3"
     ],
     "added": "2026-11-05",
-    "offline": true,
-    "hidden": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "record-trancemission",
@@ -1694,4 +1695,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

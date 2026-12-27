@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      68
+      66
     ]
   },
   {
@@ -767,7 +767,9 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO.mp3"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "aspen-102-3",
@@ -1288,10 +1290,7 @@ window.STATIONS = [
     "streams": [
       "https://streampanel.online/8495/stream"
     ],
-    "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "la-kalle-96-1-lima",
@@ -1769,4 +1768,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

@@ -293,7 +293,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      168
+      162
     ]
   },
   {
@@ -449,10 +449,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      192
-    ]
+    "where": "US"
   },
   {
     "id": "bbc-radio-2",
@@ -1139,7 +1136,7 @@ window.STATIONS = [
     "added": "2026-11-01",
     "where": "Australia",
     "br": [
-      96
+      97
     ]
   },
   {
@@ -1199,7 +1196,8 @@ window.STATIONS = [
       "https://stream.revma.ihrhls.com/zc2017"
     ],
     "added": "2026-11-02",
-    "where": "US"
+    "where": "US",
+    "offline": true
   },
   {
     "id": "97-3-the-rock",
@@ -1500,14 +1498,14 @@ window.STATIONS = [
     "name": "Indie X FM",
     "category": "rock",
     "streams": [
-      "https://kathy.torontocast.com:2145/stream",
-      "https://kathy.torontocast.com:2695/stream"
+      "https://kathy.torontocast.com:2695/stream",
+      "https://kathy.torontocast.com:2145/stream"
     ],
     "added": "2026-11-02",
     "where": "US",
     "br": [
-      128,
-      320
+      320,
+      0
     ]
   },
   {
@@ -1743,7 +1741,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1911,4 +1909,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

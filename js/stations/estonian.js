@@ -701,7 +701,10 @@ window.STATIONS = [
     "streams": [
       "https://live.err.ee/live/klarameditatsioon.m3u8"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      82
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";

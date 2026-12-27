@@ -20,9 +20,7 @@ window.STATIONS = [
     "streams": [
       "https://dc4.serverse.com/proxy/pearlfm/stream/1/"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "kitintale-christian-fellowship",
@@ -54,7 +52,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/xna2aad7gc9uv"
     ],
     "br": [
-      112
+      128
     ]
   },
   {
@@ -476,4 +474,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T07:13Z";
+window.STATIONS_CHECKED = "2026-12-27T19:13Z";
