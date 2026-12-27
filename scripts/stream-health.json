@@ -276,7 +276,6 @@
     "luganda:98-8-buddu-fm": 1,
     "luganda:foundation-of-truth-radio": 134,
     "malay:myfriends-station": 92,
-    "malayalam:airdevikulam": 1,
     "malayalam:greenradio": 134,
     "malayalam:keralafm": 134,
     "malayalam:mazhavilfm": 134,
@@ -3115,11 +3114,6 @@
     "since": "2026-12-26"
   },
   "https://radio.wavespb.com/live/e82b2584f0277bda/e82b2584f0277bda.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-26"
-  },
-  "https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-26"
