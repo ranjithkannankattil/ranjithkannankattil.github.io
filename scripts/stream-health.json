@@ -278,7 +278,6 @@
     "malayalam:air-kavaratti-lakshadweep": 1,
     "malayalam:airdevikulam": 1,
     "malayalam:airkannur": 1,
-    "malayalam:akashvanithrissur": 1,
     "malayalam:greenradio": 136,
     "malayalam:karunasairadio": 1,
     "malayalam:keralafm": 136,
@@ -3170,11 +3169,6 @@
     "since": "2026-12-27"
   },
   "https://radio.wavespb.com/live/f6fa349221f25803/f6fa349221f25803.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-27"
-  },
-  "https://radio.wavespb.com/live/f70fdeca437dc326/f70fdeca437dc326.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-27"
