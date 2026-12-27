@@ -2,6 +2,18 @@
  "_help": "Messages shown inside the Radio Velvet app (version 2.3.5 and later), one per app start. Fields: id (unique; change it to show a note again), to (web = website app, play = Google Play app, all), times (how many times each person sees it), until (last day, yyyy-mm-dd, optional), title, text (blank line = new paragraph), button + link (optional; a link 'whatsapp:<message>' opens a WhatsApp chat with Ranjith with that message typed in), sayTimes (true adds 'This note is shown only N times').",
  "notes": [
   {
+   "id": "tribute-k-jayakumar",
+   "to": "all",
+   "times": 1,
+   "until": "2026-12-31",
+   "title": "ആദരാഞ്ജലികൾ",
+   "text": "കവിയും ഗാനരചയിതാവുമായ കെ. ജയകുമാർ (1952–2026) വിടവാങ്ങി.",
+   "image": "https://media.ranjithkb.com/radio/notes/k-jayakumar-2026-12-27.jpg",
+   "imageAlt": "ആദരാഞ്ജലികൾ: കെ. ജയകുമാറിന്റെ ചിത്രവും പേരും, 1952–2026, Radio Velvet",
+   "share": true,
+   "shareText": "ആദരാഞ്ജലികൾ · കെ. ജയകുമാർ (1952–2026) · Radio Velvet"
+  },
+  {
    "id": "xmas-2026-12-25",
    "to": "all",
    "times": 2,
