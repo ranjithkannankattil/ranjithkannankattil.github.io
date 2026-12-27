@@ -345,7 +345,7 @@ window.STATIONS = [
       "https://icy.unitedradio.it/101Legend.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -911,7 +911,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      130
+      133
     ]
   },
   {
@@ -923,7 +923,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      130
+      131
     ]
   },
   {
@@ -1086,7 +1086,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1182,7 +1182,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1217,9 +1217,7 @@ window.STATIONS = [
       "https://phoebe.streamerr.co:3650/;?type=http&nocache=1739137731"
     ],
     "added": "2026-11-03",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "rai-isoradio",
@@ -1743,7 +1741,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      66
+      67
     ]
   },
   {
@@ -1771,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

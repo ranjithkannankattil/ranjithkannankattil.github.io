@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -361,7 +361,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -1201,7 +1201,9 @@ window.STATIONS = [
       "https://stream.scansat.no/scansat_hq"
     ],
     "added": "2026-12-10",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "nrk-p3-norway",
@@ -1216,4 +1218,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

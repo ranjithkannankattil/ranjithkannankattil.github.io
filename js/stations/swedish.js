@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      0
+      312
     ]
   },
   {
@@ -183,7 +183,7 @@ window.STATIONS = [
       "https://sverigesradio.se/topsy/direkt/213-lo-mp3.m3u"
     ],
     "br": [
-      86,
+      188,
       0
     ]
   },
@@ -247,7 +247,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      172
+      112
     ]
   },
   {
@@ -280,7 +280,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      88
+      98
     ]
   },
   {
@@ -300,6 +300,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
+    ],
+    "br": [
+      208
     ]
   },
   {
@@ -310,7 +313,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      164
+      144
     ]
   },
   {
@@ -387,7 +390,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      128
+      32
     ]
   },
   {
@@ -420,7 +423,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      312
+      288
     ]
   },
   {
@@ -595,7 +598,8 @@ window.STATIONS = [
       "https://ljud2-cdn.sr.se/lc/p2/p2_128.pls"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-bubb-la",
@@ -675,7 +679,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      248
+      312
     ]
   },
   {
@@ -842,9 +846,7 @@ window.STATIONS = [
       "https://stream.k103.se/webradio.mp3"
     ],
     "added": "2026-12-03",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "leon-fm",
@@ -1351,4 +1353,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

@@ -678,7 +678,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -912,10 +912,7 @@ window.STATIONS = [
     "streams": [
       "https://radios.poolwebwork.com.br/8010/stream"
     ],
-    "added": "2026-10-28",
-    "br": [
-      192
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "elektra-radio",
@@ -1043,9 +1040,7 @@ window.STATIONS = [
       "https://stm12.xcast.com.br:9454/stream"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-reggae-brasil",
@@ -1736,9 +1731,7 @@ window.STATIONS = [
       "https://stm17.painelcast.com:7442/stream"
     ],
     "added": "2026-11-09",
-    "br": [
-      64
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

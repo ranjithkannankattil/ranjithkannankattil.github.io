@@ -349,6 +349,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "radio-campus",
+    "name": "Radio Campus",
+    "category": "music",
+    "streams": [
+      "https://streamer.radiocampus.be/stream.mp3"
+    ],
+    "added": "2026-12-27"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

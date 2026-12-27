@@ -8,9 +8,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -48,7 +45,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      73
+      211
     ]
   },
   {
@@ -158,10 +155,7 @@ window.STATIONS = [
     "streams": [
       "https://str.vov.gov.vn/vovlive/vovgtMeKong.sdp_aac/playlist.m3u8"
     ],
-    "added": "2026-12-01",
-    "br": [
-      256
-    ]
+    "added": "2026-12-01"
   },
   {
     "id": "m-radio-giai-tri-viet-nam",
@@ -272,7 +266,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      683
+      691
     ]
   },
   {
@@ -288,4 +282,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

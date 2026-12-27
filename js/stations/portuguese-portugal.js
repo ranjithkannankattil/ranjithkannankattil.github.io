@@ -38,7 +38,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      128
+      127
     ]
   },
   {
@@ -99,7 +99,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      128
+      127
     ]
   },
   {
@@ -132,7 +132,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      165
+      167
     ]
   },
   {
@@ -165,7 +165,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -176,7 +176,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8060.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -258,7 +258,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -281,8 +281,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      168,
-      168
+      167,
+      167
     ]
   },
   {
@@ -315,7 +315,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      173
+      186
     ]
   },
   {
@@ -326,7 +326,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -383,8 +383,9 @@ window.STATIONS = [
     ],
     "br": [
       262,
-      259
-    ]
+      260
+    ],
+    "offline": true
   },
   {
     "id": "rca-radio-clube-de-armamar",
@@ -438,7 +439,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -473,7 +474,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      178
+      190
     ],
     "offline": true
   },
@@ -486,7 +487,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      170
+      188
     ]
   },
   {
@@ -615,7 +616,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -723,7 +724,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -748,8 +749,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128,
-      128
+      127,
+      127
     ]
   },
   {
@@ -772,7 +773,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -796,7 +797,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -877,7 +878,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -913,7 +914,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1031,7 +1032,10 @@ window.STATIONS = [
     "streams": [
       "https://servidor.noite.pt:9002/stream"
     ],
-    "added": "2026-10-30"
+    "added": "2026-10-30",
+    "br": [
+      320
+    ]
   },
   {
     "id": "rio-radio-internacional-odemira",
@@ -1164,7 +1168,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1248,7 +1252,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1357,7 +1361,8 @@ window.STATIONS = [
       "https://radio.meiodomato.com/stream"
     ],
     "added": "2026-11-03",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-amigos-do-mundo",
@@ -1599,7 +1604,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      166
+      167
     ]
   },
   {
@@ -1647,7 +1652,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -1771,4 +1776,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

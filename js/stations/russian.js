@@ -300,6 +300,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://jfm1.hostingradio.ru:14536/ijstream.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -675,7 +678,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      256
     ]
   },
   {
@@ -1420,7 +1423,8 @@ window.STATIONS = [
       "https://ic1.radiosignal.one/vanya-mp3"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "record-trancemission",
@@ -1690,4 +1694,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

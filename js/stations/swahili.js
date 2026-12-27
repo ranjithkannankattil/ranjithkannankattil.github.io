@@ -488,7 +488,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      32
+      128
     ]
   },
   {
@@ -987,9 +987,7 @@ window.STATIONS = [
       "https://dc4.serverse.com/proxy/aqzyrakq/stream"
     ],
     "added": "2026-12-09",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "uptown-radio",
@@ -1774,4 +1772,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

@@ -1101,7 +1101,8 @@ window.STATIONS = [
       "https://relay.stream.enacast-cloud.com:30324/radiogranollersHD.mp3"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-montblanc",
@@ -1750,4 +1751,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

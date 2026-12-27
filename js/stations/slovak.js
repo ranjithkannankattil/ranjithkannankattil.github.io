@@ -185,9 +185,7 @@ window.STATIONS = [
     "streams": [
       "https://online.radiokiks.sk:8000/kiks_czsk.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-fm",
@@ -548,8 +546,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       96
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "ta3",
@@ -728,7 +725,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -924,4 +921,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

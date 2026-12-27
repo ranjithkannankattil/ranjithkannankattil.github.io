@@ -1220,9 +1220,7 @@ window.STATIONS = [
       "https://r1.cloudskep.com/radio3/supersportfm/icecast.audio"
     ],
     "added": "2026-11-01",
-    "br": [
-      56
-    ]
+    "offline": true
   },
   {
     "id": "hyevibes",
@@ -1694,9 +1692,7 @@ window.STATIONS = [
       "https://hroma1058thess.live24.gr/hroma1058thess"
     ],
     "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rythmos-fm",
@@ -1747,4 +1743,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

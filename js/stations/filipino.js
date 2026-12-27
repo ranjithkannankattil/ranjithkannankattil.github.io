@@ -709,7 +709,10 @@ window.STATIONS = [
       "https://stream.zeno.fm/60cb36c29heuv"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      96,
+      96
+    ]
   },
   {
     "id": "105-9-energy-fm-dwla",
@@ -814,13 +817,11 @@ window.STATIONS = [
     "name": "Budots BOX",
     "category": "music",
     "streams": [
-      "https://live.budava.stream/listen/budots_box/stream.mp3",
-      "https://az11.yesstreaming.net/listen/budots_box/stream.mp3"
+      "https://live.budava.stream/listen/budots_box/stream.mp3"
     ],
     "added": "2026-11-28",
     "br": [
-      192,
-      0
+      192
     ]
   },
   {
@@ -884,7 +885,8 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8040/stream"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "offline": true
   },
   {
     "id": "102-4-bhestfriend-fm",
@@ -1058,7 +1060,10 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8024/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      96
+    ]
   },
   {
     "id": "raudio-bai-fm",
@@ -1091,7 +1096,8 @@ window.STATIONS = [
     "streams": [
       "https://stream3.hornhost.com/8094/stream"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "offline": true
   },
   {
     "id": "glitchy-radio",
@@ -1178,4 +1184,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

@@ -103,7 +103,7 @@ window.STATIONS = [
       "https://s11.myradiostream.com:25116/listen.mp3"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -387,4 +387,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

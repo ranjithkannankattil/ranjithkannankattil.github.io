@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      67
+      68
     ]
   },
   {
@@ -767,9 +767,7 @@ window.STATIONS = [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO.mp3"
     ],
     "added": "2026-10-26",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "aspen-102-3",
@@ -1771,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

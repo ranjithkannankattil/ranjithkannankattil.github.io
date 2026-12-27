@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1340
+      1272
     ]
   },
   {
@@ -441,7 +441,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1455
+      1456
     ]
   },
   {
@@ -875,9 +875,7 @@ window.STATIONS = [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
     "added": "2026-10-29",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radio-gambaru",
@@ -1446,7 +1444,8 @@ window.STATIONS = [
     "streams": [
       "https://touhou.uchuu.top/stream/aac"
     ],
-    "added": "2026-12-25"
+    "added": "2026-12-25",
+    "offline": true
   },
   {
     "id": "photeo-cinema-movie-soundtracks-fm",
@@ -1479,7 +1478,10 @@ window.STATIONS = [
     "streams": [
       "https://streams.create.radio/s16e1141774/listen"
     ],
-    "added": "2026-12-26"
+    "added": "2026-12-26",
+    "br": [
+      256
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

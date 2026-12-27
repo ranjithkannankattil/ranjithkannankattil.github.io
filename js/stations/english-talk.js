@@ -108,7 +108,9 @@ window.STATIONS = [
       "https://mediaserviceslive.akamaized.net/hls/live/2038302/localsydney/masterhq.m3u8"
     ],
     "where": "Australia",
-    "offline": true
+    "br": [
+      82
+    ]
   },
   {
     "id": "abc-radio-melbourne",
@@ -397,7 +399,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "where": "US",
     "br": [
-      162
+      168
     ]
   },
   {
@@ -710,7 +712,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "where": "UK",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1873,4 +1875,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

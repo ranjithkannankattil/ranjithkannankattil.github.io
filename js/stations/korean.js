@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      138
+      120
     ]
   },
   {
@@ -30,6 +30,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
+    ],
+    "br": [
+      151
     ]
   },
   {
@@ -61,7 +64,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "replay-news",
@@ -333,7 +338,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1153
+      1157
     ]
   },
   {
@@ -346,7 +351,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1242
+      1282
     ]
   },
   {
@@ -359,7 +364,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1111
+      1150
     ]
   },
   {
@@ -371,7 +376,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      96
+      98
     ]
   },
   {
@@ -396,7 +401,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1142
+      1147
     ]
   },
   {
@@ -409,7 +414,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4414
+      4431
     ]
   },
   {
@@ -481,7 +486,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      613
+      614
     ]
   },
   {
@@ -504,9 +509,7 @@ window.STATIONS = [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
     "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "gugakfm",
@@ -525,10 +528,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/20324/64k.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "gukak",
@@ -608,7 +608,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1110
+      1144
     ]
   },
   {
@@ -621,7 +621,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1110
+      1157
     ]
   },
   {
@@ -643,7 +643,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1110
+      1155
     ]
   },
   {
@@ -798,7 +798,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2220
+      2245
     ]
   },
   {
@@ -1056,7 +1056,10 @@ window.STATIONS = [
     "streams": [
       "https://streams.create.radio/s16e1141774/listen"
     ],
-    "added": "2026-12-26"
+    "added": "2026-12-26",
+    "br": [
+      256
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

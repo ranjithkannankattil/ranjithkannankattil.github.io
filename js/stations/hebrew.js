@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      96
+      80
     ]
   },
   {
@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      146
+      147
     ]
   },
   {
@@ -620,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -944,7 +944,8 @@ window.STATIONS = [
       "https://stream.zeno.fm/0n5wzu13cpeuv"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "station-8",
@@ -1077,6 +1078,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radios-100fm-100-dance",
+    "name": "Radios 100FM - 100% Dance",
+    "category": "music",
+    "streams": [
+      "https://gb25.streamgates.net/radios-audio/100Dance/icecast.audio"
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "id": "radios-100fm-100-hiphop",
+    "name": "Radios 100FM - 100% Hiphop",
+    "category": "music",
+    "streams": [
+      "https://gb25.streamgates.net/radios-audio/100Hiphop/icecast.audio"
+    ],
+    "added": "2026-12-27"
+  },
+  {
+    "id": "radios-100fm-100-israeli",
+    "name": "Radios 100FM - 100% Israeli",
+    "category": "music",
+    "streams": [
+      "https://gb25.streamgates.net/radios-audio/100Israeli/icecast.audio"
+    ],
+    "added": "2026-12-27"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

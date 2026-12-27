@@ -693,6 +693,15 @@ window.STATIONS = [
     "br": [
       256
     ]
+  },
+  {
+    "id": "err-klara-meditatsioon",
+    "name": "ERR Klara Meditatsioon",
+    "category": "music",
+    "streams": [
+      "https://live.err.ee/live/klarameditatsioon.m3u8"
+    ],
+    "added": "2026-12-27"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";

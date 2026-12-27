@@ -74,7 +74,9 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/jojofm/radio.mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "umunthu-fm",
@@ -94,7 +96,9 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/mphate/radio.mp3"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "ebs-radio",
@@ -114,7 +118,9 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/lingfm/radio.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "tuntufye-fm",
@@ -133,7 +139,9 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/choicemw/radio.mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "beyond-fm",
@@ -196,7 +204,9 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro:3082/radio.mp3?&amp;_ic2=1"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "mzati-radio",
@@ -315,7 +325,9 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/chanco/radio.mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "kuwala-fm",
@@ -346,7 +358,9 @@ window.STATIONS = [
     "streams": [
       "https://live.netradio.pro/listen/mtcr/radio.mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "ggij-radio",
@@ -401,7 +415,9 @@ window.STATIONS = [
       "https://live.netradio.pro/listen/dzimw/radio.mp3"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "adventist-north-malawi-radio-anmr",
@@ -536,4 +552,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-26T18:58Z";
+window.STATIONS_CHECKED = "2026-12-27T07:13Z";
