@@ -279,13 +279,6 @@
        }
       },
       {
-       "id": "malayalam:airdevikulam",
-       "name": {
-        "value": "AIR Devikulam",
-        "synonyms": []
-       }
-      },
-      {
        "id": "malayalam:airkozhikodefm",
        "name": {
         "value": "AIR Kozhikode FM",
@@ -321,20 +314,6 @@
        }
       },
       {
-       "id": "malayalam:myradio90fm",
-       "name": {
-        "value": "My Radio FM",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "malayalam:airkannur",
-       "name": {
-        "value": "AIR Kannur",
-        "synonyms": []
-       }
-      },
-      {
        "id": "malayalam:helloradio",
        "name": {
         "value": "Hello Radio",
@@ -352,20 +331,6 @@
        "id": "malayalam:aahafmradio",
        "name": {
         "value": "Aaha FM",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "malayalam:manjerifm",
-       "name": {
-        "value": "AIR Manjeri FM",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "malayalam:akashvanithrissur",
-       "name": {
-        "value": "AIR Thrissur",
         "synonyms": []
        }
       },
@@ -402,19 +367,6 @@
        "name": {
         "value": "Ente Radio",
         "synonyms": []
-       }
-      },
-      {
-       "id": "malayalam:radiomacfast",
-       "name": {
-        "value": "Radio Macfast 90.4",
-        "synonyms": [
-         "macfast",
-         "macfast 90.4",
-         "macfast ninety point four",
-         "radio macfast",
-         "radio macfast ninety point four"
-        ]
        }
       },
       {
@@ -583,13 +535,6 @@
        }
       },
       {
-       "id": "malayalam:karunasairadio",
-       "name": {
-        "value": "Karunasai Radio",
-        "synonyms": []
-       }
-      },
-      {
        "id": "malayalam:radiomalayalam",
        "name": {
         "value": "Radio Malayalam",
@@ -744,6 +689,15 @@
         "value": "Radio Wind",
         "synonyms": [
          "wind"
+        ]
+       }
+      },
+      {
+       "id": "malayalam:radioangelos",
+       "name": {
+        "value": "Radio Angelos",
+        "synonyms": [
+         "angelos"
         ]
        }
       },
@@ -993,15 +947,6 @@
        }
       },
       {
-       "id": "malayalam:air-kavaratti-lakshadweep",
-       "name": {
-        "value": "AIR Kavaratti (Lakshadweep)",
-        "synonyms": [
-         "air kavaratti lakshadweep"
-        ]
-       }
-      },
-      {
        "id": "malayalam:zone-malayalam-radio",
        "name": {
         "value": "Zone Malayalam Radio",
@@ -1026,6 +971,20 @@
        "id": "malayalam:soundbox-hashnix",
        "name": {
         "value": "SoundBox Hashnix",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "malayalam:vismaya-kerala-malayalam-radio",
+       "name": {
+        "value": "Vismaya Kerala Malayalam Radio",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "malayalam:snehatheeeam-madeena",
+       "name": {
+        "value": "Snehatheeeam Madeena",
         "synonyms": []
        }
       },
@@ -2137,16 +2096,6 @@
         "value": "Radio Stella Toscana",
         "synonyms": [
          "stella toscana"
-        ]
-       }
-      },
-      {
-       "id": "english-news:star-fm-95-5-cebu",
-       "name": {
-        "value": "Star FM 95.5 Cebu",
-        "synonyms": [
-         "star fm cebu",
-         "star fm ninety five point five cebu"
         ]
        }
       },
@@ -3466,16 +3415,6 @@
        }
       },
       {
-       "id": "english-music:102-5-wdve",
-       "name": {
-        "value": "102.5 WDVE",
-        "synonyms": [
-         "one hundred two point five wdve",
-         "wdve"
-        ]
-       }
-      },
-      {
        "id": "english-music:97-3-the-rock",
        "name": {
         "value": "97.3 The Rock",
@@ -4040,6 +3979,13 @@
        }
       },
       {
+       "id": "hindi:fm-gold-mumbai",
+       "name": {
+        "value": "FM Gold Mumbai",
+        "synonyms": []
+       }
+      },
+      {
        "id": "hindi:radio-mirchi-usa",
        "name": {
         "value": "Radio Mirchi USA",
@@ -4110,6 +4056,13 @@
        "id": "hindi:mohammed-rafi",
        "name": {
         "value": "Mohammed Rafi",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "hindi:vividh-bharti-mumbai",
+       "name": {
+        "value": "Vividh Bharti Mumbai",
         "synonyms": []
        }
       },
@@ -4543,13 +4496,6 @@
        }
       },
       {
-       "id": "hindi:sunrise-radio",
-       "name": {
-        "value": "Sunrise Radio",
-        "synonyms": []
-       }
-      },
-      {
        "id": "hindi:bbcasiannetwork",
        "name": {
         "value": "Bbcasiannetwork",
@@ -4581,13 +4527,6 @@
          "radio central",
          "radio central twenty four"
         ]
-       }
-      },
-      {
-       "id": "hindi:air-bhopal",
-       "name": {
-        "value": "AIR bhopal",
-        "synonyms": []
        }
       },
       {
@@ -4739,338 +4678,9 @@
        }
       },
       {
-       "id": "hindi:akashvani-kanpur",
-       "name": {
-        "value": "Akashvani Kanpur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:fm-rainbow-kanpur",
-       "name": {
-        "value": "FM Rainbow Kanpur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-lucknow",
-       "name": {
-        "value": "Akashvani Lucknow",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:fm-rainbow-lucknow",
-       "name": {
-        "value": "FM Rainbow Lucknow",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-mathura",
-       "name": {
-        "value": "Akashvani Mathura",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-najibabad",
-       "name": {
-        "value": "Akashvani Najibabad",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-obra",
-       "name": {
-        "value": "Akashvani Obra",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-rampur",
-       "name": {
-        "value": "Akashvani Rampur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-varanasi",
-       "name": {
-        "value": "Akashvani Varanasi",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-almora",
-       "name": {
-        "value": "Akashvani Almora",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-dehradun",
-       "name": {
-        "value": "Akashvani Dehradun",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-bhagalpur",
-       "name": {
-        "value": "Akashvani Bhagalpur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-darbhanga",
-       "name": {
-        "value": "Akashvani Darbhanga",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-patna",
-       "name": {
-        "value": "Akashvani Patna",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:fm-rainbow-patna",
-       "name": {
-        "value": "FM Rainbow Patna",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:vividh-bharati-patna",
-       "name": {
-        "value": "Vividh Bharati Patna",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-purnia-bihar",
-       "name": {
-        "value": "Akashvani Purnia",
-        "synonyms": []
-       }
-      },
-      {
        "id": "hindi:akashvani-sasaram",
        "name": {
         "value": "Akashvani Sasaram",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-chandigarh",
-       "name": {
-        "value": "Akashvani Chandigarh",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-ambikapur",
-       "name": {
-        "value": "Akashvani Ambikapur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-bilaspur",
-       "name": {
-        "value": "Akashvani Bilaspur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-jagdalpur",
-       "name": {
-        "value": "Akashvani Jagdalpur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-raigarh",
-       "name": {
-        "value": "Akashvani Raigarh",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-chhattisgarh",
-       "name": {
-        "value": "Akashvani Chhattisgarh",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:vividh-bharati-raipur",
-       "name": {
-        "value": "Vividh Bharati Raipur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-hisar",
-       "name": {
-        "value": "Akashvani Hisar",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-kurukshetra",
-       "name": {
-        "value": "Akashvani Kurukshetra",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-rohtak",
-       "name": {
-        "value": "Akashvani Rohtak",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-dharamshala",
-       "name": {
-        "value": "Akashvani Dharamshala",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-hamirpur-fm",
-       "name": {
-        "value": "Akashvani Hamirpur FM",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-shimla",
-       "name": {
-        "value": "Akashvani Shimla",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-shimla-fm",
-       "name": {
-        "value": "Akashvani Shimla FM",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-bhaderwah",
-       "name": {
-        "value": "Akashvani Bhaderwah",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-jammu",
-       "name": {
-        "value": "Akashvani Jammu",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-daltonganj",
-       "name": {
-        "value": "Akashvani Daltonganj",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-hazaribagh",
-       "name": {
-        "value": "Akashvani Hazaribagh",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-jamshedpur",
-       "name": {
-        "value": "Akashvani Jamshedpur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:vividh-bharati-jamshedpur",
-       "name": {
-        "value": "Vividh Bharati Jamshedpur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-ranchi",
-       "name": {
-        "value": "Akashvani Ranchi",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:fm-rainbow-ranchi",
-       "name": {
-        "value": "FM Rainbow Ranchi",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:vividh-bharati-ranchi",
-       "name": {
-        "value": "Vividh Bharati Ranchi",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-balaghat",
-       "name": {
-        "value": "Akashvani Balaghat",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-betul",
-       "name": {
-        "value": "Akashvani Betul",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:vividh-bharati-bhopal",
-       "name": {
-        "value": "Vividh Bharati Bhopal",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-chhatarpur",
-       "name": {
-        "value": "Akashvani Chhatarpur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-chhindwara",
-       "name": {
-        "value": "Akashvani Chhindwara",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-guna",
-       "name": {
-        "value": "Akashvani Guna",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-gwalior",
-       "name": {
-        "value": "Akashvani Gwalior",
         "synonyms": []
        }
       },
@@ -5089,212 +4699,9 @@
        }
       },
       {
-       "id": "hindi:akashvani-jabalpur",
-       "name": {
-        "value": "Akashvani Jabalpur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-jabalpur-fm",
-       "name": {
-        "value": "Akashvani Jabalpur FM",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-khandwa",
-       "name": {
-        "value": "Akashvani Khandwa",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-rewa",
-       "name": {
-        "value": "Akashvani Rewa",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-sagar",
-       "name": {
-        "value": "Akashvani Sagar",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-shahdol",
-       "name": {
-        "value": "Akashvani Shahdol",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-alwar",
-       "name": {
-        "value": "Akashvani Alwar",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-banswara",
-       "name": {
-        "value": "Akashvani Banswara",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-bikaner",
-       "name": {
-        "value": "Akashvani Bikaner",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-chittorgarh",
-       "name": {
-        "value": "Akashvani Chittorgarh",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-churu",
-       "name": {
-        "value": "Akashvani Churu",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-jaipur",
-       "name": {
-        "value": "Akashvani Jaipur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:vividh-bharati-jaipur",
-       "name": {
-        "value": "Vividh Bharati Jaipur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-jaisalmer",
-       "name": {
-        "value": "Akashvani Jaisalmer",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-jhalawar",
-       "name": {
-        "value": "Akashvani Jhalawar",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-jodhpur",
-       "name": {
-        "value": "Akashvani Jodhpur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-jodhpur-sun-city-fm",
-       "name": {
-        "value": "Akashvani Jodhpur Sun City FM",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-kota",
-       "name": {
-        "value": "Akashvani Kota",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-mount-abu",
-       "name": {
-        "value": "Akashvani Mount Abu",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-nagaur",
-       "name": {
-        "value": "Akashvani Nagaur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-sawai-madhopur",
-       "name": {
-        "value": "Akashvani Sawai Madhopur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-suratgarh",
-       "name": {
-        "value": "Akashvani Suratgarh",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-udaipur",
-       "name": {
-        "value": "Akashvani Udaipur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-udaipur-fm-lake-city",
-       "name": {
-        "value": "Akashvani Udaipur FM Lake City",
-        "synonyms": []
-       }
-      },
-      {
        "id": "hindi:akashvani-agra",
        "name": {
         "value": "Akashvani Agra",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-prayagraj",
-       "name": {
-        "value": "Akashvani Prayagraj",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-bareilly",
-       "name": {
-        "value": "Akashvani Bareilly",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-ayodhya",
-       "name": {
-        "value": "Akashvani Ayodhya",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-gorakhpur",
-       "name": {
-        "value": "Akashvani Gorakhpur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "hindi:akashvani-jhansi",
-       "name": {
-        "value": "Akashvani Jhansi",
         "synonyms": []
        }
       },
@@ -6171,13 +5578,6 @@
        }
       },
       {
-       "id": "tamil:akashvani-karaikal",
-       "name": {
-        "value": "Akashvani Karaikal",
-        "synonyms": []
-       }
-      },
-      {
        "id": "tamil:akashvani-puducherry",
        "name": {
         "value": "Akashvani Puducherry",
@@ -6348,86 +5748,32 @@
        }
       },
       {
-       "id": "telugu:akashvani-nizamabad",
-       "name": {
-        "value": "Akashvani Nizamabad",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "telugu:akashvani-tirupati",
-       "name": {
-        "value": "Akashvani Tirupati",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "telugu:fm-rainbow-visakhapatnam",
-       "name": {
-        "value": "FM Rainbow Visakhapatnam",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "telugu:akashvani-markapur",
-       "name": {
-        "value": "Akashvani Markapur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "telugu:akashvani-visakhapatnam",
-       "name": {
-        "value": "Akashvani Visakhapatnam",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "telugu:fm-simhapuri-nellore",
-       "name": {
-        "value": "FM Simhapuri Nellore",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "telugu:akashvani-warangal",
-       "name": {
-        "value": "Akashvani Warangal",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "telugu:akashvani-anantapur",
-       "name": {
-        "value": "Akashvani Anantapur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "telugu:akashvani-aadilabad",
-       "name": {
-        "value": "Akashvani Aadilabad",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "telugu:akashvani-kadapa",
-       "name": {
-        "value": "Akashvani Kadapa",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "telugu:akashvani-kurnool",
-       "name": {
-        "value": "Akashvani Kurnool",
-        "synonyms": []
-       }
-      },
-      {
        "id": "telugu:akashvani-andhra-pradesh",
        "name": {
         "value": "Akashvani Andhra Pradesh",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "telugu:ar-rahman-telugu",
+       "name": {
+        "value": "AR Rahman Telugu",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "telugu:90s-super-hits-telugu-big-fm",
+       "name": {
+        "value": "90s Super Hits (Telugu Big FM)",
+        "synonyms": [
+         "90s super hits telugu big fm"
+        ]
+       }
+      },
+      {
+       "id": "telugu:godavari-radio",
+       "name": {
+        "value": "Godavari Radio",
         "synonyms": []
        }
       },
@@ -6513,13 +5859,6 @@
        }
       },
       {
-       "id": "kannada:janadhwani-kannada",
-       "name": {
-        "value": "Janadhwani Kannada",
-        "synonyms": []
-       }
-      },
-      {
        "id": "kannada:fm-rainbow-kannada",
        "name": {
         "value": "FM Rainbow Kannada",
@@ -6530,92 +5869,6 @@
        "id": "kannada:air-fm-rainbow-bangalore",
        "name": {
         "value": "Air FM Rainbow Bangalore",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "kannada:akashvani-bhadravati",
-       "name": {
-        "value": "Akashvani Bhadravati",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "kannada:akashvani-bijapur",
-       "name": {
-        "value": "Akashvani Bijapur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "kannada:akashvani-chitradurga",
-       "name": {
-        "value": "Akashvani Chitradurga",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "kannada:akashvani-dharwad",
-       "name": {
-        "value": "Akashvani Dharwad",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "kannada:akashvani-kalaburgi-gulbarga",
-       "name": {
-        "value": "Akashvani Kalaburgi (Gulbarga)",
-        "synonyms": [
-         "akashvani kalaburgi gulbarga"
-        ]
-       }
-      },
-      {
-       "id": "kannada:akashvani-hassan",
-       "name": {
-        "value": "Akashvani Hassan",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "kannada:akashvani-hospet",
-       "name": {
-        "value": "Akashvani Hospet",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "kannada:akashvani-karwar",
-       "name": {
-        "value": "Akashvani Karwar",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "kannada:akashvani-mysuru",
-       "name": {
-        "value": "Akashvani Mysuru",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "kannada:akashvani-mangalore",
-       "name": {
-        "value": "Akashvani Mangalore",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "kannada:akashvani-madikeri",
-       "name": {
-        "value": "Akashvani Madikeri",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "kannada:akashvani-raichur",
-       "name": {
-        "value": "Akashvani Raichur",
         "synonyms": []
        }
       },
@@ -6813,55 +6066,6 @@
        }
       },
       {
-       "id": "bengali:akashvani-murshidabad",
-       "name": {
-        "value": "Akashvani Murshidabad",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "bengali:akashvani-shantiniketan",
-       "name": {
-        "value": "Akashvani Shantiniketan",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "bengali:akashvani-siliguri",
-       "name": {
-        "value": "Akashvani Siliguri",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "bengali:akashvani-agartala",
-       "name": {
-        "value": "Akashvani Agartala",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "bengali:fm-ujjayanta-agartala",
-       "name": {
-        "value": "FM Ujjayanta Agartala",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "bengali:akashvani-belonia",
-       "name": {
-        "value": "Akashvani Belonia",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "bengali:akashvani-kailashahar",
-       "name": {
-        "value": "Akashvani Kailashahar",
-        "synonyms": []
-       }
-      },
-      {
        "id": "bengali:rajshahi-fm",
        "name": {
         "value": "Rajshahi FM",
@@ -6923,6 +6127,13 @@
        "id": "punjabi:mohabbat-radio-punjabi",
        "name": {
         "value": "Mohabbat Radio Punjabi",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "punjabi:air-punjabi",
+       "name": {
+        "value": "AIR Punjabi",
         "synonyms": []
        }
       },
@@ -7119,23 +6330,9 @@
        }
       },
       {
-       "id": "punjabi:akashvani-bhatinda",
-       "name": {
-        "value": "Akashvani Bhatinda",
-        "synonyms": []
-       }
-      },
-      {
        "id": "punjabi:fm-rainbow-jalandhar",
        "name": {
         "value": "FM Rainbow Jalandhar",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "punjabi:akashvani-patiala",
-       "name": {
-        "value": "Akashvani Patiala",
         "synonyms": []
        }
       },
@@ -7283,16 +6480,16 @@
        }
       },
       {
-       "id": "urdu:funcafe",
+       "id": "urdu:life-style-radio",
        "name": {
-        "value": "FunCafe",
+        "value": "Life Style Radio",
         "synonyms": []
        }
       },
       {
-       "id": "urdu:jeay-fm-larkana",
+       "id": "urdu:funcafe",
        "name": {
-        "value": "Jeay FM Larkana",
+        "value": "FunCafe",
         "synonyms": []
        }
       },
@@ -7328,13 +6525,6 @@
        "id": "urdu:akashvani-srinagar",
        "name": {
         "value": "Akashvani Srinagar",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "urdu:akashvani-poonch",
-       "name": {
-        "value": "Akashvani Poonch",
         "synonyms": []
        }
       },
@@ -7481,41 +6671,6 @@
        }
       },
       {
-       "id": "odia:air-jeypore",
-       "name": {
-        "value": "AIR Jeypore",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "odia:akashvani-baripada",
-       "name": {
-        "value": "Akashvani Baripada",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "odia:akashvani-berhampur",
-       "name": {
-        "value": "Akashvani Berhampur",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "odia:akashvani-bhawanipatna",
-       "name": {
-        "value": "Akashvani Bhawanipatna",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "odia:akashvani-balangir",
-       "name": {
-        "value": "Akashvani Balangir",
-        "synonyms": []
-       }
-      },
-      {
        "id": "odia:akashvani-cuttack",
        "name": {
         "value": "Akashvani Cuttack",
@@ -7533,34 +6688,6 @@
        "id": "odia:akashvani-joranda",
        "name": {
         "value": "Akashvani Joranda",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "odia:akashvani-keonjhar",
-       "name": {
-        "value": "Akashvani Keonjhar",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "odia:akashvani-puri-fm",
-       "name": {
-        "value": "Akashvani Puri FM",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "odia:akashvani-rourkela",
-       "name": {
-        "value": "Akashvani Rourkela",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "odia:akashvani-mahanadi-sambalpur",
-       "name": {
-        "value": "Akashvani Mahanadi Sambalpur",
         "synonyms": []
        }
       },
@@ -7673,6 +6800,15 @@
        }
       },
       {
+       "id": "more-indian:fm-rainbow-mumbai-marathi",
+       "name": {
+        "value": "FM Rainbow Mumbai (Marathi)",
+        "synonyms": [
+         "fm rainbow mumbai marathi"
+        ]
+       }
+      },
+      {
        "id": "more-indian:radio-4-public-health-marathi",
        "name": {
         "value": "Radio 4 Public Health (Marathi)",
@@ -7726,28 +6862,10 @@
        }
       },
       {
-       "id": "more-indian:akashvani-kurseong-nepali",
-       "name": {
-        "value": "Akashvani Kurseong (Nepali)",
-        "synonyms": [
-         "akashvani kurseong nepali"
-        ]
-       }
-      },
-      {
        "id": "more-indian:akashvani-gujarati-gujarati",
        "name": {
         "value": "Akashvani Gujarati",
         "synonyms": []
-       }
-      },
-      {
-       "id": "more-indian:akashvani-kokrajhar-assamese",
-       "name": {
-        "value": "Akashvani Kokrajhar (Assamese)",
-        "synonyms": [
-         "akashvani kokrajhar assamese"
-        ]
        }
       },
       {
@@ -7756,87 +6874,6 @@
         "value": "Akashvani Port Blair (Andaman)",
         "synonyms": [
          "akashvani port blair andaman"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-itanagar-arunachal",
-       "name": {
-        "value": "Akashvani Itanagar (Arunachal)",
-        "synonyms": [
-         "akashvani itanagar arunachal"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:fm-arun-itanagar-arunachal",
-       "name": {
-        "value": "FM Arun Itanagar (Arunachal)",
-        "synonyms": [
-         "fm arun itanagar arunachal"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-dibrugarh-assamese",
-       "name": {
-        "value": "Akashvani Dibrugarh (Assamese)",
-        "synonyms": [
-         "akashvani dibrugarh assamese"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-diphu-assamese",
-       "name": {
-        "value": "Akashvani Diphu (Assamese)",
-        "synonyms": [
-         "akashvani diphu assamese"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-guwahati-mahabahu-assamese",
-       "name": {
-        "value": "Akashvani Guwahati Mahabahu (Assamese)",
-        "synonyms": [
-         "akashvani guwahati mahabahu assamese"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-guwahati-pragjyotishpur-assamese",
-       "name": {
-        "value": "Akashvani Guwahati Pragjyotishpur (Assamese)",
-        "synonyms": [
-         "akashvani guwahati pragjyotishpur assamese"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-haflong-assamese",
-       "name": {
-        "value": "Akashvani Haflong (Assamese)",
-        "synonyms": [
-         "akashvani haflong assamese"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-nagaon-assamese",
-       "name": {
-        "value": "Akashvani Nagaon (Assamese)",
-        "synonyms": [
-         "akashvani nagaon assamese"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-tezpur-assamese",
-       "name": {
-        "value": "Akashvani Tezpur (Assamese)",
-        "synonyms": [
-         "akashvani tezpur assamese"
         ]
        }
       },
@@ -7868,24 +6905,6 @@
        }
       },
       {
-       "id": "more-indian:akashvani-bhuj-gujarati",
-       "name": {
-        "value": "Akashvani Bhuj (Gujarati)",
-        "synonyms": [
-         "akashvani bhuj gujarati"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-godhra-gujarati",
-       "name": {
-        "value": "Akashvani Godhra (Gujarati)",
-        "synonyms": [
-         "akashvani godhra gujarati"
-        ]
-       }
-      },
-      {
        "id": "more-indian:akashvani-rajkot-gujarati",
        "name": {
         "value": "Akashvani Rajkot (Gujarati)",
@@ -7900,105 +6919,6 @@
         "value": "Vividh Bharati Rajkot (Gujarati)",
         "synonyms": [
          "vividh bharati rajkot gujarati"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-surat-gujarati",
-       "name": {
-        "value": "Akashvani Surat (Gujarati)",
-        "synonyms": [
-         "akashvani surat gujarati"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-vadodara-gujarati",
-       "name": {
-        "value": "Akashvani Vadodara (Gujarati)",
-        "synonyms": [
-         "akashvani vadodara gujarati"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-kargil-ladakh",
-       "name": {
-        "value": "Akashvani Kargil (Ladakh)",
-        "synonyms": [
-         "akashvani kargil ladakh"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-ahilyanagar-marathi",
-       "name": {
-        "value": "Akashvani Ahilyanagar (Marathi)",
-        "synonyms": [
-         "akashvani ahilyanagar marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-akola-marathi",
-       "name": {
-        "value": "Akashvani Akola (Marathi)",
-        "synonyms": [
-         "akashvani akola marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-amravati-marathi",
-       "name": {
-        "value": "Akashvani Amravati (Marathi)",
-        "synonyms": [
-         "akashvani amravati marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-chhatrapati-sambhaji-nagar-marathi",
-       "name": {
-        "value": "Akashvani Chhatrapati Sambhaji Nagar (Marathi)",
-        "synonyms": [
-         "akashvani chhatrapati sambhaji nagar marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-beed-marathi",
-       "name": {
-        "value": "Akashvani Beed (Marathi)",
-        "synonyms": [
-         "akashvani beed marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-chandrapur-marathi",
-       "name": {
-        "value": "Akashvani Chandrapur (Marathi)",
-        "synonyms": [
-         "akashvani chandrapur marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-dhule-marathi",
-       "name": {
-        "value": "Akashvani Dhule (Marathi)",
-        "synonyms": [
-         "akashvani dhule marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-jalgaon-marathi",
-       "name": {
-        "value": "Akashvani Jalgaon (Marathi)",
-        "synonyms": [
-         "akashvani jalgaon marathi"
         ]
        }
       },
@@ -8021,33 +6941,6 @@
        }
       },
       {
-       "id": "more-indian:akashvani-nasik-marathi",
-       "name": {
-        "value": "Akashvani Nasik (Marathi)",
-        "synonyms": [
-         "akashvani nasik marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-dharashiv-marathi",
-       "name": {
-        "value": "Akashvani Dharashiv (Marathi)",
-        "synonyms": [
-         "akashvani dharashiv marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-parbhani-marathi",
-       "name": {
-        "value": "Akashvani Parbhani (Marathi)",
-        "synonyms": [
-         "akashvani parbhani marathi"
-        ]
-       }
-      },
-      {
        "id": "more-indian:akashvani-pune-marathi",
        "name": {
         "value": "Akashvani Pune (Marathi)",
@@ -8066,126 +6959,11 @@
        }
       },
       {
-       "id": "more-indian:akashvani-ratnagiri-marathi",
-       "name": {
-        "value": "Akashvani Ratnagiri (Marathi)",
-        "synonyms": [
-         "akashvani ratnagiri marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-sindhudurg-marathi",
-       "name": {
-        "value": "Akashvani Sindhudurg (Marathi)",
-        "synonyms": [
-         "akashvani sindhudurg marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-sangli-marathi",
-       "name": {
-        "value": "Akashvani Sangli (Marathi)",
-        "synonyms": [
-         "akashvani sangli marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-satara-marathi",
-       "name": {
-        "value": "Akashvani Satara (Marathi)",
-        "synonyms": [
-         "akashvani satara marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-solapur-marathi",
-       "name": {
-        "value": "Akashvani Solapur (Marathi)",
-        "synonyms": [
-         "akashvani solapur marathi"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-yavatmal-marathi",
-       "name": {
-        "value": "Akashvani Yavatmal (Marathi)",
-        "synonyms": [
-         "akashvani yavatmal marathi"
-        ]
-       }
-      },
-      {
        "id": "more-indian:akashvani-imphal-sangai-manipur",
        "name": {
         "value": "Akashvani Imphal Sangai (Manipur)",
         "synonyms": [
          "akashvani imphal sangai manipur"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-jowai-meghalaya",
-       "name": {
-        "value": "Akashvani Jowai (Meghalaya)",
-        "synonyms": [
-         "akashvani jowai meghalaya"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-shillong-meghalaya",
-       "name": {
-        "value": "Akashvani Shillong (Meghalaya)",
-        "synonyms": [
-         "akashvani shillong meghalaya"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:fm-jongphi-shillong-meghalaya",
-       "name": {
-        "value": "FM Jongphi Shillong (Meghalaya)",
-        "synonyms": [
-         "fm jongphi shillong meghalaya"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-north-east-livestream-north-east",
-       "name": {
-        "value": "Akashvani North East Live",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "more-indian:akashvani-tura-meghalaya",
-       "name": {
-        "value": "Akashvani Tura (Meghalaya)",
-        "synonyms": [
-         "akashvani tura meghalaya"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:akashvani-aizawl-mizoram",
-       "name": {
-        "value": "Akashvani Aizawl (Mizoram)",
-        "synonyms": [
-         "akashvani aizawl mizoram"
-        ]
-       }
-      },
-      {
-       "id": "more-indian:fm-zowai-aizawl-mizoram",
-       "name": {
-        "value": "FM Zowai Aizawl (Mizoram)",
-        "synonyms": [
-         "fm zowai aizawl mizoram"
         ]
        }
       },
@@ -8252,6 +7030,13 @@
        "id": "more-indian:akashvani-pune",
        "name": {
         "value": "Akashvani Pune",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "more-indian:goldy-gujarati",
+       "name": {
+        "value": "Goldy Gujarati",
         "synonyms": []
        }
       },
@@ -8699,6 +7484,13 @@
        }
       },
       {
+       "id": "swahili:rubanda-tukore-fm",
+       "name": {
+        "value": "Rubanda Tukore FM",
+        "synonyms": []
+       }
+      },
+      {
        "id": "swahili:sdn-radio",
        "name": {
         "value": "SDN Radio",
@@ -8751,13 +7543,6 @@
        }
       },
       {
-       "id": "swahili:boona-fm",
-       "name": {
-        "value": "Boona FM",
-        "synonyms": []
-       }
-      },
-      {
        "id": "swahili:sulwe-fm",
        "name": {
         "value": "Sulwe FM",
@@ -8795,6 +7580,16 @@
          "ngoma ninety point seven fm",
          "radio ngoma fm",
          "radio ngoma ninety point seven fm"
+        ]
+       }
+      },
+      {
+       "id": "swahili:innerman-fm-107-5",
+       "name": {
+        "value": "Innerman FM 107.5",
+        "synonyms": [
+         "innerman fm",
+         "innerman fm one hundred seven point five"
         ]
        }
       },
@@ -9273,16 +8068,6 @@
         "synonyms": [
          "buddu fm",
          "ninety eight point eight buddu fm"
-        ]
-       }
-      },
-      {
-       "id": "luganda:107-9-pearl-fm",
-       "name": {
-        "value": "107.9 Pearl FM",
-        "synonyms": [
-         "one hundred seven point nine pearl fm",
-         "pearl fm"
         ]
        }
       },
@@ -10888,6 +9673,13 @@
        "id": "south-african:mapholi-fm",
        "name": {
         "value": "Mapholi FM",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "south-african:zibonele-fm",
+       "name": {
+        "value": "Zibonele FM",
         "synonyms": []
        }
       },
@@ -13141,6 +11933,13 @@
        }
       },
       {
+       "id": "korean:sbs-love-fm",
+       "name": {
+        "value": "SBS Love FM",
+        "synonyms": []
+       }
+      },
+      {
        "id": "korean:4u-kpop",
        "name": {
         "value": "4U Kpop",
@@ -14266,6 +13065,16 @@
        }
       },
       {
+       "id": "spanish-latam:metro-95-1",
+       "name": {
+        "value": "Metro 95.1",
+        "synonyms": [
+         "metro",
+         "metro ninety five point one"
+        ]
+       }
+      },
+      {
        "id": "spanish-latam:aspen-102-3",
        "name": {
         "value": "Aspen 102.3",
@@ -14946,16 +13755,6 @@
        }
       },
       {
-       "id": "portuguese-brazil:itapema-102-3-fm",
-       "name": {
-        "value": "Itapema 102.3 FM",
-        "synonyms": [
-         "itapema fm",
-         "itapema one hundred two point three fm"
-        ]
-       }
-      },
-      {
        "id": "portuguese-brazil:antena1",
        "name": {
         "value": "Antena1",
@@ -15022,16 +13821,6 @@
         "synonyms": [
          "gfm salvador bahia fm",
          "gfm salvador bahia fm ninety point one"
-        ]
-       }
-      },
-      {
-       "id": "portuguese-brazil:012-rock-news",
-       "name": {
-        "value": "012 Rock News",
-        "synonyms": [
-         "rock news",
-         "twelve rock news"
         ]
        }
       },
@@ -15138,16 +13927,6 @@
        }
       },
       {
-       "id": "portuguese-portugal:antena-2-jazzin-portugal",
-       "name": {
-        "value": "Antena 2 Jazzin (Portugal)",
-        "synonyms": [
-         "antena 2 jazzin portugal",
-         "antena two jazzin portugal"
-        ]
-       }
-      },
-      {
        "id": "portuguese-portugal:rfm-toca-portugal",
        "name": {
         "value": "RFM Toca Portugal",
@@ -15219,20 +13998,19 @@
        }
       },
       {
-       "id": "portuguese-portugal:antena-1-madeira-portugal",
-       "name": {
-        "value": "Antena 1 Madeira (Portugal)",
-        "synonyms": [
-         "antena 1 madeira portugal",
-         "antena one madeira portugal"
-        ]
-       }
-      },
-      {
        "id": "portuguese-portugal:benfica-fm",
        "name": {
         "value": "Benfica FM",
         "synonyms": []
+       }
+      },
+      {
+       "id": "portuguese-portugal:antena-2",
+       "name": {
+        "value": "Antena 2",
+        "synonyms": [
+         "antena two"
+        ]
        }
       },
       {
@@ -15247,6 +14025,15 @@
        "name": {
         "value": "REWIND 2000's",
         "synonyms": []
+       }
+      },
+      {
+       "id": "portuguese-portugal:rdp-africa-portugal",
+       "name": {
+        "value": "RDP Africa (Portugal)",
+        "synonyms": [
+         "rdp africa portugal"
+        ]
        }
       },
       {
@@ -18907,6 +17694,16 @@
        }
       },
       {
+       "id": "greek:super-sport-fm-104-0",
+       "name": {
+        "value": "Super Sport FM 104.0",
+        "synonyms": [
+         "super sport fm",
+         "super sport fm one hundred four point zero"
+        ]
+       }
+      },
+      {
        "id": "greek:hyevibes",
        "name": {
         "value": "HyeVibes",
@@ -19067,6 +17864,16 @@
         "synonyms": [
          "velvet ballads fm",
          "velvet ballads ninety six point eight fm"
+        ]
+       }
+      },
+      {
+       "id": "greek:chroma-105-8-thessaloniki",
+       "name": {
+        "value": "Chroma 105.8 - Thessaloniki",
+        "synonyms": [
+         "chroma - thessaloniki",
+         "chroma one hundred five point eight - thessaloniki"
         ]
        }
       },
@@ -21158,6 +19965,13 @@
        }
       },
       {
+       "id": "czech:shinto",
+       "name": {
+        "value": "Shinto",
+        "synonyms": []
+       }
+      },
+      {
        "id": "czech:hit-poprock",
        "name": {
         "value": "Hit PopRock",
@@ -22479,6 +21293,15 @@
        }
       },
       {
+       "id": "croatian:radio-crash",
+       "name": {
+        "value": "Radio Crash",
+        "synonyms": [
+         "crash"
+        ]
+       }
+      },
+      {
        "id": "bosnian:bh-radio-1",
        "name": {
         "value": "BH Radio 1",
@@ -22745,6 +21568,13 @@
         "synonyms": [
          "sabur"
         ]
+       }
+      },
+      {
+       "id": "bosnian:pro-fm",
+       "name": {
+        "value": "PRO FM",
+        "synonyms": []
        }
       },
       {
@@ -23640,15 +22470,6 @@
         "value": "Alfa and Omega Radio",
         "synonyms": [
          "alfa and omega radio"
-        ]
-       }
-      },
-      {
-       "id": "albanian:radio-emanuel",
-       "name": {
-        "value": "Radio Emanuel",
-        "synonyms": [
-         "emanuel"
         ]
        }
       },
@@ -26238,15 +25059,6 @@
        }
       },
       {
-       "id": "finnish:radio-kaleva",
-       "name": {
-        "value": "Radio Kaleva",
-        "synonyms": [
-         "kaleva"
-        ]
-       }
-      },
-      {
        "id": "finnish:fugefm",
        "name": {
         "value": "Fuge FM",
@@ -28466,6 +27278,13 @@
        }
       },
       {
+       "id": "turkish:trt-trabzon",
+       "name": {
+        "value": "TRT Trabzon",
+        "synonyms": []
+       }
+      },
+      {
        "id": "turkish:dinamo-fm-legacy",
        "name": {
         "value": "dinamo.fm legacy",
@@ -28640,6 +27459,13 @@
        "id": "turkish:radyo-d",
        "name": {
         "value": "Radyo D",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "turkish:trt-antalya",
+       "name": {
+        "value": "TRT Antalya",
         "synonyms": []
        }
       },
@@ -30239,6 +29065,15 @@
        }
       },
       {
+       "id": "japanese:soundlink",
+       "name": {
+        "value": "SoundLink+",
+        "synonyms": [
+         "soundlink plus"
+        ]
+       }
+      },
+      {
        "id": "japanese:radio-gambaru",
        "name": {
         "value": "Radio Gambaru",
@@ -30413,6 +29248,13 @@
        }
       },
       {
+       "id": "japanese:touhou-radio",
+       "name": {
+        "value": "Touhou Radio",
+        "synonyms": []
+       }
+      },
+      {
        "id": "indonesian:sonora-fm-92-jakarta",
        "name": {
         "value": "Sonora FM 92 Jakarta",
@@ -30488,16 +29330,6 @@
        }
       },
       {
-       "id": "indonesian:rri-pro-2-92-1-fm-tanjungpinang",
-       "name": {
-        "value": "RRI Pro 2 92.1 FM Tanjungpinang",
-        "synonyms": [
-         "rri pro 2 fm tanjungpinang",
-         "rri pro two ninety two point one fm tanjungpinang"
-        ]
-       }
-      },
-      {
        "id": "indonesian:sb-fm-tembang-kenangan",
        "name": {
         "value": "SB FM tembang kenangan",
@@ -30529,29 +29361,10 @@
        }
       },
       {
-       "id": "indonesian:rri-pro-1-tanjungpinang",
-       "name": {
-        "value": "RRI Pro 1 Tanjungpinang",
-        "synonyms": [
-         "rri pro one tanjungpinang"
-        ]
-       }
-      },
-      {
        "id": "indonesian:pas-fm-jakarta",
        "name": {
         "value": "PAS FM Jakarta",
         "synonyms": []
-       }
-      },
-      {
-       "id": "indonesian:voks-radio-jogja-105-3-fm",
-       "name": {
-        "value": "Voks Radio Jogja 105.3 FM",
-        "synonyms": [
-         "voks radio jogja fm",
-         "voks radio jogja one hundred five point three fm"
-        ]
        }
       },
       {
@@ -30632,15 +29445,6 @@
        "name": {
         "value": "Gajahmada FM Semarang",
         "synonyms": []
-       }
-      },
-      {
-       "id": "indonesian:rri-pro-1-sungailiat",
-       "name": {
-        "value": "RRI Pro 1 Sungailiat",
-        "synonyms": [
-         "rri pro one sungailiat"
-        ]
        }
       },
       {
@@ -30833,30 +29637,10 @@
        }
       },
       {
-       "id": "indonesian:voks-radio-bali-99-3-fm",
-       "name": {
-        "value": "Voks Radio Bali 99.3 FM",
-        "synonyms": [
-         "voks radio bali fm",
-         "voks radio bali ninety nine point three fm"
-        ]
-       }
-      },
-      {
        "id": "indonesian:tjandra-fm-cianjur",
        "name": {
         "value": "Tjandra FM Cianjur",
         "synonyms": []
-       }
-      },
-      {
-       "id": "indonesian:rri-pro-4-101-3-fm-tanjungpinang",
-       "name": {
-        "value": "RRI Pro 4 101.3 FM Tanjungpinang",
-        "synonyms": [
-         "rri pro 4 fm tanjungpinang",
-         "rri pro four one hundred one point three fm tanjungpinang"
-        ]
        }
       },
       {
@@ -31118,6 +29902,19 @@
        }
       },
       {
+       "id": "indonesian:radio-bantul-89-10-fm",
+       "name": {
+        "value": "Radio Bantul 89.10 FM",
+        "synonyms": [
+         "bantul 89.10 fm",
+         "bantul eighty nine point one zero fm",
+         "bantul fm",
+         "radio bantul eighty nine point one zero fm",
+         "radio bantul fm"
+        ]
+       }
+      },
+      {
        "id": "indonesian:nusa-fm",
        "name": {
         "value": "Nusa FM",
@@ -31257,22 +30054,6 @@
        "id": "indonesian:harley-radio-show",
        "name": {
         "value": "Harley Radio Show",
-        "synonyms": []
-       }
-      },
-      {
-       "id": "indonesian:singosari-fm-brebes-official-station",
-       "name": {
-        "value": "Singosari FM Brebes (Official Station)",
-        "synonyms": [
-         "singosari fm brebes official station"
-        ]
-       }
-      },
-      {
-       "id": "indonesian:onix-radio",
-       "name": {
-        "value": "Onix Radio",
         "synonyms": []
        }
       },
@@ -31963,16 +30744,6 @@
        }
       },
       {
-       "id": "filipino:newsline-central-luzon-103-1-fm",
-       "name": {
-        "value": "Newsline Central Luzon 103.1 FM",
-        "synonyms": [
-         "newsline central luzon fm",
-         "newsline central luzon one hundred three point one fm"
-        ]
-       }
-      },
-      {
        "id": "filipino:zexfm",
        "name": {
         "value": "ZEX FM",
@@ -32453,13 +31224,6 @@
        }
       },
       {
-       "id": "thai:cwk-radio",
-       "name": {
-        "value": "CWK Radio",
-        "synonyms": []
-       }
-      },
-      {
        "id": "thai:mun-forward-103",
        "name": {
         "value": "MUN Forward 103",
@@ -32486,16 +31250,6 @@
         "synonyms": [
          "great fm",
          "great ninety three fm"
-        ]
-       }
-      },
-      {
-       "id": "thai:best-radio-fm-89-0-mhz",
-       "name": {
-        "value": "Best Radio FM. 89.0",
-        "synonyms": [
-         "best radio fm.",
-         "best radio fm. eighty nine point zero"
         ]
        }
       },
@@ -32675,16 +31429,6 @@
        "name": {
         "value": "Ibestradio",
         "synonyms": []
-       }
-      },
-      {
-       "id": "thai:90-5-delight",
-       "name": {
-        "value": "90.5 Delight",
-        "synonyms": [
-         "delight",
-         "ninety point five delight"
-        ]
        }
       },
       {
