@@ -266,8 +266,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8"
     ],
-    "akv": "Akashvani Kannur",
-    "offline": true
+    "akv": "Akashvani Kannur"
   },
   {
     "id": "helloradio",
@@ -386,8 +385,7 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "globalradio",
@@ -693,8 +691,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://streamasiahlscdn.atc-labs.com/karunasairadio.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radiomalayalam",
@@ -1537,8 +1534,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "zone-malayalam-radio",
@@ -1620,4 +1616,4 @@ window.STATIONS = [
     "added": "2026-12-27"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T23:55Z";
+window.STATIONS_CHECKED = "2026-12-28T00:55Z";

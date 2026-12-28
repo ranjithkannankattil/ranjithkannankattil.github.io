@@ -275,11 +275,8 @@
     "luganda:107-9-pearl-fm": 1,
     "luganda:foundation-of-truth-radio": 136,
     "malay:myfriends-station": 94,
-    "malayalam:air-kavaratti-lakshadweep": 1,
     "malayalam:airdevikulam": 1,
-    "malayalam:airkannur": 1,
     "malayalam:greenradio": 136,
-    "malayalam:karunasairadio": 1,
     "malayalam:keralafm": 136,
     "malayalam:mazhavilfm": 136,
     "malayalam:menorahradio": 136,
@@ -292,7 +289,6 @@
     "malayalam:radiokerala": 81,
     "malayalam:radiolalsalam": 136,
     "malayalam:radiolemonbengaluru": 91,
-    "malayalam:radiomacfast": 1,
     "malayalam:radiomallu": 136,
     "malayalam:radiomangalam": 136,
     "malayalam:radionellika": 136,
@@ -1878,11 +1874,6 @@
     "last_reason": "HTTP 404 error page",
     "since": "2026-11-01"
   },
-  "https://icecast.octosignals.com/radiomacfast": {
-    "fails": 1,
-    "last_reason": "HTTP 404 error page",
-    "since": "2026-12-27"
-  },
   "https://irvess.com/stream/irvess": {
     "fails": 92,
     "last_reason": "HTTP 404 error page",
@@ -2943,11 +2934,6 @@
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-27"
   },
-  "https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-27"
-  },
   "https://radio.wavespb.com/live/b8a30c8945577840/b8a30c8945577840.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
@@ -3194,11 +3180,6 @@
     "since": "2026-12-27"
   },
   "https://radio.wavespb.com/live/fdba5613a31b678b/fdba5613a31b678b.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-27"
-  },
-  "https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8": {
     "fails": 1,
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-27"
@@ -3687,11 +3668,6 @@
     "fails": 5,
     "last_reason": "HTTP 404 error page",
     "since": "2026-12-25"
-  },
-  "https://streamasiahlscdn.atc-labs.com/karunasairadio.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-27"
   },
   "https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8": {
     "fails": 105,
