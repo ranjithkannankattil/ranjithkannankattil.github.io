@@ -160,7 +160,9 @@ window.STATIONS = [
     "streams": [
       "https://cp1.sednastream.com/proxy/radioemanuel/stream"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-bisedoshqip",
@@ -596,9 +598,7 @@ window.STATIONS = [
       "https://play.4plusmedia.tv/radio.mp3"
     ],
     "added": "2026-10-24",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "lefutur-radio",
@@ -889,4 +889,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

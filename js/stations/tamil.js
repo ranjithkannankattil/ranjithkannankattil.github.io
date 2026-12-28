@@ -256,6 +256,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -358,6 +361,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8"
+    ],
+    "br": [
+      78
     ]
   },
   {
@@ -550,7 +556,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      78
+      79
     ]
   },
   {
@@ -799,7 +805,10 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      79
+    ]
   },
   {
     "id": "oli-968",
@@ -845,9 +854,7 @@ window.STATIONS = [
       "https://usa9.fastcast4u.com/proxy/thentamilfm?mp=/;"
     ],
     "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "chellam-fm",
@@ -941,9 +948,7 @@ window.STATIONS = [
       "https://usa11.fastcast4u.com/proxy/ajaydk?mp=/;"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "abctamil",
@@ -976,9 +981,7 @@ window.STATIONS = [
       "https://usa9.fastcast4u.com/proxy/arnifm?mp=/1"
     ],
     "added": "2026-10-29",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "mohanhits",
@@ -1583,9 +1586,7 @@ window.STATIONS = [
       "https://usa8.fastcast4u.com/proxy/subikshafm?mp=/1"
     ],
     "added": "2026-11-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "tamizen",
@@ -1759,8 +1760,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-puducherry",
@@ -1940,4 +1940,4 @@ window.STATIONS = [
     "added": "2026-12-24"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

@@ -42,7 +42,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      0
+      95
     ]
   },
   {
@@ -51,6 +51,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
+    ],
+    "br": [
+      32
     ]
   },
   {
@@ -115,8 +118,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/5d9989b5189a8f4a/5d9989b5189a8f4a.m3u8"
     ],
-    "added": "2026-10-22",
-    "offline": true
+    "added": "2026-10-22"
   },
   {
     "id": "akashvani-tirupati",
@@ -125,8 +127,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/1119aa26b4e9f653/1119aa26b4e9f653.m3u8"
     ],
-    "added": "2026-10-22",
-    "offline": true
+    "added": "2026-10-22"
   },
   {
     "id": "fm-rainbow-visakhapatnam",
@@ -135,8 +136,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/147314c8aedf4389/147314c8aedf4389.m3u8"
     ],
-    "added": "2026-10-22",
-    "offline": true
+    "added": "2026-10-22"
   },
   {
     "id": "live-fm",
@@ -157,8 +157,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/b11784e3b37b7620/b11784e3b37b7620.m3u8"
     ],
-    "added": "2026-10-27",
-    "offline": true
+    "added": "2026-10-27"
   },
   {
     "id": "akashvani-visakhapatnam",
@@ -167,8 +166,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8362d532bd498fd0/8362d532bd498fd0.m3u8"
     ],
-    "added": "2026-10-28",
-    "offline": true
+    "added": "2026-10-28"
   },
   {
     "id": "fm-simhapuri-nellore",
@@ -177,8 +175,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8bc9175bb717c13b/8bc9175bb717c13b.m3u8"
     ],
-    "added": "2026-10-28",
-    "offline": true
+    "added": "2026-10-28"
   },
   {
     "id": "voice-of-truth-radio-telugu",
@@ -223,8 +220,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8416764ec0889597/8416764ec0889597.m3u8"
     ],
-    "added": "2026-11-13",
-    "offline": true
+    "added": "2026-11-13"
   },
   {
     "id": "akashvani-warangal",
@@ -233,8 +229,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/deae7120a205bfff/deae7120a205bfff.m3u8"
     ],
-    "added": "2026-11-13",
-    "offline": true
+    "added": "2026-11-13"
   },
   {
     "id": "akashvani-anantapur",
@@ -243,8 +238,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/3bcd83926d6c3cca/3bcd83926d6c3cca.m3u8"
     ],
-    "added": "2026-11-13",
-    "offline": true
+    "added": "2026-11-13"
   },
   {
     "id": "akashvani-aadilabad",
@@ -253,8 +247,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/e47c5f0cec4af335/e47c5f0cec4af335.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-kadapa",
@@ -263,8 +256,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/26ec521ec4f7c684/26ec521ec4f7c684.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-kurnool",
@@ -273,8 +265,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/57d77b93b7580e24/57d77b93b7580e24.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-andhra-pradesh",
@@ -292,7 +283,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/z78dpahfewzuv"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      56
+    ]
   },
   {
     "id": "90s-super-hits-telugu-big-fm",
@@ -301,7 +295,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/zuu89d1pgzzuv"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      128
+    ]
   },
   {
     "id": "godavari-radio",
@@ -310,7 +307,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/xlgwsdncsdptv"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "ilayaraja-hits",
+    "name": "Ilayaraja Hits",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/5bc5hwbsqg8uv"
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "id": "telugu-hits",
+    "name": "Telugu Hits",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/ysucrq37uwzuv"
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "id": "hello-telugu-radio",
+    "name": "Hello Telugu Radio",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/503281/stream/560701"
+    ],
+    "added": "2026-12-28"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

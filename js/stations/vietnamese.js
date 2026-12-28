@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      73
+      202
     ]
   },
   {
@@ -275,7 +275,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      682
+      689
     ]
   },
   {
@@ -291,4 +291,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

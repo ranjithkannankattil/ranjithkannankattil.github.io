@@ -305,7 +305,7 @@ window.STATIONS = [
     ],
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -449,7 +449,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      192
+    ]
   },
   {
     "id": "bbc-radio-2",
@@ -510,7 +513,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -776,7 +779,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "where": "US",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "101-1-wjrr-orlando-s-rock-station",
@@ -1136,7 +1140,7 @@ window.STATIONS = [
     "added": "2026-11-01",
     "where": "Australia",
     "br": [
-      97
+      96
     ]
   },
   {
@@ -1196,8 +1200,7 @@ window.STATIONS = [
       "https://stream.revma.ihrhls.com/zc2017"
     ],
     "added": "2026-11-02",
-    "where": "US",
-    "offline": true
+    "where": "US"
   },
   {
     "id": "97-3-the-rock",
@@ -1505,7 +1508,7 @@ window.STATIONS = [
     "where": "US",
     "br": [
       320,
-      0
+      128
     ]
   },
   {
@@ -1741,7 +1744,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1892,7 +1895,7 @@ window.STATIONS = [
     "added": "2026-11-07",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1909,4 +1912,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      80
+      128
     ]
   },
   {
@@ -288,9 +288,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/101fm"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-angelika",
@@ -620,7 +618,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -1122,7 +1120,10 @@ window.STATIONS = [
     "streams": [
       "https://gb25.streamgates.net/radios-audio/100Number1/icecast.audio"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radios-100fm-100-greek",
@@ -1131,7 +1132,10 @@ window.STATIONS = [
     "streams": [
       "https://gb25.streamgates.net/radios-audio/100Greek/icecast.audio"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radios-100fm-100-hot",
@@ -1140,7 +1144,19 @@ window.STATIONS = [
     "streams": [
       "https://gb25.streamgates.net/radios-audio/91Hot/icecast.audio"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radios-100fm-100-70-s",
+    "name": "Radios 100FM - 100% 70's",
+    "category": "music",
+    "streams": [
+      "https://gb25.streamgates.net/radios-audio/10070s/icecast.audio"
+    ],
+    "added": "2026-12-28"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

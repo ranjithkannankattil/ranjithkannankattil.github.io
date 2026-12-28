@@ -801,7 +801,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      96
+      160
     ]
   },
   {
@@ -1290,7 +1290,10 @@ window.STATIONS = [
     "streams": [
       "https://streampanel.online/8495/stream"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "la-kalle-96-1-lima",
@@ -1503,7 +1506,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      48
+      32
     ]
   },
   {
@@ -1768,4 +1771,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

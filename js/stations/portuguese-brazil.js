@@ -154,7 +154,9 @@ window.STATIONS = [
     "streams": [
       "https://1132747t.ha.azioncdn.net/primary/gaucha_rbs.sdp/playlist.m3u8"
     ],
-    "offline": true
+    "br": [
+      1000
+    ]
   },
   {
     "id": "sertaneja-106-7",
@@ -358,7 +360,9 @@ window.STATIONS = [
     "streams": [
       "https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/playlist.m3u8"
     ],
-    "offline": true
+    "br": [
+      1000
+    ]
   },
   {
     "id": "radio-liga-samba",
@@ -469,9 +473,7 @@ window.STATIONS = [
       "https://usa11.fastcast4u.com/proxy/radiomotel?mp=/stream3#.mp3"
     ],
     "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "99-5-fm-goiania-go",
@@ -674,7 +676,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -862,8 +864,7 @@ window.STATIONS = [
     "streams": [
       "https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br"
     ],
-    "added": "2026-10-27",
-    "offline": true
+    "added": "2026-10-27"
   },
   {
     "id": "clube-fm-99-1",
@@ -872,10 +873,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10913/stream"
     ],
-    "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "lovetimes-romantic-music-hits",
@@ -1106,7 +1104,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      96
+      104
     ]
   },
   {
@@ -1140,8 +1138,7 @@ window.STATIONS = [
     "streams": [
       "https://liverd102fm.rbsdirect.com.br/primary/ita_poa.sdp/chunklist_0ac85862-caaa-446f-93bf-3e12816c36a0.m3u8"
     ],
-    "added": "2026-11-01",
-    "offline": true
+    "added": "2026-11-01"
   },
   {
     "id": "phonkio-radio-og-phonk-in-hq-24-7",
@@ -1508,7 +1505,9 @@ window.STATIONS = [
       "https://9881.brasilstream.com.br/stream"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-jovem-pan-94-3-fm",
@@ -1734,4 +1733,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

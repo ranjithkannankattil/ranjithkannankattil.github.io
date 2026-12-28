@@ -165,7 +165,7 @@ window.STATIONS = [
       "https://www.dn-radio.co.za/listen/world_gospel_radio/radio.mp3"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -344,10 +344,7 @@ window.STATIONS = [
     "streams": [
       "https://edge.iono.fm/xice/155_medium.aac"
     ],
-    "added": "2026-12-02",
-    "br": [
-      56
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "hope-fm",
@@ -423,7 +420,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -580,4 +577,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

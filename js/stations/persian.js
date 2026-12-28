@@ -131,6 +131,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ic2326.c1261.fastserv.com/rm128"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -360,4 +363,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

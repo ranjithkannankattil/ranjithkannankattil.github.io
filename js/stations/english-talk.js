@@ -361,7 +361,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      192
+    ]
   },
   {
     "id": "times-radio",
@@ -709,7 +712,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "where": "UK",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -774,7 +777,7 @@ window.STATIONS = [
     "added": "2026-10-27",
     "where": "Nigeria",
     "br": [
-      128
+      63
     ]
   },
   {
@@ -1872,4 +1875,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

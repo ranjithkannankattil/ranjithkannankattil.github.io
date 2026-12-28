@@ -76,6 +76,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mp3.rtvslo.si/ars"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -555,4 +558,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

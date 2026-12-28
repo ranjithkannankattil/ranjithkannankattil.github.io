@@ -251,7 +251,10 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      32
+    ]
   },
   {
     "id": "all4masti",
@@ -501,7 +504,9 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "dostii4ever-fm",
@@ -701,6 +706,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "forgotten-echoes",
+    "name": "Forgotten Echoes",
+    "category": "music",
+    "streams": [
+      "https://usa14.fastcast4u.com/proxy/forgottenechoes?mp=/1"
+    ],
+    "added": "2026-12-28"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

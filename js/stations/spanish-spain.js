@@ -54,6 +54,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://wecast09-h-cloud.flumotion.com/copesedes/sevilla-mas.mp3"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -234,7 +237,7 @@ window.STATIONS = [
     ],
     "br": [
       96,
-      0
+      96
     ]
   },
   {
@@ -1760,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

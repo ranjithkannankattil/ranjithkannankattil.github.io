@@ -227,7 +227,8 @@ window.STATIONS = [
       "https://streaming.radionomy.com/JamendoLounge"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "104-1-favour-fm-gulu-104-1-fm",
@@ -237,7 +238,9 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -918,7 +921,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/ndi9k9r4lp9uv"
     ],
     "added": "2026-12-08",
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "sulwe-fm",
@@ -988,9 +993,7 @@ window.STATIONS = [
       "https://dc4.serverse.com/proxy/aqzyrakq/stream"
     ],
     "added": "2026-12-09",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "uptown-radio",
@@ -1130,7 +1133,9 @@ window.STATIONS = [
       "https://cast1.my-control-panel.com/proxy/sibukafm/sibuka"
     ],
     "added": "2026-12-11",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "mikwekwe-fm",
@@ -1775,4 +1780,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

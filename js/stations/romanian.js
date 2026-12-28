@@ -69,7 +69,9 @@ window.STATIONS = [
     "streams": [
       "https://astreaming.edi.ro:8443/EuropaFM_aac"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "magic-party-mix",
@@ -132,7 +134,9 @@ window.STATIONS = [
     "streams": [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "balcan-radio-manele-braila",
@@ -1101,7 +1105,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      143
+      144
     ]
   },
   {
@@ -1612,7 +1616,10 @@ window.STATIONS = [
     "streams": [
       "https://radioendirect.net/stream/125928"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-balkan-romania",
@@ -1744,4 +1751,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

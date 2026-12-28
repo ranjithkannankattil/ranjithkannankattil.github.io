@@ -184,6 +184,9 @@ window.STATIONS = [
     "category": "air",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
+    ],
+    "br": [
+      95
     ]
   },
   {
@@ -255,6 +258,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -352,7 +358,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-22",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -383,6 +389,9 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -408,7 +417,7 @@ window.STATIONS = [
     ],
     "br": [
       0,
-      128
+      32
     ]
   },
   {
@@ -481,7 +490,7 @@ window.STATIONS = [
       "https://a5.asurahosting.com:7450/radio.mp3"
     ],
     "br": [
-      192
+      320
     ]
   },
   {
@@ -506,7 +515,7 @@ window.STATIONS = [
       "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
     ],
     "br": [
-      151,
+      148,
       135
     ]
   },
@@ -614,9 +623,7 @@ window.STATIONS = [
     "streams": [
       "https://usa8.fastcast4u.com/proxy/auralradio?mp=/1/;stream.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "premamfm",
@@ -1299,7 +1306,10 @@ window.STATIONS = [
     "streams": [
       "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      32
+    ]
   },
   {
     "id": "anbu-fm-malayalam",
@@ -1332,7 +1342,10 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      94
+    ]
   },
   {
     "id": "aural-oldies",
@@ -1440,9 +1453,7 @@ window.STATIONS = [
       "https://usa8.fastcast4u.com/proxy/auralradio?mp=/1"
     ],
     "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "jesus-radio-malayalam",
@@ -1602,7 +1613,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/fhfts9veashvv"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      128
+    ]
   },
   {
     "id": "snehatheeeam-madeena",
@@ -1611,7 +1625,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/tz06ypxczy8uv"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T03:55Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

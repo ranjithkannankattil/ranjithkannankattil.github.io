@@ -278,7 +278,9 @@ window.STATIONS = [
       "https://live.itech.host:9358/stream"
     ],
     "added": "2026-12-24",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "radio-resunga",
@@ -288,7 +290,9 @@ window.STATIONS = [
       "https://live.itech.host:3260/stream"
     ],
     "added": "2026-12-24",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "krishnasar-fm",
@@ -298,7 +302,9 @@ window.STATIONS = [
       "https://live.itech.host:8434/stream"
     ],
     "added": "2026-12-24",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "vijaya-fm",
@@ -308,7 +314,9 @@ window.STATIONS = [
       "https://live.itech.host:3320/stream?1747030952956="
     ],
     "added": "2026-12-25",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-amargadhi",
@@ -328,7 +336,9 @@ window.STATIONS = [
       "https://live.itech.host:9107/stream"
     ],
     "added": "2026-12-25",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "naya-radio",
@@ -337,7 +347,10 @@ window.STATIONS = [
     "streams": [
       "https://live.itech.host:1110/;"
     ],
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

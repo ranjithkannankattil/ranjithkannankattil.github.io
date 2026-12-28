@@ -61,8 +61,8 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      127,
-      127
+      128,
+      128
     ]
   },
   {
@@ -132,9 +132,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      167
-    ],
-    "offline": true
+      164
+    ]
   },
   {
     "id": "m80-radio-ballads",
@@ -144,7 +143,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80ballads.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -177,7 +176,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8060.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -282,8 +281,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      166,
-      166
+      187,
+      187
     ]
   },
   {
@@ -316,7 +315,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      194
+      166
     ],
     "offline": true
   },
@@ -440,7 +439,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -463,7 +462,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -475,8 +474,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      197
-    ]
+      177
+    ],
+    "offline": true
   },
   {
     "id": "antena-1-acores-portugal",
@@ -487,7 +487,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      196
+      169
     ]
   },
   {
@@ -616,7 +616,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -640,7 +640,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -750,7 +750,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "br": [
       128,
-      128
+      127
     ]
   },
   {
@@ -785,7 +785,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -914,7 +914,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -962,7 +962,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1168,7 +1168,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1252,7 +1252,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1457,7 +1457,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      170
+      168
     ]
   },
   {
@@ -1604,7 +1604,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      165
+      166
     ]
   },
   {
@@ -1652,7 +1652,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      320
+      128
     ]
   },
   {
@@ -1776,4 +1776,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

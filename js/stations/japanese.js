@@ -361,9 +361,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast3.torontocast.com:1170/;"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -385,7 +382,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      97
+      96
     ]
   },
   {
@@ -429,7 +426,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1354
+      1269
     ]
   },
   {
@@ -451,7 +448,8 @@ window.STATIONS = [
     "streams": [
       "https://channel_2.waveani.fun/stream"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "animenfo-radio",
@@ -654,7 +652,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -874,10 +872,7 @@ window.STATIONS = [
     "streams": [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
-    "added": "2026-10-29",
-    "br": [
-      320
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "radio-gambaru",
@@ -1485,4 +1480,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

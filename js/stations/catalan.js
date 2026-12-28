@@ -683,7 +683,9 @@ window.STATIONS = [
       "https://www.totradio.com:8000/128kbps"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      160
+    ]
   },
   {
     "id": "radio-cornella",
@@ -1753,4 +1755,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

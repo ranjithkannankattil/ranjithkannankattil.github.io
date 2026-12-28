@@ -248,9 +248,7 @@ window.STATIONS = [
     "streams": [
       "https://radio10.plathong.net/7590/;stream.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "nbt-north-ease-digital-tv-channel-11",
@@ -316,9 +314,7 @@ window.STATIONS = [
     "streams": [
       "https://pakeefm.org/stream/300006/"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "mcot-loei-fm-100-00",
@@ -351,7 +347,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2425
+      2408
     ]
   },
   {
@@ -397,7 +393,9 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -420,7 +418,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -479,7 +477,9 @@ window.STATIONS = [
       "https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;"
     ],
     "added": "2026-11-13",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "green-wave-106-5",
@@ -669,9 +669,7 @@ window.STATIONS = [
       "https://hp2.hostpleng.cloud/9000/stream"
     ],
     "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "northeastenjoymusic",
@@ -741,7 +739,9 @@ window.STATIONS = [
       "https://radio14.plathong.net/7060/stream.mp3"
     ],
     "added": "2026-12-05",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "sukson",
@@ -775,7 +775,9 @@ window.STATIONS = [
       "https://radio-org-01-ott.prd.go.th/pre_fm91"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "thespot-fm",
@@ -833,7 +835,9 @@ window.STATIONS = [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8895"
     ],
     "added": "2026-12-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "farclubradio",
@@ -888,7 +892,9 @@ window.STATIONS = [
       "https://media.onair.one:8090/onair"
     ],
     "added": "2026-12-25",
-    "offline": true
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";

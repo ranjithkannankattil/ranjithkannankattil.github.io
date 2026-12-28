@@ -9,9 +9,7 @@ window.STATIONS = [
     "streams": [
       "https://dc4.serverse.com/proxy/ccmxrgub/stream"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "107-9-pearl-fm",
@@ -469,9 +467,7 @@ window.STATIONS = [
       "https://dc4.serverse.com/proxy/nrgugstream/stream"
     ],
     "added": "2026-12-23",
-    "br": [
-      128
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-27T19:13Z";
+window.STATIONS_CHECKED = "2026-12-28T08:02Z";
