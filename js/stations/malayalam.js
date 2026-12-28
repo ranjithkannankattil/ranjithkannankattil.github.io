@@ -256,8 +256,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "airkannur",
@@ -1616,4 +1615,4 @@ window.STATIONS = [
     "added": "2026-12-27"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T00:55Z";
+window.STATIONS_CHECKED = "2026-12-28T01:55Z";
