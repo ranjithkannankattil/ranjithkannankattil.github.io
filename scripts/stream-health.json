@@ -178,7 +178,6 @@
     "luganda:nrg-radio-uganda": 1,
     "malay:myfriends-station": 95,
     "malayalam:greenradio": 137,
-    "malayalam:hallos-radio": 1,
     "malayalam:keralafm": 137,
     "malayalam:mazhavilfm": 137,
     "malayalam:menorahradio": 137,
@@ -196,7 +195,6 @@
     "malayalam:radioutsav": 70,
     "malayalam:radiovatakara": 137,
     "malayalam:ragamradio": 137,
-    "malayalam:recastfm": 1,
     "malayalam:tcrliveradio": 135,
     "malayalam:thaalamradio": 137,
     "malayalam:tharangamradio": 137,
@@ -2717,16 +2715,6 @@
   "https://usa2.bntworxtv.com/listen/filswissfm/radio.mp3": {
     "fails": 1,
     "last_reason": "HTTP 523 error page",
-    "since": "2026-12-28"
-  },
-  "https://usa8.fastcast4u.com/proxy/auralradio?mp=/1": {
-    "fails": 1,
-    "last_reason": "HTTP 502 error page",
-    "since": "2026-12-28"
-  },
-  "https://usa8.fastcast4u.com/proxy/auralradio?mp=/1/;stream.mp3": {
-    "fails": 1,
-    "last_reason": "HTTP 502 error page",
     "since": "2026-12-28"
   },
   "https://usa8.fastcast4u.com/proxy/kokici5956?mp=%2Fstream&type=.aac": {
