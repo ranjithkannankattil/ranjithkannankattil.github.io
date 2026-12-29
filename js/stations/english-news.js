@@ -253,9 +253,7 @@ window.STATIONS = [
       "https://wamu.cdnstream1.com/wamu.mp3"
     ],
     "where": "US",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "bbc-radio-4",
@@ -1487,10 +1485,7 @@ window.STATIONS = [
       "https://stream.perspektiveausland.app/listen/fumba_town_radio/radio.mp3"
     ],
     "added": "2026-11-08",
-    "where": "United Republic Of Tanzania",
-    "br": [
-      128
-    ]
+    "where": "United Republic Of Tanzania"
   },
   {
     "id": "99-5-dzyw-koolfm",
@@ -1912,4 +1907,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

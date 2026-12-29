@@ -839,14 +839,10 @@ window.STATIONS = [
     "name": "OFW Live",
     "category": "news",
     "streams": [
-      "https://live.tambayan.app/ofw.mp3",
-      "https://3-144-96-209.sslip.io/ofw.mp3"
+      "https://3-144-96-209.sslip.io/ofw.mp3",
+      "https://live.tambayan.app/ofw.mp3"
     ],
-    "added": "2026-11-29",
-    "br": [
-      128,
-      0
-    ]
+    "added": "2026-11-29"
   },
   {
     "id": "paskong-pinoy-radio",
@@ -920,7 +916,9 @@ window.STATIONS = [
       "https://usa2.bntworxtv.com/listen/filswissfm/radio.mp3"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "105-7-marlex-fm",
@@ -953,10 +951,7 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8050/radio.mp3"
     ],
-    "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "guimaraskiss-fm",
@@ -965,10 +960,7 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8010/radio.mp3"
     ],
-    "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "radio-lvdl",
@@ -1027,7 +1019,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      64
     ]
   },
   {
@@ -1037,7 +1029,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.hornhost.com/8066/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "offline": true
   },
   {
     "id": "88-9-nc-fm",
@@ -1071,7 +1064,9 @@ window.STATIONS = [
       "https://usa8.fastcast4u.com/proxy/kokici5956?mp=%2Fstream&type=.aac"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "cmp-indie-radio",
@@ -1115,9 +1110,7 @@ window.STATIONS = [
       "https://live.tambayan.app/himbing.mp3"
     ],
     "added": "2026-12-10",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radyo-asenso",
@@ -1180,4 +1173,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

@@ -166,9 +166,7 @@ window.STATIONS = [
       "https://atunwadigital.streamguys1.com/yfm1025kumasi"
     ],
     "added": "2026-10-22",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "ccc-worldwide-radio",
@@ -267,4 +265,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

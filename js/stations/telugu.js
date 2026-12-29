@@ -8,7 +8,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.wavespb.com/live/0beac8e921bbfdbb/0beac8e921bbfdbb.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "svbc-ttd-radio",
@@ -100,7 +101,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio.wavespb.com/live/bad174fd7eac38d0/bad174fd7eac38d0.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "vb-telugu-hyderabad",
@@ -118,7 +120,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/5d9989b5189a8f4a/5d9989b5189a8f4a.m3u8"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "akashvani-tirupati",
@@ -157,7 +160,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/b11784e3b37b7620/b11784e3b37b7620.m3u8"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "offline": true
   },
   {
     "id": "akashvani-visakhapatnam",
@@ -220,7 +224,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8416764ec0889597/8416764ec0889597.m3u8"
     ],
-    "added": "2026-11-13"
+    "added": "2026-11-13",
+    "offline": true
   },
   {
     "id": "akashvani-warangal",
@@ -229,7 +234,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/deae7120a205bfff/deae7120a205bfff.m3u8"
     ],
-    "added": "2026-11-13"
+    "added": "2026-11-13",
+    "offline": true
   },
   {
     "id": "akashvani-anantapur",
@@ -247,7 +253,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/e47c5f0cec4af335/e47c5f0cec4af335.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-kadapa",
@@ -265,7 +272,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/57d77b93b7580e24/57d77b93b7580e24.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-andhra-pradesh",
@@ -274,7 +282,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/2d38e3dcb8d4e0a4/2d38e3dcb8d4e0a4.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "ar-rahman-telugu",
@@ -319,7 +328,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/5bc5hwbsqg8uv"
     ],
-    "added": "2026-12-28"
+    "added": "2026-12-28",
+    "br": [
+      128
+    ]
   },
   {
     "id": "telugu-hits",
@@ -328,7 +340,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/ysucrq37uwzuv"
     ],
-    "added": "2026-12-28"
+    "added": "2026-12-28",
+    "br": [
+      128
+    ]
   },
   {
     "id": "hello-telugu-radio",
@@ -337,7 +352,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/503281/stream/560701"
     ],
-    "added": "2026-12-28"
+    "added": "2026-12-28",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "melody-radio",
+    "name": "Melody Radio",
+    "category": "music",
+    "streams": [
+      "https://a1.asurahosting.com/listen/melody_radio/radio.mp3"
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "id": "fidaa-fm",
+    "name": "Fidaa FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/kvd13ixo31vvv"
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "id": "mits-radio-90-8-fm",
+    "name": "MITS Radio 90.8 FM",
+    "category": "music",
+    "streams": [
+      "https://streamasiacdn.atc-labs.com/mitsradio.aac"
+    ],
+    "added": "2026-12-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

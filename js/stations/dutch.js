@@ -84,7 +84,7 @@ window.STATIONS = [
       "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3"
     ],
     "br": [
-      95,
+      96,
       128,
       128
     ]
@@ -607,7 +607,9 @@ window.STATIONS = [
       "https://stream.qmusic.nl/fouteuur/aac"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      95
+    ]
   },
   {
     "id": "538",
@@ -687,7 +689,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -711,7 +713,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1283,10 +1285,7 @@ window.STATIONS = [
     "streams": [
       "https://stream2.rgrfm.be/"
     ],
-    "added": "2026-11-02",
-    "br": [
-      192
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "tis-vloms-affligem-be-ns",
@@ -1524,7 +1523,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1794,4 +1793,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

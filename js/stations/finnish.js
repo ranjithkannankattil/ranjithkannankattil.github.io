@@ -219,6 +219,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://rollfm.online/"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -825,4 +828,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

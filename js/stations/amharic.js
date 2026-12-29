@@ -279,9 +279,7 @@ window.STATIONS = [
       "https://bisratfm-atunwadigital.streamguys1.com/bisratfm"
     ],
     "added": "2026-12-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "ahadu-radio",
@@ -303,9 +301,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/6immfxu3d5lvv"
     ],
     "added": "2026-12-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "tirita-97-6-fm",
@@ -344,4 +340,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

@@ -9,21 +9,19 @@ window.STATIONS = [
     "streams": [
       "https://radiostream.neotel.mk/justmusicradio"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "balkan-radio",
     "name": "Balkan Radio",
     "category": "music",
     "streams": [
-      "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl",
-      "https://home.radionrg.com/listen/balkanradio/radio.mp3"
+      "https://home.radionrg.com/listen/balkanradio/radio.mp3",
+      "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl"
     ],
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -32,9 +30,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/exyuretro.php"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -76,9 +71,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/worldretro.php"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -150,9 +142,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/mknarodna.php"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -161,9 +150,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/starlive.php"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -172,9 +158,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/boemi.php"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -205,9 +188,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/narodna.php"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -216,9 +196,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/starplus.php"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -436,4 +413,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

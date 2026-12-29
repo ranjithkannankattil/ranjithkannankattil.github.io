@@ -228,9 +228,7 @@ window.STATIONS = [
       "https://superagent-269bfe30.base44.app/functions/kaleidoscopeRadio?go=stream"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-overberg-2",
@@ -420,7 +418,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -560,9 +558,7 @@ window.STATIONS = [
       "https://cast3.my-control-panel.com/proxy/overvaalstereo/stream"
     ],
     "added": "2026-12-21",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "moxx-radio",
@@ -577,4 +573,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

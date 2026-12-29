@@ -363,7 +363,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8"
     ],
     "br": [
-      78
+      79
     ]
   },
   {
@@ -374,7 +374,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
     ],
     "br": [
-      79
+      78
     ]
   },
   {
@@ -807,7 +807,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      79
+      80
     ]
   },
   {
@@ -854,7 +854,9 @@ window.STATIONS = [
       "https://usa9.fastcast4u.com/proxy/thentamilfm?mp=/;"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "chellam-fm",
@@ -948,7 +950,9 @@ window.STATIONS = [
       "https://usa11.fastcast4u.com/proxy/ajaydk?mp=/;"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "abctamil",
@@ -981,7 +985,9 @@ window.STATIONS = [
       "https://usa9.fastcast4u.com/proxy/arnifm?mp=/1"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "mohanhits",
@@ -1586,7 +1592,9 @@ window.STATIONS = [
       "https://usa8.fastcast4u.com/proxy/subikshafm?mp=/1"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "tamizen",
@@ -1760,7 +1768,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-puducherry",
@@ -1940,4 +1949,4 @@ window.STATIONS = [
     "added": "2026-12-24"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

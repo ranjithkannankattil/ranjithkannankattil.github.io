@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      191,
+      192,
       128
     ]
   },
@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      64
+      63
     ]
   },
   {
@@ -565,9 +565,7 @@ window.STATIONS = [
       "https://stream.radio-l.no/rlihq"
     ],
     "added": "2026-11-15",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "nettvy-radio",
@@ -1218,4 +1216,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

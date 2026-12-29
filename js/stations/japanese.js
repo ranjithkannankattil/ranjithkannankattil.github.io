@@ -361,6 +361,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast3.torontocast.com:1170/;"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -426,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1269
+      1304
     ]
   },
   {
@@ -448,8 +451,7 @@ window.STATIONS = [
     "streams": [
       "https://channel_2.waveani.fun/stream"
     ],
-    "added": "2026-10-22",
-    "offline": true
+    "added": "2026-10-22"
   },
   {
     "id": "animenfo-radio",
@@ -1478,6 +1480,15 @@ window.STATIONS = [
     "br": [
       256
     ]
+  },
+  {
+    "id": "nigga-pt-chill",
+    "name": "nigga.pt - Chill",
+    "category": "music",
+    "streams": [
+      "https://nigga.pt/chill.ogg"
+    ],
+    "added": "2026-12-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

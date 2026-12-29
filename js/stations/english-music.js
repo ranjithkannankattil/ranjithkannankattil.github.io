@@ -352,9 +352,7 @@ window.STATIONS = [
       "https://cast1.torontocast.com:4450/;?type=http&nocache=1745625391"
     ],
     "where": "Canada",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "somafm-underground-80s",
@@ -449,10 +447,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      192
-    ]
+    "where": "US"
   },
   {
     "id": "bbc-radio-2",
@@ -1744,7 +1739,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1912,4 +1907,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

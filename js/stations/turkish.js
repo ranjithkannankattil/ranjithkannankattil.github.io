@@ -66,8 +66,8 @@ window.STATIONS = [
       "https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8"
     ],
     "br": [
-      64,
-      64
+      63,
+      63
     ]
   },
   {
@@ -306,7 +306,7 @@ window.STATIONS = [
       "https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -437,7 +437,7 @@ window.STATIONS = [
       "https://radyo.yayin.com.tr:5714/stream"
     ],
     "br": [
-      337
+      323
     ]
   },
   {
@@ -604,7 +604,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1016,7 +1016,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1624,9 +1624,7 @@ window.STATIONS = [
       "https://stream.turkiyeradyolari.com/9300/stream?_t=1786859250066"
     ],
     "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "kupe-fm",
@@ -1696,9 +1694,7 @@ window.STATIONS = [
       "https://stream.radiotedu.com/rock"
     ],
     "added": "2026-11-09",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-turkish",
@@ -1749,4 +1745,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

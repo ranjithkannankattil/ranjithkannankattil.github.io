@@ -326,7 +326,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      64
+      0
     ]
   },
   {
@@ -380,9 +380,7 @@ window.STATIONS = [
     "streams": [
       "https://radio-streaming.tegalkota.go.id/stream.mp3"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "polaris-fm",
@@ -724,9 +722,7 @@ window.STATIONS = [
       "https://i.klikhost.com/8228/;radio"
     ],
     "added": "2026-10-26",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "bandung-death-metal-syndicate",
@@ -838,7 +834,8 @@ window.STATIONS = [
     "streams": [
       "https://n0f.radiojar.com/fr9zqhv80k8uv"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "offline": true
   },
   {
     "id": "rri-pro-1-bandung",
@@ -1133,8 +1130,7 @@ window.STATIONS = [
       "https://live.radioistara.com/listen/radioistara/radioistara"
     ],
     "added": "2026-11-02",
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "rri-pro-2-yogyakarta",
@@ -1754,4 +1750,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

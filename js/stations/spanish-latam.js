@@ -216,7 +216,7 @@ window.STATIONS = [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
     "br": [
-      66
+      68
     ]
   },
   {
@@ -918,10 +918,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.redboing.com/radio/8000/radio.aac"
     ],
-    "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "el-sol-medellin-107-9-fm",
@@ -1506,7 +1503,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      32
+      48
     ]
   },
   {
@@ -1771,4 +1768,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

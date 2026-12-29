@@ -279,9 +279,7 @@ window.STATIONS = [
     "streams": [
       "https://s8.ssl-stream.com/prolaznik"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "podravski-radio",
@@ -382,9 +380,7 @@ window.STATIONS = [
       "https://live.radio101.hr:9531/stream.mp3"
     ],
     "added": "2026-10-23",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-centar-studio-porec",
@@ -1223,9 +1219,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1552,4 +1546,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

@@ -467,7 +467,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8d1636496b33c77e/8d1636496b33c77e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-ludhiana",
@@ -500,4 +501,4 @@ window.STATIONS = [
     "added": "2026-12-23"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

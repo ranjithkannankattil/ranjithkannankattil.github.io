@@ -165,7 +165,8 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://d3n2o48cmfppr2.cloudfront.net/svymradio.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "fm-rainbow-kannada",
@@ -233,7 +234,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/ad5b1f0e1fd2e000/ad5b1f0e1fd2e000.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-bijapur",
@@ -242,7 +244,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8a8894314ac7be31/8a8894314ac7be31.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-chitradurga",
@@ -251,7 +254,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c0b739e6443d99be/c0b739e6443d99be.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-dharwad",
@@ -260,7 +264,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/449dcf0b33491e65/449dcf0b33491e65.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-kalaburgi-gulbarga",
@@ -269,7 +274,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/9b085f63b2c25275/9b085f63b2c25275.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-hassan",
@@ -287,7 +293,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/113d144f4ecf1dd5/113d144f4ecf1dd5.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-karwar",
@@ -296,7 +303,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/723ab703b250900f/723ab703b250900f.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-mysuru",
@@ -323,7 +331,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/5f58506ab7d090ec/5f58506ab7d090ec.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-raichur",
@@ -332,7 +341,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/e39bab8a1a843e9e/e39bab8a1a843e9e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "mangalore-konkans-fm-kannada-hymns",
@@ -359,4 +369,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

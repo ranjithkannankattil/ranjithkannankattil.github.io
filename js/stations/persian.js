@@ -131,9 +131,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ic2326.c1261.fastserv.com/rm128"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -361,6 +358,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio",
+    "name": "بـRadioـی پایانــ",
+    "category": "music",
+    "streams": [
+      "https://stream.miblradio.com.au/live/bbp-music"
+    ],
+    "added": "2026-12-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

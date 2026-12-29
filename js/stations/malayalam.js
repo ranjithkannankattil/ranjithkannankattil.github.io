@@ -199,7 +199,8 @@ window.STATIONS = [
     "akv": "Akashvani Devikulam",
     "exclude": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "airkozhikodefm",
@@ -259,9 +260,7 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "airkannur",
@@ -278,9 +277,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://radio.helloradio.in/radio"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -312,7 +308,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/58390a2ed33cea4a/58390a2ed33cea4a.m3u8"
     ],
-    "akv": "Akashvani Manjeri"
+    "akv": "Akashvani Manjeri",
+    "offline": true
   },
   {
     "id": "akashvanithrissur",
@@ -325,7 +322,8 @@ window.STATIONS = [
     "akv": "Akashvani Thrissur",
     "exclude": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radioneythal",
@@ -358,7 +356,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-22",
     "br": [
-      128
+      320
     ]
   },
   {
@@ -390,9 +388,7 @@ window.STATIONS = [
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "globalradio",
@@ -490,7 +486,7 @@ window.STATIONS = [
       "https://a5.asurahosting.com:7450/radio.mp3"
     ],
     "br": [
-      320
+      192
     ]
   },
   {
@@ -515,7 +511,7 @@ window.STATIONS = [
       "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
     ],
     "br": [
-      148,
+      151,
       135
     ]
   },
@@ -525,9 +521,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://fm.ashrayafm90.com/ashrayafm"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -622,6 +615,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://usa8.fastcast4u.com/proxy/auralradio?mp=/1/;stream.mp3"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -695,7 +691,8 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://streamasiahlscdn.atc-labs.com/karunasairadio.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radiomalayalam",
@@ -1451,7 +1448,10 @@ window.STATIONS = [
     "streams": [
       "https://usa8.fastcast4u.com/proxy/auralradio?mp=/1"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      64
+    ]
   },
   {
     "id": "jesus-radio-malayalam",
@@ -1541,7 +1541,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "zone-malayalam-radio",
@@ -1629,4 +1630,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:35Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

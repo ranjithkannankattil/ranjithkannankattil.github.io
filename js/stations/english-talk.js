@@ -274,7 +274,7 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -361,10 +361,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      192
-    ]
+    "where": "US"
   },
   {
     "id": "times-radio",
@@ -473,9 +470,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "where": "US",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "comedy-104-radiostorm",
@@ -486,9 +481,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "where": "US",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "al-jazeera-english",
@@ -802,9 +795,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "where": "US",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-vaticana-english",
@@ -1593,10 +1584,7 @@ window.STATIONS = [
       "https://stream.perspektiveausland.app/listen/fumba_town_radio/radio.mp3"
     ],
     "added": "2026-11-07",
-    "where": "United Republic Of Tanzania",
-    "br": [
-      128
-    ]
+    "where": "United Republic Of Tanzania"
   },
   {
     "id": "radio-tambrin-92-7-scarborough",
@@ -1875,4 +1863,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

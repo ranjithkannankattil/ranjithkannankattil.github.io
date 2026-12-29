@@ -163,7 +163,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "cool-fm-xbeat",
@@ -1535,10 +1537,7 @@ window.STATIONS = [
     "streams": [
       "https://www.radiogroove.hu/cafe.mp3"
     ],
-    "added": "2026-11-20",
-    "br": [
-      192
-    ]
+    "added": "2026-11-20"
   },
   {
     "id": "groove-city",
@@ -1547,10 +1546,7 @@ window.STATIONS = [
     "streams": [
       "https://www.radiogroove.hu/city.mp3/"
     ],
-    "added": "2026-11-21",
-    "br": [
-      192
-    ]
+    "added": "2026-11-21"
   },
   {
     "id": "club-dance-online",
@@ -1632,9 +1628,7 @@ window.STATIONS = [
       "https://radioe.net:8443/efm_high"
     ],
     "added": "2026-12-02",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "egerszeg-radio",
@@ -1745,4 +1739,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

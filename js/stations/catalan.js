@@ -263,7 +263,9 @@ window.STATIONS = [
     "streams": [
       "https://enacast.com/alcudiaradio/streams/HD"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "eixample-barcelona-radio",
@@ -826,10 +828,7 @@ window.STATIONS = [
     "streams": [
       "https://radiohostafrancs.cat/directe.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "radio-l-om",
@@ -1164,7 +1163,9 @@ window.STATIONS = [
       "https://streaming.enacast.com/radiocunitHD.mp3"
     ],
     "added": "2026-12-05",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "ser-reus",
@@ -1755,4 +1756,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

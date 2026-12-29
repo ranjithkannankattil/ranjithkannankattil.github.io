@@ -415,8 +415,7 @@ window.STATIONS = [
     "streams": [
       "https://onair.pulsefm.cloud/listen/pulsefm/pulsefm"
     ],
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "radio-ngjallja",
@@ -485,7 +484,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -597,8 +596,7 @@ window.STATIONS = [
     "streams": [
       "https://play.4plusmedia.tv/radio.mp3"
     ],
-    "added": "2026-10-24",
-    "offline": true
+    "added": "2026-10-24"
   },
   {
     "id": "lefutur-radio",
@@ -889,4 +887,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

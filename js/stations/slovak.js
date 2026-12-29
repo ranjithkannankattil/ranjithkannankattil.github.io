@@ -173,9 +173,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.sepia.sk:8000/jazz128.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -727,7 +724,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -918,9 +915,7 @@ window.STATIONS = [
       "https://max-music-radio.djmacikak.workers.dev/stream"
     ],
     "added": "2026-12-20",
-    "br": [
-      128
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

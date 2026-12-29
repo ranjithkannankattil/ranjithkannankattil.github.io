@@ -92,9 +92,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ozone2.javmemory.com/Inter.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -115,9 +112,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ozone2.javmemory.com/Forlife.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -126,9 +120,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ozone2.javmemory.com/Looktung.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -248,7 +239,9 @@ window.STATIONS = [
     "streams": [
       "https://radio10.plathong.net/7590/;stream.mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "nbt-north-ease-digital-tv-channel-11",
@@ -314,7 +307,9 @@ window.STATIONS = [
     "streams": [
       "https://pakeefm.org/stream/300006/"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "mcot-loei-fm-100-00",
@@ -333,9 +328,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ozone2.javmemory.com/Music.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -347,7 +339,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2408
+      2426
     ]
   },
   {
@@ -418,7 +410,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -477,9 +469,7 @@ window.STATIONS = [
       "https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;"
     ],
     "added": "2026-11-13",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "green-wave-106-5",
@@ -669,7 +659,9 @@ window.STATIONS = [
       "https://hp2.hostpleng.cloud/9000/stream"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "northeastenjoymusic",
@@ -835,9 +827,7 @@ window.STATIONS = [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8895"
     ],
     "added": "2026-12-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "farclubradio",
@@ -897,4 +887,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

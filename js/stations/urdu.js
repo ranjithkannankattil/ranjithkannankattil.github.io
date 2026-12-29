@@ -504,9 +504,7 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "dostii4ever-fm",
@@ -714,7 +712,10 @@ window.STATIONS = [
     "streams": [
       "https://usa14.fastcast4u.com/proxy/forgottenechoes?mp=/1"
     ],
-    "added": "2026-12-28"
+    "added": "2026-12-28",
+    "br": [
+      96
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

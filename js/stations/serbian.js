@@ -156,9 +156,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://centova.dukahosting.com/proxy/021kafe/stream"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -221,12 +218,12 @@ window.STATIONS = [
     "name": "Balkan Radio",
     "category": "music",
     "streams": [
-      "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl",
-      "https://home.radionrg.com/listen/balkanradio/radio.mp3"
+      "https://home.radionrg.com/listen/balkanradio/radio.mp3",
+      "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl"
     ],
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -631,10 +628,7 @@ window.STATIONS = [
     "streams": [
       "https://centova.dukahosting.com/proxy/021domaca/stream"
     ],
-    "added": "2026-10-25",
-    "br": [
-      128
-    ]
+    "added": "2026-10-25"
   },
   {
     "id": "station-3",
@@ -805,10 +799,7 @@ window.STATIONS = [
     "streams": [
       "https://centova.dukahosting.com/proxy/021disco/stream"
     ],
-    "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "plus-radio-hit",
@@ -997,9 +988,7 @@ window.STATIONS = [
       "https://centova.dukahosting.com/proxy/rock/stream"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-s-rock",
@@ -1388,9 +1377,7 @@ window.STATIONS = [
       "https://centova.dukahosting.com/proxy/futog/stream"
     ],
     "added": "2026-11-06",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-osvit",
@@ -1726,4 +1713,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

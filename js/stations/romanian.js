@@ -135,7 +135,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -342,9 +342,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio-romantic.ro/stream"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -1055,9 +1052,7 @@ window.STATIONS = [
       "https://live.clubradio.ro/listen/clubradio/live"
     ],
     "added": "2026-11-01",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "megapolis-fm",
@@ -1105,7 +1100,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      144
+      143
     ]
   },
   {
@@ -1751,4 +1746,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

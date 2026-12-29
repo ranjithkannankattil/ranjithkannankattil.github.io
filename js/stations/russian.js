@@ -678,7 +678,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      128
+      256
     ]
   },
   {
@@ -1152,7 +1152,8 @@ window.STATIONS = [
     "streams": [
       "https://rusradio.hostingradio.ru/rusradio96.aacp"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "offline": true
   },
   {
     "id": "station-34",
@@ -1242,10 +1243,7 @@ window.STATIONS = [
     "streams": [
       "https://casseta-disco.ru:6275/stream?x=1711899723831"
     ],
-    "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "station-37",
@@ -1356,7 +1354,8 @@ window.STATIONS = [
     "streams": [
       "https://edge2.usp.unistar.by/hls/unistar_main/96k.m3u8"
     ],
-    "added": "2026-11-04"
+    "added": "2026-11-04",
+    "offline": true
   },
   {
     "id": "station-42",
@@ -1695,4 +1694,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

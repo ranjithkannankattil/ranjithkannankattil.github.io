@@ -128,7 +128,8 @@ window.STATIONS = [
     "streams": [
       "https://streaming.softnep.net:10994/;stream.nsv"
     ],
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-thaha-sanchar",
@@ -302,9 +303,7 @@ window.STATIONS = [
       "https://live.itech.host:8434/stream"
     ],
     "added": "2026-12-24",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "vijaya-fm",
@@ -326,7 +325,9 @@ window.STATIONS = [
       "https://live.itech.host:8927/stream"
     ],
     "added": "2026-12-25",
-    "offline": true
+    "br": [
+      32
+    ]
   },
   {
     "id": "galyang-fm",
@@ -353,4 +354,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

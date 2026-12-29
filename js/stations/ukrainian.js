@@ -206,9 +206,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -389,9 +386,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://cast.mediaonline.net.ua/chillout320"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -479,11 +473,13 @@ window.STATIONS = [
     "name": "Lounge FM",
     "category": "music",
     "streams": [
+      "https://cast.mediaonline.net.ua/chillout320",
       "https://cast.mediaonline.net.ua/loungefm320"
     ],
     "added": "2026-10-22",
     "br": [
-      320
+      320,
+      0
     ]
   },
   {
@@ -565,10 +561,7 @@ window.STATIONS = [
     "streams": [
       "https://lux.radio.tvstitch.com/ukrayinski-hiti-sd"
     ],
-    "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "radio-roks-ukrainian",
@@ -625,10 +618,7 @@ window.STATIONS = [
     "streams": [
       "https://lux.radio.tvstitch.com/k-pop-sd"
     ],
-    "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "radio-alesia",
@@ -1759,4 +1749,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";

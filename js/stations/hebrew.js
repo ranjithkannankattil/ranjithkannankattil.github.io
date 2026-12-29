@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      128
+      80
     ]
   },
   {
@@ -288,7 +288,9 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/101fm"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-angelika",
@@ -408,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      146
+      147
     ]
   },
   {
@@ -760,10 +762,7 @@ window.STATIONS = [
     "streams": [
       "https://radiokahollavan.com/stream"
     ],
-    "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "kol-galim",
@@ -1156,7 +1155,19 @@ window.STATIONS = [
     "streams": [
       "https://gb25.streamgates.net/radios-audio/10070s/icecast.audio"
     ],
-    "added": "2026-12-28"
+    "added": "2026-12-28",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-ketzev-mizrahit",
+    "name": "Radio Ketzev Mizrahit - רדיו קצב מזרחית",
+    "category": "music",
+    "streams": [
+      "https://liveradio.co.il:9040/stream"
+    ],
+    "added": "2026-12-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-28T08:02Z";
+window.STATIONS_CHECKED = "2026-12-29T00:09Z";
