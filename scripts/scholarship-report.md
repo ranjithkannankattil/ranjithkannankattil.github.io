@@ -1,52 +1,51 @@
-# Scholarship page check, 2026-12-28
+# Scholarship page check, 2026-12-29
 
 These pages changed. Update `js/scholarships-data.js` if the facts changed.
 
-## MEXT Research Student Scholarship
-https://www.in.emb-japan.go.jp/education/Research_Student.html
+## MEXT Undergraduate Scholarship
+https://www.in.emb-japan.go.jp/education/undergraduate_student.html
 
-- New: Type Research Students Level Graduate school level
-- New: (Master's Course/Ph.D. Course) Age Under 35 years old (Applicants, in principle, must have been born on or after April 2, 1992) Fields of study (A)Humanities
-- New: Qualifications and Conditions In addition to the Qualifications and Eligibility Criteria listed in the Guidelines, the following would apply:
-- New: 1.For Master's course / Doctoral course (first phase)
-- New: Bachelor's Degree in the relevant field with minimum 70% marks. The candidates should obtain their mark sheet and degree on or before September 30, 2027 for the October 2027 batch.
-- New: 2. Doctoral course (second phase)
-- New: Master's degree in the relevant field with minimum 70% marks. Candidates should have practical research/teaching/work experience after obtaining the prescribed qualification on or before September 30, 2027 for the October 2027 batch.
-- New: *Eligibility for humanities and social sciences is a bachelor's degree in the relevant field with minimum 65%.
+- Gone: Age Applicants, in principle, must have been born on or after April 2, 2002.
+- Gone: Fields of art, including music, are not majors eligible for application.
+- Gone: (Note) Applicants who choose “8. Others” in the Humanities – A course may have difficulties in finding universities that can accept them, depending on their majors.
+- Gone: Qualifications and conditions In addition to the qualifications and conditions listed in the Guidelines, the following conditions must be fulfilled:
+- Gone: 1. If you have completed your Grade 12 in or before 2026, then minimum 80% marks are required.
+- Gone: 2. For students who do not have their Grade 12 result at the time of the application, 80% marks are required in their Grade 10, along with a provisional document from the current school certifying that the applicant is expected to score more than 80% in their 2027 Grade 12 board examinations.
+- Gone: * Preference will be given to candidates with Japanese Language proficiency.
+
+## Türkiye Scholarships
+https://www.turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121
+
+- New: Türkiye Scholarships 2025 Applications Are Closed!
+- New: 2/26/2025 6:26:47 AM
+- Gone: YTB – Islamic Development Bank (ISDB) Joint Scholarship Program 2027 Applicaiton Period
+- Gone: 12/23/2026 1:01:05 PM
 
 ## Beca Colombia for Foreigners
 https://web.icetex.gov.co/documents/20122/4110366/bases-ingles-beca-colombia-2026-2.pdf
 
-- New: Until 5:00 p.m. (GMT-5) on
-- New: June 5th 2026
-- New: From June 6th to June 17th,
-- New: Publication of results on the
-- New: ICETEX website
-- New: Email notification to selected
-- New: Submission of scholarship
-- New: selected applicants
-- Gone: Until 5:00 p.m. (GMT-5) on June 5th 2026
-- Gone: From June 6th to June 17th, 2026
-- Gone: Publication of results on the ICETEX website
-- Gone: Email notification to selected applicants
-- Gone: Submission of scholarship acceptance letter by selected applicants
-- Gone: From June 20th to June 21st, 2026, 11:59 p.m. (GMT-5)
-- Gone: According to academic program
-- Gone: NOTE 1: This schedule may be modified.
+- New: Until 5:00 p.m. (GMT-5) on June 5th 2026
+- New: Submission of scholarship acceptance letter by selected applicants
+- New: From June 20th to June 21st, 2026, 11:59 p.m. (GMT-5)
+- New: NOTE 2: All dates and times correspond to GMT-5 (Colombia time). Documents must be uploaded to the ICETEX platform no later than 5:00 p.m. (Colombia time). Documents not uploaded to the platform will not be considered.
+- New: 1. Age: The applicant must be over 18 years of age and under 50 years of age at the time of the closing of the call. This requirement is strict and does not admit exceptions.
+- New: To verify compliance with this requirement, the applicant's date of birth will be compared with the closing date of the call.
+- New: 2. Definitive admission to a university: Applicants must have a final admission letter to at least one (1) and up to three (3) postgraduate programs included in the 2026-2 Academic Offer Catalogue, attached to this call.
+- New: 3. Nationality and residence: The applicant must be a foreign citizen and must not hold Colombian nationality under any circumstance, including cases of dual nationality.
+- Gone: Until 5:00 p.m. (GMT-5) on
+- Gone: June 5th 2026
+- Gone: Evaluation and selection of applicants ICETEX
+- Gone: From June 6th to June 17th,
+- Gone: Publication of results on the
+- Gone: ICETEX website
+- Gone: June 18th 2026
+- Gone: Email notification to selected
 - More changes on the page.
-
-## Poland My First Choice
-https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme
-
-- Gone: The Polish National Agency for Academic Exchange (NAWA) will be closed from 23 to 27 December 2026.
-- Gone: Please feel free to contact us again from 28 December.
 
 ## Could not read from GitHub today
 
-- DAAD EPOS courses, DAAD Research Grants, DAAD IIT Delhi In-Country Scholarship: https://www.daad.in/en/study-research-in-germany/studying-in-germany/daad-scholarships/ (HTTP Error 403: Forbidden; Gemini found no date lines)
 - DAAD KOSPIE for IIT students: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57504697 (HTTP Error 403: Forbidden; Gemini found no date lines)
 - Monash international scholarships: https://www.monash.edu/india/study/scholarships-and-finance-options (HTTP Error 403: Forbidden; Gemini found no date lines)
-- University of Melbourne scholarships: https://study.unimelb.edu.au/connect-with-us/international/india (HTTP Error 403: Forbidden; Gemini found no date lines)
 - Chinese Government Scholarship: https://www.campuschina.org/ (HTTP Error 412: Precondition Failed; Gemini could not open it either)
 - National Overseas Scholarship (SC and others): https://socialjustice.gov.in/schemes/28 (HTTP Error 503: Service Unavailable; Gemini could not open it either)
 - National Overseas Scholarship (ST): https://overseas.tribal.gov.in/ (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.; Gemini: 'parts')
