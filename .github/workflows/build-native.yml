@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
-      APP_VERSION: "2.12.2"
+      APP_VERSION: "2.12.3"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -49,6 +49,7 @@ jobs:
             echo "Version ${APP_VERSION} · released $(TZ=Europe/Rome date '+%-d %b %Y, %H:%M %Z')"
             echo
             echo "What's new:"
+            echo "- A message from Radio Velvet no longer comes back once you tap one of its buttons"
             echo "- Smoother scrolling through long station lists"
             echo "- Stations that stopped working weeks ago no longer clutter the lists"
             echo "- Notes from Radio Velvet can now show pictures and posters you can share"

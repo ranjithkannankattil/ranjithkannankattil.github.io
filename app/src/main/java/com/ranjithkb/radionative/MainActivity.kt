@@ -1326,6 +1326,9 @@ fun AppNote() {
     }
     val o = note ?: return
     val close = { note = null }
+    // a tap on any of the note's buttons answers it: it never comes back (his ask, 29 Dec 2026); only closing it with
+    // Back or a tap outside leaves it to show again, up to "times"
+    val answered = { prefs.edit().putInt(o.optString("id"), 1_000_000).apply(); note = null }
     val times = o.optInt("times", 1)
     AlertDialog(onDismissRequest = close,
         title = { if (o.optString("title").isNotBlank()) Text(o.optString("title")) },
@@ -1350,12 +1353,12 @@ fun AppNote() {
                     "https://wa.me/${BuildConfig.WA_NUMBER}?text=" + android.net.Uri.encode(link.removePrefix("whatsapp:")) else link
                 try { ctx.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url))
                     .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)) } catch (e: Exception) { openUrl(ctx, url) }
-                close()
+                answered()
             }, Modifier.heightIn(min = 44.dp)) { Text(label) }
-            else TextButton(close, Modifier.heightIn(min = 44.dp)) { Text(t("OK")) }
+            else TextButton(answered, Modifier.heightIn(min = 44.dp)) { Text(t("OK")) }
         },
         dismissButton = { if (o.optString("link").isNotBlank() && o.optString("button").isNotBlank())
-            TextButton(close, Modifier.heightIn(min = 44.dp)) { Text(t("Not now")) } })
+            TextButton(answered, Modifier.heightIn(min = 44.dp)) { Text(t("Not now")) } })
 }
 
 /** Pictures in app notes: only from his own media address, fetched once, kept for sharing. */
