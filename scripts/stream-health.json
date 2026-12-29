@@ -274,9 +274,7 @@
     "luganda:foundation-of-truth-radio": 138,
     "macedonian:just-music-radio": 1,
     "malay:myfriends-station": 96,
-    "malayalam:airdevikulam": 1,
     "malayalam:greenradio": 138,
-    "malayalam:karunasairadio": 1,
     "malayalam:keralafm": 138,
     "malayalam:mazhavilfm": 138,
     "malayalam:menorahradio": 138,
@@ -2956,11 +2954,6 @@
     "last_reason": "playlist HTTP 404",
     "since": "2026-12-28"
   },
-  "https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-28"
-  },
   "https://radio.wavespb.com/live/f0dd9a4b04d3df3f/f0dd9a4b04d3df3f.m3u8": {
     "fails": 5,
     "last_reason": "playlist HTTP 404",
@@ -3495,11 +3488,6 @@
     "fails": 4,
     "last_reason": "HTTP 401, 0 bytes",
     "since": "2026-12-27"
-  },
-  "https://streamasiahlscdn.atc-labs.com/karunasairadio.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2026-12-28"
   },
   "https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8": {
     "fails": 107,
