@@ -290,7 +290,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      76
+      81
     ]
   },
   {
@@ -905,7 +905,9 @@ window.STATIONS = [
       "https://stream.hornhost.com/8036/stream"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "filswiss-fm",
@@ -950,10 +952,7 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8050/radio.mp3"
     ],
-    "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "guimaraskiss-fm",
@@ -962,10 +961,7 @@ window.STATIONS = [
     "streams": [
       "https://dharkgfx.com/radio/8010/radio.mp3"
     ],
-    "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "radio-lvdl",
@@ -1034,7 +1030,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.hornhost.com/8066/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "offline": true
   },
   {
     "id": "88-9-nc-fm",
@@ -1177,4 +1174,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

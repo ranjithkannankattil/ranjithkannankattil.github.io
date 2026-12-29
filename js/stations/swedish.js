@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      280
+      128
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -149,7 +149,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -280,7 +280,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      88
+      98
     ]
   },
   {
@@ -387,7 +387,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      128
+      32
     ]
   },
   {
@@ -420,7 +420,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      288
+      312
     ]
   },
   {
@@ -512,7 +512,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      102
+      114
     ]
   },
   {
@@ -607,7 +607,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      96
     ]
   },
   {
@@ -843,9 +843,7 @@ window.STATIONS = [
       "https://stream.k103.se/webradio.mp3"
     ],
     "added": "2026-12-03",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "leon-fm",
@@ -1168,7 +1166,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "br": [
-      110
+      184
     ]
   },
   {
@@ -1191,9 +1189,7 @@ window.STATIONS = [
       "https://soundbox.hashnix.club/radio.mp3"
     ],
     "added": "2026-12-14",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-hope-classic",
@@ -1215,9 +1211,7 @@ window.STATIONS = [
       "https://lff.radiotaajuus.fi:9042/lff"
     ],
     "added": "2026-12-20",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "world-music-radio-wmr",
@@ -1310,7 +1304,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      160
+      128
     ]
   },
   {
@@ -1350,4 +1344,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

@@ -229,6 +229,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://enacast.com/laplanaradio/streams/HD"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -850,9 +853,7 @@ window.STATIONS = [
       "https://enacast.com/radioponts/streams/HD"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "tarragona-radio",
@@ -991,7 +992,8 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebRansol"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "antenna-web-la-vella",
@@ -1001,7 +1003,8 @@ window.STATIONS = [
       "https://tinyurl.com/Antenna-Web-la-Vella"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "rock-fm-barcelona",
@@ -1756,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

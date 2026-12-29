@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -995,7 +995,7 @@ window.STATIONS = [
     "added": "2026-11-02",
     "where": "UK",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1487,10 +1487,7 @@ window.STATIONS = [
       "https://stream.perspektiveausland.app/listen/fumba_town_radio/radio.mp3"
     ],
     "added": "2026-11-08",
-    "where": "United Republic Of Tanzania",
-    "br": [
-      128
-    ]
+    "where": "United Republic Of Tanzania"
   },
   {
     "id": "99-5-dzyw-koolfm",
@@ -1751,7 +1748,7 @@ window.STATIONS = [
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1912,4 +1909,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

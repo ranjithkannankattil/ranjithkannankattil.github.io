@@ -206,8 +206,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://s5.radioforge.com:7908/live?n=77357"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "24-breaking-live",
@@ -1307,10 +1306,7 @@ window.STATIONS = [
     "streams": [
       "https://listen7.myradio24.com/ulyublene"
     ],
-    "added": "2026-11-03",
-    "br": [
-      320
-    ]
+    "added": "2026-11-03"
   },
   {
     "id": "4",
@@ -1633,10 +1629,7 @@ window.STATIONS = [
     "streams": [
       "https://retro256.streamr.ru/"
     ],
-    "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "music-radio",
@@ -1669,10 +1662,7 @@ window.STATIONS = [
     "streams": [
       "https://listen10.myradio24.com/atmo"
     ],
-    "added": "2026-12-04",
-    "br": [
-      192
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "station-35",
@@ -1759,4 +1749,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

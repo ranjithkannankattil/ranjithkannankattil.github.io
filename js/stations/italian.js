@@ -9,7 +9,9 @@ window.STATIONS = [
     "streams": [
       "https://icestreaming.rai.it/1.mp3"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "rai-radio-2",
@@ -21,7 +23,7 @@ window.STATIONS = [
     ],
     "br": [
       256,
-      0
+      256
     ]
   },
   {
@@ -34,7 +36,7 @@ window.STATIONS = [
     ],
     "br": [
       320,
-      0
+      320
     ]
   },
   {
@@ -521,9 +523,7 @@ window.STATIONS = [
       "https://vetrina.multi-radio.com/romanticaradio"
     ],
     "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "one-dance",
@@ -635,7 +635,9 @@ window.STATIONS = [
       "https://icestreaming.rai.it/13.mp3"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-swiss-pop",
@@ -753,7 +755,9 @@ window.STATIONS = [
       "https://icestreaming.rai.it/5.mp3"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-marte",
@@ -1176,7 +1180,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1226,7 +1230,7 @@ window.STATIONS = [
     "added": "2026-11-03",
     "br": [
       256,
-      0
+      256
     ]
   },
   {
@@ -1497,7 +1501,9 @@ window.STATIONS = [
       "https://icestreaming.rai.it/11.mp3"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-60-70-80",
@@ -1763,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

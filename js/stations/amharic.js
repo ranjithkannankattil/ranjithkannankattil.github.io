@@ -189,7 +189,8 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebEtiopia"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "antenna-web-gondar",
@@ -199,7 +200,8 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebGondar"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "gn-radio-ethiopia",
@@ -257,7 +259,8 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebEritrea"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "sheger-fm-102-1",
@@ -303,9 +306,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/6immfxu3d5lvv"
     ],
     "added": "2026-12-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "tirita-97-6-fm",
@@ -344,4 +345,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

@@ -688,7 +688,10 @@ window.STATIONS = [
     "streams": [
       "https://link.radiojar.com/c27wx6pdh8vtv"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      128
+    ]
   },
   {
     "id": "1st-greek-hits-flac-radio-lossless",
@@ -1744,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

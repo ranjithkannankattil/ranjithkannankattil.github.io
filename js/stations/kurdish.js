@@ -76,7 +76,8 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "axa-rojava",
@@ -362,4 +363,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

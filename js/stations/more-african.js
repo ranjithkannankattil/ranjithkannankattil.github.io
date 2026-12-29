@@ -160,7 +160,8 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebHarare"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "antenna-web-mogadiscio",
@@ -170,7 +171,8 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebSomalia"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "cevam-radio",
@@ -204,7 +206,8 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebMadagascar"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "mre-webradio",
@@ -317,9 +320,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/p1zt1ahsks8uv"
     ],
     "added": "2026-12-25",
-    "br": [
-      128
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

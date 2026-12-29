@@ -121,9 +121,7 @@ window.STATIONS = [
     "streams": [
       "https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro2.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "sb-fm-tembang-kenangan",
@@ -195,9 +193,7 @@ window.STATIONS = [
     "streams": [
       "https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro1.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "pas-fm-jakarta",
@@ -217,9 +213,7 @@ window.STATIONS = [
     "streams": [
       "https://svara-stream.radioddns.net/yogyakarta_voksradio"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "klcbs-new-age",
@@ -351,9 +345,7 @@ window.STATIONS = [
     "streams": [
       "https://i.klikhost.com:8500/;super.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "bahtera-yudha-fm-surabaya",
@@ -417,9 +409,7 @@ window.STATIONS = [
     "streams": [
       "https://server.radioimeldafm.co.id/radio/8040/gajahmadafm"
     ],
-    "br": [
-      112
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro-1-sungailiat",
@@ -428,9 +418,7 @@ window.STATIONS = [
     "streams": [
       "https://stream-node2.rri.co.id/streaming/14/9314/rrisngliatpro1.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "mosh-head-black-metal-id",
@@ -548,9 +536,7 @@ window.STATIONS = [
       "https://server.radioimeldafm.co.id:8040/gajahmadafm"
     ],
     "added": "2026-10-23",
-    "br": [
-      112
-    ]
+    "offline": true
   },
   {
     "id": "yaski-radio",
@@ -842,7 +828,8 @@ window.STATIONS = [
     "streams": [
       "https://n0f.radiojar.com/fr9zqhv80k8uv"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "offline": true
   },
   {
     "id": "rri-pro-1-bandung",
@@ -876,9 +863,7 @@ window.STATIONS = [
       "https://server.radioimeldafm.co.id:8030/imeldafm"
     ],
     "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "tjandra-fm-cianjur",
@@ -912,9 +897,7 @@ window.STATIONS = [
       "https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro4.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "jiz-89-5-fm",
@@ -935,10 +918,7 @@ window.STATIONS = [
     "streams": [
       "https://listen7.myradio24.com/kinozaltv"
     ],
-    "added": "2026-10-30",
-    "br": [
-      128
-    ]
+    "added": "2026-10-30"
   },
   {
     "id": "braya-radio",
@@ -1137,8 +1117,7 @@ window.STATIONS = [
       "https://live.radioistara.com/listen/radioistara/radioistara"
     ],
     "added": "2026-11-02",
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "rri-pro-2-yogyakarta",
@@ -1245,7 +1224,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      128
+      192
     ]
   },
   {
@@ -1448,9 +1427,7 @@ window.STATIONS = [
       "https://radio.safasindo.com/listen/radio_safasindo/radio.mp3"
     ],
     "added": "2026-11-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rri-pro-3-palembang",
@@ -1521,7 +1498,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      128
+      94
     ]
   },
   {
@@ -1612,10 +1589,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.itmi.or.id:8190/radio"
     ],
-    "added": "2026-11-08",
-    "br": [
-      48
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "harley-radio-show",
@@ -1647,9 +1621,7 @@ window.STATIONS = [
       "https://pu.klikhost.com/proxy/onixradio/stream"
     ],
     "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "homebrew-radio",
@@ -1741,9 +1713,7 @@ window.STATIONS = [
       "https://i.klikhost.com:9614/stream"
     ],
     "added": "2026-12-24",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "mataram-radio-city",
@@ -1758,4 +1728,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

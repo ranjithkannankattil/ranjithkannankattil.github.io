@@ -734,9 +734,7 @@ window.STATIONS = [
       "https://stream.iradio.pro/proxy/radioforca?mp=/stream"
     ],
     "added": "2026-10-26",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "jat-radio",
@@ -1726,4 +1724,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

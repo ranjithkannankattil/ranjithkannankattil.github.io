@@ -199,7 +199,8 @@ window.STATIONS = [
     "akv": "Akashvani Devikulam",
     "exclude": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "airkozhikodefm",
@@ -259,9 +260,7 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "airkannur",
@@ -270,7 +269,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8"
     ],
-    "akv": "Akashvani Kannur"
+    "akv": "Akashvani Kannur",
+    "offline": true
   },
   {
     "id": "helloradio",
@@ -278,9 +278,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://radio.helloradio.in/radio"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -312,7 +309,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/58390a2ed33cea4a/58390a2ed33cea4a.m3u8"
     ],
-    "akv": "Akashvani Manjeri"
+    "akv": "Akashvani Manjeri",
+    "offline": true
   },
   {
     "id": "akashvanithrissur",
@@ -325,7 +323,8 @@ window.STATIONS = [
     "akv": "Akashvani Thrissur",
     "exclude": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radioneythal",
@@ -390,9 +389,7 @@ window.STATIONS = [
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
     ],
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "globalradio",
@@ -417,7 +414,7 @@ window.STATIONS = [
     ],
     "br": [
       0,
-      32
+      128
     ]
   },
   {
@@ -438,9 +435,7 @@ window.STATIONS = [
     "streams": [
       "https://onair.junefm.in/live"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radiomangalam",
@@ -525,9 +520,6 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://fm.ashrayafm90.com/ashrayafm"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -698,7 +690,8 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://streamasiahlscdn.atc-labs.com/karunasairadio.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radiomalayalam",
@@ -1334,7 +1327,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -1346,7 +1339,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      93
+      94
     ]
   },
   {
@@ -1547,7 +1540,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/ffb3825f86c4b9e3/ffb3825f86c4b9e3.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "zone-malayalam-radio",
@@ -1606,9 +1600,7 @@ window.STATIONS = [
       "https://soundbox.hashnix.club/radio.mp3"
     ],
     "added": "2026-12-14",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "vismaya-kerala-malayalam-radio",
@@ -1635,4 +1627,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

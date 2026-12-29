@@ -162,7 +162,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qtfm.cn/live/1908/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-bulbul",
@@ -235,10 +236,7 @@ window.STATIONS = [
     "streams": [
       "https://listen.geometry.fm/320.mp3"
     ],
-    "added": "2026-12-02",
-    "br": [
-      320
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "station-5",
@@ -247,10 +245,7 @@ window.STATIONS = [
     "streams": [
       "https://rusradioreg.hostingradio.ru/asia.rusradio128.mp3"
     ],
-    "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "fm-2",
@@ -259,10 +254,7 @@ window.STATIONS = [
     "streams": [
       "https://listen.myrh.ru/balalarfm"
     ],
-    "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "station-6",
@@ -271,10 +263,7 @@ window.STATIONS = [
     "streams": [
       "https://listen9.myradio24.com/91712"
     ],
-    "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "fm-3",
@@ -307,10 +296,7 @@ window.STATIONS = [
     "streams": [
       "https://listen9.myradio24.com/8134"
     ],
-    "added": "2026-12-03",
-    "br": [
-      320
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "station-9",
@@ -325,4 +311,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

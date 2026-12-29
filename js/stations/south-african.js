@@ -99,7 +99,8 @@ window.STATIONS = [
       "https://tinyurl.com/AntennaWebMaseru"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "cape-winelands-fm",
@@ -371,4 +372,4 @@ window.STATIONS = [
     "added": "2026-12-27"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

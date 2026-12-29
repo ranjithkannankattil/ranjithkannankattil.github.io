@@ -238,9 +238,7 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -468,7 +466,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/c7wmzug90rhvv"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "biblia-husema",
@@ -1087,9 +1087,7 @@ window.STATIONS = [
       "https://s28.myradiostream.com/29338/listen.mp3"
     ],
     "added": "2026-12-11",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "93-3-kfm",
@@ -1467,7 +1465,8 @@ window.STATIONS = [
       "https://tinyurl.com/Antenna-Web-Nairobi"
     ],
     "added": "2026-12-16",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "osiepe-fm",
@@ -1780,4 +1779,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

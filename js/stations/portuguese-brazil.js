@@ -866,8 +866,7 @@ window.STATIONS = [
     "streams": [
       "https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br"
     ],
-    "added": "2026-10-27",
-    "offline": true
+    "added": "2026-10-27"
   },
   {
     "id": "clube-fm-99-1",
@@ -876,10 +875,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10913/stream"
     ],
-    "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "lovetimes-romantic-music-hits",
@@ -1225,10 +1221,7 @@ window.STATIONS = [
     "streams": [
       "https://s11.w3bserver.com/listen/urbaniaunderground_a93984/radio.mp3"
     ],
-    "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "radio-lideranca-fm",
@@ -1343,9 +1336,7 @@ window.STATIONS = [
       "https://radio.saopaulo01.com.br/8016/stream"
     ],
     "added": "2026-11-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "massa-fm-sao-paulo",
@@ -1736,7 +1727,9 @@ window.STATIONS = [
       "https://stm17.painelcast.com:7442/stream"
     ],
     "added": "2026-11-09",
-    "offline": true
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

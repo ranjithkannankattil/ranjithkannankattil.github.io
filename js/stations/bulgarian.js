@@ -693,7 +693,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      70
+      71
     ]
   },
   {
@@ -971,9 +971,7 @@ window.STATIONS = [
       "https://as1.radioserveri.com:8220/radio.mp3"
     ],
     "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radioto-bg",
@@ -1043,7 +1041,8 @@ window.STATIONS = [
       "https://tinyurl.com/Antenna-Web-Sofia"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "berezka",
@@ -1398,7 +1397,9 @@ window.STATIONS = [
       "https://nova-radio.neterra.tv/magicfm"
     ],
     "added": "2026-12-18",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "e-volutionmedia",
@@ -1473,4 +1474,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

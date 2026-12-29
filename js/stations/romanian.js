@@ -135,7 +135,7 @@ window.STATIONS = [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -342,9 +342,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio-romantic.ro/stream"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -561,7 +558,10 @@ window.STATIONS = [
     "streams": [
       "https://live.radiotranquila.net:8032/stream"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      128
+    ]
   },
   {
     "id": "clasic-radio-bach-bucuresti",
@@ -1052,7 +1052,9 @@ window.STATIONS = [
       "https://live.clubradio.ro/listen/clubradio/live"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "megapolis-fm",
@@ -1100,7 +1102,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      143
+      142
     ]
   },
   {
@@ -1122,7 +1124,8 @@ window.STATIONS = [
     "streams": [
       "https://mp3.radiostill.ro:8888/stream"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "offline": true
   },
   {
     "id": "fun-radio-romania",
@@ -1745,4 +1748,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

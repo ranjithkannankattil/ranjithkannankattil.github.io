@@ -8,6 +8,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://a3.asurahosting.com/listen/ranfm/radio.mp3"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -82,8 +85,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://5a1178b42cc03.streamlock.net/laksara/laksara/chunklist_w1617919055.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "freefm-lk",
@@ -104,7 +106,7 @@ window.STATIONS = [
       "https://s11.myradiostream.com:25116/listen.mp3"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -386,4 +388,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

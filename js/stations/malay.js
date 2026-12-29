@@ -407,6 +407,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "sora-fm",
+    "name": "Sora FM",
+    "category": "music",
+    "streams": [
+      "https://a2.asurahosting.com:7830/radio.mp3"
+    ],
+    "added": "2026-12-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

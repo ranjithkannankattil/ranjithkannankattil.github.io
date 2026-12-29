@@ -331,7 +331,9 @@ window.STATIONS = [
       "https://zas3.ndx.co.za:8056/stream"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "good-news-community",
@@ -571,4 +573,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

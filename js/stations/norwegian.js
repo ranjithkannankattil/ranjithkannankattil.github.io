@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      192
+      191
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -361,7 +361,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -565,7 +565,9 @@ window.STATIONS = [
       "https://stream.radio-l.no/rlihq"
     ],
     "added": "2026-11-15",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "nettvy-radio",
@@ -1222,7 +1224,10 @@ window.STATIONS = [
     "streams": [
       "https://bergen.radioca.st/stream"
     ],
-    "added": "2026-12-29"
+    "added": "2026-12-29",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

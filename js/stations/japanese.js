@@ -218,7 +218,7 @@ window.STATIONS = [
       "https://relay0.r-a-d.io/main.mp3"
     ],
     "br": [
-      320
+      192
     ]
   },
   {
@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1202
+      1283
     ]
   },
   {
@@ -1270,9 +1270,7 @@ window.STATIONS = [
       "https://soundbox.hashnix.club/radio.mp3"
     ],
     "added": "2026-12-14",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "photeo-global-beats-fm",
@@ -1492,6 +1490,24 @@ window.STATIONS = [
       "https://nigga.pt/chill.ogg"
     ],
     "added": "2026-12-29"
+  },
+  {
+    "id": "photeo-classical-maestro-fm",
+    "name": "Photeo Classical & Maestro FM",
+    "category": "music",
+    "streams": [
+      "https://photeo.fm/api/stream/photeo-classical.mp3"
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "id": "city-pop",
+    "name": "City Pop",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/7ps12542808uv"
+    ],
+    "added": "2026-12-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

@@ -154,7 +154,9 @@ window.STATIONS = [
     "streams": [
       "https://opemsuofm-atunwadigital.streamguys1.com/opemsuofm"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "hello-fm",
@@ -383,7 +385,9 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/happyfm989accra"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "cape-fm",
@@ -642,4 +646,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

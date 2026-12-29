@@ -370,6 +370,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-phungi-audio-pirates",
+    "name": "Radio Phungi - Audio Pirates",
+    "category": "music",
+    "streams": [
+      "https://radio.phungi.ir:8000/radio.mp3"
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "id": "radio-phungi-folk",
+    "name": "Radio Phungi - Folk",
+    "category": "music",
+    "streams": [
+      "https://radio.phungi.ir:8070/folk.mp3"
+    ],
+    "added": "2026-12-29"
+  },
+  {
+    "id": "radio-phungi-comedy",
+    "name": "Radio Phungi - Comedy",
+    "category": "music",
+    "streams": [
+      "https://radio.phungi.ir:8100/comedy.mp3"
+    ],
+    "added": "2026-12-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

@@ -529,7 +529,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.vinylhits.dk/vinylaac"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "br": [
+      128
+    ]
   },
   {
     "id": "2town-radio",
@@ -720,7 +723,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -744,7 +747,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -791,7 +794,8 @@ window.STATIONS = [
       "https://tinyurl.com/Antenna-Web-Kulusuk"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "free-fm-world-denmark",
@@ -931,7 +935,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -967,7 +971,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      128
+      256
     ]
   },
   {
@@ -1215,7 +1219,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1227,7 +1231,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1287,7 +1291,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-11",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1350,4 +1354,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

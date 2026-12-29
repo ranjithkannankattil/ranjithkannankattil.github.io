@@ -23,7 +23,7 @@ window.STATIONS = [
     ],
     "br": [
       320,
-      320
+      0
     ]
   },
   {
@@ -707,4 +707,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

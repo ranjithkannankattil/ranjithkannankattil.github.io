@@ -12,7 +12,7 @@ window.STATIONS = [
     ],
     "br": [
       36,
-      128
+      0
     ]
   },
   {
@@ -32,9 +32,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://nashe1.hostingradio.ru/rock-128.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -43,9 +40,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp?0.9987259013359274"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -54,9 +48,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://dfm-disc90.hostingradio.ru/disc9096.aacp"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -65,9 +56,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://retroserver.streamr.ru:8043/retro256.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -76,9 +64,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -98,9 +83,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://listen9.myradio24.com/6262"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -109,9 +91,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://chanson.hostingradio.ru:8041/chanson128.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -120,9 +99,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://bookradio.hostingradio.ru:8069/fm"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -142,9 +118,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://kpradio.hostingradio.ru:8000/64"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -153,9 +126,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://rock.volna.top/RusRock"
-    ],
-    "br": [
-      48
     ]
   },
   {
@@ -164,9 +134,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://dorognoe.hostingradio.ru:8000/radio"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -175,9 +142,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://bfm.hostingradio.ru:9075/fm"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -186,9 +150,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://retro.volna.top/Retro"
-    ],
-    "br": [
-      48
     ]
   },
   {
@@ -206,7 +167,6 @@ window.STATIONS = [
     "streams": [
       "https://chanson.hostingradio.ru:8041/chanson-uncensored256.mp3"
     ],
-    "offline": true,
     "hidden": true
   },
   {
@@ -245,9 +205,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ep128server.streamr.ru:8030/ep128"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -256,9 +213,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://dorognoe.hostingradio.ru:8000/dorognoe"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -278,9 +232,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://nashe.streamr.ru/nashe-128.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -289,9 +240,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://azura-cast.radiokansk.ru/listen/radiokansk/live"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -300,9 +248,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://jfm1.hostingradio.ru:14536/ijstream.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -322,9 +267,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://icecast-zvezda.mediacdn.ru/radio/zvezda/zvezda_128"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -379,9 +321,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://nashe1.hostingradio.ru/nashe-128.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -390,9 +329,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://pub0102.101.ru:8443/stream/personal/aacp/64/1785788"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -420,9 +356,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio7server.streamr.ru:8040/radio7256.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -502,10 +435,7 @@ window.STATIONS = [
     "streams": [
       "https://retro70.hostingradio.ru:8025/retro70-128.mp3"
     ],
-    "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "life-fm",
@@ -524,9 +454,7 @@ window.STATIONS = [
       "https://myradio24.org/bosscomaz"
     ],
     "added": "2026-10-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "station-18",
@@ -535,10 +463,7 @@ window.STATIONS = [
     "streams": [
       "https://media.govoritmoskva.ru:8880/ru64.mp3"
     ],
-    "added": "2026-10-23",
-    "br": [
-      64
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "station-19",
@@ -559,10 +484,7 @@ window.STATIONS = [
     "streams": [
       "https://rr-vysockij.hostingradio.ru/vysockij96.aacp"
     ],
-    "added": "2026-10-23",
-    "br": [
-      96
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "fm-93-6",
@@ -571,10 +493,7 @@ window.STATIONS = [
     "streams": [
       "https://kommersant77.hostingradio.ru:8085/kommersant128.mp3"
     ],
-    "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "station-21",
@@ -595,10 +514,7 @@ window.STATIONS = [
     "streams": [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/52"
     ],
-    "added": "2026-10-24",
-    "br": [
-      64
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "95-6-fm",
@@ -607,10 +523,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.mediacdn.ru/radio/zvezda/zvezda_96"
     ],
-    "added": "2026-10-24",
-    "br": [
-      32
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "radio-shanson",
@@ -619,10 +532,7 @@ window.STATIONS = [
     "streams": [
       "https://chanson.hostingradio.ru:8041/chanson256.mp3"
     ],
-    "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "96-2fm",
@@ -652,10 +562,7 @@ window.STATIONS = [
     "streams": [
       "https://listen7.myradio24.com/alexx333"
     ],
-    "added": "2026-10-25",
-    "br": [
-      128
-    ]
+    "added": "2026-10-25"
   },
   {
     "id": "fm-90e",
@@ -664,10 +571,7 @@ window.STATIONS = [
     "streams": [
       "https://retro90.hostingradio.ru:8025/retro90-128.mp3"
     ],
-    "added": "2026-10-25",
-    "br": [
-      128
-    ]
+    "added": "2026-10-25"
   },
   {
     "id": "station-23",
@@ -676,10 +580,7 @@ window.STATIONS = [
     "streams": [
       "https://choco.hostingradio.ru:10010/fm"
     ],
-    "added": "2026-10-25",
-    "br": [
-      128
-    ]
+    "added": "2026-10-25"
   },
   {
     "id": "dfm",
@@ -733,10 +634,7 @@ window.STATIONS = [
     "streams": [
       "https://rr-sovclass.hostingradio.ru/sovclass96.aacp"
     ],
-    "added": "2026-10-26",
-    "br": [
-      96
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "101-ru-abba",
@@ -745,10 +643,7 @@ window.STATIONS = [
     "streams": [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/104"
     ],
-    "added": "2026-10-26",
-    "br": [
-      64
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "radio-ultra",
@@ -757,10 +652,7 @@ window.STATIONS = [
     "streams": [
       "https://nashe1.hostingradio.ru/ultra-192.mp3"
     ],
-    "added": "2026-10-26",
-    "br": [
-      192
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "echo-online",
@@ -781,10 +673,7 @@ window.STATIONS = [
     "streams": [
       "https://rmg.hostingradio.ru:80/russkijrok96.aacp"
     ],
-    "added": "2026-10-27",
-    "br": [
-      96
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "kommersant-fm-93-6-moscow",
@@ -793,10 +682,7 @@ window.STATIONS = [
     "streams": [
       "https://kommersant77.hostingradio.ru:8016/kommersant64.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "1000-hits-radio",
@@ -841,10 +727,7 @@ window.STATIONS = [
     "streams": [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/115"
     ],
-    "added": "2026-10-27",
-    "br": [
-      64
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "russian-chinese-music-radio",
@@ -865,10 +748,7 @@ window.STATIONS = [
     "streams": [
       "https://maximum.hostingradio.ru/maximum128.mp3"
     ],
-    "added": "2026-10-28",
-    "br": [
-      128
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "station-27",
@@ -919,10 +799,7 @@ window.STATIONS = [
     "streams": [
       "https://dfm-trance.hostingradio.ru/trance96.aacp"
     ],
-    "added": "2026-10-29",
-    "br": [
-      96
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "station-28",
@@ -931,10 +808,7 @@ window.STATIONS = [
     "streams": [
       "https://rr-russkijrok.hostingradio.ru/russkijrok96.aacp"
     ],
-    "added": "2026-10-29",
-    "br": [
-      96
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "radio-record-deep",
@@ -952,10 +826,7 @@ window.STATIONS = [
     "streams": [
       "https://mc-mcgold.hostingradio.ru/mcgold96.aacp"
     ],
-    "added": "2026-10-29",
-    "br": [
-      96
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "relax-fm-smooth-jazz",
@@ -976,10 +847,7 @@ window.STATIONS = [
     "streams": [
       "https://retroserver.streamr.ru:8043/retro128"
     ],
-    "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "eurodance",
@@ -1009,10 +877,7 @@ window.STATIONS = [
     "streams": [
       "https://dfm-party.hostingradio.ru/dfmparty96.aacp"
     ],
-    "added": "2026-10-30",
-    "br": [
-      96
-    ]
+    "added": "2026-10-30"
   },
   {
     "id": "station-31",
@@ -1140,10 +1005,7 @@ window.STATIONS = [
     "streams": [
       "https://air4.amgradio.ru/RemixFM"
     ],
-    "added": "2026-11-01",
-    "br": [
-      48
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "station-33",
@@ -1218,10 +1080,7 @@ window.STATIONS = [
     "streams": [
       "https://hermitage.hostingradio.ru/hermitage128.mp3"
     ],
-    "added": "2026-11-02",
-    "br": [
-      256
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "101-ru-italo-disco",
@@ -1230,10 +1089,7 @@ window.STATIONS = [
     "streams": [
       "https://srv01.gpmradio.ru/stream/pro/aac/64/161"
     ],
-    "added": "2026-11-02",
-    "br": [
-      64
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "station-36",
@@ -1242,10 +1098,7 @@ window.STATIONS = [
     "streams": [
       "https://casseta-disco.ru:6275/stream?x=1711899723831"
     ],
-    "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "added": "2026-11-02"
   },
   {
     "id": "station-37",
@@ -1266,10 +1119,7 @@ window.STATIONS = [
     "streams": [
       "https://iskatel.hostingradio.ru:8015/iskatel-128.mp3"
     ],
-    "added": "2026-11-03",
-    "br": [
-      128
-    ]
+    "added": "2026-11-03"
   },
   {
     "id": "russian-lounge",
@@ -1323,10 +1173,7 @@ window.STATIONS = [
     "streams": [
       "https://stream1.radiord.ru:8000/live96.aac"
     ],
-    "added": "2026-11-04",
-    "br": [
-      96
-    ]
+    "added": "2026-11-04"
   },
   {
     "id": "russian-mix",
@@ -1344,10 +1191,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.purewave.ru:8443/live128.mp3"
     ],
-    "added": "2026-11-04",
-    "br": [
-      128
-    ]
+    "added": "2026-11-04"
   },
   {
     "id": "radio-unistar",
@@ -1375,10 +1219,7 @@ window.STATIONS = [
     "streams": [
       "https://nashe1.hostingradio.ru/nashe-256"
     ],
-    "added": "2026-11-04",
-    "br": [
-      256
-    ]
+    "added": "2026-11-04"
   },
   {
     "id": "deep-one",
@@ -1423,10 +1264,7 @@ window.STATIONS = [
     "streams": [
       "https://ic1.radiosignal.one/vanya-mp3"
     ],
-    "added": "2026-11-05",
-    "br": [
-      192
-    ]
+    "added": "2026-11-05"
   },
   {
     "id": "record-trancemission",
@@ -1464,10 +1302,7 @@ window.STATIONS = [
     "streams": [
       "https://pub0102.101.ru:8443/stream/pro/aac/64/448"
     ],
-    "added": "2026-11-06",
-    "br": [
-      64
-    ]
+    "added": "2026-11-06"
   },
   {
     "id": "mcm",
@@ -1476,10 +1311,7 @@ window.STATIONS = [
     "streams": [
       "https://webradio.mcm.fm:10443/hit128"
     ],
-    "added": "2026-11-06",
-    "br": [
-      128
-    ]
+    "added": "2026-11-06"
   },
   {
     "id": "radio-7-semey",
@@ -1500,10 +1332,7 @@ window.STATIONS = [
     "streams": [
       "https://retro80.hostingradio.ru:8025/retro80-128.mp3"
     ],
-    "added": "2026-11-06",
-    "br": [
-      128
-    ]
+    "added": "2026-11-06"
   },
   {
     "id": "nrj-russia",
@@ -1533,10 +1362,7 @@ window.STATIONS = [
     "streams": [
       "https://listen7.myradio24.com/9083"
     ],
-    "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "added": "2026-11-07"
   },
   {
     "id": "station-44",
@@ -1545,10 +1371,7 @@ window.STATIONS = [
     "streams": [
       "https://pub0101.101.ru/stream/pro/aac/64/36"
     ],
-    "added": "2026-11-07",
-    "br": [
-      64
-    ]
+    "added": "2026-11-07"
   },
   {
     "id": "89-1fm",
@@ -1557,10 +1380,7 @@ window.STATIONS = [
     "streams": [
       "https://jazz.streamr.ru/jazz-128.mp3"
     ],
-    "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "added": "2026-11-07"
   },
   {
     "id": "soloviev-fm",
@@ -1578,10 +1398,7 @@ window.STATIONS = [
     "streams": [
       "https://dirxiph.amgradio.ru/RusRock"
     ],
-    "added": "2026-11-07",
-    "br": [
-      48
-    ]
+    "added": "2026-11-07"
   },
   {
     "id": "pirate-station",
@@ -1599,10 +1416,7 @@ window.STATIONS = [
     "streams": [
       "https://emgspb.hostingradio.ru/eldoradio128.mp3"
     ],
-    "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "rdtk",
@@ -1623,7 +1437,10 @@ window.STATIONS = [
     "streams": [
       "https://misato.ru-hoster.com:8037/stream"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "russian-hits",
@@ -1662,10 +1479,7 @@ window.STATIONS = [
     "streams": [
       "https://cast.severmedia.ru:5443/Comedy_11_01"
     ],
-    "added": "2026-11-09",
-    "br": [
-      128
-    ]
+    "added": "2026-11-09"
   },
   {
     "id": "woods-hit-radio-ac",
@@ -1693,4 +1507,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";

@@ -64,7 +64,9 @@ window.STATIONS = [
     "streams": [
       "https://radio10.stweb.tv/radio10/live/playlist.m3u8"
     ],
-    "offline": true
+    "br": [
+      65
+    ]
   },
   {
     "id": "88-9-noticias-88-9-fm-xhm-fm-grupo-acir-",
@@ -118,7 +120,7 @@ window.STATIONS = [
       "https://panel.retrolandigital.com/radio/8110/listen"
     ],
     "br": [
-      96
+      64
     ]
   },
   {
@@ -151,7 +153,7 @@ window.STATIONS = [
       "https://panel.retrolandigital.com/listen/cumbias_inmortales_radio/listen"
     ],
     "br": [
-      96
+      64
     ]
   },
   {
@@ -213,7 +215,9 @@ window.STATIONS = [
     "streams": [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
-    "offline": true
+    "br": [
+      67
+    ]
   },
   {
     "id": "sabrosita-ciudad-de-mexico-590-am-xeph-a",
@@ -370,7 +374,7 @@ window.STATIONS = [
       "https://panel.retrolandigital.com/listen/oldies_internet_radio/listen"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -1093,7 +1097,9 @@ window.STATIONS = [
       "https://mega.stweb.tv/mega983/live/playlist.m3u8"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      99
+    ]
   },
   {
     "id": "fiesta-vallenata",
@@ -1186,10 +1192,7 @@ window.STATIONS = [
     "streams": [
       "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F"
     ],
-    "added": "2026-11-01",
-    "br": [
-      64
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "tropical-100-mix",
@@ -1791,4 +1794,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T08:17Z";
+window.STATIONS_CHECKED = "2026-12-29T21:36Z";
