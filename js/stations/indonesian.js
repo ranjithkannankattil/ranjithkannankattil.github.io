@@ -143,7 +143,9 @@ window.STATIONS = [
     "streams": [
       "https://stream-pd-bdg.dimasalfaridzi.my.id/delta"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "classy-netradio",
@@ -171,7 +173,9 @@ window.STATIONS = [
     "streams": [
       "https://stream-pd-bdg.dimasalfaridzi.my.id/prambors"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "loker-musik-indonesia",
@@ -326,7 +330,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      0
+      64
     ]
   },
   {
@@ -380,7 +384,9 @@ window.STATIONS = [
     "streams": [
       "https://radio-streaming.tegalkota.go.id/stream.mp3"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "polaris-fm",
@@ -722,7 +728,9 @@ window.STATIONS = [
       "https://i.klikhost.com/8228/;radio"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "bandung-death-metal-syndicate",
@@ -834,8 +842,7 @@ window.STATIONS = [
     "streams": [
       "https://n0f.radiojar.com/fr9zqhv80k8uv"
     ],
-    "added": "2026-10-28",
-    "offline": true
+    "added": "2026-10-28"
   },
   {
     "id": "rri-pro-1-bandung",
@@ -1130,7 +1137,8 @@ window.STATIONS = [
       "https://live.radioistara.com/listen/radioistara/radioistara"
     ],
     "added": "2026-11-02",
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "rri-pro-2-yogyakarta",
@@ -1344,7 +1352,9 @@ window.STATIONS = [
       "https://stream.swadesifm.com/radio/8130/radio.mp3"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "nusa-fm",
@@ -1627,9 +1637,7 @@ window.STATIONS = [
       "https://s2.free-shoutcast.com/stream/18096"
     ],
     "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "onix-radio",
@@ -1750,4 +1758,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

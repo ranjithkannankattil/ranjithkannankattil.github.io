@@ -92,6 +92,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ozone2.javmemory.com/Inter.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -112,6 +115,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ozone2.javmemory.com/Forlife.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -120,6 +126,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ozone2.javmemory.com/Looktung.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -328,6 +337,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ozone2.javmemory.com/Music.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -339,7 +351,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      2426
+      2409
     ]
   },
   {
@@ -469,7 +481,9 @@ window.STATIONS = [
       "https://80sv2.hostpleng.com/?url=http://112.121.150.133:8198/;"
     ],
     "added": "2026-11-13",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "green-wave-106-5",
@@ -827,7 +841,9 @@ window.STATIONS = [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8895"
     ],
     "added": "2026-12-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "farclubradio",
@@ -887,4 +903,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

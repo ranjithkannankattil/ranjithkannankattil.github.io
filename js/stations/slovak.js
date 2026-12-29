@@ -173,6 +173,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.sepia.sk:8000/jazz128.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -687,9 +690,7 @@ window.STATIONS = [
       "https://mpc1.mediacp.eu/stream/partyradio"
     ],
     "added": "2026-10-25",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-vaticana-solvencina",
@@ -736,7 +737,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -918,4 +919,4 @@ window.STATIONS = [
     "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

@@ -411,9 +411,7 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/yfm1079accra"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "ahotor-fm",
@@ -644,4 +642,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

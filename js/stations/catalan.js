@@ -229,9 +229,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://enacast.com/laplanaradio/streams/HD"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -828,7 +825,10 @@ window.STATIONS = [
     "streams": [
       "https://radiohostafrancs.cat/directe.mp3"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-l-om",
@@ -1756,4 +1756,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

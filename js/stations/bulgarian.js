@@ -465,7 +465,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -876,7 +876,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      71
+      70
     ]
   },
   {
@@ -960,7 +960,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      112
+      128
     ]
   },
   {
@@ -1398,9 +1398,7 @@ window.STATIONS = [
       "https://nova-radio.neterra.tv/magicfm"
     ],
     "added": "2026-12-18",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "e-volutionmedia",
@@ -1475,4 +1473,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3195
+      3114
     ]
   },
   {
@@ -820,7 +820,10 @@ window.STATIONS = [
     "streams": [
       "https://icecast6.play.cz/radio-xaver.aac"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-cas",
@@ -1067,7 +1070,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3463
+      3363
     ]
   },
   {
@@ -1110,7 +1113,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.sepia.sk/gold128.mp3"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-koleda",
@@ -1568,7 +1574,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.slymacks.com/"
     ],
-    "added": "2026-11-09"
+    "added": "2026-11-09",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-66",
@@ -1739,4 +1748,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

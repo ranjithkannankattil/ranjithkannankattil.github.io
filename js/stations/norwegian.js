@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      191
+      192
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -1008,7 +1008,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-07",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1214,6 +1214,15 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "5000-bergen",
+    "name": "5000 Bergen",
+    "category": "music",
+    "streams": [
+      "https://bergen.radioca.st/stream"
+    ],
+    "added": "2026-12-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

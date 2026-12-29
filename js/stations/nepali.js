@@ -303,7 +303,9 @@ window.STATIONS = [
       "https://live.itech.host:8434/stream"
     ],
     "added": "2026-12-24",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "vijaya-fm",
@@ -354,4 +356,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

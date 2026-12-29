@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      128
+      280
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -607,7 +607,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -676,7 +676,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      248
+      312
     ]
   },
   {
@@ -843,7 +843,9 @@ window.STATIONS = [
       "https://stream.k103.se/webradio.mp3"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "leon-fm",
@@ -1213,7 +1215,9 @@ window.STATIONS = [
       "https://lff.radiotaajuus.fi:9042/lff"
     ],
     "added": "2026-12-20",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "world-music-radio-wmr",
@@ -1346,4 +1350,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

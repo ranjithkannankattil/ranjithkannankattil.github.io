@@ -678,7 +678,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -1152,8 +1152,7 @@ window.STATIONS = [
     "streams": [
       "https://rusradio.hostingradio.ru/rusradio96.aacp"
     ],
-    "added": "2026-11-02",
-    "offline": true
+    "added": "2026-11-02"
   },
   {
     "id": "station-34",
@@ -1243,7 +1242,10 @@ window.STATIONS = [
     "streams": [
       "https://casseta-disco.ru:6275/stream?x=1711899723831"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-37",
@@ -1621,10 +1623,7 @@ window.STATIONS = [
     "streams": [
       "https://misato.ru-hoster.com:8037/stream"
     ],
-    "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "russian-hits",
@@ -1694,4 +1693,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

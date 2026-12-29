@@ -258,6 +258,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -275,6 +278,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://radio.helloradio.in/radio"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -383,6 +389,9 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -481,7 +490,7 @@ window.STATIONS = [
       "https://a5.asurahosting.com:7450/radio.mp3"
     ],
     "br": [
-      192
+      320
     ]
   },
   {
@@ -516,6 +525,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://fm.ashrayafm90.com/ashrayafm"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -1322,7 +1334,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      112
+      96
     ]
   },
   {
@@ -1334,7 +1346,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      94
+      93
     ]
   },
   {
@@ -1623,4 +1635,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T03:55Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

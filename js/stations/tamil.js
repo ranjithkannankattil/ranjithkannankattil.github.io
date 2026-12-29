@@ -374,7 +374,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8"
     ],
     "br": [
-      78
+      79
     ]
   },
   {
@@ -807,7 +807,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      79
     ]
   },
   {
@@ -1176,10 +1176,7 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f"
     ],
-    "added": "2026-11-01",
-    "br": [
-      48
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "kannadasan-radio",
@@ -1188,10 +1185,7 @@ window.STATIONS = [
     "streams": [
       "https://psrlive2.listenon.in/kavi?station=kaviyarasarradio"
     ],
-    "added": "2026-11-01",
-    "br": [
-      48
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "isaiyaruvi-fm",
@@ -1274,7 +1268,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      192
+      320
     ]
   },
   {
@@ -1768,8 +1762,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-puducherry",
@@ -1949,4 +1942,4 @@ window.STATIONS = [
     "added": "2026-12-24"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

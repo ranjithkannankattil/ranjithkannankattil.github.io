@@ -218,7 +218,7 @@ window.STATIONS = [
       "https://relay0.r-a-d.io/main.mp3"
     ],
     "br": [
-      192
+      320
     ]
   },
   {
@@ -385,7 +385,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      96
+      97
     ]
   },
   {
@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1304
+      1202
     ]
   },
   {
@@ -874,7 +874,10 @@ window.STATIONS = [
     "streams": [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-gambaru",
@@ -1491,4 +1494,4 @@ window.STATIONS = [
     "added": "2026-12-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

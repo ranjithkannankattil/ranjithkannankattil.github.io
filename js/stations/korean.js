@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      146
+      141
     ]
   },
   {
@@ -52,6 +52,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mediaworks.dema.mil.kr/live_edge/audio.sdp/playlist.m3u8"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -60,7 +63,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "replay-news",
@@ -149,7 +153,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      96
+      97
     ]
   },
   {
@@ -332,7 +336,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1142
+      1151
     ]
   },
   {
@@ -345,7 +349,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1242
+      1316
     ]
   },
   {
@@ -358,7 +362,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1152
+      1156
     ]
   },
   {
@@ -370,7 +374,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      98
+      96
     ]
   },
   {
@@ -395,7 +399,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1148
+      1138
     ]
   },
   {
@@ -408,7 +412,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4427
+      4413
     ]
   },
   {
@@ -480,7 +484,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      629
+      614
     ]
   },
   {
@@ -502,7 +506,8 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "offline": true
   },
   {
     "id": "gugakfm",
@@ -521,8 +526,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/20324/64k.mp3"
     ],
-    "added": "2026-10-27",
-    "offline": true
+    "added": "2026-10-27"
   },
   {
     "id": "gukak",
@@ -602,7 +606,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1151
+      1144
     ]
   },
   {
@@ -615,7 +619,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1149
+      1146
     ]
   },
   {
@@ -637,7 +641,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1142
+      1148
     ]
   },
   {
@@ -792,7 +796,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2232
+      2276
     ]
   },
   {
@@ -1056,4 +1060,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

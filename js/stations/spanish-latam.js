@@ -64,9 +64,7 @@ window.STATIONS = [
     "streams": [
       "https://radio10.stweb.tv/radio10/live/playlist.m3u8"
     ],
-    "br": [
-      65
-    ]
+    "offline": true
   },
   {
     "id": "88-9-noticias-88-9-fm-xhm-fm-grupo-acir-",
@@ -215,9 +213,7 @@ window.STATIONS = [
     "streams": [
       "https://server1.stweb.tv/rcvos/live/playlist.m3u8"
     ],
-    "br": [
-      68
-    ]
+    "offline": true
   },
   {
     "id": "sabrosita-ciudad-de-mexico-590-am-xeph-a",
@@ -744,7 +740,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -918,7 +914,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.redboing.com/radio/8000/radio.aac"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      128
+    ]
   },
   {
     "id": "el-sol-medellin-107-9-fm",
@@ -1094,9 +1093,7 @@ window.STATIONS = [
       "https://mega.stweb.tv/mega983/live/playlist.m3u8"
     ],
     "added": "2026-10-31",
-    "br": [
-      99
-    ]
+    "offline": true
   },
   {
     "id": "fiesta-vallenata",
@@ -1768,4 +1765,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

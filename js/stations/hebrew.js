@@ -620,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      112
+      96
     ]
   },
   {
@@ -762,7 +762,10 @@ window.STATIONS = [
     "streams": [
       "https://radiokahollavan.com/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kol-galim",
@@ -1167,7 +1170,19 @@ window.STATIONS = [
     "streams": [
       "https://liveradio.co.il:9040/stream"
     ],
+    "added": "2026-12-29",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "niggun-radio",
+    "name": "Niggun Radio",
+    "category": "music",
+    "streams": [
+      "https://niggunim.live/stream.mp3"
+    ],
     "added": "2026-12-29"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

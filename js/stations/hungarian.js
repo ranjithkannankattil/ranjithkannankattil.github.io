@@ -1537,7 +1537,10 @@ window.STATIONS = [
     "streams": [
       "https://www.radiogroove.hu/cafe.mp3"
     ],
-    "added": "2026-11-20"
+    "added": "2026-11-20",
+    "br": [
+      192
+    ]
   },
   {
     "id": "groove-city",
@@ -1546,7 +1549,10 @@ window.STATIONS = [
     "streams": [
       "https://www.radiogroove.hu/city.mp3/"
     ],
-    "added": "2026-11-21"
+    "added": "2026-11-21",
+    "br": [
+      192
+    ]
   },
   {
     "id": "club-dance-online",
@@ -1628,7 +1634,9 @@ window.STATIONS = [
       "https://radioe.net:8443/efm_high"
     ],
     "added": "2026-12-02",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "egerszeg-radio",
@@ -1739,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

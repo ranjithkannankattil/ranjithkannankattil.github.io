@@ -208,6 +208,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://mp3.rtvslo.si/ra1"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -293,6 +296,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://mp3.rtvslo.si/rakp"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -552,4 +558,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

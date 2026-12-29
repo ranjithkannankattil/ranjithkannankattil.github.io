@@ -379,11 +379,13 @@ window.STATIONS = [
     "name": "Radio Jambo",
     "category": "news",
     "streams": [
+      "https://cast3.asurahosting.com/proxy/jambocom/stream",
       "https://radiojambo-atunwadigital.streamguys1.com/radiojambo"
     ],
     "added": "2026-10-27",
     "br": [
-      64
+      96,
+      0
     ]
   },
   {
@@ -466,9 +468,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/c7wmzug90rhvv"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "biblia-husema",
@@ -1780,4 +1780,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

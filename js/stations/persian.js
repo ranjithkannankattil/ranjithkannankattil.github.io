@@ -366,7 +366,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.miblradio.com.au/live/bbp-music"
     ],
-    "added": "2026-12-29"
+    "added": "2026-12-29",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";

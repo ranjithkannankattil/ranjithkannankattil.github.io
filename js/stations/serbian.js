@@ -156,6 +156,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://centova.dukahosting.com/proxy/021kafe/stream"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -628,7 +631,10 @@ window.STATIONS = [
     "streams": [
       "https://centova.dukahosting.com/proxy/021domaca/stream"
     ],
-    "added": "2026-10-25"
+    "added": "2026-10-25",
+    "br": [
+      128
+    ]
   },
   {
     "id": "station-3",
@@ -799,7 +805,10 @@ window.STATIONS = [
     "streams": [
       "https://centova.dukahosting.com/proxy/021disco/stream"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      128
+    ]
   },
   {
     "id": "plus-radio-hit",
@@ -988,7 +997,9 @@ window.STATIONS = [
       "https://centova.dukahosting.com/proxy/rock/stream"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-s-rock",
@@ -1377,7 +1388,9 @@ window.STATIONS = [
       "https://centova.dukahosting.com/proxy/futog/stream"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-osvit",
@@ -1713,4 +1726,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T00:09Z";
+window.STATIONS_CHECKED = "2026-12-29T08:17Z";
