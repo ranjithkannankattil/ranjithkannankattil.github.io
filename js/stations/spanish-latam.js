@@ -1763,6 +1763,32 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "romance106",
+    "name": "Romance106",
+    "where": "Santa Clara, Cuba",
+    "category": "music",
+    "streams": [
+      "https://s13.myradiostream.com:41400/listen.mp3"
+    ],
+    "added": "2026-12-29",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "neonradio-xl",
+    "name": "NeonRadio XL",
+    "where": "Santa Clara, Cuba",
+    "category": "music",
+    "streams": [
+      "https://s12.myradiostream.com:16754/listen.mp3"
+    ],
+    "added": "2026-12-29",
+    "br": [
+      192
+    ]
   }
 ];
 window.STATIONS_CHECKED = "2026-12-29T08:17Z";
