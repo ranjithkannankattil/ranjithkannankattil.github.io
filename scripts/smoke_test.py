@@ -105,7 +105,7 @@ while time.time() < end:
         seen = True; clear_since = None; tap_text(ns, "start listening"); continue
     if any(x in tx for x in ("which languages do you listen in?", "simple", "full")) and "next" in tx:
         seen = True; clear_since = None; tap_text(ns, "next"); continue
-    if any(tap_text(ns, x) for x in ("not now", "no thanks", "skip")):
+    if any(tap_text(ns, x) for x in ("not now", "no thanks", "skip", "ok")):   # "ok": a note with no link
         clear_since = None; continue
     if "home" in tx and "stations" in tx:
         clear_since = clear_since or time.time()
