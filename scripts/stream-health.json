@@ -306,7 +306,6 @@
     "malayalam:airkannur": 1,
     "malayalam:akashvanithrissur": 1,
     "malayalam:greenradio": 140,
-    "malayalam:junefm": 1,
     "malayalam:karunasairadio": 1,
     "malayalam:keralafm": 140,
     "malayalam:manjerifm": 1,
@@ -2358,11 +2357,6 @@
     "fails": 76,
     "last_reason": "HTTP 404 error page",
     "since": "2026-11-20"
-  },
-  "https://onair.junefm.in/live": {
-    "fails": 1,
-    "last_reason": "HTTP 404 error page",
-    "since": "2026-12-29"
   },
   "https://onair.pulsefm.cloud/listen/pulsefm/pulsefm": {
     "fails": 39,
