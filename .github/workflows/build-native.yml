@@ -50,6 +50,7 @@ jobs:
             echo
             echo "What's new:"
             echo "- A message from Radio Velvet no longer comes back once you tap one of its buttons"
+            echo "- Station logos fill their tiles: no more wide white border around them"
             echo "- Smoother scrolling through long station lists"
             echo "- Stations that stopped working weeks ago no longer clutter the lists"
             echo "- Notes from Radio Velvet can now show pictures and posters you can share"

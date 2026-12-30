@@ -989,4 +989,35 @@ class LogicTest {
         assertEquals(null, u("https://media.ranjithkb.com.evil.example/x.png"))
         assertEquals(null, NotePicture.url(org.json.JSONObject()))
     }
+
+    // his report 30 Dec 2026: logos sat small inside a white square; the margin is cut off when a logo loads
+    private fun pic(w: Int, h: Int, bg: Int, l: Int, t: Int, r: Int, b: Int, fg: Int, ring: Boolean = false): IntArray {
+        val px = IntArray(w * h) { bg }
+        for (y in t until b) for (x in l until r) {
+            val edgeOfBox = x == l || x == r - 1 || y == t || y == b - 1
+            px[y * w + x] = if (ring || edgeOfBox) fg else if ((x + y) % 2 == 0) fg else bg
+        }
+        return px
+    }
+    @Test fun logoMarginIsCut() {
+        val W = android.graphics.Color.WHITE; val O = 0xFFE08020.toInt()
+        // a photo-like square in the middle of a white picture: cut to the square, and it fills the tile
+        val px = pic(100, 100, W, 20, 20, 80, 80, O, ring = true)
+        assertArrayEquals(intArrayOf(20, 20, 80, 80), logoBox(px, 100, 100, W))
+        assertTrue(bleedShare(px, 100, intArrayOf(20, 20, 80, 80), W) > 0.9f)
+        val bmp = android.graphics.Bitmap.createBitmap(px, 100, 100, android.graphics.Bitmap.Config.ARGB_8888)
+        val (cut, full) = trimLogo(bmp, W)
+        assertEquals(60, cut.width); assertEquals(60, cut.height); assertTrue(full)
+        // lettering on white (only a thin outline of it touches the box's edge): cut, but it keeps a little room
+        val txt = IntArray(100 * 40) { W }.also { a -> for (x in 10 until 90 step 3) for (y in 12 until 28) a[y * 100 + x] = O }
+        val b2 = android.graphics.Bitmap.createBitmap(txt, 100, 40, android.graphics.Bitmap.Config.ARGB_8888)
+        val (cut2, full2) = trimLogo(b2, W)
+        assertTrue(cut2.width < 100 && cut2.height < 40); assertFalse(full2)
+        // nothing around it, or all one colour: left as it is
+        assertNull(logoBox(IntArray(100) { O }, 10, 10, W))
+        assertNull(logoBox(IntArray(100) { W }, 10, 10, W))
+        // a near-white margin (JPEG noise) still counts as margin
+        val noisy = pic(50, 50, 0xFFFAFBF8.toInt(), 10, 10, 40, 40, O, ring = true)
+        assertArrayEquals(intArrayOf(10, 10, 40, 40), logoBox(noisy, 50, 50, W))
+    }
 }

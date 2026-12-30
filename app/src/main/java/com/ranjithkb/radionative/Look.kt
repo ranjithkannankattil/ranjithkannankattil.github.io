@@ -273,6 +273,9 @@ object RowLogos {
     /** Each logo's edge colour, so a logo that doesn't cover its whole picture still fills the tile edge to edge. */
     private val edge = android.util.LruCache<String, Int>(400)
     fun edgeColour(key: String): Int? = edge.get(key)
+    /** Logos that are a full picture (a photo, a coloured square): they cover the whole tile, no room around them. */
+    private val bleeds = android.util.LruCache<String, Boolean>(400)
+    fun bleeds(key: String): Boolean = bleeds.get(key) == true
     private val none = java.util.Collections.synchronizedSet(HashSet<String>())
     fun cached(key: String) = mem.get(key)
     internal fun put(key: String, b: androidx.compose.ui.graphics.ImageBitmap) { mem.put(key, b) }   // tests
@@ -289,9 +292,12 @@ object RowLogos {
                     java.net.URL(url).openStream().use { inp -> tmp.outputStream().use { inp.copyTo(it) } }; tmp.renameTo(f) }
                 android.graphics.BitmapFactory.decodeFile(f.path, android.graphics.BitmapFactory.Options().apply { inSampleSize = 2 })
             } catch (e: Exception) { null }
-            bmp?.let { b -> edge.put(key, edgeOf(b)) }
+            // the logo files carry a white margin of their own (the logo script centres each one on a white square, small ones
+            // smaller still): cut it off here, so the logo itself fills the tile (his report 30 Dec 2026: "a lot of white space")
+            val shown = bmp?.let { b -> val e = edgeOf(b); edge.put(key, e)
+                val (t, full) = trimLogo(b, e); bleeds.put(key, full); t }
             // made ready for the screen here, off the main thread, so a row coming into view doesn't wait for it
-            bmp?.asImageBitmap()?.also { it.prepareToDraw(); mem.put(key, it) } ?: run { none += key; null }
+            shown?.asImageBitmap()?.also { it.prepareToDraw(); mem.put(key, it) } ?: run { none += key; null }
         }
 
     /** Fetch the logos of the rows just below the screen while you scroll, so they are there when they arrive. */
@@ -305,6 +311,55 @@ internal fun edgeOf(b: android.graphics.Bitmap): Int {
     val px = listOf(b.getPixel(m, m), b.getPixel(b.width - 1 - m, m), b.getPixel(m, b.height - 1 - m), b.getPixel(b.width - 1 - m, b.height - 1 - m))
         .map { if (android.graphics.Color.alpha(it) < 128) android.graphics.Color.WHITE else (it or 0xFF000000.toInt()) }
     return px.groupingBy { it }.eachCount().maxByOrNull { it.value }!!.key
+}
+
+/** True when two colours are within [tol] of each other on every channel. Pure. */
+internal fun near(a: Int, b: Int, tol: Int): Boolean =
+    Math.abs(android.graphics.Color.red(a) - android.graphics.Color.red(b)) <= tol &&
+    Math.abs(android.graphics.Color.green(a) - android.graphics.Color.green(b)) <= tol &&
+    Math.abs(android.graphics.Color.blue(a) - android.graphics.Color.blue(b)) <= tol
+
+/**
+ * Where the logo really is inside its picture: left, top, right, bottom (exclusive), leaving out the rows and columns
+ * that are only the surrounding colour [edge] (transparent counts as white). Null when there is nothing to cut. Pure.
+ */
+internal fun logoBox(px: IntArray, w: Int, h: Int, edge: Int, tol: Int = 30): IntArray? {
+    fun bg(c: Int) = if (android.graphics.Color.alpha(c) < 128) near(android.graphics.Color.WHITE, edge, tol) else near(c or 0xFF000000.toInt(), edge, tol)
+    fun rowBg(y: Int) = (0 until w).all { bg(px[y * w + it]) }
+    fun colBg(x: Int, t: Int, b: Int) = (t until b).all { bg(px[it * w + x]) }
+    var t = 0; while (t < h && rowBg(t)) t++
+    if (t == h) return null                                   // all one colour
+    var b = h; while (b > t && rowBg(b - 1)) b--
+    var l = 0; while (l < w && colBg(l, t, b)) l++
+    var r = w; while (r > l && colBg(r - 1, t, b)) r--
+    if (l == 0 && t == 0 && r == w && b == h) return null    // nothing around it
+    if ((r - l) * 5 < w || (b - t) * 5 < h) return null       // a speck: keep the picture as it is
+    return intArrayOf(l, t, r, b)
+}
+
+/** Share of a box's outline that is not the surrounding colour: high for a photo or a coloured square. Pure. */
+internal fun bleedShare(px: IntArray, w: Int, box: IntArray, edge: Int, tol: Int = 30): Float {
+    val (l, t, r, b) = box.toList(); var n = 0; var off = 0
+    fun look(x: Int, y: Int) { n++; val c = px[y * w + x]; if (android.graphics.Color.alpha(c) >= 128 && !near(c or 0xFF000000.toInt(), edge, tol)) off++ }
+    for (x in l until r) { look(x, t); look(x, b - 1) }
+    for (y in t until b) { look(l, y); look(r - 1, y) }
+    return if (n == 0) 0f else off.toFloat() / n
+}
+
+/**
+ * The logo without the margin around it, and whether it is a full picture that should cover the tile. A full picture
+ * keeps its own shape (cropped to the tile only when nearly square); a logo drawn on a plain colour gets a little room
+ * back in the tile, so its lettering doesn't touch the rounded corners.
+ */
+internal fun trimLogo(b: android.graphics.Bitmap, edge: Int): Pair<android.graphics.Bitmap, Boolean> {
+    val w = b.width; val h = b.height
+    val px = IntArray(w * h); b.getPixels(px, 0, w, 0, 0, w, h)
+    val box = logoBox(px, w, h, edge) ?: intArrayOf(0, 0, w, h)
+    val full = bleedShare(px, w, box, edge) > 0.6f
+    val bw = box[2] - box[0]; val bh = box[3] - box[1]
+    val square = bw.toFloat() / bh in 0.8f..1.25f
+    val out = if (bw == w && bh == h) b else android.graphics.Bitmap.createBitmap(b, box[0], box[1], bw, bh)
+    return out to (full && square)
 }
 
 /**
@@ -351,9 +406,13 @@ fun StationLogo(key: String, size: Int, name: String = "", gap: Boolean = true, 
     Box(Modifier.then(if (gap) Modifier.padding(end = 12.dp) else Modifier).size(size.dp).clip(RoundedCornerShape(corner.dp))
         .background(logoBg ?: AccentSoft), contentAlignment = Alignment.Center) {
         when (val v = state) {
-            is androidx.compose.ui.graphics.ImageBitmap ->
-                androidx.compose.foundation.Image(v, null, Modifier.fillMaxSize(), contentScale = androidx.compose.ui.layout.ContentScale.Fit,
-                    colorFilter = matrix?.let { androidx.compose.ui.graphics.ColorFilter.colorMatrix(it) })
+            is androidx.compose.ui.graphics.ImageBitmap -> {
+                // a full picture covers the tile; a logo on a plain colour fills it with a little room (8 %) round it
+                val full = RowLogos.bleeds(key)
+                androidx.compose.foundation.Image(v, null,
+                    if (full) Modifier.fillMaxSize() else Modifier.fillMaxSize().padding((size * 0.08f).dp),
+                    contentScale = if (full) androidx.compose.ui.layout.ContentScale.Crop else androidx.compose.ui.layout.ContentScale.Fit,
+                    colorFilter = matrix?.let { androidx.compose.ui.graphics.ColorFilter.colorMatrix(it) }) }
             "none" -> if (name.isNotBlank()) Text(CarArt.letters(name), fontSize = (size * 0.36f).sp, color = AccentText,
                 fontWeight = FontWeight.Medium, letterSpacing = 0.5.sp, maxLines = 1)
             else -> {}
