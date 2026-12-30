@@ -1910,6 +1910,18 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "dream-catcher-radio",
+    "name": "Dream Catcher Radio",
+    "category": "eclectic",
+    "streams": [
+      "https://streamer.radio.co/s754077bf4/listen"
+    ],
+    "added": "2026-12-30",
+    "br": [
+      128
+    ]
   }
 ];
 window.STATIONS_CHECKED = "2026-12-29T21:36Z";
