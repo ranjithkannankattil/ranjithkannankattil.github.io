@@ -348,7 +348,7 @@ internal fun bleedShare(px: IntArray, w: Int, box: IntArray, edge: Int, tol: Int
 
 /**
  * The logo without the margin around it, and whether it is a full picture that should cover the tile. A full picture
- * keeps its own shape (cropped to the tile only when nearly square); a logo drawn on a plain colour gets a little room
+ * covers the tile (cropped to it) unless it is wider or taller than 3:2; a logo drawn on a plain colour gets a little room
  * back in the tile, so its lettering doesn't touch the rounded corners.
  */
 internal fun trimLogo(b: android.graphics.Bitmap, edge: Int): Pair<android.graphics.Bitmap, Boolean> {
@@ -357,7 +357,8 @@ internal fun trimLogo(b: android.graphics.Bitmap, edge: Int): Pair<android.graph
     val box = logoBox(px, w, h, edge) ?: intArrayOf(0, 0, w, h)
     val full = bleedShare(px, w, box, edge) > 0.6f
     val bw = box[2] - box[0]; val bh = box[3] - box[1]
-    val square = bw.toFloat() / bh in 0.8f..1.25f
+    // photos up to 3:2 either way fill the tile (a portrait like KS Chitra's loses a little top and bottom)
+    val square = bw.toFloat() / bh in 0.66f..1.5f
     val out = if (bw == w && bh == h) b else android.graphics.Bitmap.createBitmap(b, box[0], box[1], bw, bh)
     return out to (full && square)
 }
