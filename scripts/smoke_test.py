@@ -149,4 +149,12 @@ sh("adb shell cmd media_session dispatch play")
 wait("media button plays again", lambda: state() == 3, 45)
 
 crash_check()
+
+# a picture of Home with its big logo tiles, for checking the logos by eye (his ask, 30 Dec 2026); never fails the test
+try:
+    tab = [b for t, d, b in nodes() if t.lower() == "home" or d.lower() == "home"]
+    if tab:
+        tap(tab[-1]); time.sleep(10); screen("home")
+except Exception as e:
+    print("home picture skipped:", e)
 print("SMOKE TEST PASSED on the shrunk app")
