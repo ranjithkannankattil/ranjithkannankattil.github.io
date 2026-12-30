@@ -1616,6 +1616,18 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "aanandam",
+    "name": "Aanandam",
+    "category": "online",
+    "streams": [
+      "https://stream.zeno.fm/s4zd4pntywzuv"
+    ],
+    "added": "2026-12-30",
+    "br": [
+      128
+    ]
   }
 ];
 window.STATIONS_CHECKED = "2026-12-30T03:39Z";
