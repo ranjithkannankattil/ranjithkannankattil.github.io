@@ -47,7 +47,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -84,7 +84,7 @@ window.STATIONS = [
       "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3"
     ],
     "br": [
-      96,
+      95,
       128,
       128
     ]
@@ -220,7 +220,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      96
+      95
     ]
   },
   {
@@ -276,7 +276,7 @@ window.STATIONS = [
       "https://icecast-qmusicbe-cdp.triple-it.nl/willy.mp3"
     ],
     "br": [
-      96,
+      95,
       128
     ]
   },
@@ -713,7 +713,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -877,8 +877,9 @@ window.STATIONS = [
       "https://stream-285.surfernetwork.com/thdtw5xd9eiuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0aGR0dzV4ZDllaXV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI0OUMxUU9PMFIyeTl5SThnTno0VTB3IiwiaWF0IjoxNzg1OTU0NjI0LCJleHAiOjE3ODU5NTQ2ODR9.TEC2qyYYTCv3OjNepwCqgyWWPAoxPRanj5XLmznekcA"
     ],
     "added": "2026-10-27",
-    "offline": true,
-    "hidden": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "vrt-radio-1-classics",
@@ -1466,7 +1467,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1574,7 +1575,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1796,4 +1797,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

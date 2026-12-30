@@ -134,9 +134,7 @@ window.STATIONS = [
     "streams": [
       "https://astreaming.edi.ro:8443/VirginRadio_aac"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "balcan-radio-manele-braila",
@@ -155,9 +153,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://stream.djradio.ro/radio/8000/stream.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -896,7 +891,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radioplai.md/live"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-ai-nostri",
@@ -1742,4 +1740,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

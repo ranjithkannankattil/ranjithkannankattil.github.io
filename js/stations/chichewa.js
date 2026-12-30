@@ -281,7 +281,9 @@ window.STATIONS = [
     "streams": [
       "https://s7.myradiostream.com:60218/;;"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "moyo-fm",
@@ -550,4 +552,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

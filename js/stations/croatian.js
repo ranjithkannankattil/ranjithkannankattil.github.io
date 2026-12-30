@@ -279,7 +279,9 @@ window.STATIONS = [
     "streams": [
       "https://s8.ssl-stream.com/prolaznik"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "podravski-radio",
@@ -1217,9 +1219,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1229,9 +1229,7 @@ window.STATIONS = [
       "https://c2.hostingcentar.com/streams/radiodj/"
     ],
     "added": "2026-12-04",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "onyx",
@@ -1546,4 +1544,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

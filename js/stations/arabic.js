@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5"
     ],
     "br": [
-      80
+      112
     ]
   },
   {
@@ -774,7 +774,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -799,7 +799,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      129
+      128
     ]
   },
   {
@@ -1766,4 +1766,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

@@ -18,10 +18,12 @@ window.STATIONS = [
     "name": "Jesus Is Lord Radio",
     "category": "devotional",
     "streams": [
+      "https://stream-285.surfernetwork.com/thdtw5xd9eiuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0aGR0dzV4ZDllaXV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI0OUMxUU9PMFIyeTl5SThnTno0VTB3IiwiaWF0IjoxNzg1OTU0NjI0LCJleHAiOjE3ODU5NTQ2ODR9.TEC2qyYYTCv3OjNepwCqgyWWPAoxPRanj5XLmznekcA",
       "https://s3.radio.co/s97f38db97/listen"
     ],
     "br": [
-      48
+      64,
+      0
     ]
   },
   {
@@ -1067,7 +1069,8 @@ window.STATIONS = [
       "https://stream.zeno.fm/3aorzyvpaymuv"
     ],
     "added": "2026-12-10",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "vos-fm-radio",
@@ -1785,4 +1788,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

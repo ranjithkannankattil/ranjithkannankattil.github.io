@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -445,6 +445,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streamer.radio.co/s6a9beb92e/listen"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -720,7 +723,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -732,7 +735,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -768,7 +771,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -824,7 +827,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -896,7 +899,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -968,7 +971,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -1016,7 +1019,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1064,7 +1067,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1097,7 +1100,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1204,7 +1207,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1216,7 +1219,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1228,7 +1231,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1276,7 +1279,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1347,8 +1350,8 @@ window.STATIONS = [
     ],
     "added": "2026-12-27",
     "br": [
-      256
+      192
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

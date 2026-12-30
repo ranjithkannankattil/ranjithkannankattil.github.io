@@ -165,7 +165,7 @@ window.STATIONS = [
       "https://www.dn-radio.co.za/listen/world_gospel_radio/radio.mp3"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -342,10 +342,7 @@ window.STATIONS = [
     "streams": [
       "https://edge.iono.fm/xice/155_medium.aac"
     ],
-    "added": "2026-12-02",
-    "br": [
-      56
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "hope-fm",
@@ -561,7 +558,9 @@ window.STATIONS = [
       "https://cast3.my-control-panel.com/proxy/overvaalstereo/stream"
     ],
     "added": "2026-12-21",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "moxx-radio",
@@ -576,4 +575,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

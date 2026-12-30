@@ -721,7 +721,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      192
+      320
     ]
   },
   {
@@ -1016,7 +1016,10 @@ window.STATIONS = [
     "streams": [
       "https://streaming.g-news.pl:8040/rzeszow"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "polskie-radio-dwojka-2",
@@ -1760,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

@@ -185,7 +185,9 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022692/64k.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "cnr-17",
@@ -328,4 +330,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

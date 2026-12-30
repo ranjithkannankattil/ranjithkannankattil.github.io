@@ -53,7 +53,10 @@ window.STATIONS = [
     "streams": [
       "https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8"
     ],
-    "offline": true
+    "offline": true,
+    "br": [
+      138
+    ]
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -821,6 +824,15 @@ window.STATIONS = [
     "br": [
       138
     ]
+  },
+  {
+    "id": "radio-gramofoni",
+    "name": "Radio Gramofoni",
+    "category": "music",
+    "streams": [
+      "https://solid9.streamupsolutions.com/proxy/kookmuod?mp=/stream"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

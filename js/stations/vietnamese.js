@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      204
+      73
     ]
   },
   {
@@ -182,10 +182,7 @@ window.STATIONS = [
     "streams": [
       "https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/stream.mp3"
     ],
-    "added": "2026-12-02",
-    "br": [
-      192
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "vovgt-tp-ho-chi-minh",
@@ -277,7 +274,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      693
+      681
     ]
   },
   {
@@ -291,6 +288,15 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "son-la-radio",
+    "name": "Son La Radio",
+    "category": "news",
+    "streams": [
+      "https://cdn.sonlatv.vn/live/285bfb76d0d7a3c4615b853fe7a698e150c/chunklist.m3u8"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

@@ -276,7 +276,10 @@ window.STATIONS = [
     "streams": [
       "https://streamer.radio.co/sa75a4bb19/listen"
     ],
-    "added": "2026-11-10"
+    "added": "2026-11-10",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-meher",
@@ -414,7 +417,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8020/hiphop.mp3"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-phungi-pop",
@@ -423,7 +429,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8060/pop.mp3"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-phungi-metal",
@@ -432,7 +441,19 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8040/metal.mp3"
     ],
+    "added": "2026-12-30",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "radio-phungi-rock",
+    "name": "Radio Phungi - Rock",
+    "category": "music",
+    "streams": [
+      "https://radio.phungi.ir:8050/rock.mp3"
+    ],
     "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

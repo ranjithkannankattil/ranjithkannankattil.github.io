@@ -72,6 +72,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://radio.fmmaria.com:8020/radio.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -260,6 +263,15 @@ window.STATIONS = [
     "br": [
       160
     ]
+  },
+  {
+    "id": "radio-biafra",
+    "name": "Radio Biafra",
+    "category": "news",
+    "streams": [
+      "https://stream.zeno.fm/cnet8vdudceuv"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

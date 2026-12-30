@@ -305,7 +305,7 @@ window.STATIONS = [
     ],
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -399,10 +399,7 @@ window.STATIONS = [
     "streams": [
       "https://s4.myradiostream.com:7344/listen.mp3?"
     ],
-    "where": "Australia",
-    "br": [
-      192
-    ]
+    "where": "Australia"
   },
   {
     "id": "heart",
@@ -449,7 +446,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      192
+    ]
   },
   {
     "id": "bbc-radio-2",
@@ -776,9 +776,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "where": "US",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "101-1-wjrr-orlando-s-rock-station",
@@ -1934,4 +1932,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

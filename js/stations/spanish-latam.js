@@ -473,11 +473,13 @@ window.STATIONS = [
     "name": "JESUS IS LORD Radio",
     "category": "devotional",
     "streams": [
+      "https://stream-285.surfernetwork.com/thdtw5xd9eiuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0aGR0dzV4ZDllaXV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI0OUMxUU9PMFIyeTl5SThnTno0VTB3IiwiaWF0IjoxNzg1OTU0NjI0LCJleHAiOjE3ODU5NTQ2ODR9.TEC2qyYYTCv3OjNepwCqgyWWPAoxPRanj5XLmznekcA",
       "https://s3.radio.co/s97f38db97/listen"
     ],
     "added": "2026-10-22",
     "br": [
-      48
+      64,
+      0
     ]
   },
   {
@@ -709,7 +711,10 @@ window.STATIONS = [
     "streams": [
       "https://stream10.xdevel.com/audio17s976748-2218/stream/icecast.audio"
     ],
-    "added": "2026-10-25"
+    "added": "2026-10-25",
+    "br": [
+      320
+    ]
   },
   {
     "id": "colombia-salsa-dura",
@@ -1797,4 +1802,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

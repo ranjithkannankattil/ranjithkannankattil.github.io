@@ -153,7 +153,7 @@ window.STATIONS = [
       "https://zpilipov-geckohost.radioca.st/stream"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -299,7 +299,8 @@ window.STATIONS = [
     ],
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-rtrs",
@@ -556,9 +557,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -702,7 +701,8 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "pro-fm",
@@ -715,6 +715,24 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "best-fm-slovenija",
+    "name": "Best FM Slovenija",
+    "category": "music",
+    "streams": [
+      "https://live.radio.si/BestFM"
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "id": "radio-jablanica",
+    "name": "Radio Jablanica",
+    "category": "news",
+    "streams": [
+      "https://stream.leftor.com/proxy/rtvjablanica/stream/;stream.mp3"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

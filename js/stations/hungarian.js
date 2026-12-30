@@ -1375,7 +1375,9 @@ window.STATIONS = [
       "https://a5.asurahosting.com:6680/radio.mp3"
     ],
     "added": "2026-11-06",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-brand",
@@ -1747,4 +1749,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

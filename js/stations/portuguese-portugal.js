@@ -61,8 +61,8 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      128,
-      128
+      127,
+      127
     ]
   },
   {
@@ -132,7 +132,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      173
+      167
     ]
   },
   {
@@ -165,7 +165,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -277,12 +277,12 @@ window.STATIONS = [
     "name": "Antena 3",
     "category": "music",
     "streams": [
-      "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8",
-      "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
+      "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8",
+      "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      175,
-      175
+      168,
+      168
     ]
   },
   {
@@ -316,8 +316,7 @@ window.STATIONS = [
     ],
     "br": [
       174
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "cidade-fm-2",
@@ -327,7 +326,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -394,7 +393,9 @@ window.STATIONS = [
     "streams": [
       "https://radios2.justweb.pt/8054/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rcp-radio-clube-da-pampilhosa",
@@ -437,7 +438,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -460,7 +461,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -472,7 +473,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      187
+      169
     ],
     "offline": true
   },
@@ -484,9 +485,8 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8"
     ],
     "added": "2026-10-22",
-    "offline": true,
     "br": [
-      168
+      167
     ]
   },
   {
@@ -567,7 +567,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      167
+      165
     ]
   },
   {
@@ -639,7 +639,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -748,7 +748,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128,
+      127,
       127
     ]
   },
@@ -784,7 +784,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -997,7 +997,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      80
+      128
     ]
   },
   {
@@ -1070,7 +1070,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128,
+      127,
       128
     ]
   },
@@ -1348,7 +1348,9 @@ window.STATIONS = [
       "https://radios2.justweb.pt/8074/stream"
     ],
     "added": "2026-11-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-meio-do-mato",
@@ -1454,7 +1456,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      167
+      173
     ]
   },
   {
@@ -1486,7 +1488,9 @@ window.STATIONS = [
       "https://radios2.justweb.pt/8052/stream"
     ],
     "added": "2026-11-05",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "rtp-mundo",
@@ -1599,7 +1603,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      178
+      166
     ]
   },
   {
@@ -1771,4 +1775,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

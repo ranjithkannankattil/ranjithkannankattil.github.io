@@ -419,6 +419,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streamer.radio.co/s34d2c17d8/listen"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -729,7 +732,9 @@ window.STATIONS = [
       "https://stream.iradio.pro/proxy/radioforca?mp=/stream"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "jat-radio",
@@ -1393,9 +1398,7 @@ window.STATIONS = [
       "https://radio.dukahosting.com/8020/stream"
     ],
     "added": "2026-11-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-sremac-102-7",
@@ -1719,4 +1722,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

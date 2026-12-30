@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1119
+      1239
     ]
   },
   {
@@ -521,9 +521,7 @@ window.STATIONS = [
       "https://radio.gjfm.my.id/listen/gjfm/siaran"
     ],
     "added": "2026-10-23",
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "j-club-powerplay-hiphop-asia-dream-radio",
@@ -874,10 +872,7 @@ window.STATIONS = [
     "streams": [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
-    "added": "2026-10-29",
-    "br": [
-      320
-    ]
+    "added": "2026-10-29"
   },
   {
     "id": "radio-gambaru",
@@ -1522,7 +1517,10 @@ window.STATIONS = [
     "streams": [
       "https://a4.asurahosting.com:6720/radio.mp3"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      128
+    ]
   },
   {
     "id": "go-ozu-radio",
@@ -1531,7 +1529,19 @@ window.STATIONS = [
     "streams": [
       "https://a11.asurahosting.com:9280/radio.mp3"
     ],
+    "added": "2026-12-30",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "city-pop-radio-colombia",
+    "name": "City Pop Radio Colombia",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/wydiisoi7pftv"
+    ],
     "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

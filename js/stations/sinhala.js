@@ -82,8 +82,7 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://5a1178b42cc03.streamlock.net/laksara/laksara/chunklist_w1617919055.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "freefm-lk",
@@ -169,7 +168,9 @@ window.STATIONS = [
     "streams": [
       "https://cp11.serverse.com/proxy/classic/stream"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "plenty-valley-fm-mill-park-melbourne-88-",
@@ -386,4 +387,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

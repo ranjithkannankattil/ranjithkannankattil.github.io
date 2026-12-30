@@ -75,7 +75,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/worldretro.php"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "sky-folk",
@@ -147,7 +149,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/mknarodna.php"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "star-radio-live-skopje-macedonia",
@@ -156,7 +160,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/starlive.php"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "star-radio-boemi-skopje-macedonia",
@@ -198,7 +204,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/narodna.php"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "star-radio-plus-skopje-macedonia",
@@ -207,7 +215,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/starplus.php"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "plenty-valley-fm-mill-park-melbourne-88-",
@@ -263,7 +273,10 @@ window.STATIONS = [
     "streams": [
       "https://live.playfm.mk:8046/live"
     ],
-    "added": "2026-11-12"
+    "added": "2026-11-12",
+    "br": [
+      128
+    ]
   },
   {
     "id": "90-1-nbc-fm-narwee-90-1-fm",
@@ -416,7 +429,9 @@ window.STATIONS = [
       "https://visual.shoutca.st:8122/stream"
     ],
     "added": "2026-12-23",
-    "offline": true
+    "br": [
+      320
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

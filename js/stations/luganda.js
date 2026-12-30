@@ -9,7 +9,9 @@ window.STATIONS = [
     "streams": [
       "https://dc4.serverse.com/proxy/ccmxrgub/stream"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "107-9-pearl-fm",
@@ -421,7 +423,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/vyxwdk08apxtv"
     ],
     "added": "2026-12-23",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "capital-fm-91-3-kampala",
@@ -467,7 +471,18 @@ window.STATIONS = [
       "https://dc4.serverse.com/proxy/nrgugstream/stream"
     ],
     "added": "2026-12-23",
-    "offline": true
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-sapientia-94-4",
+    "name": "Radio Sapientia 94.4",
+    "category": "devotional",
+    "streams": [
+      "https://www.radiosapientia.com/live"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

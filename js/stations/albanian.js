@@ -885,6 +885,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "albradio",
+    "name": "Albradio",
+    "category": "music",
+    "streams": [
+      "https://ec6.yesstreaming.net:1800/stream"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

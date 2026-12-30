@@ -131,6 +131,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streamer.radio.co:80/s362651905/listen"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -151,7 +154,9 @@ window.STATIONS = [
     "streams": [
       "https://opemsuofm-atunwadigital.streamguys1.com/opemsuofm"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "hello-fm",
@@ -359,7 +364,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/249ba9e1q0quv"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -530,7 +535,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -641,4 +646,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      80
+      128
     ]
   },
   {
@@ -1186,6 +1186,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "teder-fm",
+    "name": "Teder.FM",
+    "category": "music",
+    "streams": [
+      "https://radio.streamgates.net/stream/teder"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

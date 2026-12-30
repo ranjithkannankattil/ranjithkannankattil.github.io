@@ -274,7 +274,7 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -361,7 +361,10 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US"
+    "where": "US",
+    "br": [
+      192
+    ]
   },
   {
     "id": "times-radio",
@@ -470,9 +473,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "where": "US",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "comedy-104-radiostorm",
@@ -774,7 +775,7 @@ window.STATIONS = [
     "added": "2026-10-27",
     "where": "Nigeria",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1872,4 +1873,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

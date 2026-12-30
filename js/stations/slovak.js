@@ -560,7 +560,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      631
+      632
     ]
   },
   {
@@ -727,7 +727,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -739,7 +739,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -921,6 +921,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-tlis",
+    "name": "Radio TLIS",
+    "category": "music",
+    "streams": [
+      "https://stream.tlis.sk/tlis.mp3"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

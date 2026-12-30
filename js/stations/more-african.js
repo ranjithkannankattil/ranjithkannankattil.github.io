@@ -320,7 +320,18 @@ window.STATIONS = [
       "https://stream.zeno.fm/p1zt1ahsks8uv"
     ],
     "added": "2026-12-25",
-    "offline": true
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "mbs-radio-95-4-fm",
+    "name": "MBS Radio 95.4 FM",
+    "category": "news",
+    "streams": [
+      "https://stream.zeno.fm/vrwc8iesy7fuv"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

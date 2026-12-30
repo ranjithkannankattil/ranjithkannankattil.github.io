@@ -300,9 +300,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.vidinlan.com/mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "easy-radio",
@@ -331,7 +329,7 @@ window.STATIONS = [
       "https://sc.mpbnl.nl/radionostalgia.mp3"
     ],
     "br": [
-      384
+      320
     ]
   },
   {
@@ -693,7 +691,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      70
+      71
     ]
   },
   {
@@ -924,7 +922,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-30",
     "br": [
-      384
+      320
     ]
   },
   {
@@ -1399,7 +1397,9 @@ window.STATIONS = [
       "https://nova-radio.neterra.tv/magicfm"
     ],
     "added": "2026-12-18",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "e-volutionmedia",
@@ -1421,7 +1421,9 @@ window.STATIONS = [
       "https://nova-radio.neterra.tv/thevoice"
     ],
     "added": "2026-12-18",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-focus",
@@ -1472,4 +1474,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

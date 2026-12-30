@@ -183,7 +183,7 @@ window.STATIONS = [
       "https://sverigesradio.se/topsy/direkt/213-lo-mp3.m3u"
     ],
     "br": [
-      188,
+      86,
       0
     ]
   },
@@ -235,7 +235,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      328,
+      304,
       128
     ]
   },
@@ -247,7 +247,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      112
+      172
     ]
   },
   {
@@ -512,7 +512,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      102
+      114
     ]
   },
   {
@@ -676,7 +676,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      248
+      312
     ]
   },
   {
@@ -1213,9 +1213,7 @@ window.STATIONS = [
       "https://lff.radiotaajuus.fi:9042/lff"
     ],
     "added": "2026-12-20",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "world-music-radio-wmr",
@@ -1308,7 +1306,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -1346,6 +1344,15 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "sveriges-radion-p4-norbotten",
+    "name": "Sveriges Radion P4 Norbotten",
+    "category": "music",
+    "streams": [
+      "https://sverigesradio.se/topsy/direkt/srapi/209.mp3"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

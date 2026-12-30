@@ -290,7 +290,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      81
+      76
     ]
   },
   {
@@ -735,9 +735,7 @@ window.STATIONS = [
       "https://gvamaudio.tail160f79.ts.net/stream"
     ],
     "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "99-5-dzyw-koolfm",
@@ -784,7 +782,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-12",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -841,10 +839,14 @@ window.STATIONS = [
     "name": "OFW Live",
     "category": "news",
     "streams": [
-      "https://3-144-96-209.sslip.io/ofw.mp3",
-      "https://live.tambayan.app/ofw.mp3"
+      "https://live.tambayan.app/ofw.mp3",
+      "https://3-144-96-209.sslip.io/ofw.mp3"
     ],
-    "added": "2026-11-29"
+    "added": "2026-11-29",
+    "br": [
+      128,
+      0
+    ]
   },
   {
     "id": "paskong-pinoy-radio",
@@ -1117,7 +1119,9 @@ window.STATIONS = [
       "https://live.tambayan.app/himbing.mp3"
     ],
     "added": "2026-12-10",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radyo-asenso",
@@ -1180,4 +1184,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

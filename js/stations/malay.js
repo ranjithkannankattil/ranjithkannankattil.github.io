@@ -419,6 +419,24 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "negeri-fm",
+    "name": "Negeri FM",
+    "category": "music",
+    "streams": [
+      "https://22243.live.streamtheworld.com/NEGERI_FMAAC.aac"
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "id": "sarawak-fm",
+    "name": "Sarawak FM",
+    "category": "news",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SARAWAK_FMAAC.aac"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

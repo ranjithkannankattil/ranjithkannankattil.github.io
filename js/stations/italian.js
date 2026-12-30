@@ -9,7 +9,9 @@ window.STATIONS = [
     "streams": [
       "https://icestreaming.rai.it/1.mp3"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "rai-radio-2",
@@ -21,7 +23,7 @@ window.STATIONS = [
     ],
     "br": [
       256,
-      0
+      256
     ]
   },
   {
@@ -34,7 +36,7 @@ window.STATIONS = [
     ],
     "br": [
       320,
-      0
+      320
     ]
   },
   {
@@ -174,9 +176,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://onair.armisa.it/listen/armisa/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -521,7 +520,9 @@ window.STATIONS = [
       "https://vetrina.multi-radio.com/romanticaradio"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "one-dance",
@@ -633,7 +634,9 @@ window.STATIONS = [
       "https://icestreaming.rai.it/13.mp3"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-swiss-pop",
@@ -751,7 +754,9 @@ window.STATIONS = [
       "https://icestreaming.rai.it/5.mp3"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-marte",
@@ -970,7 +975,10 @@ window.STATIONS = [
     "streams": [
       "https://futura.fm/stream.ogg"
     ],
-    "added": "2026-10-31"
+    "added": "2026-10-31",
+    "br": [
+      160
+    ]
   },
   {
     "id": "virgin-radio-rock-90",
@@ -1078,7 +1086,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1174,7 +1182,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1224,7 +1232,7 @@ window.STATIONS = [
     "added": "2026-11-03",
     "br": [
       256,
-      0
+      256
     ]
   },
   {
@@ -1495,7 +1503,9 @@ window.STATIONS = [
       "https://icestreaming.rai.it/11.mp3"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-60-70-80",
@@ -1761,4 +1771,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

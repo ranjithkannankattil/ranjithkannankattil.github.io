@@ -166,10 +166,7 @@ window.STATIONS = [
     "streams": [
       "https://edge.iono.fm/xice/155_medium.aac"
     ],
-    "added": "2026-12-03",
-    "br": [
-      56
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "hope-fm",
@@ -373,6 +370,15 @@ window.STATIONS = [
       "https://edge.iono.fm/xice/74_medium.aac"
     ],
     "added": "2026-12-27"
+  },
+  {
+    "id": "tru-fm",
+    "name": "Tru FM",
+    "category": "news",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/TRUFMAAC.aac"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

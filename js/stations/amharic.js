@@ -87,9 +87,7 @@ window.STATIONS = [
     "streams": [
       "https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8"
     ],
-    "br": [
-      600
-    ]
+    "offline": true
   },
   {
     "id": "jano-fm",
@@ -347,4 +345,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

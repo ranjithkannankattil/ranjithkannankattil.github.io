@@ -274,7 +274,9 @@ window.STATIONS = [
     "streams": [
       "https://directe.eixamplebarcelonaradio.com:8443/radioOnline"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "comboi-la-radio-de-la-terreta",
@@ -518,9 +520,7 @@ window.STATIONS = [
       "https://enacast.com/radioribarroja/streams/SD"
     ],
     "added": "2026-10-22",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-vilablareix",
@@ -851,7 +851,9 @@ window.STATIONS = [
       "https://enacast.com/radioponts/streams/HD"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "tarragona-radio",
@@ -944,8 +946,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.thebest.fm:8443/locafm-mal-web"
     ],
-    "added": "2026-12-02",
-    "offline": true
+    "added": "2026-12-02"
   },
   {
     "id": "ser-catalunya",
@@ -1188,7 +1189,10 @@ window.STATIONS = [
     "streams": [
       "https://streamer.radio.co/s39e9c768a/listen"
     ],
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-santpedor-90-0fm",
@@ -1755,4 +1759,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

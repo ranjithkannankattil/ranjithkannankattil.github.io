@@ -65,7 +65,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      81
+      76
     ]
   },
   {
@@ -416,7 +416,10 @@ window.STATIONS = [
     "streams": [
       "https://s8.voscast.com/cdn/?k=67baed255b875&m=;stream1740303687963/1"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      32
+    ]
   },
   {
     "id": "translation-of-the-quran-in-punjabi",
@@ -449,7 +452,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8651d3d0c2021750/8651d3d0c2021750.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "fm-rainbow-jalandhar",
@@ -467,7 +471,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8d1636496b33c77e/8d1636496b33c77e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-ludhiana",
@@ -498,6 +503,33 @@ window.STATIONS = [
       "https://radio.wavespb.com/live/5adc4acbbdd1f6cf/5adc4acbbdd1f6cf.m3u8"
     ],
     "added": "2026-12-23"
+  },
+  {
+    "id": "connect-fm-91-5-cjcn-fm",
+    "name": "Connect FM 91.5 (CJCN-FM)",
+    "category": "news",
+    "streams": [
+      "https://n09.rcs.revma.com/ygxn9vgennruv"
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "id": "big-am-820-cham",
+    "name": "Big AM 820 CHAM",
+    "category": "music",
+    "streams": [
+      "https://ice25.securenetsystems.net/CHAM"
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "id": "radio-haanji-1674-am",
+    "name": "Radio Haanji 1674 AM",
+    "category": "news",
+    "streams": [
+      "https://cast1.my-control-panel.com/proxy/haanji_mel/stream"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

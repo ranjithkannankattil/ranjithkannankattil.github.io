@@ -346,7 +346,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/47a45f818dd9203b/47a45f818dd9203b.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-shantiniketan",
@@ -355,7 +356,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/66249dfecaf80241/66249dfecaf80241.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-siliguri",
@@ -364,7 +366,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/165856ba98ca031a/165856ba98ca031a.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-agartala",
@@ -373,7 +376,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8e8696f98500ad60/8e8696f98500ad60.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "fm-ujjayanta-agartala",
@@ -382,7 +386,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/d65912ef9829b8c9/d65912ef9829b8c9.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-belonia",
@@ -391,7 +396,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/00ff79c493fe8353/00ff79c493fe8353.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-kailashahar",
@@ -400,7 +406,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c84f390b94a07703/c84f390b94a07703.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "oye-radio",
@@ -469,8 +476,7 @@ window.STATIONS = [
     "streams": [
       "https://mtv.sunplex.live/Radio-dinraat/tracks-a1/mono.m3u8"
     ],
-    "added": "2026-12-23",
-    "offline": true
+    "added": "2026-12-23"
   },
   {
     "id": "radio-ullash",
@@ -483,6 +489,24 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "lokobetar-99-2",
+    "name": "Lokobetar 99.2",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/q4kfslhiwaktv"
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "id": "radio-sarabela-98-8-fm",
+    "name": "Radio Sarabela 98.8 FM",
+    "category": "music",
+    "streams": [
+      "https://broadcast.energytech.com.bd/stream/1/"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";

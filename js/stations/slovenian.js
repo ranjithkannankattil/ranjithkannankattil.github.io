@@ -554,8 +554,17 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      64
+      128
     ]
+  },
+  {
+    "id": "radio-agora-105-5",
+    "name": "radio AGORA 105.5",
+    "category": "music",
+    "streams": [
+      "https://www.agora.at/livestream"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T07:58Z";
+window.STATIONS_CHECKED = "2026-12-30T21:02Z";
