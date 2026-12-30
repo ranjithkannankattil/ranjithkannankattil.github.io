@@ -445,9 +445,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streamer.radio.co/s6a9beb92e/listen"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -735,7 +732,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -747,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -759,7 +756,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -771,7 +768,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -899,7 +896,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1067,7 +1064,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1100,7 +1097,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1195,7 +1192,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1219,7 +1216,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1231,7 +1228,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1291,7 +1288,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-11",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1350,8 +1347,8 @@ window.STATIONS = [
     ],
     "added": "2026-12-27",
     "br": [
-      192
+      256
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

@@ -875,7 +875,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.saopaulo01.com.br:10913/stream"
     ],
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "br": [
+      128
+    ]
   },
   {
     "id": "lovetimes-romantic-music-hits",
@@ -1221,7 +1224,10 @@ window.STATIONS = [
     "streams": [
       "https://s11.w3bserver.com/listen/urbaniaunderground_a93984/radio.mp3"
     ],
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-lideranca-fm",
@@ -1336,7 +1342,9 @@ window.STATIONS = [
       "https://radio.saopaulo01.com.br/8016/stream"
     ],
     "added": "2026-11-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "massa-fm-sao-paulo",
@@ -1732,4 +1740,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

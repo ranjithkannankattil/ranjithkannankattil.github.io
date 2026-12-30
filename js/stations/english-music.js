@@ -449,10 +449,7 @@ window.STATIONS = [
       "https://icecast.walmradio.com:8443/walm2_opus"
     ],
     "added": "2026-10-22",
-    "where": "US",
-    "br": [
-      192
-    ]
+    "where": "US"
   },
   {
     "id": "bbc-radio-2",
@@ -513,7 +510,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -779,8 +776,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "where": "US",
-    "offline": true,
-    "hidden": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "101-1-wjrr-orlando-s-rock-station",
@@ -1744,7 +1742,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1895,7 +1893,7 @@ window.STATIONS = [
     "added": "2026-11-07",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1936,4 +1934,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

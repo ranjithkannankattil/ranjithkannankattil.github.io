@@ -9,10 +9,6 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/cde7bdd265f54e70/cde7bdd265f54e70.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
-    ],
-    "br": [
-      0,
-      94
     ]
   },
   {
@@ -66,8 +62,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio112/playlist.m3u8"
     ],
-    "added": "2026-10-22",
-    "offline": true
+    "added": "2026-10-22"
   },
   {
     "id": "akashvani-baripada",
@@ -76,8 +71,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/9a5be453a1319cad/9a5be453a1319cad.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-berhampur",
@@ -86,8 +80,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/9ff9e2581893d28d/9ff9e2581893d28d.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-bhawanipatna",
@@ -96,8 +89,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/01249e3a4e4625bf/01249e3a4e4625bf.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-balangir",
@@ -106,8 +98,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/6a8a1c15dc441c4e/6a8a1c15dc441c4e.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-cuttack",
@@ -134,8 +125,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/3191cc8afa1d559b/3191cc8afa1d559b.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-keonjhar",
@@ -144,8 +134,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/e1afe27f9ccb5046/e1afe27f9ccb5046.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-puri-fm",
@@ -154,8 +143,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/82893b35c7d1fa49/82893b35c7d1fa49.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-rourkela",
@@ -164,8 +152,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/6f4b24b6ac501e88/6f4b24b6ac501e88.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-mahanadi-sambalpur",
@@ -174,8 +161,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a6aee9a607d6b17a/a6aee9a607d6b17a.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

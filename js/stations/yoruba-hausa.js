@@ -72,9 +72,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://radio.fmmaria.com:8020/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -265,4 +262,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

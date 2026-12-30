@@ -131,9 +131,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://streamer.radio.co:80/s362651905/listen"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -154,9 +151,7 @@ window.STATIONS = [
     "streams": [
       "https://opemsuofm-atunwadigital.streamguys1.com/opemsuofm"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "hello-fm",
@@ -646,4 +641,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

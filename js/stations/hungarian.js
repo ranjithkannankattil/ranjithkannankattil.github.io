@@ -163,7 +163,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "cool-fm-xbeat",
@@ -1535,7 +1537,10 @@ window.STATIONS = [
     "streams": [
       "https://www.radiogroove.hu/cafe.mp3"
     ],
-    "added": "2026-11-20"
+    "added": "2026-11-20",
+    "br": [
+      192
+    ]
   },
   {
     "id": "groove-city",
@@ -1544,7 +1549,10 @@ window.STATIONS = [
     "streams": [
       "https://www.radiogroove.hu/city.mp3/"
     ],
-    "added": "2026-11-21"
+    "added": "2026-11-21",
+    "br": [
+      192
+    ]
   },
   {
     "id": "club-dance-online",
@@ -1739,4 +1747,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

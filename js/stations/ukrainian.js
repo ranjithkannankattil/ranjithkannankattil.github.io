@@ -119,9 +119,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.mfm.ua/online128"
     ],
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "nrj-ukraine",
@@ -378,7 +376,9 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/djfmdance_main_public_mp3_hq"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "loungefm-chill-out",
@@ -1306,7 +1306,10 @@ window.STATIONS = [
     "streams": [
       "https://listen7.myradio24.com/ulyublene"
     ],
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "br": [
+      320
+    ]
   },
   {
     "id": "4",
@@ -1387,10 +1390,7 @@ window.STATIONS = [
     "streams": [
       "https://online-novodnistrovsk.pp.ua:8443/playHD"
     ],
-    "added": "2026-11-05",
-    "br": [
-      320
-    ]
+    "added": "2026-11-05"
   },
   {
     "id": "station-30",
@@ -1629,7 +1629,10 @@ window.STATIONS = [
     "streams": [
       "https://retro256.streamr.ru/"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      128
+    ]
   },
   {
     "id": "music-radio",
@@ -1662,7 +1665,10 @@ window.STATIONS = [
     "streams": [
       "https://listen10.myradio24.com/atmo"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      192
+    ]
   },
   {
     "id": "station-35",
@@ -1749,4 +1755,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

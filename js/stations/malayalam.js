@@ -55,10 +55,6 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/chunklist.m3u8",
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/playlist.m3u8"
-    ],
-    "br": [
-      0,
-      96
     ]
   },
   {
@@ -184,9 +180,6 @@ window.STATIONS = [
     "category": "air",
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
-    ],
-    "br": [
-      95
     ]
   },
   {
@@ -258,6 +251,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -275,6 +271,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://radio.helloradio.in/radio"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -383,6 +382,9 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -408,7 +410,7 @@ window.STATIONS = [
     ],
     "br": [
       0,
-      128
+      32
     ]
   },
   {
@@ -428,6 +430,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://onair.junefm.in/live"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -503,7 +508,7 @@ window.STATIONS = [
       "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
     ],
     "br": [
-      151,
+      148,
       135
     ]
   },
@@ -513,6 +518,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://fm.ashrayafm90.com/ashrayafm"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -1024,9 +1032,7 @@ window.STATIONS = [
       "https://cast1.my-control-panel.com/proxy/avefm/stream"
     ],
     "added": "2026-11-23",
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "shalomradio",
@@ -1329,10 +1335,7 @@ window.STATIONS = [
     "streams": [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
     ],
-    "added": "2026-10-22",
-    "br": [
-      94
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "aural-oldies",
@@ -1503,7 +1506,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-14",
     "br": [
-      1860
+      1970
     ]
   },
   {
@@ -1630,4 +1633,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T03:39Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

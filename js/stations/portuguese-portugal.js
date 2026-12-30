@@ -38,7 +38,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -61,7 +61,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8080.aac"
     ],
     "br": [
-      127,
+      128,
       128
     ]
   },
@@ -131,7 +131,9 @@ window.STATIONS = [
     "streams": [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
-    "offline": true
+    "br": [
+      173
+    ]
   },
   {
     "id": "m80-radio-ballads",
@@ -163,7 +165,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -256,7 +258,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -279,8 +281,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      179,
-      0
+      175,
+      175
     ]
   },
   {
@@ -313,7 +315,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      169
+      174
     ],
     "offline": true
   },
@@ -392,9 +394,7 @@ window.STATIONS = [
     "streams": [
       "https://radios2.justweb.pt/8054/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rcp-radio-clube-da-pampilhosa",
@@ -437,7 +437,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -460,7 +460,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -472,7 +472,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      170
+      187
     ],
     "offline": true
   },
@@ -484,7 +484,10 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "offline": true,
+    "br": [
+      168
+    ]
   },
   {
     "id": "radio-festival-madeira-98-4-fm",
@@ -563,7 +566,9 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      167
+    ]
   },
   {
     "id": "radio-observador",
@@ -744,7 +749,7 @@ window.STATIONS = [
     "added": "2026-10-26",
     "br": [
       128,
-      128
+      127
     ]
   },
   {
@@ -791,7 +796,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -872,7 +877,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -992,7 +997,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      128
+      80
     ]
   },
   {
@@ -1246,7 +1251,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -1343,9 +1348,7 @@ window.STATIONS = [
       "https://radios2.justweb.pt/8074/stream"
     ],
     "added": "2026-11-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-meio-do-mato",
@@ -1451,7 +1454,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      170
+      167
     ]
   },
   {
@@ -1483,9 +1486,7 @@ window.STATIONS = [
       "https://radios2.justweb.pt/8052/stream"
     ],
     "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rtp-mundo",
@@ -1598,7 +1599,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      177
+      178
     ]
   },
   {
@@ -1770,4 +1771,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

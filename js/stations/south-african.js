@@ -166,7 +166,10 @@ window.STATIONS = [
     "streams": [
       "https://edge.iono.fm/xice/155_medium.aac"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      56
+    ]
   },
   {
     "id": "hope-fm",
@@ -372,4 +375,4 @@ window.STATIONS = [
     "added": "2026-12-27"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

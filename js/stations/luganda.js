@@ -9,9 +9,7 @@ window.STATIONS = [
     "streams": [
       "https://dc4.serverse.com/proxy/ccmxrgub/stream"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "107-9-pearl-fm",
@@ -423,9 +421,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/vyxwdk08apxtv"
     ],
     "added": "2026-12-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "capital-fm-91-3-kampala",
@@ -471,9 +467,7 @@ window.STATIONS = [
       "https://dc4.serverse.com/proxy/nrgugstream/stream"
     ],
     "added": "2026-12-23",
-    "br": [
-      128
-    ]
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

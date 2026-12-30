@@ -238,7 +238,9 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -383,7 +385,7 @@ window.STATIONS = [
     "added": "2026-10-27",
     "br": [
       96,
-      0
+      64
     ]
   },
   {
@@ -1087,7 +1089,9 @@ window.STATIONS = [
       "https://s28.myradiostream.com/29338/listen.mp3"
     ],
     "added": "2026-12-11",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "93-3-kfm",
@@ -1133,7 +1137,9 @@ window.STATIONS = [
       "https://cast1.my-control-panel.com/proxy/sibukafm/sibuka"
     ],
     "added": "2026-12-11",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "mikwekwe-fm",
@@ -1779,4 +1785,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

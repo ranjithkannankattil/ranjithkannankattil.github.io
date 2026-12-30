@@ -131,6 +131,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ic2326.c1261.fastserv.com/rm128"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -273,10 +276,7 @@ window.STATIONS = [
     "streams": [
       "https://streamer.radio.co/sa75a4bb19/listen"
     ],
-    "added": "2026-11-10",
-    "br": [
-      192
-    ]
+    "added": "2026-11-10"
   },
   {
     "id": "radio-meher",
@@ -378,7 +378,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8000/radio.mp3"
     ],
-    "added": "2026-12-29"
+    "added": "2026-12-29",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-phungi-folk",
@@ -387,7 +390,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8070/folk.mp3"
     ],
-    "added": "2026-12-29"
+    "added": "2026-12-29",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-phungi-comedy",
@@ -396,7 +402,37 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8100/comedy.mp3"
     ],
-    "added": "2026-12-29"
+    "added": "2026-12-29",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "radio-phungi-hip-hop",
+    "name": "Radio Phungi - Hip Hop",
+    "category": "music",
+    "streams": [
+      "https://radio.phungi.ir:8020/hiphop.mp3"
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "id": "radio-phungi-pop",
+    "name": "Radio Phungi - Pop",
+    "category": "music",
+    "streams": [
+      "https://radio.phungi.ir:8060/pop.mp3"
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "id": "radio-phungi-metal",
+    "name": "Radio Phungi - Metal",
+    "category": "music",
+    "streams": [
+      "https://radio.phungi.ir:8040/metal.mp3"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

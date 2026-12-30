@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      96
+      80
     ]
   },
   {
@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      148
+      146
     ]
   },
   {
@@ -762,7 +762,10 @@ window.STATIONS = [
     "streams": [
       "https://radiokahollavan.com/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kol-galim",
@@ -905,7 +908,9 @@ window.STATIONS = [
       "https://myradio24.org/orenu"
     ],
     "added": "2026-12-05",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-kol-yizrael",
@@ -1045,7 +1050,10 @@ window.STATIONS = [
     "streams": [
       "https://menta-fm.co.il/radio/"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-kol-hagalil-haelion",
@@ -1180,4 +1188,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

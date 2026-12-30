@@ -294,9 +294,7 @@ window.STATIONS = [
     "streams": [
       "https://radios.albaniadigitalradio.al/albanialoveradio"
     ],
-    "br": [
-      160
-    ]
+    "offline": true
   },
   {
     "id": "radio-lushnja",
@@ -415,7 +413,8 @@ window.STATIONS = [
     "streams": [
       "https://onair.pulsefm.cloud/listen/pulsefm/pulsefm"
     ],
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "radio-ngjallja",
@@ -495,9 +494,7 @@ window.STATIONS = [
       "https://radios.albaniadigitalradio.al/albaniaradiodj"
     ],
     "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-popullore",
@@ -596,7 +593,10 @@ window.STATIONS = [
     "streams": [
       "https://play.4plusmedia.tv/radio.mp3"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      192
+    ]
   },
   {
     "id": "lefutur-radio",
@@ -887,4 +887,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

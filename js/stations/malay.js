@@ -415,7 +415,10 @@ window.STATIONS = [
     "streams": [
       "https://a2.asurahosting.com:7830/radio.mp3"
     ],
-    "added": "2026-12-29"
+    "added": "2026-12-29",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

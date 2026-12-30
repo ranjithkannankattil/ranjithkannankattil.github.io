@@ -42,7 +42,9 @@ window.STATIONS = [
     "streams": [
       "https://myradio24.org/bosscomaz"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "autolife-radio-azerbaijan",
@@ -215,7 +217,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4230
+      4610
     ]
   },
   {
@@ -228,7 +230,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2439
+      2617
     ]
   },
   {
@@ -502,7 +504,10 @@ window.STATIONS = [
     "streams": [
       "https://s0.radioheart.ru:8000/RH20728"
     ],
-    "added": "2026-12-24"
+    "added": "2026-12-24",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

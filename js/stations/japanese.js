@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1283
+      1119
     ]
   },
   {
@@ -654,7 +654,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      256
     ]
   },
   {
@@ -1498,7 +1498,10 @@ window.STATIONS = [
     "streams": [
       "https://photeo.fm/api/stream/photeo-classical.mp3"
     ],
-    "added": "2026-12-29"
+    "added": "2026-12-29",
+    "br": [
+      192
+    ]
   },
   {
     "id": "city-pop",
@@ -1507,7 +1510,28 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/7ps12542808uv"
     ],
-    "added": "2026-12-29"
+    "added": "2026-12-29",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "hitoyoshi-kuma-radio",
+    "name": "人吉・球磨ラジヲ - Hitoyoshi-Kuma radio",
+    "category": "music",
+    "streams": [
+      "https://a4.asurahosting.com:6720/radio.mp3"
+    ],
+    "added": "2026-12-30"
+  },
+  {
+    "id": "go-ozu-radio",
+    "name": "Go-Ozu Radio",
+    "category": "music",
+    "streams": [
+      "https://a11.asurahosting.com:9280/radio.mp3"
+    ],
+    "added": "2026-12-30"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";

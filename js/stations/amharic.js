@@ -306,7 +306,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/6immfxu3d5lvv"
     ],
     "added": "2026-12-23",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "tirita-97-6-fm",
@@ -345,4 +347,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-29T21:36Z";
+window.STATIONS_CHECKED = "2026-12-30T07:58Z";
