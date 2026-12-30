@@ -1922,6 +1922,18 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "atl-radio-x",
+    "name": "ATL Radio X (The X)",
+    "category": "rock",
+    "streams": [
+      "https://streaming.live365.com/a15683"
+    ],
+    "added": "2026-12-30",
+    "br": [
+      128
+    ]
   }
 ];
 window.STATIONS_CHECKED = "2026-12-29T21:36Z";
