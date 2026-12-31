@@ -210,6 +210,13 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
 - **2.12.2** (sent to Google 26 Dec 2026, code 2044, production + both test tracks): smoother scrolling (logo list parsed once,
   logos prepared off the main thread, size-based cache, next rows prefetched unless Data saver), stations marked `hidden` left out of
   every list (`Repo.listed`; favourites keep theirs), and pictures in in-app notes (`NotePicture`; see Pictures in notes).
+- **2.12.3 + 2.13.0** (sent to Google 31 Dec 2026 as 2.13.0, code 2045, production + both test tracks): a tap on any button of an in-app
+  note retires it for good; station logos lose the white margin baked into their files (`trimLogo` in Look.kt: photos cover the tile,
+  logos on white keep 8 % room); from a listener's list: "Back to <last station>" + "Add to home screen" in the player (`Quick.kt`:
+  QuickSwitch, Shortcuts with action `com.ranjithkb.radio.PLAY_STATION`, web links only), Settings → Sound → Mono (`MonoProcessor`, off by
+  default), the app icon's long-press offers the first favourites then recent stations, and a search box in Settings (`SettingsSearch`).
+  Still to do from that list: several favourites lists, notification / lock-screen choices, "switch for 3 minutes" during ads.
+- **In-app notes show once** (his rule, 31 Dec 2026): new notes get `"times": 1` unless he says otherwise.
 - **Android TV** (on `radio-native-dev`, not released yet): `TvActivity.kt` (rows of stations for the remote, big player, always dark),
   its own LEANBACK launcher entry and banner. `tv-test.yml` drives it on an Android TV emulator (screenshots + video to branch
   `velvet-tv-results`). Play Console: Android TV form factor added by him 20 Nov 2026; TV screenshots + 1280×720 banner are on R2 at
