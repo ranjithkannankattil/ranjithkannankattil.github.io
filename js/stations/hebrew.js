@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      128
+      80
     ]
   },
   {
@@ -570,10 +570,7 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23",
-    "br": [
-      32
-    ]
+    "added": "2026-10-23"
   },
   {
     "id": "kol-radio",
@@ -620,7 +617,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      96
+      112
     ]
   },
   {
@@ -762,10 +759,7 @@ window.STATIONS = [
     "streams": [
       "https://radiokahollavan.com/stream"
     ],
-    "added": "2026-12-04",
-    "br": [
-      128
-    ]
+    "added": "2026-12-04"
   },
   {
     "id": "kol-galim",
@@ -1194,7 +1188,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.streamgates.net/stream/teder"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

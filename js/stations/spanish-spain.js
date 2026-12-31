@@ -589,7 +589,10 @@ window.STATIONS = [
     "streams": [
       "https://punkirratia.net:8443/punk"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      192
+    ]
   },
   {
     "id": "rac105",
@@ -727,10 +730,7 @@ window.STATIONS = [
     "streams": [
       "https://radiomarcabcnmedia.dns-lcinternet.com:9000/stream"
     ],
-    "added": "2026-10-26",
-    "br": [
-      96
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "funky-corner-radio-spain",
@@ -1760,4 +1760,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

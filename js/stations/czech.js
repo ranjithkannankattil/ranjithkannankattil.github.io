@@ -441,7 +441,7 @@ window.STATIONS = [
       "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8"
     ],
     "br": [
-      3116
+      3190
     ]
   },
   {
@@ -617,9 +617,7 @@ window.STATIONS = [
       "https://icecast2.play.cz/proglas128"
     ],
     "added": "2026-10-24",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rockova-zabava",
@@ -1067,7 +1065,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      3438
+      3391
     ]
   },
   {
@@ -1571,10 +1569,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.slymacks.com/"
     ],
-    "added": "2026-11-09",
-    "br": [
-      192
-    ]
+    "added": "2026-11-09"
   },
   {
     "id": "radio-66",
@@ -1745,4 +1740,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

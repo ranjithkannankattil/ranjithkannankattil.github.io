@@ -165,7 +165,7 @@ window.STATIONS = [
       "https://www.dn-radio.co.za/listen/world_gospel_radio/radio.mp3"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -575,4 +575,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

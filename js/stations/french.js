@@ -747,7 +747,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      88
+      96
     ]
   },
   {
@@ -1025,7 +1025,7 @@ window.STATIONS = [
     "added": "2026-10-31",
     "br": [
       64,
-      0
+      48
     ]
   },
   {
@@ -1546,13 +1546,13 @@ window.STATIONS = [
     "name": "Culture",
     "category": "news",
     "streams": [
-      "https://listen.radioking.com/radio/654067/stream/717661",
-      "https://webradio3.tda.dz:8001/Culture_64K.mp3"
+      "https://webradio3.tda.dz:8001/Culture_64K.mp3",
+      "https://listen.radioking.com/radio/654067/stream/717661"
     ],
     "added": "2026-11-07",
     "br": [
-      128,
-      64
+      64,
+      0
     ]
   },
   {
@@ -1788,4 +1788,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

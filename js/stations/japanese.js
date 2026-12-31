@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1239
+      1217
     ]
   },
   {
@@ -451,7 +451,8 @@ window.STATIONS = [
     "streams": [
       "https://channel_2.waveani.fun/stream"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "animenfo-radio",
@@ -521,7 +522,9 @@ window.STATIONS = [
       "https://radio.gjfm.my.id/listen/gjfm/siaran"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "j-club-powerplay-hiphop-asia-dream-radio",
@@ -872,7 +875,10 @@ window.STATIONS = [
     "streams": [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-gambaru",
@@ -1541,7 +1547,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/wydiisoi7pftv"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "sapporo-city-fm",
+    "name": "Sapporo City FM",
+    "category": "music",
+    "streams": [
+      "https://live.minano-radio.com/scfm"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "ers-earth-radio-station",
+    "name": "ERS Earth Radio Station",
+    "category": "music",
+    "streams": [
+      "https://live.minano-radio.com/ers"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "good-air-kumamoto",
+    "name": "Good-AIR! (Kumamoto)",
+    "category": "music",
+    "streams": [
+      "https://streamer.radio.co/sdf24a3527/listen"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

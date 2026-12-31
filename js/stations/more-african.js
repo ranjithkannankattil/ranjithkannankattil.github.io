@@ -95,13 +95,13 @@ window.STATIONS = [
     "name": "Alefamusic",
     "category": "music",
     "streams": [
-      "https://www.radioking.com/play/alefamusic",
-      "https://listen.radioking.com/radio/20/stream/635"
+      "https://listen.radioking.com/radio/20/stream/635",
+      "https://www.radioking.com/play/alefamusic"
     ],
     "added": "2026-10-22",
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -331,7 +331,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/vrwc8iesy7fuv"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "261-radio",
+    "name": "261 Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/iwura2h6sx9tv"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "alliance-92-fm-antananarivo",
+    "name": "Alliance 92 FM (Antananarivo)",
+    "category": "music",
+    "streams": [
+      "https://alliance92.duckdns.org:8443/stream.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "fiami-radio",
+    "name": "Fiami Radio",
+    "category": "devotional",
+    "streams": [
+      "https://stream.zeno.fm/56v03bnh6ehvv"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

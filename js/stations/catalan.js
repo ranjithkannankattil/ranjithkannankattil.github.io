@@ -63,9 +63,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://radiomarcabcnmedia.dns-lcinternet.com:9000/stream"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -274,9 +271,7 @@ window.STATIONS = [
     "streams": [
       "https://directe.eixamplebarcelonaradio.com:8443/radioOnline"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "comboi-la-radio-de-la-terreta",
@@ -1418,9 +1413,7 @@ window.STATIONS = [
       "https://edge.mixlr.com/channel/dlyio"
     ],
     "added": "2026-12-09",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "onda-cero-lleida",
@@ -1759,4 +1752,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

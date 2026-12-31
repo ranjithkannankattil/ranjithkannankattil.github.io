@@ -364,7 +364,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/249ba9e1q0quv"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -415,7 +415,9 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/yfm1079accra"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "ahotor-fm",
@@ -535,7 +537,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      128
+      112
     ]
   },
   {
@@ -646,4 +648,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

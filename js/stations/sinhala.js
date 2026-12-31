@@ -385,6 +385,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "wow-radio",
+    "name": "WoW Radio",
+    "category": "music",
+    "streams": [
+      "https://cp11.radiotrn.com/listen/wowradio/live"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "live-fm",
+    "name": "Live FM",
+    "category": "music",
+    "streams": [
+      "https://cp11.serverse.com/proxy/livefm/stream"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "seth-fm",
+    "name": "Seth FM",
+    "category": "news",
+    "streams": [
+      "https://listen.radioking.com/radio/384487/stream/435781"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

@@ -98,9 +98,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice41.securenetsystems.net/KIRN"
-    ],
-    "br": [
-      24
     ]
   },
   {
@@ -208,9 +205,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice9.securenetsystems.net/SHADI"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -453,7 +447,19 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8050/rock.mp3"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "radio-payam",
+    "name": "Radio Payam",
+    "category": "news",
+    "streams": [
+      "https://stream.radiopayam.se:8443/;"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

@@ -23,7 +23,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      0
+      48
     ]
   },
   {
@@ -817,9 +817,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/rmtdek37zxhvv"
     ],
     "added": "2026-12-06",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "rubanda-tukore-fm",
@@ -1080,9 +1078,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/1iyvqiofnrxtv"
     ],
     "added": "2026-12-11",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "80svibe",
@@ -1140,9 +1136,7 @@ window.STATIONS = [
       "https://cast1.my-control-panel.com/proxy/sibukafm/sibuka"
     ],
     "added": "2026-12-11",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "mikwekwe-fm",
@@ -1788,4 +1782,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

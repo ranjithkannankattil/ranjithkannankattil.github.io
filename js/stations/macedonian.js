@@ -9,7 +9,9 @@ window.STATIONS = [
     "streams": [
       "https://radiostream.neotel.mk/justmusicradio"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "balkan-radio",
@@ -432,6 +434,33 @@ window.STATIONS = [
     "br": [
       320
     ]
+  },
+  {
+    "id": "bikers-garage-radio",
+    "name": "Bikers Garage Radio",
+    "category": "music",
+    "streams": [
+      "https://radio.gonet.mk/live"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "bravo-radio",
+    "name": "Bravo Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.bravoradio.mk/bravo.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "ekspres-radio-101-1-fm",
+    "name": "Ekspres Radio 101.1 FM",
+    "category": "music",
+    "streams": [
+      "https://fms.off.net.mk:8000/express.stream"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

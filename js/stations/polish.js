@@ -721,7 +721,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      320
+      192
     ]
   },
   {
@@ -1016,10 +1016,7 @@ window.STATIONS = [
     "streams": [
       "https://streaming.g-news.pl:8040/rzeszow"
     ],
-    "added": "2026-11-01",
-    "br": [
-      128
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "polskie-radio-dwojka-2",
@@ -1281,9 +1278,7 @@ window.STATIONS = [
       "https://stream2.statsradio.com:8150/stream"
     ],
     "added": "2026-11-04",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-kolor",
@@ -1763,4 +1758,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

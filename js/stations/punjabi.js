@@ -96,9 +96,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice9.securenetsystems.net/CIRVFM"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -129,9 +126,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice24.securenetsystems.net/CKYE"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -140,9 +134,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice10.securenetsystems.net/CKYR"
-    ],
-    "br": [
-      32
     ]
   },
   {
@@ -217,9 +208,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice66.securenetsystems.net/CIRF"
-    ],
-    "br": [
-      48
     ]
   },
   {
@@ -333,10 +321,7 @@ window.STATIONS = [
     "streams": [
       "https://ice24.securenetsystems.net/CKYE?playSessionID=FEC6C3A5-AAAF-839F-F4F9CC684849AEA6"
     ],
-    "added": "2026-10-22",
-    "br": [
-      32
-    ]
+    "added": "2026-10-22"
   },
   {
     "id": "live-gurbani-sri-darbar-sahib-sgpc",
@@ -416,10 +401,7 @@ window.STATIONS = [
     "streams": [
       "https://s8.voscast.com/cdn/?k=67baed255b875&m=;stream1740303687963/1"
     ],
-    "added": "2026-10-24",
-    "br": [
-      32
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "translation-of-the-quran-in-punjabi",
@@ -452,8 +434,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8651d3d0c2021750/8651d3d0c2021750.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "fm-rainbow-jalandhar",
@@ -471,8 +452,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8d1636496b33c77e/8d1636496b33c77e.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "akashvani-ludhiana",
@@ -511,7 +491,10 @@ window.STATIONS = [
     "streams": [
       "https://n09.rcs.revma.com/ygxn9vgennruv"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      128
+    ]
   },
   {
     "id": "big-am-820-cham",
@@ -529,7 +512,10 @@ window.STATIONS = [
     "streams": [
       "https://cast1.my-control-panel.com/proxy/haanji_mel/stream"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      96
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

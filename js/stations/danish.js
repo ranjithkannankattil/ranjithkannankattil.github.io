@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -709,10 +709,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/s6f04f551c/listen"
     ],
-    "added": "2026-11-29",
-    "br": [
-      128
-    ]
+    "added": "2026-11-29"
   },
   {
     "id": "classic-80s-rock",
@@ -723,7 +720,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -735,7 +732,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -747,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -771,7 +768,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -971,7 +968,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      128
+      256
     ]
   },
   {
@@ -1067,7 +1064,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1088,7 +1085,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1195,7 +1192,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1207,7 +1204,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1219,7 +1216,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1279,7 +1276,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1291,7 +1288,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-11",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1350,8 +1347,35 @@ window.STATIONS = [
     ],
     "added": "2026-12-27",
     "br": [
-      192
+      256
     ]
+  },
+  {
+    "id": "70-er-pop-rock-rayo",
+    "name": "70'er Pop/Rock (Rayo)",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/DK_HQ_RP31.aac"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "classic-pop-midtjylland",
+    "name": "Classic Pop Midtjylland",
+    "category": "music",
+    "streams": [
+      "https://netradio.classicpop.dk/classicpopmidtjylland"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "country-classics-rayo",
+    "name": "Country Classics (Rayo)",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/DK_HQ_RP29.aac"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

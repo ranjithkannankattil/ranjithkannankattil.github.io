@@ -106,7 +106,7 @@ window.STATIONS = [
       "https://stream.radios.rs:9038/;*.mp3"
     ],
     "br": [
-      36
+      32
     ]
   },
   {
@@ -526,7 +526,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      36
+      32
     ]
   },
   {
@@ -1066,10 +1066,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.bigfm.de/balkan/mp3-128/onlineradiobox"
     ],
-    "added": "2026-11-01",
-    "br": [
-      128
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "radio-sumadinac",
@@ -1091,9 +1088,7 @@ window.STATIONS = [
       "https://radio.tvistok.com/radio/8000/live"
     ],
     "added": "2026-11-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "play-radio-party",
@@ -1176,7 +1171,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      36
+      32
     ]
   },
   {
@@ -1722,4 +1717,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

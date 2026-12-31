@@ -479,7 +479,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       64,
-      0
+      48
     ]
   },
   {
@@ -759,10 +759,7 @@ window.STATIONS = [
     "streams": [
       "https://ice42.securenetsystems.net/HRN"
     ],
-    "added": "2026-10-26",
-    "br": [
-      32
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "metro-95-1",
@@ -1486,9 +1483,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/sf65dpxy9vzuv"
     ],
     "added": "2026-11-05",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "la-rancherita-91-7-fm-los-mochis",
@@ -1802,4 +1797,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

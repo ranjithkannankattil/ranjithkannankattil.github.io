@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      0
+      312
     ]
   },
   {
@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      128
+      280
     ]
   },
   {
@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -149,7 +149,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -235,7 +235,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      304,
+      328,
       128
     ]
   },
@@ -247,7 +247,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      172
+      112
     ]
   },
   {
@@ -280,7 +280,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      98
+      88
     ]
   },
   {
@@ -300,6 +300,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
+    ],
+    "br": [
+      208
     ]
   },
   {
@@ -387,7 +390,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      128
+      32
     ]
   },
   {
@@ -420,7 +423,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      312
+      288
     ]
   },
   {
@@ -735,9 +738,7 @@ window.STATIONS = [
       "https://listen.radioking.com/radio/319832/stream/524243"
     ],
     "added": "2026-12-01",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "reggaenord",
@@ -1213,7 +1214,9 @@ window.STATIONS = [
       "https://lff.radiotaajuus.fi:9042/lff"
     ],
     "added": "2026-12-20",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "world-music-radio-wmr",
@@ -1306,7 +1309,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      160
+      112
     ]
   },
   {
@@ -1352,7 +1355,10 @@ window.STATIONS = [
     "streams": [
       "https://sverigesradio.se/topsy/direkt/srapi/209.mp3"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      144
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

@@ -202,9 +202,7 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/626884/stream/689500"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "hrvatski-katolicki-radio",
@@ -382,7 +380,9 @@ window.STATIONS = [
       "https://live.radio101.hr:9531/stream.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-centar-studio-porec",
@@ -456,9 +456,7 @@ window.STATIONS = [
       "https://stream2.statsradio.com:8150/stream"
     ],
     "added": "2026-10-24",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "braniteljski-radio-nepokoreni-grad-osije",
@@ -1219,7 +1217,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-deejay",
@@ -1229,7 +1229,9 @@ window.STATIONS = [
       "https://c2.hostingcentar.com/streams/radiodj/"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "onyx",
@@ -1542,6 +1544,24 @@ window.STATIONS = [
     "br": [
       256
     ]
+  },
+  {
+    "id": "ai-esr-kneginec",
+    "name": "AI-ESR Kneginec",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/e6us5vjzqwuvv"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "bravo-gym",
+    "name": "bravo! Gym",
+    "category": "music",
+    "streams": [
+      "https://relay1.social3.hr/radio/8320/radio.mp3"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

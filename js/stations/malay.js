@@ -427,7 +427,10 @@ window.STATIONS = [
     "streams": [
       "https://22243.live.streamtheworld.com/NEGERI_FMAAC.aac"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      64
+    ]
   },
   {
     "id": "sarawak-fm",
@@ -436,7 +439,19 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SARAWAK_FMAAC.aac"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "sbpac-radio-malayu",
+    "name": "SBPAC Radio Malayu",
+    "category": "music",
+    "streams": [
+      "https://radio11.plathong.net/8608/;stream.mp3"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

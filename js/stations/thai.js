@@ -82,9 +82,7 @@ window.STATIONS = [
     "streams": [
       "https://mdr13.ddns.net/radio/am1197"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "requestradio-inter-alt",
@@ -316,9 +314,7 @@ window.STATIONS = [
     "streams": [
       "https://pakeefm.org/stream/300006/"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "mcot-loei-fm-100-00",
@@ -351,7 +347,7 @@ window.STATIONS = [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
     "br": [
-      819
+      788
     ]
   },
   {
@@ -397,7 +393,9 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -777,7 +775,9 @@ window.STATIONS = [
       "https://radio-org-01-ott.prd.go.th/pre_fm91"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "thespot-fm",
@@ -890,7 +890,18 @@ window.STATIONS = [
       "https://media.onair.one:8090/onair"
     ],
     "added": "2026-12-25",
-    "offline": true
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "buengkan-radio",
+    "name": "Buengkan Radio",
+    "category": "music",
+    "streams": [
+      "https://c16.radioboss.fm:8332/stream"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

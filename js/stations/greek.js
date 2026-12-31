@@ -1562,9 +1562,7 @@ window.STATIONS = [
       "https://radio.libero.fm:10770/live?178383342258"
     ],
     "added": "2026-11-06",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "best-radio-92-6",
@@ -1747,4 +1745,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

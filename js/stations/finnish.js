@@ -53,7 +53,6 @@ window.STATIONS = [
     "streams": [
       "https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8"
     ],
-    "offline": true,
     "br": [
       138
     ]
@@ -832,7 +831,37 @@ window.STATIONS = [
     "streams": [
       "https://solid9.streamupsolutions.com/proxy/kookmuod?mp=/stream"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "aito-iskelma-finnhits",
+    "name": "Aito Iskelmä Finnhits",
+    "category": "music",
+    "streams": [
+      "https://ext-stream-pl06.nm-elemental.nelonenmedia.fi/HEF/master.m3u8"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "aito-iskelma-ulkomaiset-klassikot",
+    "name": "Aito Iskelmä Ulkomaiset Klassikot",
+    "category": "music",
+    "streams": [
+      "https://ext-stream-pl07.nm-elemental.nelonenmedia.fi/HEU/master.m3u8"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "alfa-fm",
+    "name": "Alfa FM",
+    "category": "news",
+    "streams": [
+      "https://alfafm.radiotaajuus.fi:9052/alfafm"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

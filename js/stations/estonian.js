@@ -8,9 +8,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://radio.globalexport.ee/stream.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -278,10 +275,11 @@ window.STATIONS = [
     "name": "Elmari Kuld",
     "category": "music",
     "streams": [
-      "https://le11.euddn.net/d15d071d4f73afad16807c29a8cfe7447ef9fb6dc8928de64be3300e8ca0f3ca5c5b547137da3e2640917468e13ac1d7701b052f6ec9a2a3e207246d31ad7e936db6e1331b35e581cf1c988b303c617e81caf69b44a4afdcaceb809a218d0a9dd4aec230d75e57587a911bdb0faaaaa126ba9f040b7014729c340e2ab241ccfc0af5a1112d14756b8f322bf7a153eace53f699eeebaffdff8ab7ca1c91e4b2505f8f7dee05e2d8150305addddea91bd3/elmarikuld.aac"
+      "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/elmarikuld.aac"
     ],
-    "offline": true,
-    "hidden": true
+    "br": [
+      160
+    ]
   },
   {
     "id": "raadio-2-eesti-rahvusringhaaling-r2-err-",
@@ -705,6 +703,33 @@ window.STATIONS = [
     "br": [
       82
     ]
+  },
+  {
+    "id": "star-fm-eesti",
+    "name": "Star FM Eesti",
+    "category": "music",
+    "streams": [
+      "https://ice.leviracloud.eu/starFMEesti320-mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "relax-fm-eesti",
+    "name": "Relax FM Eesti",
+    "category": "music",
+    "streams": [
+      "https://stream.relaxfm.ee/relax_HD"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "star-fm-80s-estonia",
+    "name": "Star FM 80s (Estonia)",
+    "category": "music",
+    "streams": [
+      "https://ice.leviracloud.eu/StarFM80s"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

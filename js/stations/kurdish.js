@@ -76,7 +76,8 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "axa-rojava",
@@ -239,9 +240,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://anadolu.liderhost.com.tr/9078/stream"
-    ],
-    "br": [
-      160
     ]
   },
   {
@@ -360,6 +358,33 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "botan-fm",
+    "name": "Botan FM",
+    "category": "devotional",
+    "streams": [
+      "https://anadolu.liderhost.com.tr/8166/stream"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "cemre-fm",
+    "name": "Cemre FM",
+    "category": "devotional",
+    "streams": [
+      "https://anadolu.liderhost.com.tr/8170/stream"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "radyo-evin-fm-100-8",
+    "name": "Radyo Evin FM 100.8",
+    "category": "music",
+    "streams": [
+      "https://yayin.rtmp.org:8752/stream"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

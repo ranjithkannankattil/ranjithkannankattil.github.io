@@ -162,9 +162,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qtfm.cn/live/1908/64k.mp3"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -184,9 +181,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qingting.fm/live/5022692/64k.mp3"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -328,6 +322,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "1bol-fm",
+    "name": "1bol FM",
+    "category": "news",
+    "streams": [
+      "https://live.arnextech.kz/radio/1bol.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "alqa",
+    "name": "ALQA радиосы",
+    "category": "devotional",
+    "streams": [
+      "https://alqaradio.kz/api/broadcast"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "hit-fm-qazaqstan",
+    "name": "HIT FM Qazaqstan",
+    "category": "music",
+    "streams": [
+      "https://hitfmreg.hostingradio.ru/qazaqstan.hitfm128.mp3"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

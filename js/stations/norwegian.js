@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      192,
+      191,
       128
     ]
   },
@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      191
+      192
     ]
   },
   {
@@ -361,7 +361,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -1228,6 +1228,33 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "p5-fosen",
+    "name": "P5 Fosen",
+    "category": "news",
+    "streams": [
+      "https://lyd.p5fosen.no/p5fosen_hq"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "radio-larvik",
+    "name": "Radio Larvik",
+    "category": "news",
+    "streams": [
+      "https://radiolarvik.radioca.st/stream"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "radio-folgefonn",
+    "name": "Radio Folgefonn",
+    "category": "news",
+    "streams": [
+      "https://lyd.radiofolgefonn.no/folgefonn_hq"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

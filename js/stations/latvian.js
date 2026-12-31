@@ -203,9 +203,13 @@ window.STATIONS = [
     "name": "Radio Skonto Chill",
     "category": "music",
     "streams": [
+      "https://streams.radioskonto.lv:8443/skonto-chill",
       "https://streams.radioskonto.lv:8443/chill"
     ],
-    "offline": true
+    "br": [
+      128,
+      0
+    ]
   },
   {
     "id": "ehr-ice-ice-party",
@@ -790,6 +794,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "radio-1-jekabpils",
+    "name": "Radio 1 (Jēkabpils)",
+    "category": "news",
+    "streams": [
+      "https://www.radio1.lv:8000/stream.aac"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "radio-skonto-lv",
+    "name": "Radio Skonto LV",
+    "category": "music",
+    "streams": [
+      "https://streams.radioskonto.lv:8443/radioskontolv"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "latvijas-radio-vecas-plates",
+    "name": "Latvijas Radio - Vecās Plates",
+    "category": "music",
+    "streams": [
+      "https://muste.latvijasradio.lv/pieci/smil:k4.smil/playlist.m3u8"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

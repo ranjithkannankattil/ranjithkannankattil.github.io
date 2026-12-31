@@ -378,7 +378,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/TRUFMAAC.aac"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      48
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

@@ -244,10 +244,7 @@ window.STATIONS = [
     "streams": [
       "https://a2.asurahosting.com:6790/eritrea.mp3"
     ],
-    "added": "2026-12-03",
-    "br": [
-      192
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "antenna-web-massaua",
@@ -304,9 +301,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/6immfxu3d5lvv"
     ],
     "added": "2026-12-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "tirita-97-6-fm",
@@ -345,4 +340,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

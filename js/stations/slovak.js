@@ -560,7 +560,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      632
+      631
     ]
   },
   {
@@ -929,7 +929,19 @@ window.STATIONS = [
     "streams": [
       "https://stream.tlis.sk/tlis.mp3"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      256
+    ]
+  },
+  {
+    "id": "radio-vlna-vianoce",
+    "name": "Rádio Vlna Vianoce",
+    "category": "music",
+    "streams": [
+      "https://stream.radiovlna.sk/xmas-hi.mp3"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

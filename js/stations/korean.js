@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      132
+      126
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      154
+      140
     ]
   },
   {
@@ -63,7 +63,8 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "replay-news",
@@ -221,8 +222,7 @@ window.STATIONS = [
       "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjM5Mzd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=AW~dUTyT8ZYD8q3FooekJ6siH6yamyl03hfnsZS~eV-JsktLeYy60KjUs4x0PGCEV~bz2lbxA5lSuUJNeXGeROfAD7fE2N2LxHQaa61imp~vT5iuAYyfEDJOMnnjYi1t3B03QVPT~vnlulaxzwwIpLwrVTLOoNBnT3y0GKimUi-XGmzndqUlZW45c1WJassUcHyP5zFEEpIjSlOxBPtwpsmtoaT~oHXLlyq7AHy1qTlYTYQazfeJSmI8NcrBxvLlwp-xdoJ1cfYh1PA6Db2Y0jdVDzulMF5M2AQmIHHYt95ph0Jp95N0WKzjOAVtCwDNLLTZoBLB-LI5qVoX6cTwtw__",
       "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg1ODI3ODl9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=NhgNdoiOGz-CRCIQTPYR4H7RUsYvG9FJT5c~zaP6DlF-IpYBUTI-Z85w46xpHP5E2qvbKtNb1UIJa7En4nsJE5R-iqN0S265MNEWP~1CsPdOPB8BUW-zqCoH33dD6MK0m7mhyUIW~LFLjP3nb3waAPxN~~5~0iwoeUsAr7tnPPA~m8Q8fNTRTIYnCw0KxVEOSTHtRAghukz91gxU04T5nhI6cyN6IhZI3m1FNXCgEhXSrHLSxlZdVhor2reUja70~c8U0AQOUpT8IyTUxR4rh0j4gtns3ApkOJqaH8g5s5icEGuLkOhSfzyPL9oEIJoLLXGXIRGbN4nLN6p2OgKXjQ__",
       "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg0MDk5NTZ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=TtbeJX8J2WOiK0XMix5M-ABadWFrp4TUI15ZP0KGyoytPX8LoECr2635Di1X4KdoIcYWFp23TjUe2F0EnYFOcaQ~G0H-h8G2x8~2YtTGY4qKRLHA5yjBlwmUrc6XEJlJ5gP8fECoDZ1JiPgi5L4uYsgGAfJfv7nuFuJd0KD21wI5OfH6J26qnb7gutsEbnPRenL99rDtQaU9hP482DE~HCs5bGLyM9nbydK7SCGAwuYUR2zPLkQoNNyjbQBxU1h5b0FLAKt8LmhG1cysQy3JGivPTZwqrVerGO5Z6VwBOvauVV0xVE0ZAdINyZ7z7XAOsx7k5i0u~WiWinWOJjJf8A__",
-      "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgyMzcxODh9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Bv1xYZ1emj-nJ62NH6nUti2qir8Ve3SGtgstnQqfXYghmULQAJ~UE-fmGhodZc2SkGsM-t-n5bTH4Dv1~38ifvd2JDHq4wIA0NutNdS2kwDg2uJlJfWFRVI6Vy0IaM8T5iuk5uhlVkONX5xZKevq0nibH-jeIiW4t7Ys~yT-z7VLxXiXIIZmLfdAVk90FURk~Y86IZ9u6ehTdjqroJaYeVUtgxpqF9l7jgg4YOvftbnJRkWVUTbt6~LO~-LZh8RmbxGE15GWnZVCvoMhQj7UOO0KLgoSugV6EE8VWgZ~rV3zdMMRyqQlu4YkLmvY0IdVhkYfTMvE8TuYvzlSTzqgpw__",
-      "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgwNjMxMzN9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=HBk1-ykEVMwm~tRuAAABUeGEgy1dr5HV1ZZqBJcP9kFcxG8yO505Yf17xfKgLPKU2rPU1AsSHkqagakIXuOtgz3WzfKCheA4mMT8Qq-DOUhErEy35XGyxcEjKIJaOwyn6ZQmPYRJJQFTUg59I5Zn0kH~GOYKdfETF2y2uY7lYRzWvTeQogyod6TJBcKPw75TttUcAQog5pHEhzaz~p6NrRzp3vUjoupwU6vw3zXgEE6cvKrkrDAlzCvtZhFMVuEtl7lW-xEdMS1KouTnc1VYFcU6RVoASJa2BQmWIFb9Z3IzdhNLpWDwdYEhuhIxizcizDz6tYfstUYiPRN0471Qdg__"
+      "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgyMzcxODh9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Bv1xYZ1emj-nJ62NH6nUti2qir8Ve3SGtgstnQqfXYghmULQAJ~UE-fmGhodZc2SkGsM-t-n5bTH4Dv1~38ifvd2JDHq4wIA0NutNdS2kwDg2uJlJfWFRVI6Vy0IaM8T5iuk5uhlVkONX5xZKevq0nibH-jeIiW4t7Ys~yT-z7VLxXiXIIZmLfdAVk90FURk~Y86IZ9u6ehTdjqroJaYeVUtgxpqF9l7jgg4YOvftbnJRkWVUTbt6~LO~-LZh8RmbxGE15GWnZVCvoMhQj7UOO0KLgoSugV6EE8VWgZ~rV3zdMMRyqQlu4YkLmvY0IdVhkYfTMvE8TuYvzlSTzqgpw__"
     ],
     "added": "2026-10-22"
   },
@@ -336,7 +336,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1152
+      1148
     ]
   },
   {
@@ -349,7 +349,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1272
+      1266
     ]
   },
   {
@@ -362,7 +362,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1152
+      1151
     ]
   },
   {
@@ -374,7 +374,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      93
+      97
     ]
   },
   {
@@ -399,7 +399,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1154
+      1144
     ]
   },
   {
@@ -412,7 +412,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4403
+      4407
     ]
   },
   {
@@ -484,7 +484,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      614
+      627
     ]
   },
   {
@@ -506,8 +506,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022144/64k.mp3"
     ],
-    "added": "2026-10-26",
-    "offline": true
+    "added": "2026-10-26"
   },
   {
     "id": "gugakfm",
@@ -606,7 +605,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1112
+      1152
     ]
   },
   {
@@ -619,7 +618,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1111
+      1135
     ]
   },
   {
@@ -641,7 +640,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1110
+      1164
     ]
   },
   {
@@ -797,7 +796,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2312
+      2238
     ]
   },
   {
@@ -1071,6 +1070,33 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "88-3jia-k-pop",
+    "name": "88.3JIA K-Pop",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/JIA_KPOP_S01.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "wbs-fm-89-7",
+    "name": "WBS FM 89.7",
+    "category": "music",
+    "streams": [
+      "https://wbsradio.kr/wbs-seoul"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "wbs-107-9",
+    "name": "WBS 광주원음방송 107.9",
+    "category": "music",
+    "streams": [
+      "https://wbsradio2.kr/wbs-g"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

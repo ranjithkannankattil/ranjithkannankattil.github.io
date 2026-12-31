@@ -294,7 +294,9 @@ window.STATIONS = [
     "streams": [
       "https://radios.albaniadigitalradio.al/albanialoveradio"
     ],
-    "offline": true
+    "br": [
+      160
+    ]
   },
   {
     "id": "radio-lushnja",
@@ -413,8 +415,7 @@ window.STATIONS = [
     "streams": [
       "https://onair.pulsefm.cloud/listen/pulsefm/pulsefm"
     ],
-    "hidden": true,
-    "offline": true
+    "hidden": true
   },
   {
     "id": "radio-ngjallja",
@@ -494,7 +495,9 @@ window.STATIONS = [
       "https://radios.albaniadigitalradio.al/albaniaradiodj"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-popullore",
@@ -593,10 +596,7 @@ window.STATIONS = [
     "streams": [
       "https://play.4plusmedia.tv/radio.mp3"
     ],
-    "added": "2026-10-24",
-    "br": [
-      192
-    ]
+    "added": "2026-10-24"
   },
   {
     "id": "lefutur-radio",
@@ -702,9 +702,7 @@ window.STATIONS = [
       "https://streams.radiomast.io/346318d3-5312-4a69-8f80-64d75640fd35"
     ],
     "added": "2026-11-13",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-helix-104-4-fm",
@@ -893,7 +891,37 @@ window.STATIONS = [
     "streams": [
       "https://ec6.yesstreaming.net:1800/stream"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "albradio-folk",
+    "name": "AlbRadio Folk",
+    "category": "music",
+    "streams": [
+      "https://ec6.yesstreaming.net:2180/stream"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "a-radio-89-4-prishtina",
+    "name": "A Radio 89.4 (Prishtina)",
+    "category": "music",
+    "streams": [
+      "https://radio.itprishtina.com/aradio"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "radio-alba-91-2-fm-kline",
+    "name": "Radio Alba 91.2 FM (Klinë)",
+    "category": "music",
+    "streams": [
+      "https://server.radioalba.eu:8443/stream"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

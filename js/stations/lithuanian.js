@@ -226,7 +226,7 @@ window.STATIONS = [
       "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8"
     ],
     "br": [
-      90
+      89
     ]
   },
   {
@@ -336,9 +336,7 @@ window.STATIONS = [
       "https://live.leproradio.com/rocks.ogg"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "criminal-tribe",
@@ -348,9 +346,7 @@ window.STATIONS = [
       "https://live.leproradio.com/criminal.ogg"
     ],
     "added": "2026-10-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "mrpl-classics",
@@ -404,10 +400,7 @@ window.STATIONS = [
     "streams": [
       "https://radijas.liuteronai.lt/listen/liuteronu_radijas/radio.mp3"
     ],
-    "added": "2026-12-02",
-    "br": [
-      192
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "radio-lietus",
@@ -554,6 +547,33 @@ window.STATIONS = [
     "br": [
       192
     ]
+  },
+  {
+    "id": "broken-teeth-radio",
+    "name": "Broken Teeth Radio",
+    "category": "music",
+    "streams": [
+      "https://voxfutura.space:8443/NOIZE2.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "autopostas-radijas",
+    "name": "AutoPostas Radijas",
+    "category": "music",
+    "streams": [
+      "https://radijas.autopostas.lt/listen/autopostas/radio.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "rock-fm-lithuania",
+    "name": "Rock FM (Lithuania)",
+    "category": "music",
+    "streams": [
+      "https://stream4.radijas.lt/rockfm"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";

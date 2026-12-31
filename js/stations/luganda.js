@@ -482,7 +482,8 @@ window.STATIONS = [
     "streams": [
       "https://www.radiosapientia.com/live"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2026-12-30T21:02Z";
+window.STATIONS_CHECKED = "2026-12-31T08:03Z";
