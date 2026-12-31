@@ -800,16 +800,20 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                             Text("⇄", fontSize = 16.sp, color = AccentText)
                             Text(t("Back to") + " " + other.station.name, fontSize = 13.sp, color = AccentText, maxLines = 1,
                                 overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
-                                modifier = Modifier.padding(start = 6.dp).widthIn(max = 190.dp))
+                                modifier = Modifier.padding(start = 6.dp).widthIn(max = 170.dp))
                         }
                         if (pinOk && nowKey != null) {
                             val here = remember(nowKey) { Recent.all(pctx).firstOrNull { it.station.key == nowKey } }
-                            if (here != null) Box(Modifier.size(44.dp).clip(CircleShape).border(1.dp, Line, CircleShape)
+                            // with words when it has the line to itself; just the icon beside "Back to …" so both fit on a 360 dp phone
+                            if (here != null) Row(Modifier.heightIn(min = 44.dp).widthIn(min = 44.dp).clip(RoundedCornerShape(22.dp))
+                                .border(1.dp, Line, RoundedCornerShape(22.dp))
                                 .clickable(onClickLabel = t("Add to home screen")) {
                                     if (!Shortcuts.pin(pctx, here.station, here.lang))
                                         android.widget.Toast.makeText(pctx, t("Your home screen doesn't allow this"), android.widget.Toast.LENGTH_SHORT).show() }
-                                .testTag("pin-home"), contentAlignment = Alignment.Center) {
-                                Icon(Icons.Outlined.Home, t("Add to home screen"), Modifier.size(20.dp), tint = AccentText)
+                                .testTag("pin-home").padding(horizontal = if (other == null) 14.dp else 12.dp),
+                                verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
+                                Icon(Icons.Outlined.Home, if (other == null) null else t("Add to home screen"), Modifier.size(18.dp), tint = AccentText)
+                                if (other == null) Text(t("Add to home screen"), fontSize = 13.sp, color = AccentText, modifier = Modifier.padding(start = 6.dp))
                             }
                         }
                     }
