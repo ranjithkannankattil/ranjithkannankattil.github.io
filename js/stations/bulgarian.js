@@ -276,10 +276,6 @@ window.STATIONS = [
     "streams": [
       "https://home.radionrg.com/listen/balkanradio/radio.mp3",
       "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl"
-    ],
-    "br": [
-      128,
-      0
     ]
   },
   {
@@ -300,7 +296,9 @@ window.STATIONS = [
     "streams": [
       "https://radio.vidinlan.com/mp3"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "easy-radio",
@@ -1397,7 +1395,9 @@ window.STATIONS = [
       "https://nova-radio.neterra.tv/magicfm"
     ],
     "added": "2026-12-18",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "e-volutionmedia",
@@ -1419,7 +1419,9 @@ window.STATIONS = [
       "https://nova-radio.neterra.tv/thevoice"
     ],
     "added": "2026-12-18",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-focus",
@@ -1468,6 +1470,15 @@ window.STATIONS = [
     "br": [
       320
     ]
+  },
+  {
+    "id": "r-nostalgia-bkp",
+    "name": "R.NOSTALGIA BKP",
+    "category": "music",
+    "streams": [
+      "https://icy1.mpbnl.nl/radionostalgia.mp3"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

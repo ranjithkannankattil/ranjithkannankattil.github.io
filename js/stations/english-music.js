@@ -507,7 +507,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1182,7 +1182,7 @@ window.STATIONS = [
     "added": "2026-11-01",
     "where": "Ireland",
     "br": [
-      32
+      64
     ]
   },
   {
@@ -1737,7 +1737,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "UK",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1888,7 +1888,7 @@ window.STATIONS = [
     "added": "2026-11-07",
     "where": "UK",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1929,4 +1929,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

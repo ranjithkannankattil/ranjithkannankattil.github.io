@@ -182,10 +182,7 @@ window.STATIONS = [
     "streams": [
       "https://www.qurantranslations.net/sound/English/AbdulBaset_AbdulSamad/002.mp3?type=.mp3/stream.mp3"
     ],
-    "added": "2026-12-02",
-    "br": [
-      192
-    ]
+    "added": "2026-12-02"
   },
   {
     "id": "vovgt-tp-ho-chi-minh",
@@ -277,7 +274,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      698
+      683
     ]
   },
   {
@@ -300,6 +297,24 @@ window.STATIONS = [
       "https://cdn.sonlatv.vn/live/285bfb76d0d7a3c4615b853fe7a698e150c/chunklist.m3u8"
     ],
     "added": "2026-12-30"
+  },
+  {
+    "id": "viet-radio-dallas-kngo-1480",
+    "name": "Viet Radio Dallas - KNGO 1480",
+    "category": "music",
+    "streams": [
+      "https://cdn20.swarm.v247.com/3rdout/radio.dfw/icecast.audio"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "viet-radio-houston-kgow-1560",
+    "name": "Viet Radio Houston - KGOW 1560",
+    "category": "music",
+    "streams": [
+      "https://cdn20.swarm.v247.com/3rdout/radio.hou.std2/icecast.audio"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

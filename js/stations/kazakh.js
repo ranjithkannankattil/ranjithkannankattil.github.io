@@ -162,6 +162,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qtfm.cn/live/1908/64k.mp3"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -181,7 +184,8 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://lhttp.qingting.fm/live/5022692/64k.mp3"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "cnr-17",
@@ -330,7 +334,10 @@ window.STATIONS = [
     "streams": [
       "https://live.arnextech.kz/radio/1bol.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "alqa",
@@ -339,7 +346,10 @@ window.STATIONS = [
     "streams": [
       "https://alqaradio.kz/api/broadcast"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "hit-fm-qazaqstan",
@@ -348,7 +358,37 @@ window.STATIONS = [
     "streams": [
       "https://hitfmreg.hostingradio.ru/qazaqstan.hitfm128.mp3"
     ],
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "fm-4",
+    "name": "Жұлдыз FM",
+    "category": "music",
+    "streams": [
+      "https://live.tn.kz/zhulduz"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "darhan-radio-mahabbat-fm",
+    "name": "Darhan Radio - Mahabbat FM",
+    "category": "music",
+    "streams": [
+      "https://stream.darhanradio.com/mahhabat-fm"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "mustafin-fm",
+    "name": "Mustafin FM",
+    "category": "music",
+    "streams": [
+      "https://mustafin.fm/stream"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

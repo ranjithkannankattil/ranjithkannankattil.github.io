@@ -222,9 +222,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://home.radionrg.com/listen/balkanradio/radio.mp3"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -1088,7 +1085,9 @@ window.STATIONS = [
       "https://radio.tvistok.com/radio/8000/live"
     ],
     "added": "2026-11-02",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "play-radio-party",
@@ -1717,4 +1716,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

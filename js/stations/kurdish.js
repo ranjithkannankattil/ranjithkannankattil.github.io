@@ -51,10 +51,11 @@ window.STATIONS = [
     "name": "Waar Radio",
     "category": "news",
     "streams": [
-      "https://streaming.radionomy.com/JamendoLounge"
+      "https://c4.radioboss.fm:8633/stream"
     ],
-    "offline": true,
-    "hidden": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "speda-radio",
@@ -76,8 +77,7 @@ window.STATIONS = [
     ],
     "br": [
       141
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "axa-rojava",
@@ -240,6 +240,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://anadolu.liderhost.com.tr/9078/stream"
+    ],
+    "br": [
+      160
     ]
   },
   {
@@ -366,7 +369,10 @@ window.STATIONS = [
     "streams": [
       "https://anadolu.liderhost.com.tr/8166/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "cemre-fm",
@@ -375,7 +381,10 @@ window.STATIONS = [
     "streams": [
       "https://anadolu.liderhost.com.tr/8170/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      256
+    ]
   },
   {
     "id": "radyo-evin-fm-100-8",
@@ -384,7 +393,37 @@ window.STATIONS = [
     "streams": [
       "https://yayin.rtmp.org:8752/stream"
     ],
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "dangi-kurdistan-93-1-fm",
+    "name": "Dangi Kurdistan 93.1 FM",
+    "category": "music",
+    "streams": [
+      "https://a8.asurahosting.com:7730/radio.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "yagrto-radio-93-5fm",
+    "name": "Yagrto Radio 93.5FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/ud0wera9hy2vv"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "kirkuk-fm",
+    "name": "Kirkuk FM",
+    "category": "music",
+    "streams": [
+      "https://video1.getstreamhosting.com:8154/stream"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

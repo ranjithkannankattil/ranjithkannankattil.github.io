@@ -31,9 +31,7 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/angelfm"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "nhyira-104-5-fm",
@@ -188,7 +186,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/ey34mac27vzuv"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -364,7 +362,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/249ba9e1q0quv"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -537,7 +535,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      112
+      64
     ]
   },
   {
@@ -646,6 +644,15 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "raanod-radio",
+    "name": "RAANOD Radio",
+    "category": "news",
+    "streams": [
+      "https://stream.zeno.fm/e25tqnhy8xduv"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

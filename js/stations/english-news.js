@@ -866,10 +866,7 @@ window.STATIONS = [
       "https://mainradiostreaming.zbc.co.zw:8020/national.mp3"
     ],
     "added": "2026-10-31",
-    "where": "Zimbabwe",
-    "br": [
-      192
-    ]
+    "where": "Zimbabwe"
   },
   {
     "id": "wbez-91-5-chicago-public-radio",
@@ -892,7 +889,10 @@ window.STATIONS = [
       "https://ice66.securenetsystems.net:80/VOB929"
     ],
     "added": "2026-10-31",
-    "where": "Barbados"
+    "where": "Barbados",
+    "br": [
+      48
+    ]
   },
   {
     "id": "arirang-radio",
@@ -1484,7 +1484,10 @@ window.STATIONS = [
       "https://stream.perspektiveausland.app/listen/fumba_town_radio/radio.mp3"
     ],
     "added": "2026-11-08",
-    "where": "United Republic Of Tanzania"
+    "where": "United Republic Of Tanzania",
+    "br": [
+      128
+    ]
   },
   {
     "id": "99-5-dzyw-koolfm",
@@ -1745,7 +1748,7 @@ window.STATIONS = [
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1812,7 +1815,7 @@ window.STATIONS = [
     "added": "2026-11-12",
     "where": "Ghana",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -1906,4 +1909,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

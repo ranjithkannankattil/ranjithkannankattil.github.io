@@ -9,15 +9,17 @@ window.STATIONS = [
     "streams": [
       "https://icestreaming.rai.it/1.mp3"
     ],
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "rai-radio-2",
     "name": "Rai Radio 2",
     "category": "music",
     "streams": [
-      "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S35942484/yp5F67151K92/icecast",
-      "https://icestreaming.rai.it/2.mp3"
+      "https://icestreaming.rai.it/2.mp3",
+      "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S35942484/yp5F67151K92/icecast"
     ],
     "br": [
       256,
@@ -29,8 +31,8 @@ window.STATIONS = [
     "name": "Rai Radio 3",
     "category": "music",
     "streams": [
-      "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S56630579/yEbkcBtIoSwd/icecast",
-      "https://icestreaming.rai.it/3.mp3"
+      "https://icestreaming.rai.it/3.mp3",
+      "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S56630579/yEbkcBtIoSwd/icecast"
     ],
     "br": [
       320,
@@ -638,7 +640,7 @@ window.STATIONS = [
     "added": "2026-10-25",
     "br": [
       256,
-      0
+      256
     ]
   },
   {
@@ -757,7 +759,9 @@ window.STATIONS = [
       "https://icestreaming.rai.it/5.mp3"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-marte",
@@ -1224,8 +1228,8 @@ window.STATIONS = [
     "name": "Rai Isoradio",
     "category": "music",
     "streams": [
-      "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S3822289/9T4F68Q3TT4m/icecast",
-      "https://icestreaming.rai.it/6.mp3"
+      "https://icestreaming.rai.it/6.mp3",
+      "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S3822289/9T4F68Q3TT4m/icecast"
     ],
     "added": "2026-11-03",
     "br": [
@@ -1499,7 +1503,9 @@ window.STATIONS = [
       "https://icestreaming.rai.it/11.mp3"
     ],
     "added": "2026-11-07",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "radio-60-70-80",
@@ -1737,7 +1743,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-10",
     "br": [
-      67
+      66
     ]
   },
   {
@@ -1765,4 +1771,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

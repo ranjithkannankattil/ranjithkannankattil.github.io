@@ -163,7 +163,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.lazaradio.com/mulatos.mp3"
     ],
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "cool-fm-xbeat",
@@ -743,7 +745,8 @@ window.STATIONS = [
       "https://s03.diazol.hu:35150/live"
     ],
     "added": "2026-10-27",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "fm90-campus-radio",
@@ -1466,9 +1469,7 @@ window.STATIONS = [
       "https://stream.radioone.hu/ch4"
     ],
     "added": "2026-11-18",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radioone-trance",
@@ -1478,9 +1479,7 @@ window.STATIONS = [
       "https://stream.radioone.hu/ch1"
     ],
     "added": "2026-11-18",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radioone-italo-disco",
@@ -1490,9 +1489,7 @@ window.STATIONS = [
       "https://stream.radioone.hu/ch2"
     ],
     "added": "2026-11-18",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radioone-arabesk",
@@ -1502,9 +1499,7 @@ window.STATIONS = [
       "https://stream.radioone.hu/ch3"
     ],
     "added": "2026-11-20",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radioone-lo-fi-nyelvtanulo",
@@ -1514,9 +1509,7 @@ window.STATIONS = [
       "https://stream.radioone.hu/ch5"
     ],
     "added": "2026-11-20",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-1-szombathely",
@@ -1719,7 +1712,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      192
+      128
     ]
   },
   {
@@ -1747,4 +1740,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

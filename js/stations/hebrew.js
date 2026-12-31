@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      146
+      148
     ]
   },
   {
@@ -570,7 +570,10 @@ window.STATIONS = [
     "streams": [
       "https://ice41.securenetsystems.net:80/WJPRAM"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      32
+    ]
   },
   {
     "id": "kol-radio",
@@ -759,7 +762,10 @@ window.STATIONS = [
     "streams": [
       "https://radiokahollavan.com/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kol-galim",
@@ -1192,6 +1198,24 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "ivr-the-experts",
+    "name": "IVR The Experts",
+    "category": "news",
+    "streams": [
+      "https://icecast.live/listen/ivrexperts/ivrexperts.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "niggunei-chabad",
+    "name": "Niggunei Chabad",
+    "category": "music",
+    "streams": [
+      "https://listen.radioking.com/radio/644551/stream/707740"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

@@ -400,7 +400,10 @@ window.STATIONS = [
     "streams": [
       "https://radijas.liuteronai.lt/listen/liuteronu_radijas/radio.mp3"
     ],
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-lietus",
@@ -555,7 +558,10 @@ window.STATIONS = [
     "streams": [
       "https://voxfutura.space:8443/NOIZE2.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "autopostas-radijas",
@@ -564,7 +570,10 @@ window.STATIONS = [
     "streams": [
       "https://radijas.autopostas.lt/listen/autopostas/radio.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "rock-fm-lithuania",
@@ -573,7 +582,37 @@ window.STATIONS = [
     "streams": [
       "https://stream4.radijas.lt/rockfm"
     ],
+    "added": "2026-12-31",
+    "br": [
+      160
+    ]
+  },
+  {
+    "id": "lietus-lab",
+    "name": "Lietus LAB",
+    "category": "music",
+    "streams": [
+      "https://radio.m-1.fm/lietus/LAB"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "lrt-100",
+    "name": "LRT 100",
+    "category": "music",
+    "streams": [
+      "https://stream-live.lrt.lt/radio_100/lrt_100.m3u8"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "m1-dance-workout",
+    "name": "M1 Dance Workout",
+    "category": "music",
+    "streams": [
+      "https://radio.m-1.fm/m-1dance/workout"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

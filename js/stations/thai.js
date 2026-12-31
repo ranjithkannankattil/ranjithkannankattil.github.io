@@ -82,7 +82,9 @@ window.STATIONS = [
     "streams": [
       "https://mdr13.ddns.net/radio/am1197"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "requestradio-inter-alt",
@@ -314,7 +316,9 @@ window.STATIONS = [
     "streams": [
       "https://pakeefm.org/stream/300006/"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "mcot-loei-fm-100-00",
@@ -346,9 +350,7 @@ window.STATIONS = [
     "streams": [
       "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8"
     ],
-    "br": [
-      788
-    ]
+    "offline": true
   },
   {
     "id": "krb-radio-1",
@@ -393,9 +395,7 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -453,9 +453,7 @@ window.STATIONS = [
       "https://radio.vpsthai.net/proxy/chydhnxz/stream/1/"
     ],
     "added": "2026-11-07",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "komodo",
@@ -775,9 +773,7 @@ window.STATIONS = [
       "https://radio-org-01-ott.prd.go.th/pre_fm91"
     ],
     "added": "2026-12-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "thespot-fm",
@@ -890,9 +886,7 @@ window.STATIONS = [
       "https://media.onair.one:8090/onair"
     ],
     "added": "2026-12-25",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "buengkan-radio",
@@ -901,7 +895,37 @@ window.STATIONS = [
     "streams": [
       "https://c16.radioboss.fm:8332/stream"
     ],
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "fm-88-75-mhz-uthai-thani",
+    "name": "FM 88.75 Mhz Uthai Thani",
+    "category": "music",
+    "streams": [
+      "https://radio12.plathong.net/8206/;stream.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "full-moon-radio",
+    "name": "Full Moon Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.radio.co/sa77da88c7/listen"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "chorsaard",
+    "name": "Chorsaard",
+    "category": "music",
+    "streams": [
+      "https://radio12.plathong.net/9999/;stream.mp3"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -1010,7 +1010,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-07",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1236,7 +1236,10 @@ window.STATIONS = [
     "streams": [
       "https://lyd.p5fosen.no/p5fosen_hq"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-larvik",
@@ -1245,7 +1248,10 @@ window.STATIONS = [
     "streams": [
       "https://radiolarvik.radioca.st/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-folgefonn",
@@ -1254,7 +1260,37 @@ window.STATIONS = [
     "streams": [
       "https://lyd.radiofolgefonn.no/folgefonn_hq"
     ],
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radiorakel-99-3",
+    "name": "radiOrakel 99.3",
+    "category": "music",
+    "streams": [
+      "https://radiorakel-857926a2.radiocult.fm/stream"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "radio-norge-80s",
+    "name": "Radio Norge 80s",
+    "category": "music",
+    "streams": [
+      "https://live-bauerno.sharp-stream.com/webcast1_no.aac"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "radio-sandnes",
+    "name": "Radio Sandnes",
+    "category": "news",
+    "streams": [
+      "https://audio.radiosandnes.no/sandnes_hq"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

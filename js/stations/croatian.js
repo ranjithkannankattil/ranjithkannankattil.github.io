@@ -202,7 +202,9 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/626884/stream/689500"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "hrvatski-katolicki-radio",
@@ -456,7 +458,9 @@ window.STATIONS = [
       "https://stream2.statsradio.com:8150/stream"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "braniteljski-radio-nepokoreni-grad-osije",
@@ -966,9 +970,7 @@ window.STATIONS = [
       "https://cast5.asurahosting.com/proxy/tvornica_main/stream"
     ],
     "added": "2026-11-12",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-dalmacija",
@@ -1217,9 +1219,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1552,7 +1552,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/e6us5vjzqwuvv"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "bravo-gym",
@@ -1561,7 +1564,37 @@ window.STATIONS = [
     "streams": [
       "https://relay1.social3.hr/radio/8320/radio.mp3"
     ],
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "cmc-rock",
+    "name": "CMC Rock",
+    "category": "music",
+    "streams": [
+      "https://radio-stream.cmc.com.hr:9016/stream"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "cmc-classic",
+    "name": "CMC Classic",
+    "category": "music",
+    "streams": [
+      "https://radio-stream.cmc.com.hr:9020/stream"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "cmc-festival",
+    "name": "CMC Festival",
+    "category": "music",
+    "streams": [
+      "https://radio-stream.cmc.com.hr:9017/stream"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

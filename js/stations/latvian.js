@@ -194,9 +194,13 @@ window.STATIONS = [
     "name": "SKONTONS",
     "category": "music",
     "streams": [
+      "https://streams.radioskonto.lv:8443/skontons",
       "https://streams.radioskonto.lv:8443/skonto-juniors"
     ],
-    "offline": true
+    "br": [
+      128,
+      0
+    ]
   },
   {
     "id": "radio-skonto-chill",
@@ -802,7 +806,10 @@ window.STATIONS = [
     "streams": [
       "https://www.radio1.lv:8000/stream.aac"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-skonto-lv",
@@ -811,7 +818,10 @@ window.STATIONS = [
     "streams": [
       "https://streams.radioskonto.lv:8443/radioskontolv"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "latvijas-radio-vecas-plates",
@@ -820,7 +830,37 @@ window.STATIONS = [
     "streams": [
       "https://muste.latvijasradio.lv/pieci/smil:k4.smil/playlist.m3u8"
     ],
+    "added": "2026-12-31",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "ehr-pie-stures",
+    "name": "EHR Pie Stūres",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_PIE_STURESAAC.aac"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "ehr-fitness",
+    "name": "EHR Fitness",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_FESTIVALU_HITIAAC.aac"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "ehr-superhits-rock",
+    "name": "EHR SuperHits Rock",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_SUPERHITS_ROCKAAC.aac"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

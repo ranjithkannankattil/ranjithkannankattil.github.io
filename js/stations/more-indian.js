@@ -100,10 +100,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio072/playlist.m3u8"
     ],
     "added": "2026-10-22",
-    "br": [
-      0,
-      95
-    ]
+    "offline": true
   },
   {
     "id": "air-kolhapur",
@@ -113,9 +110,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8"
     ],
     "added": "2026-10-22",
-    "br": [
-      94
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-kashmiri",
@@ -160,7 +155,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/1f781b48497e67d3/1f781b48497e67d3.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-gujarati-gujarati",
@@ -178,7 +174,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/f6fa349221f25803/f6fa349221f25803.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-port-blair-andaman",
@@ -196,7 +193,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/098c57a7f382c0d4/098c57a7f382c0d4.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "fm-arun-itanagar-arunachal",
@@ -205,7 +203,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/174624e09dbdcdde/174624e09dbdcdde.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-pasighat-arunachal",
@@ -223,7 +222,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/0ab7e5a9701ec9e2/0ab7e5a9701ec9e2.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-tezu-arunachal",
@@ -232,7 +232,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/7579db5ef9660a6e/7579db5ef9660a6e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-dibrugarh-assamese",
@@ -241,7 +242,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/6db6683f71f6df13/6db6683f71f6df13.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-diphu-assamese",
@@ -250,7 +252,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/24092163948ab5d8/24092163948ab5d8.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-guwahati-mahabahu-assamese",
@@ -259,7 +262,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/d1712a1355f27abb/d1712a1355f27abb.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-guwahati-pragjyotishpur-assamese",
@@ -268,7 +272,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c8a130239e27ded0/c8a130239e27ded0.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-haflong-assamese",
@@ -287,7 +292,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/f2619d605f469c55/f2619d605f469c55.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-tezpur-assamese",
@@ -296,7 +302,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/9260e7a38d76ffda/9260e7a38d76ffda.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-daman-gujarati",
@@ -305,7 +312,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c124a58382e75a46/c124a58382e75a46.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-mahadei-panaji-konkani",
@@ -352,7 +360,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/39f1810f00b8172a/39f1810f00b8172a.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-godhra-gujarati",
@@ -361,7 +370,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/3fa69e2c950b70e8/3fa69e2c950b70e8.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-rajkot-gujarati",
@@ -388,7 +398,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/fc6ce69c53a3d739/fc6ce69c53a3d739.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-vadodara-gujarati",
@@ -397,7 +408,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/e1c63b2c2b58921f/e1c63b2c2b58921f.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-kargil-ladakh",
@@ -416,7 +428,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/f0dd9a4b04d3df3f/f0dd9a4b04d3df3f.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-ahilyanagar-marathi",
@@ -425,7 +438,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/e52945b98fa63678/e52945b98fa63678.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-akola-marathi",
@@ -434,7 +448,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/5dd27f81c839f0f5/5dd27f81c839f0f5.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-amravati-marathi",
@@ -443,7 +458,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/662185c15bea296f/662185c15bea296f.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-chhatrapati-sambhaji-nagar-marathi",
@@ -452,7 +468,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/0aa149c510dd74a3/0aa149c510dd74a3.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-beed-marathi",
@@ -461,7 +478,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/3f62bdf39635ed61/3f62bdf39635ed61.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-chandrapur-marathi",
@@ -470,7 +488,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8469b942291df38f/8469b942291df38f.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-dhule-marathi",
@@ -479,7 +498,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/c0040b54233d76a1/c0040b54233d76a1.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-jalgaon-marathi",
@@ -488,7 +508,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/bd41e24a31710397/bd41e24a31710397.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "vividh-bharati-nagpur-marathi",
@@ -515,7 +536,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/810a1db2ef684745/810a1db2ef684745.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-dharashiv-marathi",
@@ -524,7 +546,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/9292ab34adae1d38/9292ab34adae1d38.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-parbhani-marathi",
@@ -533,7 +556,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/825fdd17744384f5/825fdd17744384f5.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-pune-marathi",
@@ -560,7 +584,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/615b82703c7e8a4c/615b82703c7e8a4c.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-sindhudurg-marathi",
@@ -569,7 +594,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/77aa8f10f47897a3/77aa8f10f47897a3.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-sangli-marathi",
@@ -578,7 +604,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/545fd5bb6cc5929b/545fd5bb6cc5929b.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-satara-marathi",
@@ -587,7 +614,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/6878cc031c86befd/6878cc031c86befd.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-solapur-marathi",
@@ -596,7 +624,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/2792d5e06dbdc800/2792d5e06dbdc800.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-yavatmal-marathi",
@@ -605,7 +634,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/b8a30c8945577840/b8a30c8945577840.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-churachandpur-manipur",
@@ -634,7 +664,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/56465e7d42632ff1/56465e7d42632ff1.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-shillong-meghalaya",
@@ -643,7 +674,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/8d920d17847ba75e/8d920d17847ba75e.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "fm-jongphi-shillong-meghalaya",
@@ -652,7 +684,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/989abf4a5fee9240/989abf4a5fee9240.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-north-east-livestream-north-east",
@@ -661,7 +694,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/0ce240322bab1873/0ce240322bab1873.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-tura-meghalaya",
@@ -670,7 +704,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a4c3a057df68d422/a4c3a057df68d422.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-aizawl-mizoram",
@@ -679,7 +714,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/6893614bef61d497/6893614bef61d497.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "fm-zowai-aizawl-mizoram",
@@ -688,7 +724,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/443b0a952fbbe057/443b0a952fbbe057.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-mokokchung-nagaland",
@@ -697,7 +734,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/4bf7a85c38f41705/4bf7a85c38f41705.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "akashvani-kohima-nagaland",
@@ -789,6 +827,33 @@ window.STATIONS = [
     "br": [
       112
     ]
+  },
+  {
+    "id": "marathi-tarang",
+    "name": "Marathi Tarang",
+    "category": "music",
+    "streams": [
+      "https://a4.asurahosting.com/listen/marathi_tarang/radio.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "radio-sindhi-prime",
+    "name": "Radio Sindhi - Prime",
+    "category": "music",
+    "streams": [
+      "https://stream.radiosindhi.com/proxy/prime/stream"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "radio-sindhi-dada-shyam",
+    "name": "Radio Sindhi - Dada Shyam",
+    "category": "music",
+    "streams": [
+      "https://stream.radiosindhi.com/proxy/dadashyam/stream"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

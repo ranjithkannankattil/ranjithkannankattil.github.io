@@ -23,7 +23,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      48
+      0
     ]
   },
   {
@@ -240,9 +240,7 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -650,8 +648,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/hg18dkfn1v8uv"
     ],
     "added": "2026-12-04",
-    "offline": true,
-    "hidden": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-maria",
@@ -817,7 +816,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/rmtdek37zxhvv"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "rubanda-tukore-fm",
@@ -1136,7 +1137,9 @@ window.STATIONS = [
       "https://cast1.my-control-panel.com/proxy/sibukafm/sibuka"
     ],
     "added": "2026-12-11",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "mikwekwe-fm",
@@ -1782,4 +1785,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

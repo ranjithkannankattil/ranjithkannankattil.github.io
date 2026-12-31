@@ -20,10 +20,6 @@ window.STATIONS = [
     "streams": [
       "https://home.radionrg.com/listen/balkanradio/radio.mp3",
       "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl"
-    ],
-    "br": [
-      128,
-      0
     ]
   },
   {
@@ -44,9 +40,7 @@ window.STATIONS = [
     "streams": [
       "https://s2.free-shoutcast.com/stream/18058"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-fortuna-96-8-skopje-macedonia",
@@ -194,9 +188,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://s2.stationplaylist.com:9280/macedonia.aac"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -275,10 +266,7 @@ window.STATIONS = [
     "streams": [
       "https://live.playfm.mk:8046/live"
     ],
-    "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "added": "2026-11-12"
   },
   {
     "id": "90-1-nbc-fm-narwee-90-1-fm",
@@ -442,7 +430,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.gonet.mk/live"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      320
+    ]
   },
   {
     "id": "bravo-radio",
@@ -451,7 +442,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.bravoradio.mk/bravo.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "ekspres-radio-101-1-fm",
@@ -460,7 +454,37 @@ window.STATIONS = [
     "streams": [
       "https://fms.off.net.mk:8000/express.stream"
     ],
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "time-fm-80s-90s",
+    "name": "Time FM - 80s & 90s",
+    "category": "music",
+    "streams": [
+      "https://stream.timefm.mk/listen/time_fm_-_80s__90s/radio.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "uklo-fm-90-8",
+    "name": "Uklo FM 90.8",
+    "category": "music",
+    "streams": [
+      "https://uklofm.uklo.edu.mk/stream"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "star-radio-mk-zabavna",
+    "name": "Star Radio (MK Zabavna)",
+    "category": "music",
+    "streams": [
+      "https://radiostar.pro/stream/mkpop.php"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

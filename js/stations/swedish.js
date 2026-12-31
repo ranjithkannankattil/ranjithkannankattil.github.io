@@ -29,7 +29,7 @@ window.STATIONS = [
       94,
       312,
       128,
-      312
+      0
     ]
   },
   {
@@ -149,7 +149,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      312
+      296
     ]
   },
   {
@@ -235,7 +235,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      328,
+      304,
       128
     ]
   },
@@ -280,7 +280,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      88
+      98
     ]
   },
   {
@@ -300,9 +300,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3"
-    ],
-    "br": [
-      208
     ]
   },
   {
@@ -313,7 +310,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      164
+      144
     ]
   },
   {
@@ -423,7 +420,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      288
+      312
     ]
   },
   {
@@ -515,7 +512,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      114
+      102
     ]
   },
   {
@@ -679,7 +676,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      312
+      248
     ]
   },
   {
@@ -738,7 +735,9 @@ window.STATIONS = [
       "https://listen.radioking.com/radio/319832/stream/524243"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "reggaenord",
@@ -1192,7 +1191,9 @@ window.STATIONS = [
       "https://soundbox.hashnix.club/radio.mp3"
     ],
     "added": "2026-12-14",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-hope-classic",
@@ -1214,9 +1215,7 @@ window.STATIONS = [
       "https://lff.radiotaajuus.fi:9042/lff"
     ],
     "added": "2026-12-20",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "world-music-radio-wmr",
@@ -1309,7 +1308,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      112
+      160
     ]
   },
   {
@@ -1359,6 +1358,33 @@ window.STATIONS = [
     "br": [
       144
     ]
+  },
+  {
+    "id": "sveriges-radio-p4-skaraborg",
+    "name": "Sveriges Radio P4 Skaraborg",
+    "category": "news",
+    "streams": [
+      "https://live1.sr.se/p4skbg-aac-320"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "mix-megapol-goteborg-107-3",
+    "name": "Mix Megapol Göteborg 107,3",
+    "category": "music",
+    "streams": [
+      "https://live-bauerse-fm.sharp-stream.com/mixmegapolgbg_instream_se_mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "yle-vega-aboland",
+    "name": "Yle Vega Åboland",
+    "category": "news",
+    "streams": [
+      "https://yleradiolive5.akamaized.net/hls/live/20000898/ylevega-aboland/master.m3u8"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

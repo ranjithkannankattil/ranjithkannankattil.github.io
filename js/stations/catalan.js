@@ -63,6 +63,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://radiomarcabcnmedia.dns-lcinternet.com:9000/stream"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -227,9 +230,7 @@ window.STATIONS = [
     "streams": [
       "https://enacast.com/laplanaradio/streams/HD"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "montserrat-radio",
@@ -271,7 +272,9 @@ window.STATIONS = [
     "streams": [
       "https://directe.eixamplebarcelonaradio.com:8443/radioOnline"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "comboi-la-radio-de-la-terreta",
@@ -515,7 +518,9 @@ window.STATIONS = [
       "https://enacast.com/radioribarroja/streams/SD"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-vilablareix",
@@ -894,9 +899,7 @@ window.STATIONS = [
       "https://relay.stream.enacast-cloud.com:30400/formenteraradioHD.mp3"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "gum-fm",
@@ -1413,7 +1416,9 @@ window.STATIONS = [
       "https://edge.mixlr.com/channel/dlyio"
     ],
     "added": "2026-12-09",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "onda-cero-lleida",
@@ -1752,4 +1757,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

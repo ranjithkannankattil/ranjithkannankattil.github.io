@@ -370,10 +370,11 @@ window.STATIONS = [
     "name": "Tiché Rádio",
     "category": "music",
     "streams": [
-      "https://stream.ticheradio.sk/tiche.mp3"
+      "https://solid1.streamupsolutions.com/proxy/rpiipoer/tiche"
     ],
-    "offline": true,
-    "hidden": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "fit-family-radio",
@@ -941,7 +942,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiovlna.sk/xmas-hi.mp3"
     ],
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "fun-radio-2",
+    "name": "Fun Rádio",
+    "category": "music",
+    "streams": [
+      "https://stream.funradio.sk:8000/fun192.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "janko-hrasko",
+    "name": "Janko Hrasko",
+    "category": "music",
+    "streams": [
+      "https://stream.jankohrasko.com/"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "radio-x-oldies-x",
+    "name": "Rádio X - Oldies X",
+    "category": "music",
+    "streams": [
+      "https://api.radiox.sk/oldies.mp3"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

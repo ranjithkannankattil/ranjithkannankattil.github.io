@@ -843,7 +843,10 @@ window.STATIONS = [
     "streams": [
       "https://ext-stream-pl06.nm-elemental.nelonenmedia.fi/HEF/master.m3u8"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "aito-iskelma-ulkomaiset-klassikot",
@@ -852,7 +855,10 @@ window.STATIONS = [
     "streams": [
       "https://ext-stream-pl07.nm-elemental.nelonenmedia.fi/HEU/master.m3u8"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "alfa-fm",
@@ -861,7 +867,37 @@ window.STATIONS = [
     "streams": [
       "https://alfafm.radiotaajuus.fi:9052/alfafm"
     ],
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "yle-radio-1",
+    "name": "Yle Radio 1",
+    "category": "news",
+    "streams": [
+      "https://yleradiolive5.akamaized.net/hls/live/20000869/yleradio1/master.m3u8"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "radio-suomipop-klassikot",
+    "name": "Radio Suomipop Klassikot",
+    "category": "music",
+    "streams": [
+      "https://ext-stream-pl04.nm-elemental.nelonenmedia.fi/HEK/master.m3u8"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "hitmix-80s",
+    "name": "HitMix 80s",
+    "category": "music",
+    "streams": [
+      "https://ext-stream-pl09.nm-elemental.nelonenmedia.fi/HEH/master.m3u8"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

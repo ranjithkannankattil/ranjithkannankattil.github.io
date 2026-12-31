@@ -393,7 +393,10 @@ window.STATIONS = [
     "streams": [
       "https://cp11.radiotrn.com/listen/wowradio/live"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      64
+    ]
   },
   {
     "id": "live-fm",
@@ -402,7 +405,10 @@ window.STATIONS = [
     "streams": [
       "https://cp11.serverse.com/proxy/livefm/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      96
+    ]
   },
   {
     "id": "seth-fm",
@@ -411,7 +417,37 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/384487/stream/435781"
     ],
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "rhythm-fm",
+    "name": "Rhythm FM",
+    "category": "news",
+    "streams": [
+      "https://dc02.onlineradio.voaplus.com/rhythmfm"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "tharu-fm",
+    "name": "Tharu FM",
+    "category": "music",
+    "streams": [
+      "https://stream.starfm.lk:12265/stream"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "mdn-radio-sri-lanka",
+    "name": "MDN Radio Sri Lanka",
+    "category": "music",
+    "streams": [
+      "https://eu2.fastcast4u.com/proxy/mapere00?mp=/1"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

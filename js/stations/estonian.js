@@ -8,6 +8,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://radio.globalexport.ee/stream.mp3"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -711,7 +714,10 @@ window.STATIONS = [
     "streams": [
       "https://ice.leviracloud.eu/starFMEesti320-mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      320
+    ]
   },
   {
     "id": "relax-fm-eesti",
@@ -720,7 +726,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.relaxfm.ee/relax_HD"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      320
+    ]
   },
   {
     "id": "star-fm-80s-estonia",
@@ -729,7 +738,37 @@ window.STATIONS = [
     "streams": [
       "https://ice.leviracloud.eu/StarFM80s"
     ],
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "rock-fm-estonia",
+    "name": "Rock FM (Estonia)",
+    "category": "music",
+    "streams": [
+      "https://stream.skymedia.ee/live/rck"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "retro-fm-disco-estonia",
+    "name": "Retro FM Disco (Estonia)",
+    "category": "music",
+    "streams": [
+      "https://stream.skymedia.ee/live/retro1.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "rock-fm-metal-estonia",
+    "name": "Rock FM Metal (Estonia)",
+    "category": "music",
+    "streams": [
+      "https://stream.skymedia.ee/live/rckmetal"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

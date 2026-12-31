@@ -479,7 +479,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       64,
-      48
+      0
     ]
   },
   {
@@ -759,7 +759,10 @@ window.STATIONS = [
     "streams": [
       "https://ice42.securenetsystems.net/HRN"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      32
+    ]
   },
   {
     "id": "metro-95-1",
@@ -1318,7 +1321,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      64
+      48
     ]
   },
   {
@@ -1797,4 +1800,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

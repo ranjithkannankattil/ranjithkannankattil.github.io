@@ -98,6 +98,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice41.securenetsystems.net/KIRN"
+    ],
+    "br": [
+      24
     ]
   },
   {
@@ -128,9 +131,6 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ic2326.c1261.fastserv.com/rm128"
-    ],
-    "br": [
-      128
     ]
   },
   {
@@ -205,6 +205,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://ice9.securenetsystems.net/SHADI"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -459,7 +462,19 @@ window.STATIONS = [
     "streams": [
       "https://stream.radiopayam.se:8443/;"
     ],
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "persian-vip-radio",
+    "name": "Persian VIP Radio",
+    "category": "music",
+    "streams": [
+      "https://radio.persianvip.com:8888/;"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

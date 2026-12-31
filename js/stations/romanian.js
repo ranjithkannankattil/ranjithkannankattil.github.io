@@ -638,7 +638,9 @@ window.STATIONS = [
       "https://greudedifuzat.ro/stream/"
     ],
     "added": "2026-10-25",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "activ-fm",
@@ -1623,10 +1625,7 @@ window.STATIONS = [
     "streams": [
       "https://live.radiobalkan.ro:8102/stream"
     ],
-    "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "radio-brasov-87-8-fm",
@@ -1749,4 +1748,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

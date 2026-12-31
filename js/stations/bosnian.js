@@ -556,9 +556,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -740,6 +738,33 @@ window.STATIONS = [
     "br": [
       56
     ]
+  },
+  {
+    "id": "radio-psihijatrija",
+    "name": "Radio Psihijatrija",
+    "category": "music",
+    "streams": [
+      "https://a13.asurahosting.com/listen/radio_psihijatrija/radio.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "dub-radio",
+    "name": "Dub Radio",
+    "category": "music",
+    "streams": [
+      "https://s1.mojstream.eu:8162/;"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "rtv-puls-brcko",
+    "name": "RTV Puls Brčko",
+    "category": "news",
+    "streams": [
+      "https://a8.asurahosting.com:6730/radio.mp3"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

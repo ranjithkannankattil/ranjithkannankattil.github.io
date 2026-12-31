@@ -101,7 +101,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -135,10 +135,7 @@ window.STATIONS = [
     "streams": [
       "https://mainradiostreaming.zbc.co.zw:8040/nhepfenuro.mp3"
     ],
-    "added": "2026-11-05",
-    "br": [
-      192
-    ]
+    "added": "2026-11-05"
   },
   {
     "id": "fiderana-web-radio",
@@ -332,9 +329,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/vrwc8iesy7fuv"
     ],
     "added": "2026-12-30",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "261-radio",
@@ -343,7 +338,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/iwura2h6sx9tv"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "alliance-92-fm-antananarivo",
@@ -352,7 +350,10 @@ window.STATIONS = [
     "streams": [
       "https://alliance92.duckdns.org:8443/stream.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      160
+    ]
   },
   {
     "id": "fiami-radio",
@@ -361,7 +362,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/56v03bnh6ehvv"
     ],
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "rdj-96-6-fm-antananarivo",
+    "name": "RDJ 96.6 FM (Antananarivo)",
+    "category": "music",
+    "streams": [
+      "https://stream.rdj.mg/stream"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "radio-faniry-maria-105-4-fm-antsiranana",
+    "name": "Radio Fañiry Maria 105.4 FM (Antsiranana)",
+    "category": "devotional",
+    "streams": [
+      "https://radio6.pro-fhi.net/live/ECAR%20RADIO%20FANIRY"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "ti-r-104-fm-ambatolampy",
+    "name": "Ti-R 104 FM (Ambatolampy)",
+    "category": "news",
+    "streams": [
+      "https://radio.tir104.mg/radiolive/radio"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

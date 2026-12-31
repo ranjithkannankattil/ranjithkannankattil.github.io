@@ -54,7 +54,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/s8ng63k4tchvv"
     ],
     "br": [
-      128
+      320
     ]
   },
   {
@@ -195,6 +195,15 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "rts-chaine-nationale-95-7-fm",
+    "name": "RTS Chaine Nationale 95.7 FM",
+    "category": "music",
+    "streams": [
+      "https://10gb1.acangroup.org:8000/chainenationale"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

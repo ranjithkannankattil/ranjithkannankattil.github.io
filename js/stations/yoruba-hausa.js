@@ -166,7 +166,9 @@ window.STATIONS = [
       "https://atunwadigital.streamguys1.com/yfm1025kumasi"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      256
+    ]
   },
   {
     "id": "ccc-worldwide-radio",
@@ -275,6 +277,33 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "abim-radio",
+    "name": "Abim Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/zmvhwhtzgxxtv"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "apala-radio",
+    "name": "Apala Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/fqcszwwxra0uv"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "arewa-radio",
+    "name": "Arewa Radio",
+    "category": "news",
+    "streams": [
+      "https://arewa931-atunwadigital.streamguys1.com/arewa931"
+    ],
+    "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

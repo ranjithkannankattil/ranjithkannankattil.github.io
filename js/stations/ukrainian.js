@@ -325,7 +325,8 @@ window.STATIONS = [
     "streams": [
       "https://cast.brg.ua/newshanson_main_public_mp3_hq"
     ],
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radivo",
@@ -747,7 +748,9 @@ window.STATIONS = [
       "https://radio.dobreff.com/ukraine.mp3"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "mj-play-fm",
@@ -997,7 +1000,9 @@ window.STATIONS = [
       "https://radio.zfm.com.ua:8443/zfm"
     ],
     "added": "2026-10-30",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "station-18",
@@ -1091,7 +1096,8 @@ window.STATIONS = [
       "https://cast.brg.ua/businessradio_main_public_mp3_hq"
     ],
     "added": "2026-10-31",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "west-pole",
@@ -1161,7 +1167,9 @@ window.STATIONS = [
       "https://radio.dobreff.com/worship.mp3"
     ],
     "added": "2026-11-01",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "station-23",
@@ -1725,7 +1733,9 @@ window.STATIONS = [
       "https://listen7.myradio24.com/radiometal"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-felichita",
@@ -1752,4 +1762,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

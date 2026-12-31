@@ -451,7 +451,37 @@ window.STATIONS = [
     "streams": [
       "https://radio11.plathong.net/8608/;stream.mp3"
     ],
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "muzik-fm",
+    "name": "Muzik FM",
+    "category": "music",
+    "streams": [
+      "https://live.radiomuzik.com/muzikfm-audio-hls.m3u8"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "batu-pahat-fm",
+    "name": "Batu Pahat FM",
+    "category": "music",
+    "streams": [
+      "https://c.alhastream.com:5031/radio"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "sri-aman-fm",
+    "name": "Sri Aman FM",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SRIAMAN_FMAAC.aac"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

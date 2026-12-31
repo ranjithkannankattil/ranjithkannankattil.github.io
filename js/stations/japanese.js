@@ -429,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1217
+      1275
     ]
   },
   {
@@ -451,8 +451,7 @@ window.STATIONS = [
     "streams": [
       "https://channel_2.waveani.fun/stream"
     ],
-    "added": "2026-10-22",
-    "offline": true
+    "added": "2026-10-22"
   },
   {
     "id": "animenfo-radio",
@@ -1271,7 +1270,9 @@ window.STATIONS = [
       "https://soundbox.hashnix.club/radio.mp3"
     ],
     "added": "2026-12-14",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "photeo-global-beats-fm",
@@ -1559,7 +1560,10 @@ window.STATIONS = [
     "streams": [
       "https://live.minano-radio.com/scfm"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ers-earth-radio-station",
@@ -1568,7 +1572,10 @@ window.STATIONS = [
     "streams": [
       "https://live.minano-radio.com/ers"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      320
+    ]
   },
   {
     "id": "good-air-kumamoto",
@@ -1577,7 +1584,19 @@ window.STATIONS = [
     "streams": [
       "https://streamer.radio.co/sdf24a3527/listen"
     ],
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "fm-setagaya-83-4",
+    "name": "FM Setagaya 83.4",
+    "category": "music",
+    "streams": [
+      "https://fmsetagaya834.out.airtime.pro/fmsetagaya834_c"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

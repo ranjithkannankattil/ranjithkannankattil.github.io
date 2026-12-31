@@ -730,7 +730,10 @@ window.STATIONS = [
     "streams": [
       "https://radiomarcabcnmedia.dns-lcinternet.com:9000/stream"
     ],
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "br": [
+      96
+    ]
   },
   {
     "id": "funky-corner-radio-spain",
@@ -1760,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";

@@ -415,7 +415,8 @@ window.STATIONS = [
     "streams": [
       "https://onair.pulsefm.cloud/listen/pulsefm/pulsefm"
     ],
-    "hidden": true
+    "hidden": true,
+    "offline": true
   },
   {
     "id": "radio-ngjallja",
@@ -596,7 +597,10 @@ window.STATIONS = [
     "streams": [
       "https://play.4plusmedia.tv/radio.mp3"
     ],
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "br": [
+      192
+    ]
   },
   {
     "id": "lefutur-radio",
@@ -702,7 +706,9 @@ window.STATIONS = [
       "https://streams.radiomast.io/346318d3-5312-4a69-8f80-64d75640fd35"
     ],
     "added": "2026-11-13",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-helix-104-4-fm",
@@ -903,7 +909,10 @@ window.STATIONS = [
     "streams": [
       "https://ec6.yesstreaming.net:2180/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      320
+    ]
   },
   {
     "id": "a-radio-89-4-prishtina",
@@ -912,7 +921,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.itprishtina.com/aradio"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-alba-91-2-fm-kline",
@@ -921,7 +933,37 @@ window.STATIONS = [
     "streams": [
       "https://server.radioalba.eu:8443/stream"
     ],
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "top-radio-103-3-fm-gjakove",
+    "name": "Top Radio 103.3 FM (Gjakovë)",
+    "category": "music",
+    "streams": [
+      "https://a1.asurahosting.com/listen/top_radio/radio.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "albaradio",
+    "name": "AlbaRadio",
+    "category": "music",
+    "streams": [
+      "https://aradmin.ch/listen/albaradio_-_/radio.mp3"
+    ],
+    "added": "2026-12-31"
+  },
+  {
+    "id": "rtk-radio-kosova-1",
+    "name": "RTK Radio Kosova 1",
+    "category": "news",
+    "streams": [
+      "https://gjirafa-video-live.gjirafa.net/gjvideo-radio/radio-kosova-1/index.m3u8"
+    ],
     "added": "2026-12-31"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T08:03Z";
+window.STATIONS_CHECKED = "2026-12-31T21:18Z";
