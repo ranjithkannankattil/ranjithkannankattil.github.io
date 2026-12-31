@@ -57,10 +57,26 @@
     $("chartCap").textContent = prev7 > 0 ? `The last 7 days: ${fmt(last7)} hours, ${last7 >= prev7 ? "up" : "down"} ${Math.abs(Math.round((last7 / prev7 - 1) * 100))}% on the 7 days before.` : "";
   }
 
+  // station-names.json (nightly) only knows stations that already have minutes or hearts; one heard for the first time
+  // since then showed its id ("kjyesudas" -> "Kjyesudas"). Read the real name from its language's station list instead.
+  const fetched = {};
+  async function namesFor(keys) {
+    const want = [...new Set(keys.map(colOf))].filter((c) => !fetched[c]);
+    await Promise.all(want.map(async (c) => {
+      fetched[c] = true;
+      try {
+        const t = await (await fetch(`js/stations/${c}.js`)).text();
+        const a = t.indexOf("["), b = t.indexOf("];", a);
+        JSON.parse(t.slice(a, b + 1)).forEach((st) => { if (st && st.id && st.name && !names[`${c}:${st.id}`]) names[`${c}:${st.id}`] = st.name; });
+      } catch { /* keep the tidied id */ }
+    }));
+  }
+
   async function live() {
     try {
       const r = await fetch(LIVE, { cache: "no-store" });
       const c = (await r.json()).counts || {};
+      await namesFor(Object.keys(c).filter((k) => cols[colOf(k)] && !names[k]));
       $("liveNow").textContent = fmt(sum(c)); S.live = sum(c);
       list($("liveList"), top(Object.fromEntries(Object.entries(c).filter(([k]) => cols[colOf(k)])), 10, true), (v) => `${v} listening`, { empty: "Nobody at this moment. Be the first: <a href=\"radio.html\">listen now</a>." });
     } catch { $("liveNow").textContent = "–"; $("liveList").innerHTML = '<li class="empty">Couldn\'t reach the live count just now.</li>'; }
