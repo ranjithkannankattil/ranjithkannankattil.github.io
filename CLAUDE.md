@@ -216,6 +216,14 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   QuickSwitch, Shortcuts with action `com.ranjithkb.radio.PLAY_STATION`, web links only), Settings → Sound → Mono (`MonoProcessor`, off by
   default), the app icon's long-press offers the first favourites then recent stations, and a search box in Settings (`SettingsSearch`).
   Still to do from that list: several favourites lists, notification / lock-screen choices, "switch for 3 minutes" during ads.
+- **Owner composer for in-app notes** (his ask, 31 Dec 2026): radio-admin.html → "Messages to listeners" (`js/radio-notes-admin.js`):
+  title, text, picture (shrunk to 1080 px JPEG on the phone), button (WhatsApp channel / web link / `whatsapp:` chat / Google Play / none),
+  start + end day, times, audience, live preview drawn like the app's box, lists of live and scheduled messages with Edit / Take down.
+  Publishing writes `radio-notes.json` through the GitHub contents API with **his own fine-grained key** (Contents: read and write on this
+  repo only), kept in that browser's localStorage `rv-gh-key`; pictures go to `media-incoming/radio/notes/` and the note is written only
+  once the picture loads from R2. By default a new message replaces the ones showing ("Keep the messages already showing" to add).
+  Later start days wait in `radio-notes-scheduled.json`; `scheduled-notes.yml` (hourly, no Claude) runs `scripts/publish_scheduled_notes.py`
+  to move them in once the day has begun in India.
 - **In-app notes show once** (his rule, 31 Dec 2026): new notes get `"times": 1` unless he says otherwise.
 - **Android TV** (on `radio-native-dev`, not released yet): `TvActivity.kt` (rows of stations for the remote, big player, always dark),
   its own LEANBACK launcher entry and banner. `tv-test.yml` drives it on an Android TV emulator (screenshots + video to branch

@@ -14,7 +14,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Manjari:wght@400;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Manjari:wght@400;700&display=swap"></noscript>
 <link rel="stylesheet" href="css/style.css?v=20">
-<link rel="stylesheet" href="css/radio.css?v=50">
+<link rel="stylesheet" href="css/radio.css?v=51">
 </head>
 <body data-section="radio" class="wide">
 
@@ -52,6 +52,57 @@
   </div>
 
   <section id="adOwner" hidden>
+    <section class="nm" id="nmForm" aria-labelledby="nmH">
+      <h2 class="ad-h" id="nmH">Messages to listeners</h2>
+      <p class="ow-note">Write a message for the Radio Velvet app, with a picture and a button if you like. Check the preview, then
+        Publish. It pops up once when people open the app (or as many times as you choose).</p>
+      <div class="nm-grid">
+        <div class="nm-fields">
+          <label>Title <input id="nmTitle" maxlength="80" placeholder="റേഡിയോ ഓർമ്മകൾ"></label>
+          <label>Message <textarea id="nmText" rows="4" maxlength="600" placeholder="A few lines. Malayalam or English."></textarea></label>
+          <label>Picture (poster or photo) <input id="nmPic" type="file" accept="image/*"></label>
+          <p class="ow-note" id="nmPicNote"></p>
+          <label>What the picture shows (for blind listeners) <input id="nmAlt" maxlength="160"></label>
+          <label class="nm-check"><input type="checkbox" id="nmShare"> Add a "Share picture" button</label>
+          <label>Button <select id="nmKind">
+            <option value="channel">Follow the WhatsApp channel</option>
+            <option value="url">Open a web link</option>
+            <option value="chat">Message me on WhatsApp</option>
+            <option value="play">Open Radio Velvet on Google Play</option>
+            <option value="none">No button (just OK)</option></select></label>
+          <label id="nmLabelRow">Button words <input id="nmLabel" maxlength="30"></label>
+          <label id="nmUrlRow" hidden>Link <input id="nmUrl" type="url" inputmode="url" placeholder="https://"></label>
+          <label id="nmChatRow" hidden>Message they start with <input id="nmChat" maxlength="120" placeholder="Hello from Radio Velvet"></label>
+          <div class="nm-two">
+            <label>Starts <input id="nmFrom" type="date"></label>
+            <label>Ends (last day) <input id="nmUntil" type="date"></label>
+          </div>
+          <div class="nm-two">
+            <label>Times on each phone <input id="nmTimes" type="number" min="1" max="10" value="1"></label>
+            <label>Who sees it <select id="nmTo"><option value="all">Everyone</option><option value="play">Google Play app</option>
+              <option value="web">Old downloaded app</option></select></label>
+          </div>
+          <label class="nm-check"><input type="checkbox" id="nmKeep"> Keep the messages already showing (otherwise this one replaces them)</label>
+          <div class="bk-bar"><button class="ad-btn" id="nmSend" type="button">Publish</button>
+            <button class="ad-btn quiet" id="nmCancel" type="button" hidden>Cancel editing</button></div>
+          <p class="ow-note nm-msg" id="nmMsg" role="status" aria-live="polite"></p>
+        </div>
+        <div><h3 class="ow-h">Preview</h3><div id="nmPreview" class="nm-prev"></div></div>
+      </div>
+      <div id="nmLists">
+        <h3 class="ow-h">Showing now</h3><ul class="ad-list" id="nmLive"></ul>
+        <h3 class="ow-h">Scheduled</h3><ul class="ad-list" id="nmLater"></ul>
+      </div>
+      <details class="ad-box" id="nmKeyBox"><summary>GitHub key (once per phone)</summary>
+        <p class="ow-note" id="nmKeyState"></p>
+        <p class="ow-note">Publishing saves the message to your website on GitHub. Make a key at github.com → Settings → Developer settings →
+          Fine-grained tokens → Generate: only this site's repository, permission Contents: Read and write. Paste it here. It stays
+          in this browser only.</p>
+        <div class="bk-bar"><input id="nmKey" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub key">
+          <button class="ad-btn small" id="nmKeySave" type="button">Save key</button>
+          <button class="ad-btn small quiet" id="nmKeyForget" type="button" hidden>Forget key</button></div>
+      </details>
+    </section>
     <section class="ow" id="owStats" aria-label="Listening">
       <h2 class="ad-h">Listening</h2>
       <div class="ow-pill" role="group" aria-label="Period">
@@ -111,6 +162,7 @@
 <script type="module" src="js/radio-ratings.js?v=7"></script>
 <script src="js/radio-admin.js?v=2" defer></script>
 <script src="js/radio-owner.js?v=6" defer></script>
+<script src="js/radio-notes-admin.js?v=1" defer></script>
 <script src="js/nav.js?v=30" defer></script>
 </body>
 </html>

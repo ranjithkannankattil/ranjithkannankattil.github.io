@@ -813,3 +813,31 @@ body[data-section="radio"] .hm-mood{ min-height:44px; padding:0 1rem; border:1px
 body[data-section="radio"] .hm-mood[aria-pressed="true"]{ background:var(--ink); color:var(--paper); }
 body[data-section="radio"] .hm-all{ align-self:flex-start; min-height:44px; font:400 1rem var(--f-body); color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
 @media (hover:hover){ body[data-section="radio"] .hm-tile:hover .hm-pic{ background:var(--accent); color:var(--paper); } }
+
+/* radio-admin: Messages to listeners (in-app notes composer, 31 Dec 2026) */
+.nm-grid{ display:grid; grid-template-columns:1fr; gap:1.2rem; }
+@media (min-width:860px){ .nm-grid{ grid-template-columns:1.1fr .9fr; } }
+.nm-fields{ display:flex; flex-direction:column; gap:.75rem; }
+.nm-fields label{ display:flex; flex-direction:column; gap:.3rem; font-size:.9rem; font-weight:600; }
+.nm-fields label[hidden]{ display:none; }
+.nm-fields input:not([type=checkbox]), .nm-fields textarea, .nm-fields select, #nmKey{ font:inherit; font-weight:400; padding:.6rem .7rem;
+  border:1px solid var(--line); border-radius:10px; background:var(--paper); color:var(--ink); min-height:44px; box-sizing:border-box; width:100%; }
+.nm-fields textarea{ font-family:var(--f-body), "Manjari", sans-serif; }
+.nm-fields .nm-check{ flex-direction:row; align-items:center; gap:.6rem; font-weight:400; min-height:44px; }
+.nm-fields .nm-check input{ width:22px; height:22px; }
+.nm-two{ display:grid; grid-template-columns:1fr 1fr; gap:.7rem; }
+.nm-prev{ background:#2b2b30; border-radius:18px; padding:1.2rem; }
+.nm-dlg{ background:#fbf7f1; color:#2a2026; border-radius:22px; padding:1.1rem 1.2rem; max-width:360px; margin:0 auto;
+  font-family:"Manjari", var(--f-body), sans-serif; box-shadow:0 8px 30px rgba(0,0,0,.35); }
+.nm-dlg img{ width:100%; border-radius:12px; display:block; margin-bottom:.8rem; }
+.nm-dlg h4{ margin:0 0 .4rem; font-size:1.25rem; }
+.nm-dlg p{ margin:0 0 .6rem; line-height:1.5; }
+.nm-btns{ display:flex; justify-content:flex-end; gap:1.1rem; flex-wrap:wrap; color:#6B2D5C; font-family:var(--f-display); font-size:.95rem; }
+.nm-prev .ow-note{ color:#ddd; margin:.8rem 0 0; }
+.nm-warn{ color:#ffb4a8; font-size:.9rem; margin:.4rem 0 0; }
+.nm-msg{ font-weight:600; color:var(--ink); }
+.nm-row{ display:flex; gap:.8rem; align-items:flex-start; }
+.nm-row img{ width:56px; height:56px; object-fit:cover; border-radius:8px; flex:none; }
+.nm-row b{ display:block; }
+#nmKeyBox summary{ cursor:pointer; min-height:44px; display:flex; align-items:center; font-weight:600; }
+#nmKey{ flex:1 1 220px; width:auto; }
