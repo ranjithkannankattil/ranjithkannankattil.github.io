@@ -225,7 +225,7 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   Later start days wait in `radio-notes-scheduled.json`; `scheduled-notes.yml` (hourly, no Claude) runs `scripts/publish_scheduled_notes.py`
   to move them in once the day has begun in India.
 - **One exception he allowed (31 Dec 2026)**: the `new-year-2027` note links straight to his +91 WhatsApp (wa.me) for the New Year
-  "Say Hi to Dev" button. Only for that note; take it out when the note ends (7 Jan 2027). Everything else keeps the no-phone rule.
+  "Say Hi to Dev" button. Only for that note; take it out when the note ends (after 2 Jan 2027). Everything else keeps the no-phone rule.
 - **In-app notes show once** (his rule, 31 Dec 2026): new notes get `"times": 1` unless he says otherwise.
 - **Android TV** (on `radio-native-dev`, not released yet): `TvActivity.kt` (rows of stations for the remote, big player, always dark),
   its own LEANBACK launcher entry and banner. `tv-test.yml` drives it on an Android TV emulator (screenshots + video to branch
