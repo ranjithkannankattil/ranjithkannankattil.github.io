@@ -114,7 +114,7 @@ object Shortcuts {
 
     /** Pure: two letters for a station's icon ("Radio Mirchi" -> "RM", "Mala90" -> "MA"). */
     fun initials(name: String): String {
-        val w = name.split(Regex("[\\s\\-·|]+")).filter { it.any(Char::isLetterOrDigit) && it.lowercase() !in setOf("radio", "fm", "the") }
+        val w = name.split(Regex("[\\s\\-·|]+")).filter { it.any(Char::isLetterOrDigit) && it.lowercase() != "the" }
         return when {
             w.size >= 2 -> "${w[0].first { c -> c.isLetterOrDigit() }}${w[1].first { c -> c.isLetterOrDigit() }}"
             w.size == 1 -> w[0].filter(Char::isLetterOrDigit).take(2)
