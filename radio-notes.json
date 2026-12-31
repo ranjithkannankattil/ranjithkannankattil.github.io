@@ -2,38 +2,16 @@
  "_help": "Messages shown inside the Radio Velvet app (version 2.3.5 and later), one per app start. Fields: id (unique; change it to show a note again), to (web = website app, play = Google Play app, all), times (how many times each person sees it), until (last day, yyyy-mm-dd, optional), title, text (blank line = new paragraph), button + link (optional; a link 'whatsapp:<message>' opens a WhatsApp chat with Ranjith with that message typed in), sayTimes (true adds 'This note is shown only N times').",
  "notes": [
   {
-   "id": "tribute-k-jayakumar",
+   "id": "radio-kiosk-fort-kochi-2026-12-31",
    "to": "all",
    "times": 1,
-   "until": "2026-12-31",
-   "title": "ആദരാഞ്ജലികൾ",
-   "text": "കവിയും ഗാനരചയിതാവുമായ കെ. ജയകുമാർ (1952–2026) വിടവാങ്ങി.",
-   "image": "https://media.ranjithkb.com/radio/notes/k-jayakumar-2026-12-27.jpg",
-   "imageAlt": "ആദരാഞ്ജലികൾ: കെ. ജയകുമാറിന്റെ ചിത്രവും പേരും, 1952–2026, Radio Velvet",
-   "share": true,
-   "shareText": "ആദരാഞ്ജലികൾ · കെ. ജയകുമാർ (1952–2026) · Radio Velvet"
-  },
-  {
-   "id": "channel-2026-12-10",
-   "to": "all",
-   "times": 1,
-   "sayTimes": true,
-   "until": "2027-03-31",
-   "title": "Follow Radio Velvet on WhatsApp",
-   "text": "Radio Velvet now has a WhatsApp channel: new stations, the station of the week and festival specials.\n\nIt's a channel, so your phone number stays private. Only Radio Velvet posts, and you can react with emoji.",
+   "until": "2027-01-31",
+   "title": "റേഡിയോ ഓർമ്മകൾ",
+   "text": "ഫോർട്ട് കൊച്ചി ചിൽഡ്രൻസ് പാർക്കിലെ റേഡിയോ കിയോസ്ക് (1951). നിങ്ങളുടെ റേഡിയോ ഓർമ്മകൾ Radio Velvet WhatsApp ചാനലിൽ പങ്കുവയ്ക്കൂ.",
+   "image": "https://media.ranjithkb.com/radio/notes/fort-kochi-radio-kiosk-2026-12-31.jpg",
+   "imageAlt": "ഫോർട്ട് കൊച്ചി ചിൽഡ്രൻസ് പാർക്കിലെ 1951-ലെ റേഡിയോ കിയോസ്ക്; ചിത്രങ്ങളും വാക്കുകളും: സന ഫാത്തിമ",
    "button": "Follow on WhatsApp",
    "link": "https://whatsapp.com/channel/0029Vb9lJKUFsn0jlWhPSt3v"
-  },
-  {
-   "id": "play-only-2026-12-04",
-   "to": "web",
-   "times": 5,
-   "sayTimes": true,
-   "until": "2027-06-30",
-   "title": "Get Radio Velvet from Google Play",
-   "text": "Radio Velvet is now on Google Play, and this downloaded version won't get any more updates.\n\nOpen Google Play and tap Install or Update. It's the same app, so your favourites and settings stay, and from then on it updates by itself.\n\nIf Play says it can't install, uninstall this app first, then install it from Play (sign in again to get your favourites back).",
-   "button": "Open Google Play",
-   "link": "https://play.google.com/store/apps/details?id=com.ranjithkb.radio"
   }
  ]
 }
