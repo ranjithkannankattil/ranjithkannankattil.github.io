@@ -157,4 +157,12 @@ try:
         tap(tab[-1]); time.sleep(10); screen("home")
 except Exception as e:
     print("home picture skipped:", e)
+# and the big player (its new Back to / home-screen row, 2.13), opened from the mini player; never fails the test
+try:
+    mini = [b for t, d, b in nodes() if t.lower() in ("live radio", "connecting…")]
+    if mini:
+        tap(mini[-1]); time.sleep(6); screen("player")
+        sh("adb shell input keyevent KEYCODE_BACK"); time.sleep(2)
+except Exception as e:
+    print("player picture skipped:", e)
 print("SMOKE TEST PASSED on the shrunk app")
