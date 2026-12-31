@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
-      APP_VERSION: "2.12.3"
+      APP_VERSION: "2.13.0"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -49,6 +49,10 @@ jobs:
             echo "Version ${APP_VERSION} · released $(TZ=Europe/Rome date '+%-d %b %Y, %H:%M %Z')"
             echo
             echo "What's new:"
+            echo "- Back to your last station with one tap, from the player"
+            echo "- Mono, for listening with one earbud (Settings, Sound)"
+            echo "- Home screen shortcuts: hold the app icon for your favourites, or add a station to your home screen"
+            echo "- Search in Settings"
             echo "- A message from Radio Velvet no longer comes back once you tap one of its buttons"
             echo "- Station logos fill their tiles: no more wide white border around them"
             echo "- Smoother scrolling through long station lists"

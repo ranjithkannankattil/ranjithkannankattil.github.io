@@ -101,7 +101,18 @@ val PoppinsType: Typography get() = Typography(
 class MainActivity : ComponentActivity() {
     private var controller by mutableStateOf<MediaController?>(null)
 
-    override fun onNewIntent(intent: android.content.Intent) { super.onNewIntent(intent); handleSignIn(intent) }
+    override fun onNewIntent(intent: android.content.Intent) {
+        super.onNewIntent(intent); setIntent(intent); handleSignIn(intent)
+        controller?.let { playShortcut(it) }     // a home-screen shortcut tapped while the app was already open
+    }
+
+    /** A home-screen shortcut (2.13) opened the app: play its station, once. */
+    private fun playShortcut(c: MediaController): Boolean {
+        val (s, lang) = Shortcuts.stationOf(intent) ?: return false
+        intent?.action = null                       // turning the phone or coming back mustn't start it again
+        c.setMediaItems(listOf(s.toItem(lang)), 0, 0); c.prepare(); c.play()
+        return true
+    }
 
     private fun handleSignIn(intent: android.content.Intent?) {
         val u = intent?.data ?: return
@@ -176,6 +187,7 @@ class MainActivity : ComponentActivity() {
         val token = SessionToken(this, ComponentName(this, PlaybackService::class.java))
         val f = MediaController.Builder(this, token).buildAsync()
         f.addListener({ val c = f.get(); controller = c
+            if (playShortcut(c)) return@addListener
             if (opened && shouldAutoPlay(Theme.prefs(this).getBoolean("autoPlay", false), c.isPlaying, intent?.data != null,
                     intent?.action)) {
                 AutoPlayLog.last = if (c.mediaItemCount > 0) "play" else "resume"
@@ -188,6 +200,9 @@ class MainActivity : ComponentActivity() {
     override fun onStop() {
         Lang.applyToPhone(this)   // a language picked in Settings reaches the phone now, out of sight (no flash)
         stoppedAt = android.os.SystemClock.elapsedRealtime()
+        // the stations offered when the app icon is held: first favourites, then recent ones (2.13)
+        val app = applicationContext
+        lifecycleScope.launch(Dispatchers.IO) { Shortcuts.update(app) { st -> st.col.replace('-', ' ').replaceFirstChar { it.uppercase() } } }
         controller?.release(); controller = null
         super.onStop()
     }

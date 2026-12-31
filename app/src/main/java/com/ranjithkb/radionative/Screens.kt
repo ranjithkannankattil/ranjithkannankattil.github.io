@@ -35,6 +35,7 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.ProgressBarRangeInfo
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -200,78 +201,102 @@ fun SettingsScreen(close: () -> Unit, scroll: androidx.compose.foundation.Scroll
     fun save() = Theme.save(ctx)
     // 2.10: grouped cards, one look per kind of item. The scroll position is kept by the caller, so coming back
     // from Data saver, Colour theme… lands where you were.
+    // 2.13 (a listener's ask): a search box at the top; typing keeps only the settings that match
+    var q by remember { mutableStateOf("") }
+    fun m(vararg en: String) = SettingsSearch.matches(q, *en, *en.map { t(it) }.toTypedArray())
     SubPage(t("Settings"), close, scrollState = scroll) {
-        Group(t("Language")) {
+        OutlinedTextField(q, { q = it }, Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp).testTag("settings-search"),
+            placeholder = { Text(t("Search settings")) }, singleLine = true,
+            leadingIcon = { Icon(Icons.Outlined.Search, null) },
+            trailingIcon = { if (q.isNotEmpty()) IconButton({ q = "" }, Modifier.size(44.dp)) { Icon(Icons.Outlined.Close, t("Clear")) } },
+            shape = RoundedCornerShape(24.dp))
+        val lang = m("App language", "Language", "Malayalam", "Hindi", "English")
+        if (lang) Group(t("Language")) {
             PickItem(t("App language"), Lang.CODES.map { Lang.NAMES_EN[it] ?: it }, Lang.CODES.indexOf(Lang.code),
                 icon = Icons.Outlined.Language) { Lang.set(ctx, Lang.CODES[it]) }
         }
-        Group(t("Look")) {
-            NavItem(t("Colour theme"), (THEMES.find { it.id == Theme.themeId }?.name ?: "Velvet") + " · " +
+        val lk = listOf(m("Colour theme", "Color", "Dark", "Light", "Theme"), m("Player look", "Radio look", "Era"), m("Text and font", "Font", "Text size", "Large"),
+            m("Visualiser", "Visualizer"), m("Row size", "Compact", "Spacing"), m("Station icons", "Logos", "Icons"))
+        if (lk.any { it }) Group(t("Look")) {
+            var first = true
+            @Composable fun sep() { if (!first) RowLine(); first = false }
+            if (lk[0]) { sep(); NavItem(t("Colour theme"), (THEMES.find { it.id == Theme.themeId }?.name ?: "Velvet") + " · " +
                 when (Theme.mode) { "light" -> t("Light"); "dark" -> t("Dark"); else -> t("follows the phone") },
-                icon = Icons.Outlined.Palette) { open("themes") }
-            RowLine()
-            NavItem(t("Player look"), Eras.byId(Theme.look)?.name ?: "Standard", drawable = R.drawable.ln_radio) { open("look") }
-            RowLine()
-            NavItem(t("Text and font"), (FONTS.find { it.id == Theme.font }?.name ?: "Jost") + " · " +
+                icon = Icons.Outlined.Palette) { open("themes") } }
+            if (lk[1]) { sep(); NavItem(t("Player look"), Eras.byId(Theme.look)?.name ?: "Standard", drawable = R.drawable.ln_radio) { open("look") } }
+            if (lk[2]) { sep(); NavItem(t("Text and font"), (FONTS.find { it.id == Theme.font }?.name ?: "Jost") + " · " +
                 listOf(t("Normal"), t("Large"), t("Extra large"))[Theme.text.coerceIn(0, 2)],
-                icon = Icons.Outlined.TextFields) { open("text") }
-            RowLine()
-            NavItem(t("Visualiser"), if (Theme.viz == "off") t("Off") else Theme.viz.replaceFirstChar { it.uppercase() },
-                icon = Icons.Outlined.GraphicEq) { open("viz") }
-            RowLine()
-            PickItem(t("Row size"), listOf(t("Compact"), t("Comfortable"), t("Expanded")), Theme.spacing,
-                icon = Icons.Outlined.ViewAgenda) { Theme.spacing = it; save() }
-            RowLine()
-            PickItem(t("Station icons"), listOf(t("Original colours"), t("Theme colour")), if (Theme.icons == "theme") 1 else 0,
-                icon = Icons.Outlined.Palette) { Theme.icons = if (it == 1) "theme" else "original"; save() }
+                icon = Icons.Outlined.TextFields) { open("text") } }
+            if (lk[3]) { sep(); NavItem(t("Visualiser"), if (Theme.viz == "off") t("Off") else Theme.viz.replaceFirstChar { it.uppercase() },
+                icon = Icons.Outlined.GraphicEq) { open("viz") } }
+            if (lk[4]) { sep(); PickItem(t("Row size"), listOf(t("Compact"), t("Comfortable"), t("Expanded")), Theme.spacing,
+                icon = Icons.Outlined.ViewAgenda) { Theme.spacing = it; save() } }
+            if (lk[5]) { sep(); PickItem(t("Station icons"), listOf(t("Original colours"), t("Theme colour")), if (Theme.icons == "theme") 1 else 0,
+                icon = Icons.Outlined.Palette) { Theme.icons = if (it == 1) "theme" else "original"; save() } }
         }
-        Group(t("Favourites")) {
-            PickItem(t("Show favourites as"), listOf(t("List"), t("Tiles")), if (Theme.favTiles) 1 else 0,
+        val fv = listOf(m("Show favourites as", "Favourites", "Favorites", "Tiles", "List"), m("Your own stations", "Add a link", "Own"))
+        if (fv.any { it }) Group(t("Favourites")) {
+            if (fv[0]) PickItem(t("Show favourites as"), listOf(t("List"), t("Tiles")), if (Theme.favTiles) 1 else 0,
                 drawable = R.drawable.ln_heart) { Theme.favTiles = it == 1; save() }
-            RowLine()
-            val own = remember { OwnStations.list(ctx).size }
-            NavItem(t("Your own stations"), if (own > 0) "$own" else t("Add a link"), icon = Icons.Outlined.AddLink) { open("own") }
+            if (fv[0] && fv[1]) RowLine()
+            if (fv[1]) { val own = remember { OwnStations.list(ctx).size }
+                NavItem(t("Your own stations"), if (own > 0) "$own" else t("Add a link"), icon = Icons.Outlined.AddLink) { open("own") } }
         }
-        Group(t("Sound")) {
-            NavItem(t("Equaliser"), if (Eq.on(ctx)) Eq.preset(ctx) else t("Off"), icon = Icons.Outlined.Tune) { open("eq") }
-            RowLine()
-            var even by remember { mutableStateOf(EvenVolume.on.also { EvenVolume.load(ctx) }) }
-            ToggleItem(t("Even volume"), even, icon = Icons.Outlined.GraphicEq,
-                sub = t("Every station at about the same loudness, so changing station never jumps")) { even = it; EvenVolume.set(ctx, it) }
+        val sd = listOf(m("Equaliser", "Equalizer", "Bass", "Treble", "Sound"), m("Even volume", "Volume", "Loudness", "Normalise", "Normalize", "Sound"),
+            m("Mono", "Stereo", "Earbud", "One ear", "Sound"))
+        if (sd.any { it }) Group(t("Sound")) {
+            var first = true
+            @Composable fun sep() { if (!first) RowLine(); first = false }
+            if (sd[0]) { sep(); NavItem(t("Equaliser"), if (Eq.on(ctx)) Eq.preset(ctx) else t("Off"), icon = Icons.Outlined.Tune) { open("eq") } }
+            if (sd[1]) { sep()
+                var even by remember { mutableStateOf(EvenVolume.on.also { EvenVolume.load(ctx) }) }
+                ToggleItem(t("Even volume"), even, icon = Icons.Outlined.GraphicEq,
+                    sub = t("Every station at about the same loudness, so changing station never jumps")) { even = it; EvenVolume.set(ctx, it) } }
+            if (sd[2]) { sep()
+                // 2.13 (a listener's ask): one earbud in, the whole song still heard
+                var mono by remember { mutableStateOf(Mono.on.also { Mono.load(ctx) }) }
+                ToggleItem(t("Mono"), mono, icon = Icons.Outlined.Hearing,
+                    sub = t("Both ears hear the same sound. For listening with one earbud.")) { mono = it; Mono.set(ctx, it) } }
         }
-        Group(t("Data and playback")) {
-            NavItem(t("Data saver"), when (DataSaver.mode) { DataSaver.ON -> t("Always"); DataSaver.MOBILE -> t("On mobile data"); else -> t("Off") } +
+        val dp = listOf(m("Data saver", "Data", "Mobile data"), m("Carry on after videos", "Resume", "Video"), m("Simple mode", "Big buttons", "Simple"),
+            m("Play the last station on opening", "Auto play", "Autoplay", "Opening", "Car"))
+        if (dp.any { it }) Group(t("Data and playback")) {
+            var first = true
+            @Composable fun sep() { if (!first) RowLine(); first = false }
+            if (dp[0]) { sep(); NavItem(t("Data saver"), when (DataSaver.mode) { DataSaver.ON -> t("Always"); DataSaver.MOBILE -> t("On mobile data"); else -> t("Off") } +
                 " · " + DataUse.size(DataUse.thisMonth(ctx).let { it.first + it.second }) + " " + t("this month"),
-                icon = Icons.Outlined.DataSaverOn) { open("data") }
-            RowLine()
-            ToggleItem(t("Carry on after videos"), Theme.resume, icon = Icons.Outlined.Replay,
-                sub = t("The radio comes back after a video in another app. Never during calls.")) { Theme.resume = it; save() }
-            RowLine()
+                icon = Icons.Outlined.DataSaverOn) { open("data") } }
+            if (dp[1]) { sep(); ToggleItem(t("Carry on after videos"), Theme.resume, icon = Icons.Outlined.Replay,
+                sub = t("The radio comes back after a video in another app. Never during calls.")) { Theme.resume = it; save() } }
             // 2.10.2: back to the big-button Simple mode (its own Settings has "Switch to the full app")
-            ToggleItem(t("Simple mode"), Theme.simple, icon = Icons.Outlined.TouchApp,
-                sub = t("Big buttons and big letters. Just your stations: play, stop, next.")) { Theme.simple = it; save() }
-            RowLine()
-            ToggleItem(t("Play the last station on opening"), Theme.autoPlay, icon = Icons.Outlined.PlayCircle,
-                sub = t("Opening the app, on the phone or in the car, starts the station you last played")) { Theme.autoPlay = it; save() }
+            if (dp[2]) { sep(); ToggleItem(t("Simple mode"), Theme.simple, icon = Icons.Outlined.TouchApp,
+                sub = t("Big buttons and big letters. Just your stations: play, stop, next.")) { Theme.simple = it; save() } }
+            if (dp[3]) { sep(); ToggleItem(t("Play the last station on opening"), Theme.autoPlay, icon = Icons.Outlined.PlayCircle,
+                sub = t("Opening the app, on the phone or in the car, starts the station you last played")) { Theme.autoPlay = it; save() } }
         }
-        InfoText(t("Data saver plays each station's lightest link and skips song pictures, for ships, villages and patchy signal."))
-        Group(t("Feedback")) {
-            NavItem(t("Suggest a station"), sub = t("A link, or just its name"), icon = Icons.Outlined.AddCircleOutline) { open("request") }
-            RowLine()
-            NavItem(t("Request a feature"), sub = t("Something you wish the app did"), icon = Icons.Outlined.Lightbulb) { open("feature") }
-            RowLine()
-            NavItem(t("Send a thank-you note"), sub = t("A few words to the person who makes it"), drawable = R.drawable.ln_heart) { open("thanks") }
-            RowLine()
-            NavItem(t("Rate on Google Play"), sub = t("Helps others find Radio Velvet"), drawable = R.drawable.ln_star) {
-                openUrl(ctx, "https://play.google.com/store/apps/details?id=com.ranjithkb.radio") }
+        if (q.isBlank()) InfoText(t("Data saver plays each station's lightest link and skips song pictures, for ships, villages and patchy signal."))
+        val fb = listOf(m("Suggest a station", "Request", "Station"), m("Request a feature", "Feature", "Idea"), m("Send a thank-you note", "Thank"),
+            m("Rate on Google Play", "Rate", "Review", "Play"))
+        if (fb.any { it }) Group(t("Feedback")) {
+            var first = true
+            @Composable fun sep() { if (!first) RowLine(); first = false }
+            if (fb[0]) { sep(); NavItem(t("Suggest a station"), sub = t("A link, or just its name"), icon = Icons.Outlined.AddCircleOutline) { open("request") } }
+            if (fb[1]) { sep(); NavItem(t("Request a feature"), sub = t("Something you wish the app did"), icon = Icons.Outlined.Lightbulb) { open("feature") } }
+            if (fb[2]) { sep(); NavItem(t("Send a thank-you note"), sub = t("A few words to the person who makes it"), drawable = R.drawable.ln_heart) { open("thanks") } }
+            if (fb[3]) { sep(); NavItem(t("Rate on Google Play"), sub = t("Helps others find Radio Velvet"), drawable = R.drawable.ln_star) {
+                openUrl(ctx, "https://play.google.com/store/apps/details?id=com.ranjithkb.radio") } }
         }
-        InfoText(t("Radio Velvet is one person's hobby, made in spare time, so a reply can take a few days. Every message is read."))
-        VersionCard(update)
-        Box(Modifier.fillMaxWidth().padding(top = 14.dp), contentAlignment = Alignment.Center) {
-            TextButton({ Theme.themeId = "velvet"; Theme.mode = "phone"; Theme.text = 0; Theme.font = "jost"; Theme.spacing = 1; Theme.viz = "off"
-                Theme.look = "std"; Theme.lookColours = "original"; save() }, Modifier.heightIn(min = 48.dp)) {
-                Text(t("Reset to the original look"), color = Soft, fontSize = 14.sp) }
-        }
+        val any = lang || lk.any { it } || fv.any { it } || sd.any { it } || dp.any { it } || fb.any { it }
+        if (!any) InfoText(t("No setting matches that. Try another word."))
+        if (q.isBlank()) {
+            InfoText(t("Radio Velvet is one person's hobby, made in spare time, so a reply can take a few days. Every message is read."))
+            VersionCard(update)
+            Box(Modifier.fillMaxWidth().padding(top = 14.dp), contentAlignment = Alignment.Center) {
+                TextButton({ Theme.themeId = "velvet"; Theme.mode = "phone"; Theme.text = 0; Theme.font = "jost"; Theme.spacing = 1; Theme.viz = "off"
+                    Theme.look = "std"; Theme.lookColours = "original"; save() }, Modifier.heightIn(min = 48.dp)) {
+                    Text(t("Reset to the original look"), color = Soft, fontSize = 14.sp) }
+            }
+        } else if (m("App version", "Update", "What's new", "Version")) VersionCard(update)
     }
 }
 

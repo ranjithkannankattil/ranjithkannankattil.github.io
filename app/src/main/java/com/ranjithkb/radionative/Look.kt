@@ -26,6 +26,7 @@ import androidx.compose.material.icons.outlined.PushPin
 import androidx.compose.material.icons.outlined.Add
 import androidx.compose.material.icons.outlined.Mic
 import androidx.compose.material.icons.outlined.Radio
+import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.graphics.graphicsLayer
@@ -786,6 +787,32 @@ fun PlayerContent(now: NowState, c: androidx.media3.session.MediaController?, la
                             .basicMarquee(iterations = Int.MAX_VALUE, initialDelayMillis = 2500, repeatDelayMillis = 2000, velocity = 30.dp))
                     // side by side: the stars and Comments share one line when the player is laid out wide
                     if (wide) Row(verticalAlignment = Alignment.CenterVertically) { rating() } else rating()
+                    // 2.13 (a listener's ask): back to the station before this one with one tap, and home-screen pinning
+                    val nowKey = now.id?.removePrefix("st|")
+                    val other = remember(nowKey) { QuickSwitch.other(Recent.all(pctx), nowKey) }
+                    val pinOk = remember { Shortcuts.canPin(pctx) }
+                    if (other != null || (pinOk && nowKey != null)) Row(Modifier.padding(top = if (wide) 2.dp else 6.dp),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
+                        if (other != null) Row(Modifier.heightIn(min = 44.dp).clip(RoundedCornerShape(22.dp)).border(1.dp, Line, RoundedCornerShape(22.dp))
+                            .clickable(onClickLabel = t("Back to") + " " + other.station.name) {
+                                c?.let { ctl -> ctl.setMediaItems(listOf(other.station.toItem(other.lang)), 0, 0); ctl.prepare(); ctl.play() } }
+                            .testTag("quick-switch").padding(horizontal = 14.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Text("⇄", fontSize = 16.sp, color = AccentText)
+                            Text(t("Back to") + " " + other.station.name, fontSize = 13.sp, color = AccentText, maxLines = 1,
+                                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                                modifier = Modifier.padding(start = 6.dp).widthIn(max = 190.dp))
+                        }
+                        if (pinOk && nowKey != null) {
+                            val here = remember(nowKey) { Recent.all(pctx).firstOrNull { it.station.key == nowKey } }
+                            if (here != null) Box(Modifier.size(44.dp).clip(CircleShape).border(1.dp, Line, CircleShape)
+                                .clickable(onClickLabel = t("Add to home screen")) {
+                                    if (!Shortcuts.pin(pctx, here.station, here.lang))
+                                        android.widget.Toast.makeText(pctx, t("Your home screen doesn't allow this"), android.widget.Toast.LENGTH_SHORT).show() }
+                                .testTag("pin-home"), contentAlignment = Alignment.Center) {
+                                Icon(Icons.Outlined.Home, t("Add to home screen"), Modifier.size(20.dp), tint = AccentText)
+                            }
+                        }
+                    }
                 }
         }
         val controlsPart: @Composable () -> Unit = {

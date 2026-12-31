@@ -191,7 +191,7 @@ class PlaybackService : MediaLibraryService() {
     override fun onCreate() {
         super.onCreate()
         Removed.load(this)
-        Crash.install(this); CarArt.init(this); DataUse.init(this); DataSaver.refresh(this); EvenVolume.load(this)
+        Crash.install(this); CarArt.init(this); DataUse.init(this); DataSaver.refresh(this); EvenVolume.load(this); Mono.load(this)
         // any other app making a sound (a WhatsApp sticker, a notification): Even volume holds still meanwhile
         runCatching { getSystemService(android.media.AudioManager::class.java)?.registerAudioPlaybackCallback(otherSounds, null) }
         player = ExoPlayer.Builder(this, VelvetRenderers(this))

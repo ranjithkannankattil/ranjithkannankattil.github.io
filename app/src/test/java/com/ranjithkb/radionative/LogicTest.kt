@@ -1020,4 +1020,45 @@ class LogicTest {
         val noisy = pic(50, 50, 0xFFFAFBF8.toInt(), 10, 10, 40, 40, O, ring = true)
         assertArrayEquals(intArrayOf(10, 10, 40, 40), logoBox(noisy, 50, 50, W))
     }
+
+    // 2.13: a listener's list (31 Dec 2026)
+    private fun st(id: String, name: String = id, col: String = "malayalam") = Station(id, name, "", listOf("https://x.example/$id"), col)
+    @Test fun monoMixesBothEars() {
+        assertEquals(0.toShort(), Mono.mix(1000, -1000))
+        assertEquals(1500.toShort(), Mono.mix(1000, 2000))
+        assertEquals((-32768).toShort(), Mono.mix(-32768, -32768))
+        assertEquals(32767.toShort(), Mono.mix(32767, 32767))
+    }
+    @Test fun quickSwitchFindsTheOtherStation() {
+        val r = listOf(Recent.Item(st("a"), "Malayalam", 3), Recent.Item(st("b"), "Malayalam", 2), Recent.Item(st("c"), "Tamil", 1))
+        assertEquals("malayalam:b", QuickSwitch.other(r, "malayalam:a")?.station?.key)
+        assertEquals("malayalam:a", QuickSwitch.other(r, "malayalam:b")?.station?.key)   // flip back
+        assertEquals("malayalam:a", QuickSwitch.other(r, null)?.station?.key)
+        assertNull(QuickSwitch.other(r.take(1), "malayalam:a"))
+    }
+    @Test fun shortcutsFavouritesFirstThenRecent() {
+        val favs = listOf(st("a"), st("b"))
+        val recent = listOf(Recent.Item(st("b"), "Malayalam", 3), Recent.Item(st("c"), "Malayalam", 2), Recent.Item(st("d"), "Malayalam", 1), Recent.Item(st("e"), "Malayalam", 0))
+        assertEquals(listOf("a", "b", "c", "d"), Shortcuts.pick(favs, recent).map { it.first.id })
+        assertEquals("RM", Shortcuts.initials("Radio Mirchi Malayalam"))
+        assertEquals("MA", Shortcuts.initials("Mala90"))
+        assertEquals("KY", Shortcuts.initials("KJ Yesudas Hits"))
+        assertEquals("RV", Shortcuts.initials("—"))
+    }
+    @Test fun shortcutIntentRoundTrip() {
+        val ctx = RuntimeEnvironment.getApplication()
+        val i = Shortcuts.intent(ctx, st("anbu", "Anbu FM"), "Malayalam")
+        val (s, lang) = Shortcuts.stationOf(i)!!
+        assertEquals("malayalam:anbu", s.key); assertEquals("Anbu FM", s.name); assertEquals("Malayalam", lang)
+        assertNull(Shortcuts.stationOf(android.content.Intent(android.content.Intent.ACTION_MAIN)))
+        val bad = Shortcuts.intent(ctx, Station("x", "X", "", listOf("file:///sdcard/a.mp3"), "malayalam"), "")
+        assertNull(Shortcuts.stationOf(bad))      // only web links
+    }
+    @Test fun settingsSearchMatches() {
+        assertTrue(SettingsSearch.matches("", "Mono"))
+        assertTrue(SettingsSearch.matches("mon", "Mono"))
+        assertTrue(SettingsSearch.matches("volume", "Even volume"))
+        assertTrue(SettingsSearch.matches("dat", "Data saver"))
+        assertFalse(SettingsSearch.matches("bluetooth", "Mono", "Stereo"))
+    }
 }
