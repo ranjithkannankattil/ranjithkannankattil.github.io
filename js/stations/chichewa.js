@@ -237,7 +237,9 @@ window.STATIONS = [
     "streams": [
       "https://play.streamafrica.net/vol"
     ],
-    "offline": true
+    "br": [
+      96
+    ]
   },
   {
     "id": "kasupe-radio",
@@ -548,4 +550,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

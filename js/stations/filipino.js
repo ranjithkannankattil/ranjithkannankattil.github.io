@@ -1041,7 +1041,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.hornhost.com/8066/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "offline": true
   },
   {
     "id": "88-9-nc-fm",
@@ -1186,4 +1187,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

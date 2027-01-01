@@ -23,7 +23,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      0
+      48
     ]
   },
   {
@@ -240,7 +240,9 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -1137,9 +1139,7 @@ window.STATIONS = [
       "https://cast1.my-control-panel.com/proxy/sibukafm/sibuka"
     ],
     "added": "2026-12-11",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "mikwekwe-fm",
@@ -1245,9 +1245,7 @@ window.STATIONS = [
       "https://xfm-atunwadigital.streamguys1.com/xfm"
     ],
     "added": "2026-12-13",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "560-power-country",
@@ -1785,4 +1783,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

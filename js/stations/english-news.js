@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      95
+      97
     ]
   },
   {
@@ -866,7 +866,10 @@ window.STATIONS = [
       "https://mainradiostreaming.zbc.co.zw:8020/national.mp3"
     ],
     "added": "2026-10-31",
-    "where": "Zimbabwe"
+    "where": "Zimbabwe",
+    "br": [
+      192
+    ]
   },
   {
     "id": "wbez-91-5-chicago-public-radio",
@@ -1748,7 +1751,7 @@ window.STATIONS = [
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      47
+      48
     ]
   },
   {
@@ -1815,7 +1818,7 @@ window.STATIONS = [
     "added": "2026-11-12",
     "where": "Ghana",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -1864,10 +1867,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-13",
     "where": "US",
-    "br": [
-      128,
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rthk-radio-3",
@@ -1909,4 +1909,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

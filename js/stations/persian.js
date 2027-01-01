@@ -131,6 +131,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://ic2326.c1261.fastserv.com/rm128"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -474,7 +477,19 @@ window.STATIONS = [
     "streams": [
       "https://radio.persianvip.com:8888/;"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "rfi-persian",
+    "name": "RFI Persian",
+    "category": "music",
+    "streams": [
+      "https://rfienpersan64k.ice.infomaniak.ch/rfienpersan-64k.mp3"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

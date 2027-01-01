@@ -230,7 +230,9 @@ window.STATIONS = [
     "streams": [
       "https://enacast.com/laplanaradio/streams/HD"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "montserrat-radio",
@@ -826,10 +828,7 @@ window.STATIONS = [
     "streams": [
       "https://radiohostafrancs.cat/directe.mp3"
     ],
-    "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "added": "2026-10-27"
   },
   {
     "id": "radio-l-om",
@@ -1500,9 +1499,7 @@ window.STATIONS = [
       "https://icecast.kickfm.eu/mp3-high"
     ],
     "added": "2026-12-10",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "radio-voltrega",
@@ -1757,4 +1754,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

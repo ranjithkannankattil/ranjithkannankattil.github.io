@@ -872,7 +872,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-29",
     "br": [
-      70
+      71
     ]
   },
   {
@@ -1478,7 +1478,19 @@ window.STATIONS = [
     "streams": [
       "https://icy1.mpbnl.nl/radionostalgia.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "balkan-party-radio",
+    "name": "Balkan Party Radio",
+    "category": "music",
+    "streams": [
+      "https://a13.my-control-panel.com/listen/balkan_party_radio_/radio.mp3"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

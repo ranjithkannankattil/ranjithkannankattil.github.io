@@ -1063,7 +1063,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.bigfm.de/balkan/mp3-128/onlineradiobox"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-sumadinac",
@@ -1716,4 +1719,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

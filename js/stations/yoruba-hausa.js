@@ -285,7 +285,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/zmvhwhtzgxxtv"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "apala-radio",
@@ -294,7 +297,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/fqcszwwxra0uv"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "arewa-radio",
@@ -303,7 +309,37 @@ window.STATIONS = [
     "streams": [
       "https://arewa931-atunwadigital.streamguys1.com/arewa931"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "freedom-radio-kano",
+    "name": "Freedom Radio Kano",
+    "category": "news",
+    "streams": [
+      "https://stream.zeno.fm/t8bhnmek8mzuv"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "alsiyada-hausa",
+    "name": "Alsiyada - Hausa",
+    "category": "devotional",
+    "streams": [
+      "https://tijaniyyah.asuscomm.com:8000/stream/9/"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "abokiya-nishadi-radio",
+    "name": "Abokiya Nishadi Radio",
+    "category": "music",
+    "streams": [
+      "https://radio.abokiyarnishadi.com/listen/abokiyar-nishadi/radio.mp3"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

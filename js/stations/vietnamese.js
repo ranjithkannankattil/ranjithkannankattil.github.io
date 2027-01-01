@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      73
+      202
     ]
   },
   {
@@ -60,7 +60,8 @@ window.STATIONS = [
     ],
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "replay-news-tieng-viet-radio-tin-tuc-moi",
@@ -274,7 +275,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      683
+      689
     ]
   },
   {
@@ -305,7 +306,10 @@ window.STATIONS = [
     "streams": [
       "https://cdn20.swarm.v247.com/3rdout/radio.dfw/icecast.audio"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      256
+    ]
   },
   {
     "id": "viet-radio-houston-kgow-1560",
@@ -314,7 +318,37 @@ window.STATIONS = [
     "streams": [
       "https://cdn20.swarm.v247.com/3rdout/radio.hou.std2/icecast.audio"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      256
+    ]
+  },
+  {
+    "id": "tnradio-thai-nguyen",
+    "name": "TNRadio Thái Nguyên",
+    "category": "news",
+    "streams": [
+      "https://radio.thainguyentv.vn/hls/livestream.m3u8"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "radio-free-asia-channel-2",
+    "name": "Radio Free Asia - Channel 2",
+    "category": "news",
+    "streams": [
+      "https://c2.radioboss.fm/hls/1226/stream.m3u8"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "radio-free-asia-channel-3",
+    "name": "Radio Free Asia - Channel 3",
+    "category": "news",
+    "streams": [
+      "https://c21.radioboss.fm/hls/334/stream.m3u8"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

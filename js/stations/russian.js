@@ -678,7 +678,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -889,10 +889,7 @@ window.STATIONS = [
     "streams": [
       "https://pool.anison.fm:9000/AniSonFM(320)?"
     ],
-    "added": "2026-10-28",
-    "br": [
-      320
-    ]
+    "added": "2026-10-28"
   },
   {
     "id": "hit-fm",
@@ -1623,10 +1620,7 @@ window.STATIONS = [
     "streams": [
       "https://misato.ru-hoster.com:8037/stream"
     ],
-    "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "added": "2026-11-08"
   },
   {
     "id": "russian-hits",
@@ -1696,4 +1690,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

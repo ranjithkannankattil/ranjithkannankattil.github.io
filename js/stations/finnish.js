@@ -55,7 +55,8 @@ window.STATIONS = [
     ],
     "br": [
       138
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -219,6 +220,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://rollfm.online/"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -867,10 +871,7 @@ window.STATIONS = [
     "streams": [
       "https://alfafm.radiotaajuus.fi:9052/alfafm"
     ],
-    "added": "2026-12-31",
-    "br": [
-      128
-    ]
+    "added": "2026-12-31"
   },
   {
     "id": "yle-radio-1",
@@ -879,7 +880,10 @@ window.STATIONS = [
     "streams": [
       "https://yleradiolive5.akamaized.net/hls/live/20000869/yleradio1/master.m3u8"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-suomipop-klassikot",
@@ -888,7 +892,10 @@ window.STATIONS = [
     "streams": [
       "https://ext-stream-pl04.nm-elemental.nelonenmedia.fi/HEK/master.m3u8"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "hitmix-80s",
@@ -897,7 +904,37 @@ window.STATIONS = [
     "streams": [
       "https://ext-stream-pl09.nm-elemental.nelonenmedia.fi/HEH/master.m3u8"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "iskelma",
+    "name": "Iskelmä",
+    "category": "music",
+    "streams": [
+      "https://live-bauerfi.sharp-stream.com/fi_iskelma_128.mp3?direct=true&aw_0_1st.skey=1602676850"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "yle-radio-suomi-oulu",
+    "name": "Yle Radio Suomi Oulu",
+    "category": "news",
+    "streams": [
+      "https://yleradiolive5.akamaized.net/hls/live/20000890/ylers-oulu/master.m3u8"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "auran-aallot",
+    "name": "Auran Aallot",
+    "category": "music",
+    "streams": [
+      "https://live-bauerfi.sharp-stream.com/fi_auranaallot_128.mp3?direct=true&aw_0_1st.skey=1602676850"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

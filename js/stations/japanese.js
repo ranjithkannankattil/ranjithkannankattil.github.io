@@ -271,9 +271,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://pool.anison.fm:9000/AniSonFM(320)?"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -429,7 +426,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1275
+      1243
     ]
   },
   {
@@ -441,7 +438,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      1456
+      2447
     ]
   },
   {
@@ -875,9 +872,7 @@ window.STATIONS = [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
     "added": "2026-10-29",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radio-gambaru",
@@ -1596,7 +1591,10 @@ window.STATIONS = [
     "streams": [
       "https://fmsetagaya834.out.airtime.pro/fmsetagaya834_c"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

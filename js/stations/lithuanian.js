@@ -226,7 +226,7 @@ window.STATIONS = [
       "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8"
     ],
     "br": [
-      89
+      90
     ]
   },
   {
@@ -594,7 +594,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.m-1.fm/lietus/LAB"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "lrt-100",
@@ -603,7 +606,10 @@ window.STATIONS = [
     "streams": [
       "https://stream-live.lrt.lt/radio_100/lrt_100.m3u8"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      326
+    ]
   },
   {
     "id": "m1-dance-workout",
@@ -612,7 +618,37 @@ window.STATIONS = [
     "streams": [
       "https://radio.m-1.fm/m-1dance/workout"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "lrt",
+    "name": "LRT",
+    "category": "music",
+    "streams": [
+      "https://stream-live.lrt.lt/radio_opus/lrt_opus.m3u8"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "super-fm-lithuania",
+    "name": "Super FM (Lithuania)",
+    "category": "music",
+    "streams": [
+      "https://stream.ehr.lt:8443/superfm"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "m1-plius-drive",
+    "name": "M1 Plius Drive",
+    "category": "music",
+    "streams": [
+      "https://radio.m-1.fm/m1plius/drive"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

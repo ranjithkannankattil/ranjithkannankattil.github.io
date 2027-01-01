@@ -157,7 +157,7 @@ window.STATIONS = [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP11.aac"
     ],
     "br": [
-      96
+      95
     ]
   },
   {
@@ -720,7 +720,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -732,7 +732,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -756,7 +756,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -824,7 +824,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -919,7 +919,9 @@ window.STATIONS = [
       "https://solid41.streamupsolutions.com/proxy/wrchdupm?mp=%2F%3Btype%3Dmp3"
     ],
     "added": "2026-12-04",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-100-premium",
@@ -966,7 +968,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      256
+      128
     ]
   },
   {
@@ -1014,7 +1016,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1202,7 +1204,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1214,7 +1216,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1226,7 +1228,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1274,7 +1276,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1286,7 +1288,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-11",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1345,7 +1347,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-27",
     "br": [
-      192
+      256
     ]
   },
   {
@@ -1357,7 +1359,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-31",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1391,7 +1393,10 @@ window.STATIONS = [
     "streams": [
       "https://netradio.classicpop.dk/80er"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "classic-pop-nordjylland",
@@ -1400,7 +1405,10 @@ window.STATIONS = [
     "streams": [
       "https://netradio.classicpop.dk/classicpopnordjylland"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "90-er-hits-classic-pop",
@@ -1409,7 +1417,37 @@ window.STATIONS = [
     "streams": [
       "https://netradio.classicpop.dk/90er"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "christmas-from-monaco",
+    "name": "Christmas from Monaco",
+    "category": "music",
+    "streams": [
+      "https://s5.radio.co/s062090cf4/listen"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "country-modern-rayo",
+    "name": "Country Modern (Rayo)",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/DK_HQ_RP30.aac"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "classic-pop-nordjylland-vest",
+    "name": "Classic Pop Nordjylland Vest",
+    "category": "music",
+    "streams": [
+      "https://netradio.classicpop.dk/classicpopnordjyllandvest"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

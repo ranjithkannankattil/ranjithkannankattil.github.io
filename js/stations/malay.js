@@ -463,7 +463,10 @@ window.STATIONS = [
     "streams": [
       "https://live.radiomuzik.com/muzikfm-audio-hls.m3u8"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      141
+    ]
   },
   {
     "id": "batu-pahat-fm",
@@ -481,7 +484,37 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SRIAMAN_FMAAC.aac"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "bintulu-fm",
+    "name": "Bintulu FM",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/BINTULU_FMAAC.aac"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "limbang-fm",
+    "name": "Limbang FM",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/LIMBANGAAC.aac"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "pahang-fm",
+    "name": "Pahang FM",
+    "category": "devotional",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/PAHANG_FMAAC.aac"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

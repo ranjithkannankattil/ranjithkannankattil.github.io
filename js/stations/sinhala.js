@@ -8,6 +8,9 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://a3.asurahosting.com/listen/ranfm/radio.mp3"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -429,7 +432,10 @@ window.STATIONS = [
     "streams": [
       "https://dc02.onlineradio.voaplus.com/rhythmfm"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "tharu-fm",
@@ -438,7 +444,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.starfm.lk:12265/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      320
+    ]
   },
   {
     "id": "mdn-radio-sri-lanka",
@@ -447,7 +456,37 @@ window.STATIONS = [
     "streams": [
       "https://eu2.fastcast4u.com/proxy/mapere00?mp=/1"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "shree-fm-100-0",
+    "name": "Shree FM 100.0",
+    "category": "music",
+    "streams": [
+      "https://a3.asurahosting.com/listen/shreefm/radio.mp3"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "fm-heart",
+    "name": "FM Heart",
+    "category": "music",
+    "streams": [
+      "https://cast3.my-control-panel.com/proxy/fmheartn/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "ridma-radio",
+    "name": "Ridma Radio",
+    "category": "music",
+    "streams": [
+      "https://usa3.fastcast4u.com/proxy/cbn1012?mp=/1"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

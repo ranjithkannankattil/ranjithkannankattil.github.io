@@ -44,7 +44,7 @@ window.STATIONS = [
     "br": [
       160,
       280,
-      280
+      128
     ]
   },
   {
@@ -127,7 +127,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      96
+      128
     ]
   },
   {
@@ -183,7 +183,7 @@ window.STATIONS = [
       "https://sverigesradio.se/topsy/direkt/213-lo-mp3.m3u"
     ],
     "br": [
-      86,
+      188,
       0
     ]
   },
@@ -235,7 +235,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      304,
+      328,
       128
     ]
   },
@@ -280,7 +280,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4kalm-mp3-96"
     ],
     "br": [
-      98
+      88
     ]
   },
   {
@@ -310,7 +310,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      144
+      164
     ]
   },
   {
@@ -387,7 +387,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      32
+      128
     ]
   },
   {
@@ -420,7 +420,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      312
+      288
     ]
   },
   {
@@ -512,7 +512,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-23",
     "br": [
-      102
+      114
     ]
   },
   {
@@ -607,7 +607,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      96
     ]
   },
   {
@@ -843,9 +843,7 @@ window.STATIONS = [
       "https://stream.k103.se/webradio.mp3"
     ],
     "added": "2026-12-03",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "leon-fm",
@@ -1168,7 +1166,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "br": [
-      110
+      184
     ]
   },
   {
@@ -1215,7 +1213,9 @@ window.STATIONS = [
       "https://lff.radiotaajuus.fi:9042/lff"
     ],
     "added": "2026-12-20",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "world-music-radio-wmr",
@@ -1354,10 +1354,7 @@ window.STATIONS = [
     "streams": [
       "https://sverigesradio.se/topsy/direkt/srapi/209.mp3"
     ],
-    "added": "2026-12-30",
-    "br": [
-      144
-    ]
+    "added": "2026-12-30"
   },
   {
     "id": "sveriges-radio-p4-skaraborg",
@@ -1366,7 +1363,10 @@ window.STATIONS = [
     "streams": [
       "https://live1.sr.se/p4skbg-aac-320"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      312
+    ]
   },
   {
     "id": "mix-megapol-goteborg-107-3",
@@ -1375,7 +1375,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerse-fm.sharp-stream.com/mixmegapolgbg_instream_se_mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "yle-vega-aboland",
@@ -1384,7 +1387,10 @@ window.STATIONS = [
     "streams": [
       "https://yleradiolive5.akamaized.net/hls/live/20000898/ylevega-aboland/master.m3u8"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

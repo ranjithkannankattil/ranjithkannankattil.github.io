@@ -75,9 +75,7 @@ window.STATIONS = [
     "streams": [
       "https://radio-trtradyo6.medya.trt.com.tr/master.m3u8"
     ],
-    "br": [
-      141
-    ]
+    "offline": true
   },
   {
     "id": "axa-rojava",
@@ -405,7 +403,10 @@ window.STATIONS = [
     "streams": [
       "https://a8.asurahosting.com:7730/radio.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "yagrto-radio-93-5fm",
@@ -414,7 +415,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/ud0wera9hy2vv"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kirkuk-fm",
@@ -423,7 +427,37 @@ window.STATIONS = [
     "streams": [
       "https://video1.getstreamhosting.com:8154/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "kurdish-radio",
+    "name": "Kurdish Radio",
+    "category": "music",
+    "streams": [
+      "https://a12.asurahosting.com/listen/kurdish_radio/radio.mp3"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "radio-sunnat-106-9-fm",
+    "name": "Radio Sunnat 106.9 FM",
+    "category": "music",
+    "streams": [
+      "https://a1.asurahosting.com:9380/radio.mp3"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "fecr-radyo",
+    "name": "Fecr Radyo",
+    "category": "news",
+    "streams": [
+      "https://yayin2.canliyayin.org:8934/;stream.mp3"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

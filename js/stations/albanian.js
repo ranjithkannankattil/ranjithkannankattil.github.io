@@ -945,7 +945,10 @@ window.STATIONS = [
     "streams": [
       "https://a1.asurahosting.com/listen/top_radio/radio.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "albaradio",
@@ -954,7 +957,10 @@ window.STATIONS = [
     "streams": [
       "https://aradmin.ch/listen/albaradio_-_/radio.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "rtk-radio-kosova-1",
@@ -963,7 +969,37 @@ window.STATIONS = [
     "streams": [
       "https://gjirafa-video-live.gjirafa.net/gjvideo-radio/radio-kosova-1/index.m3u8"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      910
+    ]
+  },
+  {
+    "id": "capital-fm-92-1-kosovo",
+    "name": "Capital FM 92.1 (Kosovo)",
+    "category": "news",
+    "streams": [
+      "https://cfm.albaservers.com:8012/live.m4a"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "radio-alba-folk-kline",
+    "name": "Radio Alba Folk (Klinë)",
+    "category": "music",
+    "streams": [
+      "https://server.radioalba.eu:8443/folk"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "radio-1-98-0-fm-peje",
+    "name": "Radio 1 98.0 FM (Pejë)",
+    "category": "music",
+    "streams": [
+      "https://ec6.yesstreaming.net:3430/stream"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

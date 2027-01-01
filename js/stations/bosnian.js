@@ -195,9 +195,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://live.radiomajevica.com:7520/live"
-    ],
-    "br": [
-      96
     ]
   },
   {
@@ -265,7 +262,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      128
+      0
     ]
   },
   {
@@ -556,7 +553,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "krajiski-radio-dubica",
@@ -700,8 +699,7 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "pro-fm",
@@ -746,7 +744,10 @@ window.STATIONS = [
     "streams": [
       "https://a13.asurahosting.com/listen/radio_psihijatrija/radio.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "dub-radio",
@@ -755,7 +756,10 @@ window.STATIONS = [
     "streams": [
       "https://s1.mojstream.eu:8162/;"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      64
+    ]
   },
   {
     "id": "rtv-puls-brcko",
@@ -764,7 +768,37 @@ window.STATIONS = [
     "streams": [
       "https://a8.asurahosting.com:6730/radio.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "hit-fm-sarajevo",
+    "name": "HIT FM Sarajevo",
+    "category": "music",
+    "streams": [
+      "https://slusaj.off.ba:8010/hit"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "buka-radio",
+    "name": "Buka Radio",
+    "category": "music",
+    "streams": [
+      "https://mojstream.eu:8160/;"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "top-radio",
+    "name": "TOP Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.leftor.com/proxy/b2radio/stream/;stream.mp3"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

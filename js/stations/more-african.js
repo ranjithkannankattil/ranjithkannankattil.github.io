@@ -135,7 +135,10 @@ window.STATIONS = [
     "streams": [
       "https://mainradiostreaming.zbc.co.zw:8040/nhepfenuro.mp3"
     ],
-    "added": "2026-11-05"
+    "added": "2026-11-05",
+    "br": [
+      192
+    ]
   },
   {
     "id": "fiderana-web-radio",
@@ -374,7 +377,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.rdj.mg/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-faniry-maria-105-4-fm-antsiranana",
@@ -383,7 +389,10 @@ window.STATIONS = [
     "streams": [
       "https://radio6.pro-fhi.net/live/ECAR%20RADIO%20FANIRY"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ti-r-104-fm-ambatolampy",
@@ -392,7 +401,37 @@ window.STATIONS = [
     "streams": [
       "https://radio.tir104.mg/radiolive/radio"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-rofia-91-4-fm-fianarantsoa",
+    "name": "Radio Rofia 91.4 FM (Fianarantsoa)",
+    "category": "news",
+    "streams": [
+      "https://linkrofia.univ-fianarantsoa.mg/2"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "tsara-vibe-radio",
+    "name": "Tsara Vibe Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/squ603a6cxhvv"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "radio-don-bosco-93-4-fm-antananarivo",
+    "name": "Radio Don Bosco 93.4 FM (Antananarivo)",
+    "category": "devotional",
+    "streams": [
+      "https://stream.zeno.fm/9ar8ggfsks8uv"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

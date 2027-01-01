@@ -505,7 +505,9 @@ window.STATIONS = [
       "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "dostii4ever-fm",
@@ -595,8 +597,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "lyca-radio-midlands",
@@ -717,6 +718,33 @@ window.STATIONS = [
     "br": [
       96
     ]
+  },
+  {
+    "id": "bol-fm-88",
+    "name": "Bol FM 88",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/c65hrxz3llbuv"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "ash-fm",
+    "name": "Ash FM",
+    "category": "devotional",
+    "streams": [
+      "https://ashfm.radioca.st/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "fm-101-lahore",
+    "name": "FM 101 Lahore",
+    "category": "music",
+    "streams": [
+      "https://whmsonic.radio.gov.pk:7000/101lahore"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

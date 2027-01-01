@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      191,
+      192,
       128
     ]
   },
@@ -225,7 +225,7 @@ window.STATIONS = [
       "https://p10.p4groupaudio.com/P10_AH"
     ],
     "br": [
-      191
+      192
     ]
   },
   {
@@ -732,10 +732,7 @@ window.STATIONS = [
     "streams": [
       "https://server4p.com/8012/stream"
     ],
-    "added": "2026-12-03",
-    "br": [
-      320
-    ]
+    "added": "2026-12-03"
   },
   {
     "id": "nrk-p1-buskerud",
@@ -1272,7 +1269,10 @@ window.STATIONS = [
     "streams": [
       "https://radiorakel-857926a2.radiocult.fm/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-norge-80s",
@@ -1281,7 +1281,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerno.sharp-stream.com/webcast1_no.aac"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-sandnes",
@@ -1290,7 +1293,37 @@ window.STATIONS = [
     "streams": [
       "https://audio.radiosandnes.no/sandnes_hq"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "radio-vinyl-80s",
+    "name": "Radio Vinyl 80s",
+    "category": "music",
+    "streams": [
+      "https://live-bauerno.sharp-stream.com/webcast15_no.aac"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "radio-vinyl-50s",
+    "name": "Radio Vinyl 50s",
+    "category": "music",
+    "streams": [
+      "https://live-bauerno.sharp-stream.com/webcast9_no.aac"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "nrj-hitstory-norway",
+    "name": "NRJ Hitstory (Norway)",
+    "category": "music",
+    "streams": [
+      "https://live-bauerno.sharp-stream.com/webcast25_no.aac"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

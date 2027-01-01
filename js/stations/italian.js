@@ -345,7 +345,7 @@ window.STATIONS = [
       "https://icy.unitedradio.it/101Legend.aac"
     ],
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1088,7 +1088,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1184,7 +1184,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-02",
     "br": [
-      96
+      88
     ]
   },
   {
@@ -1515,9 +1515,7 @@ window.STATIONS = [
       "https://ice.studiopiu.net/607080.aac"
     ],
     "added": "2026-11-07",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "italia-italia-90",
@@ -1771,4 +1769,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

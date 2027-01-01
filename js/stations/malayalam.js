@@ -186,7 +186,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
     ],
     "br": [
-      94
+      96
     ]
   },
   {
@@ -258,6 +258,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -386,6 +389,9 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -411,7 +417,7 @@ window.STATIONS = [
     ],
     "br": [
       0,
-      128
+      32
     ]
   },
   {
@@ -431,6 +437,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://onair.junefm.in/live"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -471,7 +480,8 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://d3caeelfr0kslf.cloudfront.net/radiokochi.m3u8"
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio4u",
@@ -506,7 +516,7 @@ window.STATIONS = [
       "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
     ],
     "br": [
-      151,
+      150,
       135
     ]
   },
@@ -1644,7 +1654,10 @@ window.STATIONS = [
     "streams": [
       "https://gains.reviveradio.net/proxy/radiomanna/;"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kissan-radio",
@@ -1653,7 +1666,10 @@ window.STATIONS = [
     "streams": [
       "https://radiosavre.com:8000/radio.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "malayalam-christian-radio",
@@ -1662,7 +1678,10 @@ window.STATIONS = [
     "streams": [
       "https://centova71.instainternet.com/proxy/malayamradio?mp=/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T03:36Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

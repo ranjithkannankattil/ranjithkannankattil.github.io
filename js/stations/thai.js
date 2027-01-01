@@ -395,7 +395,9 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -630,7 +632,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      128
+      64
     ]
   },
   {
@@ -773,7 +775,9 @@ window.STATIONS = [
       "https://radio-org-01-ott.prd.go.th/pre_fm91"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "thespot-fm",
@@ -831,7 +835,9 @@ window.STATIONS = [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8895"
     ],
     "added": "2026-12-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "farclubradio",
@@ -886,7 +892,9 @@ window.STATIONS = [
       "https://media.onair.one:8090/onair"
     ],
     "added": "2026-12-25",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "buengkan-radio",
@@ -907,7 +915,10 @@ window.STATIONS = [
     "streams": [
       "https://radio12.plathong.net/8206/;stream.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "full-moon-radio",
@@ -916,7 +927,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.radio.co/sa77da88c7/listen"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "chorsaard",
@@ -925,7 +939,37 @@ window.STATIONS = [
     "streams": [
       "https://radio12.plathong.net/9999/;stream.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "onairplus-fm-89-lopburi",
+    "name": "onairPLUS - FM 89 Lopburi",
+    "category": "music",
+    "streams": [
+      "https://media.onair.one:8030/fm89"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "rabbit-radio-online",
+    "name": "Rabbit Radio Online",
+    "category": "music",
+    "streams": [
+      "https://cdn-th2.livestreaming.in.th/shoutcast/8775"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "onairplus-indy-fm-hatyai",
+    "name": "onairPLUS - INDY FM Hatyai",
+    "category": "music",
+    "streams": [
+      "https://media.onair.one:8010/STUINDY.mp3"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

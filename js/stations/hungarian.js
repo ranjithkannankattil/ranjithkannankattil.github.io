@@ -888,9 +888,7 @@ window.STATIONS = [
       "https://icast.connectmedia.hu/6121/live.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "patria-radio",
@@ -1712,7 +1710,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      128
+      160
     ]
   },
   {
@@ -1740,4 +1738,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

@@ -18,8 +18,7 @@ window.STATIONS = [
     "name": "Balkan Radio",
     "category": "music",
     "streams": [
-      "https://home.radionrg.com/listen/balkanradio/radio.mp3",
-      "https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl"
+      "https://home.radionrg.com/listen/balkanradio/radio.mp3"
     ]
   },
   {
@@ -28,9 +27,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/exyuretro.php"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -70,9 +66,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/worldretro.php"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -144,9 +137,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/mknarodna.php"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -155,9 +145,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/starlive.php"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -166,9 +153,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/boemi.php"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -188,6 +172,9 @@ window.STATIONS = [
     "category": "devotional",
     "streams": [
       "https://s2.stationplaylist.com:9280/macedonia.aac"
+    ],
+    "br": [
+      64
     ]
   },
   {
@@ -196,9 +183,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/narodna.php"
-    ],
-    "br": [
-      256
     ]
   },
   {
@@ -207,9 +191,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/starplus.php"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -266,7 +247,10 @@ window.STATIONS = [
     "streams": [
       "https://live.playfm.mk:8046/live"
     ],
-    "added": "2026-11-12"
+    "added": "2026-11-12",
+    "br": [
+      128
+    ]
   },
   {
     "id": "90-1-nbc-fm-narwee-90-1-fm",
@@ -466,7 +450,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.timefm.mk/listen/time_fm_-_80s__90s/radio.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "uklo-fm-90-8",
@@ -475,7 +462,10 @@ window.STATIONS = [
     "streams": [
       "https://uklofm.uklo.edu.mk/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "star-radio-mk-zabavna",
@@ -485,6 +475,33 @@ window.STATIONS = [
       "https://radiostar.pro/stream/mkpop.php"
     ],
     "added": "2026-12-31"
+  },
+  {
+    "id": "kiss-fm-radio",
+    "name": "Kiss FM Radio",
+    "category": "music",
+    "streams": [
+      "https://kissfmradionet.radioca.st/;"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "moe-radio-skopje",
+    "name": "Moe Radio Skopje",
+    "category": "music",
+    "streams": [
+      "https://cast3.my-control-panel.com/proxy/moeradio/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "ohrid24",
+    "name": "Ohrid24",
+    "category": "music",
+    "streams": [
+      "https://stream.iradio.pro/proxy/ohrid24?mp=/stream"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

@@ -1219,7 +1219,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-deejay",
@@ -1432,10 +1434,7 @@ window.STATIONS = [
     "streams": [
       "https://server4p.com/8010/stream/"
     ],
-    "added": "2026-12-08",
-    "br": [
-      320
-    ]
+    "added": "2026-12-08"
   },
   {
     "id": "radio-svirajka",
@@ -1576,7 +1575,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-stream.cmc.com.hr:9016/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "cmc-classic",
@@ -1585,7 +1587,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-stream.cmc.com.hr:9020/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "cmc-festival",
@@ -1594,7 +1599,37 @@ window.STATIONS = [
     "streams": [
       "https://radio-stream.cmc.com.hr:9017/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "cmc-jugoton",
+    "name": "CMC Jugoton",
+    "category": "music",
+    "streams": [
+      "https://radio-stream.cmc.com.hr:9012/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "cmc-kids",
+    "name": "CMC Kids",
+    "category": "music",
+    "streams": [
+      "https://radio-stream.cmc.com.hr:9019/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "bravo-lounge",
+    "name": "bravo! Lounge",
+    "category": "music",
+    "streams": [
+      "https://relay1.social3.hr/radio/8340/radio.mp3"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

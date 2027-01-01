@@ -162,9 +162,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://lhttp.qtfm.cn/live/1908/64k.mp3"
-    ],
-    "br": [
-      64
     ]
   },
   {
@@ -370,7 +367,10 @@ window.STATIONS = [
     "streams": [
       "https://live.tn.kz/zhulduz"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "darhan-radio-mahabbat-fm",
@@ -388,7 +388,37 @@ window.STATIONS = [
     "streams": [
       "https://mustafin.fm/stream"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "104-7",
+    "name": "Радио Тандем 104.7",
+    "category": "music",
+    "streams": [
+      "https://a13.asurahosting.com/listen/tandem_104.7_fm/radio.mp3"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "darhan-radio-q-pop",
+    "name": "Darhan Radio - Q-pop",
+    "category": "music",
+    "streams": [
+      "https://stream.darhanradio.com/q-pop"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "tengri-fm",
+    "name": "Tengri FM",
+    "category": "music",
+    "streams": [
+      "https://live.tn.kz/tengrifm"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

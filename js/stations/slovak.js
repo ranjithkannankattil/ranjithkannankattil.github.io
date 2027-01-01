@@ -728,7 +728,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -740,7 +740,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -954,7 +954,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.funradio.sk:8000/fun192.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      192
+    ]
   },
   {
     "id": "janko-hrasko",
@@ -963,7 +966,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.jankohrasko.com/"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-x-oldies-x",
@@ -972,7 +978,10 @@ window.STATIONS = [
     "streams": [
       "https://api.radiox.sk/oldies.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

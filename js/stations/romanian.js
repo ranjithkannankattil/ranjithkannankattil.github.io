@@ -58,9 +58,7 @@ window.STATIONS = [
     "streams": [
       "https://listen.radioking.com/radio/701141/stream/766385"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "europa-fm-romania",
@@ -337,9 +335,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radio-romantic.ro/stream"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -649,10 +644,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.clever-host.ro/8008/stream"
     ],
-    "added": "2026-10-26",
-    "br": [
-      160
-    ]
+    "added": "2026-10-26"
   },
   {
     "id": "bistrita-fm-92-6",
@@ -887,7 +879,8 @@ window.STATIONS = [
       "https://shout.realitatea.net:8001/rfmweb"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "radio-plai",
@@ -1421,10 +1414,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.clever-host.ro/8010/stream"
     ],
-    "added": "2026-11-05",
-    "br": [
-      64
-    ]
+    "added": "2026-11-05"
   },
   {
     "id": "rock-fm-blues",
@@ -1625,7 +1615,10 @@ window.STATIONS = [
     "streams": [
       "https://live.radiobalkan.ro:8102/stream"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-brasov-87-8-fm",
@@ -1748,4 +1741,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";

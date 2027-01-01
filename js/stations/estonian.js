@@ -750,7 +750,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.skymedia.ee/live/rck"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      320
+    ]
   },
   {
     "id": "retro-fm-disco-estonia",
@@ -759,7 +762,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.skymedia.ee/live/retro1.mp3"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      256
+    ]
   },
   {
     "id": "rock-fm-metal-estonia",
@@ -768,7 +774,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.skymedia.ee/live/rckmetal"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      256
+    ]
+  },
+  {
+    "id": "star-fm-90s-estonia",
+    "name": "Star FM 90s (Estonia)",
+    "category": "music",
+    "streams": [
+      "https://ice.leviracloud.eu/StarFM90s"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "duo-softmix",
+    "name": "Duo Softmix",
+    "category": "music",
+    "streams": [
+      "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/DS_softmix.aac"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "myhits-k-pop",
+    "name": "MyHits K-Pop",
+    "category": "music",
+    "streams": [
+      "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/MHKPop.aac"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2026-12-31T21:18Z";
+window.STATIONS_CHECKED = "2027-01-01T08:20Z";
