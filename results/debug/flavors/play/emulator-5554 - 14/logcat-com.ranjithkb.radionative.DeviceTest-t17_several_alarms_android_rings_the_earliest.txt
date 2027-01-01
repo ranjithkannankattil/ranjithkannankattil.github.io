@@ -1,0 +1,13 @@
+01-01 17:31:51.532  5007  5132 I TestRunner: started: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)
+01-01 17:31:51.534  5007  5007 I MediaController: Init a45f23f [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+01-01 17:31:51.551  1599  2052 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+01-01 17:31:51.551  1599  2052 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-01 17:31:51.555  1599  2052 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+01-01 17:31:51.555  1599  2052 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-01 17:31:51.564   901   958 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+01-01 17:31:51.572   901  1044 V WallpaperService: Setting wallpaper dimming: 0
+01-01 17:31:51.577  5007  5132 I VELVET-TEST: next alarm: want Soon Fri Jan 01 20:10:00 UTC 2027, Android has Fri Jan 01 20:10:00 UTC 2027
+01-01 17:31:51.589  5007  5007 I MediaController: Release a45f23f [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+01-01 17:31:51.590  5007  5007 I VELVET-PLAY: pause by com.ranjithkb.radio
+01-01 17:31:51.591   901   958 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+01-01 17:31:51.592  5007  5132 I TestRunner: finished: t17_several_alarms_android_rings_the_earliest(com.ranjithkb.radionative.DeviceTest)

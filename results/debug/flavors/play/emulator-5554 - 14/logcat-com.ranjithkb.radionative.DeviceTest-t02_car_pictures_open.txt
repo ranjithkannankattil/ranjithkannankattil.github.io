@@ -1,0 +1,316 @@
+01-01 17:28:45.559  5007  5132 I TestRunner: started: t02_car_pictures_open(com.ranjithkb.radionative.DeviceTest)
+01-01 17:28:45.563  5007  5007 I SessionManager: End session for com.ranjithkb.radio
+01-01 17:28:45.564  5007  5007 I MediaSessionImpl: Release 4a93985 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+01-01 17:28:45.564  5007  5007 I MediaController: Release c4afbe1 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+01-01 17:28:45.565  1096  1096 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+01-01 17:28:45.565  1096  1096 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+01-01 17:28:45.565  1096  1096 D AvrcpTargetJni: sendPlayerSettingsNative
+01-01 17:28:45.565  1096  1096 I bt_stack: [INFO:avrcp_service.cc(551)] virtual void bluetooth::avrcp::AvrcpService::SendPlayerSettingsChanged(std::vector<PlayerAttribute>, std::vector<uint8_t>)
+01-01 17:28:45.566  1096  1096 I bt_stack: [INFO:avrcp_service.cc(565)] attribute=PlayerAttribute::REPEAT : value=PlayerRepeatValue::OFF
+01-01 17:28:45.566  1096  1096 I bt_stack: attribute=PlayerAttribute::SHUFFLE : value=PlayerShuffleValue::OFF
+01-01 17:28:45.566  1096  1096 I bt_stack:
+01-01 17:28:45.566  5007  5007 I ExoPlayerImpl: Release 7550a1b [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: Could not register for notifications with InnerTube:
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: abqx: zvm: Precondition check failed.
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at yyi.r(PG:5)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at yyi.b(PG:2)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at abqp.d(PG:4)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at agsb.c(PG:63)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at agsb.j(PG:38)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at agsb.d(PG:3)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at smg.run(PG:2)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at snu.run(PG:5)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: Caused by: zvm: Precondition check failed.
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at abpb.e(PG:5)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at zhp.f(PG:1)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at zhp.e(PG:1)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at zgl.run(PG:19)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at aosb.run(PG:3)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at yxr.run(PG:11)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: Caused by: efc
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	at zgl.run(PG:13)
+01-01 17:28:45.573  1664  2533 W YouTubeMusic: 	... 5 more
+01-01 17:28:45.578  5007  5007 I MediaController: Init 3f3b7b5 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+01-01 17:28:45.584  4203  4374 I GCoreUlr: WorldUpdater:com.google.gservices.intent.action.GSERVICES_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+01-01 17:28:45.595  5007  5007 I ExoPlayerImpl: Init 9df51bb [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+01-01 17:28:45.597  4580  4715 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of bdxy@508ca1d
+01-01 17:28:45.606  4800  4881 W BugleRcsEngine: [61] bpxc.w: Unable to send diagnostic log
+01-01 17:28:45.608  4580  4673 I BugleRcsProvisioning: RcsProvisioningTrigger: onGservicesUpdated
+01-01 17:28:45.608  4580  4673 I BugleRcsProvisioning: RcsProvisioningTrigger: updateRcsAvailability : hint = GSERVICE_UPDATE
+01-01 17:28:45.616  4580  4673 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityAsync, hint: GSERVICE_UPDATE
+01-01 17:28:45.616  4580  4673 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: updateAvailabilityAsync: scheduling updateRcsAvailability call, hint: GSERVICE_UPDATE, enableWelcomePopupWithoutGoogleTos: false, reshowSuccessPopup: false
+01-01 17:28:45.616  4800  4862 D BugleRcsEngine: log_saver already enabled
+01-01 17:28:45.618  4203  4374 I GCoreUlr: Unbound from all signal providers.
+01-01 17:28:45.620  4800  4884 I BugleRcsEngine: [64] EventHubProxy.unsubscribe: Removing event listener 16272194 for category 8 for hub ENGINE
+01-01 17:28:45.620  4800  4884 I BugleRcsEngine: [64] EventHubProxy.subscribe: Adding event listener brml@29c4831 for category 8 with key 43796529 for hub ENGINE
+01-01 17:28:45.620  1803  3319 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+01-01 17:28:45.627  4800  4881 I BugleRcsEngine: [61] EventHubProxy.unsubscribe: Removing event listener 171240845 for category 8 for hub ENGINE
+01-01 17:28:45.628  4800  4881 I BugleRcsEngine: [61] EventHubProxy.subscribe: Adding event listener brml@16fdb16 for category 8 with key 24107798 for hub ENGINE
+01-01 17:28:45.629  4203  4203 I GCoreUlr: Unbound from all signal providers.
+01-01 17:28:45.629  4203  4203 I GCoreUlr: Stopping handler for UlrDispSvcFast
+01-01 17:28:45.633  1803  3319 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+01-01 17:28:45.634  1803  3319 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+01-01 17:28:45.636  4203  4789 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService started execution. cause:5 exec_start_elapsed_seconds: 122 [CONTEXT service_id=218 ]
+01-01 17:28:45.636  4203  4789 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService finished executing. cause:5 result: 1 elapsed_millis: 100 uptime_millis: 100 exec_start_elapsed_seconds: 122 [CONTEXT service_id=218 ]
+01-01 17:28:45.644  4580  4697 W BugleRcsEngine: [57] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: -1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+01-01 17:28:45.650  4580  4697 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:0,last3:], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+01-01 17:28:45.650  4580  4697 I BugleRcsProvisioning: RcsAvailabilityUpdaterLocal: updateRcsAvailability, currentAvailability: 9, newAvailability: 9, hint: GSERVICE_UPDATE
+01-01 17:28:45.650  4580  4703 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to RCS is disabled due to SIM absent, lastAvailability is RCS is disabled due to SIM absent, simId hash = -9053762300831490287, simId = redacted-pii:sim_id[chars:0,last3:], isPev3Enabled = true
+01-01 17:28:45.651  4580  4716 D BugleRcsEngine: log_saver already enabled
+01-01 17:28:45.655   526  3816 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+01-01 17:28:45.658   526   526 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+01-01 17:28:45.660   526  2175 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+01-01 17:28:45.661   526  3035 I RemoteProvisionSysSvc: Fetching key 10128 for client 71082645
+01-01 17:28:45.661  4203  4375 I SemanticLocation: [MDD] ModelBundleMetadata: File not found [CONTEXT service_id=173 ]
+01-01 17:28:45.661  4203  4375 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/default_model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:745)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at bzxt.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at bzxd.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at bzxd.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at cadn.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at cadn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):36)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at cadn.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):17)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at cacs.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):68)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8063)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+01-01 17:28:45.661  4203  4375 I SemanticLocation: 	... 22 more
+01-01 17:28:45.661   526  3035 I RegistrationProxy: getKeyAsync operation started with callback 194564010
+01-01 17:28:45.661  4120  4224 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10128, callback: 202418847
+01-01 17:28:45.662  4120  4224 I RkpdRegistrationBinder: Key successfully assigned to client
+01-01 17:28:45.665   526   526 I RemoteProvisionSysSvc: Successfully fetched key for client 71082645
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: The extras of the task (com.google.android.gms.ocr.service.ModelCleanUpTaskService:type_[2]) are not valid to be persisted so that the task is not persisted [CONTEXT service_id=218 ]
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: 	at awaz.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: 	at byui.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):44)
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: 	at bytb.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: 	at bytb.u(:com.google.android.gms@231818047@23.18.18 (190800-535401451):20)
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: 	at bytb.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: 	at byot.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:45.669  4203  4789 W NetworkScheduler: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:28:45.671  5007  5007 I MediaSessionImpl: Init ed3de69 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+01-01 17:28:45.674  1096  1096 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+01-01 17:28:45.674  1096  1096 D AvrcpTargetJni: sendPlayerSettingsNative
+01-01 17:28:45.674  1096  1096 I bt_stack: [INFO:avrcp_service.cc(551)] virtual void bluetooth::avrcp::AvrcpService::SendPlayerSettingsChanged(std::vector<PlayerAttribute>, std::vector<uint8_t>)
+01-01 17:28:45.674  1096  1096 I bt_stack: [INFO:avrcp_service.cc(565)] attribute=PlayerAttribute::REPEAT : value=PlayerRepeatValue::OFF
+01-01 17:28:45.674  1096  1096 I bt_stack: attribute=PlayerAttribute::SHUFFLE : value=PlayerShuffleValue::OFF
+01-01 17:28:45.674  1096  1096 I bt_stack:
+01-01 17:28:45.674  1096  1096 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+01-01 17:28:45.677  1096  1096 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+01-01 17:28:45.677  1096  1096 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+01-01 17:28:45.678  1096  1096 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+01-01 17:28:45.678  1096  1096 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+01-01 17:28:45.678  5007  5007 W CarApp.Conn: Null response from content provider when checking connection to the car, treating as disconnected
+01-01 17:28:45.680  5007  5007 I MediaController: Init fbd1dfa [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+01-01 17:28:45.697  4203  4375 I SemanticLocation: [MDD] ModelBundleMetadata: File not found [CONTEXT service_id=173 ]
+01-01 17:28:45.697  4203  4375 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:745)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at bzxt.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at bzxd.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at bzxd.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at cadn.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at cadn.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):36)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at cadn.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.k(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):17)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at cacs.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):68)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8063)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+01-01 17:28:45.697  4203  4375 I SemanticLocation: 	... 22 more
+01-01 17:28:45.722  1803  3319 I Icing   : Indexing done com.google.android.gms-apps
+01-01 17:28:45.733  1803  3319 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+01-01 17:28:45.734  1803  3319 I Icing   : Indexing done com.google.android.gms-apps
+01-01 17:28:45.740  4203  4807 I Nearby  : [MBleClient] Start ble scanning from NearbyDirect:BluetoothAdapterWrapper, context tag = nearby_messages [CONTEXT service_id=49 ]
+01-01 17:28:45.741  4203  4807 D BluetoothAdapter: isLeEnabled(): ON
+01-01 17:28:45.743  1096  1467 D BtGatt.GattService: stopScan() - queue size =2
+01-01 17:28:45.744  1096  1467 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+01-01 17:28:45.744  1096  1467 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+01-01 17:28:45.744  1096  1388 D BtGatt.ScanManager: handling stopping scan  [ScanClient scanModeApp 2 scanModeUsed 2 [appScanStats com.google.uid.shared:10128]]
+01-01 17:28:45.745  1096  1388 D BtGatt.ScanManager: stop gattClientScanNative
+01-01 17:28:45.745  1096  1388 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
+01-01 17:28:45.745  1096  1272 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:193 unregister_client: Client unregistered
+01-01 17:28:45.745  1096  1272 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:197 unregister_client: Cancelled address rotation alarm
+01-01 17:28:45.746  1096  1388 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+01-01 17:28:45.746  1096  1310 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+01-01 17:28:45.746  1096  1310 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+01-01 17:28:45.746  1096  1388 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+01-01 17:28:45.747  1096  1310 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+01-01 17:28:45.747  1096  1310 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+01-01 17:28:45.747  1096  1388 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+01-01 17:28:45.747  1096  1310 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+01-01 17:28:45.748  1096  1310 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+01-01 17:28:45.748  1096  1388 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+01-01 17:28:45.748  1096  1310 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+01-01 17:28:45.748  1096  1310 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+01-01 17:28:45.748  1096  1388 I bt_stack: [INFO:le_scanning_manager.cc(204)] ScanFilterParamSetup in shim layer
+01-01 17:28:45.748  1096  1310 D BtGatt.GattService: onScanFilterParamsConfigured() - clientIf=2, status=0, action=0, availableSpace=0
+01-01 17:28:45.748  1096  1310 D BtGatt.ScanManager: callback done for scannerId - 2 status - 0
+01-01 17:28:45.748  1096  1388 D BtGatt.ScanManager: configureRegularScanParams() - queue=1
+01-01 17:28:45.748  1096  1388 D BtGatt.ScanManager: configureRegularScanParams() - queue empty, scan stopped
+01-01 17:28:45.749  3678  3709 W SystemServiceRegistry: No service published for: persistent_data_block
+01-01 17:28:45.750  1096  1467 D BtGatt.GattService: unregisterScanner() - scannerId=2
+01-01 17:28:45.750  1096  1467 I bt_stack: [INFO:le_scanning_manager.cc(162)] Unregister in shim layer, scanner_id:2
+01-01 17:28:45.750  4203  4807 I Nearby  : [MBleClient] M hardware scan: 1 clients, scanMode= OPPORTUNISTIC, filters size = 5 [CONTEXT service_id=49 ]
+01-01 17:28:45.750  4203  4807 D BluetoothAdapter: isLeEnabled(): ON
+01-01 17:28:45.751  1096  1751 D BtGatt.GattService: registerScanner() - UUID=001db42e-b7c6-43b8-8675-b8c8dade88f7
+01-01 17:28:45.752  1096  1751 I bt_stack: [INFO:le_scanning_manager.cc(155)] RegisterScanner in shim layer
+01-01 17:28:45.752  1096  1310 D BtGatt.GattService: onScannerRegistered() - UUID=001db42e-b7c6-43b8-8675-b8c8dade88f7, scannerId=2, status=0
+01-01 17:28:45.752  4203  4310 D BluetoothLeScanner: onScannerRegistered() - status=0 scannerId=2 mScannerId=0
+01-01 17:28:45.752  1096  1751 D BtGatt.GattService: start scan with filters
+01-01 17:28:45.753  1096  1751 D BtGatt.GattService: enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+01-01 17:28:45.754  1096  1751 D BtGatt.ScanManager: startScan()  [ScanClient scanModeApp -1 scanModeUsed -1 [appScanStats com.google.uid.shared:10128]]
+01-01 17:28:45.754  1096  1751 D ActivityAttributionService: notifyActivityAttributionInfo UID=1002 packageName=com.google.android.bluetooth deviceAddress=no_active_device_address
+01-01 17:28:45.754  1096  1751 I bt_btif : packages/modules/Bluetooth/system/btif/src/bluetooth.cc:829 get_profile_interface: get_profile_interface: id = activity_attribution
+01-01 17:28:45.754  1096  1388 D BtGatt.ScanManager: handling starting scan
+01-01 17:28:45.763  1803  4968 I GmsDebugLogger: [53] +tflite_dynamite:-1
+01-01 17:28:45.763  1803  3319 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+01-01 17:28:45.766  1803  3319 I Icing   : Indexing done com.google.android.gms-apps
+01-01 17:28:45.763  3678  3678 W binder:3678_3: type=1400 audit(0.0:183): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=292 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+01-01 17:28:45.771  1803  3319 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+01-01 17:28:45.771  3678  3709 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-01 17:28:45.775  1803  3319 I Icing   : Indexing done com.google.android.gms-apps
+01-01 17:28:45.776  3678  3709 W libc    : Access denied finding property "service.adb.tls.port"
+01-01 17:28:45.771  3678  3678 W binder:3678_3: type=1400 audit(0.0:184): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=60 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+01-01 17:28:45.783  4203  4376 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService started execution. cause:7 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-01 17:28:45.783  1803  3319 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+01-01 17:28:45.786  1803  3319 I Icing   : Indexing done com.google.android.gms-apps
+01-01 17:28:45.795  1803  3319 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+01-01 17:28:45.796  1803  3319 I Icing   : Indexing done com.google.android.gms-apps
+01-01 17:28:45.833  4203  4789 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService finished executing. cause:7 result: 1 elapsed_millis: 92 uptime_millis: 92 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-01 17:28:45.835  4203  4375 I SemanticLocation: [MDD] ModelBundleMetadata: File not found [CONTEXT service_id=173 ]
+01-01 17:28:45.835  4203  4375 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:745)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:249)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at bzxt.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at bzxd.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at cadb.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8063)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+01-01 17:28:45.835  4203  4375 I SemanticLocation: 	... 14 more
+01-01 17:28:45.867  4203  4375 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService started execution. cause:5 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-01 17:28:46.049   336  5213 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10128 0}
+01-01 17:28:46.049  3678  3709 D TrafficStats: tagSocket(112) with statsTag=0x1809, statsUid=-1
+01-01 17:28:46.050  3678  3709 D TrafficStats: tagSocket(112) with statsTag=0x1809, statsUid=-1
+01-01 17:28:46.051  3678  3709 D TrafficStats: tagSocket(112) with statsTag=0x1809, statsUid=-1
+01-01 17:28:46.181  4203  4300 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.188  4203  4300 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.226  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.237  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.239   336  5214 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+01-01 17:28:46.241  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.242   336  5215 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+01-01 17:28:46.242   336  5216 I resolv  : res_nmkquery: (QUERY, IN, A)
+01-01 17:28:46.254  4203  4317 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.262  4203  4317 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.264  4203  4317 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.277   336  5215 I resolv  : res_nsend: used send_dg 93 terrno: 0
+01-01 17:28:46.278   336  5215 I resolv  : doQuery: rcode=0, ancount=2, return value=93
+01-01 17:28:46.279  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.287  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.288   336  5216 I resolv  : res_nsend: used send_dg 69 terrno: 0
+01-01 17:28:46.288   336  5216 I resolv  : doQuery: rcode=0, ancount=2, return value=69
+01-01 17:28:46.289  5007  5132 D TrafficStats: tagSocket(108) with statsTag=0xffffffff, statsUid=-1
+01-01 17:28:46.290  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.314  4203  4300 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.318  4203  4300 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.319  4203  4300 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.329  4203  4952 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.340  4203  4952 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.342  4203  4952 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.375  4203  4300 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.377  4203  4300 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.377  4203  4300 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.391  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.396  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.400  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.402  4203  4376 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gass.chimera.SchedulePeriodicTasksService finished executing. cause:5 result: 1 elapsed_millis: 544 uptime_millis: 544 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-01 17:28:46.428  4203  4952 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.435  4203  4952 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.437  4203  4952 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.438  4203  4375 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-01 17:28:46.438  1803  3758 I GCM-GMS : Registering GMS 745476177629
+01-01 17:28:46.439  1803  3758 I GCM-GMS : Got GMS registration
+01-01 17:28:46.445  4203  4376 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 25 uptime_millis: 25 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-01 17:28:46.471  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.480  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.481  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.489  4203  4300 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.491  4203  4300 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.494  4203  4375 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-01 17:28:46.496  4203  4300 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.507  4203  4376 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 49 uptime_millis: 49 exec_start_elapsed_seconds: 123 [CONTEXT service_id=218 ]
+01-01 17:28:46.520  4203  4953 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+01-01 17:28:46.586  1803  3319 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+01-01 17:28:46.587  1803  3319 I Icing   : Indexing done com.google.android.gms-apps
+01-01 17:28:46.672  5007  5132 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10192; state: ENABLED
+01-01 17:28:47.548  5007  5132 I VELVET-TEST: car pictures: 13 logos, 27 badges in the first 40 Malayalam stations
+01-01 17:28:47.549  5007  5007 I MediaController: Release 3f3b7b5 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+01-01 17:28:47.550  5007  5007 I VELVET-PLAY: pause by com.ranjithkb.radio
+01-01 17:28:47.551  5007  5132 I TestRunner: finished: t02_car_pictures_open(com.ranjithkb.radionative.DeviceTest)

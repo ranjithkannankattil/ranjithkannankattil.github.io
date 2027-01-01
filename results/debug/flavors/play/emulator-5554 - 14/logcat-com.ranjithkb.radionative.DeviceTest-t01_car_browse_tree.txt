@@ -1,0 +1,696 @@
+01-01 17:28:43.854  5007  5132 I TestRunner: started: t01_car_browse_tree(com.ranjithkb.radionative.DeviceTest)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: Could not register for notifications with InnerTube:
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: abqx: zvm: Precondition check failed.
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at yyi.r(PG:5)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at yyi.b(PG:2)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at abqp.d(PG:4)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at agsb.c(PG:63)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at agsb.j(PG:38)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at agsb.d(PG:3)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at smg.run(PG:2)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at snu.run(PG:5)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: Caused by: zvm: Precondition check failed.
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at abpb.e(PG:5)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at zhp.f(PG:1)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at zhp.e(PG:1)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at zgl.run(PG:19)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at aosb.run(PG:3)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at yxr.run(PG:11)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: Caused by: efc
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	at zgl.run(PG:13)
+01-01 17:28:43.889  1664  2533 W YouTubeMusic: 	... 5 more
+01-01 17:28:43.915  5007  5007 I MediaController: Init fd7f4a0 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+01-01 17:28:43.922  1803  1826 I gle.android.gms: Background young concurrent copying GC freed 265292(14MB) AllocSpace objects, 155(7604KB) LOS objects, 53% free, 14MB/32MB, paused 926us,27us total 763.002ms
+01-01 17:28:43.928  1803  1828 W System  : A resource failed to call close.
+01-01 17:28:44.012  3678  3689 W SystemServiceRegistry: No service published for: persistent_data_block
+01-01 17:28:44.033  4203  4374 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService started execution. cause:5 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+01-01 17:28:44.038  4203  4374 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ads.social.GcmSchedulerWakeupService finished executing. cause:5 result: 1 elapsed_millis: 255 uptime_millis: 255 exec_start_elapsed_seconds: 120 [CONTEXT service_id=218 ]
+01-01 17:28:44.066  1599  2043 I SP.AiAi : Sync for captions_i18n_v0_en-US succeeded in 27453 ms: {added: [asr_en-US_v3003], metadata: false
+01-01 17:28:44.074  1599  2043 I SP.AiAi : GC for 'captions_i18n_v0_en-US' (10) with ttl of 0 ms took 0 ms (0/0/0)
+01-01 17:28:44.074  1599  2043 I SP.AiAi : Sync for text-classifier-annotator succeeded in 21244 ms: {added: [tc_model_a3d2c1298643d7cc3b5703308fd5b2d0], metadata: false
+01-01 17:28:44.080  1599  2043 I AiAiNowPlaying: Superpacks changed. Refreshing FA controller
+01-01 17:28:44.081  1599  2043 I SP.AiAi : GC for 'text-classifier-annotator' (10) with ttl of 0 ms took 0 ms (0/0/0)
+01-01 17:28:44.081  1599  2043 I AiAiNowPlaying: Superpacks changed. Refreshing FA controller
+01-01 17:28:44.083  1599  3412 I AiAiCaptions: downloadSuperpack(): Successfully downloaded superpack 'captions_i18n_v0_en-US' version 20210623.
+01-01 17:28:44.084  1599  3435 I AiAiTextClassifier: [ResourceDownloaderImpl]: downloadResource(): Successfully downloaded superpack 'text-classifier-annotator', download version 272525175.
+01-01 17:28:44.085  1599  2389 I AiAiCaptions: ComponentsManagerImpl::update()
+01-01 17:28:44.085  1599  2389 I AiAiCaptions: updateBasicComponents::updateBasicComponents()
+01-01 17:28:44.085  1599  2389 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.settingsui.settingsactivity.CaptionsSettingsActivity but already enabled
+01-01 17:28:44.085  1599  2389 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.CaptionsSettingsActivity but already enabled
+01-01 17:28:44.086  1599  2389 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.downloadservice.CaptionsDownloadService but already enabled
+01-01 17:28:44.087  1599  2389 I AiAiCaptions: initialize(): bound to superpacks service.
+01-01 17:28:44.094  1599  2389 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.CaptionsForegroundService
+01-01 17:28:44.097  1599  2389 I AiAiCaptions: initialize(): bound to superpacks service.
+01-01 17:28:44.099  1599  2076 I AiAiTextClassifier: [TcLibModelManagerImpl]: downloadNewModelRecursively: packSet downloaded successfully: https://gstatic.com/matchmaker/tclib_models/annotator/v803/en/superpacks_manifest.zip
+01-01 17:28:44.099  1599  2389 I AiAiCaptions: shouldEnableCaptionsForCalls: isCallCaptioningEnabled is true
+01-01 17:28:44.100  1599  2389 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.tulip.audiosource.impl.CIS
+01-01 17:28:44.101  1599  2389 I AiAiCaptions: initialize(): bound to superpacks service.
+01-01 17:28:44.103  1599  2389 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.CaptionsOnboardingService
+01-01 17:28:44.104  1599  2389 I AiAiCaptions: initialize(): bound to superpacks service.
+01-01 17:28:44.105  1599  2389 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.notificationbroadcastreceiver.CaptionsNotificationBroadcastReceiver
+01-01 17:28:44.106  1599  5155 I tflite  : Initialized TensorFlow Lite runtime.
+01-01 17:28:44.106  1599  2389 I AiAiCaptions: initialize(): bound to superpacks service.
+01-01 17:28:44.108  1599  2389 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.quicksetting.CaptionsTileService
+01-01 17:28:44.109  1599  2389 I AiAiCaptions: initialize(): bound to superpacks service.
+01-01 17:28:44.110  1599  2389 I AiAiCaptions: setVolumeControlEnabled() changing volume control state to enabled because: volume control behavior is: ENABLE
+01-01 17:28:44.115  1599  2076 I AiAiTextClassifier: [TcLibModelManagerImpl]: updateModelsInTextClassifierLib: Done executing updateModels() from path: /data/user/0/com.google.android.as/files/superpacks/text-classifier-annotator/tc_model_a3d2c1298643d7cc3b5703308fd5b2d0/en.fb.
+01-01 17:28:44.116  1599  1644 I AiAiEcho: Settings changed for uri: content://settings/secure/odi_captions_volume_ui_enabled
+01-01 17:28:44.118  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:44.118  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:44.118  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:44.118  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:44.119  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:44.119  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:44.119  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:44.119  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:44.120  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:44.120   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:44.121  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:44.127  1599  2389 I AiAiCaptions: updateComponents(): Updated components state
+01-01 17:28:44.127  1599  2389 I AiAiCaptions: updateTriggerState(): stopping trigger.
+01-01 17:28:44.127  1599  2389 I AiAiCaptions: stop(): stop is called but CaptionsTriggerImpl already stopped
+01-01 17:28:44.144  5007  5007 I ExoPlayerImpl: Init 7550a1b [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+01-01 17:28:44.179  4203  4706 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:1 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+01-01 17:28:44.195  1803  3318 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+01-01 17:28:44.203  1803  4930 I Checkin : [CheckinOperation] Starting Checkin: Default Task Reason : 8 Force : false UserId : 0 Start time : 121722
+01-01 17:28:44.205  1803  4930 I CheckinUtil: Classify the device as Phone. [CONTEXT service_id=130 ]
+01-01 17:28:44.211   902  1092 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+01-01 17:28:44.213   902  1092 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 17:28:44.213   902  1092 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+01-01 17:28:44.214   902  1092 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+01-01 17:28:44.221  5007  5007 W ranjithkb.radio: Accessing hidden method Landroid/media/AudioTrack;->getLatency()I (unsupported, reflection, allowed)
+01-01 17:28:44.223  4203  4374 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:1 result: 3 elapsed_millis: 64 uptime_millis: 64 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+01-01 17:28:44.242  2296  3103 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 2452263 bytes from URL [https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/tc_model_e202592534082c01f9642f709a627dd9.zip].
+01-01 17:28:44.243  1599  2503 I AstreaHttpConnection: Download completed for url [https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/tc_model_e202592534082c01f9642f709a627dd9.zip].
+01-01 17:28:44.244  1599  2070 I SP.AiAi : Download stopped: text-classifier-actions:tc_model_e202592534082c01f9642f709a627dd9, succeeded, size: 2452263
+01-01 17:28:44.250  2296  2583 I HttpGrpcBindableService: Downloading requested for URL 'https://gstatic.com/matchmaker/tclib_models/langid/v1/tc_model_436dc3fd14049b93d75788a8c0cc8eea.zip'
+01-01 17:28:44.250  4203  4706 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+01-01 17:28:44.251  1803  3758 I GCM-GMS : Registering GMS for direct boot.
+01-01 17:28:44.254  1599  2070 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+01-01 17:28:44.257  1599  2070 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 2 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}, text-classifier-langid:tc_model_436dc3fd14049b93d75788a8c0cc8eea @ {W:b:u:l, bg}
+01-01 17:28:44.271  2296  2583 I HttpGrpcBindableService: Responding with header information for URL 'https://gstatic.com/matchmaker/tclib_models/langid/v1/tc_model_436dc3fd14049b93d75788a8c0cc8eea.zip'
+01-01 17:28:44.273  1599  2503 I AstreaHttpConnection: Started download from url='https://gstatic.com/matchmaker/tclib_models/langid/v1/tc_model_436dc3fd14049b93d75788a8c0cc8eea.zip'
+01-01 17:28:44.325  1599  2043 I SP.AiAi : Sync for text-classifier-actions succeeded in 19634 ms: {added: [tc_model_e202592534082c01f9642f709a627dd9], metadata: false
+01-01 17:28:44.330  1803  4930 I Checkin : [AndroidCheckinProtoModule] Checkin reason type: 8 attempt count: 1.
+01-01 17:28:44.334  1599  2043 I SP.AiAi : GC for 'text-classifier-actions' (10) with ttl of 0 ms took 0 ms (0/0/0)
+01-01 17:28:44.334  1599  2043 I AiAiNowPlaying: Superpacks changed. Refreshing FA controller
+01-01 17:28:44.335  1599  3435 I AiAiTextClassifier: [ResourceDownloaderImpl]: downloadResource(): Successfully downloaded superpack 'text-classifier-actions', download version 1140547708.
+01-01 17:28:44.342  1599  2076 I AiAiTextClassifier: [TcLibModelManagerImpl]: downloadNewModelRecursively: packSet downloaded successfully: https://gstatic.com/matchmaker/tclib_models/actions/v104/en-us/superpacks_manifest.zip
+01-01 17:28:44.345  2296  3103 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 335528 bytes from URL [https://gstatic.com/matchmaker/tclib_models/langid/v1/tc_model_436dc3fd14049b93d75788a8c0cc8eea.zip].
+01-01 17:28:44.345  1599  2503 I AstreaHttpConnection: Download completed for url [https://gstatic.com/matchmaker/tclib_models/langid/v1/tc_model_436dc3fd14049b93d75788a8c0cc8eea.zip].
+01-01 17:28:44.345  1599  2070 I SP.AiAi : <==== Finishing job {W:b:u:l, bg}, 4521 ms. elapsed since start
+01-01 17:28:44.346  1599  2070 I SP.AiAi : Download stopped: text-classifier-langid:tc_model_436dc3fd14049b93d75788a8c0cc8eea, succeeded, size: 335528
+01-01 17:28:44.350  1599  2070 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+01-01 17:28:44.370  1599  2076 I AiAiTextClassifier: [TcLibModelManagerImpl]: updateModelsInTextClassifierLib: Done executing updateModels() from path: /data/user/0/com.google.android.as/files/superpacks/text-classifier-actions/tc_model_e202592534082c01f9642f709a627dd9/en.model.
+01-01 17:28:44.381  1599  2070 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 1 pending: manifests:spelling_correction-22110320 * {W:b:I:l, bg}
+01-01 17:28:44.396  5007  5007 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10192; state: ENABLED
+01-01 17:28:44.398  1599  2043 I SP.AiAi : Sync for text-classifier-langid succeeded in 19578 ms: {added: [tc_model_436dc3fd14049b93d75788a8c0cc8eea], metadata: false
+01-01 17:28:44.401  5007  5007 I MediaSessionImpl: Init 4a93985 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+01-01 17:28:44.402  1599  2043 I SP.AiAi : GC for 'text-classifier-langid' (10) with ttl of 0 ms took 0 ms (0/0/0)
+01-01 17:28:44.402  1599  2043 I AiAiNowPlaying: Superpacks changed. Refreshing FA controller
+01-01 17:28:44.403  1599  3435 I AiAiTextClassifier: [ResourceDownloaderImpl]: downloadResource(): Successfully downloaded superpack 'text-classifier-langid', download version 1941001461.
+01-01 17:28:44.404  1599  2076 I AiAiTextClassifier: [TcLibModelManagerImpl]: downloadNewModelRecursively: packSet downloaded successfully: https://gstatic.com/matchmaker/tclib_models/langid/v1/superpacks_manifest.zip
+01-01 17:28:44.427  1599  2076 I AiAiTextClassifier: [TcLibModelManagerImpl]: updateModelsInTextClassifierLib: Done executing updateModels() from path: /data/user/0/com.google.android.as/files/superpacks/text-classifier-langid/tc_model_436dc3fd14049b93d75788a8c0cc8eea/model.smfb.
+01-01 17:28:44.429   902  1092 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+01-01 17:28:44.435   902  1092 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 17:28:44.435   902  1092 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+01-01 17:28:44.436   902  1092 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+01-01 17:28:44.447  1096  1096 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+01-01 17:28:44.448  1096  1096 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+01-01 17:28:44.448  1096  1096 D AvrcpTargetJni: sendPlayerSettingsNative
+01-01 17:28:44.449  1096  1096 I bt_stack: [INFO:avrcp_service.cc(551)] virtual void bluetooth::avrcp::AvrcpService::SendPlayerSettingsChanged(std::vector<PlayerAttribute>, std::vector<uint8_t>)
+01-01 17:28:44.449  1096  1096 I bt_stack: [INFO:avrcp_service.cc(565)] attribute=PlayerAttribute::REPEAT : value=PlayerRepeatValue::OFF
+01-01 17:28:44.449  1096  1096 I bt_stack: attribute=PlayerAttribute::SHUFFLE : value=PlayerShuffleValue::OFF
+01-01 17:28:44.449  1096  1096 I bt_stack:
+01-01 17:28:44.486  1803  3318 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+01-01 17:28:44.495  1803  3318 I Icing   : updateResources: need to parse arkh{com.google.android.gms}
+01-01 17:28:44.503   336  5169 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10128 0}
+01-01 17:28:44.508   336  5171 I resolv  : res_nmkquery: (QUERY, IN, A)
+01-01 17:28:44.508   336  5171 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7432a94d6ed0
+01-01 17:28:44.508   336  5171 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+01-01 17:28:44.509   336  5170 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+01-01 17:28:44.509   336  5170 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7431e94e7790
+01-01 17:28:44.510   336  5170 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+01-01 17:28:44.519  1096  1096 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+01-01 17:28:44.519  1096  1096 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+01-01 17:28:44.521  1096  1096 I MediaPlayerList: Adding wrapped media player: com.ranjithkb.radio at key: 2
+01-01 17:28:44.521  1096  1096 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+01-01 17:28:44.521  1096  1096 D MediaPlayerList: onActiveSessionsChanged: controller: com.ranjithkb.radio
+01-01 17:28:44.521  1096  1096 I MediaPlayerList: Adding wrapped media player: com.ranjithkb.radio at key: 2
+01-01 17:28:44.525  1803  3758 I GCM-GMS : Got GMS direct boot token.
+01-01 17:28:44.535  1803  4930 D TrafficStats: tagSocket(133) with statsTag=0x30000408, statsUid=-1
+01-01 17:28:44.547  4203  4706 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 299 uptime_millis: 299 exec_start_elapsed_seconds: 121 [CONTEXT service_id=218 ]
+01-01 17:28:44.555  1803  4930 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+01-01 17:28:44.555  1803  4930 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-01 17:28:44.555  1803  4930 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:44.566  1803  3318 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+01-01 17:28:44.567  1803  3318 I Icing   : Indexing done com.google.android.gms-apps
+01-01 17:28:44.588  5007  5007 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+01-01 17:28:44.590  5007  5007 I MediaRouter: Skip setBluetoothA2dpOn(): types=8388615, isPlaybackActive()=false, BT route=null
+01-01 17:28:44.614  4203  4777 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService started execution. cause:5 exec_start_elapsed_seconds: 122 [CONTEXT service_id=218 ]
+01-01 17:28:44.615  5007  5007 I GlobalMediaRouter: Found default route: MediaRouter.RouteInfo{ uniqueId=DEFAULT_ROUTE, name=Phone, description=null, iconUri=null, enabled=true, isSystemRoute=true, connectionState=0, canDisconnect=false, playbackType=0, playbackStream=3, deviceType=0, volumeHandling=1, volume=5, volumeMax=15, presentationDisplayId=-1, extras=null, settingsIntent=null, providerPackageName=android }
+01-01 17:28:44.615  5007  5007 I GlobalMediaRouter: Unselecting the current route because it is no longer selectable: null
+01-01 17:28:44.645  5007  5007 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+01-01 17:28:44.645  5007  5007 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+01-01 17:28:44.649  5007  5007 I DynamiteModule: Considering local module com.google.android.gms.cast.framework.dynamite:0 and remote module com.google.android.gms.cast.framework.dynamite:226
+01-01 17:28:44.649  5007  5007 I DynamiteModule: Selected remote version of com.google.android.gms.cast.framework.dynamite, version >= 226
+01-01 17:28:44.649  5007  5007 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+01-01 17:28:44.656  4203  4780 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 50 uptime_millis: 50 exec_start_elapsed_seconds: 122 [CONTEXT service_id=218 ]
+01-01 17:28:44.670  4203  4203 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.cast.service.BIND_CAST_DEVICE_CONTROLLER_SERVICE pkg=com.google.android.gms }
+01-01 17:28:44.670  4203  4203 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.cast.service.BIND_CAST_DEVICE_CONTROLLER_SERVICE pkg=com.google.android.gms }
+01-01 17:28:44.673   526   829 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+01-01 17:28:44.673  4203  4706 I CastDatabase: Opening the database
+01-01 17:28:44.677  5007  5007 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.dm': No such file or directory
+01-01 17:28:44.677  5007  5007 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.dm': No such file or directory
+01-01 17:28:44.679  4203  4203 I CastSocket: Adding new CastClientAuthKeyManager. [CONTEXT service_id=161 ]
+01-01 17:28:44.683  4203  4777 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 122 [CONTEXT service_id=218 ]
+01-01 17:28:44.683  1803  3758 I GCM-GMS : Registering GMS 745476177629
+01-01 17:28:44.687  4203  4706 I SQLiteCastStore: 0 CastNetworkInfo instances loaded, 0 CastDeviceInfo instances loaded, 0 paired guest mode devices loaded.
+01-01 17:28:44.702  5007  5007 I CastDynamiteModuleImpl: vk created by ClassLoader dalvik.system.DelegateLastClassLoader[DexPathList[[zip file "/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk"],nativeLibraryDirectories=[/data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk!/lib/x86_64, /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]].
+01-01 17:28:44.732   526   829 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+01-01 17:28:44.742  5007  5007 W CarApp.Conn: Null response from content provider when checking connection to the car, treating as disconnected
+01-01 17:28:44.744  5007  5007 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+01-01 17:28:44.763  5007  5007 I MediaController: Init c4afbe1 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+01-01 17:28:44.769  5007  5007 I MediaRouterProxy: Set up output switcher flags: true (from module), true (from CastOptions)
+01-01 17:28:44.770  5007  5007 I MediaRouterProxy: media transfer = false, session transfer = true, transfer to local = false, in-app output switcher = false
+01-01 17:28:44.781  4800  4998 V ClearcutMetricXmitter: Transmission is done.
+01-01 17:28:44.797   336  5186 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+01-01 17:28:44.799   336  5187 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+01-01 17:28:44.803   336  5188 I resolv  : res_nmkquery: (QUERY, IN, A)
+01-01 17:28:44.807  1803  4930 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+01-01 17:28:44.807  1803  4930 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-01 17:28:44.807  1803  4930 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:44.819   336  5187 I resolv  : res_nsend: used send_dg 87 terrno: 0
+01-01 17:28:44.820   336  5187 I resolv  : doQuery: rcode=0, ancount=2, return value=87
+01-01 17:28:44.827   336  5188 I resolv  : res_nsend: used send_dg 63 terrno: 0
+01-01 17:28:44.827   336  5188 I resolv  : doQuery: rcode=0, ancount=2, return value=63
+01-01 17:28:44.828  5007  5184 D TrafficStats: tagSocket(105) with statsTag=0xffffffff, statsUid=-1
+01-01 17:28:44.835   472  2967 D mediaserver: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+01-01 17:28:44.835   472  2967 D mediaserver: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: Failed to apply ContentProviderOperation(type=insert uri=content://media/internal/file values={instance_id=null, compilation=null, disc_number=null, duration=10170, is_ringtone=1, album_artist=null, resolution=null, orientation=null, artist=<unknown>, author=null, height=null, is_drm=0, is_audiobook=0, date_modified=1720722121, writer=null, composer=null, _modifier=3, is_recording=0, datetaken=null, mime_type=audio/ogg, is_notification=0, bitrate=192000, cd_track_number=null, xmp=[], year=null, _data=/product/media/audio/ringtones/Perseus.ogg, _size=236343, album=ringtones, genre=null, is_alarm=0, title=Perseus, track=null, width=null, is_music=0, document_id=null, is_podcast=0, capture_framerate=null, num_tracks=1, original_document_id=null, media_type=2} exceptionAllowed)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.util.DatabaseUtils.executeInsert(DatabaseUtils.java:456)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:611)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.lambda$insert$1(SQLiteQueryBuilder.java:575)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.$r8$lambda$z6PmNgi8nEawad46M5nyYc14aRM(SQLiteQueryBuilder.java:0)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder$$ExternalSyntheticLambda4.apply(R8$$SyntheticClass:0)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:574)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$20(MediaProvider.java:4846)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.$r8$lambda$A8_bSAcDGkyGiCcvRo57xoMQkf8(MediaProvider.java:0)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider$$ExternalSyntheticLambda39.apply(R8$$SyntheticClass:0)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertAllowingUpsert(MediaProvider.java:4836)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:4818)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:5287)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:4980)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:375)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2653)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:5339)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2644)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2246)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:938)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.maybeApplyPending(ModernMediaScanner.java:928)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:834)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:319)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2670)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:435)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.runInternal(ModernMediaScanner.java:398)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:387)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:246)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1939)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:204)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:172)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:95)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:396)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:387)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: Failed to apply ContentProviderOperation(type=insert uri=content://media/internal/file values={instance_id=null, compilation=null, disc_number=null, duration=3498, is_ringtone=1, album_artist=null, resolution=null, orientation=null, artist=<unknown>, author=null, height=null, is_drm=0, is_audiobook=0, date_modified=1720722121, writer=null, composer=null, _modifier=3, is_recording=0, datetaken=null, mime_type=audio/ogg, is_notification=0, bitrate=80000, cd_track_number=null, xmp=[], year=null, _data=/product/media/audio/ringtones/CanisMajor.ogg, _size=31133, album=ringtones, genre=null, is_alarm=0, title=Canis Major, track=null, width=null, is_music=0, document_id=null, is_podcast=0, capture_framerate=null, num_tracks=1, original_document_id=null, media_type=2} exceptionAllowed)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:961)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:790)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.util.DatabaseUtils.executeInsert(DatabaseUtils.java:456)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:611)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.lambda$insert$1(SQLiteQueryBuilder.java:575)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.$r8$lambda$z6PmNgi8nEawad46M5nyYc14aRM(SQLiteQueryBuilder.java:0)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder$$ExternalSyntheticLambda4.apply(R8$$SyntheticClass:0)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.util.SQLiteQueryBuilder.insert(SQLiteQueryBuilder.java:574)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.lambda$insertAllowingUpsert$20(MediaProvider.java:4846)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.$r8$lambda$A8_bSAcDGkyGiCcvRo57xoMQkf8(MediaProvider.java:0)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider$$ExternalSyntheticLambda39.apply(R8$$SyntheticClass:0)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.DatabaseHelper.runWithTransaction(DatabaseHelper.java:850)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertAllowingUpsert(MediaProvider.java:4836)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertFile(MediaProvider.java:4818)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insertInternal(MediaProvider.java:5287)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.insert(MediaProvider.java:4980)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.content.ContentProviderOperation.applyInternal(ContentProviderOperation.java:375)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.content.ContentProviderOperation.apply(ContentProviderOperation.java:347)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2653)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.applyBatch(MediaProvider.java:5339)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.content.ContentProvider.applyBatch(ContentProvider.java:2644)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.content.ContentResolver.applyBatch(ContentResolver.java:2246)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.applyPending(ModernMediaScanner.java:938)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.maybeApplyPending(ModernMediaScanner.java:928)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:834)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.visitFile(ModernMediaScanner.java:319)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2670)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at java.nio.file.Files.walkFileTree(Files.java:2742)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.walkFileTree(ModernMediaScanner.java:435)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.runInternal(ModernMediaScanner.java:398)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner$Scan.run(ModernMediaScanner.java:387)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.scan.ModernMediaScanner.scanDirectory(ModernMediaScanner.java:246)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaProvider.scanDirectory(MediaProvider.java:1939)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:204)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onScanVolume(MediaService.java:172)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at com.android.providers.media.MediaService.onHandleWork(MediaService.java:95)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:396)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at androidx.core.app.JobIntentService$CommandProcessor.doInBackground(JobIntentService.java:387)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at android.os.AsyncTask$3.call(AsyncTask.java:394)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:28:44.982  1622  2312 W ModernMediaScanner: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:28:45.094  1803  4930 I CheckinResponseProcess: From server: 1497 gservices [full] [CONTEXT service_id=130 ]
+01-01 17:28:45.096  1798  4983 D GservicesProvider: Update with URI content://com.google.android.gsf.gservices/main
+01-01 17:28:45.098  1121  1121 D CarrierSvcBindHelper: onPackageModified: com.google.android.as
+01-01 17:28:45.098  1096  1096 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 17:28:45.099  1096  1096 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 17:28:45.100   901   901 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+01-01 17:28:45.100  1121  1121 D CarrierSvcBindHelper: No carrier app for: 0
+01-01 17:28:45.102   526   654 I RoleService: Granting default roles...
+01-01 17:28:45.104   526   665 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS
+01-01 17:28:45.112   902  3236 I PermissionControllerServiceImpl: Updating user sensitive for uid 10126
+01-01 17:28:45.118   901   958 D StylusManager: Stylus InputDevice changed: 13 virtio_input_multi_touch_10
+01-01 17:28:45.119  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/autofill_user_data_max_category_count
+01-01 17:28:45.120  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/config_update_certificate
+01-01 17:28:45.120  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.120  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.120  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.120  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.121  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/print_service_search_uri
+01-01 17:28:45.121  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.121  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.121  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.121  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.122  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.122  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.122  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.122  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.122   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.122  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.123  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.123  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.123  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.123  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.123  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.123  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.123  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.123  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.123  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.124  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.124  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.124  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.124  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.124  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.125   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.125  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.125  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.125  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.125   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.127  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/autofill_service_search_uri
+01-01 17:28:45.128  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.128  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.128  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.128  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.129  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.129  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.129  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.129  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.130  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.130   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.130  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.132  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/facelock_detection_threshold
+01-01 17:28:45.132  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.132  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.132  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.133  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.133  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.133  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.133  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.133  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.134  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.135  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.135   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.139  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/pubkey_blacklist
+01-01 17:28:45.140  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/serial_blacklist
+01-01 17:28:45.140  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.140  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.140  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.140  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.140  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/facelock_liveliness_recognition_threshold
+01-01 17:28:45.140  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/autofill_field_classification
+01-01 17:28:45.142  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.142  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.142  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.142  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.142  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.142  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.142  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.143  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.143  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/dropbox:data_app_crash
+01-01 17:28:45.144  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.144  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.144  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.144  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.145  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/lockscreen.options
+01-01 17:28:45.145  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.145  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.145  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.145  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.145  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.145  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.145  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.145  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/ssl_session_cache
+01-01 17:28:45.146  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.146  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.146   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.146  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.146  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.146  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.146  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.146  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.147  1599  3539 I AiAiEcho: Settings changed for uri: content://settings/secure/dropbox:data_app_wtf
+01-01 17:28:45.147  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.147  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.147  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.147  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.147  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.147  1599  1644 I AiAiEcho: Settings changed for uri: content://settings/secure/send_action_app_error
+01-01 17:28:45.147  1599  1644 I AiAiEcho: Settings changed for uri: content://settings/secure/dropbox:data_app_anr
+01-01 17:28:45.148  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.148  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.148  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.148  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.148  1599  1644 I AiAiEcho: Settings changed for uri: content://settings/secure/facelock_max_center_movement
+01-01 17:28:45.148  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.148  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.148  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.148  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.148   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.148   901   958 D StylusManager: Stylus InputDevice changed: 11 virtio_input_multi_touch_8
+01-01 17:28:45.148  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.149  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.149  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.149  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.149  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.149  1121  1413 D ImsResolver: maybeAddedImsService, packageName: com.google.android.as
+01-01 17:28:45.150  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.150  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.150  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.150  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.150  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.151   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.151  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.151  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.151  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.151  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.151  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.151  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.151  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.151  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.152  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.152  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.152   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.153  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.153  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.153  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.153  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.153  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.153  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.153  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.153  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.153  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.154  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.154  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.154  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.154  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.154  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.154  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.154  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.154  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.155  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.155  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.155  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.155  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.155  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.155  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.155  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.155  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.155  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.156   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.156  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.156  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.156  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.156  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.156  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:28:45.156  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:28:45.156  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:28:45.156  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:28:45.157  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.157  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.157   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.157  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.158  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.158  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.158   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.158  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.159   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.159  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.159  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.159   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.159  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.160  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.160   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.160  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.160  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:28:45.161  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 17:28:45.161   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:28:45.180   901   958 D StylusManager: Stylus InputDevice changed: 12 virtio_input_multi_touch_9
+01-01 17:28:45.180   902  1092 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+01-01 17:28:45.181  1798  4983 I GservicesProvider: main update completed
+01-01 17:28:45.182   902  1092 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 17:28:45.182   902  1092 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+01-01 17:28:45.183   902  1092 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+01-01 17:28:45.184   901   958 D StylusManager: Stylus InputDevice changed: 10 virtio_input_multi_touch_7
+01-01 17:28:45.190   901   958 D StylusManager: Stylus InputDevice changed: 8 virtio_input_multi_touch_5
+01-01 17:28:45.193   901   958 D StylusManager: Stylus InputDevice changed: 7 virtio_input_multi_touch_4
+01-01 17:28:45.206  3534  3534 I BgTaskExecutorImpl: Starting NONEXCLUSIVE background task UPDATE_GSERVICES_CONFIG.
+01-01 17:28:45.207  3534  3734 I A       : Updating Gservices keys
+01-01 17:28:45.216   901   958 D StylusManager: Stylus InputDevice changed: 6 virtio_input_multi_touch_3
+01-01 17:28:45.218  1803  4930 I Checkin : [CheckinRequestProcessor] Default Task : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+01-01 17:28:45.219   901   958 D StylusManager: Stylus InputDevice changed: 14 virtio_input_multi_touch_11
+01-01 17:28:45.225   901   958 D StylusManager: Stylus InputDevice changed: 5 virtio_input_multi_touch_2
+01-01 17:28:45.230  1803  3102 I GmsModuleFndr: Beginning GMS chimera module scan
+01-01 17:28:45.232   901   958 D StylusManager: Stylus InputDevice changed: 9 virtio_input_multi_touch_6
+01-01 17:28:45.232  1803  3102 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+01-01 17:28:45.233   901   958 D StylusManager: Stylus InputDevice changed: 4 virtio_input_multi_touch_1
+01-01 17:28:45.234  1803  3102 I ModuleSetMgr: Download of container feature antifingerprinting is disabled.
+01-01 17:28:45.239  1803  3102 I ModuleSetMgr: Download of container feature appsearch_dynamite_impl is disabled.
+01-01 17:28:45.243  4203  4904 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Updating password complexity components state.
+01-01 17:28:45.243  4203  4904 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+01-01 17:28:45.244  4203  4904 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+01-01 17:28:45.247  1803  3102 I ModuleSetMgr: Download of container feature brella_dynamite is disabled.
+01-01 17:28:45.247  1803  3102 I ModuleSetMgr: Download of container feature cameraconnectivity_impl is disabled.
+01-01 17:28:45.248  1803  3102 I ModuleSetMgr: Download of container feature dck_management is disabled.
+01-01 17:28:45.248  1803  3102 I ModuleSetMgr: Download of container feature easyunlock is disabled.
+01-01 17:28:45.249  1803  3102 I ModuleSetMgr: Download of container feature enterprise is disabled.
+01-01 17:28:45.249  1803  3102 I ModuleSetMgr: Download of container feature enterprise_zt_mp_complete is disabled.
+01-01 17:28:45.249  1803  3102 I ModuleSetMgr: Download of container feature fast_pair is disabled.
+01-01 17:28:45.250  1803  3102 I ModuleSetMgr: Download of container feature game_platform is disabled.
+01-01 17:28:45.250  1803  3102 I ModuleSetMgr: Download of container feature games is disabled.
+01-01 17:28:45.251  1803  3102 I ModuleSetMgr: Download of container feature growth_upgradeparty is disabled.
+01-01 17:28:45.254  4203  5081 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+01-01 17:28:45.254  1803  3102 I ModuleSetMgr: Download of container feature tflite_dynamite is disabled.
+01-01 17:28:45.257  1803  3102 I ModuleSetMgr: Download of container feature homegraph is disabled.
+01-01 17:28:45.257  1803  3102 I ModuleSetMgr: Download of container feature magictether is disabled.
+01-01 17:28:45.271  4203  4898 I Herrevad: [173] aqwl.a: updateListenState
+01-01 17:28:45.274  1803  4930 I Checkin : [CheckinOperation] Checkin Operation finished with result: SUCCESS finish time: 122777.
+01-01 17:28:45.274  1803  3102 I ModuleSetMgr: Download of container feature maps_core is disabled.
+01-01 17:28:45.276  1803  3102 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+01-01 17:28:45.277  1803  3102 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+01-01 17:28:45.279  1803  3102 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+01-01 17:28:45.282  1803  3102 I ModuleSetMgr: Download of container feature payse is disabled.
+01-01 17:28:45.287  1803  3102 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+01-01 17:28:45.288  1803  3102 I ModuleSetMgr: Download of container feature play_cloud_search is disabled.
+01-01 17:28:45.291  1803  3102 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+01-01 17:28:45.291  1803  3102 I ModuleSetMgr: Download of container feature tflite_delegate_edgetpu is disabled.
+01-01 17:28:45.291  1803  3102 I ModuleSetMgr: Download of container feature tflite_delegate_test is disabled.
+01-01 17:28:45.292  1803  3102 I ModuleSetMgr: Download of container feature tflite_gpu_dynamite is disabled.
+01-01 17:28:45.292  1803  3102 I ModuleSetMgr: Download of container feature userstatus_impl is disabled.
+01-01 17:28:45.294  4203  4375 W SemanticLocation: [Settings] Failed to getPlaceIndexCacheEncryptionKey [CONTEXT service_id=173 ]
+01-01 17:28:45.294  4203  4375 W SemanticLocation: java.util.concurrent.TimeoutException: Waited 5000 milliseconds (plus 167895 nanoseconds delay) for dlnx@7f2c1e0[status=PENDING, info=[function=[bzrs@caefc99]]]
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at dlnv.get(:com.google.android.gms@231818047@23.18.18 (190800-535401451):30)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at bzta.z(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at cadn.s(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at cadn.i(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.i(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at cacs.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):140)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:28:45.294  4203  4375 W SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:28:45.296  4203  4376 W .gms.persistent: Long monitor contention with owner lowpool[6] (4375) at byte[] bzta.z()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11) waiters=0 in dlqt bzrs.a(java.lang.Object) for 4.860s
+01-01 17:28:45.297  1803  3102 I ModuleSetMgr: Download of container feature usonia_iam is disabled.
+01-01 17:28:45.297  1803  3102 I ModuleSetMgr: Download of container feature vision.face is disabled.
+01-01 17:28:45.297  1803  3102 I ModuleSetMgr: Download of container feature vision.ica is disabled.
+01-01 17:28:45.297  1803  3102 I ModuleSetMgr: Download of container feature vision.ocr is disabled.
+01-01 17:28:45.298  1803  3102 I ModuleSetMgr: Pending container module APKs: []
+01-01 17:28:45.303  1803  3102 I ModuleSetMgr: Pending non-container module APKs: []
+01-01 17:28:45.306  5007  5132 I VELVET-TEST: top folders: 75 ([Favourites, Velvet Selection, English News, English Talk, English Music])
+01-01 17:28:45.311  3534  3807 W SearchServiceCore: Abort, client detached.
+01-01 17:28:45.311  3534  3807 W SearchServiceCore: Abort, client detached.
+01-01 17:28:45.316  1803  3835 I AccountSeedingPrefetchI: AccountSeedingPrefetchInit intent operation started. [CONTEXT service_id=42 ]
+01-01 17:28:45.316  1803  4968 I GCM-GMS : Scheduling task to register GMS
+01-01 17:28:45.325  4203  4898 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+01-01 17:28:45.327  1803  3758 I GCM-GMS : Got GMS registration
+01-01 17:28:45.343  4203  4203 I GCoreUlr: GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+01-01 17:28:45.347  1803  3102 I SyncIntentOperation: Handling the intent: Intent { act=com.google.gservices.intent.action.GSERVICES_CHANGED flg=0x1000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+01-01 17:28:45.349  1599  1599 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.as.
+01-01 17:28:45.350  1599  2378 I AiAiEcho: AppIndexer Package:[com.google.android.as] UserProfile:[0] Enabled:[true].
+01-01 17:28:45.350  1599  2378 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.as], userId:[0], reason:[package is updated.].
+01-01 17:28:45.363  4203  4369 I NetworkScheduler: ignoring stale queue check message
+01-01 17:28:45.364  1803  3319 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+01-01 17:28:45.370  1803  4951 E MDM     : [235] aywf.a: No Google accounts; deferring server state update.
+01-01 17:28:45.375  4203  4789 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 698 uptime_millis: 698 exec_start_elapsed_seconds: 122 [CONTEXT service_id=218 ]
+01-01 17:28:45.382  1803  4966 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] Initializing auth_folsom
+01-01 17:28:45.386  1803  3698 I GmsModuleFndr: Beginning GMS chimera module scan
+01-01 17:28:45.386  1803  3698 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+01-01 17:28:45.387  1803  3698 I ModuleSetMgr: Download of container feature antifingerprinting is disabled.
+01-01 17:28:45.387  1803  3698 I ModuleSetMgr: Download of container feature appsearch_dynamite_impl is disabled.
+01-01 17:28:45.387  1803  3698 I ModuleSetMgr: Download of container feature brella_dynamite is disabled.
+01-01 17:28:45.387  1803  3698 I ModuleSetMgr: Download of container feature cameraconnectivity_impl is disabled.
+01-01 17:28:45.387  1803  3698 I ModuleSetMgr: Download of container feature dck_management is disabled.
+01-01 17:28:45.387  1803  3698 I ModuleSetMgr: Download of container feature easyunlock is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature enterprise is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature enterprise_zt_mp_complete is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature fast_pair is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature game_platform is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature games is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature growth_upgradeparty is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature tflite_dynamite is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature homegraph is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature magictether is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature maps_core is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature payse is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature play_cloud_search is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature tflite_delegate_edgetpu is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature tflite_delegate_test is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature tflite_gpu_dynamite is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature userstatus_impl is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature usonia_iam is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature vision.face is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature vision.ica is disabled.
+01-01 17:28:45.388  1803  3698 I ModuleSetMgr: Download of container feature vision.ocr is disabled.
+01-01 17:28:45.389  1803  3698 I ModuleSetMgr: Pending container module APKs: []
+01-01 17:28:45.389  1803  3698 I ModuleSetMgr: Pending non-container module APKs: []
+01-01 17:28:45.399  1803  4966 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.FolsomPublicKeyUpdateService is already enabled. Ignore.
+01-01 17:28:45.400  1803  4966 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] com.google.android.gms.auth.folsom.service.GcmReceiverService is already enabled. Ignore.
+01-01 17:28:45.402  1803  5207 I Authzen : [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+01-01 17:28:45.404   526  1928 V RecoverableKeyStoreMgr: Not updating secret types - same as old value.
+01-01 17:28:45.407  1803  3102 I MobileDataHub: Scheduling periodic tasks
+01-01 17:28:45.420  4203  4375 W SemanticLocation: Failed to load ttl file, clearing index [CONTEXT service_id=173 ]
+01-01 17:28:45.425  1803  3102 W MobileDataHub: [Service] appsupload-periodic periodic task disabled
+01-01 17:28:45.428  1803  4966 I RecoverableKeyStoreGms: [RecoverableKeyStoreGmsInitOperation] Setting vault handle
+01-01 17:28:45.428   526  1928 V RecoverableKeyStoreMgr: Not updating server params - same as old value.
+01-01 17:28:45.430   526  2199 I RecoverySnapshotLstnrs: Registered listener for agent with uid 10128
+01-01 17:28:45.432  1803  4930 I MS_Utils: version of com.google.android.apps.maps = 1066937505
+01-01 17:28:45.432  1803  4930 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-01 17:28:45.434  1803  4966 I RecoverableKeyStoreGms: [EnrollmentManager] Returning certificates list from cache [CONTEXT service_id=172 ]
+01-01 17:28:45.438   526  2199 I RecoverableKeyStoreMgr: The cert file serial number is the same, so skip updating.
+01-01 17:28:45.438  1803  4966 I RecoverableKeyStoreGms: [EnrollmentManager] Recovery service is initialized. [CONTEXT service_id=172 ]
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: Error reading snapshot for 10128 from disk
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10128.xml: open failed: ENOENT (No such file or directory)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at com.android.server.locksettings.recoverablekeystore.storage.RecoverySnapshotStorage.readFromDisk(RecoverySnapshotStorage.java:152)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at com.android.server.locksettings.recoverablekeystore.storage.RecoverySnapshotStorage.get(RecoverySnapshotStorage.java:104)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at com.android.server.locksettings.recoverablekeystore.RecoverableKeyStoreManager.getKeyChainSnapshot(RecoverableKeyStoreManager.java:369)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at com.android.server.locksettings.LockSettingsService.getKeyChainSnapshot(LockSettingsService.java:2494)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at com.android.internal.widget.ILockSettings$Stub.onTransact(ILockSettings.java:838)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at android.os.Binder.execTransact(Binder.java:1275)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at libcore.io.Linux.open(Native Method)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+01-01 17:28:45.442   526  1267 E RecoverySnapshotStorage: 	... 8 more
+01-01 17:28:45.445   526  1267 W PlatformKeyManager: Platform generation ID was 0 but no entry was present in AndroidKeyStore. Generating fresh key.
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.generateKey(RecoveryController.java:569)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at qiw.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at qiw.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):15)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at qfw.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):68)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at com.google.android.gms.auth.folsom.operation.GserviceChangeIntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at android.os.Parcel.createException(Parcel.java:3041)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:3024)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:2966)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at com.android.internal.widget.ILockSettings$Stub$Proxy.generateKey(ILockSettings.java:1679)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.generateKey(RecoveryController.java:556)
+01-01 17:28:45.446  1803  4966 W RecoverableKeyStoreGms: 	... 12 more
+01-01 17:28:45.468  1803  4966 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=com.google.gservices.intent.action.GSERVICES_CHANGED flg=0x1000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+01-01 17:28:45.478  1803  3835 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 2.
+01-01 17:28:45.480  1803  3835 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService }.
+01-01 17:28:45.481  1803  3835 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+01-01 17:28:45.493  1803  4930 W PrereqChecker: No rear-facing camera detected.
+01-01 17:28:45.493  1803  4930 I OcrModelUpStIntentOp: Downloading text recognizer
+01-01 17:28:45.525  4203  4374 I GCoreUlr: WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction com.google.gservices.intent.action.GSERVICES_CHANGED
+01-01 17:28:45.528  5007  5132 I VELVET-TEST: malayalam in the car: 133 stations
+01-01 17:28:45.530  5007  5007 I MediaController: Release fd7f4a0 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast]
+01-01 17:28:45.531  5007  5007 I VELVET-PLAY: pause by com.ranjithkb.radio
+01-01 17:28:45.542  1803  3319 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+01-01 17:28:45.558  5007  5132 I TestRunner: finished: t01_car_browse_tree(com.ranjithkb.radionative.DeviceTest)

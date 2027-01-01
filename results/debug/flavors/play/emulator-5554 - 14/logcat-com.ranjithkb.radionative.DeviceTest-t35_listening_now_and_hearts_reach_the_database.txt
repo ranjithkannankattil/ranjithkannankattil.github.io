@@ -1,0 +1,148 @@
+01-01 17:36:24.658  5007  5132 I TestRunner: started: t35_listening_now_and_hearts_reach_the_database(com.ranjithkb.radionative.DeviceTest)
+01-01 17:36:24.667  5007  5007 I MediaController: Init 2f76cac [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+01-01 17:36:24.684   526  2518 W InputManager-JNI: Input channel object '6bf2543 com.ranjithkb.radio.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+01-01 17:36:24.824   336  7859 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+01-01 17:36:24.831   336  7861 I resolv  : res_nmkquery: (QUERY, IN, A)
+01-01 17:36:24.831   336  7861 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7432294e2330
+01-01 17:36:24.831   336  7861 I resolv  : doQuery: rcode=0, ancount=2, return value=85
+01-01 17:36:24.844   336  7860 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+01-01 17:36:24.844   336  7860 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7432294e29f0
+01-01 17:36:24.844   336  7860 I resolv  : doQuery: rcode=0, ancount=2, return value=109
+01-01 17:36:24.860  5007  7687 D TrafficStats: tagSocket(105) with statsTag=0xffffffff, statsUid=-1
+01-01 17:36:24.940  5682  5682 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 17:36:24.941  5682  5682 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 17:36:24.942  5682  5682 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 17:36:24.944  5682  6260 E constellation: [api_verify_phone_operation] Failed to generate Client Signature
+01-01 17:36:24.944  5682  6260 E constellation: acwp: Stored private key deleted
+01-01 17:36:24.944  5682  6260 E constellation: 	at acos.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-01 17:36:24.944  5682  6260 E constellation: 	at acos.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 17:36:24.944  5682  6260 E constellation: 	at acoa.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+01-01 17:36:24.944  5682  6260 E constellation: 	at acoa.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+01-01 17:36:24.944  5682  6260 E constellation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 17:36:24.944  5682  6260 E constellation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+01-01 17:36:24.944  5682  6260 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-01 17:36:24.944  5682  6260 E constellation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-01 17:36:24.944  5682  6260 E constellation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+01-01 17:36:24.944  5682  6260 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 17:36:24.944  5682  6260 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 17:36:24.944  5682  6260 E constellation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 17:36:24.944  5682  6260 E constellation: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 17:36:24.947  3332  3388 W DialerVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.VerifiedNumberProvider.lambda$getConstellationResponse$1:155 Failed to get constellation token.
+01-01 17:36:24.947  3332  3388 W DialerVerifiedNumberProvider: nkq: 5004:
+01-01 17:36:24.947  3332  3388 W DialerVerifiedNumberProvider: 	at nov.au(PG:1)
+01-01 17:36:24.947  3332  3388 W DialerVerifiedNumberProvider: 	at nnf.g(PG:2)
+01-01 17:36:24.947  3332  3388 W DialerVerifiedNumberProvider: 	at npo.a(Unknown Source:2)
+01-01 17:36:24.947  3332  3388 W DialerVerifiedNumberProvider: 	at npy.dm(PG:9)
+01-01 17:36:24.947  3332  3388 W DialerVerifiedNumberProvider: 	at ncz.onTransact(PG:4)
+01-01 17:36:24.947  3332  3388 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+01-01 17:36:24.947  3332  3388 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransact(Binder.java:1275)
+01-01 17:36:24.948  3332  3388 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5004
+01-01 17:36:24.949  3332  3383 I WM-WorkerWrapper: Worker result RETRY for Work [ id=0fea8ea5-f57e-4771-b814-49e2c5201498, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker } ]
+01-01 17:36:25.083  5007  7687 D TrafficStats: tagSocket(105) with statsTag=0xffffffff, statsUid=-1
+01-01 17:36:25.271  5007  5132 I VELVET-TEST: listening now for the test station: 1
+01-01 17:36:25.412  5007  7687 D TrafficStats: tagSocket(105) with statsTag=0xffffffff, statsUid=-1
+01-01 17:36:27.631  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=84144, speed=0.0, updated=585149, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:27.632  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:27.632  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=84144, speed=0.0, updated=585149, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:27.632  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:29.896   901   901 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 17:36:30.636  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=87144, speed=0.0, updated=588153, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:30.636  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:30.636  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=87144, speed=0.0, updated=588153, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:30.637  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:33.641  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=91560, speed=0.0, updated=591158, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:33.641  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:33.641  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=91560, speed=0.0, updated=591158, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:33.641  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:36.643  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=94152, speed=0.0, updated=594160, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:36.643  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:36.643  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=94152, speed=0.0, updated=594160, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:36.643  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:39.647  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=98160, speed=0.0, updated=597165, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:39.647  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:39.647  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=98160, speed=0.0, updated=597165, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:39.648  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:39.896   901   901 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 17:36:42.652  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=100152, speed=0.0, updated=600169, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:42.652  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:42.652  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=100152, speed=0.0, updated=600169, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:42.652  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:45.656  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=102144, speed=0.0, updated=603174, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:45.656  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:45.656  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=102144, speed=0.0, updated=603174, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:45.656  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:48.659  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=106152, speed=0.0, updated=606177, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:48.660  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:48.660  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=106152, speed=0.0, updated=606177, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:48.660  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:49.896   901   901 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 17:36:51.663  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=108144, speed=0.0, updated=609181, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:51.664  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:51.664  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=108144, speed=0.0, updated=609181, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:51.664  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:54.668  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=112344, speed=0.0, updated=612185, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:54.668  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:54.669  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=112344, speed=0.0, updated=612185, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:54.669  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:57.672  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=116160, speed=0.0, updated=615190, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:57.673  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:57.673  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=116160, speed=0.0, updated=615190, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:36:57.673  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:36:59.896   901   901 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 17:37:00.014  1599  1916 I AiAiEcho: Predicting[0]:
+01-01 17:37:00.014  1599  1916 I AiAiEcho: EchoTargets:
+01-01 17:37:00.014  1599  1916 I AiAiEcho: Filtered by AiAi flag check:
+01-01 17:37:00.014  1599  1916 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 17:37:00.014  1599  1916 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 17:37:00.014   901   959 D EGL_emulation: app_time_stats: avg=40104.47ms min=40104.47ms max=40104.47ms count=1
+01-01 17:37:00.026   901   901 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 17:37:00.677  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=118152, speed=0.0, updated=618195, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:00.677  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:00.678  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=118152, speed=0.0, updated=618195, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:00.678  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:03.681  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=120144, speed=0.0, updated=621199, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:03.682  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:03.682  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=120144, speed=0.0, updated=621199, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:03.682  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:06.686  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=124152, speed=0.0, updated=624203, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:06.686  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:06.686  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=124152, speed=0.0, updated=624203, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:06.686  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:07.987  4800  4861 W TimedProcessReaper: Memory state is: 125
+01-01 17:37:09.690  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=126144, speed=0.0, updated=627208, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:09.691  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:09.691  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=126144, speed=0.0, updated=627208, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:09.691  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:09.896   901   901 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 17:37:12.693  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=128736, speed=0.0, updated=630210, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:12.693  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:12.693  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=128736, speed=0.0, updated=630210, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:12.693  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:15.697  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=132936, speed=0.0, updated=633215, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:15.697  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:15.698  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=132936, speed=0.0, updated=633215, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:15.698  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:18.701  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=136152, speed=0.0, updated=636219, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:18.701  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:18.701  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=136152, speed=0.0, updated=636219, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:18.701  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:19.897   901   901 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 17:37:21.706  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=140136, speed=0.0, updated=639223, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:21.706  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:21.706  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=140136, speed=0.0, updated=639223, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:21.706  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:24.710  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=142152, speed=0.0, updated=642228, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:24.710  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:24.711  6373  6373 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio : PlaybackState {state=PAUSED(2), position=2092, buffered position=142152, speed=0.0, updated=642228, actions=7339703, custom actions=[], active item id=0, error=null}
+01-01 17:37:24.711  6373  6373 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.ranjithkb.radio tried to update with no new data
+01-01 17:37:25.760   336  7862 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+01-01 17:37:25.760   336  7864 I resolv  : res_nmkquery: (QUERY, IN, A)
+01-01 17:37:25.760   336  7863 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+01-01 17:37:25.775   336  7864 I resolv  : res_nsend: used send_dg 170 terrno: 0
+01-01 17:37:25.775   336  7864 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+01-01 17:37:25.777   336  7863 I resolv  : res_nsend: used send_dg 266 terrno: 0
+01-01 17:37:25.777   336  7863 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+01-01 17:37:25.778  5007  7687 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 17:37:27.030  5007  5007 I MediaController: Release 2f76cac [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+01-01 17:37:27.030  5007  5007 I VELVET-PLAY: pause by com.ranjithkb.radio
+01-01 17:37:27.032  5007  5132 I TestRunner: finished: t35_listening_now_and_hearts_reach_the_database(com.ranjithkb.radionative.DeviceTest)

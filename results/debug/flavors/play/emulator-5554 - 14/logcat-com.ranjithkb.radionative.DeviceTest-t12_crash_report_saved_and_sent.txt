@@ -1,0 +1,46 @@
+01-01 17:30:34.708  5007  5132 I TestRunner: started: t12_crash_report_saved_and_sent(com.ranjithkb.radionative.DeviceTest)
+01-01 17:30:34.710  5007  5007 I MediaController: Init 909fb96 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+01-01 17:30:34.737   901   901 W ConstraintSet: id unknown center_vertical_guideline
+01-01 17:30:34.737   901   901 W ConstraintSet: id unknown action_button_guideline
+01-01 17:30:34.738   901   901 W ConstraintSet: id unknown icon
+01-01 17:30:34.738   901   901 W ConstraintSet: id unknown media_seamless
+01-01 17:30:34.738   901   901 W ConstraintSet: id unknown media_action_barrier_start
+01-01 17:30:34.738   901   901 W ConstraintSet: id unknown media_action_barrier_end
+01-01 17:30:34.739   901   901 W ConstraintSet: id unknown media_action_barrier_top
+01-01 17:30:34.739   901   901 W ConstraintSet: id unknown remove_text
+01-01 17:30:34.739   901   901 W ConstraintSet: id unknown settings
+01-01 17:30:34.739   901   901 W ConstraintSet: id unknown dismiss
+01-01 17:30:34.740   901   901 W ConstraintSet: id unknown cancel
+01-01 17:30:34.762  5007  5132 I VELVET-ALARM: crash: IllegalStateException: TEST crash from the automated device check — please delete · at com.ranjithkb.radionative.DeviceTest.t12_crash_report_saved_and_sent(DeviceTest.kt:427)
+01-01 17:30:34.777   336  6674 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+01-01 17:30:34.778   336  6675 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+01-01 17:30:34.781   336  6676 I resolv  : res_nmkquery: (QUERY, IN, A)
+01-01 17:30:34.795   336  6675 I resolv  : res_nsend: used send_dg 272 terrno: 0
+01-01 17:30:34.795   336  6675 I resolv  : doQuery: rcode=0, ancount=8, return value=272
+01-01 17:30:34.800   336  6676 I resolv  : res_nsend: used send_dg 176 terrno: 0
+01-01 17:30:34.800   336  6676 I resolv  : doQuery: rcode=0, ancount=8, return value=176
+01-01 17:30:34.801  5007  5378 D TrafficStats: tagSocket(166) with statsTag=0xffffffff, statsUid=-1
+01-01 17:30:34.898   901   958 D MediaDataManager: loaded art from android.media.metadata.ALBUM_ART_URI
+01-01 17:30:34.900   901   901 W ConstraintSet: id unknown center_vertical_guideline
+01-01 17:30:34.901   901   901 W ConstraintSet: id unknown action_button_guideline
+01-01 17:30:34.901   901   901 W ConstraintSet: id unknown icon
+01-01 17:30:34.901   901   901 W ConstraintSet: id unknown media_seamless
+01-01 17:30:34.901   901   901 W ConstraintSet: id unknown media_action_barrier_start
+01-01 17:30:34.901   901   901 W ConstraintSet: id unknown media_action_barrier_end
+01-01 17:30:34.901   901   901 W ConstraintSet: id unknown media_action_barrier_top
+01-01 17:30:34.901   901   901 W ConstraintSet: id unknown remove_text
+01-01 17:30:34.902   901   901 W ConstraintSet: id unknown settings
+01-01 17:30:34.902   901   901 W ConstraintSet: id unknown dismiss
+01-01 17:30:34.902   901   901 W ConstraintSet: id unknown cancel
+01-01 17:30:35.355   336  6677 I resolv  : GetAddrInfoHandler::run: {105 105 105 983145 10192 0}
+01-01 17:30:35.356   336  6678 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+01-01 17:30:35.356   336  6679 I resolv  : res_nmkquery: (QUERY, IN, A)
+01-01 17:30:35.366   336  6678 I resolv  : res_nsend: used send_dg 70 terrno: 0
+01-01 17:30:35.366   336  6678 I resolv  : doQuery: rcode=0, ancount=1, return value=70
+01-01 17:30:35.367   336  6679 I resolv  : res_nsend: used send_dg 58 terrno: 0
+01-01 17:30:35.367   336  6679 I resolv  : doQuery: rcode=0, ancount=1, return value=58
+01-01 17:30:35.368  5007  5378 D TrafficStats: tagSocket(157) with statsTag=0xffffffff, statsUid=-1
+01-01 17:30:35.954  5007  5007 I MediaController: Release 505240 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+01-01 17:30:36.525  5007  5007 I MediaController: Release 909fb96 [AndroidXMedia3/1.5.1] [emu64xa, sdk_gphone64_x86_64, Google, 34] [media3.common, media3.session, media3.exoplayer, media3.decoder, media3.cast, media3.exoplayer.hls, media3.datasource, media3.extractor]
+01-01 17:30:36.525  5007  5007 I VELVET-PLAY: pause by com.ranjithkb.radio
+01-01 17:30:36.526  5007  5132 I TestRunner: finished: t12_crash_report_saved_and_sent(com.ranjithkb.radionative.DeviceTest)
