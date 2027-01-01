@@ -216,6 +216,8 @@ Plain HTML/CSS/JS served by GitHub Pages from `main` (no build step); custom dom
   QuickSwitch, Shortcuts with action `com.ranjithkb.radio.PLAY_STATION`, web links only), Settings → Sound → Mono (`MonoProcessor`, off by
   default), the app icon's long-press offers the first favourites then recent stations, and a search box in Settings (`SettingsSearch`).
   Still to do from that list: several favourites lists, notification / lock-screen choices, "switch for 3 minutes" during ads.
+- **2.13.1** (sent to Google 1 Jan 2027, production + both test tracks): sleep timer moon on the mini player (gold with minutes left while on;
+  `mini-sleep`), Moods & eras list refreshed every 3 h instead of daily (a new style like Folk reached phones a day late).
 - **Owner composer for in-app notes** (his ask, 31 Dec 2026): radio-admin.html → "Messages to listeners" (`js/radio-notes-admin.js`):
   title, text, picture (shrunk to 1080 px JPEG on the phone), button (WhatsApp channel / web link / `whatsapp:` chat / Google Play / none),
   start + end day, times, audience, live preview drawn like the app's box, lists of live and scheduled messages with Edit / Take down.
