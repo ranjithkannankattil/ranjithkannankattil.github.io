@@ -29,6 +29,10 @@ PER_SOURCE = 25        # candidates tested per collection per source
 
 # Radio Browser places -> collection. Only places where most stations speak that language.
 PLACES = {
+    # English folk (his ask, 1 Jan 2027): by genre tag, English-language stations only
+    "english-music": [{"tag": "folk", "language": "english"}, {"tag": "folk", "countrycode": "GB"}, {"tag": "folk", "countrycode": "IE"},
+                      {"tag": "celtic", "language": "english"}, {"tag": "americana"}, {"tag": "singer-songwriter"},
+                      {"tag": "bluegrass"}, {"tag": "acoustic", "language": "english"}, {"tag": "folk rock"}],
     "telugu":   [{"countrycode": "IN", "state": "Andhra Pradesh"}, {"countrycode": "IN", "state": "Telangana"}],
     "kannada":  [{"countrycode": "IN", "state": "Karnataka"}],
     "bengali":  [{"countrycode": "IN", "state": "West Bengal"}, {"countrycode": "BD"}],
@@ -136,7 +140,7 @@ def main() -> None:
             c = candidate(r, urls, names.get(col, set()))
             if c and c["url"] not in seen:
                 seen.add(c["url"]); plan.append((col, "radio-browser by place or name", c)); n += 1
-                if n >= PER_SOURCE:
+                if n >= (60 if col == "english-music" else PER_SOURCE):
                     break
 
     # 3. Icecast directory
