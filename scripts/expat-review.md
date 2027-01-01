@@ -1,10 +1,31 @@
-The monthly check of the Milan guide's sources (2026-12-01) found things a person should look at.
+The monthly check of the Milan guide's sources (2027-01-01) found things a person should look at.
 
-- **tax**: Under the current regime rules, the taxable share drops to 40% (leaving 60% exempt) with a minor child.
-  - Now: `regime impatriati (for any nationality moving here): only 50% of qualifying work income is taxed for 5 years (60% exempt with a minor child), capped at €600,000 of income.`
-  - Suggested: `regime impatriati (for any nationality moving here): only 50% of qualifying work income is taxed for 5 years (40% taxable / 60% exempt with a minor child), capped at €600,000 of income.`
-  - Source: https://www.ilcommercialistaonline.it/?p=73175
+- **driving**: Sources confirm Area C is not active on weekends or public holidays.
+  - Now: `area c is the historic centre inside the bastioni ring: a €7.50 daily ticket for most cars, linked to your number plate. some 2026 sources report the charge being extended to weekends; check the comune page before you drive in.`
+  - Suggested: `area c is the historic centre inside the bastioni ring: a €7.50 daily ticket for most cars, linked to your number plate. area c is not active on saturdays, sundays, and public holidays.`
+  - Source: https://www.affaritaliani.it/cronache/area-c-milano-2026-orari-ticket-e-chi-rischia-la-multa.html
   - Not applied: changes wording, not just a figure
-- Link not loading for 2 months: https://it.usembassy.gov/embassy-consulates/milan/ (HTTP Error 404: Not Found)
+- **schools**: The source provides a more detailed breakdown of the American School of Milan fee structure by grade level.
+  - Now: `ages 3–18, 50+ nationalities. published fees about €9,000–28,000/yr.`
+  - Suggested: `ages 3–18, 50+ nationalities. published fees about €9,000–28,000 per year across grade levels.`
+  - Source: https://www.ischooladvisor.com/articles/schooling-and-school-choice/guide-to-choosing-a-school/international-schools-milan-2026-expat-families-guide
+  - Not applied: changes wording, not just a figure
+- **tax**: The 60% exemption for having a minor child is no longer mentioned in the updated 2026 rules.
+  - Now: `for 5 years (60% exempt with a minor child)`
+  - Suggested: `for 5 years`
+  - Source: https://www.investireoggi.it/smart-working-da-italia-via-libera-al-regime-impatriati-risponde-il-fisco/
+  - Not applied: changes wording, not just a figure
+- **transport**: M4 has been updated to run between Linate Aeroporto and San Cristoforo.
+  - Now: `linate: m4.`
+  - Suggested: `linate: m4 (extended to san cristoforo).`
+  - Source: https://www.milanofree.it/milano/trasporti/metropolitana-di-milano-linee-orari-e-biglietti-2026.html
+  - Not applied: changes wording, not just a figure
+- **transport**: Linate connection via M4 now reaches San Cristoforo and takes about 12 minutes from San Babila.
+  - Now: `linate (lin) metro m4 from san babila, sforza-policlinico or dateo; normal city ticket ~15 min`
+  - Suggested: `linate (lin) metro m4 from san babila, sforza-policlinico or dateo (or straight from san cristoforo); normal city ticket ~12-15 min`
+  - Source: https://www.milanofree.it/milano/trasporti/metropolitana-di-milano-linee-orari-e-biglietti-2026.html
+  - Not applied: changes wording, not just a figure
+- Link not loading for 3 months: https://it.usembassy.gov/embassy-consulates/milan/ (HTTP Error 404: Not Found)
+- Link not loading for 2 months: https://www.esselunga.it (<urlopen error timed out>)
 
 Full report: `scripts/expat-report.md`.

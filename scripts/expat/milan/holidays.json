@@ -1,6 +1,6 @@
 {
   "_about": "Public holidays shown on the Milan page (expat/milan/). The page lists the next 12 months from today, so it rolls forward on its own. 'md' is month-day; 'easter' is days after Easter Sunday; 'from'/'until' limit a rule to some years; 'once' lists one-off dates (YYYY-MM-DD). scripts/check_expat_sources.py re-checks this list every month against 'sources' and may add a holiday it finds there, with the quote it found.",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "sources": [
     "https://en.wikipedia.org/wiki/Public_holidays_in_Italy",
     "https://it.wikipedia.org/wiki/Festivit%C3%A0_in_Italia",

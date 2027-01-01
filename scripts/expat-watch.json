@@ -1,78 +1,78 @@
 {
- "last_run": "2026-12-01",
- "links_checked": "2026-12-01",
+ "last_run": "2027-01-01",
+ "links_checked": "2027-01-01",
  "pages": {
   "https://angloinfo.com/milan/directory/family/schools": {
-   "changed": "2026-12-01",
-   "hash": "eec67ac557020281",
+   "changed": "2027-01-01",
+   "hash": "ff31ad0315834799",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://arlettipartners.com/agreement-between-italy-and-uk-on-recognition-of-driving-licenses/": {
    "changed": "2026-11-08",
    "hash": "495cc17e7b9a5fb1",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://autoviatest.com/en-US/expat-license/italy": {
    "changed": "2026-11-08",
    "hash": "d5a3b121daa146e3",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://bikemi.com": {
    "changed": "2026-12-01",
    "hash": "5b924ed1ac7a871d",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://cignaglobal.com/where-we-cover/italy": {
-   "changed": "2026-12-01",
-   "hash": "1c6884a6e8e9e0db",
+   "changed": "2027-01-01",
+   "hash": "19b2dc43fd651599",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://citizenremote.com/visas/italy-digital-nomad-visa/": {
    "changed": "2026-11-08",
    "hash": "7d1212f2ae012845",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://deliveroo.it": {
    "changed": "2026-11-08",
    "hash": "f1af95510703359a",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://dokicasa.it/contratti/locazione-transitoria": {
    "changed": "2026-12-01",
    "hash": "d3dc8acc8cb30dd9",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://easymilano.com": {
-   "changed": "2026-12-01",
-   "hash": "0dc698f8dcbc291e",
+   "changed": "2027-01-01",
+   "hash": "629b3173a5edb003",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://en.wikipedia.org/wiki/Public_holidays_in_Italy": {
-   "changed": "2026-11-08",
-   "hash": "4b910b50b543e4e4",
+   "changed": "2027-01-01",
+   "hash": "b26858d40aec0289",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://expatarrivals.com/node/15125": {
    "changed": "2026-11-08",
    "hash": "006d95c49e0a4995",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://expatarrivals.com/node/17705": {
    "changed": "2026-11-08",
    "hash": "cf5b6b447cd9981c",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://expatexchange.com/gdc/1/58/4152/Italy/Moving-to-Milan": {
    "changed": "2026-11-08",
@@ -85,16 +85,17 @@
    "changed": "2026-12-01",
    "hash": "0ba7b394569beba8",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://glovoapp.com/it/en/milano/": {
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://integrazionemigranti.gov.it": {
    "changed": "2026-11-08",
+   "error": "HTTP Error 403: Forbidden",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
    "read": "2026-12-01"
@@ -103,97 +104,95 @@
    "changed": "2026-11-08",
    "hash": "68747f32390c42a8",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://io.italia.it/en/": {
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://it.usembassy.gov/embassy-consulates/milan/": {
    "error": "HTTP Error 404: Not Found",
-   "misses": 2
+   "misses": 3
   },
   "https://it.wikipedia.org/wiki/Festivit%C3%A0_in_Italia": {
    "changed": "2026-12-01",
    "hash": "b64fe46daafcf39b",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://italiahello.it/en/articolo/checking-the-status-of-your-permesso-di-soggiorno-online-how-to-do-it/": {
    "changed": "2026-11-08",
    "hash": "b928a7234af383a6",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://kemlu.go.id/rome": {
    "changed": "2026-11-08",
-   "error": "<urlopen error timed out>",
    "hash": "e3b0c44298fc1c14",
-   "misses": 1,
-   "read": "2026-11-08"
+   "misses": 0,
+   "read": "2027-01-01"
   },
   "https://migaku.com/blog/language-fun/permesso-di-soggiorno-renewal-in-italy-a-2026-guide": {
-   "changed": "2026-12-01",
-   "hash": "56205181bd366efe",
+   "changed": "2027-01-01",
+   "hash": "fe9970262f2d24cf",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://moovitapp.com": {
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://openfiber.it": {
-   "changed": "2026-12-01",
-   "hash": "4be41b358567e24b",
+   "changed": "2027-01-01",
+   "hash": "91a9e470d5b0290d",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://palestre.fitness/it/i/12379-anytime-fitness-milano-2-segrate/": {
    "changed": "2026-12-01",
    "hash": "b6bf85d215fc7b44",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://palestre.fitness/it/i/129-anytime-fitness-centrale/": {
-   "changed": "2026-12-01",
-   "hash": "e1af222bff709e25",
+   "changed": "2027-01-01",
+   "hash": "1e7c5577ab928cce",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://palestre.fitness/it/i/19482-anytime-fitness-milano-sempione/": {
-   "changed": "2026-11-08",
-   "hash": "09c5f1c76ed6ce0b",
+   "changed": "2027-01-01",
+   "hash": "82a967c03537515c",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://palestre.fitness/it/i/21766-anytime-fitness-milano-fezzan/": {
-   "changed": "2026-12-01",
-   "hash": "51b8333d98f50c20",
+   "changed": "2027-01-01",
+   "hash": "655d43e5f6fa5bec",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://posteid.poste.it": {
    "changed": "2026-11-08",
-   "error": "HTTP Error 503: Service Temporarily Unavailable",
    "hash": "179e4d7406c710ab",
-   "misses": 1,
-   "read": "2026-11-08"
+   "misses": 0,
+   "read": "2027-01-01"
   },
   "https://questure.poliziadistato.it/it/Milano": {
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://questure.poliziadistato.it/stranieri/": {
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://step.state.gov": {
    "error": "HTTP Error 403: Forbidden",
@@ -203,106 +202,107 @@
    "changed": "2026-12-01",
    "hash": "15d2ba7e2db3f430",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://wise.com": {
-   "changed": "2026-12-01",
-   "hash": "c08c9bc9274dc965",
+   "changed": "2027-01-01",
+   "hash": "e4a98562883623d8",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://wise.com/au/blog/renting-process-in-italy-guide": {
-   "changed": "2026-11-08",
-   "hash": "43243c10b9518a59",
+   "changed": "2027-01-01",
+   "hash": "5b8d218cec4cfec4",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://wise.com/us/blog/italy-expat-taxes": {
-   "changed": "2026-12-01",
-   "hash": "46fa55b436e107e3",
+   "changed": "2027-01-01",
+   "hash": "2273b536344b75bd",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://wise.com/us/blog/lp-embassy-consulates-in-milan": {
    "changed": "2026-11-08",
    "hash": "89189df5b415b6e9",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.affaritaliani.it/cronache/area-c-milano-2026-orari-ticket-e-chi-rischia-la-multa.html": {
-   "changed": "2026-12-01",
-   "hash": "bbb78dffc94418a6",
+   "changed": "2027-01-01",
+   "hash": "93054c91c8670c26",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.affaritaliani.it/economia/immobiliare-affitti-milano-2026-quali-sono-i-quartieri-dove-i-prezzi-salgono-di-piu.html": {
-   "changed": "2026-12-01",
-   "hash": "252d1ccde335cc62",
+   "changed": "2027-01-01",
+   "hash": "4d25c11bb1775f5f",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.agenziaentrate.gov.it": {
-   "changed": "2026-11-08",
-   "hash": "bf146311280936c5",
+   "changed": "2027-01-01",
+   "hash": "3ba61fe4596c9d01",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.agenziaentrate.gov.it/portale/web/english": {
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.alvolante.it/da_sapere/legge-e-burocrazia/Milano-%20Area-B-2026-la-guida-per-evitare-brutte-sorprese-379956": {
-   "changed": "2026-12-01",
-   "hash": "e673c6d881771105",
+   "changed": "2027-01-01",
+   "hash": "fe6c4f2ad5cf904f",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.amsa.it": {
-   "changed": "2026-12-01",
-   "hash": "bceb8b39a32290bf",
+   "changed": "2027-01-01",
+   "hash": "30c8ec2e494e557c",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.anytimefitness.com/it-it/locations": {
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.approjects.it/2026/10/30/idoneita-alloggiativa-milano/": {
    "changed": "2026-12-01",
    "hash": "7bebdd9b1a6f0099",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.areu.lombardia.it": {
-   "changed": "2026-12-01",
-   "hash": "e0f4e6502f33b5c4",
+   "changed": "2027-01-01",
+   "hash": "e88f2ce6661029d7",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.atm.it": {
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.atm.it/EN/VIAGGIACONNOI/BIGLIETTI/Pages/Ticketontheapp.aspx": {
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.atm.it/en": {
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.carrefour.it": {
    "changed": "2026-12-01",
+   "error": "HTTP Error 403: Forbidden",
    "hash": "2eee2643535f0a54",
    "misses": 0,
    "read": "2026-12-01"
@@ -311,44 +311,43 @@
    "changed": "2026-11-08",
    "hash": "d87cb571c9596ad9",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.casa.it": {
-   "changed": "2026-11-08",
-   "error": "HTTP Error 403: Forbidden",
-   "hash": "92c5b48f109418a1",
+   "changed": "2027-01-01",
+   "hash": "b63645ef671ee784",
    "misses": 0,
-   "read": "2026-11-08"
+   "read": "2027-01-01"
   },
   "https://www.cgimilan.gov.in/page/contact-us": {
-   "changed": "2026-12-01",
-   "hash": "45e864e6d8993ffa",
+   "changed": "2027-01-01",
+   "hash": "067a27a7728a0f85",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.cgimilan.gov.in/section/events-photo-gallery/beautiful-onam-celebrations-in-milan-organized-by-the-indian-malayalee-cultural-association-of-milan-delighted-to-see-such-vibrant-cultural-performances-from-young-students/": {
-   "changed": "2026-12-01",
-   "hash": "e550f67d7beb3f05",
+   "changed": "2027-01-01",
+   "hash": "b1e717da5bf21bcb",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.cignaenvoy.com": {
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.cignaglobal.com/where-we-cover/italy": {
-   "changed": "2026-12-01",
-   "hash": "1c6884a6e8e9e0db",
+   "changed": "2027-01-01",
+   "hash": "19b2dc43fd651599",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.cmsantagostino.it": {
-   "changed": "2026-11-08",
-   "hash": "c8b6e5788f4ef42c",
+   "changed": "2027-01-01",
+   "hash": "07b5f121e2aae617",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.comune.milano.it/aree-tematiche/mobilita/area-b": {
    "error": "HTTP Error 403: Forbidden",
@@ -374,50 +373,50 @@
    "changed": "2026-11-08",
    "hash": "2593b36aa034e94b",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.easypark.com/it-it": {
-   "changed": "2026-11-08",
-   "hash": "74fd3ec60cfa5209",
+   "changed": "2027-01-01",
+   "hash": "662501f6a836d57d",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.esselunga.it": {
    "changed": "2026-11-08",
    "error": "<urlopen error timed out>",
    "hash": "3672b5c9e375e726",
-   "misses": 1,
+   "misses": 2,
    "read": "2026-11-08"
   },
   "https://www.expatica.com/it/lifestyle/things-to-do/expat-communities-in-italy-2173804/": {
    "changed": "2026-11-08",
    "hash": "fecc21f16ec130b4",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.farmaciediturno.org": {
    "changed": "2026-11-08",
    "hash": "4c66e7e3c0b3c6cc",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.fascicolosanitario.regione.lombardia.it": {
    "changed": "2026-12-01",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.fastweb.it": {
-   "changed": "2026-12-01",
-   "hash": "548929b7812304db",
+   "changed": "2027-01-01",
+   "hash": "1b3367c999e4a5b0",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.fiscal-focus.it/quotidiano/il-quotidiano/articoli-lavoro/istituita-la-festa-nazionale-di-san-francesco-d-assisi-il-4-ottobre-diventa-giorno-festivo-dal-2026,3,178265": {
-   "changed": "2026-11-08",
-   "hash": "6665ef885596fc5c",
+   "changed": "2027-01-01",
+   "hash": "ebadd4f22e3329c3",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.free-now.com/it/": {
    "error": "HTTP Error 429: Too Many Requests",
@@ -427,25 +426,25 @@
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.goodnewsfromindonesia.id/2016/07/28/indonesian-muslim-community-got-support-from-milan-govt-and-christians-community": {
-   "changed": "2026-12-01",
-   "hash": "e38b27b204927686",
+   "changed": "2027-01-01",
+   "hash": "5e9e8222f2694af3",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.greenme.it/mobilita/trasporti/addio-biglietto-cartaceo-atm-milano/": {
-   "changed": "2026-12-01",
-   "hash": "522fcedc27abafdc",
+   "changed": "2027-01-01",
+   "hash": "95a1bc0d039acb61",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.ho-mobile.it": {
-   "changed": "2026-12-01",
-   "hash": "1ed719fc9e3e1c65",
+   "changed": "2027-01-01",
+   "hash": "62f45ed7e20414dd",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.idealista.it": {
    "error": "HTTP Error 403: Forbidden",
@@ -469,19 +468,19 @@
    "changed": "2026-12-01",
    "hash": "851a0306c6b64004",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.iliad.it": {
-   "changed": "2026-12-01",
-   "hash": "0d3f2418a293eb60",
+   "changed": "2027-01-01",
+   "hash": "097b662aaa95bcb3",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.ilportaledellautomobilista.it": {
    "changed": "2026-11-08",
    "hash": "a72bc24573f11ece",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.ilportaleofferte.it": {
    "error": "HTTP Error 403: Forbidden",
@@ -495,113 +494,115 @@
    "changed": "2026-12-01",
    "hash": "65e10f325b95920a",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.internations.org/milan-expats": {
-   "changed": "2026-12-01",
-   "hash": "9fc5cc249b786058",
+   "changed": "2027-01-01",
+   "hash": "45fdb3fa05421c42",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.investireoggi.it/smart-working-da-italia-via-libera-al-regime-impatriati-risponde-il-fisco/": {
-   "changed": "2026-12-01",
-   "hash": "67a849446e1e738a",
+   "changed": "2027-01-01",
+   "hash": "e048944d6a996c5b",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.ischooladvisor.com/articles/schooling-and-school-choice/guide-to-choosing-a-school/international-schools-milan-2026-expat-families-guide": {
-   "changed": "2026-12-01",
-   "hash": "1a6eb61c0001b0cf",
+   "changed": "2027-01-01",
+   "hash": "25e361792802518a",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.istruzione.it/iscrizionionline/": {
    "changed": "2026-11-08",
    "hash": "e092da987b90f7ac",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.italotreno.com": {
-   "changed": "2026-12-01",
-   "hash": "7770d31626c9a19f",
+   "changed": "2027-01-01",
+   "hash": "eeaf0c0f958b43c3",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.ittaxi.it": {
    "changed": "2026-11-08",
    "hash": "43ba3c4cdde506f8",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.justeat.it": {
-   "changed": "2026-11-08",
-   "hash": "e9b11078a28d4c70",
+   "changed": "2027-01-01",
+   "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.kenamobile.it": {
-   "changed": "2026-12-01",
-   "hash": "edcbb2d7c5dafaa1",
+   "changed": "2027-01-01",
+   "hash": "9cb8b47d71682b05",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.malpensaexpress.it": {
    "error": "HTTP Error 403: Forbidden",
    "misses": 0
   },
   "https://www.meetup.com/topics/expat/it/": {
-   "changed": "2026-12-01",
-   "hash": "97b89782f4cd4a9d",
+   "changed": "2027-01-01",
+   "hash": "10b27691e1ba0637",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.mentelocale.it/milano/139151-quanto-costa-andare-in-palestra-a-milano-prezzi-abbonamenti-e-cosa-incluso.htm": {
-   "changed": "2026-12-01",
-   "hash": "a806da275e5303d3",
+   "changed": "2027-01-01",
+   "hash": "bb6e75b26bc052d9",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.milanofree.it/milano/cronaca/prenotare-esami-e-visite-in-lombardia-numero-unico-online-e-app.html": {
-   "changed": "2026-11-08",
-   "hash": "4fae8c1c63100d9f",
+   "changed": "2027-01-01",
+   "hash": "635fb73bf8244ce7",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.milanofree.it/milano/trasporti/metropolitana-di-milano-linee-orari-e-biglietti-2026.html": {
-   "changed": "2026-12-01",
-   "hash": "8535e87ea9eb6f57",
+   "changed": "2027-01-01",
+   "hash": "c2040db46df89ab1",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.mit.gov.it": {
-   "changed": "2026-12-01",
-   "hash": "cba341f7891b3ca8",
+   "changed": "2027-01-01",
+   "hash": "07c5dfbc483d2ecd",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.portaleimmigrazione.it": {
    "changed": "2026-11-08",
+   "error": "HTTP Error 403: Forbidden",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
    "read": "2026-12-01"
   },
   "https://www.poste.it": {
    "changed": "2026-12-01",
+   "error": "HTTP Error 403: Forbidden",
    "hash": "9e87b886b6cf2ac7",
    "misses": 0,
    "read": "2026-12-01"
   },
   "https://www.quotidianosanita.it/?p=140751": {
-   "changed": "2026-12-01",
-   "hash": "43eeb8cb1d335ec6",
+   "changed": "2027-01-01",
+   "hash": "9ae7cf5d853f4b11",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.regione.lombardia.it/tutte-le-app-di-regione-lombardia": {
    "changed": "2026-11-08",
    "hash": "fdccfa1abaf5bb00",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.revolut.com/it-IT/": {
    "error": "HTTP Error 403: Forbidden",
@@ -611,79 +612,79 @@
    "changed": "2026-11-08",
    "hash": "93cd321f9bad6c07",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.studiobignami.net/idoneita-alloggiativa-milano/": {
    "changed": "2026-11-08",
    "hash": "63192b1773bb1d15",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.subito.it": {
    "error": "HTTP Error 403: Forbidden",
    "misses": 0
   },
   "https://www.sunia.it": {
-   "changed": "2026-12-01",
-   "hash": "01d11f947561ee66",
+   "changed": "2027-01-01",
+   "hash": "f33f8958f60f9bb0",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.thelocal.it/20250217/which-countries-have-driving-licence-exchange-agreements-with-italy": {
-   "changed": "2026-11-08",
-   "hash": "8725ac611ff14099",
+   "changed": "2027-01-01",
+   "hash": "51f8009b97532536",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.tim.it": {
-   "changed": "2026-12-01",
-   "hash": "7e0079d67306516a",
+   "changed": "2027-01-01",
+   "hash": "68de8f49209f0f57",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.toogoodtogo.com": {
    "error": "HTTP Error 429: Too Many Requests",
    "misses": 0
   },
   "https://www.trenitalia.com": {
-   "changed": "2026-12-01",
-   "hash": "634f7b25eac9d689",
+   "changed": "2027-01-01",
+   "hash": "3714b92d7b5cbf59",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.trenord.it": {
    "error": "HTTP Error 403: Forbidden",
    "misses": 0
   },
   "https://www.verymobile.it": {
-   "changed": "2026-12-01",
-   "hash": "71c1e3d2dd8a7ea7",
+   "changed": "2027-01-01",
+   "hash": "c2156bdeb5349429",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.vinted.it": {
-   "changed": "2026-12-01",
-   "hash": "30e8ccc579d981c3",
+   "changed": "2027-01-01",
+   "hash": "bf7445c80888ae31",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.vodafone.it": {
    "changed": "2026-11-08",
    "hash": "e3b0c44298fc1c14",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.waitaly.net/iscriversi-al-servizio-sanitario-nazionale/": {
-   "changed": "2026-12-01",
-   "hash": "6f557ca4ba75f616",
+   "changed": "2027-01-01",
+   "hash": "fadd9af907c2a9d3",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   },
   "https://www.windtre.it": {
-   "changed": "2026-12-01",
-   "hash": "003999323f11c8e2",
+   "changed": "2027-01-01",
+   "hash": "7fbd58472f6495e1",
    "misses": 0,
-   "read": "2026-12-01"
+   "read": "2027-01-01"
   }
  }
 }
