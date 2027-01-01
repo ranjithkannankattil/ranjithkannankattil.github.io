@@ -321,7 +321,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/t8bhnmek8mzuv"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      32
+    ]
   },
   {
     "id": "alsiyada-hausa",
@@ -330,7 +333,10 @@ window.STATIONS = [
     "streams": [
       "https://tijaniyyah.asuscomm.com:8000/stream/9/"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      32
+    ]
   },
   {
     "id": "abokiya-nishadi-radio",
@@ -339,7 +345,37 @@ window.STATIONS = [
     "streams": [
       "https://radio.abokiyarnishadi.com/listen/abokiyar-nishadi/radio.mp3"
     ],
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "dala-fm-88-5-kano",
+    "name": "Dala FM 88.5 Kano",
+    "category": "news",
+    "streams": [
+      "https://stream.zeno.fm/9zdvuszaanzuv"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "dclm-radio-igbo",
+    "name": "DCLM Radio Igbo",
+    "category": "devotional",
+    "streams": [
+      "https://airtime.dclm.org/radio/8090/igbo"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "rave-fm-osogbo",
+    "name": "Rave FM Osogbo",
+    "category": "news",
+    "streams": [
+      "https://stream.zeno.fm/uuk8dubhg6quv"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

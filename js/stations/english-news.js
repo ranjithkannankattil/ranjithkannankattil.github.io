@@ -49,7 +49,7 @@ window.STATIONS = [
     ],
     "where": "US",
     "br": [
-      97
+      96
     ]
   },
   {
@@ -1867,7 +1867,10 @@ window.STATIONS = [
     ],
     "added": "2026-11-13",
     "where": "US",
-    "offline": true
+    "br": [
+      128,
+      128
+    ]
   },
   {
     "id": "rthk-radio-3",
@@ -1909,4 +1912,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

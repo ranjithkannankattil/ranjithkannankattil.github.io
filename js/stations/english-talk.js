@@ -274,7 +274,7 @@ window.STATIONS = [
     ],
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1875,4 +1875,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

@@ -27,6 +27,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/exyuretro.php"
+    ],
+    "br": [
+      256
     ]
   },
   {
@@ -66,6 +69,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/worldretro.php"
+    ],
+    "br": [
+      256
     ]
   },
   {
@@ -137,6 +143,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/mknarodna.php"
+    ],
+    "br": [
+      256
     ]
   },
   {
@@ -145,6 +154,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/starlive.php"
+    ],
+    "br": [
+      256
     ]
   },
   {
@@ -153,6 +165,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/boemi.php"
+    ],
+    "br": [
+      256
     ]
   },
   {
@@ -183,6 +198,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/narodna.php"
+    ],
+    "br": [
+      256
     ]
   },
   {
@@ -191,6 +209,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://radiostar.pro/stream/starplus.php"
+    ],
+    "br": [
+      192
     ]
   },
   {
@@ -247,10 +268,7 @@ window.STATIONS = [
     "streams": [
       "https://live.playfm.mk:8046/live"
     ],
-    "added": "2026-11-12",
-    "br": [
-      128
-    ]
+    "added": "2026-11-12"
   },
   {
     "id": "90-1-nbc-fm-narwee-90-1-fm",
@@ -474,7 +492,10 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/mkpop.php"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      256
+    ]
   },
   {
     "id": "kiss-fm-radio",
@@ -483,7 +504,10 @@ window.STATIONS = [
     "streams": [
       "https://kissfmradionet.radioca.st/;"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "moe-radio-skopje",
@@ -492,7 +516,10 @@ window.STATIONS = [
     "streams": [
       "https://cast3.my-control-panel.com/proxy/moeradio/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "ohrid24",
@@ -501,7 +528,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.iradio.pro/proxy/ohrid24?mp=/stream"
     ],
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "diamond-radio",
+    "name": "Diamond Radio",
+    "category": "music",
+    "streams": [
+      "https://cast6.asurahosting.com/proxy/nikola/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "radio-gostivarski-biser",
+    "name": "Radio Gostivarski Biser",
+    "category": "music",
+    "streams": [
+      "https://hq3.yesstreaming.net:7460/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "super-radio",
+    "name": "Super Radio",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/muzq097d2c9uv"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

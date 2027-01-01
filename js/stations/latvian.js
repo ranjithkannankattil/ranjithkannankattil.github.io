@@ -222,7 +222,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_67.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "european-hit-radio-superhits-hiphop-rnb",
@@ -242,7 +244,9 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehrhiti.lv:8000/Stream_32.mp3"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "ehr-fresh",
@@ -254,7 +258,7 @@ window.STATIONS = [
     ],
     "br": [
       96,
-      0
+      112
     ]
   },
   {
@@ -267,7 +271,7 @@ window.STATIONS = [
     ],
     "br": [
       96,
-      0
+      112
     ]
   },
   {
@@ -525,7 +529,7 @@ window.STATIONS = [
     "added": "2026-10-23",
     "br": [
       96,
-      0
+      112
     ]
   },
   {
@@ -536,7 +540,8 @@ window.STATIONS = [
       "https://live-radioliepaja.lv/listen/europa/radio"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "ehr-ideal-music",
@@ -546,7 +551,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_78.mp3"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "your-city-padio",
@@ -592,7 +599,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_64.mp3"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "latvijas-radio-lr6-naba",
@@ -614,7 +623,9 @@ window.STATIONS = [
       "https://stream.ehrhiti.lv:8000/Stream_36.mp3"
     ],
     "added": "2026-10-24",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "ehr-festivalu-hiti",
@@ -874,7 +885,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.freshfm.lv/listen/fresh/radio"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "gradio-lv-mix",
@@ -883,7 +897,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.gradio.lv/gradio-mix.mp4a"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-swh-rock",
@@ -892,7 +909,37 @@ window.STATIONS = [
     "streams": [
       "https://live2.radioswh.lv:8443/rockHD"
     ],
+    "added": "2027-01-01",
+    "br": [
+      256
+    ]
+  },
+  {
+    "id": "ehr-dance",
+    "name": "EHR Dance",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_DANCEAAC.aac"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "ehr-superhits-dance",
+    "name": "EHR SuperHits Dance",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPERHITS_SUPER_DANCEAAC.aac"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "radio-swh",
+    "name": "Radio SWH",
+    "category": "news",
+    "streams": [
+      "https://live.radioswh.lv:8443/swhmp3"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

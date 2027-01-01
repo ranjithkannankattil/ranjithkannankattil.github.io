@@ -8,9 +8,6 @@ window.STATIONS = [
     "category": "news",
     "streams": [
       "https://a3.asurahosting.com/listen/ranfm/radio.mp3"
-    ],
-    "br": [
-      320
     ]
   },
   {
@@ -477,7 +474,10 @@ window.STATIONS = [
     "streams": [
       "https://cast3.my-control-panel.com/proxy/fmheartn/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ridma-radio",
@@ -486,7 +486,37 @@ window.STATIONS = [
     "streams": [
       "https://usa3.fastcast4u.com/proxy/cbn1012?mp=/1"
     ],
+    "added": "2027-01-01",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "isura-radio",
+    "name": "Isura Radio",
+    "category": "music",
+    "streams": [
+      "https://centova32.instainternet.com/proxy/hbmedian?mp=/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "daham-gagana",
+    "name": "Daham Gagana",
+    "category": "devotional",
+    "streams": [
+      "https://cp12.serverse.com/proxy/fdcpgwaf?mp=/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "vibe-radio",
+    "name": "Vibe Radio",
+    "category": "music",
+    "streams": [
+      "https://centova32.instainternet.com/proxy/viberadio1?mp=/1"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

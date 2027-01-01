@@ -217,7 +217,7 @@ window.STATIONS = [
       "https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8"
     ],
     "br": [
-      4420
+      4320
     ]
   },
   {
@@ -230,7 +230,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      2780
+      2537
     ]
   },
   {
@@ -322,9 +322,7 @@ window.STATIONS = [
       "https://stream.radiojar.com/s90a46bpn3quv"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "agdam-radio",
@@ -504,10 +502,7 @@ window.STATIONS = [
     "streams": [
       "https://s0.radioheart.ru:8000/RH20728"
     ],
-    "added": "2026-12-24",
-    "br": [
-      128
-    ]
+    "added": "2026-12-24"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

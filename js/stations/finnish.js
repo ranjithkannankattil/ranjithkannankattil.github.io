@@ -55,8 +55,7 @@ window.STATIONS = [
     ],
     "br": [
       138
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -220,9 +219,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://rollfm.online/"
-    ],
-    "br": [
-      192
     ]
   },
   {
@@ -871,7 +867,10 @@ window.STATIONS = [
     "streams": [
       "https://alfafm.radiotaajuus.fi:9052/alfafm"
     ],
-    "added": "2026-12-31"
+    "added": "2026-12-31",
+    "br": [
+      128
+    ]
   },
   {
     "id": "yle-radio-1",
@@ -916,7 +915,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerfi.sharp-stream.com/fi_iskelma_128.mp3?direct=true&aw_0_1st.skey=1602676850"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "yle-radio-suomi-oulu",
@@ -925,7 +927,10 @@ window.STATIONS = [
     "streams": [
       "https://yleradiolive5.akamaized.net/hls/live/20000890/ylers-oulu/master.m3u8"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "auran-aallot",
@@ -934,7 +939,37 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerfi.sharp-stream.com/fi_auranaallot_128.mp3?direct=true&aw_0_1st.skey=1602676850"
     ],
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-pooki",
+    "name": "Radio Pooki",
+    "category": "music",
+    "streams": [
+      "https://live-bauerfi.sharp-stream.com/fi_radiopooki_128.mp3?direct=true&aw_0_1st.skey=1602676850"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "loop-edm",
+    "name": "Loop EDM",
+    "category": "music",
+    "streams": [
+      "https://ext-stream-pl10.nm-elemental.nelonenmedia.fi/HEE/master.m3u8"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "pop-fm",
+    "name": "POP FM",
+    "category": "music",
+    "streams": [
+      "https://stream.rcs.revma.com/hr92cvyzz2nwv"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

@@ -48,7 +48,7 @@ window.STATIONS = [
       "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
     ],
     "br": [
-      202
+      73
     ]
   },
   {
@@ -60,8 +60,7 @@ window.STATIONS = [
     ],
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "replay-news-tieng-viet-radio-tin-tuc-moi",
@@ -250,9 +249,7 @@ window.STATIONS = [
       "https://stream.zenolive.com/ueychbrzv9duv"
     ],
     "added": "2026-12-23",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rva-vietnamese",
@@ -275,7 +272,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      689
+      684
     ]
   },
   {
@@ -351,4 +348,4 @@ window.STATIONS = [
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

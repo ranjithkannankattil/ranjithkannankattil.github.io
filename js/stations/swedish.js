@@ -75,7 +75,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4gbg-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -235,7 +235,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      328,
+      304,
       128
     ]
   },
@@ -247,7 +247,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      112
+      172
     ]
   },
   {
@@ -387,7 +387,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      128
+      32
     ]
   },
   {
@@ -607,7 +607,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      96
+      80
     ]
   },
   {
@@ -1166,7 +1166,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "br": [
-      184
+      110
     ]
   },
   {
@@ -1213,9 +1213,7 @@ window.STATIONS = [
       "https://lff.radiotaajuus.fi:9042/lff"
     ],
     "added": "2026-12-20",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "world-music-radio-wmr",
@@ -1308,7 +1306,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      160
+      224
     ]
   },
   {
@@ -1354,7 +1352,10 @@ window.STATIONS = [
     "streams": [
       "https://sverigesradio.se/topsy/direkt/srapi/209.mp3"
     ],
-    "added": "2026-12-30"
+    "added": "2026-12-30",
+    "br": [
+      122
+    ]
   },
   {
     "id": "sveriges-radio-p4-skaraborg",
@@ -1393,4 +1394,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

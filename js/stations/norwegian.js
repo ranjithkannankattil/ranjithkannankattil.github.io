@@ -22,7 +22,7 @@ window.STATIONS = [
       "https://p4.p4groupaudio.com/P04_MM"
     ],
     "br": [
-      192,
+      191,
       128
     ]
   },
@@ -67,7 +67,7 @@ window.STATIONS = [
       "https://p5n.p4groupaudio.com/P05AAH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -181,7 +181,7 @@ window.STATIONS = [
       "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
     ],
     "br": [
-      64
+      63
     ]
   },
   {
@@ -361,7 +361,7 @@ window.STATIONS = [
       "https://p7.p4groupaudio.com/P07_AH"
     ],
     "br": [
-      192
+      191
     ]
   },
   {
@@ -732,7 +732,10 @@ window.STATIONS = [
     "streams": [
       "https://server4p.com/8012/stream"
     ],
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "br": [
+      320
+    ]
   },
   {
     "id": "nrk-p1-buskerud",
@@ -1007,7 +1010,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-07",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1305,7 +1308,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerno.sharp-stream.com/webcast15_no.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "radio-vinyl-50s",
@@ -1314,7 +1320,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerno.sharp-stream.com/webcast9_no.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      63
+    ]
   },
   {
     "id": "nrj-hitstory-norway",
@@ -1323,7 +1332,37 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerno.sharp-stream.com/webcast25_no.aac"
     ],
+    "added": "2027-01-01",
+    "br": [
+      63
+    ]
+  },
+  {
+    "id": "dansbandradioen",
+    "name": "Dansbandradioen",
+    "category": "music",
+    "streams": [
+      "https://live-nors.sharp-stream.com/nors1.mp3"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "radio-vinyl-70s",
+    "name": "Radio Vinyl 70s",
+    "category": "music",
+    "streams": [
+      "https://live-bauerno.sharp-stream.com/webcast18_no.aac"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "nrj-extravadance-norway",
+    "name": "NRJ Extravadance (Norway)",
+    "category": "music",
+    "streams": [
+      "https://live-bauerno.sharp-stream.com/webcast21_no.aac"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

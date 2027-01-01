@@ -971,7 +971,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-31",
     "br": [
-      910
+      890
     ]
   },
   {
@@ -981,7 +981,10 @@ window.STATIONS = [
     "streams": [
       "https://cfm.albaservers.com:8012/live.m4a"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      48
+    ]
   },
   {
     "id": "radio-alba-folk-kline",
@@ -990,7 +993,10 @@ window.STATIONS = [
     "streams": [
       "https://server.radioalba.eu:8443/folk"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-1-98-0-fm-peje",
@@ -999,7 +1005,37 @@ window.STATIONS = [
     "streams": [
       "https://ec6.yesstreaming.net:3430/stream"
     ],
+    "added": "2027-01-01",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "radio-k4-90-2-fm-shqip",
+    "name": "Radio K4 90.2 FM (Shqip)",
+    "category": "music",
+    "streams": [
+      "https://radiokfor.com/1/proxy.php"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "glam-gold",
+    "name": "Glam Gold",
+    "category": "music",
+    "streams": [
+      "https://stream.glamradio.fm:8443/rockglam.ogg"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "kolektiv-radio-prizren",
+    "name": "Kolektiv Radio (Prizren)",
+    "category": "music",
+    "streams": [
+      "https://kolektivstudio.com/listen/kolektiv_radio/radio.mp3"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

@@ -153,7 +153,7 @@ window.STATIONS = [
       "https://zpilipov-geckohost.radioca.st/stream"
     ],
     "br": [
-      128
+      192
     ]
   },
   {
@@ -195,6 +195,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://live.radiomajevica.com:7520/live"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -262,7 +265,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      0
+      128
     ]
   },
   {
@@ -553,9 +556,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "krajiski-radio-dubica",
@@ -662,7 +663,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      56
+      52
     ]
   },
   {
@@ -699,7 +700,8 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "pro-fm",
@@ -780,7 +782,10 @@ window.STATIONS = [
     "streams": [
       "https://slusaj.off.ba:8010/hit"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      320
+    ]
   },
   {
     "id": "buka-radio",
@@ -789,7 +794,10 @@ window.STATIONS = [
     "streams": [
       "https://mojstream.eu:8160/;"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "top-radio",
@@ -798,7 +806,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.leftor.com/proxy/b2radio/stream/;stream.mp3"
     ],
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "danger-zone-bl",
+    "name": "Danger Zone BL",
+    "category": "music",
+    "streams": [
+      "https://thestream.dangerzonebl.com/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "div-radio-fm-98-9",
+    "name": "DIV Radio FM 98.9",
+    "category": "music",
+    "streams": [
+      "https://eliot.vestreams.com/8002/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "kupreski-radio",
+    "name": "Kupreški Radio",
+    "category": "music",
+    "streams": [
+      "https://ec2s.crolive.com.hr:1225/stream"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

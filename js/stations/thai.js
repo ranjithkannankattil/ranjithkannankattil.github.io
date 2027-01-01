@@ -194,9 +194,6 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://tv-live.tpchannel.org/live/tv.m3u8"
-    ],
-    "br": [
-      154
     ]
   },
   {
@@ -395,9 +392,7 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -632,7 +627,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      64
+      128
     ]
   },
   {
@@ -775,9 +770,7 @@ window.STATIONS = [
       "https://radio-org-01-ott.prd.go.th/pre_fm91"
     ],
     "added": "2026-12-06",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "thespot-fm",
@@ -835,9 +828,7 @@ window.STATIONS = [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8895"
     ],
     "added": "2026-12-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "farclubradio",
@@ -892,9 +883,7 @@ window.STATIONS = [
       "https://media.onair.one:8090/onair"
     ],
     "added": "2026-12-25",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "buengkan-radio",
@@ -916,9 +905,7 @@ window.STATIONS = [
       "https://radio12.plathong.net/8206/;stream.mp3"
     ],
     "added": "2026-12-31",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "full-moon-radio",
@@ -951,7 +938,10 @@ window.STATIONS = [
     "streams": [
       "https://media.onair.one:8030/fm89"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      96
+    ]
   },
   {
     "id": "rabbit-radio-online",
@@ -960,7 +950,10 @@ window.STATIONS = [
     "streams": [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8775"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "onairplus-indy-fm-hatyai",
@@ -969,7 +962,28 @@ window.STATIONS = [
     "streams": [
       "https://media.onair.one:8010/STUINDY.mp3"
     ],
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "genesis-radio-fm-104-50mhz",
+    "name": "Genesis Radio FM 104.50MHz",
+    "category": "music",
+    "streams": [
+      "https://radio10.plathong.net/7228/;stream.mp3"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "sangkaew-radio-90-25-mhz",
+    "name": "Sangkaew Radio 90.25 MHz",
+    "category": "music",
+    "streams": [
+      "https://radio9.plathong.net/7406/;stream.mp3"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

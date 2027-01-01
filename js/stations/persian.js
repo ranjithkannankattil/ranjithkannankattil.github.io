@@ -489,7 +489,10 @@ window.STATIONS = [
     "streams": [
       "https://rfienpersan64k.ice.infomaniak.ch/rfienpersan-64k.mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

@@ -597,7 +597,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "offline": true
   },
   {
     "id": "lyca-radio-midlands",
@@ -726,7 +727,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/c65hrxz3llbuv"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "ash-fm",
@@ -735,7 +739,10 @@ window.STATIONS = [
     "streams": [
       "https://ashfm.radioca.st/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      320
+    ]
   },
   {
     "id": "fm-101-lahore",
@@ -744,7 +751,37 @@ window.STATIONS = [
     "streams": [
       "https://whmsonic.radio.gov.pk:7000/101lahore"
     ],
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "mast-fm-103-lahore",
+    "name": "Mast FM 103 Lahore",
+    "category": "music",
+    "streams": [
+      "https://stream.mastfm103.net/lahore"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "fm-101-faisalabad",
+    "name": "FM 101 Faisalabad",
+    "category": "music",
+    "streams": [
+      "https://whmsonic.radio.gov.pk:8024/relay"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "radio-jeevay-pakistan",
+    "name": "Radio Jeevay Pakistan",
+    "category": "news",
+    "streams": [
+      "https://s7.reliastream.com/proxy/tahash07?mp=/stream;"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

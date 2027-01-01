@@ -720,7 +720,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -768,7 +768,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -824,7 +824,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -896,7 +896,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -932,7 +932,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -980,7 +980,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1016,7 +1016,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-05",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1064,7 +1064,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1097,7 +1097,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1192,7 +1192,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-08",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1216,7 +1216,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1228,7 +1228,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1276,7 +1276,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1347,7 +1347,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-27",
     "br": [
-      256
+      192
     ]
   },
   {
@@ -1383,7 +1383,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-31",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1429,7 +1429,10 @@ window.STATIONS = [
     "streams": [
       "https://s5.radio.co/s062090cf4/listen"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "country-modern-rayo",
@@ -1438,7 +1441,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerdk.sharp-stream.com/DK_HQ_RP30.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      96
+    ]
   },
   {
     "id": "classic-pop-nordjylland-vest",
@@ -1447,7 +1453,37 @@ window.STATIONS = [
     "streams": [
       "https://netradio.classicpop.dk/classicpopnordjyllandvest"
     ],
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "den-tunge-radio",
+    "name": "Den Tunge Radio",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R5178857.mp3"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "dr-p5-kbenhavn",
+    "name": "DR P5 København",
+    "category": "music",
+    "streams": [
+      "https://drliveradio2.akamaized.net/hls/live/2118698/p5kobenhavn/masterab.m3u8"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "classic-pop-vestjylland",
+    "name": "Classic Pop Vestjylland",
+    "category": "music",
+    "streams": [
+      "https://netradio.classicpop.dk/classicpopvestjyllandnord"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

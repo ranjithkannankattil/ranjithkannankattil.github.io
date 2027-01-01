@@ -345,9 +345,7 @@ window.STATIONS = [
     "streams": [
       "https://sapircast.caster.fm:11309/OsZpV"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "r2extra-chill",
@@ -786,7 +784,10 @@ window.STATIONS = [
     "streams": [
       "https://ice.leviracloud.eu/StarFM90s"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "duo-softmix",
@@ -795,7 +796,10 @@ window.STATIONS = [
     "streams": [
       "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/DS_softmix.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "myhits-k-pop",
@@ -804,7 +808,37 @@ window.STATIONS = [
     "streams": [
       "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/MHKPop.aac"
     ],
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "power-hit-radio-estonia",
+    "name": "Power Hit Radio Estonia",
+    "category": "music",
+    "streams": [
+      "https://ice.leviracloud.eu/phr320-mp3"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "duo-country",
+    "name": "Duo Country",
+    "category": "music",
+    "streams": [
+      "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/dc_duocountry.aac"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "klassikaraadio",
+    "name": "Klassikaraadio",
+    "category": "music",
+    "streams": [
+      "https://icecast.err.ee/klassikaraadiokorge.mp3"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

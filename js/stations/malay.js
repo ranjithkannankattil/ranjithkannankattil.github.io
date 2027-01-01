@@ -496,7 +496,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/BINTULU_FMAAC.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "limbang-fm",
@@ -505,7 +508,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/LIMBANGAAC.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "pahang-fm",
@@ -514,7 +520,37 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/PAHANG_FMAAC.aac"
     ],
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "selangor-fm",
+    "name": "Selangor FM",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SELANGOR_FMAAC.aac"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "tawau-fm",
+    "name": "Tawau FM",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/TAWAU_FMAAC.aac"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "perak-fm",
+    "name": "Perak FM",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/PERAK_FMAAC.aac"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

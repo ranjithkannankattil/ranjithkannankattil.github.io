@@ -23,7 +23,7 @@ window.STATIONS = [
     ],
     "br": [
       64,
-      48
+      0
     ]
   },
   {
@@ -240,9 +240,7 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -830,9 +828,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/449xd1stlsqtv"
     ],
     "added": "2026-12-07",
-    "br": [
-      80
-    ]
+    "offline": true
   },
   {
     "id": "sdn-radio",
@@ -1139,7 +1135,9 @@ window.STATIONS = [
       "https://cast1.my-control-panel.com/proxy/sibukafm/sibuka"
     ],
     "added": "2026-12-11",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "mikwekwe-fm",
@@ -1339,7 +1337,8 @@ window.STATIONS = [
       "https://a5.asurahosting.com:7290/Kenya"
     ],
     "added": "2026-12-14",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "shammah-fm",
@@ -1492,7 +1491,8 @@ window.STATIONS = [
       "https://a5.asurahosting.com:7290/radio.mp3"
     ],
     "added": "2026-12-16",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "hali-radio",
@@ -1783,4 +1783,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

@@ -179,7 +179,7 @@ window.STATIONS = [
       "https://icecast.kab.tv/live1-heb-574bcfd5.mp3"
     ],
     "br": [
-      64
+      160
     ]
   },
   {
@@ -410,7 +410,7 @@ window.STATIONS = [
       "https://gb25.streamgates.net/radios-audio/100Nostalgia/playlist.m3u8"
     ],
     "br": [
-      148
+      144
     ]
   },
   {
@@ -620,7 +620,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-26",
     "br": [
-      112
+      96
     ]
   },
   {
@@ -992,7 +992,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      160
+      96
     ]
   },
   {
@@ -1075,9 +1075,7 @@ window.STATIONS = [
       "https://liveradio.co.il:1100/stream"
     ],
     "added": "2026-12-15",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radios-100fm-100-dance",
@@ -1221,4 +1219,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

@@ -75,7 +75,9 @@ window.STATIONS = [
     "streams": [
       "https://radio-trtradyo6.medya.trt.com.tr/master.m3u8"
     ],
-    "offline": true
+    "br": [
+      141
+    ]
   },
   {
     "id": "axa-rojava",
@@ -439,7 +441,10 @@ window.STATIONS = [
     "streams": [
       "https://a12.asurahosting.com/listen/kurdish_radio/radio.mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-sunnat-106-9-fm",
@@ -448,7 +453,10 @@ window.STATIONS = [
     "streams": [
       "https://a1.asurahosting.com:9380/radio.mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "fecr-radyo",
@@ -457,7 +465,8 @@ window.STATIONS = [
     "streams": [
       "https://yayin2.canliyayin.org:8934/;stream.mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "offline": true
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

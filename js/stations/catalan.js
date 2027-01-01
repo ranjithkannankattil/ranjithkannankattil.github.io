@@ -520,9 +520,7 @@ window.STATIONS = [
       "https://enacast.com/radioribarroja/streams/SD"
     ],
     "added": "2026-10-22",
-    "br": [
-      96
-    ]
+    "offline": true
   },
   {
     "id": "radio-vilablareix",
@@ -828,7 +826,10 @@ window.STATIONS = [
     "streams": [
       "https://radiohostafrancs.cat/directe.mp3"
     ],
-    "added": "2026-10-27"
+    "added": "2026-10-27",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-l-om",
@@ -898,7 +899,9 @@ window.STATIONS = [
       "https://relay.stream.enacast-cloud.com:30400/formenteraradioHD.mp3"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "gum-fm",
@@ -1754,4 +1757,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

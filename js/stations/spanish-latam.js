@@ -479,7 +479,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "br": [
       64,
-      48
+      0
     ]
   },
   {
@@ -1197,10 +1197,7 @@ window.STATIONS = [
     "streams": [
       "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F"
     ],
-    "added": "2026-11-01",
-    "br": [
-      64
-    ]
+    "added": "2026-11-01"
   },
   {
     "id": "tropical-100-mix",
@@ -1800,4 +1797,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

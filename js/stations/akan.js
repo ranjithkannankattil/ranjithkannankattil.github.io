@@ -165,9 +165,7 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/hellofm"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "connect-fm",
@@ -266,7 +264,9 @@ window.STATIONS = [
     "streams": [
       "https://ssl.nexuscast.com:8060/stream"
     ],
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "luv-fm",
@@ -364,7 +364,7 @@ window.STATIONS = [
       "https://stream.zeno.fm/249ba9e1q0quv"
     ],
     "br": [
-      64
+      128
     ]
   },
   {
@@ -415,9 +415,7 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/yfm1079accra"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "ahotor-fm",
@@ -537,7 +535,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      56
+      64
     ]
   },
   {
@@ -660,4 +658,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

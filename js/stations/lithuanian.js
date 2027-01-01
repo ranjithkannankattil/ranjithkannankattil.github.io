@@ -226,7 +226,7 @@ window.STATIONS = [
       "https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8"
     ],
     "br": [
-      90
+      89
     ]
   },
   {
@@ -630,7 +630,10 @@ window.STATIONS = [
     "streams": [
       "https://stream-live.lrt.lt/radio_opus/lrt_opus.m3u8"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      326
+    ]
   },
   {
     "id": "super-fm-lithuania",
@@ -639,7 +642,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.ehr.lt:8443/superfm"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "m1-plius-drive",
@@ -648,7 +654,37 @@ window.STATIONS = [
     "streams": [
       "https://radio.m-1.fm/m1plius/drive"
     ],
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "m1-plius-love",
+    "name": "M1 Plius Love",
+    "category": "music",
+    "streams": [
+      "https://radio.m-1.fm/m1plius/love"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "laluna-lounge",
+    "name": "Laluna Lounge",
+    "category": "music",
+    "streams": [
+      "https://radio.m-1.fm/laluna/lounge"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "lrt-klasika",
+    "name": "LRT Klasika",
+    "category": "music",
+    "streams": [
+      "https://stream-live.lrt.lt/radio_klasika/lrt_klasika.m3u8"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

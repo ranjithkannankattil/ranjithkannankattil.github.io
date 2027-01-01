@@ -271,6 +271,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://pool.anison.fm:9000/AniSonFM(320)?"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -382,7 +385,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      97
+      96
     ]
   },
   {
@@ -426,7 +429,7 @@ window.STATIONS = [
       "https://vrc.gate.vrtv.jp/live?p=g&u=d"
     ],
     "br": [
-      1243
+      2223
     ]
   },
   {
@@ -438,7 +441,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      2447
+      1296
     ]
   },
   {
@@ -872,7 +875,9 @@ window.STATIONS = [
       "https://howlingf-gecko.radioca.st/autodj"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-gambaru",
@@ -1597,4 +1602,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

@@ -171,9 +171,7 @@ window.STATIONS = [
       "https://stream.hamropatro.com/8112"
     ],
     "added": "2026-12-02",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-harpal-90-9-mhz",
@@ -268,7 +266,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      96
+      320
     ]
   },
   {
@@ -279,9 +277,7 @@ window.STATIONS = [
       "https://live.itech.host:9358/stream"
     ],
     "added": "2026-12-24",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "radio-resunga",
@@ -303,9 +299,7 @@ window.STATIONS = [
       "https://live.itech.host:8434/stream"
     ],
     "added": "2026-12-24",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "vijaya-fm",
@@ -315,9 +309,7 @@ window.STATIONS = [
       "https://live.itech.host:3320/stream?1747030952956="
     ],
     "added": "2026-12-25",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-amargadhi",
@@ -327,9 +319,7 @@ window.STATIONS = [
       "https://live.itech.host:8927/stream"
     ],
     "added": "2026-12-25",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "galyang-fm",
@@ -339,9 +329,7 @@ window.STATIONS = [
       "https://live.itech.host:9107/stream"
     ],
     "added": "2026-12-25",
-    "br": [
-      32
-    ]
+    "offline": true
   },
   {
     "id": "naya-radio",
@@ -354,6 +342,33 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "bfbs-gurkha-radio",
+    "name": "BFBS Gurkha Radio",
+    "category": "music",
+    "streams": [
+      "https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs3.mp3"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "himal-radio-nepali-filmy",
+    "name": "Himal Radio - Nepali Filmy",
+    "category": "music",
+    "streams": [
+      "https://streaming.webhostnepal.com/8022/stream/;"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "nepaliko-radio",
+    "name": "Nepaliko Radio",
+    "category": "news",
+    "streams": [
+      "https://stream.hamropatro.com/8673"
+    ],
+    "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

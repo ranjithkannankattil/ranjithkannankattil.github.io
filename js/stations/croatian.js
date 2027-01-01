@@ -639,7 +639,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      80
+      96
     ]
   },
   {
@@ -970,7 +970,9 @@ window.STATIONS = [
       "https://cast5.asurahosting.com/proxy/tvornica_main/stream"
     ],
     "added": "2026-11-12",
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-dalmacija",
@@ -1219,9 +1221,7 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-deejay",
@@ -1304,7 +1304,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      56
+      52
     ]
   },
   {
@@ -1434,7 +1434,10 @@ window.STATIONS = [
     "streams": [
       "https://server4p.com/8010/stream/"
     ],
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "br": [
+      320
+    ]
   },
   {
     "id": "radio-svirajka",
@@ -1611,7 +1614,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-stream.cmc.com.hr:9012/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "cmc-kids",
@@ -1620,7 +1626,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-stream.cmc.com.hr:9019/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "bravo-lounge",
@@ -1629,7 +1638,37 @@ window.STATIONS = [
     "streams": [
       "https://relay1.social3.hr/radio/8340/radio.mp3"
     ],
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "cmc-lagano",
+    "name": "CMC Lagano",
+    "category": "music",
+    "streams": [
+      "https://radio-stream.cmc.com.hr:9013/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "cmc-dalmatina",
+    "name": "CMC Dalmatina",
+    "category": "music",
+    "streams": [
+      "https://radio-stream.cmc.com.hr:9014/stream"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "domaci-radio-kneginec",
+    "name": "Domaći radio Kneginec",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/ygb5x04e268uv"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

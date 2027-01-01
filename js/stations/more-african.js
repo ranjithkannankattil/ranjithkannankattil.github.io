@@ -413,7 +413,10 @@ window.STATIONS = [
     "streams": [
       "https://linkrofia.univ-fianarantsoa.mg/2"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "tsara-vibe-radio",
@@ -422,7 +425,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/squ603a6cxhvv"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-don-bosco-93-4-fm-antananarivo",
@@ -431,7 +437,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/9ar8ggfsks8uv"
     ],
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-fivoarana-88-2-fm",
+    "name": "Radio Fivoarana 88.2 FM",
+    "category": "music",
+    "streams": [
+      "https://c34.radioboss.fm:9032/live"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "jradio-madagascar",
+    "name": "JRadio (Madagascar)",
+    "category": "news",
+    "streams": [
+      "https://stream.zeno.fm/0qfx700ruzzuv"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "id": "radio-fmfoi-107-4-antananarivo",
+    "name": "Radio FMFOI 107.4 (Antananarivo)",
+    "category": "devotional",
+    "streams": [
+      "https://stream.zeno.fm/tc6qiq23sz2uv"
+    ],
     "added": "2027-01-01"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";

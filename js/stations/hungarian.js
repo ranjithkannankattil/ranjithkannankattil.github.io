@@ -910,7 +910,8 @@ window.STATIONS = [
       "https://stream.nextfm.hu/radio/8000/nextfmhu.mp3?1590416039"
     ],
     "added": "2026-10-30",
-    "offline": true
+    "offline": true,
+    "hidden": true
   },
   {
     "id": "sarvar-radio",
@@ -1738,4 +1739,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T21:38Z";
