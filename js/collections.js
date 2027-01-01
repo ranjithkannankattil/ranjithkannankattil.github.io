@@ -82,7 +82,7 @@ window.RADIO_COLLECTIONS = [
     "name": "English Music",
     "native": "",
     "group": "English",
-    "intro": "Pop, rock, jazz, classical and everything between.",
+    "intro": "Pop, rock, jazz, classical, folk and everything between.",
     "rb": [
       "english"
     ],
@@ -106,6 +106,10 @@ window.RADIO_COLLECTIONS = [
       [
         "country",
         "Country"
+      ],
+      [
+        "folk",
+        "Folk & Celtic"
       ],
       [
         "eclectic",

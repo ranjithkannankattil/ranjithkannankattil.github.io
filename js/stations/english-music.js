@@ -1927,6 +1927,80 @@ window.STATIONS = [
     "br": [
       128
     ]
+  },
+  {
+    "id": "celtic-music-radio",
+    "name": "Celtic Music Radio",
+    "category": "folk",
+    "streams": [
+      "https://uksoutha.streaming.broadcast.radio/celtic"
+    ],
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "celtcast",
+    "name": "CeltCast",
+    "category": "folk",
+    "streams": [
+      "https://caster04.streampakket.com/proxy/8982/CeltCast"
+    ],
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "somafm-folk-forward",
+    "name": "SomaFM Folk Forward",
+    "category": "folk",
+    "streams": [
+      "https://ice2.somafm.com/folkfwd-128-mp3",
+      "https://ice6.somafm.com/folkfwd-128-aac"
+    ],
+    "added": "2027-01-01",
+    "br": [
+      128,
+      128
+    ]
+  },
+  {
+    "id": "somafm-thistle-radio",
+    "name": "SomaFM Thistle Radio",
+    "category": "folk",
+    "streams": [
+      "https://ice4.somafm.com/thistle-128-aac"
+    ],
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "kiwi-folk-radio",
+    "name": "Kiwi Folk Radio",
+    "category": "folk",
+    "streams": [
+      "https://streamer.radio.co/sde527a41e/listen"
+    ],
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "exclusively-bob-dylan",
+    "name": "Exclusively Bob Dylan",
+    "category": "folk",
+    "streams": [
+      "https://streaming.exclusive.radio/er/bobdylan/icecast.audio"
+    ],
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   }
 ];
 window.STATIONS_CHECKED = "2026-12-31T21:18Z";
