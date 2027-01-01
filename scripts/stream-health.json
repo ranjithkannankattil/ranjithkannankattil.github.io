@@ -202,7 +202,6 @@
     "malayalam:radioayyappa": 145,
     "malayalam:radiocafe": 145,
     "malayalam:radiokerala": 90,
-    "malayalam:radiokochi": 1,
     "malayalam:radiolalsalam": 145,
     "malayalam:radiolemonbengaluru": 100,
     "malayalam:radiomallu": 145,
@@ -1599,11 +1598,6 @@
     "fails": 15,
     "last_reason": "HTTP 502 error page",
     "since": "2026-12-25"
-  },
-  "https://d3caeelfr0kslf.cloudfront.net/radiokochi.m3u8": {
-    "fails": 1,
-    "last_reason": "playlist HTTP 404",
-    "since": "2027-01-01"
   },
   "https://d3hrxqn1tritdh.cloudfront.net/39d650ca0476a1fe/39d650ca0476a1fe.m3u8": {
     "fails": 1,

@@ -480,8 +480,7 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://d3caeelfr0kslf.cloudfront.net/radiokochi.m3u8"
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "radio4u",
@@ -1684,4 +1683,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T08:20Z";
+window.STATIONS_CHECKED = "2027-01-01T08:21Z";
