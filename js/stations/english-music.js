@@ -1330,7 +1330,7 @@ window.STATIONS = [
   {
     "id": "181-fm-front-porch",
     "name": "181.FM - Front Porch (Bluegrass)",
-    "category": "country",
+    "category": "folk",
     "streams": [
       "https://listen.181fm.com/181-frontporch_128k.mp3"
     ],
@@ -1381,7 +1381,7 @@ window.STATIONS = [
   {
     "id": "folk-alley-freshgrass",
     "name": "Folk Alley FreshGrass",
-    "category": "country",
+    "category": "folk",
     "streams": [
       "https://freshgrass.streamguys1.com/ss1-128mp3"
     ],
@@ -1394,7 +1394,7 @@ window.STATIONS = [
   {
     "id": "the-bluegrass-jamboree",
     "name": "The Bluegrass Jamboree",
-    "category": "country",
+    "category": "folk",
     "streams": [
       "https://the-bluegrass-jamboree.radiocult.fm/stream"
     ],

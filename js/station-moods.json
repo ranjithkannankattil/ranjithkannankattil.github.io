@@ -12,12 +12,12 @@
     "kannada": ["Film songs", "Carnatic", "Folk"],
     "bengali": ["Rabindra sangeet", "Film songs", "Folk"],
     "arabic": ["Khaleeji", "Tarab", "Quran"],
-    "english-music": ["Pop", "Rock", "Jazz", "Classical", "Country", "Dance", "Hip-hop", "Soul & R&B"],
+    "english-music": ["Pop", "Rock", "Jazz", "Classical", "Country", "Folk", "Dance", "Hip-hop", "Soul & R&B"],
     "english-news": ["News", "Talk", "Sport"],
     "english-talk": ["Talk", "Comedy", "Sport"],
     "default": ["Pop", "Rock", "Jazz", "Classical", "Folk", "Dance", "Hip-hop", "Talk"]
   },
-  "match": {
+  "match": {"Folk": "\\b(folk|celtic|celtcast|bluegrass|americana|thistle)\\b", 
     "60s": "\\b(60s|sixties|1960s)\\b",
     "70s": "\\b(70s|seventies|1970s)\\b",
     "80s": "\\b(80s|eighties|1980s)\\b",
@@ -37,5 +37,5 @@
     "Bollywood": "\\bbollywood\\b", "Qawwali": "\\bqawwali\\b", "Mappila songs": "\\bmappila\\b",
     "Film songs": "\\b(film|cinema|movie)\\b", "Old film songs": "\\b(old (film|cinema)|evergreen)\\b"
   },
-  "categories": { "devotional": "Devotional", "news": "News & talk", "talk": "News & talk" }
+  "categories": {"folk": "Folk",  "devotional": "Devotional", "news": "News & talk", "talk": "News & talk" }
 }
