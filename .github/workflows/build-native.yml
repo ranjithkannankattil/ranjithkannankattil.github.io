@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
-      APP_VERSION: "2.13.0"
+      APP_VERSION: "2.13.1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -49,6 +49,8 @@ jobs:
             echo "Version ${APP_VERSION} · released $(TZ=Europe/Rome date '+%-d %b %Y, %H:%M %Z')"
             echo
             echo "What's new:"
+            echo "- Sleep timer button on the small player at the bottom"
+            echo "- New moods and styles (like Folk) reach the app within 3 hours"
             echo "- Back to your last station with one tap, from the player"
             echo "- Mono, for listening with one earbud (Settings, Sound)"
             echo "- Home screen shortcuts: hold the app icon for your favourites, or add a station to your home screen"

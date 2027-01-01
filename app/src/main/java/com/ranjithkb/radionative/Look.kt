@@ -490,7 +490,7 @@ fun MiniPlayer(now: NowState, c: androidx.media3.session.MediaController?, isFav
     val hasSong = song.isNotBlank() && song != station
     val artist = (now.md.artist?.toString() ?: "").split(" · ").filter { it != station }.joinToString(" · ")
     // Half the old height (his idea, 27 Nov 2026, like JioSaavn): picture, station and song, play / pause.
-    // Heart, next, sleep and cast live in the big player, one tap away; swipe the bar sideways to change station.
+    // Heart, next and cast live in the big player, one tap away (sleep is here too since 2.13.1); swipe sideways to change station.
     // from NowState (watched by Compose), not the controller directly: that never redrew the picture (fixed 2.10.1)
     val key = now.id?.takeIf { "st|" in it }?.substringAfterLast("st|")   // collection:station
     Surface(color = BarBg, shadowElevation = 8.dp) {
@@ -516,6 +516,14 @@ fun MiniPlayer(now: NowState, c: androidx.media3.session.MediaController?, isFav
             // ✕ only while paused, so a stray tap can't stop the radio
             if (!now.playing && !now.buffering) IconButton(onClose, Modifier.size(44.dp)) {
                 LineIcon(R.drawable.ln_close, "Stop and close the player", 16, BarInk.copy(alpha = 0.8f)) }
+            // sleep timer one tap away (his ask, 1 Jan 2027): the moon turns gold and shows the minutes left while it runs
+            val sleepOn = SleepTimer.at > 0
+            Column(Modifier.size(44.dp).clip(CircleShape).clickable(onClickLabel = if (sleepOn) t("Sleep timer") + ": " + sleepLeft() else t("Sleep timer"),
+                onClick = onSleep).testTag("mini-sleep"), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+                LineIcon(R.drawable.ln_sleep, null, if (sleepOn) 16 else 19, if (sleepOn) BarGold else BarInk.copy(alpha = 0.85f))
+                if (sleepOn) Text(sleepLeft().replace(" min", "m").replace(" h ", "h"), fontSize = 9.sp, color = BarGold, maxLines = 1)
+            }
+            Spacer(Modifier.width(4.dp))
             Box(Modifier.size(44.dp).clip(CircleShape).border(1.dp, BarGold, CircleShape)
                 .clickable(onClickLabel = if (now.playing) "Pause" else "Play") {
                     c?.let { if (it.isPlaying) it.pause() else { it.prepare(); it.play() } } },
