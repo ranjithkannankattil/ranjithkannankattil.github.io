@@ -314,6 +314,20 @@
        }
       },
       {
+       "id": "malayalam:myradio90fm",
+       "name": {
+        "value": "My Radio FM",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "malayalam:airkannur",
+       "name": {
+        "value": "AIR Kannur",
+        "synonyms": []
+       }
+      },
+      {
        "id": "malayalam:helloradio",
        "name": {
         "value": "Hello Radio",
@@ -331,6 +345,20 @@
        "id": "malayalam:aahafmradio",
        "name": {
         "value": "Aaha FM",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "malayalam:manjerifm",
+       "name": {
+        "value": "AIR Manjeri FM",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "malayalam:akashvanithrissur",
+       "name": {
+        "value": "AIR Thrissur",
         "synonyms": []
        }
       },
@@ -370,6 +398,19 @@
        }
       },
       {
+       "id": "malayalam:radiomacfast",
+       "name": {
+        "value": "Radio Macfast 90.4",
+        "synonyms": [
+         "macfast",
+         "macfast 90.4",
+         "macfast ninety point four",
+         "radio macfast",
+         "radio macfast ninety point four"
+        ]
+       }
+      },
+      {
        "id": "malayalam:globalradio",
        "name": {
         "value": "Global Radio",
@@ -389,6 +430,13 @@
        "id": "malayalam:ahaliafm",
        "name": {
         "value": "Ahalia FM",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "malayalam:junefm",
+       "name": {
+        "value": "June FM",
         "synonyms": []
        }
       },
@@ -524,6 +572,13 @@
        "id": "malayalam:radioonattukara",
        "name": {
         "value": "Onattukara",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "malayalam:karunasairadio",
+       "name": {
+        "value": "Karunasai Radio",
         "synonyms": []
        }
       },
@@ -937,6 +992,15 @@
        "name": {
         "value": "AIR Akashvani Malayalam",
         "synonyms": []
+       }
+      },
+      {
+       "id": "malayalam:air-kavaratti-lakshadweep",
+       "name": {
+        "value": "AIR Kavaratti (Lakshadweep)",
+        "synonyms": [
+         "air kavaratti lakshadweep"
+        ]
        }
       },
       {
@@ -3807,6 +3871,48 @@
         "synonyms": [
          "atl radio x the x"
         ]
+       }
+      },
+      {
+       "id": "english-music:celtic-music-radio",
+       "name": {
+        "value": "Celtic Music Radio",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "english-music:celtcast",
+       "name": {
+        "value": "CeltCast",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "english-music:somafm-folk-forward",
+       "name": {
+        "value": "SomaFM Folk Forward",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "english-music:somafm-thistle-radio",
+       "name": {
+        "value": "SomaFM Thistle Radio",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "english-music:kiwi-folk-radio",
+       "name": {
+        "value": "Kiwi Folk Radio",
+        "synonyms": []
+       }
+      },
+      {
+       "id": "english-music:exclusively-bob-dylan",
+       "name": {
+        "value": "Exclusively Bob Dylan",
+        "synonyms": []
        }
       },
       {
