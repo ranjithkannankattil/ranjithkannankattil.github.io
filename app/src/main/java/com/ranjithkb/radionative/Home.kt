@@ -71,11 +71,12 @@ object Moods {
     @Volatile var mem: Lists? = null
     private const val URL_ = "https://ranjithkb.com/js/station-moods.json"
 
-    /** The list from the website, saved on the phone for a day (and kept if the network fails). */
+    /** The list from the website, saved on the phone for 3 hours (and kept if the network fails). A new style he adds
+     *  (Folk, 1 Jan 2027) used to wait up to a day. */
     suspend fun get(ctx: Context): Lists = withContext(Dispatchers.IO) {
         mem?.let { return@withContext it }
         val f = File(ctx.cacheDir, "station-moods.json")
-        val text = if (f.exists() && System.currentTimeMillis() - f.lastModified() < 86_400_000L) f.readText()
+        val text = if (f.exists() && System.currentTimeMillis() - f.lastModified() < 3 * 3_600_000L) f.readText()
             else try {
                 (URL(URL_).openConnection() as HttpURLConnection).run {
                     connectTimeout = 8000; readTimeout = 12000; setRequestProperty("Referer", "https://ranjithkb.com/")
