@@ -1,0 +1,226 @@
+### Cinema build
+```
+anteo.spaziocinema: 14 V.O. films; V.O. shows by day [13, 18, 18, 17, 18, 0, 0]; 29 dubbed
+citylife.spaziocinema: 6 V.O. films; V.O. shows by day [3, 6, 6, 3, 3, 0, 0]; 21 dubbed
+ariosto.spaziocinema: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 6 dubbed
+arlecchino.cinetecadimilano: 50 V.O. films; V.O. shows by day [3, 5, 6, 4, 5, 6, 4]; 27 dubbed
+mic.cinetecadimilano: 10 V.O. films; V.O. shows by day [1, 1, 0, 0, 0, 1, 0]; 15 dubbed
+capitol.spaziocinema: 1 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 14 dubbed
+cinema.barberini: 7 V.O. films; V.O. shows by day [18, 22, 22, 23, 20, 0, 0]; 12 dubbed
+quattrofontane.ccroma: 10 V.O. films; V.O. shows by day [8, 11, 8, 3, 3, 3, 3]; 4 dubbed
+giuliocesare.ccroma: 9 V.O. films; V.O. shows by day [4, 7, 5, 0, 1, 0, 0]; 14 dubbed
+roma.andromeda: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 10 dubbed
+lux.cdr: 3 V.O. films; V.O. shows by day [5, 6, 0, 0, 0, 0, 0]; 16 dubbed
+nazionale.cctorino: 1 V.O. films; V.O. shows by day [0, 1, 0, 0, 0, 0, 0]; 5 dubbed
+arlecchino.popupcinema: 3 V.O. films; V.O. shows by day [2, 2, 2, 2, 0, 0, 0]; 1 dubbed
+medica.popupcinema: 1 V.O. films; V.O. shows by day [1, 1, 1, 1, 0, 0, 0]; 2 dubbed
+odeon.ccb: 6 V.O. films; V.O. shows by day [0, 3, 3, 0, 0, 0, 0]; 8 dubbed
+rialto.ccb: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 2 dubbed
+roma.ccb: 1 V.O. films; V.O. shows by day [0, 1, 1, 0, 0, 0, 0]; 1 dubbed
+europa.ccb: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 3 dubbed
+lumiere.cinetecabologna: 3 V.O. films; V.O. shows by day [11, 13, 9, 9, 7, 0, 0]; 0 dubbed
+flora.ccroma: 4 V.O. films; V.O. shows by day [3, 3, 3, 3, 0, 0, 0]; 5 dubbed
+casacinema: 6 V.O. films; V.O. shows by day [9, 11, 12, 14, 11, 0, 0]; 5 dubbed
+corallo.ccgenova: 1 V.O. films; V.O. shows by day [0, 1, 0, 0, 1, 0, 0]; 3 dubbed
+city.ccgenova: 2 V.O. films; V.O. shows by day [0, 2, 1, 0, 0, 0, 0]; 4 dubbed
+carignano.ccgenova: 0 V.O. films; V.O. shows by day [0, 0, 0, 0, 0, 0, 0]; 3 dubbed
+ariston.ccgenova: 1 V.O. films; V.O. shows by day [0, 1, 0, 0, 1, 0, 0]; 3 dubbed
+lab80: 4 V.O. films; V.O. shows by day [0, 1, 2, 1, 1, 0, 0]; 7 dubbed
+alcione: 0 V.O. film-days
+Milano: 19 films (15 English)
+    sites: 20 per-show links, 0 times added, 0 Italian times dropped; venues not on MYmovies: ariosto.spaziocinema:Ariosto→Ariosto spazioCinema
+    2027-01-03: 15 films (13 English)
+    2027-01-04: 15 films (12 English)
+    2027-01-05: 12 films (9 English)
+    2027-01-06: 12 films (8 English)
+    2027-01-07: 6 films (4 English)
+    2027-01-08: 4 films (3 English)
+    EN The Debut - La grande occasione [English via cinema] syn poster · 2 links
+    EN Werwulf [English via cinema] syn poster imdb · 1 links
+    EN I Play Rocky [English via cinema] syn poster ott · 3 links
+    -- La Vénus électrique [French via cinema] syn poster imdb · 1 links
+    EN Jumanji - Open World [English via cinema] syn poster imdb · 1 links
+    EN Dune: Part Three [English via cinema] syn poster imdb · 4 links
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 1 links
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 2 links
+    EN Club Kid [English via cinema] syn poster imdb ott · 1 links
+    EN A Talent for Murder [English via cinema] syn poster imdb ott · 1 links
+    -- Le corset [French via cinema] syn poster · 0 links
+    EN Fjord [English / Norwegian via cinema] syn poster imdb ott · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster ott · 0 links
+    EN Rocky [English via cinema] syn poster imdb stream · 1 links
+    EN The Firm [English via tmdb] syn poster imdb stream · 1 links
+    EN The Misfits [English via tmdb] syn poster imdb stream · 0 links
+    -- La Gradiva [French via cinema] syn poster imdb · 0 links
+    -- Un giorno senza donne [Original language via country] syn poster · 0 links
+    EN Elsinore [English via cinema] syn poster imdb · 1 links
+Roma: 17 films (12 English)
+    + new from lux.cdr: I Play Rocky
+    + new from lux.cdr: Dune: Part Three
+    sites: 35 per-show links, 5 times added, 2 Italian times dropped; venues not on MYmovies: roma.andromeda:Andromeda Roma→Andromeda
+    2027-01-03: 11 films (9 English)
+    2027-01-04: 10 films (8 English)
+    2027-01-05: 6 films (6 English)
+    2027-01-06: 7 films (6 English)
+    2027-01-07: 1 films (1 English)
+    2027-01-08: 1 films (1 English)
+    EN The Debut - La grande occasione [English via cinema] syn poster · 4 links
+    EN Werwulf [English via cinema] syn poster imdb · 7 links
+    EN I Play Rocky [English via cinema] syn poster ott · 4 links
+    -- La Vénus électrique [French via cinema] syn poster imdb · 3 links
+    EN Jumanji - Open World [English via cinema] syn poster imdb · 1 links
+    EN Dune: Part Three [English via cinema] syn poster imdb · 9 links
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 4 links
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 2 links
+    EN Club Kid [English via cinema] syn poster imdb ott · 0 links
+    EN A Talent for Murder [English via cinema] syn poster imdb ott · 1 links
+    EN Fjord [English / Norwegian via cinema] syn poster imdb ott · 0 links
+    EN Wild Horse Nine [English via cinema] syn poster ott · 0 links
+    -- Det Sjunde Inseglet [Swedish via wikidata] syn poster · 0 links
+    -- La grande bouffe [French via tmdb] syn poster imdb stream · 0 links
+    -- Minotaur [Russian via cinema] syn poster imdb · 0 links
+    EN Kiss Me, Stupid [English via tmdb] syn poster imdb stream ott · 0 links
+    -- La Gradiva [French via cinema] syn poster imdb · 0 links
+Torino: 8 films (7 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped; venues not on MYmovies: nazionale.cctorino:Nazionale→Nazionale
+    2027-01-03: 1 films (1 English)
+    2027-01-04: 0 films (0 English)
+    2027-01-05: 0 films (0 English)
+    2027-01-06: 0 films (0 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+    EN The Debut - La grande occasione [English via cinema] syn poster · 0 links
+    EN Werwulf [English via cinema] syn poster imdb · 0 links
+    EN I Play Rocky [English via cinema] syn poster ott · 0 links
+    EN Dune: Part Three [English via cinema] syn poster imdb · 0 links
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 0 links
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 0 links
+    EN Club Kid [English via cinema] syn poster imdb ott · 0 links
+    -- Minotaur [Russian via cinema] syn poster imdb · 0 links
+Bologna: 5 films (5 English)
+    sites: 14 per-show links, 4 times added, 0 Italian times dropped; venues not on MYmovies: europa.ccb:Europa→Europa, odeon.ccb:Odeon→Odeon, rialto.ccb:Rialto→Rialto Studios, roma.ccb:Roma→Roma d'Essai
+    2027-01-03: 7 films (7 English)
+    2027-01-04: 7 films (7 English)
+    2027-01-05: 4 films (4 English)
+    2027-01-06: 3 films (3 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+    EN The Debut - La grande occasione [English via cinema] syn poster · 0 links
+    EN Werwulf [English via cinema] syn poster imdb · 4 links
+    EN I Play Rocky [English via cinema] syn poster ott · 5 links
+    EN Dune: Part Three [English via cinema] syn poster imdb · 4 links
+    EN Avengers - Doomsday [English via cinema] syn poster imdb · 1 links
+Firenze: 8 films (5 English)
+    + new from flora.ccroma: La Venere Elettrica
+    sites: 3 per-show links, 3 times added, 0 Italian times dropped; venues not on MYmovies: flora.ccroma:Flora→Flora
+    2027-01-03: 1 films (0 English)
+    2027-01-04: 1 films (0 English)
+    2027-01-05: 1 films (0 English)
+    2027-01-06: 0 films (0 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+    EN I Play Rocky [English via cinema] syn poster ott · 0 links
+    EN Dune: Part Three [English via cinema] syn poster imdb · 0 links
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 0 links
+    -- Coward [French via cinema] syn poster imdb · 0 links
+    EN The Royal Tenenbaums [English via tmdb] syn poster imdb stream · 0 links
+    -- Fatherland [German via cinema] syn poster imdb ott · 0 links
+    EN Notorious [English via tmdb] syn poster imdb stream · 0 links
+    -- La Venere Elettrica [French via cinema] · 3 links
+Napoli: 6 films (5 English)
+    sites: 9 per-show links, 0 times added, 0 Italian times dropped
+    2027-01-03: 5 films (4 English)
+    2027-01-04: 5 films (4 English)
+    2027-01-05: 6 films (4 English)
+    2027-01-06: 5 films (3 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+    EN The Debut - La grande occasione [English via cinema] syn poster · 2 links
+    EN Werwulf [English via cinema] syn poster imdb · 2 links
+    EN I Play Rocky [English via cinema] syn poster ott · 0 links
+    -- La Vénus électrique [French via cinema] syn poster imdb · 2 links
+    EN Dune: Part Three [English via cinema] syn poster imdb · 1 links
+    EN I Swear - È più forte di me [English via cinema] syn poster imdb ott · 2 links
+Genova: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped; venues not on MYmovies: ariston.ccgenova:Ariston→Ariston, carignano.ccgenova:Filmclub→Circuito Filmclub, city.ccgenova:City→City, corallo.ccgenova:Corallo→Corallo
+    2027-01-03: 4 films (4 English)
+    2027-01-04: 1 films (1 English)
+    2027-01-05: 0 films (0 English)
+    2027-01-06: 2 films (2 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+Venezia: 2 films (1 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2027-01-03: 0 films (0 English)
+    2027-01-04: 0 films (0 English)
+    2027-01-05: 0 films (0 English)
+    2027-01-06: 0 films (0 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+    EN The Debut - La grande occasione [English via cinema] syn poster · 0 links
+    -- Coward [French via cinema] syn poster imdb · 0 links
+Padova: 2 films (2 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2027-01-03: 0 films (0 English)
+    2027-01-04: 0 films (0 English)
+    2027-01-05: 0 films (0 English)
+    2027-01-06: 0 films (0 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+    EN Dune: Part Three [English via cinema] syn poster imdb · 0 links
+    EN Elsinore [English via cinema] syn poster imdb · 0 links
+Verona: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2027-01-03: 0 films (0 English)
+    2027-01-04: 0 films (0 English)
+    2027-01-05: 0 films (0 English)
+    2027-01-06: 0 films (0 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+Bergamo: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped; venues not on MYmovies: lab80:Cult! Diffusione Culturale→Lab 80, lab80:Lo Schermo Bianco→Lab 80
+    2027-01-03: 1 films (0 English)
+    2027-01-04: 2 films (2 English)
+    2027-01-05: 1 films (0 English)
+    2027-01-06: 1 films (1 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+Brescia: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2027-01-03: 0 films (0 English)
+    2027-01-04: 0 films (0 English)
+    2027-01-05: 0 films (0 English)
+    2027-01-06: 0 films (0 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+Monza: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped; venues not on MYmovies: capitol.spaziocinema:Capitol Anteo Spazio Cinema→Capitol
+    2027-01-03: 0 films (0 English)
+    2027-01-04: 0 films (0 English)
+    2027-01-05: 0 films (0 English)
+    2027-01-06: 0 films (0 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+Pisa: 0 films (0 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2027-01-03: 0 films (0 English)
+    2027-01-04: 0 films (0 English)
+    2027-01-05: 0 films (0 English)
+    2027-01-06: 0 films (0 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+Trieste: 6 films (5 English)
+    sites: 0 per-show links, 0 times added, 0 Italian times dropped
+    2027-01-03: 0 films (0 English)
+    2027-01-04: 0 films (0 English)
+    2027-01-05: 0 films (0 English)
+    2027-01-06: 0 films (0 English)
+    2027-01-07: 0 films (0 English)
+    2027-01-08: 0 films (0 English)
+    EN The Debut - La grande occasione [English via cinema] syn poster · 0 links
+    EN I Play Rocky [English via cinema] syn poster ott · 0 links
+    EN Dune: Part Three [English via cinema] syn poster imdb · 0 links
+    -- L'affaire Marie-Claire [French via cinema] syn poster · 0 links
+    EN Fjord [English / Norwegian via cinema] syn poster imdb ott · 0 links
+    EN Elsinore [English via cinema] syn poster imdb · 0 links
+```
