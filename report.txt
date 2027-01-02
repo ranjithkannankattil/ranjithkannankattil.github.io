@@ -1,0 +1,13 @@
+## New releases, 2027-01-02
+337 films followed, 0 could not be read
+135 film pages read, 0 failed; Wikipedia box office: 87
+- ml: 169 films, director 163, cast 159, story 145, IMDb 19, RT 3, Metacritic 0, box office 21
+- en: 168 films, director 160, cast 161, story 167, IMDb 64, RT 80, Metacritic 53, box office 74
+- ml IN: 100 cinema dates, 89 OTT dates, 58 streaming
+- ml GB: 21 cinema dates, 9 OTT dates, 40 streaming
+- ml IT: 1 cinema dates, 2 OTT dates, 13 streaming
+- ml CN: 0 cinema dates, 0 OTT dates, 0 streaming
+- en IN: 51 cinema dates, 38 OTT dates, 44 streaming
+- en GB: 69 cinema dates, 63 OTT dates, 52 streaming
+- en IT: 58 cinema dates, 42 OTT dates, 50 streaming
+- en CN: 32 cinema dates, 11 OTT dates, 0 streaming
