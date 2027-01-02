@@ -399,7 +399,7 @@ window.STATIONS = [
     "added": "2026-10-22",
     "where": "US",
     "br": [
-      162
+      168
     ]
   },
   {
@@ -777,7 +777,7 @@ window.STATIONS = [
     "added": "2026-10-27",
     "where": "Nigeria",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1427,7 +1427,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "Qatar",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -1859,7 +1859,8 @@ window.STATIONS = [
       "https://10gb1.acangroup.org:8000/postenational"
     ],
     "added": "2026-11-10",
-    "where": "Cameroon"
+    "where": "Cameroon",
+    "offline": true
   },
   {
     "id": "96-6-sky-abc-radio",
@@ -1875,4 +1876,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

@@ -646,7 +646,7 @@ window.STATIONS = [
     "added": "2026-10-28",
     "where": "Nigeria",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1215,7 +1215,7 @@ window.STATIONS = [
     "added": "2026-11-05",
     "where": "Qatar",
     "br": [
-      128
+      129
     ]
   },
   {
@@ -1587,7 +1587,7 @@ window.STATIONS = [
     "added": "2026-11-09",
     "where": "Uganda",
     "br": [
-      63
+      64
     ]
   },
   {
@@ -1751,7 +1751,7 @@ window.STATIONS = [
     "added": "2026-11-11",
     "where": "Canada",
     "br": [
-      48
+      47
     ]
   },
   {
@@ -1912,4 +1912,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

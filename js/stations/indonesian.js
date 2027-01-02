@@ -351,7 +351,9 @@ window.STATIONS = [
     "streams": [
       "https://i.klikhost.com:8500/;super.mp3"
     ],
-    "offline": true
+    "br": [
+      192
+    ]
   },
   {
     "id": "bahtera-yudha-fm-surabaya",
@@ -415,7 +417,9 @@ window.STATIONS = [
     "streams": [
       "https://server.radioimeldafm.co.id/radio/8040/gajahmadafm"
     ],
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "rri-pro-1-sungailiat",
@@ -424,7 +428,9 @@ window.STATIONS = [
     "streams": [
       "https://stream-node2.rri.co.id/streaming/14/9314/rrisngliatpro1.mp3"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "mosh-head-black-metal-id",
@@ -542,7 +548,9 @@ window.STATIONS = [
       "https://server.radioimeldafm.co.id:8040/gajahmadafm"
     ],
     "added": "2026-10-23",
-    "offline": true
+    "br": [
+      112
+    ]
   },
   {
     "id": "yaski-radio",
@@ -720,7 +728,9 @@ window.STATIONS = [
       "https://i.klikhost.com/8228/;radio"
     ],
     "added": "2026-10-26",
-    "offline": true
+    "br": [
+      48
+    ]
   },
   {
     "id": "bandung-death-metal-syndicate",
@@ -855,7 +865,9 @@ window.STATIONS = [
       "https://svara-stream.radioddns.net/bali_voksradio_993fm"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      160
+    ]
   },
   {
     "id": "imelda-fm",
@@ -865,7 +877,9 @@ window.STATIONS = [
       "https://server.radioimeldafm.co.id:8030/imeldafm"
     ],
     "added": "2026-10-28",
-    "offline": true
+    "br": [
+      160
+    ]
   },
   {
     "id": "tjandra-fm-cianjur",
@@ -1508,7 +1522,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      94
+      128
     ]
   },
   {
@@ -1599,7 +1613,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.itmi.or.id:8190/radio"
     ],
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "br": [
+      48
+    ]
   },
   {
     "id": "harley-radio-show",
@@ -1621,7 +1638,9 @@ window.STATIONS = [
       "https://s2.free-shoutcast.com/stream/18096"
     ],
     "added": "2026-11-12",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "onix-radio",
@@ -1631,7 +1650,9 @@ window.STATIONS = [
       "https://pu.klikhost.com/proxy/onixradio/stream"
     ],
     "added": "2026-11-12",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "homebrew-radio",
@@ -1653,7 +1674,9 @@ window.STATIONS = [
       "https://i.klikhost.com:9616/stream"
     ],
     "added": "2026-11-14",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "cybernet-fm-banjarmasin",
@@ -1723,7 +1746,9 @@ window.STATIONS = [
       "https://i.klikhost.com:9614/stream"
     ],
     "added": "2026-12-24",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "mataram-radio-city",
@@ -1738,4 +1763,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

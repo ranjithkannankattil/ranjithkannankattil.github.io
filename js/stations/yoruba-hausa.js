@@ -357,7 +357,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/9zdvuszaanzuv"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      32
+    ]
   },
   {
     "id": "dclm-radio-igbo",
@@ -366,7 +369,10 @@ window.STATIONS = [
     "streams": [
       "https://airtime.dclm.org/radio/8090/igbo"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "rave-fm-osogbo",
@@ -375,7 +381,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/uuk8dubhg6quv"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "family-fm-88-5",
+    "name": "Family FM 88.5",
+    "category": "news",
+    "streams": [
+      "https://s12.myradiostream.com:17286/listen.mp3"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "raanod-radio",
+    "name": "RAANOD Radio",
+    "category": "news",
+    "streams": [
+      "https://stream.zeno.fm/e25tqnhy8xduv"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "radio-omokootu-95-7-fm",
+    "name": "Radio Omokootu 95.7 FM",
+    "category": "news",
+    "streams": [
+      "https://eu8.fastcast4u.com/proxy/greatlord365?mp=/1"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

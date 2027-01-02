@@ -744,7 +744,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-01",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -756,7 +756,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -768,7 +768,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -824,7 +824,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -932,7 +932,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1085,7 +1085,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1097,7 +1097,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-06",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1216,7 +1216,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1228,7 +1228,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1276,7 +1276,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-09",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1288,7 +1288,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-11",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -1334,9 +1334,7 @@ window.STATIONS = [
       "https://netradio.blra.dk/"
     ],
     "added": "2026-12-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-skive",
@@ -1359,7 +1357,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-31",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1429,10 +1427,7 @@ window.STATIONS = [
     "streams": [
       "https://s5.radio.co/s062090cf4/listen"
     ],
-    "added": "2027-01-01",
-    "br": [
-      128
-    ]
+    "added": "2027-01-01"
   },
   {
     "id": "country-modern-rayo",
@@ -1443,7 +1438,7 @@ window.STATIONS = [
     ],
     "added": "2027-01-01",
     "br": [
-      96
+      95
     ]
   },
   {
@@ -1465,7 +1460,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R5178857.mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      320
+    ]
   },
   {
     "id": "dr-p5-kbenhavn",
@@ -1474,7 +1472,10 @@ window.STATIONS = [
     "streams": [
       "https://drliveradio2.akamaized.net/hls/live/2118698/p5kobenhavn/masterab.m3u8"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      106
+    ]
   },
   {
     "id": "classic-pop-vestjylland",
@@ -1483,7 +1484,37 @@ window.STATIONS = [
     "streams": [
       "https://netradio.classicpop.dk/classicpopvestjyllandnord"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "danske-00-er-hits-rayo",
+    "name": "Danske 00'er Hits (Rayo)",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/DK_HQ_RP24.aac"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "danske-90-er-hits-rayo",
+    "name": "Danske 90'er Hits (Rayo)",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/DK_HQ_RP23.aac"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "planet-rock-danmark",
+    "name": "Planet Rock (Danmark)",
+    "category": "music",
+    "streams": [
+      "https://live-bauerdk.sharp-stream.com/DK_HQ_RP40.aac"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

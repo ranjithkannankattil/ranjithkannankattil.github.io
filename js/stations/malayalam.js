@@ -186,7 +186,7 @@ window.STATIONS = [
       "https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8"
     ],
     "br": [
-      95
+      94
     ]
   },
   {
@@ -258,6 +258,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://cast1.my-control-panel.com/proxy/myradio90fm/stream"
+    ],
+    "br": [
+      320
     ]
   },
   {
@@ -386,6 +389,9 @@ window.STATIONS = [
     "category": "fm",
     "streams": [
       "https://icecast.octosignals.com/radiomacfast"
+    ],
+    "br": [
+      96
     ]
   },
   {
@@ -411,7 +417,7 @@ window.STATIONS = [
     ],
     "br": [
       0,
-      128
+      32
     ]
   },
   {
@@ -431,6 +437,9 @@ window.STATIONS = [
     "category": "online",
     "streams": [
       "https://onair.junefm.in/live"
+    ],
+    "br": [
+      128
     ]
   },
   {
@@ -506,7 +515,7 @@ window.STATIONS = [
       "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
     ],
     "br": [
-      149,
+      151,
       135
     ]
   },
@@ -1337,7 +1346,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      93
+      94
     ]
   },
   {
@@ -1674,4 +1683,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-02T03:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

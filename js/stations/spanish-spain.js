@@ -589,7 +589,10 @@ window.STATIONS = [
     "streams": [
       "https://punkirratia.net:8443/punk"
     ],
-    "added": "2026-10-23"
+    "added": "2026-10-23",
+    "br": [
+      192
+    ]
   },
   {
     "id": "rac105",
@@ -848,9 +851,7 @@ window.STATIONS = [
       "https://stream.emisorasmusicales.net/listen/bikini_fm/bikinifm.mp3"
     ],
     "added": "2026-10-27",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "cadena-ser-radio-zamora",
@@ -1458,10 +1459,7 @@ window.STATIONS = [
     "streams": [
       "https://salamanca-copesedes-rrcast.flumotion.com/copesedes/salamanca-low.mp3"
     ],
-    "added": "2026-11-05",
-    "br": [
-      56
-    ]
+    "added": "2026-11-05"
   },
   {
     "id": "esradio-granada",
@@ -1760,4 +1758,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

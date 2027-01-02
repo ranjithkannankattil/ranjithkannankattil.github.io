@@ -194,6 +194,9 @@ window.STATIONS = [
     "category": "music",
     "streams": [
       "https://tv-live.tpchannel.org/live/tv.m3u8"
+    ],
+    "br": [
+      154
     ]
   },
   {
@@ -392,7 +395,9 @@ window.STATIONS = [
       "https://radio11.plathong.net/7050/;stream.mp3"
     ],
     "added": "2026-10-29",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "translation-of-the-quran-in-thai",
@@ -770,7 +775,9 @@ window.STATIONS = [
       "https://radio-org-01-ott.prd.go.th/pre_fm91"
     ],
     "added": "2026-12-06",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "thespot-fm",
@@ -828,7 +835,9 @@ window.STATIONS = [
       "https://cdn-th2.livestreaming.in.th/shoutcast/8895"
     ],
     "added": "2026-12-08",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "farclubradio",
@@ -883,7 +892,9 @@ window.STATIONS = [
       "https://media.onair.one:8090/onair"
     ],
     "added": "2026-12-25",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "buengkan-radio",
@@ -905,7 +916,9 @@ window.STATIONS = [
       "https://radio12.plathong.net/8206/;stream.mp3"
     ],
     "added": "2026-12-31",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "full-moon-radio",
@@ -974,7 +987,10 @@ window.STATIONS = [
     "streams": [
       "https://radio10.plathong.net/7228/;stream.mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "sangkaew-radio-90-25-mhz",
@@ -983,7 +999,19 @@ window.STATIONS = [
     "streams": [
       "https://radio9.plathong.net/7406/;stream.mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      96
+    ]
+  },
+  {
+    "id": "metro-radio-105-fm",
+    "name": "Metro Radio 105 FM",
+    "category": "music",
+    "streams": [
+      "https://radio.plathong.net/stream/radio14/7002"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

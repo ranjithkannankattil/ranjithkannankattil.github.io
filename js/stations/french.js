@@ -451,7 +451,8 @@ window.STATIONS = [
     "streams": [
       "https://10gb1.acangroup.org:8000/rsi"
     ],
-    "added": "2026-10-22"
+    "added": "2026-10-22",
+    "offline": true
   },
   {
     "id": "nostalgie-80-90",
@@ -1788,4 +1789,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

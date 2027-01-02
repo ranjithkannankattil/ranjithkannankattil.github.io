@@ -290,7 +290,7 @@ window.STATIONS = [
       "https://ais-sa1.streamon.fm/7681_64k.mp3"
     ],
     "br": [
-      81
+      78
     ]
   },
   {
@@ -1041,7 +1041,8 @@ window.STATIONS = [
     "streams": [
       "https://radio.hornhost.com/8066/stream"
     ],
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "offline": true
   },
   {
     "id": "88-9-nc-fm",
@@ -1192,7 +1193,10 @@ window.STATIONS = [
     "streams": [
       "https://live.tambayan.app/paskong.mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "ofw-live-europe",
@@ -1201,7 +1205,10 @@ window.STATIONS = [
     "streams": [
       "https://ofweurope.tambayan.app/ofw-europe.mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

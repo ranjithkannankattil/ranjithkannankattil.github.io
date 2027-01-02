@@ -1017,7 +1017,10 @@ window.STATIONS = [
     "streams": [
       "https://radiokfor.com/1/proxy.php"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "glam-gold",
@@ -1026,7 +1029,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.glamradio.fm:8443/rockglam.ogg"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "kolektiv-radio-prizren",
@@ -1035,7 +1041,37 @@ window.STATIONS = [
     "streams": [
       "https://kolektivstudio.com/listen/kolektiv_radio/radio.mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "radio-hasi-thate-prizren",
+    "name": "Radio Hasi Thatë (Prizren)",
+    "category": "music",
+    "streams": [
+      "https://listen.lspublic.com:8000/stream.mp3"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "radio-mitrovica-99-0-fm",
+    "name": "Radio Mitrovica 99.0 FM",
+    "category": "news",
+    "streams": [
+      "https://streaming.pexhost.net:8084/stream"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "geg-fm-97-9-gjilan",
+    "name": "Geg FM 97.9 (Gjilan)",
+    "category": "music",
+    "streams": [
+      "https://carina.streamerr.co/stream/gegfm"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

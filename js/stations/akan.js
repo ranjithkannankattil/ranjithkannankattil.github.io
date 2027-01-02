@@ -143,9 +143,7 @@ window.STATIONS = [
     "streams": [
       "https://omanfm-atunwadigital.streamguys1.com/omanfm?amsparams=playerid%3ASGplayer%3Bskey%3A1611555812774%3B&awparams=playerid%3ASGplayer%3Bplayerid%3ASGplayer%3Bplayerid%3ASGplayer%3B&aw_0_req.gdpr=true&us_privacy=1YNN&aw_0_req.gdpr=true&us_privacy=1YNN&aw_0_req.gdpr=true&us_privacy=1YNN"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "opemsuo-fm",
@@ -165,7 +163,9 @@ window.STATIONS = [
     "streams": [
       "https://atunwadigital.streamguys1.com/hellofm"
     ],
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "connect-fm",
@@ -658,4 +658,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

@@ -104,7 +104,7 @@ window.STATIONS = [
     "br": [
       192,
       128,
-      192
+      191
     ]
   },
   {
@@ -238,7 +238,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      192
+      191
     ]
   },
   {
@@ -1010,7 +1010,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-07",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1310,7 +1310,7 @@ window.STATIONS = [
     ],
     "added": "2027-01-01",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1344,7 +1344,10 @@ window.STATIONS = [
     "streams": [
       "https://live-nors.sharp-stream.com/nors1.mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-vinyl-70s",
@@ -1353,7 +1356,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerno.sharp-stream.com/webcast18_no.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "nrj-extravadance-norway",
@@ -1362,7 +1368,37 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerno.sharp-stream.com/webcast21_no.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      63
+    ]
+  },
+  {
+    "id": "topp-40-unplugged-hits",
+    "name": "Topp 40 Unplugged Hits",
+    "category": "music",
+    "streams": [
+      "https://live-bauerno.sharp-stream.com/webcast19_no.aac"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "radio-norge-2000s",
+    "name": "Radio Norge 2000s",
+    "category": "music",
+    "streams": [
+      "https://live-bauerno.sharp-stream.com/webcast16_no.aac"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "radio-rock-80s-norway",
+    "name": "Radio Rock 80s (Norway)",
+    "category": "music",
+    "streams": [
+      "https://live-bauerno.sharp-stream.com/webcast12_no.aac"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

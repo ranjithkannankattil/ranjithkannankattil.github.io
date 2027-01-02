@@ -498,7 +498,10 @@ window.STATIONS = [
     "streams": [
       "https://centova32.instainternet.com/proxy/hbmedian?mp=/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "daham-gagana",
@@ -507,7 +510,10 @@ window.STATIONS = [
     "streams": [
       "https://cp12.serverse.com/proxy/fdcpgwaf?mp=/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "vibe-radio",
@@ -516,7 +522,37 @@ window.STATIONS = [
     "streams": [
       "https://centova32.instainternet.com/proxy/viberadio1?mp=/1"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "mahima-radio",
+    "name": "Mahima Radio",
+    "category": "music",
+    "streams": [
+      "https://mahimaradio.radioca.st/stream"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "radio-kalutara",
+    "name": "Radio Kalutara",
+    "category": "music",
+    "streams": [
+      "https://eu8.fastcast4u.com/proxy/radiokalutara/stream"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "sirilaka-radio",
+    "name": "Sirilaka Radio",
+    "category": "music",
+    "streams": [
+      "https://servidor16.brlogic.com:7084/live"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

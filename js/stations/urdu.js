@@ -597,8 +597,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.wavespb.com/live/a52d55fcbee4f4db/a52d55fcbee4f4db.m3u8"
     ],
-    "added": "2026-12-08",
-    "offline": true
+    "added": "2026-12-08"
   },
   {
     "id": "lyca-radio-midlands",
@@ -763,7 +762,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.mastfm103.net/lahore"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "fm-101-faisalabad",
@@ -772,7 +774,10 @@ window.STATIONS = [
     "streams": [
       "https://whmsonic.radio.gov.pk:8024/relay"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-jeevay-pakistan",
@@ -781,7 +786,35 @@ window.STATIONS = [
     "streams": [
       "https://s7.reliastream.com/proxy/tahash07?mp=/stream;"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "offline": true
+  },
+  {
+    "id": "radio-fm-world-pakistan",
+    "name": "Radio FM World Pakistan",
+    "category": "news",
+    "streams": [
+      "https://stream.zeno.fm/tty4gmu30ehvv"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "fm-101-sialkot",
+    "name": "FM 101 Sialkot",
+    "category": "music",
+    "streams": [
+      "https://whmsonic.radio.gov.pk:8038/relay"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "mast-fm-103-karachi",
+    "name": "Mast FM 103 Karachi",
+    "category": "music",
+    "streams": [
+      "https://stream.mastfm103.net/karachi"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

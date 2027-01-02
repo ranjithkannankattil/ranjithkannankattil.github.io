@@ -127,7 +127,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4ostg-mp3-96"
     ],
     "br": [
-      128
+      96
     ]
   },
   {
@@ -149,7 +149,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4plus-aac-320"
     ],
     "br": [
-      296
+      312
     ]
   },
   {
@@ -183,7 +183,7 @@ window.STATIONS = [
       "https://sverigesradio.se/topsy/direkt/213-lo-mp3.m3u"
     ],
     "br": [
-      188,
+      86,
       0
     ]
   },
@@ -247,7 +247,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vbtn-mp3-96"
     ],
     "br": [
-      172
+      112
     ]
   },
   {
@@ -310,7 +310,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4vnrl-mp3-96"
     ],
     "br": [
-      164
+      144
     ]
   },
   {
@@ -387,7 +387,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4sth-aac-32"
     ],
     "br": [
-      32
+      128
     ]
   },
   {
@@ -420,7 +420,7 @@ window.STATIONS = [
       "https://live1.sr.se/p4jkpg-aac-320"
     ],
     "br": [
-      288
+      312
     ]
   },
   {
@@ -607,7 +607,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      80
+      128
     ]
   },
   {
@@ -676,7 +676,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-17",
     "br": [
-      248
+      312
     ]
   },
   {
@@ -843,7 +843,9 @@ window.STATIONS = [
       "https://stream.k103.se/webradio.mp3"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      320
+    ]
   },
   {
     "id": "leon-fm",
@@ -1166,7 +1168,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-12",
     "br": [
-      110
+      184
     ]
   },
   {
@@ -1213,7 +1215,9 @@ window.STATIONS = [
       "https://lff.radiotaajuus.fi:9042/lff"
     ],
     "added": "2026-12-20",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "world-music-radio-wmr",
@@ -1306,7 +1310,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-23",
     "br": [
-      224
+      128
     ]
   },
   {
@@ -1354,7 +1358,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-30",
     "br": [
-      122
+      144
     ]
   },
   {
@@ -1392,6 +1396,24 @@ window.STATIONS = [
     "br": [
       64
     ]
+  },
+  {
+    "id": "radio-kinnekulle",
+    "name": "Radio Kinnekulle",
+    "category": "music",
+    "streams": [
+      "https://radio.fnf.nu/radiokinnekulle.mp3"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "treby-retro",
+    "name": "Treby Retro",
+    "category": "music",
+    "streams": [
+      "https://streaming.943.se/retro"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

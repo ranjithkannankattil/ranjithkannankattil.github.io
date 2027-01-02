@@ -163,9 +163,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qtfm.cn/live/1908/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "radio-bulbul",
@@ -185,9 +183,7 @@ window.STATIONS = [
     "streams": [
       "https://lhttp.qingting.fm/live/5022692/64k.mp3"
     ],
-    "br": [
-      64
-    ]
+    "offline": true
   },
   {
     "id": "cnr-17",
@@ -455,6 +451,33 @@ window.STATIONS = [
       "https://stream.darhanradio.com/urban-qz"
     ],
     "added": "2027-01-01"
+  },
+  {
+    "id": "orda-fm",
+    "name": "Orda FM",
+    "category": "news",
+    "streams": [
+      "https://live.arnextech.kz/radio/orda.mp3"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "darhan-radio-kuy-waves",
+    "name": "Darhan Radio - Küy Waves",
+    "category": "music",
+    "streams": [
+      "https://stream.darhanradio.com/kuy-waves"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "100-7",
+    "name": "Радио Алау 100.7",
+    "category": "music",
+    "streams": [
+      "https://usa16.fastcast4u.com/proxy/radal/stream"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

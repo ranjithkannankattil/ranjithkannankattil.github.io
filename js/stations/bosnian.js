@@ -153,7 +153,7 @@ window.STATIONS = [
       "https://zpilipov-geckohost.radioca.st/stream"
     ],
     "br": [
-      192
+      128
     ]
   },
   {
@@ -368,7 +368,8 @@ window.STATIONS = [
     "added": "2026-10-24",
     "br": [
       128
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "radio-bosanska-krupa",
@@ -556,7 +557,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-01",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "krajiski-radio-dubica",
@@ -663,7 +666,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-03",
     "br": [
-      52
+      56
     ]
   },
   {
@@ -700,8 +703,7 @@ window.STATIONS = [
     "added": "2026-12-09",
     "br": [
       128
-    ],
-    "offline": true
+    ]
   },
   {
     "id": "pro-fm",
@@ -818,7 +820,10 @@ window.STATIONS = [
     "streams": [
       "https://thestream.dangerzonebl.com/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "div-radio-fm-98-9",
@@ -827,7 +832,10 @@ window.STATIONS = [
     "streams": [
       "https://eliot.vestreams.com/8002/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "kupreski-radio",
@@ -836,7 +844,37 @@ window.STATIONS = [
     "streams": [
       "https://ec2s.crolive.com.hr:1225/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "radio-hercegovina",
+    "name": "Radio Hercegovina",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/zbvhpce44hhvv"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "radio-bosanska-posavina",
+    "name": "Radio Bosanska Posavina",
+    "category": "music",
+    "streams": [
+      "https://media.radioexs.com/stream/radiobosanskaposavina"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "sik-radio-fm-107-2",
+    "name": "Šik Radio FM 107.2",
+    "category": "music",
+    "streams": [
+      "https://eliot.vestreams.com:8018/stream"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

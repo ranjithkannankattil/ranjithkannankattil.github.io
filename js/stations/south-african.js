@@ -277,9 +277,7 @@ window.STATIONS = [
       "https://zas3.ndx.co.za:8016/stream"
     ],
     "added": "2026-12-04",
-    "br": [
-      48
-    ]
+    "offline": true
   },
   {
     "id": "bay-fm",
@@ -384,4 +382,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

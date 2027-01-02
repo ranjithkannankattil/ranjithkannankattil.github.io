@@ -449,7 +449,10 @@ window.STATIONS = [
     "streams": [
       "https://c34.radioboss.fm:9032/live"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "jradio-madagascar",
@@ -458,7 +461,10 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/0qfx700ruzzuv"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      80
+    ]
   },
   {
     "id": "radio-fmfoi-107-4-antananarivo",
@@ -467,7 +473,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/tc6qiq23sz2uv"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "mixxvibes-madagascar",
+    "name": "Mixxvibes (Madagascar)",
+    "category": "music",
+    "streams": [
+      "https://mixxvibes.duckdns.org/listen/full_system/radio.mp3"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "dj-bam-madagascar",
+    "name": "DJ Bam (Madagascar)",
+    "category": "music",
+    "streams": [
+      "https://live.webradio.mg/listen/djbam/radio.mp3"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "kultura-fm-104-2-antananarivo",
+    "name": "Kultura FM 104.2 (Antananarivo)",
+    "category": "news",
+    "streams": [
+      "https://linkrofia.univ-fianarantsoa.mg/4"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

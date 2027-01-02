@@ -921,7 +921,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_DANCEAAC.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      96
+    ]
   },
   {
     "id": "ehr-superhits-dance",
@@ -930,7 +933,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPERHITS_SUPER_DANCEAAC.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      96
+    ]
   },
   {
     "id": "radio-swh",
@@ -939,7 +945,28 @@ window.STATIONS = [
     "streams": [
       "https://live.radioswh.lv:8443/swhmp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "latvijas-radio-3-klasika",
+    "name": "Latvijas Radio 3 - Klasika",
+    "category": "music",
+    "streams": [
+      "https://muste.latvijasradio.lv/shoutcast/mp4:lr3a.stream/playlist.m3u8"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "radio-swh-gold",
+    "name": "Radio SWH Gold",
+    "category": "music",
+    "streams": [
+      "https://live.radioswh.lv:8443/goldmp3"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

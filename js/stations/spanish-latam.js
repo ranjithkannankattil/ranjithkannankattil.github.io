@@ -1197,7 +1197,10 @@ window.STATIONS = [
     "streams": [
       "https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F"
     ],
-    "added": "2026-11-01"
+    "added": "2026-11-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "tropical-100-mix",
@@ -1766,9 +1769,7 @@ window.STATIONS = [
       "https://usa3.lhdserver.es:8197/stream"
     ],
     "added": "2026-11-09",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "romance106",
@@ -1797,4 +1798,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

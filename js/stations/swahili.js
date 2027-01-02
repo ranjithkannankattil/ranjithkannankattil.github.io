@@ -240,7 +240,9 @@ window.STATIONS = [
       "https://us5new.listen2myradio.com:2199/listen.php?port=8138&type=ice&mount=stream"
     ],
     "added": "2026-10-22",
-    "offline": true
+    "br": [
+      64
+    ]
   },
   {
     "id": "heavenly-altar-church-radio-kampala",
@@ -493,7 +495,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      32
+      128
     ]
   },
   {
@@ -828,7 +830,9 @@ window.STATIONS = [
       "https://stream.zeno.fm/449xd1stlsqtv"
     ],
     "added": "2026-12-07",
-    "offline": true
+    "br": [
+      80
+    ]
   },
   {
     "id": "sdn-radio",
@@ -1622,9 +1626,7 @@ window.STATIONS = [
       "https://cast1.my-control-panel.com/proxy/voicefm/voice"
     ],
     "added": "2026-12-19",
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "xtra-radio-uganda",
@@ -1783,4 +1785,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

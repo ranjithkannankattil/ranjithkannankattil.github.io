@@ -10,7 +10,7 @@ window.STATIONS = [
       "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"
     ],
     "br": [
-      90
+      138
     ]
   },
   {
@@ -32,7 +32,7 @@ window.STATIONS = [
       "https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8"
     ],
     "br": [
-      136
+      148
     ]
   },
   {
@@ -153,7 +153,7 @@ window.STATIONS = [
       "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web"
     ],
     "br": [
-      96
+      97
     ]
   },
   {
@@ -239,14 +239,7 @@ window.STATIONS = [
       "https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyODY0MTEsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjI2YTgzZDYzLTE4YjQtNGVhNy05NThhLTIwNGRjMjI3NDE1MCIsImlhdCI6MTc5ODI0MzIxMX0.k0IldSTpQchPP3sLJhxRDcCy9taBKdizM8XiHbIyzaA"
     ],
     "added": "2026-10-22",
-    "br": [
-      146,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
+    "offline": true
   },
   {
     "id": "kbs-1radio",
@@ -342,7 +335,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1155
+      1150
     ]
   },
   {
@@ -355,7 +348,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1275
+      1355
     ]
   },
   {
@@ -368,7 +361,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      1150
+      1151
     ]
   },
   {
@@ -405,7 +398,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      1139
+      1149
     ]
   },
   {
@@ -418,7 +411,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-25",
     "br": [
-      4429
+      4418
     ]
   },
   {
@@ -612,7 +605,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1156
+      1138
     ]
   },
   {
@@ -625,7 +618,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1111
+      1149
     ]
   },
   {
@@ -647,7 +640,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      1149
+      1156
     ]
   },
   {
@@ -707,13 +700,7 @@ window.STATIONS = [
       "https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNzA5NDcsInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiZWE3YjBjZjEtMzMzZC00ZWI4LWJlNDMtYWNhODNmNzI0YmQ1IiwiaWF0IjoxNzk4MjI3NzQ3fQ.knYxklJShGMy0ZgNI6whsY1Q190_tqqyGIR5cu2Br-0"
     ],
     "added": "2026-11-01",
-    "br": [
-      147,
-      0,
-      0,
-      0,
-      0
-    ]
+    "offline": true
   },
   {
     "id": "cpbc",
@@ -811,7 +798,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-02",
     "br": [
-      2377
+      2268
     ]
   },
   {
@@ -1179,7 +1166,7 @@ window.STATIONS = [
     ],
     "added": "2027-01-01",
     "br": [
-      64
+      63
     ]
   },
   {
@@ -1198,7 +1185,10 @@ window.STATIONS = [
     "streams": [
       "https://s2.radio.co/sa6920367a/listen"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-korea",
@@ -1207,7 +1197,10 @@ window.STATIONS = [
     "streams": [
       "https://onair.radiokorea.com/;"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "k-pop",
@@ -1216,7 +1209,10 @@ window.STATIONS = [
     "streams": [
       "https://lux.radio.tvstitch.com/lux-fm-kpop-sd"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

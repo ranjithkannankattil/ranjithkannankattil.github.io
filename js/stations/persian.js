@@ -381,10 +381,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8000/radio.mp3"
     ],
-    "added": "2026-12-29",
-    "br": [
-      192
-    ]
+    "added": "2026-12-29"
   },
   {
     "id": "radio-phungi-folk",
@@ -393,10 +390,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8070/folk.mp3"
     ],
-    "added": "2026-12-29",
-    "br": [
-      192
-    ]
+    "added": "2026-12-29"
   },
   {
     "id": "radio-phungi-comedy",
@@ -405,10 +399,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8100/comedy.mp3"
     ],
-    "added": "2026-12-29",
-    "br": [
-      192
-    ]
+    "added": "2026-12-29"
   },
   {
     "id": "radio-phungi-hip-hop",
@@ -417,10 +408,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8020/hiphop.mp3"
     ],
-    "added": "2026-12-30",
-    "br": [
-      192
-    ]
+    "added": "2026-12-30"
   },
   {
     "id": "radio-phungi-pop",
@@ -429,10 +417,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8060/pop.mp3"
     ],
-    "added": "2026-12-30",
-    "br": [
-      192
-    ]
+    "added": "2026-12-30"
   },
   {
     "id": "radio-phungi-metal",
@@ -441,10 +426,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8040/metal.mp3"
     ],
-    "added": "2026-12-30",
-    "br": [
-      192
-    ]
+    "added": "2026-12-30"
   },
   {
     "id": "radio-phungi-rock",
@@ -453,10 +435,7 @@ window.STATIONS = [
     "streams": [
       "https://radio.phungi.ir:8050/rock.mp3"
     ],
-    "added": "2026-12-30",
-    "br": [
-      192
-    ]
+    "added": "2026-12-30"
   },
   {
     "id": "radio-payam",
@@ -495,4 +474,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

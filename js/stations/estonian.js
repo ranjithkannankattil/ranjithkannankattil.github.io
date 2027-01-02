@@ -820,7 +820,10 @@ window.STATIONS = [
     "streams": [
       "https://ice.leviracloud.eu/phr320-mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      320
+    ]
   },
   {
     "id": "duo-country",
@@ -829,7 +832,10 @@ window.STATIONS = [
     "streams": [
       "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/dc_duocountry.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "klassikaraadio",
@@ -838,7 +844,37 @@ window.STATIONS = [
     "streams": [
       "https://icecast.err.ee/klassikaraadiokorge.mp3"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      320
+    ]
+  },
+  {
+    "id": "klara-meditatsioon",
+    "name": "Klara Meditatsioon",
+    "category": "music",
+    "streams": [
+      "https://icecast.err.ee/klarameditatsioonkorge.mp3"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "retro-00-estonia",
+    "name": "Retro '00 (Estonia)",
+    "category": "music",
+    "streams": [
+      "https://stream.skymedia.ee/live/retronul"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "r2-music",
+    "name": "R2 Music",
+    "category": "music",
+    "streams": [
+      "https://icecast.err.ee/r2musickorge.mp3"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

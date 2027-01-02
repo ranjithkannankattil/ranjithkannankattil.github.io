@@ -1221,7 +1221,9 @@ window.STATIONS = [
       "https://s8.iqstreaming.com:8034/stream"
     ],
     "added": "2026-12-03",
-    "offline": true
+    "br": [
+      128
+    ]
   },
   {
     "id": "radio-deejay",
@@ -1304,7 +1306,7 @@ window.STATIONS = [
     ],
     "added": "2026-12-04",
     "br": [
-      52
+      56
     ]
   },
   {
@@ -1650,7 +1652,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-stream.cmc.com.hr:9013/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "cmc-dalmatina",
@@ -1659,7 +1664,10 @@ window.STATIONS = [
     "streams": [
       "https://radio-stream.cmc.com.hr:9014/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "domaci-radio-kneginec",
@@ -1668,7 +1676,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/ygb5x04e268uv"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "euforija",
+    "name": "Euforija",
+    "category": "music",
+    "streams": [
+      "https://ec6.yesstreaming.net:1280/stream"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "radio-banovina",
+    "name": "Radio Banovina",
+    "category": "news",
+    "streams": [
+      "https://audio.radio-banovina.hr:9998/stream"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "top-hits-radio-kneginec",
+    "name": "Top Hits Radio Kneginec",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/dqhzner9bm8uv"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

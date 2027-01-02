@@ -230,9 +230,7 @@ window.STATIONS = [
     "streams": [
       "https://enacast.com/laplanaradio/streams/HD"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "montserrat-radio",
@@ -285,9 +283,7 @@ window.STATIONS = [
     "streams": [
       "https://stream.emisorasmusicales.net/listen/comboi/comboi.mp3"
     ],
-    "br": [
-      192
-    ]
+    "offline": true
   },
   {
     "id": "taronja-radio-girona",
@@ -1757,4 +1753,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

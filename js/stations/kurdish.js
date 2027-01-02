@@ -466,7 +466,9 @@ window.STATIONS = [
       "https://yayin2.canliyayin.org:8934/;stream.mp3"
     ],
     "added": "2027-01-01",
-    "offline": true
+    "br": [
+      96
+    ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

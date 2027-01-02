@@ -99,7 +99,7 @@ window.STATIONS = [
     ],
     "br": [
       128,
-      127
+      128
     ]
   },
   {
@@ -132,7 +132,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
     ],
     "br": [
-      169
+      171
     ]
   },
   {
@@ -153,9 +153,7 @@ window.STATIONS = [
     "streams": [
       "https://nl.digitalrm.pt:8048/stream"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "m80-radio-portugal",
@@ -165,7 +163,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m80nacional.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -176,7 +174,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/m8060.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -236,7 +234,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/rckids.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -258,7 +256,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smooth.aac"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -281,8 +279,8 @@ window.STATIONS = [
       "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
     ],
     "br": [
-      166,
-      166
+      168,
+      168
     ]
   },
   {
@@ -315,7 +313,7 @@ window.STATIONS = [
       "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
     ],
     "br": [
-      166
+      177
     ]
   },
   {
@@ -326,7 +324,7 @@ window.STATIONS = [
       "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
     ],
     "br": [
-      127
+      128
     ]
   },
   {
@@ -427,7 +425,7 @@ window.STATIONS = [
       "https://stream.streamaudio.de:8000/radio-dom-bosco-fm"
     ],
     "br": [
-      128
+      64
     ]
   },
   {
@@ -438,7 +436,7 @@ window.STATIONS = [
       "https://stream-icy.bauermedia.pt/smoothsoul.aac"
     ],
     "br": [
-      128
+      127
     ]
   },
   {
@@ -461,7 +459,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -473,8 +471,9 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      185
-    ]
+      168
+    ],
+    "offline": true
   },
   {
     "id": "antena-1-acores-portugal",
@@ -485,7 +484,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-22",
     "br": [
-      176
+      175
     ]
   },
   {
@@ -611,7 +610,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-24",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -744,8 +743,8 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127,
-      127
+      128,
+      128
     ]
   },
   {
@@ -768,7 +767,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -780,7 +779,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -792,7 +791,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-26",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -849,7 +848,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-27",
     "br": [
-      127
+      128
     ]
   },
   {
@@ -909,7 +908,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-28",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1066,7 +1065,7 @@ window.STATIONS = [
     ],
     "added": "2026-10-31",
     "br": [
-      128,
+      127,
       128
     ]
   },
@@ -1163,7 +1162,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-01",
     "br": [
-      128
+      127
     ]
   },
   {
@@ -1452,7 +1451,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-05",
     "br": [
-      172
+      171
     ]
   },
   {
@@ -1599,7 +1598,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-07",
     "br": [
-      166
+      170
     ]
   },
   {
@@ -1647,7 +1646,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-08",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -1670,9 +1669,7 @@ window.STATIONS = [
       "https://nl.digitalrm.pt:8030/stream?1671017145140="
     ],
     "added": "2026-11-08",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "radio-entermedia",
@@ -1771,4 +1768,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

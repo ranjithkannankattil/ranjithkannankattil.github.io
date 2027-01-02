@@ -144,9 +144,7 @@ window.STATIONS = [
     "streams": [
       "https://radiostar.pro/stream/mknarodna.php"
     ],
-    "br": [
-      256
-    ]
+    "offline": true
   },
   {
     "id": "star-radio-live-skopje-macedonia",
@@ -268,7 +266,10 @@ window.STATIONS = [
     "streams": [
       "https://live.playfm.mk:8046/live"
     ],
-    "added": "2026-11-12"
+    "added": "2026-11-12",
+    "br": [
+      128
+    ]
   },
   {
     "id": "90-1-nbc-fm-narwee-90-1-fm",
@@ -530,7 +531,7 @@ window.STATIONS = [
     ],
     "added": "2027-01-01",
     "br": [
-      128
+      96
     ]
   },
   {
@@ -540,7 +541,10 @@ window.STATIONS = [
     "streams": [
       "https://cast6.asurahosting.com/proxy/nikola/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "radio-gostivarski-biser",
@@ -549,7 +553,10 @@ window.STATIONS = [
     "streams": [
       "https://hq3.yesstreaming.net:7460/stream"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      320
+    ]
   },
   {
     "id": "super-radio",
@@ -558,7 +565,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.zeno.fm/muzq097d2c9uv"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
+  },
+  {
+    "id": "impuls-folk-radio",
+    "name": "Impuls Folk Radio",
+    "category": "music",
+    "streams": [
+      "https://media.radioexs.com/stream/impulsfolkradio"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "radio-kavadarci",
+    "name": "Radio Kavadarci",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/a5ffd4skgg0uv"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "sveti-duh-makedonija",
+    "name": "Sveti Duh Makedonija",
+    "category": "music",
+    "streams": [
+      "https://ec6.yesstreaming.net:2335/stream"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

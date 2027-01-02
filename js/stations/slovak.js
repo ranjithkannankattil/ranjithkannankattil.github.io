@@ -119,9 +119,7 @@ window.STATIONS = [
     "streams": [
       "https://vysielanie.online/radio/8020/SV128.mp3"
     ],
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "sro8-radio-litera",
@@ -474,9 +472,7 @@ window.STATIONS = [
       "https://stream.bbfm.sk/bbfm128.mp3"
     ],
     "added": "2026-10-22",
-    "br": [
-      128
-    ]
+    "offline": true
   },
   {
     "id": "rusynfm",
@@ -740,7 +736,7 @@ window.STATIONS = [
     ],
     "added": "2026-11-03",
     "br": [
-      95
+      96
     ]
   },
   {
@@ -871,9 +867,7 @@ window.STATIONS = [
       "https://vysielanie.online/radio/8010/aac"
     ],
     "added": "2026-12-03",
-    "br": [
-      320
-    ]
+    "offline": true
   },
   {
     "id": "radio-dychovka",
@@ -984,4 +978,4 @@ window.STATIONS = [
     ]
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

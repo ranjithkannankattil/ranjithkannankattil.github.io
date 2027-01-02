@@ -666,7 +666,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.m-1.fm/m1plius/love"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
   },
   {
     "id": "laluna-lounge",
@@ -675,7 +678,10 @@ window.STATIONS = [
     "streams": [
       "https://radio.m-1.fm/laluna/lounge"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "lrt-klasika",
@@ -684,7 +690,37 @@ window.STATIONS = [
     "streams": [
       "https://stream-live.lrt.lt/radio_klasika/lrt_klasika.m3u8"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      326
+    ]
+  },
+  {
+    "id": "vaiku-radijas",
+    "name": "Vaikų radijas",
+    "category": "music",
+    "streams": [
+      "https://securestreams6.autopo.st:2529/vaikuradijas"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "suano-fm",
+    "name": "Suano FM",
+    "category": "music",
+    "streams": [
+      "https://stream.zeno.fm/lustr3bpsafuv"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "xfm-radijas",
+    "name": "XFM Radijas",
+    "category": "devotional",
+    "streams": [
+      "https://securestreams6.autopo.st:2529/xfm"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

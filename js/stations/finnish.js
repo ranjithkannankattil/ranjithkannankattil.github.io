@@ -55,7 +55,8 @@ window.STATIONS = [
     ],
     "br": [
       138
-    ]
+    ],
+    "offline": true
   },
   {
     "id": "yle-radio-suomi-hameenlinna",
@@ -951,7 +952,10 @@ window.STATIONS = [
     "streams": [
       "https://live-bauerfi.sharp-stream.com/fi_radiopooki_128.mp3?direct=true&aw_0_1st.skey=1602676850"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "loop-edm",
@@ -960,7 +964,10 @@ window.STATIONS = [
     "streams": [
       "https://ext-stream-pl10.nm-elemental.nelonenmedia.fi/HEE/master.m3u8"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      128
+    ]
   },
   {
     "id": "pop-fm",
@@ -969,7 +976,37 @@ window.STATIONS = [
     "streams": [
       "https://stream.rcs.revma.com/hr92cvyzz2nwv"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      192
+    ]
+  },
+  {
+    "id": "rondo-classic-klasu-pro",
+    "name": "Rondo Classic Klasu Pro",
+    "category": "music",
+    "streams": [
+      "https://iradio.fi/klasupro-hi.mp3"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "yle-radio-suomi-lappeenranta",
+    "name": "Yle Radio Suomi Lappeenranta",
+    "category": "news",
+    "streams": [
+      "https://yleradiolive5.akamaized.net/hls/live/20000888/ylers-lpr/master.m3u8"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "radio-rodeo",
+    "name": "Radio Rodeo",
+    "category": "music",
+    "streams": [
+      "https://live-bauerfi.sharp-stream.com/fi_rodeo_128.mp3?direct=true&aw_0_1st.skey=1602676850"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";

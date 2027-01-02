@@ -532,7 +532,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/SELANGOR_FMAAC.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "tawau-fm",
@@ -541,7 +544,10 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/TAWAU_FMAAC.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
   },
   {
     "id": "perak-fm",
@@ -550,7 +556,37 @@ window.STATIONS = [
     "streams": [
       "https://playerservices.streamtheworld.com/api/livestream-redirect/PERAK_FMAAC.aac"
     ],
-    "added": "2027-01-01"
+    "added": "2027-01-01",
+    "br": [
+      64
+    ]
+  },
+  {
+    "id": "melaka-fm",
+    "name": "Melaka FM",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/MELAKA_FMAAC.aac"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "sibu-fm",
+    "name": "Sibu FM",
+    "category": "music",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/SIBU_FMAAC.aac"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "mutiara-fm",
+    "name": "Mutiara FM",
+    "category": "devotional",
+    "streams": [
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/MUTIARA_FMAAC.aac"
+    ],
+    "added": "2027-01-02"
   }
 ];
-window.STATIONS_CHECKED = "2027-01-01T21:38Z";
+window.STATIONS_CHECKED = "2027-01-02T07:50Z";
